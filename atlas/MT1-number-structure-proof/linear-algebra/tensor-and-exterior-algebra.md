@@ -33,15 +33,25 @@ Grassmann's 1844 exterior algebra and Clifford's 1878 algebra became the languag
 
 1. ✅ **Die lineale Ausdehnungslehre, ein neuer Zweig der Mathematik (2nd printing 1878 of the 1844 work)**. Grassmann, Hermann, 1844. _Leipzig: Wigand_. `research · historical-text · origin`. [link](https://archive.org/details/dieausdehnungsl06grasgoog)
    Grassmann invented vectors in any number of dimensions, linear independence, dimension and the exterior (wedge) product decades before anyone understood him. It is the hidden origin of linear algebra and differential forms.
-2. **Applications of Grassmann's Extensive Algebra**. Clifford, William Kingdon, 1878. _American Journal of Mathematics 1_. `research · paper · origin`. [DOI 10.2307/2369379](https://doi.org/10.2307/2369379)
+2. ✅ **Applications of Grassmann's Extensive Algebra**. Clifford, William Kingdon, 1878. _American Journal of Mathematics 1_. `research · paper · origin`. [DOI 10.2307/2369379](https://doi.org/10.2307/2369379)
    Clifford fused Grassmann's algebra of directions with Hamilton's quaternions into 'geometric' (Clifford) algebras, which later describe electron spin through the Dirac equation.
 
 ## SHOULD read/watch
 
-1. **Algebra (revised third edition)**. Lang, Serge, 2002. _Springer (Graduate Texts in Mathematics 211)_. `grad · textbook · textbook`. [DOI 10.1007/978-1-4613-0041-0](https://doi.org/10.1007/978-1-4613-0041-0)
+1. ✅ **Algebra (revised third edition)**. Lang, Serge, 2002. _Springer (Graduate Texts in Mathematics 211)_. `grad · textbook · textbook`. [DOI 10.1007/978-1-4613-0041-0](https://doi.org/10.1007/978-1-4613-0041-0)
    The encyclopedic graduate reference for algebra (first edition 1965): groups, rings, modules, fields, Galois theory, representations and homological algebra, written in the Bourbaki-era abstract style.
 2. **A History of Abstract Algebra**. Kleiner, Israel, 2007. _Birkhäuser_. `undergrad · survey · survey`. [link](https://openlibrary.org/works/OL19505518W) · ISBN [9780817646851](https://openlibrary.org/isbn/9780817646851)
    A short, readable history of how equations, number theory and geometry turned into groups, rings, fields and linear algebra; the best single map of this sub-domain's story.
+3. **Tensors For Beginners (-1): Motivation**. eigenchris, 2017. _eigenchris (YouTube)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=8ptMTLzV4-I)
+   First video of a popular free series that builds tensors from vectors, covectors and change of basis, up to tensor products and index notation.
+4. **A Swift Introduction to Geometric Algebra**. sudgylacmoe, 2020. _sudgylacmoe (YouTube)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=60z_hpEAtD8)
+   An animated introduction to geometric (Clifford) algebra: the wedge product of exterior algebra and the geometric product, and how they encode areas, rotations and reflections.
+5. **Spinors for Beginners 11: What is a Clifford Algebra? (and Geometric, Grassmann, Exterior Algebras)**. eigenchris, 2023. _eigenchris (YouTube)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=nktgFWLy32U)
+   Explains how exterior (Grassmann) and Clifford algebras are built and how they differ.
+6. **Geometric Algebra for Physicists**. Doran, Chris; Lasenby, Anthony, 2003. _Cambridge University Press_. `undergrad · textbook · textbook`
+   A textbook that teaches Clifford algebra as a single language for vectors, rotations, spinors, electromagnetism and relativity.
+7. **Quantum Theory, Groups and Representations: An Introduction**. Woit, Peter, 2017. _Springer (free author draft)_. `undergrad · textbook · textbook`. [link](https://www.math.columbia.edu/~woit/QM/qmbook.pdf)
+   A free textbook that teaches quantum mechanics through symmetry groups and their representations, ending with the Poincaré group and Wigner's classification of particles by mass and spin; it also covers Clifford algebras and spinors.
 
 ---
 

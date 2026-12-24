@@ -34,7 +34,7 @@ Integrable systems are the solvable islands of mechanics; asking what happens wh
 
 1. **Mathematical Methods of Classical Mechanics**. Arnold, Vladimir I., 1978. _Springer, Graduate Texts in Mathematics 60 (transl. Vogtmann and Weinstein)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL27378785W) · ISBN [9781475716931](https://openlibrary.org/isbn/9781475716931)
    Rewrites classical mechanics in the language of modern geometry (manifolds, differential forms, symplectic structure); the book that made mechanics a living branch of mathematics again.
-2. **Lectures on Classical Dynamics**. Tong, David, 2005. _University of Cambridge, DAMTP (updated 2015); expanded as book 'Classical Mechanics' (David Tong Lectures Vol. 1)_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/dynamics.htm)
+2. ✅ **Lectures on Classical Dynamics**. Tong, David, 2005. _University of Cambridge, DAMTP (updated 2015); expanded as book 'Classical Mechanics' (David Tong Lectures Vol. 1)_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/dynamics.htm)
    Free, clear 130-page Cambridge notes covering Newton, Lagrange, rigid bodies and Hamilton, ending with Liouville's theorem, action-angle variables and a taste of chaos; the best free modern route into analytical mechanics.
 
 ## SHOULD read/watch

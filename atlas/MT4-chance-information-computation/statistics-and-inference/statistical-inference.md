@@ -54,31 +54,31 @@ Statistics is how every empirical science turns data into knowledge, from clinic
 
 ## SHOULD read/watch
 
-1. **Computer Age Statistical Inference: Algorithms, Evidence, and Data Science**. Efron, Bradley; Hastie, Trevor, 2016. _Cambridge University Press_. `grad · textbook · survey`. [link](https://www.cambridge.org/core/books/computer-age-statistical-inference/E32C1911ED937D75CE159BBD21684D37)
+1. ✅ **Computer Age Statistical Inference: Algorithms, Evidence, and Data Science**. Efron, Bradley; Hastie, Trevor, 2016. _Cambridge University Press_. `grad · textbook · survey`. [link](https://www.cambridge.org/core/books/computer-age-statistical-inference/E32C1911ED937D75CE159BBD21684D37)
    A history-minded tour of how statistics evolved from Fisher and Neyman through the bootstrap, empirical Bayes and false discovery rates to machine learning; explains the big ideas behind each era.
-2. **The Future of Data Analysis**. Tukey, John W., 1962. _The Annals of Mathematical Statistics_. `research · paper · critique`. [DOI 10.1214/aoms/1177704711](https://doi.org/10.1214/aoms/1177704711)
+2. ✅ **The Future of Data Analysis**. Tukey, John W., 1962. _The Annals of Mathematical Statistics_. `research · paper · critique`. [DOI 10.1214/aoms/1177704711](https://doi.org/10.1214/aoms/1177704711)
    Tukey's manifesto that statistics should be an empirical science of data analysis rather than pure mathematics; it prefigures exploratory data analysis and data science.
-3. **Statistical Modeling: The Two Cultures**. Breiman, Leo, 2001. _Statistical Science_. `intro · paper · critique`. [DOI 10.1214/ss/1009213726](https://doi.org/10.1214/ss/1009213726)
+3. ✅ **Statistical Modeling: The Two Cultures**. Breiman, Leo, 2001. _Statistical Science_. `intro · paper · critique`. [DOI 10.1214/ss/1009213726](https://doi.org/10.1214/ss/1009213726)
    Contrasts the classical 'data model' culture with the 'algorithmic' prediction culture of machine learning and urges statisticians to embrace the latter; a much-debated manifesto.
 4. ✅ **Statistical Methods for Research Workers**. Fisher, Ronald A., 1925. _Oliver and Boyd, Edinburgh_. `undergrad · book · origin`. [link](https://psychclassics.yorku.ca/Fisher/Methods/)
    Fisher's handbook that brought significance tests, p-values, analysis of variance and small-sample methods to working scientists; for decades the most influential statistics book.
-5. **Compressed sensing**. Donoho, David L., 2006. _IEEE Transactions on Information Theory 52(4), 1289-1306_. `research · paper · origin`. [DOI 10.1109/tit.2006.871582](https://doi.org/10.1109/tit.2006.871582)
+5. ✅ **Information Theory, Inference, and Learning Algorithms**. MacKay, David J. C., 2003. _Cambridge University Press (free online)_. `grad · textbook · textbook`. [link](http://www.inference.phy.cam.ac.uk/mackay/itila/) · ISBN [9780521642989](https://openlibrary.org/isbn/9780521642989)
+   A free, beautifully written textbook covering Shannon's source and channel coding theorems, relative entropy, LDPC and turbo codes, and Monte Carlo methods including MCMC.
+6. ✅ **Compressed sensing**. Donoho, David L., 2006. _IEEE Transactions on Information Theory 52(4), 1289-1306_. `research · paper · origin`. [DOI 10.1109/tit.2006.871582](https://doi.org/10.1109/tit.2006.871582)
    Names and develops compressed sensing: signals compressible in a known basis can be captured with far fewer non-adaptive measurements than pixels; with Candès-Romberg-Tao it founded the field (Donoho received the 2018 Shaw Prize).
-6. **Probability Theory: The Logic of Science**. Jaynes, Edwin T., 2003. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511790423](https://doi.org/10.1017/cbo9780511790423) · ISBN [9780521592710](https://openlibrary.org/isbn/9780521592710)
+7. ✅ **Probability Theory: The Logic of Science**. Jaynes, Edwin T., 2003. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511790423](https://doi.org/10.1017/cbo9780511790423) · ISBN [9780521592710](https://openlibrary.org/isbn/9780521592710)
    Jaynes's passionate case that probability is extended logic: derives the rules from Cox's theorem and develops Bayesian inference and maximum entropy; famous and opinionated.
-7. 🔗 **Theoria motus corporum coelestium in sectionibus conicis solem ambientium**. Gauss, Carl Friedrich, 1809. _Perthes and Besser, Hamburg_. `research · historical-text · origin`. [link](https://www.deutsche-digitale-bibliothek.de/item/E7SLYTM4YCZMDOJWNL3BGN23Y34JGYXJ)
+8. 🔗 **Theoria motus corporum coelestium in sectionibus conicis solem ambientium**. Gauss, Carl Friedrich, 1809. _Perthes and Besser, Hamburg_. `research · historical-text · origin`. [link](https://www.deutsche-digitale-bibliothek.de/item/E7SLYTM4YCZMDOJWNL3BGN23Y34JGYXJ)
    Gauss's work on planetary orbits in which he justified the method of least squares and used systematic elimination to solve its equations, the source of the name Gaussian elimination.
-8. **The Lady Tasting Tea: How Statistics Revolutionized Science in the Twentieth Century**. Salsburg, David, 2001. _W. H. Freeman_. `popular · popular-book · learning`
+9. **The Lady Tasting Tea: How Statistics Revolutionized Science in the Twentieth Century**. Salsburg, David, 2001. _W. H. Freeman_. `popular · popular-book · learning`
    Story-based popular history of 20th-century statistics: Pearson, Gosset, Fisher, Neyman, Kolmogorov, Tukey and others, starting from Fisher's tea-tasting experiment.
-9. **The Art of Statistics: Learning from Data**. Spiegelhalter, David, 2019. _Pelican / Basic Books_. `popular · popular-book · learning`
+10. **The Art of Statistics: Learning from Data**. Spiegelhalter, David, 2019. _Pelican / Basic Books_. `popular · popular-book · learning`
    A clear modern introduction to statistical thinking for the general reader, using real questions (e.g. survival on the Titanic, harmful drugs) to explain estimation, uncertainty and testing.
-10. ✅ **The Probable Error of a Mean**. Student (Gosset, William Sealy), 1908. _Biometrika_. `research · paper · origin`. [DOI 10.2307/2331554](https://doi.org/10.2307/2331554)
+11. ✅ **The Probable Error of a Mean**. Student (Gosset, William Sealy), 1908. _Biometrika_. `research · paper · origin`. [DOI 10.2307/2331554](https://doi.org/10.2307/2331554)
    Gosset, a Guinness brewer writing as 'Student', derives the t-distribution for small samples, making it possible to draw conclusions from a handful of measurements; the t-test is still the most used test in science.
-11. **Introduction to Probability (2nd edition)**. Blitzstein, Joseph K.; Hwang, Jessica, 2019. _Chapman and Hall/CRC (free online edition)_. `undergrad · textbook · textbook`. [link](http://probabilitybook.net)
+12. 🔗 **Introduction to Probability (2nd edition)**. Blitzstein, Joseph K.; Hwang, Jessica, 2019. _Chapman and Hall/CRC (free online edition)_. `undergrad · textbook · textbook`. [link](http://probabilitybook.net)
    The textbook for Harvard's popular Stat 110 course, with free lecture videos and a free book; builds strong probabilistic intuition through stories.
-12. **Information Theory, Inference, and Learning Algorithms**. MacKay, David J. C., 2003. _Cambridge University Press (free online)_. `grad · textbook · textbook`. [link](http://www.inference.phy.cam.ac.uk/mackay/itila/) · ISBN [9780521642989](https://openlibrary.org/isbn/9780521642989)
-   A lively, free textbook that teaches information theory, coding and Bayesian inference together, showing they are one subject; with MacKay's recorded Cambridge lectures.
-13. **18.05 Introduction to Probability and Statistics (Spring 2022)**. Orloff, Jeremy; Bloom, Jonathan, 2022. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/)
+13. ✅ **18.05 Introduction to Probability and Statistics (Spring 2022)**. Orloff, Jeremy; Bloom, Jonathan, 2022. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/)
    A gentle first course in probability and both frequentist and Bayesian statistics, with class slides and problem sets. Gives the language of chance used from quantum mechanics to data science.
 
 <details><summary>Also worth a look (COULD)</summary>

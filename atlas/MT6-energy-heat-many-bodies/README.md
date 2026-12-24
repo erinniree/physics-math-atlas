@@ -6,7 +6,7 @@
 
 A glass of water holds more molecules than there are stars in the visible universe, yet it obeys simple laws. This meta-theme explains how: thermodynamics (energy, heat and the ever-growing entropy), statistical mechanics (how averages over countless particles give those laws), phase transitions such as boiling and magnetism, and condensed matter physics, which explains metals, semiconductors, superconductors and new quantum materials. Its big lesson is emergence: whole new behaviour appears when many simple parts interact.
 
-8 topics · 105 concepts · 188 MUST works · 246 SHOULD works
+8 topics · 105 concepts · 188 MUST works · 264 SHOULD works
 
 ## How its topics connect
 

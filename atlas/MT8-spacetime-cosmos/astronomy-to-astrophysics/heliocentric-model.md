@@ -37,11 +37,11 @@ It demoted the Earth from the centre of everything and explained odd planetary l
 
 ## SHOULD read/watch
 
-1. **The Sleepwalkers: A History of Man's Changing Vision of the Universe**. Koestler, Arthur, 1959. _Hutchinson / Macmillan_. `popular · popular-book · learning`. [link](https://archive.org/details/sleepwalkershist0000koes)
+1. ✅ **The Sleepwalkers: A History of Man's Changing Vision of the Universe**. Koestler, Arthur, 1959. _Hutchinson / Macmillan_. `popular · popular-book · learning`. [link](https://archive.org/details/sleepwalkershist0000koes)
    Vivid, opinionated narrative of cosmology from the Pythagoreans to Newton, with a famous long portrait of Kepler; criticised by historians for its view of Galileo.
 2. 🔗 **Dialogue Concerning the Two Chief World Systems (tr. S. Drake)**. Galilei, Galileo; Drake, Stillman, 1632. _Florence 1632; English tr. University of California Press 1953/1962_. `popular · historical-text · origin`. [link](https://archive.org/details/dialogodigalileo00gali_1) · ISBN [9780520004504](https://openlibrary.org/isbn/9780520004504)
    Contains the famous 'ship' thought experiment: inside a smoothly moving ship below deck, no experiment can tell you are moving. This is the first statement of the principle of relativity that Einstein later extended to light.
-3. **A letter ... giving an account of a new discovered motion of the fix'd stars (aberration of light)**. Bradley, James, 1728. _Philosophical Transactions of the Royal Society of London_. `intro · historical-text · milestone`. [DOI 10.1098/rstl.1727.0064](https://doi.org/10.1098/rstl.1727.0064)
+3. ✅ **A letter ... giving an account of a new discovered motion of the fix'd stars (aberration of light)**. Bradley, James, 1728. _Philosophical Transactions of the Royal Society of London_. `intro · historical-text · milestone`. [DOI 10.1098/rstl.1727.0064](https://doi.org/10.1098/rstl.1727.0064)
    While trying to measure star distances, Bradley discovered the aberration of starlight: the first direct proof that the Earth moves around the Sun, and a measurement of the speed of light.
 
 ---

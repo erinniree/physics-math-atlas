@@ -29,7 +29,7 @@ From the principal axes of rotating bodies (Euler, Cauchy) to Hilbert's and von 
 
 ## MUST read/watch
 
-1. **Linear Algebra Done Right**. Axler, Sheldon, 1996. _Springer (Undergraduate Texts in Mathematics; 4th ed. 2024 open access)_. `undergrad · textbook · textbook`. [link](https://linear.axler.net/) · ISBN [9783319110806](https://openlibrary.org/isbn/9783319110806)
+1. ✅ **Linear Algebra Done Right**. Axler, Sheldon, 1996. _Springer (Undergraduate Texts in Mathematics; 4th ed. 2024 open access)_. `undergrad · textbook · textbook`. [link](https://linear.axler.net/) · ISBN [9783319110806](https://openlibrary.org/isbn/9783319110806)
    A second course in linear algebra centred on linear maps rather than matrices, proving the spectral theorem cleanly with determinants postponed to the end. The newest edition is free online.
 2. **Introduction to Linear Algebra**. Strang, Gilbert, 1993. _Wellesley-Cambridge Press (6th ed. 2023)_. `intro · textbook · textbook`. [link](https://openlibrary.org/works/OL3285486W) · ISBN [9781733146654](https://openlibrary.org/isbn/9781733146654)
    The friendliest serious introduction: the four fundamental subspaces, elimination, eigenvalues and the SVD, with applications. The companion to MIT 18.06.
@@ -40,7 +40,7 @@ From the principal axes of rotating bodies (Euler, Cauchy) to Hilbert's and von 
    Halmos's classic, written in the spirit of von Neumann's operator theory, taught linear algebra abstractly in a way that prepares for infinite-dimensional (Hilbert space) methods.
 2. **Matrix Analysis**. Horn, Roger A.; Johnson, Charles R., 1985. _Cambridge University Press (2nd ed. 2012)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL21367998W) · ISBN [9780521386326](https://openlibrary.org/isbn/9780521386326)
    The standard reference for the theory of matrices: canonical forms, eigenvalue inequalities, positive matrices and norms.
-3. **Interlacing families II: Mixed characteristic polynomials and the Kadison-Singer problem**. Marcus, Adam W.; Spielman, Daniel A.; Srivastava, Nikhil, 2015. _Annals of Mathematics 182_. `research · paper · milestone`. [DOI 10.4007/annals.2015.182.1.8](https://doi.org/10.4007/annals.2015.182.1.8)
+3. ✅ **Interlacing families II: Mixed characteristic polynomials and the Kadison-Singer problem**. Marcus, Adam W.; Spielman, Daniel A.; Srivastava, Nikhil, 2015. _Annals of Mathematics 182_. `research · paper · milestone`. [DOI 10.4007/annals.2015.182.1.8](https://doi.org/10.4007/annals.2015.182.1.8)
    Solved the 1959 Kadison-Singer problem by controlling eigenvalues of sums of random matrices; awarded the 2021 Pólya Prize and cited in Spielman's Breakthrough Prize.
 
 ---

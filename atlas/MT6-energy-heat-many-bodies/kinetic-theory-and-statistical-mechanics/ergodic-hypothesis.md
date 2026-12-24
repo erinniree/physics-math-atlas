@@ -40,7 +40,7 @@ It was Boltzmann's attempted justification for using probabilities at all. The m
 
 1. **Mathematical Foundations of Statistical Mechanics**. Khinchin, A. I., 1949. _Dover_. `grad · book · textbook`
    A mathematician's short rigorous account of why statistical averages work, using the law of large numbers rather than ergodicity alone.
-2. **Boltzmann's Entropy and Time's Arrow**. Lebowitz, Joel L., 1993. _Physics Today 46(9), 32_. `undergrad · survey · survey`. [DOI 10.1063/1.881363](https://doi.org/10.1063/1.881363)
+2. ✅ **Boltzmann's Entropy and Time's Arrow**. Lebowitz, Joel L., 1993. _Physics Today 46(9), 32_. `undergrad · survey · survey`. [DOI 10.1063/1.881363](https://doi.org/10.1063/1.881363)
    Clear essay on why macroscopic irreversibility follows from reversible laws plus a low-entropy start, answering Loschmidt's and Zermelo's objections.
 3. **How statistical mechanics emerges from quantum mechanics**. Jonathon Riddell, 2021. _YouTube (Jonathon Riddell)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=p4fpzYD_WRU)
    Explains how isolated quantum systems thermalise, the eigenstate thermalization hypothesis, at an accessible level.

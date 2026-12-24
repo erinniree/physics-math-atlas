@@ -8,7 +8,7 @@ _Also known as:_ Kepler conjecture, densest packing, E8 and Leech lattice packin
 |---|---|---|---|---|
 | problem | active-research | ★★★☆☆ | 1611 | Kepler, Johannes; Hales, Thomas; Viazovska, Maryna; Cohn, Henry |
 
-**Origin work:** [A proof of the Kepler conjecture](https://doi.org/10.4007/annals.2005.162.1065) (Hales, 2005)
+**Origin work:** ✅ [A proof of the Kepler conjecture](https://doi.org/10.4007/annals.2005.162.1065) (Hales, 2005)
 
 ## What it is
 
@@ -29,19 +29,21 @@ A simple-to-state problem that connects geometry with number theory, error-corre
 
 ## MUST read/watch
 
-1. **A proof of the Kepler conjecture**. Hales, Thomas C., 2005. _Annals of Mathematics 162_. `research · paper · milestone`. [DOI 10.4007/annals.2005.162.1065](https://doi.org/10.4007/annals.2005.162.1065)
+1. ✅ **A proof of the Kepler conjecture**. Hales, Thomas C., 2005. _Annals of Mathematics 162_. `research · paper · milestone`. [DOI 10.4007/annals.2005.162.1065](https://doi.org/10.4007/annals.2005.162.1065)
    Proved Kepler's 1611 claim that the greengrocer's stacking of oranges is the densest packing of balls in 3D space, using massive computer case-checking. Doubts about verifying it led to a full computer-checked formal proof (Flyspeck, 2017).
-2. **The sphere packing problem in dimension 8**. Viazovska, Maryna, 2017. _Annals of Mathematics 185_. `research · paper · origin`. [link](https://arxiv.org/abs/1603.04246) · [DOI 10.4007/annals.2017.185.3.7](https://doi.org/10.4007/annals.2017.185.3.7) · [arXiv:1603.04246](https://arxiv.org/abs/1603.04246)
+2. ✅ **The sphere packing problem in dimension 8**. Viazovska, Maryna, 2017. _Annals of Mathematics 185_. `research · paper · origin`. [link](https://arxiv.org/abs/1603.04246) · [DOI 10.4007/annals.2017.185.3.7](https://doi.org/10.4007/annals.2017.185.3.7) · [arXiv:1603.04246](https://arxiv.org/abs/1603.04246)
    Viazovska proved that the E8 lattice arrangement is the densest way to pack equal balls in 8 dimensions, using a cleverly built 'magic' modular function. A short, surprising proof of a centuries-old type of problem; Fields Medal 2022.
 3. 🔒 **Sphere Packings, Lattices and Groups**. Conway, John H.; Sloane, Neil J. A., 1988. _Springer, Grundlehren der mathematischen Wissenschaften 290 (3rd ed. 1999)_. `grad · book · survey`. [link](https://zbmath.org/192896) · ISBN [9780387966175](https://openlibrary.org/isbn/9780387966175)
    The encyclopedic reference on packing spheres, lattices (E8, Leech), error-correcting codes and the finite groups that act on them. The book that framed the problems Viazovska and others later solved.
 
 ## SHOULD read/watch
 
-1. **The sphere packing problem in dimension 24**. Cohn, Henry; Kumar, Abhinav; Miller, Stephen D. et al., 2017. _Annals of Mathematics 185_. `research · paper · milestone`. [link](https://arxiv.org/abs/1603.06518) · [DOI 10.4007/annals.2017.185.3.8](https://doi.org/10.4007/annals.2017.185.3.8) · [arXiv:1603.06518](https://arxiv.org/abs/1603.06518)
+1. ✅ **The sphere packing problem in dimension 24**. Cohn, Henry; Kumar, Abhinav; Miller, Stephen D. et al., 2017. _Annals of Mathematics 185_. `research · paper · milestone`. [link](https://arxiv.org/abs/1603.06518) · [DOI 10.4007/annals.2017.185.3.8](https://doi.org/10.4007/annals.2017.185.3.8) · [arXiv:1603.06518](https://arxiv.org/abs/1603.06518)
    A week after Viazovska's dimension-8 result, her method was extended to prove the Leech lattice is the densest packing in 24 dimensions. Dimensions 8 and 24 are now, with 1, 2 and 3, the only ones where the answer is known.
-2. **A formal proof of the Kepler conjecture**. Hales, Thomas; Adams, Mark; Bauer, Gertrud, 2017. _Forum of Mathematics, Pi 5_. `research · paper · milestone`. [link](https://arxiv.org/abs/1501.02155) · [DOI 10.1017/fmp.2017.1](https://doi.org/10.1017/fmp.2017.1) · [arXiv:1501.02155](https://arxiv.org/abs/1501.02155)
+2. ✅ **A formal proof of the Kepler conjecture**. Hales, Thomas; Adams, Mark; Bauer, Gertrud, 2017. _Forum of Mathematics, Pi 5_. `research · paper · milestone`. [link](https://arxiv.org/abs/1501.02155) · [DOI 10.1017/fmp.2017.1](https://doi.org/10.1017/fmp.2017.1) · [arXiv:1501.02155](https://arxiv.org/abs/1501.02155)
    The Flyspeck project: the whole Kepler conjecture proof re-checked line by line by computer proof assistants (HOL Light, Isabelle). A milestone for machine-verified mathematics, answering referees who could not fully check the 1998 proof.
+3. **In Computers We Trust?**. Natalie Wolchover, 2013. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/in-computers-we-trust-20130222/)
+   A popular essay on proofs that rely on computers, from the four colour theorem to Hales' proof of the Kepler conjecture, and on how mathematicians come to trust them.
 
 ---
 

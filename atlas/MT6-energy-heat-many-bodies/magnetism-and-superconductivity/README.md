@@ -103,12 +103,12 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
-| 1 | [The Nobel Prize in Physics 2025 (Clarke, Devoret, Martinis)](https://www.nobelprize.org/prizes/physics/2025/summary/) — Physics | 2025 | popular | encyclopedia | [Macroscopic quantum tunnelling and superconducting circuits](macroscopic-quantum-circuits.md) |
+| 1 | ✅ [The Nobel Prize in Physics 2025 (Clarke, Devoret, Martinis)](https://www.nobelprize.org/prizes/physics/2025/summary/) — Physics | 2025 | popular | encyclopedia | [Macroscopic quantum tunnelling and superconducting circuits](macroscopic-quantum-circuits.md) |
 | 2 | [Magnetism in Condensed Matter](https://openlibrary.org/isbn/9780198505921) — Blundell | 2001 | undergrad | textbook | [Ferromagnetism and the exchange interaction](ferromagnetism-exchange.md), [Antiferromagnetism and superexchange](antiferromagnetism.md), [Giant magnetoresistance and spintronics](spintronics-gmr.md) |
 | 3 | [Superconductivity, Superfluids and Condensates](https://openlibrary.org/isbn/9780198507567) — Annett | 2004 | undergrad | textbook | [Superconductivity](superconductivity.md), [Superfluidity](superfluidity.md), [High-temperature (unconventional) superconductivity](high-temperature-superconductivity.md) |
 | 4 | [Introduction to Superconductivity](https://openlibrary.org/isbn/9780070648784) — Tinkham | 1975 | grad | textbook | [Superconductivity](superconductivity.md), [Meissner effect and London theory](meissner-effect-london-theory.md), [Ginzburg-Landau theory and vortices](ginzburg-landau-theory.md) |
 | 5 | ✅ [Giant Magnetoresistance of (001)Fe/(001)Cr Magnetic Superlattices](https://doi.org/10.1103/PhysRevLett.61.2472) — Baibich et al. | 1988 | grad | paper | [Giant magnetoresistance and spintronics](spintronics-gmr.md) |
-| 6 | [Doping a Mott insulator: Physics of high-temperature superconductivity](https://doi.org/10.1103/RevModPhys.78.17) — Lee et al. | 2006 | grad | survey | [High-temperature (unconventional) superconductivity](high-temperature-superconductivity.md) |
+| 6 | ✅ [Doping a Mott insulator: Physics of high-temperature superconductivity](https://doi.org/10.1103/RevModPhys.78.17) — Lee et al. | 2006 | grad | survey | [High-temperature (unconventional) superconductivity](high-temperature-superconductivity.md) |
 | 7 | [Introduction to Many-Body Physics](https://openlibrary.org/isbn/9781139020916) — Coleman | 2015 | grad | textbook | [Kondo effect](kondo-effect.md) |
 | 8 | 🔗 [Further experiments with liquid helium. C. On the change of electric resistance of pure metals at very low temperatures. IV. The resistance of pure mercury at helium temperatures](https://www.nobelprize.org/prizes/physics/1913/summary/) — Kamerlingh Onnes | 1911 | research | paper | [Superconductivity](superconductivity.md) |
 | 9 | ✅ [Zur Theorie des Ferromagnetismus](https://doi.org/10.1007/BF01328601) — Heisenberg | 1928 | research | paper | [Ferromagnetism and the exchange interaction](ferromagnetism-exchange.md) |
@@ -126,7 +126,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 21 | ✅ [Energy-Level Quantization in the Zero-Voltage State of a Current-Biased Josephson Junction](https://doi.org/10.1103/PhysRevLett.55.1543) — Martinis et al. | 1985 | research | paper | [Macroscopic quantum tunnelling and superconducting circuits](macroscopic-quantum-circuits.md), [Macroscopic quantum tunnelling in circuits](macroscopic-quantum-tunnelling.md) |
 | 22 | ✅ [Measurements of Macroscopic Quantum Tunneling out of the Zero-Voltage State of a Current-Biased Josephson Junction](https://doi.org/10.1103/PhysRevLett.55.1908) — Devoret et al. | 1985 | research | paper | [Macroscopic quantum tunnelling and superconducting circuits](macroscopic-quantum-circuits.md), [Macroscopic quantum tunnelling in circuits](macroscopic-quantum-tunnelling.md) |
 | 23 | ✅ [Possible high Tc superconductivity in the Ba-La-Cu-O system](https://doi.org/10.1007/BF01303701) — Bednorz and Müller | 1986 | research | paper | [High-temperature (unconventional) superconductivity](high-temperature-superconductivity.md) |
-| 24 | [Enhanced magnetoresistance in layered magnetic structures with antiferromagnetic interlayer exchange](https://doi.org/10.1103/PhysRevB.39.4828) — Binasch et al. | 1989 | research | paper | [Giant magnetoresistance and spintronics](spintronics-gmr.md) |
+| 24 | ✅ [Enhanced magnetoresistance in layered magnetic structures with antiferromagnetic interlayer exchange](https://doi.org/10.1103/PhysRevB.39.4828) — Binasch et al. | 1989 | research | paper | [Giant magnetoresistance and spintronics](spintronics-gmr.md) |
 
 ## Concepts
 
@@ -142,7 +142,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | [Josephson effect](josephson-effect.md) | discovery | 1962 | ★★★☆☆ | settled | 2 | 3 |
 | [Kondo effect](kondo-effect.md) | discovery | 1964 | ★★★★☆ | settled | 2 | 3 |
 | [Macroscopic quantum tunnelling and superconducting circuits](macroscopic-quantum-circuits.md) | experiment | 1985 | ★★★★☆ | active-research | 3 | 1 |
-| [Macroscopic quantum tunnelling in circuits](macroscopic-quantum-tunnelling.md) | experiment | 1985 | ★★★★☆ | settled | 2 | 1 |
+| [Macroscopic quantum tunnelling in circuits](macroscopic-quantum-tunnelling.md) | experiment | 1985 | ★★★★☆ | settled | 2 | 2 |
 | [High-temperature (unconventional) superconductivity](high-temperature-superconductivity.md) | discovery | 1986 | ★★★★☆ | open-problem | 3 | 6 |
 | [Giant magnetoresistance and spintronics](spintronics-gmr.md) | discovery | 1988 | ★★★☆☆ | settled | 3 | 0 |
 

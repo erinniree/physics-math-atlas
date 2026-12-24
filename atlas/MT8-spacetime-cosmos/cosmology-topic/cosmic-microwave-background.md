@@ -47,13 +47,13 @@ It is the strongest single proof of the hot Big Bang and killed the steady-state
    Lively, story-driven history of cosmology from the ancient Greeks to COBE, including the Big Bang versus steady-state battle.
 3. **Principles of Physical Cosmology**. Peebles, P. J. E., 1993. _Princeton University Press_. `grad · textbook · textbook`. ISBN [9780691019338](https://openlibrary.org/isbn/9780691019338)
    Peebles's comprehensive text on how the universe evolved from a hot dense state to galaxies, by the theorist who turned cosmology into a precision science.
-4. **Lectures on Cosmology (Cambridge Part II)**. Tong, David, 2019. _University of Cambridge DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/cosmo.html)
+4. ✅ **Lectures on Cosmology (Cambridge Part II)**. Tong, David, 2019. _University of Cambridge DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/cosmo.html)
    Free, beautifully clear lecture notes (~170 pages) on the expanding universe, the hot Big Bang and structure formation.
 5. **The First Three Minutes: A Modern View of the Origin of the Universe**. Weinberg, Steven, 1977. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/firstthreeminute00bant) · ISBN [9780553234633](https://openlibrary.org/isbn/9780553234633)
    Nobel laureate Steven Weinberg explains what happened in the first minutes after the big bang and how the cosmic microwave background proved it.
 6. ✅ **Structure in the COBE differential microwave radiometer first-year maps**. Smoot, G. F.; et al., 1992. _The Astrophysical Journal Letters_. `undergrad · paper · milestone`. [DOI 10.1086/186504](https://doi.org/10.1086/186504)
    COBE found tiny temperature ripples (one part in 100,000) in the microwave background: the seeds from which galaxies grew. Nobel Prize 2006.
-7. **First-Year Wilkinson Microwave Anisotropy Probe (WMAP) Observations: Determination of Cosmological Parameters**. Spergel, D. N., 2003. _The Astrophysical Journal Supplement Series_. `grad · paper · experiment`. [DOI 10.1086/377226](https://doi.org/10.1086/377226) · [arXiv:astro-ph/0302209](https://arxiv.org/abs/astro-ph/0302209)
+7. ✅ **First-Year Wilkinson Microwave Anisotropy Probe (WMAP) Observations: Determination of Cosmological Parameters**. Spergel, D. N., 2003. _The Astrophysical Journal Supplement Series_. `grad · paper · experiment`. [DOI 10.1086/377226](https://doi.org/10.1086/377226) · [arXiv:astro-ph/0302209](https://arxiv.org/abs/astro-ph/0302209)
    WMAP's first-year results pinned the universe's age, flatness and contents to a few percent and established Lambda-CDM as the "concordance" model. Breakthrough Prize 2018.
 8. ✅ **A preliminary measurement of the cosmic microwave background spectrum by the Cosmic Background Explorer (COBE) satellite**. Mather, J. C., 1990. _The Astrophysical Journal_. `grad · paper · experiment`. [DOI 10.1086/185717](https://doi.org/10.1086/185717)
    COBE showed the microwave background has a perfect blackbody spectrum, strong proof of the hot Big Bang.

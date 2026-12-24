@@ -30,24 +30,24 @@ Known in China around 200 BCE and named after Gauss, it became the first algorit
 
 ## MUST read/watch
 
-1. **Numerical Linear Algebra**. Trefethen, Lloyd N.; Bau, David, 1997. _SIAM_. `undergrad · textbook · textbook`. [DOI 10.1137/1.9780898719574](https://doi.org/10.1137/1.9780898719574) · ISBN [9780898713619](https://openlibrary.org/isbn/9780898713619)
+1. ✅ **Numerical Linear Algebra**. Trefethen, Lloyd N.; Bau, David, 1997. _SIAM_. `undergrad · textbook · textbook`. [DOI 10.1137/1.9780898719574](https://doi.org/10.1137/1.9780898719574) · ISBN [9780898713619](https://openlibrary.org/isbn/9780898713619)
    Forty short, beautifully written lectures that are the best first course in numerical linear algebra: SVD, QR, conditioning, stability, eigenvalues and Krylov methods.
 2. **Matrix Computations**. Golub, Gene H.; Van Loan, Charles F., 1983. _Johns Hopkins University Press (4th ed. 2013)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL3261782W) · ISBN [9780801854132](https://openlibrary.org/isbn/9780801854132)
    The bible of numerical linear algebra: how computers actually solve linear systems, least squares and eigenvalue problems accurately and fast.
-3. **18.06 Linear Algebra (Spring 2010)**. Strang, Gilbert, 2010. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/)
+3. ✅ **18.06 Linear Algebra (Spring 2010)**. Strang, Gilbert, 2010. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/)
    Gilbert Strang's famous video lectures on matrices, vector spaces, eigenvalues and least squares. One of the most-watched maths courses ever, it teaches the single most useful branch of mathematics for science and computing.
 
 ## SHOULD read/watch
 
-1. **Mathematicians of Gaussian Elimination**. Grcar, Joseph F., 2011. _Notices of the American Mathematical Society 58(6)_. `undergrad · survey · survey`. [link](https://www.ams.org/notices/201106/rtx110600782p.pdf)
+1. 🔒 **Mathematicians of Gaussian Elimination**. Grcar, Joseph F., 2011. _Notices of the American Mathematical Society 58(6)_. `undergrad · survey · survey`. [link](https://www.ams.org/notices/201106/rtx110600782p.pdf)
    A readable history of solving linear equations from the Chinese Nine Chapters (about 200 BCE) through Newton, Gauss and the computer age.
-2. **How ordinary elimination became Gaussian elimination**. Grcar, Joseph F., 2011. _Historia Mathematica 38_. `research · paper · survey`. [DOI 10.1016/j.hm.2010.06.003](https://doi.org/10.1016/j.hm.2010.06.003)
+2. ✅ **How ordinary elimination became Gaussian elimination**. Grcar, Joseph F., 2011. _Historia Mathematica 38_. `research · paper · survey`. [DOI 10.1016/j.hm.2010.06.003](https://doi.org/10.1016/j.hm.2010.06.003)
    The scholarly history of how a schoolbook method acquired Gauss's name and became the basis of matrix computation.
 3. ✅ **Rounding-off errors in matrix processes**. Turing, Alan M., 1948. _Quarterly Journal of Mechanics and Applied Mathematics 1_. `research · paper · origin`. [DOI 10.1093/qjmam/1.1.287](https://doi.org/10.1093/qjmam/1.1.287)
    Turing named the 'condition number' and introduced the LU factorisation view of elimination, explaining when small rounding errors can be hugely amplified.
-4. **Unitary Triangularization of a Nonsymmetric Matrix**. Householder, Alston S., 1958. _Journal of the ACM 5_. `research · paper · origin`. [DOI 10.1145/320941.320947](https://doi.org/10.1145/320941.320947)
+4. ✅ **Unitary Triangularization of a Nonsymmetric Matrix**. Householder, Alston S., 1958. _Journal of the ACM 5_. `research · paper · origin`. [DOI 10.1145/320941.320947](https://doi.org/10.1145/320941.320947)
    Householder reflections: a numerically stable way to factor matrices, the basis of decompositional matrix computation.
-5. **LAPACK Users' Guide**. Anderson, E.; Bai, Z.; Bischof, C., 1999. _SIAM (3rd ed.)_. `grad · software · learning`. [DOI 10.1137/1.9780898719604](https://doi.org/10.1137/1.9780898719604)
+5. ✅ **LAPACK Users' Guide**. Anderson, E.; Bai, Z.; Bischof, C., 1999. _SIAM (3rd ed.)_. `grad · software · learning`. [DOI 10.1137/1.9780898719604](https://doi.org/10.1137/1.9780898719604)
    LAPACK, the library of tested linear-algebra routines underneath MATLAB, NumPy and most scientific software.
 6. 🔗 **Theoria motus corporum coelestium in sectionibus conicis solem ambientium**. Gauss, Carl Friedrich, 1809. _Perthes and Besser, Hamburg_. `research · historical-text · origin`. [link](https://www.deutsche-digitale-bibliothek.de/item/E7SLYTM4YCZMDOJWNL3BGN23Y34JGYXJ)
    Gauss's work on planetary orbits in which he justified the method of least squares and used systematic elimination to solve its equations, the source of the name Gaussian elimination.

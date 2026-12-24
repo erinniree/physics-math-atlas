@@ -39,12 +39,12 @@ Fermi and Dirac found it in 1926. It explains why metals conduct and have small 
 
 ## SHOULD read/watch
 
-1. **On the theory of quantum mechanics**. Dirac, P. A. M., 1926. _Proceedings of the Royal Society A 112, 661-677_. `research · paper · origin`. [DOI 10.1098/rspa.1926.0133](https://doi.org/10.1098/rspa.1926.0133)
+1. ✅ **On the theory of quantum mechanics**. Dirac, P. A. M., 1926. _Proceedings of the Royal Society A 112, 661-677_. `research · paper · origin`. [DOI 10.1098/rspa.1926.0133](https://doi.org/10.1098/rspa.1926.0133)
    Shows that wave functions of identical particles must be either symmetric or antisymmetric, giving Bose-Einstein and Fermi-Dirac statistics (found independently by Fermi), and develops time-dependent perturbation theory.
 2. **Statistical Mechanics**. Pathria, R. K., 1972. _Pergamon; later editions with Beale (Academic Press)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL1624664W) · ISBN [9780080189949](https://openlibrary.org/isbn/9780080189949)
    Standard graduate textbook: ensembles, quantum gases, phase transitions and fluctuations, widely used for problem sets and qualifying exams.
-3. **Lectures on Statistical Physics**. Tong, David, 2012. _University of Cambridge, DAMTP (Part II course)_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/statphys.html)
-   Free, clear 190-page notes: ensembles, classical and quantum gases, classical thermodynamics and an introduction to phase transitions. Probably the best free first course.
+3. ✅ **Lectures on Statistical Physics**. Tong, David, 2012. _University of Cambridge, DAMTP (Part II course)_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/statphys.html)
+   Cambridge undergraduate notes: ensembles, quantum gases (with white-dwarf degeneracy pressure), the Ising model, critical points and Landau theory, written with unusual clarity.
 
 ---
 

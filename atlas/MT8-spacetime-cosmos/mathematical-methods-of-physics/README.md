@@ -60,7 +60,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 2 | ✅ [The Unreasonable Effectiveness of Mathematics](https://doi.org/10.2307/2321982) — Hamming | 1980 | popular | paper | [The unreasonable effectiveness of mathematics](unreasonable-effectiveness.md) |
 | 3 | [Mathematical Methods in the Physical Sciences](https://archive.org/details/mathematicalmeth00boas) — Boas | 1966 | intro | textbook | [Mathematical methods of physics (the classic toolkit)](mathematical-methods-classics.md) |
 | 4 | [Mathematical Methods for Physicists](https://archive.org/details/mathematicalmeth0000arfk) — Arfken et al. | 1966 | undergrad | textbook | [Mathematical methods of physics (the classic toolkit)](mathematical-methods-classics.md) |
-| 5 | [Methods of Mathematical Physics](https://archive.org/details/methodsofmathema0002cour) — Courant and Hilbert | 1924 | grad | textbook | [Mathematical methods of physics (the classic toolkit)](mathematical-methods-classics.md) |
+| 5 | ✅ [Methods of Mathematical Physics](https://archive.org/details/methodsofmathema0002cour) — Courant and Hilbert | 1924 | grad | textbook | [Mathematical methods of physics (the classic toolkit)](mathematical-methods-classics.md) |
 | 6 | [Exactly Solved Models in Statistical Mechanics](https://archive.org/details/exactlysolvedmod0000baxt) — Baxter | 1982 | grad | textbook | [Integrable systems and the Bethe ansatz](integrable-systems.md) |
 | 7 | [Conformal Field Theory](https://openlibrary.org/works/OL3276255W) — Di Francesco et al. | 1997 | grad | textbook | [Conformal field theory](conformal-field-theory.md) |
 | 8 | ✅ [Zur Theorie der Metalle I. Eigenwerte und Eigenfunktionen der linearen Atomkette](https://doi.org/10.1007/BF01341708) — Bethe | 1931 | research | paper | [Integrable systems and the Bethe ansatz](integrable-systems.md) |
@@ -71,8 +71,8 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | Concept | Kind | Since | Difficulty | Status | MUST | SHOULD |
 |---|---|---|---|---|---|---|
 | [Mathematical methods of physics (the classic toolkit)](mathematical-methods-classics.md) | technique | 1924 | ★★☆☆☆ | settled | 3 | 2 |
-| [Integrable systems and the Bethe ansatz](integrable-systems.md) | technique | 1931 | ★★★★☆ | active-research | 2 | 7 |
+| [Integrable systems and the Bethe ansatz](integrable-systems.md) | technique | 1931 | ★★★★☆ | active-research | 2 | 8 |
 | [The unreasonable effectiveness of mathematics](unreasonable-effectiveness.md) | problem | 1960 | ★☆☆☆☆ | open-problem | 2 | 8 |
-| [Conformal field theory](conformal-field-theory.md) | framework | 1984 | ★★★★☆ | active-research | 2 | 5 |
+| [Conformal field theory](conformal-field-theory.md) | framework | 1984 | ★★★★☆ | active-research | 2 | 6 |
 
 **Badges.** ✅ verified: an outside database (Crossref, OpenAlex, arXiv, Open Library, YouTube) or the page itself confirmed the title · 🔗 reachable: the link opens but the title was not machine-confirmed · 🔒 the site refuses automated checks, open it yourself · ⚠️ unverified: treat as a lead, not a citation · no badge: not checked yet (or the check services did not answer; rerun `tools/verify.py --retry-failed`).

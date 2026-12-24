@@ -32,18 +32,18 @@ Like Rutherford's discovery of the nucleus one level down, these experiments (No
 
 1. ✅ **High-Energy Inelastic e − p Scattering at 6° and 10°**. Bloom, Elliott D., 1969. _Physical Review Letters_. `research · experiment · milestone`. [DOI 10.1103/physrevlett.23.930](https://doi.org/10.1103/physrevlett.23.930)
    SLAC-MIT electron scattering off protons at large angles showed the proton contains small hard point-like constituents, like Rutherford's experiment one level deeper.
-2. **Very High-Energy Collisions of Hadrons**. Feynman, Richard P., 1969. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.23.1415](https://doi.org/10.1103/physrevlett.23.1415)
+2. ✅ **Very High-Energy Collisions of Hadrons**. Feynman, Richard P., 1969. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.23.1415](https://doi.org/10.1103/physrevlett.23.1415)
    Introduced the parton model: at high energy a proton behaves like a swarm of independent point-like 'partons', later identified with quarks and gluons.
 3. **Quarks and Leptons: An Introductory Course in Modern Particle Physics**. Halzen, Francis; Martin, Alan D., 1984. _Wiley_. `undergrad · textbook · textbook`. ISBN [9780471887416](https://openlibrary.org/isbn/9780471887416)
    The classic 1980s course on the newly established Standard Model, especially strong on the parton model and deep inelastic scattering.
 
 ## SHOULD read/watch
 
-1. **Observed Behavior of Highly Inelastic Electron-Proton Scattering**. Breidenbach, Martin, 1969. _Physical Review Letters_. `research · experiment · milestone`. [DOI 10.1103/physrevlett.23.935](https://doi.org/10.1103/physrevlett.23.935)
+1. ✅ **Observed Behavior of Highly Inelastic Electron-Proton Scattering**. Breidenbach, Martin, 1969. _Physical Review Letters_. `research · experiment · milestone`. [DOI 10.1103/physrevlett.23.935](https://doi.org/10.1103/physrevlett.23.935)
    Companion SLAC-MIT paper showing the scattering follows Bjorken's 'scaling' law, the fingerprint of point-like partons.
-2. **Asymptotic Sum Rules at Infinite Momentum**. Bjorken, James D., 1969. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.179.1547](https://doi.org/10.1103/physrev.179.1547)
+2. ✅ **Asymptotic Sum Rules at Infinite Momentum**. Bjorken, James D., 1969. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.179.1547](https://doi.org/10.1103/physrev.179.1547)
    Predicted 'scaling' in deep inelastic scattering, the pattern that turned out to signal point-like constituents of the proton.
-3. **Modern Particle Physics**. Thomson, Mark, 2013. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://www.cambridge.org/core/books/modern-particle-physics/CDFEBC9AE513DA60AA12DE015181A948) · ISBN [9781107034266](https://openlibrary.org/isbn/9781107034266)
+3. ✅ **Modern Particle Physics**. Thomson, Mark, 2013. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://www.cambridge.org/core/books/modern-particle-physics/CDFEBC9AE513DA60AA12DE015181A948) · ISBN [9781107034266](https://openlibrary.org/isbn/9781107034266)
    An up-to-date undergraduate textbook connecting the Standard Model's theory to the actual experiments (LEP, LHC, neutrino oscillations), by a leading experimentalist.
 
 ---

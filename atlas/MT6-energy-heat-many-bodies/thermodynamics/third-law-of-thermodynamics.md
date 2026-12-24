@@ -37,7 +37,7 @@ Nernst found it in 1906 from chemistry data; quantum mechanics later explained i
 
 ## SHOULD read/watch
 
-1. **A general derivation and quantification of the third law of thermodynamics**. Masanes, Lluis; Oppenheim, Jonathan, 2017. _Nature Communications 8, 14538_. `research · paper · milestone`. [DOI 10.1038/ncomms14538](https://doi.org/10.1038/ncomms14538)
+1. ✅ **A general derivation and quantification of the third law of thermodynamics**. Masanes, Lluis; Oppenheim, Jonathan, 2017. _Nature Communications 8, 14538_. `research · paper · milestone`. [DOI 10.1038/ncomms14538](https://doi.org/10.1038/ncomms14538)
    Proves the unattainability form of the third law from quantum information theory: cooling to absolute zero needs infinite time or resources.
 2. **Concepts in Thermal Physics**. Blundell, Stephen J.; Blundell, Katherine M., 2009. _Oxford University Press (2nd ed.)_. `undergrad · textbook · textbook`
    Modern undergraduate text with short chapters, history boxes and applications from stars to information theory.

@@ -40,27 +40,27 @@ Von Klitzing's 1980 discovery (Nobel 1985) is so exact that it now defines the o
    Discovers that the Hall resistance of a 2D electron layer in a strong magnetic field sits on exact plateaus set only by Planck's constant and the electron charge, now used to define the ohm (Nobel 1985).
 2. ✅ **Quantized Hall Conductance in a Two-Dimensional Periodic Potential**. Thouless, David J.; Kohmoto, Mahito; Nightingale, M. P. et al., 1982. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.49.405](https://doi.org/10.1103/physrevlett.49.405)
    The TKNN paper shows the Hall conductance is a topological integer (a Chern number) of the electron bands, which is why it is so exact. It is the birth of topological band theory (Nobel 2016).
-3. **Lectures on the Quantum Hall Effect**. Tong, David, 2016. _University of Cambridge (DAMTP); arXiv_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/qhe.html) · [arXiv:1606.06687](https://arxiv.org/abs/1606.06687)
+3. ✅ **Lectures on the Quantum Hall Effect**. Tong, David, 2016. _University of Cambridge (DAMTP); arXiv_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/qhe.html) · [arXiv:1606.06687](https://arxiv.org/abs/1606.06687)
    Free, beautifully written notes covering the integer and fractional quantum Hall effects, Berry phase, Chern numbers and Chern-Simons theory.
 4. **Modern Condensed Matter Physics**. Girvin, Steven M.; Yang, Kun, 2019. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9781107137394) · ISBN [9781107137394](https://openlibrary.org/isbn/9781107137394)
    A modern graduate text that puts topology, Berry phases and quantum Hall physics alongside the classic topics.
 
 ## SHOULD read/watch
 
-1. **Quantized Hall conductivity in two dimensions**. Laughlin, Robert B., 1981. _Physical Review B_. `research · paper · origin`. [DOI 10.1103/physrevb.23.5632](https://doi.org/10.1103/physrevb.23.5632)
+1. ✅ **Quantized Hall conductivity in two dimensions**. Laughlin, Robert B., 1981. _Physical Review B_. `research · paper · origin`. [DOI 10.1103/physrevb.23.5632](https://doi.org/10.1103/physrevb.23.5632)
    A thought experiment (threading magnetic flux through a ring) explaining why Hall plateaus are exact, using only gauge invariance.
 2. ✅ **Model for a Quantum Hall Effect without Landau Levels: Condensed-Matter Realization of the 'Parity Anomaly'**. Haldane, F. Duncan M., 1988. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.61.2015](https://doi.org/10.1103/physrevlett.61.2015)
    A toy honeycomb-lattice model shows a quantized Hall effect with no net magnetic field, only from the bands' topology. It became the blueprint for Chern insulators and topological insulators (Nobel 2016).
-3. **Experimental Observation of the Quantum Anomalous Hall Effect in a Magnetic Topological Insulator**. Chang, Cui-Zu; Zhang, Jinsong; Feng, Xiao et al., 2013. _Science_. `research · paper · milestone`. [DOI 10.1126/science.1234414](https://doi.org/10.1126/science.1234414)
+3. ✅ **Experimental Observation of the Quantum Anomalous Hall Effect in a Magnetic Topological Insulator**. Chang, Cui-Zu; Zhang, Jinsong; Feng, Xiao et al., 2013. _Science_. `research · paper · milestone`. [DOI 10.1126/science.1234414](https://doi.org/10.1126/science.1234414)
    Realizes Haldane's 1988 idea: a quantized Hall effect with no external magnetic field, in a magnetic topological insulator film.
-4. **The Nobel Prize in Physics 2016 (Thouless, Haldane, Kosterlitz): popular and scientific background**. Nobel Committee for Physics, 2016. _NobelPrize.org_. `popular · encyclopedia · learning`. [link](https://www.nobelprize.org/prizes/physics/2016/summary/)
+4. ✅ **The Nobel Prize in Physics 2016 (Thouless, Haldane, Kosterlitz): popular and scientific background**. Nobel Committee for Physics, 2016. _NobelPrize.org_. `popular · encyclopedia · learning`. [link](https://www.nobelprize.org/prizes/physics/2016/summary/)
    Prize page with plain-language explanation of how topology (counting holes, like in a bagel) explains strange phases of matter.
-5. **Topology in Condensed Matter: Tying Quantum Knots (online course)**. Akhmerov, Anton; Delft University of Technology, 2015. _TU Delft / edX; topocondmat.org_. `grad · course · learning`. [link](https://topocondmat.org/)
-   Free online course with videos, notes and code by leading researchers on topological insulators, Majoranas and the quantum Hall effect.
+5. ✅ **Topology in Condensed Matter: Tying Quantum Knots (online course)**. Akhmerov, Anton; Delft University of Technology, 2015. _TU Delft / edX; topocondmat.org_. `grad · course · learning`. [link](https://topocondmat.org/)
+   Free online course with notes, code and expert video talks: Berry phase, Kitaev chain and Majoranas, Chern and Z2 insulators, Weyl semimetals.
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **8.511 Theory of Solids I (MIT OpenCourseWare)**. MIT OpenCourseWare, 2004. _MIT OpenCourseWare_. `grad · course · learning`. [link](https://ocw.mit.edu/courses/8-511-theory-of-solids-i-fall-2004/)
+- ✅ **8.511 Theory of Solids I (MIT OpenCourseWare)**. MIT OpenCourseWare, 2004. _MIT OpenCourseWare_. `grad · course · learning`. [link](https://ocw.mit.edu/courses/8-511-theory-of-solids-i-fall-2004/)
 
 </details>
 

@@ -46,17 +46,19 @@ _Also linked, but not yet in the atlas:_ `symmetry`
 
 ## SHOULD read/watch
 
-1. **Symmetry Breaking through Bell-Jackiw Anomalies**. 't Hooft, Gerard, 1976. _Physical Review Letters_. `research · paper · milestone`. [DOI 10.1103/physrevlett.37.8](https://doi.org/10.1103/physrevlett.37.8)
+1. ✅ **Symmetry Breaking through Bell-Jackiw Anomalies**. 't Hooft, Gerard, 1976. _Physical Review Letters_. `research · paper · milestone`. [DOI 10.1103/physrevlett.37.8](https://doi.org/10.1103/physrevlett.37.8)
    Showed that tunnelling effects in gauge theories (instantons) combined with anomalies solve the puzzle of the heavy eta-prime meson and can violate baryon number, while raising the strong CP problem.
 2. **The Quantum Theory of Fields, Volume 2: Modern Applications**. Weinberg, Steven, 1996. _Cambridge University Press_. `grad · textbook · textbook`
    Covers non-abelian gauge theories, the renormalisation group, symmetry breaking and anomalies from Weinberg's distinctive viewpoint.
-3. **Anomalies in Quantum Field Theory**. Bertlmann, Reinhold A., 1996. _Oxford University Press_. `research · textbook · textbook`. [DOI 10.1093/acprof:oso/9780198507628.001.0001](https://doi.org/10.1093/acprof:oso/9780198507628.001.0001)
+3. ✅ **Anomalies in Quantum Field Theory**. Bertlmann, Reinhold A., 1996. _Oxford University Press_. `research · textbook · textbook`. [DOI 10.1093/acprof:oso/9780198507628.001.0001](https://doi.org/10.1093/acprof:oso/9780198507628.001.0001)
    A comprehensive monograph on anomalies, from the triangle diagram to their topological meaning.
 4. ✅ **Aspects of Symmetry: Selected Erice Lectures**. Coleman, Sidney, 1985. _Cambridge University Press_. `grad · book · survey`. [DOI 10.1017/cbo9780511565045](https://doi.org/10.1017/cbo9780511565045) · ISBN [9780521318273](https://openlibrary.org/isbn/9780521318273)
    Coleman's celebrated lectures on symmetry breaking, instantons, large-N and other gauge-theory topics; a model of clear exposition.
-5. **Geometry, Topology and Physics (2nd edition)**. Nakahara, Mikio, 2003. _Institute of Physics Publishing (1st ed. Adam Hilger 1990)_. `grad · textbook · textbook`. [link](https://zbmath.org/2018408) · ISBN [9780750306065](https://openlibrary.org/isbn/9780750306065)
+5. 🔒 **Geometry, Topology and Physics (2nd edition)**. Nakahara, Mikio, 2003. _Institute of Physics Publishing (1st ed. Adam Hilger 1990)_. `grad · textbook · textbook`. [link](https://zbmath.org/2018408) · ISBN [9780750306065](https://openlibrary.org/isbn/9780750306065)
    The standard physicist's textbook of modern geometry and topology: homotopy, homology, manifolds, bundles, connections, characteristic classes and index theorems, with gauge theory, monopoles and anomalies as examples.
-6. ✅ **Anomaly cancellations in supersymmetric D=10 gauge theory and superstring theory**. Green, Michael; Schwarz, John, 1984. _Physics Letters B_. `research · paper · origin`. [link](https://doi.org/10.1016/0370-2693%2884%2991565-X) · [DOI 10.1016/0370-2693(84)91565-x](https://doi.org/10.1016/0370-2693%2884%2991565-x)
+6. ✅ **Lectures on Gauge Theory**. Tong, David, 2018. _University of Cambridge, DAMTP_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/gaugetheory.html)
+   Graduate notes on the non-perturbative side of gauge theory: theta angle and axions, instantons, monopoles and duality, confinement, lattice gauge theory, anomalies and large-N.
+7. ✅ **Anomaly cancellations in supersymmetric D=10 gauge theory and superstring theory**. Green, Michael; Schwarz, John, 1984. _Physics Letters B_. `research · paper · origin`. [link](https://doi.org/10.1016/0370-2693%2884%2991565-X) · [DOI 10.1016/0370-2693(84)91565-x](https://doi.org/10.1016/0370-2693%2884%2991565-x)
    Shows that a dangerous quantum inconsistency (an anomaly) cancels in ten-dimensional superstring theory for one special symmetry group. This made string theory a consistent candidate for unification and started the 'first superstring revolution'.
 
 ---

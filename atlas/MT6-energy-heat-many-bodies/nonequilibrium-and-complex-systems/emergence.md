@@ -44,28 +44,28 @@ Emergence is the counterweight to the search for a final theory: it says each le
    Anderson argues that knowing the fundamental laws does not let you rebuild the world: at each level of complexity (atoms, solids, life) new properties and laws emerge, often through broken symmetry; the founding manifesto of emergence in physics.
 2. **Complexity: A Guided Tour**. Mitchell, Melanie, 2009. _Oxford University Press_. `popular · popular-book · learning`
    Clear popular tour of complex-systems science: information, computation, evolution, networks and scaling.
-3. **Introduction to Complexity**. Mitchell, Melanie, 2013. _Santa Fe Institute, Complexity Explorer_. `intro · course · learning`. [link](https://www.complexityexplorer.org/courses/185-introduction-to-complexity)
+3. ✅ **Introduction to Complexity**. Mitchell, Melanie, 2013. _Santa Fe Institute, Complexity Explorer_. `intro · course · learning`. [link](https://www.complexityexplorer.org/courses/185-introduction-to-complexity)
    Free online course with no prerequisites: dynamics and chaos, fractals, information, self-organisation, networks and scaling in complex systems.
-4. **The Theory of Everything**. Laughlin, Robert B.; Pines, David, 2000. _Proceedings of the National Academy of Sciences 97(1)_. `intro · paper · critique`. [DOI 10.1073/pnas.97.1.28](https://doi.org/10.1073/pnas.97.1.28)
+4. ✅ **The Theory of Everything**. Laughlin, Robert B.; Pines, David, 2000. _Proceedings of the National Academy of Sciences 97(1)_. `intro · paper · critique`. [DOI 10.1073/pnas.97.1.28](https://doi.org/10.1073/pnas.97.1.28)
    Two condensed-matter physicists argue that the true theory of everything for everyday matter (the Schrodinger equation) is known yet useless for prediction, and that emergent "protected" behaviour is the real frontier.
 
 ## SHOULD read/watch
 
-1. **More is the Same; Phase Transitions and Mean Field Theories**. Kadanoff, Leo P., 2009. _Journal of Statistical Physics 137, 777_. `grad · survey · survey`. [DOI 10.1007/s10955-009-9814-1](https://doi.org/10.1007/s10955-009-9814-1)
+1. ✅ **More is the Same; Phase Transitions and Mean Field Theories**. Kadanoff, Leo P., 2009. _Journal of Statistical Physics 137, 777_. `grad · survey · survey`. [DOI 10.1007/s10955-009-9814-1](https://doi.org/10.1007/s10955-009-9814-1)
    Kadanoff's historical tour of mean-field theories from van der Waals to Landau and why phase transitions need infinitely many parts.
 2. **Sync: The Emerging Science of Spontaneous Order**. Strogatz, Steven H., 2003. _Hyperion_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL3907582W) · ISBN [9780141007632](https://openlibrary.org/isbn/9780141007632)
    A popular book on how fireflies, neurons, pendulum clocks and power grids fall into step, and the mathematics behind it.
-3. **Statistical Mechanics: Entropy, Order Parameters, and Complexity**. Sethna, James P., 2006. _Oxford University Press (2nd ed. 2021); free PDF from author_. `undergrad · textbook · textbook`. [link](https://sethna.lassp.cornell.edu/statistical_mechanics_entropy_order_parameters_and_complexity) · ISBN [9780198566762](https://openlibrary.org/isbn/9780198566762)
+3. ✅ **Statistical Mechanics: Entropy, Order Parameters, and Complexity**. Sethna, James P., 2006. _Oxford University Press (2nd ed. 2021); free PDF from author_. `undergrad · textbook · textbook`. [link](https://sethna.lassp.cornell.edu/statistical_mechanics_entropy_order_parameters_and_complexity) · ISBN [9780198566762](https://openlibrary.org/isbn/9780198566762)
    Modern, broad and free: entropy as information, order parameters, critical phenomena and applications from biology to computer science.
 4. **A Different Universe: Reinventing Physics from the Bottom Down**. Laughlin, Robert B., 2005. _Basic Books_. `popular · popular-book · learning`. [link](https://openlibrary.org/isbn/9780465038282) · ISBN [9780465038282](https://openlibrary.org/isbn/9780465038282)
    A Nobel laureate argues for a non-specialist audience that the most important laws of nature emerge from collective organization, not from the smallest parts.
 5. **The Big Picture: On the Origins of Life, Meaning, and the Universe Itself**. Carroll, Sean, 2016. _Dutton_. `popular · popular-book · learning`
    Explains how emergent levels (people, life, chemistry) fit with the core theory of physics, using the ideas of effective theories and "poetic naturalism".
-6. **The Devil in the Details: Asymptotic Reasoning in Explanation, Reduction, and Emergence**. Batterman, Robert W., 2002. _Oxford University Press_. `grad · book · survey`. [DOI 10.1093/0195146476.001.0001](https://doi.org/10.1093/0195146476.001.0001)
+6. ✅ **The Devil in the Details: Asymptotic Reasoning in Explanation, Reduction, and Emergence**. Batterman, Robert W., 2002. _Oxford University Press_. `grad · book · survey`. [DOI 10.1093/0195146476.001.0001](https://doi.org/10.1093/0195146476.001.0001)
    A philosopher's study of how universality and limits between theories (waves to rays, molecules to fluids) explain things that reduction alone cannot.
-7. **Emergent Properties**. O'Connor, Timothy, 2002. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/properties-emergent/)
+7. ✅ **Emergent Properties**. O'Connor, Timothy, 2002. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/properties-emergent/)
    Philosophical survey of what emergence means, weak versus strong emergence, and its history from the British emergentists to complexity science.
-8. **The Nobel Prize in Physics 2021: press release (Parisi, Manabe, Hasselmann)**. Royal Swedish Academy of Sciences, 2021. _nobelprize.org_. `popular · encyclopedia · learning`. [link](https://www.nobelprize.org/prizes/physics/2021/press-release/)
+8. ✅ **The Nobel Prize in Physics 2021: press release (Parisi, Manabe, Hasselmann)**. Royal Swedish Academy of Sciences, 2021. _nobelprize.org_. `popular · encyclopedia · learning`. [link](https://www.nobelprize.org/prizes/physics/2021/press-release/)
    Official plain-language account of the 2021 prize "for the discovery of the interplay of disorder and fluctuations in physical systems from atomic to planetary scales", explaining spin glasses and complex systems.
 
 ---

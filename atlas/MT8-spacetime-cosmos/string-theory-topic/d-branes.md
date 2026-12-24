@@ -40,9 +40,9 @@ D-branes became string theory's most versatile tool: stacks of them carry gauge 
 
 1. **String Theory (Volume 1: An Introduction to the Bosonic String; Volume 2: Superstring Theory and Beyond)**. Polchinski, Joseph, 1998. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL1811028W) · ISBN [9780521672276](https://openlibrary.org/isbn/9780521672276)
    The standard graduate textbook of string theory, written by the discoverer of D-branes; it covers both the 1980s foundations and the 1990s dualities.
-2. **Lectures on String Theory**. Tong, David, 2009. _University of Cambridge (DAMTP) / arXiv_. `grad · lecture-notes · learning`. [link](https://arxiv.org/abs/0908.0333) · [arXiv:0908.0333](https://arxiv.org/abs/0908.0333)
+2. ✅ **Lectures on String Theory**. Tong, David, 2009. _University of Cambridge (DAMTP) / arXiv_. `grad · lecture-notes · learning`. [link](https://arxiv.org/abs/0908.0333) · [arXiv:0908.0333](https://arxiv.org/abs/0908.0333)
    Free, clear lecture notes on the bosonic string, conformal field theory and D-branes; the most popular first graduate introduction.
-3. **Memories of a Theoretical Physicist**. Polchinski, Joseph, 2017. _arXiv / MIT Press (2020)_. `popular · book · learning`. [link](https://arxiv.org/abs/1708.09093) · [arXiv:1708.09093](https://arxiv.org/abs/1708.09093)
+3. ✅ **Memories of a Theoretical Physicist**. Polchinski, Joseph, 2017. _arXiv / MIT Press (2020)_. `popular · book · learning`. [link](https://arxiv.org/abs/1708.09093) · [arXiv:1708.09093](https://arxiv.org/abs/1708.09093)
    Polchinski's memoir of a life in string theory, including the discovery of D-branes and the firewall debate.
 
 ---

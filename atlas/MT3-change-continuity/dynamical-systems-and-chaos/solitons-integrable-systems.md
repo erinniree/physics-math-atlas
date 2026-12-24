@@ -43,13 +43,13 @@ Born from a computer puzzle (Fermi-Pasta-Ulam) and a canal wave, solitons showed
    The KdV equation for shallow-water waves, explaining the solitary wave John Scott Russell chased on horseback in 1834: a single hump that travels without changing shape because spreading and steepening exactly balance.
 2. **Studies of nonlinear problems**. Fermi, Enrico; Pasta, John; Ulam, Stanislaw, 1955. _Los Alamos Scientific Laboratory report LA-1940_. `research · paper · origin`
    One of the first scientific computer experiments: a chain of nonlinearly coupled masses did not share energy evenly as expected but almost returned to its start, a puzzle that led to solitons and fed chaos theory.
-3. **Integrals of nonlinear equations of evolution and solitary waves**. Lax, Peter D., 1968. _Communications on Pure and Applied Mathematics 21_. `research · paper · milestone`. [DOI 10.1002/cpa.3160210503](https://doi.org/10.1002/cpa.3160210503)
+3. ✅ **Integrals of nonlinear equations of evolution and solitary waves**. Lax, Peter D., 1968. _Communications on Pure and Applied Mathematics 21_. `research · paper · milestone`. [DOI 10.1002/cpa.3160210503](https://doi.org/10.1002/cpa.3160210503)
    Lax recast the inverse scattering method in terms of a 'Lax pair' of operators, the algebraic structure that identifies and explains integrable equations; cited for Lax's 2005 Abel Prize.
 4. **Report on Waves**. Russell, John Scott, 1844. _Report of the 14th Meeting of the British Association for the Advancement of Science (York 1844), 311-390_. `undergrad · paper · origin`
    Russell's report of the 'great wave of translation' he followed on horseback along the Union Canal in 1834 and of his tank experiments: the discovery of the solitary wave.
 5. **Exact theory of two-dimensional self-focusing and one-dimensional self-modulation of waves in nonlinear media**. Zakharov, Vladimir E.; Shabat, Alexei B., 1972. _Soviet Physics JETP 34_. `research · paper · milestone`
    Showed the nonlinear Schrödinger equation is also integrable by inverse scattering, proving the method was general and leading to optical solitons in fibres.
-6. **Solitons and the Inverse Scattering Transform**. Ablowitz, Mark J.; Segur, Harvey, 1981. _SIAM_. `grad · textbook · textbook`. [DOI 10.1137/1.9781611970883](https://doi.org/10.1137/1.9781611970883)
+6. ✅ **Solitons and the Inverse Scattering Transform**. Ablowitz, Mark J.; Segur, Harvey, 1981. _SIAM_. `grad · textbook · textbook`. [DOI 10.1137/1.9781611970883](https://doi.org/10.1137/1.9781611970883)
    The standard research-level account of the inverse scattering transform and its applications.
 
 ---

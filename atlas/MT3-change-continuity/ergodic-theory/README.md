@@ -58,8 +58,8 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
 | 1 | An Introduction to Ergodic Theory — Walters | 1982 | grad | textbook | [Ergodic theorems (Birkhoff and von Neumann)](ergodic-theorem.md), [Kolmogorov-Sinai entropy](kolmogorov-sinai-entropy.md) |
-| 2 | [Introduction to the Modern Theory of Dynamical Systems](https://doi.org/10.1017/CBO9780511809187) — Katok and Hasselblatt | 1995 | grad | textbook | [Hyperbolic dynamics and structural stability](hyperbolic-dynamics.md) |
-| 3 | [Ergodic Theory with a view towards Number Theory](https://doi.org/10.1007/978-0-85729-021-2) — Einsiedler and Ward | 2011 | grad | textbook | [Ergodic Ramsey theory (Furstenberg multiple recurrence)](ergodic-ramsey-theory.md), [Homogeneous dynamics and rigidity](homogeneous-dynamics.md) |
+| 2 | ✅ [Introduction to the Modern Theory of Dynamical Systems](https://doi.org/10.1017/CBO9780511809187) — Katok and Hasselblatt | 1995 | grad | textbook | [Hyperbolic dynamics and structural stability](hyperbolic-dynamics.md) |
+| 3 | ✅ [Ergodic Theory with a view towards Number Theory](https://doi.org/10.1007/978-0-85729-021-2) — Einsiedler and Ward | 2011 | grad | textbook | [Ergodic Ramsey theory (Furstenberg multiple recurrence)](ergodic-ramsey-theory.md), [Homogeneous dynamics and rigidity](homogeneous-dynamics.md) |
 | 4 | ✅ [Proof of the ergodic theorem](https://doi.org/10.1073/pnas.17.12.656) — Birkhoff | 1931 | research | paper | [Ergodic theorems (Birkhoff and von Neumann)](ergodic-theorem.md) |
 | 5 | ✅ [Proof of the quasi-ergodic hypothesis](https://doi.org/10.1073/pnas.18.1.70) — von Neumann | 1932 | research | paper | [Ergodic theorems (Birkhoff and von Neumann)](ergodic-theorem.md) |
 | 6 | A new metric invariant of transitive dynamical systems and automorphisms of Lebesgue spaces — Kolmogorov | 1958 | research | paper | [Kolmogorov-Sinai entropy](kolmogorov-sinai-entropy.md) |
@@ -72,10 +72,10 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 
 | Concept | Kind | Since | Difficulty | Status | MUST | SHOULD |
 |---|---|---|---|---|---|---|
-| [Ergodic theorems (Birkhoff and von Neumann)](ergodic-theorem.md) | theorem | 1931 | ★★★★☆ | settled | 3 | 3 |
-| [Kolmogorov-Sinai entropy](kolmogorov-sinai-entropy.md) | structure | 1958 | ★★★★☆ | settled | 3 | 3 |
-| [Hyperbolic dynamics and structural stability](hyperbolic-dynamics.md) | theory | 1967 | ★★★★★ | active-research | 2 | 4 |
-| [Ergodic Ramsey theory (Furstenberg multiple recurrence)](ergodic-ramsey-theory.md) | theorem | 1977 | ★★★★★ | active-research | 2 | 1 |
-| [Homogeneous dynamics and rigidity](homogeneous-dynamics.md) | theory | 1987 | ★★★★★ | active-research | 2 | 3 |
+| [Ergodic theorems (Birkhoff and von Neumann)](ergodic-theorem.md) | theorem | 1931 | ★★★★☆ | settled | 3 | 6 |
+| [Kolmogorov-Sinai entropy](kolmogorov-sinai-entropy.md) | structure | 1958 | ★★★★☆ | settled | 3 | 5 |
+| [Hyperbolic dynamics and structural stability](hyperbolic-dynamics.md) | theory | 1967 | ★★★★★ | active-research | 2 | 5 |
+| [Ergodic Ramsey theory (Furstenberg multiple recurrence)](ergodic-ramsey-theory.md) | theorem | 1977 | ★★★★★ | active-research | 2 | 4 |
+| [Homogeneous dynamics and rigidity](homogeneous-dynamics.md) | theory | 1987 | ★★★★★ | active-research | 2 | 6 |
 
 **Badges.** ✅ verified: an outside database (Crossref, OpenAlex, arXiv, Open Library, YouTube) or the page itself confirmed the title · 🔗 reachable: the link opens but the title was not machine-confirmed · 🔒 the site refuses automated checks, open it yourself · ⚠️ unverified: treat as a lead, not a citation · no badge: not checked yet (or the check services did not answer; rerun `tools/verify.py --retry-failed`).

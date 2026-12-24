@@ -37,7 +37,7 @@ The rewriting made the field (not the potentials or the ether) the centre of the
 
 ## SHOULD read/watch
 
-1. **Lectures on Vector Calculus**. Tong, David, 2022. _University of Cambridge, DAMTP_. `intro · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/vc.html)
+1. ✅ **Lectures on Vector Calculus**. Tong, David, 2022. _University of Cambridge, DAMTP_. `intro · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/vc.html)
    Free notes on grad, div, curl, line and surface integrals and the integral theorems used everywhere in physics.
 2. **Introduction to Electrodynamics (4th ed.)**. Griffiths, David J., 2017. _Cambridge University Press (earlier Pearson)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL1999763W) · ISBN [9780321856562](https://openlibrary.org/isbn/9780321856562)
    The most popular undergraduate electromagnetism textbook, famous for its clear, friendly explanations from vector calculus to radiation and relativity. The best first serious book.

@@ -38,17 +38,23 @@ Cohen invented it to prove the Continuum Hypothesis unprovable (Fields Medal 196
 
 ## SHOULD read/watch
 
-1. **The Independence of the Continuum Hypothesis, II**. Cohen, Paul J., 1964. _Proceedings of the National Academy of Sciences 51_. `research · paper · origin`. [DOI 10.1073/pnas.51.1.105](https://doi.org/10.1073/pnas.51.1.105)
+1. ✅ **The Independence of the Continuum Hypothesis, II**. Cohen, Paul J., 1964. _Proceedings of the National Academy of Sciences 51_. `research · paper · origin`. [DOI 10.1073/pnas.51.1.105](https://doi.org/10.1073/pnas.51.1.105)
    The second part of Cohen’s announcement, completing the independence proof for the Axiom of Choice and the Continuum Hypothesis.
-2. **Set Theory and the Continuum Hypothesis**. Cohen, Paul J., 1966. _W. A. Benjamin (Dover reprint)_. `grad · book · textbook`
-   Cohen’s own compact book presenting logic, Gödel’s L and forcing, ending with his reflections on the nature of set theory.
-3. **Set Theory: The Third Millennium Edition, Revised and Expanded**. Jech, Thomas, 2003. _Springer (Springer Monographs in Mathematics)_. `grad · textbook · textbook`. [DOI 10.1007/3-540-44761-x](https://doi.org/10.1007/3-540-44761-x) · ISBN [9783540440857](https://openlibrary.org/isbn/9783540440857)
+2. **Set Theory and the Continuum Hypothesis**. Cohen, Paul J., 1966. _W. A. Benjamin (Dover reprint 2008)_. `undergrad · textbook · textbook`
+   Cohen's own short book presenting logic, set theory and his forcing proof that the continuum hypothesis is independent of the standard axioms.
+3. ✅ **Set Theory: The Third Millennium Edition, Revised and Expanded**. Jech, Thomas, 2003. _Springer (Springer Monographs in Mathematics)_. `grad · textbook · textbook`. [DOI 10.1007/3-540-44761-x](https://doi.org/10.1007/3-540-44761-x) · ISBN [9783540440857](https://openlibrary.org/isbn/9783540440857)
    The encyclopedic reference for modern set theory: ordinals, cardinals, forcing, large cardinals, descriptive set theory and inner models.
-4. **A Model of Set-Theory in Which Every Set of Reals is Lebesgue Measurable**. Solovay, Robert M., 1970. _Annals of Mathematics 92_. `research · paper · milestone`. [DOI 10.2307/1970696](https://doi.org/10.2307/1970696)
+4. ✅ **A Model of Set-Theory in Which Every Set of Reals is Lebesgue Measurable**. Solovay, Robert M., 1970. _Annals of Mathematics 92_. `research · paper · milestone`. [DOI 10.2307/1970696](https://doi.org/10.2307/1970696)
    Uses forcing to show that without full Choice it is consistent that every set of reals has a well-defined size, so the Banach–Tarski kind of paradox disappears.
-5. **The Set-Theoretic Multiverse**. Hamkins, Joel David, 2012. _Review of Symbolic Logic 5_. `research · paper · critique`. [DOI 10.1017/s1755020311000359](https://doi.org/10.1017/s1755020311000359)
+5. ✅ **The Set-Theoretic Multiverse**. Hamkins, Joel David, 2012. _Review of Symbolic Logic 5_. `research · paper · critique`. [DOI 10.1017/s1755020311000359](https://doi.org/10.1017/s1755020311000359)
    Hamkins argues that there is no single "true" universe of sets but many, related by forcing, so questions like the Continuum Hypothesis have no single answer. A central position in today’s philosophy of set theory.
-6. **Set Theory**. Stanford Encyclopedia of Philosophy, 2014. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/set-theory/)
+6. **The unsolvable problem that launched a revolution in set theory**. Aleph 0, 2023. _Aleph 0 (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=neYulXSt7Tc)
+   Explains Cantor's continuum hypothesis, Gödel's proof that it cannot be disproved and Cohen's forcing method showing it cannot be proved from the usual axioms.
+7. **To Settle Infinity Dispute, a New Law of Logic**. Wolchover, Natalie, 2013. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/to-settle-infinity-question-a-new-law-of-mathematics-20131126/)
+   A popular report on the debate among set theorists over which new axioms, such as large cardinals or forcing axioms, should decide the continuum hypothesis.
+8. **A beginner's guide to forcing**. Chow, Timothy Y., 2007. _arXiv (later in Communicating Mathematics, Contemp. Math. 479)_. `undergrad · lecture-notes · learning`. [link](https://arxiv.org/abs/0712.1320) · [arXiv:0712.1320](https://arxiv.org/abs/0712.1320)
+   A short, widely recommended exposition of the idea behind Cohen's forcing for readers who know basic logic, explaining how one adds a new set to a model of set theory to make the continuum hypothesis fail.
+9. ✅ **Set Theory**. Stanford Encyclopedia of Philosophy, 2014. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/set-theory/)
    Overview of set theory from Cantor through ZFC, forcing and large cardinals.
 
 ---

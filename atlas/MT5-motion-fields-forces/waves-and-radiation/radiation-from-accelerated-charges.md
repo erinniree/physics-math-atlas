@@ -8,7 +8,7 @@ _Also known as:_ Larmor formula, Liénard-Wiechert potentials, retarded potentia
 |---|---|---|---|---|
 | law | settled | ★★★☆☆ | 1897 | Larmor, Joseph; Liénard, Alfred-Marie; Wiechert, Emil; Lorenz, Ludvig |
 
-**Origin work:** [A Dynamical Theory of the Electric and Luminiferous Medium, Part III](https://doi.org/10.1098/rsta.1897.0020) (Larmor, 1897)
+**Origin work:** ✅ [A Dynamical Theory of the Electric and Luminiferous Medium, Part III](https://doi.org/10.1098/rsta.1897.0020) (Larmor, 1897)
 
 ## What it is
 
@@ -34,7 +34,7 @@ This explains how radio transmitters, X-ray tubes and synchrotrons work, and als
 
 ## MUST read/watch
 
-1. **A Dynamical Theory of the Electric and Luminiferous Medium, Part III**. Larmor, Joseph, 1897. _Philosophical Transactions of the Royal Society A_. `research · paper · origin`. [DOI 10.1098/rsta.1897.0020](https://doi.org/10.1098/rsta.1897.0020)
+1. ✅ **A Dynamical Theory of the Electric and Luminiferous Medium, Part III**. Larmor, Joseph, 1897. _Philosophical Transactions of the Royal Society A_. `research · paper · origin`. [DOI 10.1098/rsta.1897.0020](https://doi.org/10.1098/rsta.1897.0020)
    Larmor's electron theory of matter; includes the result that an accelerating charge radiates power in proportion to the square of its acceleration (Larmor formula) and early Lorentz-type transformations.
 2. **Introduction to Electrodynamics (4th ed.)**. Griffiths, David J., 2017. _Cambridge University Press (earlier Pearson)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL1999763W) · ISBN [9780321856562](https://openlibrary.org/isbn/9780321856562)
    The most popular undergraduate electromagnetism textbook, famous for its clear, friendly explanations from vector calculus to radiation and relativity. The best first serious book.
@@ -55,16 +55,16 @@ This explains how radio transmitters, X-ray tubes and synchrotrons work, and als
    Schwinger's own graduate lectures, using action principles and Green's functions; a master's view.
 6. **Electromagnetic Theory**. Stratton, Julius Adams, 1941. _McGraw-Hill_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL10446190W)
    The classic mid-century reference on electromagnetic boundary-value problems, waveguides and antennas.
-7. **8.311 Electromagnetic Theory**. MIT Physics, 2004. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-311-electromagnetic-theory-spring-2004/)
+7. ✅ **8.311 Electromagnetic Theory**. MIT Physics, 2004. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-311-electromagnetic-theory-spring-2004/)
    MIT advanced undergraduate electromagnetism at the level of Griffiths and Jackson.
-8. **Lectures on Electromagnetism**. Tong, David, 2015. _University of Cambridge, DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/em.html)
-   Free, beautifully clear Cambridge lecture notes covering electrostatics to radiation and relativistic electrodynamics.
+8. ✅ **Lectures on Electromagnetism**. Tong, David, 2015. _University of Cambridge, DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/em.html)
+   Undergraduate notes from Maxwell's equations to the Lorentz force, radiation and Rayleigh scattering (why the sky is blue), with a note on monopoles.
 9. 🔗 **Electromagnetic Theory (3 vols.)**. Heaviside, Oliver, 1893. _The Electrician Printing and Publishing Co., London_. `research · historical-text · origin`. [link](https://archive.org/details/electromagnetict01heavrich)
    Heaviside rewrites Maxwell's twenty equations as the four compact vector equations we use today and develops transmission-line and operational calculus methods.
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **6.013 Electromagnetics and Applications**. MIT EECS, 2009. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/6-013-electromagnetics-and-applications-spring-2009/)
+- ✅ **6.013 Electromagnetics and Applications**. MIT EECS, 2009. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/6-013-electromagnetics-and-applications-spring-2009/)
 - **Classical Electricity and Magnetism (2nd ed.)**. Panofsky, Wolfgang K. H.; Phillips, Melba, 1962. _Addison-Wesley_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL12573762W)
 
 </details>

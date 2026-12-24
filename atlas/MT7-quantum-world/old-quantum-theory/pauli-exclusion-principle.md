@@ -34,14 +34,14 @@ This single rule explains the periodic table, why matter is solid and does not c
 
 1. ✅ **Über den Zusammenhang des Abschlusses der Elektronengruppen im Atom mit der Komplexstruktur der Spektren**. Pauli, Wolfgang, 1925. _Zeitschrift für Physik_. `research · paper · origin`. [DOI 10.1007/bf02980631](https://doi.org/10.1007/bf02980631)
    States the exclusion principle: no two electrons in an atom can share the same set of quantum numbers. This single rule explains how electrons fill shells and hence the whole periodic table and chemistry.
-2. **Introduction to Quantum Mechanics (3rd ed.)**. Griffiths, David J.; Schroeter, Darrell F., 2018. _Cambridge University Press_. `undergrad · textbook · textbook`. [DOI 10.1017/9781316995433](https://doi.org/10.1017/9781316995433) · ISBN [9780131118928](https://openlibrary.org/isbn/9780131118928)
+2. ✅ **Introduction to Quantum Mechanics (3rd ed.)**. Griffiths, David J.; Schroeter, Darrell F., 2018. _Cambridge University Press_. `undergrad · textbook · textbook`. [DOI 10.1017/9781316995433](https://doi.org/10.1017/9781316995433) · ISBN [9780131118928](https://openlibrary.org/isbn/9780131118928)
    The most widely used first course in quantum mechanics: clear, friendly, problem-driven, from the Schrödinger equation through spin, identical particles and approximation methods, ending with a short afterword on Bell and interpretation.
 
 ## SHOULD read/watch
 
 1. ✅ **The Connection Between Spin and Statistics**. Pauli, Wolfgang, 1940. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.58.716](https://doi.org/10.1103/physrev.58.716)
    Pauli proved that in a relativistic field theory, particles with whole-number spin must be bosons and those with half-number spin must be fermions, explaining why matter obeys the exclusion principle.
-2. **On the theory of quantum mechanics**. Dirac, P. A. M., 1926. _Proceedings of the Royal Society A 112, 661-677_. `research · paper · origin`. [DOI 10.1098/rspa.1926.0133](https://doi.org/10.1098/rspa.1926.0133)
+2. ✅ **On the theory of quantum mechanics**. Dirac, P. A. M., 1926. _Proceedings of the Royal Society A 112, 661-677_. `research · paper · origin`. [DOI 10.1098/rspa.1926.0133](https://doi.org/10.1098/rspa.1926.0133)
    Shows that wave functions of identical particles must be either symmetric or antisymmetric, giving Bose-Einstein and Fermi-Dirac statistics (found independently by Fermi), and develops time-dependent perturbation theory.
 3. **The Nobel Prize in Physics 1945 (Pauli)**. Nobel Foundation, 1945. _NobelPrize.org_. `popular · encyclopedia · milestone`. [link](https://www.nobelprize.org/prizes/physics/1945/summary/)
    Pauli honoured for the discovery of the exclusion principle.

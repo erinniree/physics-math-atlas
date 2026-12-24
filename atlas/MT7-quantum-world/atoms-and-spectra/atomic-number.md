@@ -35,7 +35,7 @@ Moseley turned the periodic table from a list ordered by weight into a count of 
 
 ## SHOULD read/watch
 
-1. **The high-frequency spectra of the elements. Part II**. Moseley, Henry G. J., 1914. _Philosophical Magazine_. `research · paper · origin`. [DOI 10.1080/14786440408635141](https://doi.org/10.1080/14786440408635141)
+1. ✅ **The high-frequency spectra of the elements. Part II**. Moseley, Henry G. J., 1914. _Philosophical Magazine_. `research · paper · origin`. [DOI 10.1080/14786440408635141](https://doi.org/10.1080/14786440408635141)
    Extends Moseley's X-ray law across the periodic table, fixing the count of elements between hydrogen and uranium and identifying the gaps.
 2. **From X-rays to Quarks: Modern Physicists and Their Discoveries**. Segrè, Emilio, 1980. _W. H. Freeman_. `popular · popular-book · learning`
    A participant's history of twentieth-century atomic and nuclear physics.

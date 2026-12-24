@@ -31,7 +31,7 @@ These were among the first theorems linking primes to geometric shapes (squares,
 
 ## MUST read/watch
 
-1. **An Introduction to the Theory of Numbers**. Hardy, G. H.; Wright, E. M., 2008. _Oxford University Press (6th ed., revised by D. R. Heath-Brown and J. H. Silverman; 1st ed. 1938)_. `undergrad · textbook · textbook`. [link](https://india.oup.com/product/an-introduction-to-the-theory-of-numbers-sixth-edition-9780199219865) · ISBN [9780199219865](https://openlibrary.org/isbn/9780199219865)
+1. ✅ **An Introduction to the Theory of Numbers**. Hardy, G. H.; Wright, E. M., 2008. _Oxford University Press (6th ed., revised by D. R. Heath-Brown and J. H. Silverman; 1st ed. 1938)_. `undergrad · textbook · textbook`. [link](https://india.oup.com/product/an-introduction-to-the-theory-of-numbers-sixth-edition-9780199219865) · ISBN [9780199219865](https://openlibrary.org/isbn/9780199219865)
    The classic tour of elementary and analytic number theory since 1938: primes, congruences, continued fractions, partitions, transcendence; the 6th edition adds elliptic curves.
 2. ✅ **Réflexions sur la résolution algébrique des équations**. Lagrange, Joseph-Louis, 1770. _Nouveaux Mémoires de l'Académie royale des sciences et belles-lettres de Berlin (1770-1771)_. `research · historical-text · origin`. [link](https://fr.wikisource.org/wiki/M%C3%A9moires_extraits_des_recueils_de_l%E2%80%99Acad%C3%A9mie_royale_de_Berlin%2FR%C3%A9flexions_sur_la_r%C3%A9solution_alg%C3%A9brique_des_%C3%A9quations)
    Lagrange analysed why the cubic and quartic formulas work by studying how expressions change when the roots are permuted. This idea of permuting roots is the seed of both group theory and Galois theory.
@@ -40,7 +40,7 @@ These were among the first theorems linking primes to geometric shapes (squares,
 
 1. ✅ **Primes of the Form x^2 + ny^2: Fermat, Class Field Theory, and Complex Multiplication**. Cox, David A., 1989. _Wiley (2nd ed. 2013; DOI is the 2nd ed.)_. `undergrad · textbook · textbook`. [DOI 10.1002/9781118400722](https://doi.org/10.1002/9781118400722)
    Starting from one concrete question of Fermat (which primes are x^2 + ny^2?), leads the reader through Gauss's forms, class field theory and complex multiplication: the best motivated route into class field theory.
-2. **Number Theory: An Approach Through History from Hammurapi to Legendre**. Weil, André, 1984. _Birkhäuser (Modern Birkhäuser Classics reprint 2007, DOI dated 2001 in OpenAlex)_. `undergrad · book · survey`. [DOI 10.1007/978-0-8176-4571-7](https://doi.org/10.1007/978-0-8176-4571-7)
+2. ✅ **Number Theory: An Approach Through History from Hammurapi to Legendre**. Weil, André, 1984. _Birkhäuser (Modern Birkhäuser Classics reprint 2007, DOI dated 2001 in OpenAlex)_. `undergrad · book · survey`. [DOI 10.1007/978-0-8176-4571-7](https://doi.org/10.1007/978-0-8176-4571-7)
    A great mathematician's history of number theory through Fermat, Euler, Lagrange and Legendre, showing how their problems became modern theories.
 3. **Diophanti Alexandrini Arithmeticorum libri sex, cum observationibus P. de Fermat**. Fermat, Pierre de, 1670. _Toulouse (ed. Samuel de Fermat)_. `intro · historical-text · origin`
    Fermat's son's edition of Diophantus printing his father's marginal notes, including the 'truly marvellous proof' note that became Fermat's Last Theorem.

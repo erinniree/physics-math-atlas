@@ -8,7 +8,7 @@ _Also known as:_ mechanism, corpuscularianism
 |---|---|---|---|---|
 | framework | settled | ★☆☆☆☆ | 1644 | Descartes, René; Gassendi, Pierre; Boyle, Robert |
 
-**Origin work:** [The Construction of Modern Science: Mechanisms and Mechanics](https://archive.org/details/constructionofmo0000west) (Westfall, 1971)
+**Origin work:** ✅ [The Construction of Modern Science: Mechanisms and Mechanics](https://archive.org/details/constructionofmo0000west) (Westfall, 1971)
 
 ## What it is
 
@@ -30,16 +30,16 @@ It gave the new science its picture of a world of matter in motion obeying laws,
 
 ## MUST read/watch
 
-1. **The Construction of Modern Science: Mechanisms and Mechanics**. Westfall, Richard S., 1971. _Wiley / Cambridge University Press_. `intro · book · survey`. [link](https://archive.org/details/constructionofmo0000west)
+1. ✅ **The Construction of Modern Science: Mechanisms and Mechanics**. Westfall, Richard S., 1971. _Wiley / Cambridge University Press_. `intro · book · survey`. [link](https://archive.org/details/constructionofmo0000west)
    Short classic textbook on the 17th-century scientific revolution, organised around the tension between the mechanical philosophy and mathematical description.
-2. **Stanford Encyclopedia of Philosophy: Descartes' Physics**. Slowik, Edward, 2005. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/descartes-physics/)
+2. ✅ **Stanford Encyclopedia of Philosophy: Descartes' Physics**. Slowik, Edward, 2005. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/descartes-physics/)
    Descartes' laws of nature, conservation of motion and vortex theory.
 
 ## SHOULD read/watch
 
-1. **The Scientific Revolution**. Shapin, Steven, 1996. _University of Chicago Press_. `popular · popular-book · critique`. [link](https://archive.org/details/scientificrevolu00shap_0)
+1. ✅ **The Scientific Revolution**. Shapin, Steven, 1996. _University of Chicago Press_. `popular · popular-book · critique`. [link](https://archive.org/details/scientificrevolu00shap_0)
    Opens with the famous line that there was no such thing as the Scientific Revolution; a short sociological rethink of what changed in the 1600s and why.
-2. **MacTutor History of Mathematics: René Descartes**. O'Connor, John J.; Robertson, Edmund F., 2014. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Descartes/)
+2. ✅ **MacTutor History of Mathematics: René Descartes**. O'Connor, John J.; Robertson, Edmund F., 2014. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Descartes/)
    Descartes, La Géométrie and his vortex physics.
 
 ---

@@ -59,7 +59,7 @@ These notions, named by Dedekind, Hilbert and Steinitz and made axiomatic by Noe
 
 1. 🔗 **Supplement XI to Dirichlet's Vorlesungen über Zahlentheorie (theory of ideals; 2nd ed. 1871, 4th ed. 1894)**. Dedekind, Richard, 1871. _Braunschweig: Vieweg_. `research · historical-text · origin`. [link](https://archive.org/details/vorlesungenber00lejeuoft)
    Dedekind introduced ideals, fields and modules to restore unique factorisation in number systems where it fails, creating the vocabulary of ring theory. Boundary with algebraic number theory.
-2. **Algebra (revised third edition)**. Lang, Serge, 2002. _Springer (Graduate Texts in Mathematics 211)_. `grad · textbook · textbook`. [DOI 10.1007/978-1-4613-0041-0](https://doi.org/10.1007/978-1-4613-0041-0)
+2. ✅ **Algebra (revised third edition)**. Lang, Serge, 2002. _Springer (Graduate Texts in Mathematics 211)_. `grad · textbook · textbook`. [DOI 10.1007/978-1-4613-0041-0](https://doi.org/10.1007/978-1-4613-0041-0)
    The encyclopedic graduate reference for algebra (first edition 1965): groups, rings, modules, fields, Galois theory, representations and homological algebra, written in the Bourbaki-era abstract style.
 3. **Topics in Algebra**. Herstein, I. N., 1964. _Blaisdell / Wiley (2nd ed. 1975)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL2929167W) · ISBN [9780471010906](https://openlibrary.org/isbn/9780471010906)
    A classic, elegant undergraduate algebra text that trained generations of mathematicians.
@@ -69,22 +69,22 @@ These notions, named by Dedekind, Hilbert and Steinitz and made axiomatic by Noe
    A short, readable history of how equations, number theory and geometry turned into groups, rings, fields and linear algebra; the best single map of this sub-domain's story.
 6. **Unknown Quantity: A Real and Imaginary History of Algebra**. Derbyshire, John, 2006. _Joseph Henry Press_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL2939204W) · ISBN [9780309096577](https://openlibrary.org/isbn/9780309096577)
    A popular history of algebra from Babylon to Grothendieck, with short maths primers for non-specialists; the best single popular overview of this whole sub-domain.
-7. **MIT 18.702 Algebra II (Spring 2011)**. Artin, Michael, 2011. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/18-702-algebra-ii-spring-2011/)
+7. ✅ **MIT 18.702 Algebra II (Spring 2011)**. Artin, Michael, 2011. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/18-702-algebra-ii-spring-2011/)
    Second half of Artin's course: representations, rings, modules, fields and Galois theory.
 8. ✅ **Idealtheorie in Ringbereichen**. Noether, Emmy, 1921. _Mathematische Annalen 83_. `research · paper · origin`. [DOI 10.1007/bf01464225](https://doi.org/10.1007/bf01464225)
    Emmy Noether showed that the whole theory of ideals can be built from one simple condition: every rising chain of ideals must stop. This paper is the birth certificate of modern abstract (axiomatic) algebra.
 9. **Galois Theory**. Stewart, Ian, 1973. _Chapman and Hall / CRC Press (5th ed. 2022)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL175884W) · ISBN [9781482245820](https://openlibrary.org/isbn/9781482245820)
    The standard friendly undergraduate Galois theory text, with history, motivation and a full proof that the quintic is unsolvable.
-10. **Abstract Algebra (Harvard Math E-222 lecture videos)**. Gross, Benedict, 2011. _Harvard Extension School_. `undergrad · video · learning`
+10. ⚠️ **Abstract Algebra (Harvard Math E-222 lecture videos)**. Gross, Benedict, 2011. _Harvard Extension School_. `undergrad · video · learning`
    Recorded lectures by Benedict Gross following Artin's Algebra; widely recommended for self-study of a full year of algebra.
-11. **The Princeton Companion to Mathematics**. Gowers, Timothy; Barrow-Green, June; Leader, Imre, 2008. _Princeton University Press_. `undergrad · encyclopedia · survey`. [link](https://zbmath.org/5356592) · [DOI 10.1515/9781400830398](https://doi.org/10.1515/9781400830398) · ISBN [9780691118802](https://openlibrary.org/isbn/9780691118802)
+11. ✅ **The Princeton Companion to Mathematics**. Gowers, Timothy; Barrow-Green, June; Leader, Imre, 2008. _Princeton University Press_. `undergrad · encyclopedia · survey`. [link](https://zbmath.org/5356592) · [DOI 10.1515/9781400830398](https://doi.org/10.1515/9781400830398) · ISBN [9780691118802](https://openlibrary.org/isbn/9780691118802)
    A one-volume encyclopedia of modern mathematics by leading mathematicians, with clear articles on geometry, topology, manifolds, knots, Ricci flow and their history. The best single map of the whole subject for a serious amateur.
-12. **Algebra: Chapter 0**. Aluffi, Paolo, 2009. _American Mathematical Society (Graduate Studies in Mathematics 104)_. `grad · textbook · textbook`. [DOI 10.1090/gsm/104](https://doi.org/10.1090/gsm/104)
+12. ✅ **Algebra: Chapter 0**. Aluffi, Paolo, 2009. _American Mathematical Society (Graduate Studies in Mathematics 104)_. `grad · textbook · textbook`. [DOI 10.1090/gsm/104](https://doi.org/10.1090/gsm/104)
    A graduate algebra course that uses the language of categories from the start and ends with homological algebra; a modern bridge between classical algebra and categorical thinking.
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **Abstract Algebra (video series)**. Socratica, 2017. _Socratica (YouTube)_. `intro · video · learning`
+- ⚠️ **Abstract Algebra (video series)**. Socratica, 2017. _Socratica (YouTube)_. `intro · video · learning`
 - **Algebra**. Lang, Serge, 1965. _Addison-Wesley; later Springer GTM 211_. `grad · textbook · textbook`. [link](https://archive.org/details/algebrarevptgadd00serg) · ISBN [9780201041774](https://openlibrary.org/isbn/9780201041774)
 - **Basic Algebra I and II**. Jacobson, Nathan, 1974. _W. H. Freeman (Dover reprint)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL3290144W) · ISBN [9780716714804](https://openlibrary.org/isbn/9780716714804)
 

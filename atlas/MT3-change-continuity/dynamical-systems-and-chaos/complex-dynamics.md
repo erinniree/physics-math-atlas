@@ -34,7 +34,7 @@ _Also linked, but not yet in the atlas:_ `complex-numbers`
 
 1. **Dynamics in One Complex Variable**. Milnor, John, 2006. _Princeton University Press (Annals of Mathematics Studies 160, 3rd ed)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL8328207W) · ISBN [9781283001489](https://openlibrary.org/isbn/9781283001489)
    The standard graduate text on Julia sets, the Mandelbrot set and iteration of complex maps, written by a Fields and Abel medallist with exceptional clarity.
-2. **Fractal aspects of the iteration of z → λz(1-z) for complex λ and z**. Mandelbrot, Benoit, 1980. _Annals of the New York Academy of Sciences 357_. `research · paper · origin`. [DOI 10.1111/j.1749-6632.1980.tb29690.x](https://doi.org/10.1111/j.1749-6632.1980.tb29690.x)
+2. ✅ **Fractal aspects of the iteration of z → λz(1-z) for complex λ and z**. Mandelbrot, Benoit, 1980. _Annals of the New York Academy of Sciences 357_. `research · paper · origin`. [DOI 10.1111/j.1749-6632.1980.tb29690.x](https://doi.org/10.1111/j.1749-6632.1980.tb29690.x)
    Mandelbrot's computer pictures of the set of parameters for which quadratic iteration stays bounded, the object soon called the Mandelbrot set, reviving Julia and Fatou's 1918 theory of complex iteration.
 
 ## SHOULD read/watch
@@ -47,7 +47,7 @@ _Also linked, but not yet in the atlas:_ `complex-numbers`
    Mandelbrot's manifesto that clouds, coastlines, mountains and markets are rough in a self-similar way best described by fractals, richly illustrated with computer graphics; it named and popularised fractal geometry.
 4. **Newton's fractal (which Newton knew nothing about)**. Sanderson, Grant (3Blue1Brown), 2021. _YouTube_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=-RdOwhmqP5s)
    Shows how Newton's root-finding method works and why, on complex numbers, the regions of starting points that lead to each root form a fractal.
-5. **Quasiconformal homeomorphisms and dynamics I. Solution of the Fatou-Julia problem on wandering domains**. Sullivan, Dennis, 1985. _Annals of Mathematics_. `research · paper · origin`. [DOI 10.2307/1971308](https://doi.org/10.2307/1971308)
+5. ✅ **Quasiconformal homeomorphisms and dynamics I. Solution of the Fatou-Julia problem on wandering domains**. Sullivan, Dennis, 1985. _Annals of Mathematics_. `research · paper · origin`. [DOI 10.2307/1971308](https://doi.org/10.2307/1971308)
    Sullivan's no-wandering-domains theorem tamed the dynamics of rational maps (the world of Julia sets).
 
 <details><summary>Also worth a look (COULD)</summary>

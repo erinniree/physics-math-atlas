@@ -38,7 +38,7 @@ KAM answered the centuries-old question of whether small planetary interactions 
 
 1. ⚠️ **On the conservation of conditionally periodic motions under small perturbation of the Hamiltonian**. Kolmogorov, Andrey N., 1954. _Doklady Akademii Nauk SSSR 98, 527-530; English transl. in Lecture Notes in Physics 93 (1979)_. `research · paper · origin`. [DOI 10.1007/bfb0021737](https://doi.org/10.1007/bfb0021737)
    A four-page announcement, presented at the 1954 International Congress of Mathematicians, that most orderly motions of a slightly perturbed Hamiltonian system survive; the 'K' of KAM and one of the great results of twentieth-century mechanics.
-2. **Small denominators and problems of stability of motion in classical and celestial mechanics**. Arnold, Vladimir I., 1963. _Russian Mathematical Surveys 18(6), 85-191_. `research · paper · origin`. [DOI 10.1070/rm1963v018n06abeh001143](https://doi.org/10.1070/rm1963v018n06abeh001143)
+2. ✅ **Small denominators and problems of stability of motion in classical and celestial mechanics**. Arnold, Vladimir I., 1963. _Russian Mathematical Surveys 18(6), 85-191_. `research · paper · origin`. [DOI 10.1070/rm1963v018n06abeh001143](https://doi.org/10.1070/rm1963v018n06abeh001143)
    Arnold's long paper proving Kolmogorov's claim for planetary-type systems: most orderly orbits survive small disturbances, giving the first rigorous partial answer to whether the solar system is stable.
 3. **Mathematical Methods of Classical Mechanics**. Arnold, Vladimir I., 1978. _Springer, Graduate Texts in Mathematics 60 (transl. Vogtmann and Weinstein)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL27378785W) · ISBN [9781475716931](https://openlibrary.org/isbn/9781475716931)
    Rewrites classical mechanics in the language of modern geometry (manifolds, differential forms, symplectic structure); the book that made mechanics a living branch of mathematics again.
@@ -47,13 +47,13 @@ KAM answered the centuries-old question of whether small planetary interactions 
 
 ## SHOULD read/watch
 
-1. **On invariant curves of area-preserving mappings of an annulus**. Moser, Jürgen, 1962. _Nachrichten der Akademie der Wissenschaften in Göttingen, II. Math.-Phys. Klasse 1962, 1-20_. `research · paper · origin`. [link](https://zbmath.org/?q=an:0107.29301)
+1. 🔒 **On invariant curves of area-preserving mappings of an annulus**. Moser, Jürgen, 1962. _Nachrichten der Akademie der Wissenschaften in Göttingen, II. Math.-Phys. Klasse 1962, 1-20_. `research · paper · origin`. [link](https://zbmath.org/?q=an:0107.29301)
    Moser's version of the KAM result for smooth (finitely differentiable) twist maps, the 'M' of KAM, showing the phenomenon does not need analyticity.
-2. **Celestial Encounters: The Origins of Chaos and Stability**. Diacu, Florin; Holmes, Philip, 1996. _Princeton University Press_. `popular · popular-book · learning`. [DOI 10.1515/9780691221830](https://doi.org/10.1515/9780691221830)
+2. ✅ **Celestial Encounters: The Origins of Chaos and Stability**. Diacu, Florin; Holmes, Philip, 1996. _Princeton University Press_. `popular · popular-book · learning`. [DOI 10.1515/9780691221830](https://doi.org/10.1515/9780691221830)
    A readable history of the n-body problem from Newton through Poincaré's prize memoir and KAM to modern chaos, written for non-specialists by two researchers in the field.
-3. **Lectures on Classical Dynamics**. Tong, David, 2005. _University of Cambridge, DAMTP (updated 2015); expanded as book 'Classical Mechanics' (David Tong Lectures Vol. 1)_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/dynamics.htm)
+3. ✅ **Lectures on Classical Dynamics**. Tong, David, 2005. _University of Cambridge, DAMTP (updated 2015); expanded as book 'Classical Mechanics' (David Tong Lectures Vol. 1)_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/dynamics.htm)
    Free, clear 130-page Cambridge notes covering Newton, Lagrange, rigid bodies and Hamilton, ending with Liouville's theorem, action-angle variables and a taste of chaos; the best free modern route into analytical mechanics.
-4. **The Ten Martini Problem**. Avila, Artur; Jitomirskaya, Svetlana, 2009. _Annals of Mathematics 170_. `research · paper · milestone`. [DOI 10.4007/annals.2009.170.303](https://doi.org/10.4007/annals.2009.170.303) · [arXiv:math/0503363](https://arxiv.org/abs/math/0503363)
+4. ✅ **The Ten Martini Problem**. Avila, Artur; Jitomirskaya, Svetlana, 2009. _Annals of Mathematics 170_. `research · paper · milestone`. [DOI 10.4007/annals.2009.170.303](https://doi.org/10.4007/annals.2009.170.303) · [arXiv:math/0503363](https://arxiv.org/abs/math/0503363)
    Proved that the almost-Mathieu operator of quasi-crystal physics has a Cantor-set spectrum, using dynamical methods; cited for Avila's 2014 Fields Medal.
 
 ---

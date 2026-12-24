@@ -36,9 +36,9 @@ It shows how an elementary geometry puzzle becomes a deep problem about elliptic
 
 ## SHOULD read/watch
 
-1. **The distribution of l-infinity-Selmer groups in degree l twist families I**. Smith, Alexander, 2025. _Journal of the American Mathematical Society_. `research · paper · milestone`. [link](https://arxiv.org/abs/2207.05674) · [DOI 10.1090/jams/1062](https://doi.org/10.1090/jams/1062) · [arXiv:2207.05674](https://arxiv.org/abs/2207.05674)
+1. ✅ **The distribution of l-infinity-Selmer groups in degree l twist families I**. Smith, Alexander, 2025. _Journal of the American Mathematical Society_. `research · paper · milestone`. [link](https://arxiv.org/abs/2207.05674) · [DOI 10.1090/jams/1062](https://doi.org/10.1090/jams/1062) · [arXiv:2207.05674](https://arxiv.org/abs/2207.05674)
    Proves that, in families of quadratic twists, ranks of elliptic curves behave statistically as Goldfeld predicted; with earlier work it shows almost all congruent-number questions follow the expected pattern.
-2. **Rational Points on Elliptic Curves**. Silverman, Joseph H.; Tate, John, 2015. _Springer, Undergraduate Texts in Mathematics (2nd ed.; 1st ed. 1992)_. `undergrad · textbook · textbook`. [DOI 10.1007/978-3-319-18588-0](https://doi.org/10.1007/978-3-319-18588-0)
+2. ✅ **Rational Points on Elliptic Curves**. Silverman, Joseph H.; Tate, John, 2015. _Springer, Undergraduate Texts in Mathematics (2nd ed.; 1st ed. 1992)_. `undergrad · textbook · textbook`. [DOI 10.1007/978-3-319-18588-0](https://doi.org/10.1007/978-3-319-18588-0)
    The gentlest serious introduction to elliptic curves, based on Tate's undergraduate lectures: group law, Mordell's theorem, points over finite fields, with BSD in view.
 
 ---

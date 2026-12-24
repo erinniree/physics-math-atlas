@@ -8,7 +8,7 @@ _Also known as:_ paradoxical decomposition
 |---|---|---|---|---|
 | theorem | settled | ★★★☆☆ | 1924 | Banach, Stefan; Tarski, Alfred |
 
-**Origin work:** [Sur la décomposition des ensembles de points en parties respectivement congruentes](https://doi.org/10.4064/fm-6-1-244-277) (Banach and Tarski, 1924)
+**Origin work:** ✅ [Sur la décomposition des ensembles de points en parties respectivement congruentes](https://doi.org/10.4064/fm-6-1-244-277) (Banach and Tarski, 1924)
 
 ## What it is
 
@@ -29,15 +29,19 @@ The most famous counter-intuitive consequence of Choice. It explains why measure
 
 ## MUST read/watch
 
-1. **Sur la décomposition des ensembles de points en parties respectivement congruentes**. Banach, Stefan; Tarski, Alfred, 1924. _Fundamenta Mathematicae 6_. `research · paper · origin`. [DOI 10.4064/fm-6-1-244-277](https://doi.org/10.4064/fm-6-1-244-277)
+1. ✅ **Sur la décomposition des ensembles de points en parties respectivement congruentes**. Banach, Stefan; Tarski, Alfred, 1924. _Fundamenta Mathematicae 6_. `research · paper · origin`. [DOI 10.4064/fm-6-1-244-277](https://doi.org/10.4064/fm-6-1-244-277)
    Using the Axiom of Choice, a solid ball can be cut into finitely many pieces and reassembled into two balls of the same size. The most famous strange consequence of Choice.
 
 ## SHOULD read/watch
 
-1. **A Model of Set-Theory in Which Every Set of Reals is Lebesgue Measurable**. Solovay, Robert M., 1970. _Annals of Mathematics 92_. `research · paper · milestone`. [DOI 10.2307/1970696](https://doi.org/10.2307/1970696)
+1. ✅ **A Model of Set-Theory in Which Every Set of Reals is Lebesgue Measurable**. Solovay, Robert M., 1970. _Annals of Mathematics 92_. `research · paper · milestone`. [DOI 10.2307/1970696](https://doi.org/10.2307/1970696)
    Uses forcing to show that without full Choice it is consistent that every set of reals has a well-defined size, so the Banach–Tarski kind of paradox disappears.
-2. **The Axiom of Choice**. Stanford Encyclopedia of Philosophy, 2008. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/axiom-choice/)
+2. ✅ **The Axiom of Choice**. Stanford Encyclopedia of Philosophy, 2008. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/axiom-choice/)
    The axiom, its equivalents (Zorn’s lemma, well-ordering) and its controversial consequences.
+3. **The Banach–Tarski Paradox**. Michael Stevens, 2015. _Vsauce (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=s86-Z-CbaHA)
+   A celebrated popular walk-through of how, using the axiom of choice, a ball can be cut into finitely many pieces and reassembled into two balls of the same size, and why this does not contradict physics.
+4. **Banach-Tarski and the Paradox of Infinite Cloning**. Quanta Magazine, 2021. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/how-a-mathematical-paradox-allows-infinite-cloning-20210826/)
+   A popular explainer of the Banach-Tarski paradox, the axiom of choice behind it and what it says about volume.
 
 ---
 

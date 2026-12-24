@@ -35,7 +35,7 @@ Fusion powers every star. Bethe's 1939 reaction chains explained sunlight; the L
    Works out which nuclear reactions power the Sun and stars: the proton-proton chain and the carbon-nitrogen-oxygen cycle, both fusing hydrogen into helium. It answered the old question of why stars shine for billions of years.
 2. ✅ **Some Criteria for a Power Producing Thermonuclear Reactor**. Lawson, John D., 1957. _Proceedings of the Physical Society B_. `research · paper · origin`. [DOI 10.1088/0370-1301/70/1/303](https://doi.org/10.1088/0370-1301/70/1/303)
    The Lawson criterion: a fusion plasma must be hot enough, dense enough and held long enough to give out more energy than it loses. It is still the yardstick for every fusion machine.
-3. **Achievement of Target Gain Larger than Unity in an Inertial Fusion Experiment**. Abu-Shawareb, H.; others (Indirect Drive ICF Collaboration), 2024. _Physical Review Letters_. `research · paper · milestone`. [DOI 10.1103/physrevlett.132.065102](https://doi.org/10.1103/physrevlett.132.065102)
+3. ✅ **Achievement of Target Gain Larger than Unity in an Inertial Fusion Experiment**. Abu-Shawareb, H.; others (Indirect Drive ICF Collaboration), 2024. _Physical Review Letters_. `research · paper · milestone`. [DOI 10.1103/physrevlett.132.065102](https://doi.org/10.1103/physrevlett.132.065102)
    Reports the December 2022 National Ignition Facility shot in which a laser-compressed fuel pellet released more fusion energy than the laser energy delivered to it, the first laboratory fusion "ignition".
 4. **Introductory Nuclear Physics**. Krane, Kenneth S., 1987. _Wiley_. `undergrad · textbook · textbook`
    The standard undergraduate nuclear physics textbook: nuclear sizes and masses, decays, models, reactions, fission, fusion and applications.
@@ -44,7 +44,7 @@ Fusion powers every star. Bethe's 1939 reaction chains explained sunlight; the L
 
 1. **Fundamentals in Nuclear Physics: From Nuclear Structure to Cosmology**. Basdevant, Jean-Louis; Rich, James; Spiro, Michel, 2005. _Springer_. `undergrad · textbook · textbook`
    A modern nuclear physics text with strong links to astrophysics and cosmology.
-2. **22.01 Introduction to Nuclear Engineering and Ionizing Radiation (Fall 2016)**. Short, Michael, 2016. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/22-01-introduction-to-nuclear-engineering-and-ionizing-radiation-fall-2016/)
+2. ✅ **22.01 Introduction to Nuclear Engineering and Ionizing Radiation (Fall 2016)**. Short, Michael, 2016. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/22-01-introduction-to-nuclear-engineering-and-ionizing-radiation-fall-2016/)
    An approachable, fully video-recorded first course on nuclear physics, radiation, reactors and fusion; a good entry point for non-specialists.
 
 ---

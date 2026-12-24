@@ -69,43 +69,43 @@ This unified optics with electricity and magnetism and gave the whole of modern 
 
 1. **Ueber Strahlen elektrischer Kraft**. Hertz, Heinrich, 1888. _Sitzungsberichte der Preussischen Akademie der Wissenschaften / Annalen der Physik_. `research · paper · origin`
    Hertz focuses electric waves with metal mirrors and shows they reflect, refract and polarise exactly like light.
-2. **Thoughts on Ray-Vibrations**. Faraday, Michael, 1846. _Philosophical Magazine_. `research · paper · origin`. [DOI 10.1080/14786444608645431](https://doi.org/10.1080/14786444608645431)
+2. ✅ **Thoughts on Ray-Vibrations**. Faraday, Michael, 1846. _Philosophical Magazine_. `research · paper · origin`. [DOI 10.1080/14786444608645431](https://doi.org/10.1080/14786444608645431)
    Faraday's speculation that light might be vibrations of the lines of force themselves, with no ether: an intuition Maxwell later turned into mathematics.
 3. 🔒 **The Feynman Lectures on Physics, Volume II: Mainly Electromagnetism and Matter**. Feynman, Richard P.; Leighton, Robert B.; Sands, Matthew, 1964. _Addison-Wesley; free online edition, Caltech_. `undergrad · textbook · textbook`. [link](https://www.feynmanlectures.caltech.edu/II_toc.html)
    Electromagnetism from vector calculus to Maxwell's equations, plus elasticity, fluids and the principle of least action. Includes Feynman's celebrated lecture on least action.
-4. **8.02 Physics II: Electricity and Magnetism (Walter Lewin video lectures, recorded 2002)**. Lewin, Walter, 2007. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/8-02-physics-ii-electricity-and-magnetism-spring-2007/)
+4. 🔗 **8.02 Physics II: Electricity and Magnetism (Walter Lewin video lectures, recorded 2002)**. Lewin, Walter, 2007. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/8-02-physics-ii-electricity-and-magnetism-spring-2007/)
    MIT's first-year electricity and magnetism course; Lewin's 36 lectures (also at videolectures.net) are famous for spectacular demonstrations.
 5. **Faraday, Maxwell, and the Electromagnetic Field: How Two Men Revolutionized Physics**. Forbes, Nancy; Mahon, Basil, 2014. _Prometheus Books_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL19709660W) · ISBN [9781616149420](https://openlibrary.org/isbn/9781616149420)
    The best popular account of how Faraday's experiments and Maxwell's mathematics created the field concept and the theory of light.
-6. **But why would light 'slow down'? (Optics puzzles 3)**. Sanderson, Grant, 2023. _3Blue1Brown (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=KTzGBJPuJwM)
+6. ✅ **But why would light 'slow down'? (Optics puzzles 3)**. Sanderson, Grant, 2023. _3Blue1Brown (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=KTzGBJPuJwM)
    Animated explanation, based on Feynman's lecture, of how wiggling charges in glass make light seem to slow down and why the amount depends on colour; part of a series on optics puzzles.
-7. **Ueber einen Einfluss des ultravioletten Lichtes auf die electrische Entladung**. Hertz, Heinrich, 1887. _Annalen der Physik_. `research · paper · origin`. [DOI 10.1002/andp.18872670827](https://doi.org/10.1002/andp.18872670827)
+7. ✅ **Ueber einen Einfluss des ultravioletten Lichtes auf die electrische Entladung**. Hertz, Heinrich, 1887. _Annalen der Physik_. `research · paper · origin`. [DOI 10.1002/andp.18872670827](https://doi.org/10.1002/andp.18872670827)
    While testing Maxwell's waves Hertz noticed that ultraviolet light helps sparks jump: the photoelectric effect, later explained by Einstein's light quanta.
-8. **Classical Electrodynamics (3rd ed.)**. Jackson, John David, 1999. _Wiley_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL2743722W) · ISBN [9780471309321](https://openlibrary.org/isbn/9780471309321)
+8. ✅ **Lectures on Electromagnetism**. Tong, David, 2015. _University of Cambridge, DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/em.html)
+   Undergraduate notes from Maxwell's equations to the Lorentz force, radiation and Rayleigh scattering (why the sky is blue), with a note on monopoles.
+9. **Classical Electrodynamics (3rd ed.)**. Jackson, John David, 1999. _Wiley_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL2743722W) · ISBN [9780471309321](https://openlibrary.org/isbn/9780471309321)
    The standard graduate textbook ('Jackson') since 1962: rigorous treatment of boundary-value problems, radiation, scattering, relativity and self-force. Demanding but definitive.
-9. **The Classical Theory of Fields (Course of Theoretical Physics vol. 2, 4th ed.)**. Landau, Lev D.; Lifshitz, Evgeny M., 1975. _Pergamon / Butterworth-Heinemann_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL15017288W) · ISBN [9780750627689](https://openlibrary.org/isbn/9780750627689)
+10. **The Classical Theory of Fields (Course of Theoretical Physics vol. 2, 4th ed.)**. Landau, Lev D.; Lifshitz, Evgeny M., 1975. _Pergamon / Butterworth-Heinemann_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL15017288W) · ISBN [9780750627689](https://openlibrary.org/isbn/9780750627689)
    Relativity, electromagnetic fields and radiation, and general relativity in one tight volume; still a standard reference for field theory and gravitation.
-10. **Optics (5th ed.)**. Hecht, Eugene, 2017. _Pearson_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL29783W) · ISBN [9780201028355](https://openlibrary.org/isbn/9780201028355)
+11. **Optics (5th ed.)**. Hecht, Eugene, 2017. _Pearson_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL29783W) · ISBN [9780201028355](https://openlibrary.org/isbn/9780201028355)
    The standard undergraduate optics textbook: rays, lenses, waves, interference, diffraction, polarisation and lasers, richly illustrated with history.
-11. **A History of the Theories of Aether and Electricity**. Whittaker, Edmund T., 1910. _Longmans, Green (enlarged 2 vols. 1951-1953)_. `grad · book · survey`. [link](https://openlibrary.org/works/OL1317804W)
+12. **A History of the Theories of Aether and Electricity**. Whittaker, Edmund T., 1910. _Longmans, Green (enlarged 2 vols. 1951-1953)_. `grad · book · survey`. [link](https://openlibrary.org/works/OL1317804W)
    The classic, detailed history of electricity, magnetism and optics from Descartes to the electron and relativity; still the standard reference (its later volume's treatment of Einstein is famously controversial).
-12. **Lectures on Electromagnetism**. Tong, David, 2015. _University of Cambridge, DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/em.html)
-   Free, beautifully clear Cambridge lecture notes covering electrostatics to radiation and relativistic electrodynamics.
-13. **8.03SC Physics III: Vibrations and Waves**. MIT Physics, 2016. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/)
+13. ✅ **8.03SC Physics III: Vibrations and Waves**. MIT Physics, 2016. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/)
    MIT's course on oscillations, waves, interference and diffraction, linking mechanical waves to light.
-14. **8.02 Physics II: Electricity and Magnetism (Spring 2007)**. Belcher, John, 2007. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/8-02-physics-ii-electricity-and-magnetism-spring-2007/)
+14. ✅ **8.02 Physics II: Electricity and Magnetism (Spring 2007)**. Belcher, John, 2007. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/8-02-physics-ii-electricity-and-magnetism-spring-2007/)
    First-year electricity and magnetism, building up to Maxwell's equations and light as an electromagnetic wave, with notable field-line visualisations.
-15. **8.02 Electricity and Magnetism (Spring 2002), video lectures**. Lewin, Walter, 2002. _MIT OpenCourseWare (archived at the Internet Archive)_. `intro · video · learning`. [link](https://archive.org/details/MIT8.02S02)
+15. 🔗 **8.02 Electricity and Magnetism (Spring 2002), video lectures**. Lewin, Walter, 2002. _MIT OpenCourseWare (archived at the Internet Archive)_. `intro · video · learning`. [link](https://archive.org/details/MIT8.02S02)
    Lewin's electricity and magnetism lectures with spectacular demonstrations.
-16. **8.03SC Physics III: Vibrations and Waves (Fall 2016)**. Lee, Yen-Jie, 2016. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/)
+16. ✅ **8.03SC Physics III: Vibrations and Waves (Fall 2016)**. Lee, Yen-Jie, 2016. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/)
    Oscillators, coupled oscillations, waves, interference and diffraction. Waves are the common language of sound, light and quantum mechanics, and this course teaches it.
 
 <details><summary>Also worth a look (COULD)</summary>
 
 - **Wireless telegraphic communication (Nobel lecture)**. Marconi, Guglielmo, 1909. _Nobel Lectures, Physics_. `intro · paper · milestone`
-- **8.03 Physics III: Vibrations and Waves (Fall 2004), video lectures**. Lewin, Walter, 2004. _MIT OpenCourseWare (archived at the Internet Archive)_. `intro · video · learning`. [link](https://archive.org/details/MIT8.03F04)
-- **6.013 Electromagnetics and Applications**. MIT EECS, 2009. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/6-013-electromagnetics-and-applications-spring-2009/)
-- **8.07 Electromagnetism II (Fall 2012)**. Liu, Hong, 2012. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-07-electromagnetism-ii-fall-2012/)
+- ✅ **8.03 Physics III: Vibrations and Waves (Fall 2004), video lectures**. Lewin, Walter, 2004. _MIT OpenCourseWare (archived at the Internet Archive)_. `intro · video · learning`. [link](https://archive.org/details/MIT8.03F04)
+- ✅ **6.013 Electromagnetics and Applications**. MIT EECS, 2009. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/6-013-electromagnetics-and-applications-spring-2009/)
+- ✅ **8.07 Electromagnetism II (Fall 2012)**. Liu, Hong, 2012. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-07-electromagnetism-ii-fall-2012/)
 - **Electromagnetic Theory**. Stratton, Julius Adams, 1941. _McGraw-Hill_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL10446190W)
 
 </details>

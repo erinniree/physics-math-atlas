@@ -39,10 +39,12 @@ It connects information theory to statistics (likelihood, hypothesis testing), l
 
 ## SHOULD read/watch
 
-1. **Information Theory, Inference, and Learning Algorithms**. MacKay, David J. C., 2003. _Cambridge University Press (free online)_. `grad · textbook · textbook`. [link](http://www.inference.phy.cam.ac.uk/mackay/itila/) · ISBN [9780521642989](https://openlibrary.org/isbn/9780521642989)
-   A lively, free textbook that teaches information theory, coding and Bayesian inference together, showing they are one subject; with MacKay's recorded Cambridge lectures.
+1. ✅ **Information Theory, Inference, and Learning Algorithms**. MacKay, David J. C., 2003. _Cambridge University Press (free online)_. `grad · textbook · textbook`. [link](http://www.inference.phy.cam.ac.uk/mackay/itila/) · ISBN [9780521642989](https://openlibrary.org/isbn/9780521642989)
+   A free, beautifully written textbook covering Shannon's source and channel coding theorems, relative entropy, LDPC and turbo codes, and Monte Carlo methods including MCMC.
 2. **Large Deviations Techniques and Applications (2nd edition)**. Dembo, Amir; Zeitouni, Ofer, 1998. _Springer_. `grad · textbook · textbook`
    The standard reference for large deviations theory: Cramér's and Sanov's theorems, Varadhan's lemma, and applications.
+3. **Intuitively Understanding the KL Divergence**. Adian Liusie, 2021. _YouTube_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=SxGYPqCgJWM)
+   Derives the Kullback-Leibler divergence from the question of how surprised you are when you assume the wrong probability distribution.
 
 ---
 

@@ -38,8 +38,10 @@ Marston Morse developed it in the 1920s-30s for variational problems; Bott used 
 
 1. ✅ **Generalized Poincare's conjecture in dimensions greater than four**. Smale, Stephen, 1961. _Annals of Mathematics 74_. `research · paper · milestone`. [DOI 10.2307/1970239](https://doi.org/10.2307/1970239)
    Smale proved the higher-dimensional Poincare conjecture (dimension 5 and up) by cutting manifolds into simple 'handles' and cancelling them, an h-cobordism idea. Paradoxically the high dimensions were easier than 3 and 4; Fields Medal 1966.
-2. **The Stable Homotopy of the Classical Groups**. Bott, Raoul, 1959. _Annals of Mathematics 70_. `research · paper · origin`. [DOI 10.2307/1970106](https://doi.org/10.2307/1970106)
+2. ✅ **The Stable Homotopy of the Classical Groups**. Bott, Raoul, 1959. _Annals of Mathematics 70_. `research · paper · origin`. [DOI 10.2307/1970106](https://doi.org/10.2307/1970106)
    Bott proved that the topology of the rotation and unitary groups repeats with period 8 and 2 (Bott periodicity) using Morse theory. It underlies topological K-theory and, decades later, the 'periodic table' of topological insulators in physics.
+3. **Henry Adams and Enrique Alvarado: An introduction to Morse theory**. Adams, Henry; Alvarado, Enrique, 2020. _Applied Algebraic Topology Network (YouTube)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=78OMJ8JKDqI)
+   An introductory talk on Morse theory: tracking how the sublevel sets of a function change shape each time a critical point is passed.
 
 ---
 

@@ -8,7 +8,7 @@ _Also known as:_ graphene, van der Waals materials, Dirac fermions in graphene, 
 |---|---|---|---|---|
 | discovery | active-research | ★★★☆☆ | 2004 | Geim, Andre; Novoselov, Konstantin; Kim, Philip |
 
-**Origin work:** [Electric Field Effect in Atomically Thin Carbon Films](https://doi.org/10.1126/science.1102896) (Novoselov et al., 2004)
+**Origin work:** ✅ [Electric Field Effect in Atomically Thin Carbon Films](https://doi.org/10.1126/science.1102896) (Novoselov et al., 2004)
 
 ## What it is
 
@@ -32,24 +32,24 @@ Geim and Novoselov's work (Nobel 2010) created the field of 2D materials, follow
 
 ## MUST read/watch
 
-1. **Electric Field Effect in Atomically Thin Carbon Films**. Novoselov, K. S.; Geim, A. K.; Morozov, S. V. et al., 2004. _Science_. `grad · paper · experiment`. [DOI 10.1126/science.1102896](https://doi.org/10.1126/science.1102896) · [arXiv:cond-mat/0410550](https://arxiv.org/abs/cond-mat/0410550)
+1. ✅ **Electric Field Effect in Atomically Thin Carbon Films**. Novoselov, K. S.; Geim, A. K.; Morozov, S. V. et al., 2004. _Science_. `grad · paper · experiment`. [DOI 10.1126/science.1102896](https://doi.org/10.1126/science.1102896) · [arXiv:cond-mat/0410550](https://arxiv.org/abs/cond-mat/0410550)
    Isolates single layers of carbon atoms (graphene) with sticky tape and shows their electrical properties can be tuned with a gate, opening the field of 2D materials (Nobel 2010).
-2. **The electronic properties of graphene**. Castro Neto, A. H.; Guinea, F.; Peres, N. M. R. et al., 2009. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.81.109](https://doi.org/10.1103/revmodphys.81.109)
+2. ✅ **The electronic properties of graphene**. Castro Neto, A. H.; Guinea, F.; Peres, N. M. R. et al., 2009. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.81.109](https://doi.org/10.1103/revmodphys.81.109)
    The standard review of graphene physics, from Dirac cones to disorder and interactions.
-3. **Nobel Lecture: Random walk to graphene**. Geim, Andre K., 2011. _Reviews of Modern Physics_. `undergrad · survey · learning`. [DOI 10.1103/revmodphys.83.851](https://doi.org/10.1103/revmodphys.83.851)
+3. ✅ **Nobel Lecture: Random walk to graphene**. Geim, Andre K., 2011. _Reviews of Modern Physics_. `undergrad · survey · learning`. [DOI 10.1103/revmodphys.83.851](https://doi.org/10.1103/revmodphys.83.851)
    Geim's lively personal account of the 'Friday night experiments' that led to graphene.
 
 ## SHOULD read/watch
 
-1. **Two-dimensional gas of massless Dirac fermions in graphene**. Novoselov, K. S., 2005. _Nature_. `research · paper · experiment`. [DOI 10.1038/nature04233](https://doi.org/10.1038/nature04233) · [arXiv:cond-mat/0509330](https://arxiv.org/abs/cond-mat/0509330)
+1. ✅ **Two-dimensional gas of massless Dirac fermions in graphene**. Novoselov, K. S., 2005. _Nature_. `research · paper · experiment`. [DOI 10.1038/nature04233](https://doi.org/10.1038/nature04233) · [arXiv:cond-mat/0509330](https://arxiv.org/abs/cond-mat/0509330)
    Proof that electrons in graphene obey a Dirac-like equation, linking a pencil-lead material to relativistic quantum physics.
-2. **Experimental observation of the quantum Hall effect and Berry's phase in graphene**. Zhang, Yuanbo; Tan, Yan-Wen; Stormer, Horst L. et al., 2005. _Nature_. `research · paper · origin`. [DOI 10.1038/nature04235](https://doi.org/10.1038/nature04235)
+2. ✅ **Experimental observation of the quantum Hall effect and Berry's phase in graphene**. Zhang, Yuanbo; Tan, Yan-Wen; Stormer, Horst L. et al., 2005. _Nature_. `research · paper · origin`. [DOI 10.1038/nature04235](https://doi.org/10.1038/nature04235)
    Independent confirmation of graphene's Dirac electrons via its shifted quantum Hall plateaus, a direct sign of Berry's geometric phase.
-3. **Nobel Lecture: Graphene: Materials in the Flatland**. Novoselov, Kostya S., 2011. _Reviews of Modern Physics_. `undergrad · survey · learning`. [DOI 10.1103/revmodphys.83.837](https://doi.org/10.1103/revmodphys.83.837)
+3. ✅ **Nobel Lecture: Graphene: Materials in the Flatland**. Novoselov, Kostya S., 2011. _Reviews of Modern Physics_. `undergrad · survey · learning`. [DOI 10.1103/revmodphys.83.837](https://doi.org/10.1103/revmodphys.83.837)
    Novoselov's Nobel lecture surveying graphene and the wider family of atomically thin crystals.
-4. **C60: Buckminsterfullerene**. Kroto, Harold W.; Heath, J. R.; O'Brien, S. C. et al., 1985. _Nature_. `research · paper · origin`. [DOI 10.1038/318162a0](https://doi.org/10.1038/318162a0)
+4. ✅ **C60: Buckminsterfullerene**. Kroto, Harold W.; Heath, J. R.; O'Brien, S. C. et al., 1985. _Nature_. `research · paper · origin`. [DOI 10.1038/318162a0](https://doi.org/10.1038/318162a0)
    Discovers the football-shaped C60 molecule, the first of the carbon nanomaterials that led to nanotubes and graphene (Nobel Chemistry 1996).
-5. **Helical microtubules of graphitic carbon**. Iijima, Sumio, 1991. _Nature_. `research · paper · origin`. [DOI 10.1038/354056a0](https://doi.org/10.1038/354056a0)
+5. ✅ **Helical microtubules of graphitic carbon**. Iijima, Sumio, 1991. _Nature_. `research · paper · origin`. [DOI 10.1038/354056a0](https://doi.org/10.1038/354056a0)
    Reports carbon nanotubes, rolled-up sheets of graphene with remarkable strength and electronic properties.
 6. **Stuff Matters: Exploring the Marvelous Materials That Shape Our Man-Made World**. Miodownik, Mark, 2013. _Viking / Houghton Mifflin_. `popular · popular-book · learning`. [link](https://openlibrary.org/isbn/9780544237049) · ISBN [9780544237049](https://openlibrary.org/isbn/9780544237049)
    A materials scientist explains, through everyday objects like steel, glass, concrete and graphite, why materials behave as they do.

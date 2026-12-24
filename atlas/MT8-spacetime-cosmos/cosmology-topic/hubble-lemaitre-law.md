@@ -40,7 +40,7 @@ It was the first observational sign of cosmic expansion. Pinning down the Hubble
 
 ## SHOULD read/watch
 
-1. **Final Results from the Hubble Space Telescope Key Project to Measure the Hubble Constant**. Freedman, W. L.; et al., 2001. _The Astrophysical Journal_. `undergrad · paper · milestone`. [DOI 10.1086/320638](https://doi.org/10.1086/320638)
+1. ✅ **Final Results from the Hubble Space Telescope Key Project to Measure the Hubble Constant**. Freedman, W. L.; et al., 2001. _The Astrophysical Journal_. `undergrad · paper · milestone`. [DOI 10.1086/320638](https://doi.org/10.1086/320638)
    Using Cepheids observed by Hubble Space Telescope, the Key Project measured the expansion rate as 72 km/s/Mpc to about 10%, ending a decades-long factor-of-two dispute.
 2. **The Day We Found the Universe**. Bartusiak, Marcia, 2009. _Pantheon_. `popular · popular-book · learning`
    History of the 1900-1930 discoveries (Leavitt, Slipher, Shapley, Hubble, Lemaître) that revealed galaxies and cosmic expansion.

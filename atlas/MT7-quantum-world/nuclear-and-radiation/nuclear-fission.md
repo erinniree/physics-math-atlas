@@ -45,15 +45,15 @@ Discovered by Hahn and Strassmann and explained by Meitner and Frisch in 1938-39
 
 ## SHOULD read/watch
 
-1. **Physical Evidence for the Division of Heavy Nuclei under Neutron Bombardment**. Frisch, Otto Robert, 1939. _Nature_. `research · paper · origin`. [DOI 10.1038/143276a0](https://doi.org/10.1038/143276a0)
+1. ✅ **Physical Evidence for the Division of Heavy Nuclei under Neutron Bombardment**. Frisch, Otto Robert, 1939. _Nature_. `research · paper · origin`. [DOI 10.1038/143276a0](https://doi.org/10.1038/143276a0)
    Directly detects the large bursts of ionisation from fission fragments, giving physical proof of nuclear splitting.
-2. **Possible Production of Elements of Atomic Number Higher than 92**. Fermi, Enrico, 1934. _Nature_. `research · paper · milestone`. [DOI 10.1038/133898a0](https://doi.org/10.1038/133898a0)
+2. ✅ **Possible Production of Elements of Atomic Number Higher than 92**. Fermi, Enrico, 1934. _Nature_. `research · paper · milestone`. [DOI 10.1038/133898a0](https://doi.org/10.1038/133898a0)
    Fermi's neutron bombardment of uranium, which he read as making new heavier elements; in fact he had already caused fission, which Hahn and Meitner later recognised.
 3. **Lise Meitner: A Life in Physics**. Sime, Ruth Lewin, 1996. _University of California Press_. `popular · popular-book · critique`
    Biography showing how Meitner's central role in discovering fission was erased from the 1944 Nobel Prize, a famous case of injustice in science.
 4. **Fundamentals in Nuclear Physics: From Nuclear Structure to Cosmology**. Basdevant, Jean-Louis; Rich, James; Spiro, Michel, 2005. _Springer_. `undergrad · textbook · textbook`
    A modern nuclear physics text with strong links to astrophysics and cosmology.
-5. **22.01 Introduction to Nuclear Engineering and Ionizing Radiation (Fall 2016)**. Short, Michael, 2016. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/22-01-introduction-to-nuclear-engineering-and-ionizing-radiation-fall-2016/)
+5. ✅ **22.01 Introduction to Nuclear Engineering and Ionizing Radiation (Fall 2016)**. Short, Michael, 2016. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/22-01-introduction-to-nuclear-engineering-and-ionizing-radiation-fall-2016/)
    An approachable, fully video-recorded first course on nuclear physics, radiation, reactors and fusion; a good entry point for non-specialists.
 
 ---

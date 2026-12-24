@@ -8,7 +8,7 @@ _Also known as:_ dominated convergence theorem, monotone convergence theorem
 |---|---|---|---|---|
 | technique | settled | ★★★★☆ | 1902 | Lebesgue, Henri |
 
-**Origin work:** [Intégrale, longueur, aire (thèse)](https://doi.org/10.1007/BF02420592) (Lebesgue, 1902)
+**Origin work:** ✅ [Intégrale, longueur, aire (thèse)](https://doi.org/10.1007/BF02420592) (Lebesgue, 1902)
 
 ## What it is
 
@@ -35,7 +35,7 @@ Lebesgue's 1902 thesis solved the problems Fourier series had exposed: with his 
 
 ## MUST read/watch
 
-1. **Intégrale, longueur, aire (thèse)**. Lebesgue, Henri, 1902. _Annali di Matematica Pura ed Applicata (3) 7, 231-359_. `research · paper · origin`. [DOI 10.1007/bf02420592](https://doi.org/10.1007/bf02420592)
+1. ✅ **Intégrale, longueur, aire (thèse)**. Lebesgue, Henri, 1902. _Annali di Matematica Pura ed Applicata (3) 7, 231-359_. `research · paper · origin`. [DOI 10.1007/bf02420592](https://doi.org/10.1007/bf02420592)
    Lebesgue's thesis defines the measure of sets and the integral that now bears his name, and proves that limits and integrals can be exchanged under mild conditions. It is the foundation of modern analysis and probability.
 2. **Real Analysis: Measure Theory, Integration, and Hilbert Spaces (Princeton Lectures in Analysis III)**. Stein, Elias M.; Shakarchi, Rami, 2005. _Princeton University Press_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A1081.28001) · ISBN [9780691113869](https://openlibrary.org/isbn/9780691113869)
    A motivated introduction to Lebesgue measure and integration and Hilbert spaces, always tied back to the Fourier-analysis problems that created them.

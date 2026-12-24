@@ -41,6 +41,10 @@ Von Neumann's 1928 proof founded game theory, and his 1944 book with Morgenstern
    A rigorous, compact graduate introduction to game theory, freely available from the authors.
 2. **Linear Programming and Extensions**. Dantzig, George B., 1963. _Princeton University Press_. `grad · textbook · origin`
    Dantzig's own comprehensive account of linear programming and the simplex method, with its history.
+3. ✅ **Convex Optimization**. Boyd, Stephen; Vandenberghe, Lieven, 2004. _Cambridge University Press (free PDF)_. `undergrad · textbook · textbook`. [link](https://web.stanford.edu/~boyd/cvxbook/)
+   The standard free textbook: convex sets and functions, duality (including minimax and saddle points), least squares, and interior-point methods that solve convex problems efficiently.
+4. **The Minimax Theorem | Lê Nguyên Hoang**. Hoang, Lê Nguyên, 2016. _Wandida, EPFL (YouTube)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=toP9XPT7Bv4)
+   A short lecture on von Neumann's minimax theorem: in a two-player zero-sum game with mixed strategies, each player's best guarantee is the same value.
 
 ---
 

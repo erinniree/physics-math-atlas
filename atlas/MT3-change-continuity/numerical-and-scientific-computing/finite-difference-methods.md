@@ -35,21 +35,29 @@ Finite differences gave the first computer simulations of weather, bombs and flu
    Contains the CFL condition: a simulation on a grid is only stable if information in the numerical scheme can travel at least as fast as in the real physics (time step small enough for the grid size).
 2. ✅ **Survey of the stability of linear finite difference equations**. Lax, Peter D.; Richtmyer, Robert D., 1956. _Communications on Pure and Applied Mathematics 9_. `research · paper · origin`. [DOI 10.1002/cpa.3160090206](https://doi.org/10.1002/cpa.3160090206)
    The Lax equivalence theorem: for a consistent linear scheme, stability is exactly what is needed for the computed answer to converge to the true one; the central theorem of numerical PDEs.
-3. **Finite Difference Methods for Ordinary and Partial Differential Equations**. LeVeque, Randall J., 2007. _SIAM_. `grad · textbook · textbook`. [DOI 10.1137/1.9780898717839](https://doi.org/10.1137/1.9780898717839)
+3. ✅ **Finite Difference Methods for Ordinary and Partial Differential Equations**. LeVeque, Randall J., 2007. _SIAM_. `grad · textbook · textbook`. [DOI 10.1137/1.9780898717839](https://doi.org/10.1137/1.9780898717839)
    A clear modern textbook on finite differences: accuracy, stability, stiffness, and the heat, wave and advection equations.
 
 ## SHOULD read/watch
 
-1. **A practical method for numerical evaluation of solutions of partial differential equations of the heat-conduction type**. Crank, John; Nicolson, Phyllis, 1947. _Mathematical Proceedings of the Cambridge Philosophical Society 43_. `research · paper · origin`. [DOI 10.1017/s0305004100023197](https://doi.org/10.1017/s0305004100023197)
+1. ✅ **A practical method for numerical evaluation of solutions of partial differential equations of the heat-conduction type**. Crank, John; Nicolson, Phyllis, 1947. _Mathematical Proceedings of the Cambridge Philosophical Society 43_. `research · paper · origin`. [DOI 10.1017/s0305004100023197](https://doi.org/10.1017/s0305004100023197)
    The Crank-Nicolson scheme for heat-flow equations: an accurate, unconditionally stable way to step a diffusion problem in time, still a workhorse.
-2. **A Study of the Numerical Solution of Partial Differential Equations**. O'Brien, George G.; Hyman, Morton A.; Kaplan, Sidney, 1951. _Journal of Mathematics and Physics 29_. `research · paper · origin`. [DOI 10.1002/sapm1950291223](https://doi.org/10.1002/sapm1950291223)
+2. ✅ **A Study of the Numerical Solution of Partial Differential Equations**. O'Brien, George G.; Hyman, Morton A.; Kaplan, Sidney, 1951. _Journal of Mathematics and Physics 29_. `research · paper · origin`. [DOI 10.1002/sapm1950291223](https://doi.org/10.1002/sapm1950291223)
    The first published account of von Neumann's Fourier method for testing whether a finite-difference scheme is stable (von Neumann stability analysis), developed at Los Alamos during the war.
-3. **Systems of conservation laws**. Lax, Peter D.; Wendroff, Burton, 1960. _Communications on Pure and Applied Mathematics 13_. `research · paper · origin`. [DOI 10.1002/cpa.3160130205](https://doi.org/10.1002/cpa.3160130205)
+3. ✅ **Systems of conservation laws**. Lax, Peter D.; Wendroff, Burton, 1960. _Communications on Pure and Applied Mathematics 13_. `research · paper · origin`. [DOI 10.1002/cpa.3160130205](https://doi.org/10.1002/cpa.3160130205)
    The Lax-Wendroff scheme and theorem for computing flows with shocks, the foundation of modern 'shock-capturing' methods.
-4. **A Method for the Numerical Calculation of Hydrodynamic Shocks**. von Neumann, John; Richtmyer, Robert D., 1950. _Journal of Applied Physics 21_. `research · paper · origin`. [DOI 10.1063/1.1699639](https://doi.org/10.1063/1.1699639)
+4. ✅ **A Method for the Numerical Calculation of Hydrodynamic Shocks**. von Neumann, John; Richtmyer, Robert D., 1950. _Journal of Applied Physics 21_. `research · paper · origin`. [DOI 10.1063/1.1699639](https://doi.org/10.1063/1.1699639)
    Introduced artificial viscosity so computer simulations could handle shock waves, a key technique of early computational fluid dynamics.
-5. **Finite Volume Methods for Hyperbolic Problems**. LeVeque, Randall J., 2002. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511791253](https://doi.org/10.1017/cbo9780511791253)
+5. ✅ **Finite Volume Methods for Hyperbolic Problems**. LeVeque, Randall J., 2002. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511791253](https://doi.org/10.1017/cbo9780511791253)
    The standard textbook on computing waves and shocks with finite-volume methods.
+6. **Partial Differential Equations: An Introduction**. Strauss, Walter A., 1992. _Wiley (2nd ed. 2008)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0817.35001) · ISBN [9780471548683](https://openlibrary.org/isbn/9780471548683)
+   The standard undergraduate PDE text: heat, wave and Laplace equations, Dirichlet's principle as energy minimization, distributions and an introduction to finite-difference methods.
+7. **A First Course in the Numerical Analysis of Differential Equations**. Iserles, Arieh, 2009. _Cambridge University Press (2nd ed.)_. `undergrad · textbook · textbook`
+   The standard undergraduate text on numerical ODEs and PDEs: Runge-Kutta and multistep methods, stiffness, finite differences, stability and the CFL condition, with a chapter on geometric numerical integration.
+8. **The CFL Number and Stability of finite difference methods for first order equations**. Aerodynamic CFD, 2018. _YouTube_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=JmZMsDamTZY)
+   A lecture on the Courant-Friedrichs-Lewy condition: a time-stepping scheme is stable only if information cannot travel more than one grid cell per step.
+9. **The Emergence of Numerical Weather Prediction: Richardson's Dream**. Lynch, Peter, 2006. _Cambridge University Press_. `undergrad · textbook · learning`
+   Reconstructs Richardson's 1922 hand-computed forecast, explains why it failed (unbalanced initial data and the CFL limit) and how the first computer forecasts of 1950 succeeded.
 
 ---
 

@@ -37,9 +37,9 @@ This 1928 explanation was among the first successes of quantum mechanics outside
 
 ## SHOULD read/watch
 
-1. **Wave Mechanics and Radioactive Disintegration**. Gurney, Ronald W.; Condon, Edward U., 1928. _Nature_. `research · paper · origin`. [DOI 10.1038/122439a0](https://doi.org/10.1038/122439a0)
+1. ✅ **Wave Mechanics and Radioactive Disintegration**. Gurney, Ronald W.; Condon, Edward U., 1928. _Nature_. `research · paper · origin`. [DOI 10.1038/122439a0](https://doi.org/10.1038/122439a0)
    Independently gives the tunnelling explanation of alpha decay at the same time as Gamow.
-2. **22.02 Introduction to Applied Nuclear Physics (Spring 2012)**. MIT Department of Nuclear Science and Engineering, 2012. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/22-02-introduction-to-applied-nuclear-physics-spring-2012/)
+2. ✅ **22.02 Introduction to Applied Nuclear Physics (Spring 2012)**. MIT Department of Nuclear Science and Engineering, 2012. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/22-02-introduction-to-applied-nuclear-physics-spring-2012/)
    Free undergraduate course on nuclear structure, decays and reactions using quantum mechanics.
 
 ---

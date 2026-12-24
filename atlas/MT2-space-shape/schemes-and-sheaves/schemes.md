@@ -41,24 +41,24 @@ Grothendieck's schemes (EGA, 1960 onwards) unified algebraic geometry and number
    EGA I introduces schemes: geometric spaces built from any commutative ring, so that number theory and geometry become one subject. The EGA volumes (1960-67) rebuilt algebraic geometry from the ground up.
 2. ⚠️ **Algebraic Geometry (Graduate Texts in Mathematics 52)**. Hartshorne, Robin, 1977. _Springer-Verlag_. `grad · textbook · textbook`. [link](https://link.springer.com/978-0-387-90244-9) · ISBN [9780387902449](https://openlibrary.org/isbn/9780387902449)
    The classic graduate text that made Grothendieck's schemes and sheaf cohomology learnable, followed by curves and surfaces; its appendix outlines the Weil conjectures. Nearly every algebraic geometer of the last 45 years learned from it.
-3. **The Rising Sea: Foundations of Algebraic Geometry**. Vakil, Ravi, 2025. _Princeton University Press (free drafts online since 2010)_. `grad · textbook · textbook`. [link](https://press.princeton.edu/books/hardcover/9780691268668/the-rising-sea) · ISBN [9780691268668](https://openlibrary.org/isbn/9780691268668)
+3. 🔒 **The Rising Sea: Foundations of Algebraic Geometry**. Vakil, Ravi, 2025. _Princeton University Press (free drafts online since 2010)_. `grad · textbook · textbook`. [link](https://press.princeton.edu/books/hardcover/9780691268668/the-rising-sea) · ISBN [9780691268668](https://openlibrary.org/isbn/9780691268668)
    The modern standard path into schemes, starting from category theory and sheaves and reaching cohomology, with many exercises and pictures. Its title quotes Grothendieck's image of a rising sea that dissolves hard problems.
 
 ## SHOULD read/watch
 
-1. **The Red Book of Varieties and Schemes (Lecture Notes in Mathematics 1358)**. Mumford, David, 1988. _Springer; 2nd expanded edition 1999_. `grad · textbook · textbook`. [link](https://link.springer.com/book/10.1007/b62130) · [DOI 10.1007/b62130](https://doi.org/10.1007/b62130) · ISBN [9783540632931](https://openlibrary.org/isbn/9783540632931)
+1. ✅ **The Red Book of Varieties and Schemes (Lecture Notes in Mathematics 1358)**. Mumford, David, 1988. _Springer; 2nd expanded edition 1999_. `grad · textbook · textbook`. [link](https://link.springer.com/book/10.1007/b62130) · [DOI 10.1007/b62130](https://doi.org/10.1007/b62130) · ISBN [9783540632931](https://openlibrary.org/isbn/9783540632931)
    Mumford's famous mimeographed Harvard notes (1960s) explaining varieties and then schemes with geometric intuition; for decades the friendliest entry into Grothendieck's language.
 2. **The Geometry of Schemes (GTM 197)**. Eisenbud, David; Harris, Joe, 2000. _Springer_. `grad · textbook · learning`
    Builds geometric intuition for schemes through pictures and examples (fat points, families, Hilbert schemes); the ideal companion to Hartshorne.
-3. **The Stacks Project**. de Jong, Aise Johan; et al., 2005. _Columbia University (open-source, continually updated)_. `research · lecture-notes · textbook`. [link](https://stacks.math.columbia.edu)
+3. ✅ **The Stacks Project**. de Jong, Aise Johan; et al., 2005. _Columbia University (open-source, continually updated)_. `research · lecture-notes · textbook`. [link](https://stacks.math.columbia.edu)
    A collaborative, free, 7000+ page reference for schemes, cohomology and algebraic stacks with stable tags for every result; the modern successor to EGA.
-4. **A mad day's work: from Grothendieck to Connes and Kontsevich. The evolution of concepts of space and symmetry**. Cartier, Pierre, 2001. _Bulletin of the American Mathematical Society 38, 389-408_. `grad · survey · survey`. [link](https://www.ams.org/journals/bull/2001-38-04/S0273-0979-01-00913-2) · [DOI 10.1090/s0273-0979-01-00913-2](https://doi.org/10.1090/s0273-0979-01-00913-2)
+4. ✅ **A mad day's work: from Grothendieck to Connes and Kontsevich. The evolution of concepts of space and symmetry**. Cartier, Pierre, 2001. _Bulletin of the American Mathematical Society 38, 389-408_. `grad · survey · survey`. [link](https://www.ams.org/journals/bull/2001-38-04/S0273-0979-01-00913-2) · [DOI 10.1090/s0273-0979-01-00913-2](https://doi.org/10.1090/s0273-0979-01-00913-2)
    A personal, historical essay on how Grothendieck's ideas of space (schemes, toposes, motives) evolved and connected to noncommutative geometry and Kontsevich's physics-inspired mathematics.
 5. **Comme Appelé du Néant — As If Summoned from the Void: The Life of Alexandre Grothendieck (Parts I and II)**. Jackson, Allyn, 2004. _Notices of the American Mathematical Society 51 (9) and (10)_. `popular · popular-book · learning`. [link](https://www.williamstein.org/sga/circle/allyn1.pdf)
    A readable two-part biography of Grothendieck: his stateless childhood, the IHÉS years that produced EGA and SGA, and his withdrawal from mathematics. The best human introduction to why schemes changed everything.
-6. **18.725 Algebraic Geometry (Fall 2015)**. MIT OpenCourseWare, 2015. _MIT OpenCourseWare_. `grad · course · learning`. [link](https://ocw.mit.edu/courses/18-725-algebraic-geometry-fall-2015/)
+6. ✅ **18.725 Algebraic Geometry (Fall 2015)**. MIT OpenCourseWare, 2015. _MIT OpenCourseWare_. `grad · course · learning`. [link](https://ocw.mit.edu/courses/18-725-algebraic-geometry-fall-2015/)
    A free graduate first course: varieties over algebraically closed fields, the complex-analytic comparison, curves and surfaces, and an introduction to schemes, with lecture notes and problem sets.
-7. **Algebraic Geometry (class notes, 2014 and 2021/22 versions)**. Gathmann, Andreas, 2021. _RPTU Kaiserslautern-Landau_. `undergrad · lecture-notes · learning`. [link](https://agag-gathmann.math.rptu.de/alggeom)
+7. ✅ **Algebraic Geometry (class notes, 2014 and 2021/22 versions)**. Gathmann, Andreas, 2021. _RPTU Kaiserslautern-Landau_. `undergrad · lecture-notes · learning`. [link](https://agag-gathmann.math.rptu.de/alggeom)
    Free, very clear lecture notes widely used worldwide; the 2014 version needs almost no prerequisites and is a gentle bridge from classical varieties to schemes and cohomology.
 8. **Algebraic geometry lecture series (YouTube channel of Richard E. Borcherds)**. Borcherds, Richard E., 2020. _YouTube_. `grad · video · learning`. [link](https://www.youtube.com/@richarde.borcherds7998)
    A Fields medallist's recorded Berkeley courses on algebraic geometry (varieties, then schemes), used by learning seminars alongside Hartshorne; clear and free.
@@ -69,7 +69,7 @@ Grothendieck's schemes (EGA, 1960 onwards) unified algebraic geometry and number
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **Récoltes et semailles: réflexions et témoignage sur un passé de mathématicien**. Grothendieck, Alexander, 2022. _Gallimard (collection Tel); written 1983-86, circulated privately_. `popular · historical-text · critique`. [link](https://www.ihes.fr/en/publication-recoltes-et-semailles-grothendieck/) · ISBN [9782072889752](https://openlibrary.org/isbn/9782072889752)
+- 🔗 **Récoltes et semailles: réflexions et témoignage sur un passé de mathématicien**. Grothendieck, Alexander, 2022. _Gallimard (collection Tel); written 1983-86, circulated privately_. `popular · historical-text · critique`. [link](https://www.ihes.fr/en/publication-recoltes-et-semailles-grothendieck/) · ISBN [9782072889752](https://openlibrary.org/isbn/9782072889752)
 
 </details>
 

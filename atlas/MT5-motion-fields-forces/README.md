@@ -6,7 +6,7 @@
 
 Classical physics explains the everyday world: falling apples, planets, pendulums, flowing water, magnets, electric currents and light. It starts with Galileo and Newton's laws of motion and gravity, is recast in the elegant energy-based language of Lagrange and Hamilton, and reaches a high point in Maxwell's equations, which show that light is a wave of electric and magnetic fields. These theories still run engineering today, and their mathematical form became the template for quantum and relativistic physics.
 
-8 topics · 84 concepts · 127 MUST works · 208 SHOULD works
+8 topics · 84 concepts · 127 MUST works · 225 SHOULD works
 
 ## How its topics connect
 

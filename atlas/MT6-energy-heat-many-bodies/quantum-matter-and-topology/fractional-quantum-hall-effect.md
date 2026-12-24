@@ -36,7 +36,7 @@ The 1982 discovery and 1983 theory (Nobel 1998) showed that interacting electron
    Finds a Hall plateau at one-third filling, a fractional quantum Hall effect that no single-electron picture can explain (Nobel 1998).
 2. ✅ **Anomalous Quantum Hall Effect: An Incompressible Quantum Fluid with Fractionally Charged Excitations**. Laughlin, Robert B., 1983. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.50.1395](https://doi.org/10.1103/physrevlett.50.1395)
    Writes down the Laughlin wavefunction: electrons form a new quantum liquid whose excitations carry one-third of an electron's charge. A founding example of emergence and of topological order (Nobel 1998).
-3. **Lectures on the Quantum Hall Effect**. Tong, David, 2016. _University of Cambridge (DAMTP); arXiv_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/qhe.html) · [arXiv:1606.06687](https://arxiv.org/abs/1606.06687)
+3. ✅ **Lectures on the Quantum Hall Effect**. Tong, David, 2016. _University of Cambridge (DAMTP); arXiv_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/qhe.html) · [arXiv:1606.06687](https://arxiv.org/abs/1606.06687)
    Free, beautifully written notes covering the integer and fractional quantum Hall effects, Berry phase, Chern numbers and Chern-Simons theory.
 
 ## SHOULD read/watch
@@ -47,9 +47,9 @@ The 1982 discovery and 1983 theory (Nobel 1998) showed that interacting electron
    From the inventor of topological order: a field-theory text that goes from basics to topological and string-net order.
 3. **A Different Universe: Reinventing Physics from the Bottom Down**. Laughlin, Robert B., 2005. _Basic Books_. `popular · popular-book · learning`. [link](https://openlibrary.org/isbn/9780465038282) · ISBN [9780465038282](https://openlibrary.org/isbn/9780465038282)
    A Nobel laureate argues for a non-specialist audience that the most important laws of nature emerge from collective organization, not from the smallest parts.
-4. **Signatures of fractional quantum anomalous Hall states in twisted MoTe2**. Cai, Jiaqi; Anderson, Eric; Wang, Chong et al., 2023. _Nature_. `research · paper · milestone`. [DOI 10.1038/s41586-023-06289-w](https://doi.org/10.1038/s41586-023-06289-w)
+4. ✅ **Signatures of fractional quantum anomalous Hall states in twisted MoTe2**. Cai, Jiaqi; Anderson, Eric; Wang, Chong et al., 2023. _Nature_. `research · paper · milestone`. [DOI 10.1038/s41586-023-06289-w](https://doi.org/10.1038/s41586-023-06289-w)
    Moiré crystals of MoTe2 show fractional quantum Hall-like states with no magnetic field, a new frontier for anyons.
-5. **Fractional quantum anomalous Hall effect in multilayer graphene**. Lu, Zhengguang; Han, Tonghang; Yao, Yuxuan et al., 2024. _Nature_. `research · paper · milestone`. [DOI 10.1038/s41586-023-07010-7](https://doi.org/10.1038/s41586-023-07010-7)
+5. ✅ **Fractional quantum anomalous Hall effect in multilayer graphene**. Lu, Zhengguang; Han, Tonghang; Yao, Yuxuan et al., 2024. _Nature_. `research · paper · milestone`. [DOI 10.1038/s41586-023-07010-7](https://doi.org/10.1038/s41586-023-07010-7)
    Fractional quantized Hall resistance at zero magnetic field in rhombohedral pentalayer graphene on a moiré substrate.
 
 <details><summary>Also worth a look (COULD)</summary>

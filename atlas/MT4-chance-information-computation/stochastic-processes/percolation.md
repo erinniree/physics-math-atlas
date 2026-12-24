@@ -38,24 +38,24 @@ The simplest geometric phase transition, with critical exponents and universalit
    Introduces percolation theory: randomly open or close the links of a lattice and ask when a giant connected path appears. The simplest model of a phase transition.
 2. **Percolation (2nd edition)**. Grimmett, Geoffrey, 1999. _Springer (Grundlehren 321)_. `grad · textbook · textbook`
    The standard monograph on percolation: critical probability, cluster sizes, uniqueness of the infinite cluster and the two-dimensional theory.
-3. **Critical percolation in the plane: conformal invariance, Cardy's formula, scaling limits**. Smirnov, Stanislav, 2001. _Comptes Rendus de l'Académie des Sciences, Série I_. `research · paper · milestone`. [link](https://doi.org/10.1016/S0764-4442%2801%2901991-7) · [DOI 10.1016/s0764-4442(01)01991-7](https://doi.org/10.1016/s0764-4442%2801%2901991-7)
+3. ✅ **Critical percolation in the plane: conformal invariance, Cardy's formula, scaling limits**. Smirnov, Stanislav, 2001. _Comptes Rendus de l'Académie des Sciences, Série I_. `research · paper · milestone`. [link](https://doi.org/10.1016/S0764-4442%2801%2901991-7) · [DOI 10.1016/s0764-4442(01)01991-7](https://doi.org/10.1016/s0764-4442%2801%2901991-7)
    Proves that critical percolation on the triangular lattice is conformally invariant in the scaling limit (Cardy's formula), confirming physicists' predictions; part of the work cited for Smirnov's 2010 Fields Medal.
 4. **Scaling and Renormalization in Statistical Physics**. Cardy, John, 1996. _Cambridge University Press_. `grad · textbook · textbook`
    Compact, elegant graduate introduction to the renormalization group in real space, with conformal invariance and percolation.
 
 ## SHOULD read/watch
 
-1. **The critical probability of bond percolation on the square lattice equals 1/2**. Kesten, Harry, 1980. _Communications in Mathematical Physics_. `research · paper · milestone`. [DOI 10.1007/bf01197577](https://doi.org/10.1007/bf01197577)
+1. ✅ **The critical probability of bond percolation on the square lattice equals 1/2**. Kesten, Harry, 1980. _Communications in Mathematical Physics_. `research · paper · milestone`. [DOI 10.1007/bf01197577](https://doi.org/10.1007/bf01197577)
    Proves the long-conjectured critical threshold 1/2 for bond percolation on the square grid, the first major rigorous result of the field.
-2. **Fields Medal 2022 citation: Hugo Duminil-Copin**. International Mathematical Union, 2022. _IMU_. `intro · encyclopedia · survey`. [link](https://www.mathunion.org/fileadmin/IMU/Prizes/Fields/2022/IMU_Fields22_Duminil-Copin_citation.pdf)
+2. 🔗 **Fields Medal 2022 citation: Hugo Duminil-Copin**. International Mathematical Union, 2022. _IMU_. `intro · encyclopedia · survey`. [link](https://www.mathunion.org/fileadmin/IMU/Prizes/Fields/2022/IMU_Fields22_Duminil-Copin_citation.pdf)
    Prize citation for solving longstanding problems in the probabilistic theory of phase transitions, especially in dimensions three and four (continuity of the 3D transition, sharpness, FK percolation).
-3. **The work of Hugo Duminil-Copin**. Grimmett, Geoffrey, 2022. _arXiv (ICM 2022 laudatio)_. `research · survey · survey`. [link](https://arxiv.org/abs/2207.02022) · [arXiv:2207.02022](https://arxiv.org/abs/2207.02022)
+3. ✅ **The work of Hugo Duminil-Copin**. Grimmett, Geoffrey, 2022. _arXiv (ICM 2022 laudatio)_. `research · survey · survey`. [link](https://arxiv.org/abs/2207.02022) · [arXiv:2207.02022](https://arxiv.org/abs/2207.02022)
    Expert overview of Duminil-Copin's results on percolation and the Ising model and how they extend classical techniques to dependent models.
 4. **Networks: An Introduction**. Newman, M. E. J., 2010. _Oxford University Press_. `grad · textbook · textbook`
    Standard graduate textbook of network science: measures, models, and processes such as percolation and epidemics on networks.
-5. **Statistical Mechanics: Entropy, Order Parameters, and Complexity**. Sethna, James P., 2006. _Oxford University Press (2nd ed. 2021); free PDF from author_. `undergrad · textbook · textbook`. [link](https://sethna.lassp.cornell.edu/statistical_mechanics_entropy_order_parameters_and_complexity) · ISBN [9780198566762](https://openlibrary.org/isbn/9780198566762)
+5. ✅ **Statistical Mechanics: Entropy, Order Parameters, and Complexity**. Sethna, James P., 2006. _Oxford University Press (2nd ed. 2021); free PDF from author_. `undergrad · textbook · textbook`. [link](https://sethna.lassp.cornell.edu/statistical_mechanics_entropy_order_parameters_and_complexity) · ISBN [9780198566762](https://openlibrary.org/isbn/9780198566762)
    Modern, broad and free: entropy as information, order parameters, critical phenomena and applications from biology to computer science.
-6. **Conformal invariance in random cluster models. I. Holomorphic fermions in the Ising model**. Smirnov, Stanislav, 2010. _Annals of Mathematics 172, 1441_. `research · paper · milestone`. [DOI 10.4007/annals.2010.172.1441](https://doi.org/10.4007/annals.2010.172.1441)
+6. ✅ **Conformal invariance in random cluster models. I. Holomorphic fermions in the Ising model**. Smirnov, Stanislav, 2010. _Annals of Mathematics 172, 1441_. `research · paper · milestone`. [DOI 10.4007/annals.2010.172.1441](https://doi.org/10.4007/annals.2010.172.1441)
    Proves that the critical 2D Ising model has conformal (angle-preserving) symmetry in the scaling limit; part of Smirnov's 2010 Fields Medal.
 
 ---

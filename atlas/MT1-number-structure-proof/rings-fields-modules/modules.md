@@ -40,11 +40,11 @@ Introduced by Dedekind and made central by Noether, modules unify linear algebra
 
 ## SHOULD read/watch
 
-1. **Algebra (revised third edition)**. Lang, Serge, 2002. _Springer (Graduate Texts in Mathematics 211)_. `grad · textbook · textbook`. [DOI 10.1007/978-1-4613-0041-0](https://doi.org/10.1007/978-1-4613-0041-0)
+1. ✅ **Algebra (revised third edition)**. Lang, Serge, 2002. _Springer (Graduate Texts in Mathematics 211)_. `grad · textbook · textbook`. [DOI 10.1007/978-1-4613-0041-0](https://doi.org/10.1007/978-1-4613-0041-0)
    The encyclopedic graduate reference for algebra (first edition 1965): groups, rings, modules, fields, Galois theory, representations and homological algebra, written in the Bourbaki-era abstract style.
-2. **Algebra: Chapter 0**. Aluffi, Paolo, 2009. _American Mathematical Society (Graduate Studies in Mathematics 104)_. `grad · textbook · textbook`. [DOI 10.1090/gsm/104](https://doi.org/10.1090/gsm/104)
+2. ✅ **Algebra: Chapter 0**. Aluffi, Paolo, 2009. _American Mathematical Society (Graduate Studies in Mathematics 104)_. `grad · textbook · textbook`. [DOI 10.1090/gsm/104](https://doi.org/10.1090/gsm/104)
    A graduate algebra course that uses the language of categories from the start and ends with homological algebra; a modern bridge between classical algebra and categorical thinking.
-3. **MIT 18.702 Algebra II (Spring 2011)**. Artin, Michael, 2011. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/18-702-algebra-ii-spring-2011/)
+3. ✅ **MIT 18.702 Algebra II (Spring 2011)**. Artin, Michael, 2011. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/18-702-algebra-ii-spring-2011/)
    Second half of Artin's course: representations, rings, modules, fields and Galois theory.
 4. **Commutative Algebra with a View Toward Algebraic Geometry**. Eisenbud, David, 1995. _Springer (Graduate Texts in Mathematics 150)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL473824W) · ISBN [9780387942698](https://openlibrary.org/isbn/9780387942698)
    A large, motivated graduate text on commutative rings that keeps the geometry in view and includes Gröbner bases and homological methods.

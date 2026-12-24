@@ -37,17 +37,25 @@ These ripples are the seeds of every galaxy and of the hot and cold spots in the
 
 ## SHOULD read/watch
 
-1. **Primeval Adiabatic Perturbation in an Expanding Universe**. Peebles, P. J. E.; Yu, J. T., 1970. _The Astrophysical Journal_. `research · paper · origin`. [DOI 10.1086/150713](https://doi.org/10.1086/150713)
+1. ✅ **Primeval Adiabatic Perturbation in an Expanding Universe**. Peebles, P. J. E.; Yu, J. T., 1970. _The Astrophysical Journal_. `research · paper · origin`. [DOI 10.1086/150713](https://doi.org/10.1086/150713)
    Calculated how early-universe sound waves imprint ripples on the microwave background and matter, predicting the acoustic peaks and baryon acoustic oscillations.
-2. **Spontaneous creation of almost scale-free density perturbations in an inflationary universe**. Bardeen, J. M.; Steinhardt, P. J.; Turner, M. S., 1983. _Physical Review D_. `research · paper · origin`. [DOI 10.1103/physrevd.28.679](https://doi.org/10.1103/physrevd.28.679)
+2. ✅ **Spontaneous creation of almost scale-free density perturbations in an inflationary universe**. Bardeen, J. M.; Steinhardt, P. J.; Turner, M. S., 1983. _Physical Review D_. `research · paper · origin`. [DOI 10.1103/physrevd.28.679](https://doi.org/10.1103/physrevd.28.679)
    A careful general-relativistic calculation of the density ripples produced by inflation.
 3. **Physical Foundations of Cosmology**. Mukhanov, Viatcheslav, 2005. _Cambridge University Press_. `grad · textbook · textbook`
    Graduate text by a co-discoverer of inflation's quantum origin of structure; excellent on cosmological perturbations.
-4. **Cosmology**. Baumann, Daniel, 2022. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/9781108937092](https://doi.org/10.1017/9781108937092) · ISBN [9781108838078](https://openlibrary.org/isbn/9781108838078)
+4. ✅ **Cosmology**. Baumann, Daniel, 2022. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/9781108937092](https://doi.org/10.1017/9781108937092) · ISBN [9781108838078](https://openlibrary.org/isbn/9781108838078)
    Modern, self-contained textbook grown from Baumann's celebrated Cambridge Part III lectures; especially strong on inflation and the physics of the early universe.
-5. **Acoustic Peaks in the Power Spectrum**. SphericalCowCompany, 2023. _YouTube (SphericalCowCompany)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=HJPFy-TTchQ)
+5. **The Nobel Prize in Physics 2019 - Popular science background (Peebles and cosmology)**. Royal Swedish Academy of Sciences, 2019. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2019/popular-information/)
+   Explains Peebles's theoretical framework: how ripples in the cosmic microwave background and cold dark matter grew into today's galaxies.
+6. **The Nobel Prize in Physics 2006 - Popular information (COBE)**. Royal Swedish Academy of Sciences, 2006. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2006/popular-information/)
+   Explains how COBE measured the black-body spectrum of the CMB and its tiny temperature ripples, the seeds of cosmic structure.
+7. ✅ **Lectures on Cosmology**. Tong, David, 2019. _University of Cambridge, DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/cosmo.html)
+   Undergraduate notes on the expanding universe, hot big bang and nucleosynthesis, and structure formation: Jeans instability, inflationary fluctuations, acoustic oscillations and CMB anisotropies.
+8. ✅ **8.286 The Early Universe (Fall 2013)**. Guth, Alan, 2013. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-286-the-early-universe-fall-2013/)
+   Full video lecture course by the inventor of inflation, from Newtonian cosmology and the microwave background to inflation and the multiverse; uses Ryden as textbook.
+9. **Acoustic Peaks in the Power Spectrum**. SphericalCowCompany, 2023. _YouTube (SphericalCowCompany)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=HJPFy-TTchQ)
    Short explanation of why the CMB temperature power spectrum has peaks and what they reveal.
-6. **Cosmology**. Weinberg, Steven, 2008. _Oxford University Press_. `grad · textbook · textbook`. ISBN [9780198526827](https://openlibrary.org/isbn/9780198526827)
+10. **Cosmology**. Weinberg, Steven, 2008. _Oxford University Press_. `grad · textbook · textbook`. ISBN [9780198526827](https://openlibrary.org/isbn/9780198526827)
    Weinberg's rigorous graduate treatment of modern cosmology, from expansion to microwave background and inflation.
 
 ---

@@ -42,11 +42,11 @@ Kapitza and Allen-Misener's 1938 discovery and Landau's explanation (phonons and
 
 ## SHOULD read/watch
 
-1. **Flow of Liquid Helium II**. Allen, J. F.; Misener, A. D., 1938. _Nature_. `research · paper · origin`. [DOI 10.1038/141075a0](https://doi.org/10.1038/141075a0)
+1. ✅ **Flow of Liquid Helium II**. Allen, J. F.; Misener, A. D., 1938. _Nature_. `research · paper · origin`. [DOI 10.1038/141075a0](https://doi.org/10.1038/141075a0)
    Independent discovery of frictionless flow of liquid helium through thin channels, in the same issue as Kapitza.
-2. **Evidence for a New Phase of Solid He3**. Osheroff, D. D.; Richardson, R. C.; Lee, D. M., 1972. _Physical Review Letters_. `grad · paper · experiment`. [DOI 10.1103/physrevlett.28.885](https://doi.org/10.1103/physrevlett.28.885)
+2. ✅ **Evidence for a New Phase of Solid He3**. Osheroff, D. D.; Richardson, R. C.; Lee, D. M., 1972. _Physical Review Letters_. `grad · paper · experiment`. [DOI 10.1103/physrevlett.28.885](https://doi.org/10.1103/physrevlett.28.885)
    Signals first thought to be from solid helium-3 were the superfluid phases of helium-3, where atoms pair like electrons in a superconductor.
-3. **A theoretical description of the new phases of liquid He3**. Leggett, Anthony J., 1975. _Reviews of Modern Physics_. `research · survey · milestone`. [DOI 10.1103/revmodphys.47.331](https://doi.org/10.1103/revmodphys.47.331)
+3. ✅ **A theoretical description of the new phases of liquid He3**. Leggett, Anthony J., 1975. _Reviews of Modern Physics_. `research · survey · milestone`. [DOI 10.1103/revmodphys.47.331](https://doi.org/10.1103/revmodphys.47.331)
    Leggett's theory of superfluid helium-3 as a rich paired state with internal structure (Nobel 2003).
 4. **Quantum Liquids: Bose Condensation and Cooper Pairing in Condensed-Matter Systems**. Leggett, Anthony J., 2006. _Oxford University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780198526438) · ISBN [9780198526438](https://openlibrary.org/isbn/9780198526438)
    Nobel laureate Leggett's unified account of superfluid helium and superconductors as macroscopic quantum states.

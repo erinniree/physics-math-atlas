@@ -37,9 +37,9 @@ Causal inference answers the questions people actually care about (does the drug
    Pearl shows how directed graphs and the do-operator let you decide from a diagram whether and how a causal effect can be estimated from observational data (back-door criterion). Cited in his 2011 Turing Award.
 2. ✅ **Estimating causal effects of treatments in randomized and nonrandomized studies**. Rubin, Donald B., 1974. _Journal of Educational Psychology_. `research · paper · origin`. [DOI 10.1037/h0037350](https://doi.org/10.1037/h0037350)
    Lays out the potential-outcomes framework (Rubin causal model): a causal effect is the difference between what would happen with and without treatment, and shows when observational data can estimate it.
-3. **Causal Inference: What If**. Hernán, Miguel A.; Robins, James M., 2020. _Chapman & Hall/CRC (free PDF from the authors)_. `grad · textbook · textbook`. [link](https://miguelhernan.org/whatifbook)
+3. ✅ **Causal Inference: What If**. Hernán, Miguel A.; Robins, James M., 2020. _Chapman & Hall/CRC (free PDF from the authors)_. `grad · textbook · textbook`. [link](https://miguelhernan.org/whatifbook)
    A clear, free modern textbook on estimating cause and effect from randomised and observational data, combining potential outcomes and causal diagrams.
-4. **Causality: Models, Reasoning, and Inference (2nd edition)**. Pearl, Judea, 2009. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://bayes.cs.ucla.edu/BOOK-2K/index.html) · ISBN [9780521895606](https://openlibrary.org/isbn/9780521895606)
+4. 🔗 **Causality: Models, Reasoning, and Inference (2nd edition)**. Pearl, Judea, 2009. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://bayes.cs.ucla.edu/BOOK-2K/index.html) · ISBN [9780521895606](https://openlibrary.org/isbn/9780521895606)
    Pearl's systematic treatment of causal diagrams, the do-calculus and counterfactuals (first edition 2000); the foundation of the graphical approach to causation.
 
 ## SHOULD read/watch

@@ -41,11 +41,11 @@ Hydrogen is the simplest atom, so its spectrum became the test-bed of every atom
 
 ## SHOULD read/watch
 
-1. **On the structure of the line-spectra of the chemical elements**. Rydberg, Johannes Robert, 1890. _Philosophical Magazine_. `research · paper · origin`. [DOI 10.1080/14786449008619945](https://doi.org/10.1080/14786449008619945)
+1. ✅ **On the structure of the line-spectra of the chemical elements**. Rydberg, Johannes Robert, 1890. _Philosophical Magazine_. `research · paper · origin`. [DOI 10.1080/14786449008619945](https://doi.org/10.1080/14786449008619945)
    Generalises Balmer's formula into a rule for many elements using one universal constant, the Rydberg constant, now one of the most precisely known numbers in physics.
 2. **Quantum Mechanics of One- and Two-Electron Atoms**. Bethe, Hans A.; Salpeter, Edwin E., 1957. _Springer_. `research · textbook · textbook`
    The definitive reference on hydrogen and helium, including relativistic and QED corrections.
-3. **Nobel Lecture: Passion for precision**. Hänsch, Theodor W., 2006. _Reviews of Modern Physics_. `undergrad · survey · survey`. [DOI 10.1103/revmodphys.78.1297](https://doi.org/10.1103/revmodphys.78.1297)
+3. ✅ **Nobel Lecture: Passion for precision**. Hänsch, Theodor W., 2006. _Reviews of Modern Physics_. `undergrad · survey · survey`. [DOI 10.1103/revmodphys.78.1297](https://doi.org/10.1103/revmodphys.78.1297)
    Hänsch's account of precision hydrogen spectroscopy and the invention of the frequency comb.
 4. **Physics of Atoms and Molecules (2nd edition)**. Bransden, B. H.; Joachain, C. J., 2003. _Prentice Hall / Pearson_. `undergrad · textbook · textbook`
    The comprehensive classic covering atomic structure, molecules and their spectra, and atom-light interaction, with history.

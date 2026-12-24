@@ -44,7 +44,7 @@ It is the endpoint of the unification story and the source of the field's larges
 
 1. ✅ **Quantentheorie und funfdimensionale Relativitatstheorie**. Klein, Oskar, 1926. _Zeitschrift fur Physik 37_. `research · paper · origin`. [DOI 10.1007/bf01397481](https://doi.org/10.1007/bf01397481)
    Developed Kaluza's idea that electromagnetism is gravity in a hidden fifth dimension, curled up very small: the ancestor of all extra-dimension unification, including string theory.
-2. **String Theory Dynamics In Various Dimensions**. Witten, Edward, 1995. _Nuclear Physics B_. `research · paper · origin`. [link](https://arxiv.org/abs/hep-th/9503124) · [DOI 10.1016/0550-3213(95)00158-o](https://doi.org/10.1016/0550-3213%2895%2900158-o) · [arXiv:hep-th/9503124](https://arxiv.org/abs/hep-th/9503124)
+2. ✅ **String Theory Dynamics In Various Dimensions**. Witten, Edward, 1995. _Nuclear Physics B_. `research · paper · origin`. [link](https://arxiv.org/abs/hep-th/9503124) · [DOI 10.1016/0550-3213(95)00158-o](https://doi.org/10.1016/0550-3213%2895%2900158-o) · [arXiv:hep-th/9503124](https://arxiv.org/abs/hep-th/9503124)
    Shows that the five different string theories and eleven-dimensional supergravity are linked by dualities, hinting at a single underlying theory later called M-theory. It launched the 'second superstring revolution'.
 3. **The Elegant Universe**. Greene, Brian, 1999. _W. W. Norton_. `popular · popular-book · learning`. [link](https://archive.org/details/elegantuniverses0000gree) · ISBN [9780375708114](https://openlibrary.org/isbn/9780375708114)
    The best-selling explanation of string theory as a unified theory of all forces, from relativity and quantum mechanics to extra dimensions.
@@ -52,17 +52,17 @@ It is the endpoint of the unification story and the source of the field's larges
    A loop-gravity founder argues that string theory has failed to make testable predictions and has narrowed theoretical physics.
 5. **Not Even Wrong: The Failure of String Theory and the Search for Unity in Physical Law**. Woit, Peter, 2006. _Jonathan Cape / Basic Books_. `popular · popular-book · critique`. [link](https://archive.org/details/notevenwrongfail00woit) · ISBN [9780465092758](https://openlibrary.org/isbn/9780465092758)
    A critique of string theory as untestable, with a history of the Standard Model and a plea for other approaches.
-6. **The Theory of Everything**. Laughlin, Robert B.; Pines, David, 2000. _Proceedings of the National Academy of Sciences 97(1)_. `intro · paper · critique`. [DOI 10.1073/pnas.97.1.28](https://doi.org/10.1073/pnas.97.1.28)
+6. ✅ **The Theory of Everything**. Laughlin, Robert B.; Pines, David, 2000. _Proceedings of the National Academy of Sciences 97(1)_. `intro · paper · critique`. [DOI 10.1073/pnas.97.1.28](https://doi.org/10.1073/pnas.97.1.28)
    Two condensed-matter physicists argue that the true theory of everything for everyday matter (the Schrodinger equation) is known yet useless for prediction, and that emergent "protected" behaviour is the real frontier.
 7. **Zum Unitatsproblem der Physik**. Kaluza, Theodor, 1921. _Sitzungsberichte der Preussischen Akademie der Wissenschaften_. `research · paper · origin`
    Showed that general relativity in five dimensions contains both gravity and Maxwell's electromagnetism, the first geometric unified field theory.
-8. **Effective Field Theory, Past and Future**. Weinberg, Steven, 2009. _arXiv (Proceedings of Science CD09)_. `grad · paper · survey`. [link](https://arxiv.org/abs/0908.1964) · [arXiv:0908.1964](https://arxiv.org/abs/0908.1964)
+8. ✅ **Effective Field Theory, Past and Future**. Weinberg, Steven, 2009. _arXiv (Proceedings of Science CD09)_. `grad · paper · survey`. [link](https://arxiv.org/abs/0908.1964) · [arXiv:0908.1964](https://arxiv.org/abs/0908.1964)
    Weinberg's personal history of effective field theory and his view that even the Standard Model and general relativity are probably effective theories of something deeper.
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **The Mathematical Universe**. Tegmark, Max, 2008. _Foundations of Physics 38_. `intro · paper · critique`. [DOI 10.1007/s10701-007-9186-9](https://doi.org/10.1007/s10701-007-9186-9) · [arXiv:0704.0646](https://arxiv.org/abs/0704.0646)
-- **Living in the Multiverse**. Weinberg, Steven, 2005. _arXiv (in Universe or Multiverse?, CUP 2007)_. `grad · paper · critique`. [link](https://arxiv.org/abs/hep-th/0511037) · [arXiv:hep-th/0511037](https://arxiv.org/abs/hep-th/0511037)
+- ✅ **The Mathematical Universe**. Tegmark, Max, 2008. _Foundations of Physics 38_. `intro · paper · critique`. [DOI 10.1007/s10701-007-9186-9](https://doi.org/10.1007/s10701-007-9186-9) · [arXiv:0704.0646](https://arxiv.org/abs/0704.0646)
+- ✅ **Living in the Multiverse**. Weinberg, Steven, 2005. _arXiv (in Universe or Multiverse?, CUP 2007)_. `grad · paper · critique`. [link](https://arxiv.org/abs/hep-th/0511037) · [arXiv:hep-th/0511037](https://arxiv.org/abs/hep-th/0511037)
 
 </details>
 

@@ -33,15 +33,21 @@ It was the first precise law of terrestrial dynamics and its independence of wei
 
 1. 🔗 **Dialogues Concerning Two New Sciences (tr. H. Crew and A. de Salvio)**. Galilei, Galileo; Crew, Henry; de Salvio, Alfonso, 1638. _Elzevir, Leiden 1638; English tr. Macmillan 1914_. `undergrad · historical-text · origin`. [link](https://archive.org/details/dialoguesconcern00galiuoft)
    Galileo's mature work founding two sciences, the strength of materials and the mathematics of motion: falling bodies speed up uniformly so distance grows as the square of time, and projectiles follow parabolas. It is the starting point of modern mechanics.
-2. **Galileo at Work: His Scientific Biography**. Drake, Stillman, 1978. _University of Chicago Press (Dover 1995)_. `undergrad · book · survey`. [link](https://archive.org/details/galileoatwork00stil)
+2. ✅ **Galileo at Work: His Scientific Biography**. Drake, Stillman, 1978. _University of Chicago Press (Dover 1995)_. `undergrad · book · survey`. [link](https://archive.org/details/galileoatwork00stil)
    The leading Galileo scholar reconstructs, from Galileo's working notes, how he actually discovered the law of fall and the parabolic path of projectiles.
 
 ## SHOULD read/watch
 
-1. **Stanford Encyclopedia of Philosophy: Galileo Galilei**. Miller, David Marshall, 2005. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/galileo/)
+1. ✅ **Stanford Encyclopedia of Philosophy: Galileo Galilei**. Miller, David Marshall, 2005. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/galileo/)
    Galileo's physics, astronomy, method and the Church controversy.
 2. **Regulae solvendi sophismata (Rules for Solving Sophisms)**. Heytesbury, William, 1335. _Merton College, Oxford (text and translation in Clagett 1959)_. `research · historical-text · origin`
    Contains the Merton rule: a body accelerating uniformly covers the same distance as one moving all the time at its middle speed, three centuries before Galileo used the same result.
+3. **The Birth of a New Physics**. Cohen, I. Bernard, 1985. _W. W. Norton (revised ed.)_. `popular · popular-book · learning`
+   A short classic on how Aristotle's physics gave way to Galileo's laws of falling bodies and parabolic projectiles and then to Kepler and Newton, with the key arguments explained step by step.
+4. **Galileo's Measure Of Gravity Explained By Jim Al-Khalili | The Amazing World Of Gravity**. Al-Khalili, Jim, 2019. _BBC clip (Spark, YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=ZBr8Q2ROX9s)
+   A reconstruction of Galileo's inclined-plane experiment, showing that distance fallen grows as the square of time.
+5. **University Physics Volume 1, 4.3 Projectile Motion**. Ling, Samuel J.; Sanny, Jeff; Moebs, William, 2016. _OpenStax_. `intro · textbook · textbook`. [link](https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion)
+   A free textbook section treating projectile motion Galileo's way, as independent uniform horizontal motion and uniformly accelerated vertical fall, which gives a parabola.
 
 ---
 

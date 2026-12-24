@@ -45,11 +45,11 @@ Bifurcations explain tipping points in climate, the onset of oscillations in cir
    The standard applied reference on bifurcations: normal forms of each type, how to compute them numerically, and worked examples.
 4. **Stabilité structurelle et morphogénèse**. Thom, René, 1972. _W. A. Benjamin (English: Structural Stability and Morphogenesis, 1975)_. `research · book · origin`. [link](https://openlibrary.org/works/OL21225018W) · ISBN [9780201406856](https://openlibrary.org/isbn/9780201406856)
    Thom's catastrophe theory classified the ways a smoothly changing system can jump suddenly, and proposed it as a language for biology and beyond; enormously influential and controversial.
-5. **Claims and accomplishments of applied catastrophe theory**. Zahler, Raphael S.; Sussmann, Hector J., 1977. _Nature 269_. `undergrad · paper · critique`. [DOI 10.1038/269759a0](https://doi.org/10.1038/269759a0)
+5. ✅ **Claims and accomplishments of applied catastrophe theory**. Zahler, Raphael S.; Sussmann, Hector J., 1977. _Nature 269_. `undergrad · paper · critique`. [DOI 10.1038/269759a0](https://doi.org/10.1038/269759a0)
    The famous critique arguing that many applications of catastrophe theory to biology and social science were unfounded; a cautionary tale about mathematical models that look deep but predict nothing.
-6. **Nonlinear Dynamics and Chaos (Cornell MAE 5790 lecture series)**. Strogatz, Steven H., 2014. _YouTube (Cornell University)_. `undergrad · video · learning`. [link](https://www.youtube.com/playlist?list=PLbN57C5Zdl6j_qJA-pARJnKsmROzPnO9V)
+6. ✅ **Nonlinear Dynamics and Chaos (Cornell MAE 5790 lecture series)**. Strogatz, Steven H., 2014. _YouTube (Cornell University)_. `undergrad · video · learning`. [link](https://www.youtube.com/playlist?list=PLbN57C5Zdl6j_qJA-pARJnKsmROzPnO9V)
    Strogatz's own recorded Cornell course following his textbook; a clear, friendly route through phase portraits, bifurcations, limit cycles and chaos.
-7. **On relaxation-oscillations**. van der Pol, Balthasar, 1926. _The London, Edinburgh, and Dublin Philosophical Magazine 2_. `research · paper · origin`. [DOI 10.1080/14786442608564127](https://doi.org/10.1080/14786442608564127)
+7. ✅ **On relaxation-oscillations**. van der Pol, Balthasar, 1926. _The London, Edinburgh, and Dublin Philosophical Magazine 2_. `research · paper · origin`. [DOI 10.1080/14786442608564127](https://doi.org/10.1080/14786442608564127)
    Van der Pol's equation for a vacuum-tube circuit has a stable self-sustained rhythm (a limit cycle), the model for heartbeats and electronic oscillators and a key example in the qualitative theory of ODEs.
 
 ---

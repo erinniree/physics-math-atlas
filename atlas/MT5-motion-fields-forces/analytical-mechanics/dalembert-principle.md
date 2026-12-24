@@ -39,6 +39,14 @@ This is the bridge from Newton's force-by-force bookkeeping to Lagrange's elegan
    States d'Alembert's principle: treat the 'lost' motion (mass times acceleration) as a force, and the problem of motion becomes one of balance, so constraint forces drop out.
 2. **Mécanique analytique**. Lagrange, Joseph-Louis, 1788. _Desaint, Paris; English transl. Boissonnade and Vagliente, Analytical Mechanics, Kluwer 1997_. `grad · historical-text · origin`. [link](https://openlibrary.org/works/OL8361687W) · ISBN [9780792343493](https://openlibrary.org/isbn/9780792343493)
    Turns mechanics into pure analysis: from the principle of virtual work Lagrange derives his equations of motion in any coordinates, famously boasting that the book contains no figures, only algebraic operations.
+3. **D'Alembert's Principle: Eliminating Constraint Forces via Virtual Work | ESM 5314 Lecture 18**. Ross, Shane, 2020. _YouTube (Dr. Shane Ross)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=xbU_2DWhfSg)
+   Virginia Tech lecture deriving d'Alembert's principle from virtual work and showing how it removes constraint forces, leading to Lagrange's equations.
+
+<details><summary>Also worth a look (COULD)</summary>
+
+- **Feynman Lectures Vol. I, Ch. 4: Conservation of Energy**. Feynman, Richard P.; Leighton, Robert B.; Sands, Matthew, 1963. _The Feynman Lectures on Physics (Caltech online edition)_. `undergrad · textbook · textbook`. [link](https://www.feynmanlectures.caltech.edu/I_04.html)
+
+</details>
 
 ---
 

@@ -30,14 +30,14 @@ A favourite example of classical enumerative geometry and of hidden symmetry (it
 
 1. **On the triple tangent planes of surfaces of the third order**. Cayley, Arthur, 1849. _Cambridge and Dublin Mathematical Journal 4, 118-138_. `research · historical-text · origin`
    Cayley and Salmon's discovery that every smooth cubic surface contains exactly 27 straight lines, a jewel of classical enumerative geometry.
-2. ⚠️ **Undergraduate Algebraic Geometry (LMS Student Texts 12)**. Reid, Miles, 1988. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://old.maa.org/node/106884) · ISBN [9780521356626](https://openlibrary.org/isbn/9780521356626)
+2. **Undergraduate Algebraic Geometry (LMS Student Texts 12)**. Reid, Miles, 1988. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://old.maa.org/node/106884) · ISBN [9780521356626](https://openlibrary.org/isbn/9780521356626)
    A short, witty first course: conics, cubic curves and their group law, the Nullstellensatz, and the 27 lines on a cubic surface, with a lively history of the subject's 'Grothendieck revolution'.
 
 ## SHOULD read/watch
 
 1. **Classical Algebraic Geometry: A Modern View**. Dolgachev, Igor V., 2012. _Cambridge University Press_. `research · textbook · textbook`
    A modern encyclopaedic treatment of the beautiful classical constructions (plane quartics, cubic surfaces, del Pezzo surfaces) in today's language.
-2. **3264 and All That: A Second Course in Algebraic Geometry**. Eisenbud, David; Harris, Joe, 2016. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://www.cambridge.org/core/books/3264-and-all-that/DC062983CC5F8B7CDD37CFEBCCA5FEA4) · [DOI 10.1017/cbo9781139062046](https://doi.org/10.1017/cbo9781139062046) · ISBN [9781107017085](https://openlibrary.org/isbn/9781107017085)
+2. ✅ **3264 and All That: A Second Course in Algebraic Geometry**. Eisenbud, David; Harris, Joe, 2016. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://www.cambridge.org/core/books/3264-and-all-that/DC062983CC5F8B7CDD37CFEBCCA5FEA4) · [DOI 10.1017/cbo9781139062046](https://doi.org/10.1017/cbo9781139062046) · ISBN [9781107017085](https://openlibrary.org/isbn/9781107017085)
    Teaches intersection theory through classic counting problems, including the 3264 conics tangent to five given conics and the 27 lines. The best modern route into enumerative geometry.
 
 ---

@@ -37,7 +37,7 @@ This was the key that unlocked nonlinear elliptic and parabolic PDE, including m
 
 1. **Sulla differenziabilità e l'analiticità delle estremali degli integrali multipli regolari**. De Giorgi, Ennio, 1957. _Memorie della Accademia delle Scienze di Torino, Classe di Scienze Fisiche, Matematiche e Naturali (3) 3, 25-43_. `research · paper · origin`. [link](https://zbmath.org/?q=an%3A0084.31901)
    De Giorgi proves that weak solutions of elliptic equations with rough coefficients are Hölder continuous, and hence that minimizers of regular variational integrals are smooth and analytic, solving Hilbert's 19th problem.
-2. **Continuity of solutions of parabolic and elliptic equations**. Nash, John F., 1958. _American Journal of Mathematics 80(4), 931-954_. `research · paper · origin`. [DOI 10.2307/2372841](https://doi.org/10.2307/2372841)
+2. ✅ **Continuity of solutions of parabolic and elliptic equations**. Nash, John F., 1958. _American Journal of Mathematics 80(4), 931-954_. `research · paper · origin`. [DOI 10.2307/2372841](https://doi.org/10.2307/2372841)
    Nash proves that solutions of parabolic and elliptic equations with merely bounded measurable coefficients are Hölder continuous, solving Hilbert's 19th problem independently of De Giorgi; cited in his 2015 Abel Prize.
 3. **Elliptic Partial Differential Equations of Second Order**. Gilbarg, David; Trudinger, Neil S., 1977. _Springer (Grundlehren der mathematischen Wissenschaften 224)_. `research · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0361.35003)
    The standard research reference on elliptic regularity: Schauder estimates, Sobolev-space methods and the De Giorgi-Nash-Moser theory for equations with rough coefficients.

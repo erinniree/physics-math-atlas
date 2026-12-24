@@ -31,7 +31,7 @@ It closed gaps Euclid had filled with intuition and showed how to test whether a
 
 1. 🔒 **Grundlagen der Geometrie (Foundations of Geometry)**. Hilbert, David, 1899. _B. G. Teubner, Leipzig_. `undergrad · historical-text · origin`. [link](https://zbmath.org/2668448)
    Hilbert rebuilt Euclid's geometry on a complete, gap-free list of axioms (points, lines and planes as undefined terms) and studied which axioms depend on which. It became the model of the modern axiomatic method across all of mathematics.
-2. **Geometry: Euclid and Beyond**. Hartshorne, Robin, 2000. _Springer, Undergraduate Texts in Mathematics_. `undergrad · textbook · textbook`. [link](https://zbmath.org/1461211) · ISBN [9780387986500](https://openlibrary.org/isbn/9780387986500)
+2. 🔒 **Geometry: Euclid and Beyond**. Hartshorne, Robin, 2000. _Springer, Undergraduate Texts in Mathematics_. `undergrad · textbook · textbook`. [link](https://zbmath.org/1461211) · ISBN [9780387986500](https://openlibrary.org/isbn/9780387986500)
    Reads Euclid's Elements closely, then rebuilds it with Hilbert's axioms and explores constructions, area, polyhedra and non-Euclidean geometry. The best modern companion to reading Euclid seriously.
 
 ## SHOULD read/watch

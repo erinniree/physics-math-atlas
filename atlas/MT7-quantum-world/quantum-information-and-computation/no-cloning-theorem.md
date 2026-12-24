@@ -33,7 +33,7 @@ It explains why entanglement cannot be used to send signals faster than light, w
 
 1. ✅ **A single quantum cannot be cloned**. Wootters, W. K.; Zurek, W. H., 1982. _Nature 299, 802-803_. `research · paper · origin`. [DOI 10.1038/299802a0](https://doi.org/10.1038/299802a0)
    Proves that no machine can make an exact copy of an unknown quantum state. This simple fact forbids faster-than-light signalling via entanglement and is what makes quantum cryptography secure.
-2. **Quantum Computation and Quantum Information (10th Anniversary Edition)**. Nielsen, Michael A.; Chuang, Isaac L., 2010. _Cambridge University Press (1st ed. 2000)_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511976667](https://doi.org/10.1017/cbo9780511976667) · ISBN [9780511976667](https://openlibrary.org/isbn/9780511976667)
+2. ✅ **Quantum Computation and Quantum Information (10th Anniversary Edition)**. Nielsen, Michael A.; Chuang, Isaac L., 2010. _Cambridge University Press (1st ed. 2000)_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511976667](https://doi.org/10.1017/cbo9780511976667) · ISBN [9780511976667](https://openlibrary.org/isbn/9780511976667)
    'Mike and Ike', the standard textbook of the field: qubits, circuits, algorithms, noise, error correction and quantum information theory, all from scratch.
 
 ## SHOULD read/watch

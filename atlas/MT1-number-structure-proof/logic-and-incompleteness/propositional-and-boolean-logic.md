@@ -31,7 +31,7 @@ _Nothing listed: a starting point._
 
 1. ✅ **An Investigation of the Laws of Thought**. Boole, George, 1854. _Walton and Maberly; Project Gutenberg #15114_. `undergrad · historical-text · origin`. [link](https://www.gutenberg.org/ebooks/15114)
    Boole turns logical reasoning into algebra, with variables taking the values 1 (true) and 0 (false). Boolean algebra later became the mathematics of digital circuits and computers.
-2. **How to Prove It: A Structured Approach (2nd ed.)**. Velleman, Daniel J., 2006. _Cambridge University Press_. `intro · textbook · learning`. [DOI 10.1017/cbo9780511808234](https://doi.org/10.1017/cbo9780511808234) · ISBN [9780521441162](https://openlibrary.org/isbn/9780521441162)
+2. ✅ **How to Prove It: A Structured Approach (2nd ed.)**. Velleman, Daniel J., 2006. _Cambridge University Press_. `intro · textbook · learning`. [DOI 10.1017/cbo9780511808234](https://doi.org/10.1017/cbo9780511808234) · ISBN [9780521441162](https://openlibrary.org/isbn/9780521441162)
    The standard bridge course book teaching how to read and write proofs using logic and sets; a 3rd edition (2019) adds Lean-style proof thinking.
 
 ## SHOULD read/watch

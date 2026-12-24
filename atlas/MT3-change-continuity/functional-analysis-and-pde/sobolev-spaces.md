@@ -48,11 +48,15 @@ Introduced by Sobolev in the 1930s, they split solving a PDE into two steps: fir
    The standard research reference on elliptic regularity: Schauder estimates, Sobolev-space methods and the De Giorgi-Nash-Moser theory for equations with rough coefficients.
 3. **Analysis**. Lieb, Elliott H.; Loss, Michael, 1997. _American Mathematical Society (Graduate Studies in Mathematics 14)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL3290089W) · ISBN [9780821827833](https://openlibrary.org/isbn/9780821827833)
    A physicist-friendly graduate analysis text focused on sharp inequalities, Lp and Sobolev spaces, rearrangements and their use in quantum mechanics.
-4. ✅ **Sur le mouvement d'un liquide visqueux emplissant l'espace**. Leray, Jean, 1934. _Acta Mathematica 63, 193-248_. `research · paper · origin`. [DOI 10.1007/bf02547354](https://doi.org/10.1007/bf02547354)
+4. **A Guide to Distribution Theory and Fourier Transforms**. Strichartz, Robert S., 2003. _World Scientific (reprint of 1994 CRC ed.)_. `undergrad · textbook · textbook`
+   A friendly undergraduate guide to generalized functions like the Dirac delta, their Fourier transforms and uses in solving PDEs, with a first look at Sobolev spaces and singularities.
+5. **An Introduction to Sobolev Spaces**. COMPASS Seminar Talks, 2024. _YouTube_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=qQ_G_MaxR8M)
+   A student seminar introduction to weak derivatives and Sobolev spaces and why they are the right setting for solving PDEs.
+6. ✅ **Sur le mouvement d'un liquide visqueux emplissant l'espace**. Leray, Jean, 1934. _Acta Mathematica 63, 193-248_. `research · paper · origin`. [DOI 10.1007/bf02547354](https://doi.org/10.1007/bf02547354)
    Leray proves that the 3D Navier-Stokes equations have 'turbulent' (weak) solutions for all time, introducing weak solutions and energy methods to PDE, and asks whether smooth solutions can blow up; English translation on arXiv (1604.02484).
-5. **Singular Integrals and Differentiability Properties of Functions**. Stein, Elias M., 1970. _Princeton University Press (Princeton Mathematical Series 30)_. `research · textbook · survey`. [link](https://openlibrary.org/works/OL2273043W) · ISBN [9780691080796](https://openlibrary.org/isbn/9780691080796)
+7. **Singular Integrals and Differentiability Properties of Functions**. Stein, Elias M., 1970. _Princeton University Press (Princeton Mathematical Series 30)_. `research · textbook · survey`. [link](https://openlibrary.org/works/OL2273043W) · ISBN [9780691080796](https://openlibrary.org/isbn/9780691080796)
    The book that made Calderón-Zygmund theory accessible and showed its power for questions about smoothness of functions; it trained a generation of harmonic analysts.
-6. **Functional Analysis: Introduction to Further Topics in Analysis (Princeton Lectures in Analysis IV)**. Stein, Elias M.; Shakarchi, Rami, 2011. _Princeton University Press_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A1235.46001) · ISBN [9780691113876](https://openlibrary.org/isbn/9780691113876)
+8. **Functional Analysis: Introduction to Further Topics in Analysis (Princeton Lectures in Analysis IV)**. Stein, Elias M.; Shakarchi, Rami, 2011. _Princeton University Press_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A1235.46001) · ISBN [9780691113876](https://openlibrary.org/isbn/9780691113876)
    Lp spaces, distributions, Baire category, oscillatory integrals and an introduction to probability, all framed by applications in Fourier analysis and PDE.
 
 ---

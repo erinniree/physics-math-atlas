@@ -36,13 +36,13 @@ They solve the measurement problem by making collapse a physical process, and, u
 
 ## SHOULD read/watch
 
-1. **On Gravity's role in Quantum State Reduction**. Penrose, Roger, 1996. _General Relativity and Gravitation 28(5), 581-600_. `research · paper · origin`. [DOI 10.1007/bf02105068](https://doi.org/10.1007/bf02105068)
+1. ✅ **On Gravity's role in Quantum State Reduction**. Penrose, Roger, 1996. _General Relativity and Gravitation 28(5), 581-600_. `research · paper · origin`. [DOI 10.1007/bf02105068](https://doi.org/10.1007/bf02105068)
    Penrose proposes that superpositions of different mass distributions are unstable because of gravity and collapse on their own; with Diósi's work this inspires current tabletop tests.
-2. **Models of wave-function collapse, underlying theories, and experimental tests**. Bassi, Angelo; Lochan, Kinjalk; Satin, Seema et al., 2013. _Reviews of Modern Physics 85(2), 471-527_. `research · survey · survey`. [DOI 10.1103/revmodphys.85.471](https://doi.org/10.1103/revmodphys.85.471) · [arXiv:1204.4325](https://arxiv.org/abs/1204.4325)
+2. ✅ **Models of wave-function collapse, underlying theories, and experimental tests**. Bassi, Angelo; Lochan, Kinjalk; Satin, Seema et al., 2013. _Reviews of Modern Physics 85(2), 471-527_. `research · survey · survey`. [DOI 10.1103/revmodphys.85.471](https://doi.org/10.1103/revmodphys.85.471) · [arXiv:1204.4325](https://arxiv.org/abs/1204.4325)
    Review of collapse models (GRW, CSL, gravity-induced) and the experiments that are steadily narrowing their parameter space.
-3. **Collapse Theories**. Ghirardi, Giancarlo; Bassi, Angelo, 2025. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/qm-collapse/)
+3. ✅ **Collapse Theories**. Ghirardi, Giancarlo; Bassi, Angelo, 2025. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/qm-collapse/)
    Overview of dynamical-collapse theories by one of their inventors.
-4. **Quantum mechanics versus macroscopic realism: Is the flux there when nobody looks?**. Leggett, A. J.; Garg, Anupam, 1985. _Physical Review Letters 54(9), 857-860_. `research · paper · origin`. [DOI 10.1103/physrevlett.54.857](https://doi.org/10.1103/physrevlett.54.857)
+4. ✅ **Quantum mechanics versus macroscopic realism: Is the flux there when nobody looks?**. Leggett, A. J.; Garg, Anupam, 1985. _Physical Review Letters 54(9), 857-860_. `research · paper · origin`. [DOI 10.1103/physrevlett.54.857](https://doi.org/10.1103/physrevlett.54.857)
    Proposes tests of whether large objects (such as currents in superconducting rings) really obey quantum superposition, the Leggett-Garg inequalities.
 5. **Philosophy of Physics: Quantum Theory**. Maudlin, Tim, 2019. _Princeton University Press_. `intro · book · learning`
    A crisp guide for non-specialists to what quantum theory says about reality, comparing pilot waves, collapse and many worlds.

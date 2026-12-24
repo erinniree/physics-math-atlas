@@ -39,11 +39,11 @@ Néel's antiferromagnetism (Nobel 1970) revealed hidden magnetic order invisible
 
 ## SHOULD read/watch
 
-1. **Antiferromagnetism. Theory of Superexchange Interaction**. Anderson, Philip W., 1950. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.79.350](https://doi.org/10.1103/physrev.79.350)
+1. ✅ **Antiferromagnetism. Theory of Superexchange Interaction**. Anderson, Philip W., 1950. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.79.350](https://doi.org/10.1103/physrev.79.350)
    Explains how spins on metal atoms couple antiparallel through an oxygen atom between them (superexchange), the mechanism behind magnetism in most oxides including the cuprates.
-2. **Nonlinear Field Theory of Large-Spin Heisenberg Antiferromagnets**. Haldane, F. Duncan M., 1983. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.50.1153](https://doi.org/10.1103/physrevlett.50.1153)
+2. ✅ **Nonlinear Field Theory of Large-Spin Heisenberg Antiferromagnets**. Haldane, F. Duncan M., 1983. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.50.1153](https://doi.org/10.1103/physrevlett.50.1153)
    Predicts that chains of integer spins have an energy gap while half-integer chains do not (the Haldane conjecture), an early example of topology deciding a quantum phase (Nobel 2016).
-3. **Detection of Antiferromagnetism by Neutron Diffraction**. Shull, C. G.; Smart, J. Samuel, 1949. _Physical Review_. `grad · paper · experiment`. [DOI 10.1103/physrev.76.1256.2](https://doi.org/10.1103/physrev.76.1256.2)
+3. ✅ **Detection of Antiferromagnetism by Neutron Diffraction**. Shull, C. G.; Smart, J. Samuel, 1949. _Physical Review_. `grad · paper · experiment`. [DOI 10.1103/physrev.76.1256.2](https://doi.org/10.1103/physrev.76.1256.2)
    Neutrons, which feel atomic magnets, revealed antiferromagnetic order directly; neutron scattering became a core tool of materials physics.
 
 ---

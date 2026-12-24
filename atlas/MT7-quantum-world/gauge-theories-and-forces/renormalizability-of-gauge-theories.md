@@ -37,16 +37,16 @@ Before this proof the electroweak model was ignored; afterwards it was the leadi
    Proved that Yang-Mills theories whose force carriers get mass from the Higgs mechanism are renormalisable, i.e. give finite predictions. This turned the Weinberg-Salam model from a curiosity into a serious theory overnight.
 2. ✅ **Regularization and renormalization of gauge fields**. 't Hooft, Gerard; Veltman, Martinus J. G., 1972. _Nuclear Physics B_. `research · paper · origin`. [link](https://doi.org/10.1016/0550-3213%2872%2990279-9) · [DOI 10.1016/0550-3213(72)90279-9](https://doi.org/10.1016/0550-3213%2872%2990279-9)
    Introduced dimensional regularisation (doing calculations in a slightly non-four-dimensional spacetime), the standard technique for taming infinities in gauge theories ever since.
-3. **Nobel Lecture: A confrontation with infinity**. 't Hooft, Gerard, 2000. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.72.333](https://doi.org/10.1103/revmodphys.72.333)
+3. ✅ **Nobel Lecture: A confrontation with infinity**. 't Hooft, Gerard, 2000. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.72.333](https://doi.org/10.1103/revmodphys.72.333)
    't Hooft's Nobel lecture on how the infinities of gauge theories were brought under control.
 
 ## SHOULD read/watch
 
-1. **Renormalization of massless Yang-Mills fields**. 't Hooft, Gerard, 1971. _Nuclear Physics B_. `research · paper · origin`. [link](https://doi.org/10.1016/0550-3213%2871%2990395-6) · [DOI 10.1016/0550-3213(71)90395-6](https://doi.org/10.1016/0550-3213%2871%2990395-6)
+1. ✅ **Renormalization of massless Yang-Mills fields**. 't Hooft, Gerard, 1971. _Nuclear Physics B_. `research · paper · origin`. [link](https://doi.org/10.1016/0550-3213%2871%2990395-6) · [DOI 10.1016/0550-3213(71)90395-6](https://doi.org/10.1016/0550-3213%2871%2990395-6)
    't Hooft's first paper, as a student of Veltman, proving that massless Yang-Mills theories can be renormalised.
-2. **Feynman diagrams for the Yang-Mills field**. Faddeev, Ludvig D.; Popov, Victor N., 1967. _Physics Letters B_. `research · paper · origin`. [link](https://doi.org/10.1016/0370-2693%2867%2990067-6) · [DOI 10.1016/0370-2693(67)90067-6](https://doi.org/10.1016/0370-2693%2867%2990067-6)
+2. ✅ **Feynman diagrams for the Yang-Mills field**. Faddeev, Ludvig D.; Popov, Victor N., 1967. _Physics Letters B_. `research · paper · origin`. [link](https://doi.org/10.1016/0370-2693%2867%2990067-6) · [DOI 10.1016/0370-2693(67)90067-6](https://doi.org/10.1016/0370-2693%2867%2990067-6)
    Showed how to write correct Feynman rules for Yang-Mills theory using the path integral, introducing the 'ghost' fields needed to keep the bookkeeping consistent.
-3. **Nobel Lecture: From weak interactions to gravitation**. Veltman, Martinus J. G., 2000. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.72.341](https://doi.org/10.1103/revmodphys.72.341)
+3. ✅ **Nobel Lecture: From weak interactions to gravitation**. Veltman, Martinus J. G., 2000. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.72.341](https://doi.org/10.1103/revmodphys.72.341)
    Veltman's Nobel lecture on the long road from weak interactions to renormalisable gauge theories.
 4. **The Infinity Puzzle: Quantum Field Theory and the Hunt for an Orderly Universe**. Close, Frank, 2011. _Basic Books / Oxford University Press_. `popular · popular-book · learning`. [link](https://archive.org/details/infinitypuzzlequ0000clos) · ISBN [9780465021444](https://openlibrary.org/isbn/9780465021444)
    A gripping popular history of how infinities in quantum field theory were tamed, leading to the electroweak theory and the Higgs mechanism and the question of who deserved credit.
@@ -55,7 +55,7 @@ Before this proof the electroweak model was ignored; afterwards it was the leadi
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **Diagrammar**. 't Hooft, Gerard; Veltman, Martinus J. G., 1974. _Springer (NATO Advanced Study Institutes Series)_. `research · lecture-notes · textbook`. [DOI 10.1007/978-1-4684-2826-1_5](https://doi.org/10.1007/978-1-4684-2826-1_5) · ISBN [9781468428285](https://openlibrary.org/isbn/9781468428285)
+- ✅ **Diagrammar**. 't Hooft, Gerard; Veltman, Martinus J. G., 1974. _Springer (NATO Advanced Study Institutes Series)_. `research · lecture-notes · textbook`. [DOI 10.1007/978-1-4684-2826-1_5](https://doi.org/10.1007/978-1-4684-2826-1_5) · ISBN [9781468428285](https://openlibrary.org/isbn/9781468428285)
 
 </details>
 

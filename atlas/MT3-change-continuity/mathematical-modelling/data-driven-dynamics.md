@@ -8,7 +8,7 @@ _Also known as:_ time-delay embedding, Takens theorem, dynamic mode decompositio
 |---|---|---|---|---|
 | technique | active-research | ★★★★☆ | 1981 | Takens, Floris; Schmid, Peter J.; Brunton, Steven L.; Kutz, J. Nathan; Karniadakis, George E. |
 
-**Origin work:** [Detecting strange attractors in turbulence](https://doi.org/10.1007/BFb0091924) (Takens, 1981)
+**Origin work:** ✅ [Detecting strange attractors in turbulence](https://doi.org/10.1007/BFb0091924) (Takens, 1981)
 
 ## What it is
 
@@ -36,8 +36,8 @@ This is where dynamical systems, numerical linear algebra and machine learning m
 ## MUST read/watch
 
 1. **Data-Driven Science and Engineering: Machine Learning, Dynamical Systems, and Control**. Brunton, Steven L.; Kutz, J. Nathan, 2019. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/9781108380690](https://doi.org/10.1017/9781108380690)
-   A modern textbook joining SVD, Fourier and wavelet methods, machine learning, dynamical systems and control, with a companion YouTube lecture series.
-2. **Detecting strange attractors in turbulence**. Takens, Floris, 1981. _Lecture Notes in Mathematics 898 (Springer)_. `research · paper · origin`. [DOI 10.1007/bfb0091924](https://doi.org/10.1007/bfb0091924)
+   A textbook with free lecture videos on SVD, randomized linear algebra, compressed sensing, dynamic mode decomposition and SINDy, the toolbox for learning dynamics from data.
+2. ✅ **Detecting strange attractors in turbulence**. Takens, Floris, 1981. _Lecture Notes in Mathematics 898 (Springer)_. `research · paper · origin`. [DOI 10.1007/bfb0091924](https://doi.org/10.1007/bfb0091924)
    Takens' embedding theorem: from a single measured time series one can reconstruct a faithful copy of the hidden attractor using delayed copies of the signal, the basis of nonlinear time-series analysis.
 
 ## SHOULD read/watch
@@ -50,6 +50,8 @@ This is where dynamical systems, numerical linear algebra and machine learning m
    Train a neural network to satisfy a differential equation and data at once, a widely used (and debated) bridge between machine learning and numerical PDEs.
 4. **Neural Ordinary Differential Equations**. Chen, Ricky T. Q.; Rubanova, Yulia; Bettencourt, Jesse et al., 2018. _NeurIPS 2018_. `research · paper · milestone`. [link](https://arxiv.org/abs/1806.07366) · [arXiv:1806.07366](https://arxiv.org/abs/1806.07366)
    Treats a deep network as a continuous dynamical system solved by an ODE solver, uniting numerical ODE methods with deep learning.
+5. **Sparse Identification of Nonlinear Dynamics (SINDy): Sparse Machine Learning Models 5 Years Later!**. Brunton, Steve, 2021. _Steve Brunton (YouTube)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=NxAn0oglMVw)
+   The co-inventor explains SINDy, which finds the few terms of a differential equation that explain measured data.
 
 ---
 

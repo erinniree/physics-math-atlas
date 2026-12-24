@@ -35,22 +35,28 @@ Impetus is a halfway house between Aristotle and Newton: very like momentum, it 
 2. ✅ **The Science of Mechanics in the Middle Ages**. Clagett, Marshall, 1959. _University of Wisconsin Press_. `research · book · survey`. [link](https://archive.org/details/scienceofmechani0000clag)
    Source book with translations and commentary on medieval statics and kinematics: the Merton calculators, Oresme's graphs, Buridan's impetus and their relation to Galileo.
 3. **The Beginnings of Western Science (2nd ed. 2007)**. Lindberg, David C., 1992. _University of Chicago Press_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL3260733W) · ISBN [9780226482316](https://openlibrary.org/isbn/9780226482316)
-   The standard textbook history of science from the Greeks through Islam to the late Middle Ages, explaining how ancient natural philosophy was kept, criticised and handed on to early modern Europe.
+   The standard introductory history of science from the Greeks to 1450: Aristotle's natural philosophy and logic, Greek geometric astronomy, Islamic science, and the medieval Oxford and Paris work on motion, impetus and the possible rotation of the Earth.
 
 ## SHOULD read/watch
 
-1. **Stanford Encyclopedia of Philosophy: John Buridan**. Zupko, Jack, 2002. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/buridan/)
+1. ✅ **Stanford Encyclopedia of Philosophy: John Buridan**. Zupko, Jack, 2002. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/buridan/)
    Buridan's logic and natural philosophy, including his theory of impetus.
-2. **Stanford Encyclopedia of Philosophy: John Philoponus**. Wildberg, Christian; De Robertis, Tommaso, 2003. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/philoponus/)
+2. ✅ **Stanford Encyclopedia of Philosophy: John Philoponus**. Wildberg, Christian; De Robertis, Tommaso, 2003. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/philoponus/)
    Philoponus (6th century) criticised Aristotle's theory of projectile motion and proposed an impressed force, the ancestor of impetus.
-3. **Stanford Encyclopedia of Philosophy: Natural Philosophy in the Islamic World (Arabic and Islamic Natural Philosophy and Natural Science)**. McGinnis, Jon, 2006. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/arabic-islamic-natural/)
+3. ✅ **Stanford Encyclopedia of Philosophy: Natural Philosophy in the Islamic World (Arabic and Islamic Natural Philosophy and Natural Science)**. McGinnis, Jon, 2006. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/arabic-islamic-natural/)
    How thinkers of the Islamic world developed Aristotle's physics, including early ideas of inclination (mayl) that prefigure impetus.
-4. **The Foundations of Modern Science in the Middle Ages**. Grant, Edward, 1996. _Cambridge University Press_. `undergrad · book · critique`. [link](https://archive.org/details/foundationsofmod0000gran)
+4. ✅ **The Foundations of Modern Science in the Middle Ages**. Grant, Edward, 1996. _Cambridge University Press_. `undergrad · book · critique`. [link](https://archive.org/details/foundationsofmod0000gran)
    Argues that medieval universities, translations and natural philosophy laid essential foundations for the scientific revolution, against the image of a scientifically dark Middle Ages.
+5. **Physical Science in the Middle Ages**. Grant, Edward, 1977. _Cambridge University Press_. `intro · textbook · textbook`
+   A short classic on medieval physical science: Buridan's impetus, the Merton calculators' mean speed theorem, Oresme's graphs of qualities and his arguments that a rotating Earth cannot be ruled out.
+6. **God's Philosophers: How the Medieval World Laid the Foundations of Modern Science**. Hannam, James, 2009. _Icon Books_. `popular · popular-book · learning`
+   A lively popular account of medieval natural philosophy, arguing that Grosseteste, Bacon, the Merton calculators, Buridan and Oresme prepared the ground for Galileo.
+7. **The Birth of a New Physics**. Cohen, I. Bernard, 1985. _W. W. Norton (revised ed.)_. `popular · popular-book · learning`
+   A short classic on how Aristotle's physics gave way to Galileo's laws of falling bodies and parabolic projectiles and then to Kepler and Newton, with the key arguments explained step by step.
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **The Origins of Modern Science 1300-1800**. Butterfield, Herbert, 1949. _G. Bell, London_. `popular · book · survey`. [link](https://archive.org/details/originsofmoderns0000herb_p5y6)
+- ✅ **The Origins of Modern Science 1300-1800**. Butterfield, Herbert, 1949. _G. Bell, London_. `popular · book · survey`. [link](https://archive.org/details/originsofmoderns0000herb_p5y6)
 
 </details>
 

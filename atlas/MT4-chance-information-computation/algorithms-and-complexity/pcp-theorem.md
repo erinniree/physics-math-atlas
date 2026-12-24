@@ -8,7 +8,7 @@ _Also known as:_ probabilistically checkable proofs, PCP(log n, 1) = NP
 |---|---|---|---|---|
 | theorem | settled | ★★★★★ | 1992 | Arora, Sanjeev; Safra, Shmuel; Lund, Carsten; Motwani, Rajeev; Sudan, Madhu; Szegedy, Mario; Dinur, Irit |
 
-**Origin work:** [Proof verification and the hardness of approximation problems](https://doi.org/10.1145/278298.278306) (Arora et al., 1998)
+**Origin work:** ✅ [Proof verification and the hardness of approximation problems](https://doi.org/10.1145/278298.278306) (Arora et al., 1998)
 
 ## What it is
 
@@ -33,19 +33,23 @@ Proved in 1992 by Arora, Lund, Motwani, Sudan, Szegedy and Arora-Safra after wor
 
 ## MUST read/watch
 
-1. **Proof verification and the hardness of approximation problems**. Arora, Sanjeev; Lund, Carsten; Motwani, Rajeev et al., 1998. _Journal of the ACM_. `research · paper · origin`. [DOI 10.1145/278298.278306](https://doi.org/10.1145/278298.278306)
+1. ✅ **Proof verification and the hardness of approximation problems**. Arora, Sanjeev; Lund, Carsten; Motwani, Rajeev et al., 1998. _Journal of the ACM_. `research · paper · origin`. [DOI 10.1145/278298.278306](https://doi.org/10.1145/278298.278306)
    Completes the PCP theorem: every proof can be rewritten so a checker reading only a few random bits catches any error. As a consequence many optimisation problems cannot even be approximately solved fast unless P equals NP; Gödel Prize 2001.
-2. **Computational Complexity: A Modern Approach**. Arora, Sanjeev; Barak, Boaz, 2009. _Cambridge University Press (draft free online)_. `grad · textbook · textbook`. [link](https://theory.cs.princeton.edu/complexity/)
-   The standard graduate complexity textbook, covering randomness, interaction, PCP, circuit lower bounds and quantum computation.
+2. ✅ **Computational Complexity: A Modern Approach**. Arora, Sanjeev; Barak, Boaz, 2009. _Cambridge University Press (free draft online)_. `undergrad · textbook · textbook`. [link](https://theory.cs.princeton.edu/complexity/)
+   The standard complexity textbook, with full chapters on interactive proofs, randomized computation and derandomization, expanders and the PCP theorem with hardness of approximation.
 
 ## SHOULD read/watch
 
-1. **Probabilistic checking of proofs: a new characterization of NP**. Arora, Sanjeev; Safra, Shmuel, 1998. _Journal of the ACM_. `research · paper · origin`. [DOI 10.1145/273865.273901](https://doi.org/10.1145/273865.273901)
+1. ✅ **Probabilistic checking of proofs: a new characterization of NP**. Arora, Sanjeev; Safra, Shmuel, 1998. _Journal of the ACM_. `research · paper · origin`. [DOI 10.1145/273865.273901](https://doi.org/10.1145/273865.273901)
    The companion paper that first characterised NP through randomly spot-checkable proofs, a key step toward the full PCP theorem. Shared the 2001 Gödel Prize.
-2. **The PCP theorem by gap amplification**. Dinur, Irit, 2007. _Journal of the ACM_. `research · paper · milestone`. [DOI 10.1145/1236457.1236459](https://doi.org/10.1145/1236457.1236459)
+2. ✅ **The PCP theorem by gap amplification**. Dinur, Irit, 2007. _Journal of the ACM_. `research · paper · milestone`. [DOI 10.1145/1236457.1236459](https://doi.org/10.1145/1236457.1236459)
    A much simpler, combinatorial proof of the PCP theorem using expander graphs to amplify errors step by step. Gödel Prize 2019.
-3. **Some optimal inapproximability results**. Håstad, Johan, 2001. _Journal of the ACM_. `research · paper · milestone`. [DOI 10.1145/502090.502098](https://doi.org/10.1145/502090.502098)
+3. ✅ **Some optimal inapproximability results**. Håstad, Johan, 2001. _Journal of the ACM_. `research · paper · milestone`. [DOI 10.1145/502090.502098](https://doi.org/10.1145/502090.502098)
    Uses the PCP theorem to prove exactly how well problems like MAX-3SAT can be approximated: a random guess is essentially the best possible. Gödel Prize 2011.
+4. 🔒 **Mathematics and Computation: A Theory Revolutionizing Technology and Science**. Wigderson, Avi, 2019. _Princeton University Press (free draft at author's IAS page)_. `undergrad · textbook · learning`. [link](https://www.math.ias.edu/avi/book)
+   An Abel and Turing laureate's broad, mostly non-technical tour of complexity theory: P vs NP, randomness and pseudorandomness, expanders, interactive and zero-knowledge proofs, and the PCP theorem.
+5. **The PCP theorem - Irit Dinur**. Dinur, Irit, 2019. _Institute for Advanced Study (YouTube)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=eIEWMuxt2c8)
+   The author of the combinatorial proof of the PCP theorem explains it: any proof can be rewritten so that checking a few random bits suffices, which is why many problems are hard even to approximate.
 
 ---
 

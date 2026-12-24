@@ -33,22 +33,22 @@ Tunnelling explains radioactive decay and nuclear fusion in the Sun, and powers 
 
 1. ✅ **Zur Quantentheorie des Atomkernes**. Gamow, George, 1928. _Zeitschrift für Physik_. `research · paper · origin`. [DOI 10.1007/bf01343196](https://doi.org/10.1007/bf01343196)
    Explains alpha decay as quantum tunnelling: an alpha particle leaks through an energy wall it classically could not climb. This explained the huge range of half-lives and was one of the first triumphs of quantum mechanics in the nucleus.
-2. **Introduction to Quantum Mechanics (3rd ed.)**. Griffiths, David J.; Schroeter, Darrell F., 2018. _Cambridge University Press_. `undergrad · textbook · textbook`. [DOI 10.1017/9781316995433](https://doi.org/10.1017/9781316995433) · ISBN [9780131118928](https://openlibrary.org/isbn/9780131118928)
+2. ✅ **Introduction to Quantum Mechanics (3rd ed.)**. Griffiths, David J.; Schroeter, Darrell F., 2018. _Cambridge University Press_. `undergrad · textbook · textbook`. [DOI 10.1017/9781316995433](https://doi.org/10.1017/9781316995433) · ISBN [9780131118928](https://openlibrary.org/isbn/9780131118928)
    The most widely used first course in quantum mechanics: clear, friendly, problem-driven, from the Schrödinger equation through spin, identical particles and approximation methods, ending with a short afterword on Bell and interpretation.
 3. ✅ **Energy-Level Quantization in the Zero-Voltage State of a Current-Biased Josephson Junction**. Martinis, John M.; Devoret, Michel H.; Clarke, John, 1985. _Physical Review Letters 55(15), 1543-1546_. `research · paper · experiment`. [DOI 10.1103/physrevlett.55.1543](https://doi.org/10.1103/physrevlett.55.1543)
    Shows that an entire electric circuit, with billions of electrons, behaves as a single quantum object with discrete energy levels and tunnelling. This is the foundation of superconducting qubits and won the 2025 Nobel Prize.
 
 ## SHOULD read/watch
 
-1. **The Nobel Prize in Physics 2025 (Clarke, Devoret, Martinis)**. Nobel Foundation, 2025. _NobelPrize.org_. `popular · encyclopedia · milestone`. [link](https://www.nobelprize.org/prizes/physics/2025/summary/)
+1. ✅ **The Nobel Prize in Physics 2025 (Clarke, Devoret, Martinis)**. Nobel Foundation, 2025. _NobelPrize.org_. `popular · encyclopedia · milestone`. [link](https://www.nobelprize.org/prizes/physics/2025/summary/)
    Prize 'for the discovery of macroscopic quantum mechanical tunnelling and energy quantisation in an electric circuit'; the popular and advanced background documents explain how this led to superconducting quantum computers.
 2. **Quantum Mechanics: Non-Relativistic Theory (Course of Theoretical Physics, Vol. 3)**. Landau, Lev D.; Lifshitz, Evgeny M., 1958. _Pergamon Press_. `grad · textbook · textbook`. [link](https://archive.org/details/quantummechanics0000land_c4s3)
    The classic graduate treatment of non-relativistic quantum mechanics, rich in exactly solved problems on atoms, molecules and scattering.
 3. ✅ **Surface Studies by Scanning Tunneling Microscopy**. Binnig, Gerd; Rohrer, Heinrich; Gerber, Ch. et al., 1982. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.49.57](https://doi.org/10.1103/physrevlett.49.57)
    Introduces the scanning tunnelling microscope, which uses quantum tunnelling of electrons from a sharp tip to image individual atoms on a surface (Nobel 1986).
-4. **New Phenomenon in Narrow Germanium p-n Junctions**. Esaki, Leo, 1958. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.109.603](https://doi.org/10.1103/physrev.109.603)
+4. ✅ **New Phenomenon in Narrow Germanium p-n Junctions**. Esaki, Leo, 1958. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.109.603](https://doi.org/10.1103/physrev.109.603)
    The tunnel diode: electrons quantum-tunnel through a thin p-n junction, the first device based on tunnelling in solids (Nobel 1973).
-5. **Energy Gap in Superconductors Measured by Electron Tunneling**. Giaever, Ivar, 1960. _Physical Review Letters_. `research · paper · experiment`. [DOI 10.1103/physrevlett.5.147](https://doi.org/10.1103/physrevlett.5.147)
+5. ✅ **Energy Gap in Superconductors Measured by Electron Tunneling**. Giaever, Ivar, 1960. _Physical Review Letters_. `research · paper · experiment`. [DOI 10.1103/physrevlett.5.147](https://doi.org/10.1103/physrevlett.5.147)
    Measures the BCS energy gap directly by letting electrons tunnel into a superconductor (Nobel 1973).
 
 ---

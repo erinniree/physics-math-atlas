@@ -38,8 +38,10 @@ HHG turned table-top lasers into sources of extreme ultraviolet light and of att
 
 ## SHOULD read/watch
 
-1. **Observation of a Train of Attosecond Pulses from High Harmonic Generation**. Paul, P. M.; Toma, E. S.; Breger, P. et al., 2001. _Science_. `research · paper · origin`. [DOI 10.1126/science.1059413](https://doi.org/10.1126/science.1059413)
+1. ✅ **Observation of a Train of Attosecond Pulses from High Harmonic Generation**. Paul, P. M.; Toma, E. S.; Breger, P. et al., 2001. _Science_. `research · paper · origin`. [DOI 10.1126/science.1059413](https://doi.org/10.1126/science.1059413)
    Measures a train of light flashes each lasting about 250 attoseconds (billionths of a billionth of a second). These are short enough to film electrons moving in atoms.
+2. **The Nobel Prize in Physics 2023 - Popular science background (attosecond pulses)**. Royal Swedish Academy of Sciences, 2023. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2023/popular-information/)
+   Explains how high-harmonic generation in gases yields attosecond light pulses that can film electron motion (Agostini, Krausz, L'Huillier).
 
 ---
 

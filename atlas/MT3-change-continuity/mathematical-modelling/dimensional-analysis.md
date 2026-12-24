@@ -8,7 +8,7 @@ _Also known as:_ Buckingham pi theorem, similarity, dimensionless numbers
 |---|---|---|---|---|
 | technique | settled | ★☆☆☆☆ | 1914 | Buckingham, Edgar; Rayleigh, Lord; Barenblatt, Grigory I. |
 
-**Origin work:** [On Physically Similar Systems; Illustrations of the Use of Dimensional Equations](https://doi.org/10.1103/PhysRev.4.345) (Buckingham, 1914)
+**Origin work:** ✅ [On Physically Similar Systems; Illustrations of the Use of Dimensional Equations](https://doi.org/10.1103/PhysRev.4.345) (Buckingham, 1914)
 
 ## What it is
 
@@ -30,7 +30,7 @@ It is the modeller's first tool: it predicted the energy of the first atomic bla
 
 ## MUST read/watch
 
-1. **On Physically Similar Systems; Illustrations of the Use of Dimensional Equations**. Buckingham, Edgar, 1914. _Physical Review 4_. `undergrad · paper · origin`. [DOI 10.1103/physrev.4.345](https://doi.org/10.1103/physrev.4.345)
+1. ✅ **On Physically Similar Systems; Illustrations of the Use of Dimensional Equations**. Buckingham, Edgar, 1914. _Physical Review 4_. `undergrad · paper · origin`. [DOI 10.1103/physrev.4.345](https://doi.org/10.1103/physrev.4.345)
    The Buckingham pi theorem: any physical law can be rewritten in terms of a few dimensionless combinations, which lets scientists guess laws, build scale models and reduce experiments.
 2. **Mathematics Applied to Deterministic Problems in the Natural Sciences**. Lin, C. C.; Segel, L. A., 1974. _Macmillan (SIAM Classics reprint 1988)_. `undergrad · textbook · textbook`. [DOI 10.1137/1.9781611971347](https://doi.org/10.1137/1.9781611971347)
    The classic textbook on how to build, scale, simplify and analyse mathematical models of natural phenomena, with perturbation methods and case studies.

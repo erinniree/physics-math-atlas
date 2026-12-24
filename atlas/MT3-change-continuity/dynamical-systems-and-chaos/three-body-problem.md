@@ -40,22 +40,22 @@ Trying to prove the solar system is stable, Poincaré found in 1890 that three-b
    Poincaré's prize memoir on the three-body problem: in correcting an error he found that orbits near certain points tangle in an infinitely complicated way (homoclinic tangles), the first glimpse of chaos, and he invented the geometric, qualitative way of studying differential equations.
 2. **Poincaré and the Three Body Problem**. Barrow-Green, June, 1997. _American Mathematical Society / London Mathematical Society (History of Mathematics 11)_. `undergrad · book · learning`
    The definitive history of King Oscar's prize competition and of the error in Poincaré's memoir whose correction revealed chaos.
-3. **Celestial Encounters: The Origins of Chaos and Stability**. Diacu, Florin; Holmes, Philip, 1996. _Princeton University Press_. `popular · popular-book · learning`. [DOI 10.1515/9780691221830](https://doi.org/10.1515/9780691221830)
+3. ✅ **Celestial Encounters: The Origins of Chaos and Stability**. Diacu, Florin; Holmes, Philip, 1996. _Princeton University Press_. `popular · popular-book · learning`. [DOI 10.1515/9780691221830](https://doi.org/10.1515/9780691221830)
    A readable history of the n-body problem from Newton through Poincaré's prize memoir and KAM to modern chaos, written for non-specialists by two researchers in the field.
 
 ## SHOULD read/watch
 
 1. ✅ **A numerical experiment on the chaotic behaviour of the Solar System**. Laskar, Jacques, 1989. _Nature 338(6212), 237-238_. `research · paper · milestone`. [link](https://ui.adsabs.harvard.edu/abs/1989Natur.338..237L/abstract) · [DOI 10.1038/338237a0](https://doi.org/10.1038/338237a0)
    A 200-million-year computation of all the planets with averaged equations showed the solar system is chaotic: the inner planets' orbits, Earth's included, cannot be predicted beyond a few tens of millions of years.
-2. **Chaotic Evolution of the Solar System**. Sussman, Gerald Jay; Wisdom, Jack, 1992. _Science 257_. `research · paper · milestone`. [DOI 10.1126/science.257.5066.56](https://doi.org/10.1126/science.257.5066.56)
+2. ✅ **Chaotic Evolution of the Solar System**. Sussman, Gerald Jay; Wisdom, Jack, 1992. _Science 257_. `research · paper · milestone`. [DOI 10.1126/science.257.5066.56](https://doi.org/10.1126/science.257.5066.56)
    A 100-million-year integration on a special-purpose computer confirmed that the whole planetary system is chaotic, using symplectic integrators designed for long-time accuracy.
-3. **A remarkable periodic solution of the three-body problem in the case of equal masses**. Chenciner, Alain; Montgomery, Richard, 2000. _Annals of Mathematics 152(3), 881-901_. `research · paper · milestone`. [link](https://arxiv.org/abs/math/0011268) · [DOI 10.2307/2661357](https://doi.org/10.2307/2661357) · [arXiv:math/0011268](https://arxiv.org/abs/math/0011268)
+3. ✅ **A remarkable periodic solution of the three-body problem in the case of equal masses**. Chenciner, Alain; Montgomery, Richard, 2000. _Annals of Mathematics 152(3), 881-901_. `research · paper · milestone`. [link](https://arxiv.org/abs/math/0011268) · [DOI 10.2307/2661357](https://doi.org/10.2307/2661357) · [arXiv:math/0011268](https://arxiv.org/abs/math/0011268)
    Proved the existence of the 'figure-eight' orbit in which three equal masses chase each other along one curve, reviving the search for new periodic solutions with variational methods and computers.
 4. **The existence of noncollision singularities in Newtonian systems**. Xia, Zhihong, 1992. _Annals of Mathematics 135_. `research · paper · milestone`
    Xia showed that five point masses under Newton's gravity can fly off to infinity in finite time without colliding, settling the Painlevé conjecture from 1895.
-5. **Les méthodes nouvelles de la mécanique céleste (3 vols.)**. Poincaré, Henri, 1892. _Gauthier-Villars, Paris, 1892-1899; English transl. AIP 1993_. `research · historical-text · origin`. [link](https://archive.org/details/lesmthodesnouv01poin)
+5. ✅ **Les méthodes nouvelles de la mécanique céleste (3 vols.)**. Poincaré, Henri, 1892. _Gauthier-Villars, Paris, 1892-1899; English transl. AIP 1993_. `research · historical-text · origin`. [link](https://archive.org/details/lesmthodesnouv01poin)
    Poincaré's three-volume treatise turning celestial mechanics into qualitative dynamics: periodic orbits, asymptotic solutions, why perturbation series fail to converge, and integral invariants.
-6. **Solar System Dynamics**. Murray, Carl D.; Dermott, Stanley F., 1999. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/cbo9781139174817](https://doi.org/10.1017/cbo9781139174817)
+6. ✅ **Solar System Dynamics**. Murray, Carl D.; Dermott, Stanley F., 1999. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/cbo9781139174817](https://doi.org/10.1017/cbo9781139174817)
    The standard modern textbook of celestial mechanics: two-body orbits, the restricted three-body problem and Lagrange points, perturbation theory, resonances, tides, rings and chaos.
 7. ✅ **Deterministic Nonperiodic Flow**. Lorenz, Edward N., 1963. _Journal of the Atmospheric Sciences 20(2)_. `research · paper · origin`. [link](https://doi.org/10.1175/1520-0469%281963%29020%3C0130:DNF%3E2.0.CO;2) · [DOI 10.1175/1520-0469(1963)020&lt;0130:dnf&gt;2.0.co;2](https://doi.org/10.1175/1520-0469%281963%29020%3C0130:dnf%3E2.0.co;2)
    Lorenz showed that three simple equations modelling convection have solutions that never repeat and are exquisitely sensitive to initial conditions (the butterfly effect), proving that determinism does not imply predictability and introducing the first strange attractor.
@@ -65,7 +65,7 @@ Trying to prove the solar system is stable, Poincaré found in 1890 that three-b
 <details><summary>Also worth a look (COULD)</summary>
 
 - **Newton's Clock: Chaos in the Solar System**. Peterson, Ivars, 1993. _W. H. Freeman_. `popular · popular-book · learning`
-- **Symplectic maps for the n-body problem**. Wisdom, Jack; Holman, Matthew, 1991. _The Astronomical Journal 102_. `research · paper · milestone`. [DOI 10.1086/115978](https://doi.org/10.1086/115978)
+- ✅ **Symplectic maps for the n-body problem**. Wisdom, Jack; Holman, Matthew, 1991. _The Astronomical Journal 102_. `research · paper · milestone`. [DOI 10.1086/115978](https://doi.org/10.1086/115978)
 
 </details>
 

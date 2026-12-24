@@ -35,14 +35,14 @@ These tools let scientists study relationships in messy data from heredity to ec
    Galton notices that children of very tall parents are tall but less extreme ('regression to the mean') and draws the first regression line; with his later work on correlation it opened statistical study of relationships between variables.
 2. **The History of Statistics: The Measurement of Uncertainty before 1900**. Stigler, Stephen M., 1986. _Harvard University Press_. `intro · book · survey`
    The standard history of how astronomers and social scientists combined observations, from least squares (Legendre, Gauss, Laplace) to Galton's regression and Pearson's correlation.
-3. **The Elements of Statistical Learning (2nd edition)**. Hastie, Trevor; Tibshirani, Robert; Friedman, Jerome, 2009. _Springer_. `grad · textbook · textbook`. [link](https://web.stanford.edu/~hastie/ElemStatLearn/) · [DOI 10.1007/978-0-387-84858-7](https://doi.org/10.1007/978-0-387-84858-7) · ISBN [9780387848570](https://openlibrary.org/isbn/9780387848570)
+3. ✅ **The Elements of Statistical Learning (2nd edition)**. Hastie, Trevor; Tibshirani, Robert; Friedman, Jerome, 2009. _Springer_. `grad · textbook · textbook`. [link](https://web.stanford.edu/~hastie/ElemStatLearn/) · [DOI 10.1007/978-0-387-84858-7](https://doi.org/10.1007/978-0-387-84858-7) · ISBN [9780387848570](https://openlibrary.org/isbn/9780387848570)
    The standard reference on statistical learning: regression, classification, the lasso, trees, boosting, kernels and model assessment, written by statisticians who invented several of these methods; the PDF is free from the authors.
 
 ## SHOULD read/watch
 
 1. ✅ **On the criterion that a given system of deviations from the probable in the case of a correlated system of variables is such that it can be reasonably supposed to have arisen from random sampling**. Pearson, Karl, 1900. _The London, Edinburgh and Dublin Philosophical Magazine_. `research · paper · origin`. [DOI 10.1080/14786440009463897](https://doi.org/10.1080/14786440009463897)
    Introduces the chi-squared test of goodness of fit, the first general significance test: how surprising are the observed counts if a model were true?
-2. **Regression Models and Life-Tables**. Cox, David R., 1972. _Journal of the Royal Statistical Society B_. `research · paper · milestone`. [DOI 10.1111/j.2517-6161.1972.tb00899.x](https://doi.org/10.1111/j.2517-6161.1972.tb00899.x)
+2. ✅ **Regression Models and Life-Tables**. Cox, David R., 1972. _Journal of the Royal Statistical Society B_. `research · paper · milestone`. [DOI 10.1111/j.2517-6161.1972.tb00899.x](https://doi.org/10.1111/j.2517-6161.1972.tb00899.x)
    Introduces the proportional hazards model for survival data, among the most cited statistics papers ever and central to medical research; it was the work honoured by the first International Prize in Statistics (2017).
 3. **Statistical Inference (2nd edition)**. Casella, George; Berger, Roger L., 2002. _Duxbury_. `undergrad · textbook · textbook`
    The standard first-year graduate textbook of mathematical statistics: estimation, sufficiency, likelihood, testing and interval estimation.

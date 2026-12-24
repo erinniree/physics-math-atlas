@@ -39,7 +39,7 @@ They let mathematicians reason precisely about infinite processes and sizes. Ord
 
 1. **Georg Cantor: His Mathematics and Philosophy of the Infinite**. Dauben, Joseph W., 1979. _Harvard University Press_. `undergrad · book · survey`
    The standard intellectual biography of Cantor and the reception of his theory of the infinite.
-2. **Set Theory: The Third Millennium Edition, Revised and Expanded**. Jech, Thomas, 2003. _Springer (Springer Monographs in Mathematics)_. `grad · textbook · textbook`. [DOI 10.1007/3-540-44761-x](https://doi.org/10.1007/3-540-44761-x) · ISBN [9783540440857](https://openlibrary.org/isbn/9783540440857)
+2. ✅ **Set Theory: The Third Millennium Edition, Revised and Expanded**. Jech, Thomas, 2003. _Springer (Springer Monographs in Mathematics)_. `grad · textbook · textbook`. [DOI 10.1007/3-540-44761-x](https://doi.org/10.1007/3-540-44761-x) · ISBN [9783540440857](https://openlibrary.org/isbn/9783540440857)
    The encyclopedic reference for modern set theory: ordinals, cardinals, forcing, large cardinals, descriptive set theory and inner models.
 
 ---

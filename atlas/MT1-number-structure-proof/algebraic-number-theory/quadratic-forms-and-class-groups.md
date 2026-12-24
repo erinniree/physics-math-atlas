@@ -39,7 +39,7 @@ Gauss composition was one of the first appearances of an abstract group and fore
 
 ## SHOULD read/watch
 
-1. **Higher composition laws I: A new view on Gauss composition, and quadratic generalizations**. Bhargava, Manjul, 2004. _Annals of Mathematics_. `research · paper · milestone`. [DOI 10.4007/annals.2004.159.217](https://doi.org/10.4007/annals.2004.159.217)
+1. ✅ **Higher composition laws I: A new view on Gauss composition, and quadratic generalizations**. Bhargava, Manjul, 2004. _Annals of Mathematics_. `research · paper · milestone`. [DOI 10.4007/annals.2004.159.217](https://doi.org/10.4007/annals.2004.159.217)
    Reinterprets Gauss's 200-year-old composition of quadratic forms via 2x2x2 cubes of integers and finds new composition laws; cited for Bhargava's 2014 Fields Medal.
 2. **Essai sur la théorie des nombres**. Legendre, Adrien-Marie, 1798. _Paris: Duprat_. `undergrad · historical-text · origin`
    The first textbook devoted to number theory; introduces the Legendre symbol, states quadratic reciprocity (with a flawed proof) and conjectures the prime number theorem's x/(ln x - 1.08) approximation.

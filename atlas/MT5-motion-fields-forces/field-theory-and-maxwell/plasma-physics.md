@@ -42,7 +42,7 @@ Plasma physics (Langmuir, 1928) is electromagnetism applied to huge numbers of f
    The Lawson criterion: a fusion plasma must be hot enough, dense enough and held long enough to give out more energy than it loses. It is still the yardstick for every fusion machine.
 2. ✅ **Existence of Electromagnetic-Hydrodynamic Waves**. Alfvén, Hannes, 1942. _Nature_. `research · paper · origin`. [DOI 10.1038/150405d0](https://doi.org/10.1038/150405d0)
    Predicts waves that travel along magnetic field lines in a conducting fluid (Alfvén waves), founding magnetohydrodynamics, essential for the Sun, stars and fusion. Nobel Prize 1970.
-3. **On Landau damping**. Mouhot, Clément; Villani, Cédric, 2011. _Acta Mathematica_. `research · paper · origin`. [DOI 10.1007/s11511-011-0068-9](https://doi.org/10.1007/s11511-011-0068-9) · [arXiv:0904.2760](https://arxiv.org/abs/0904.2760)
+3. ✅ **On Landau damping**. Mouhot, Clément; Villani, Cédric, 2011. _Acta Mathematica_. `research · paper · origin`. [DOI 10.1007/s11511-011-0068-9](https://doi.org/10.1007/s11511-011-0068-9) · [arXiv:0904.2760](https://arxiv.org/abs/0904.2760)
    A rigorous proof that waves in a collisionless plasma die out, a physics prediction from 1946.
 4. **Dynamics of the Interplanetary Gas and Magnetic Fields**. Parker, E. N., 1958. _The Astrophysical Journal_. `grad · paper · origin`. [DOI 10.1086/146579](https://doi.org/10.1086/146579)
    Parker predicted the solar wind, a continuous flow of plasma from the Sun, ridiculed at first and soon confirmed (Crafoord 2020).

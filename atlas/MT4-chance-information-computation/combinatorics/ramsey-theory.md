@@ -36,22 +36,22 @@ Ramsey's 1930 logic lemma, Erdős and Szekeres (1935) and van der Waerden (1927)
    While studying logic, Ramsey proved that any large enough structure must contain an orderly part, a lemma that founded Ramsey theory: "complete disorder is impossible".
 2. **Ramsey Theory**. Graham, Ronald L.; Rothschild, Bruce L.; Spencer, Joel H., 1980. _Wiley_. `grad · textbook · textbook`
    The classic monograph on Ramsey theory: Ramsey, van der Waerden, Hales-Jewett and their many relatives.
-3. **An exponential improvement for diagonal Ramsey**. Campos, Marcelo; Griffiths, Simon; Morris, Robert et al., 2023. _arXiv (Annals of Mathematics)_. `research · paper · milestone`. [DOI 10.48550/arxiv.2303.09521](https://doi.org/10.48550/arxiv.2303.09521) · [arXiv:2303.09521](https://arxiv.org/abs/2303.09521)
+3. ✅ **An exponential improvement for diagonal Ramsey**. Campos, Marcelo; Griffiths, Simon; Morris, Robert et al., 2023. _arXiv (Annals of Mathematics)_. `research · paper · milestone`. [DOI 10.48550/arxiv.2303.09521](https://doi.org/10.48550/arxiv.2303.09521) · [arXiv:2303.09521](https://arxiv.org/abs/2303.09521)
    Proves that the Ramsey number R(k) is at most (4 minus a small constant) to the k, the first exponential improvement on the 1935 Erdős-Szekeres bound. Hailed as the biggest Ramsey breakthrough in decades.
 
 ## SHOULD read/watch
 
-1. **A combinatorial problem in geometry**. Erdős, Paul; Szekeres, George, 1935. _Compositio Mathematica_. `research · paper · origin`. [link](http://www.numdam.org/item/CM_1935__2__463_0/)
+1. ✅ **A combinatorial problem in geometry**. Erdős, Paul; Szekeres, George, 1935. _Compositio Mathematica_. `research · paper · origin`. [link](http://www.numdam.org/item/CM_1935__2__463_0/)
    Proves that any large enough set of points in general position contains a convex polygon of a given size (the "happy ending problem") and gives the bound on Ramsey numbers that stood until 2023. It made Ramsey's lemma a central tool.
 2. ✅ **Some remarks on the theory of graphs**. Erdős, Paul, 1947. _Bulletin of the American Mathematical Society_. `research · paper · origin`. [DOI 10.1090/s0002-9904-1947-08785-1](https://doi.org/10.1090/s0002-9904-1947-08785-1)
    Shows that a random colouring of a large network almost surely avoids big one-coloured groups, proving Ramsey numbers grow exponentially without building an example. This birthed the probabilistic method: prove something exists by showing a random choice works.
-3. **Regularity and Positional Games**. Hales, Alfred W.; Jewett, Robert I., 1963. _Transactions of the American Mathematical Society_. `research · paper · milestone`. [DOI 10.1090/s0002-9947-1963-0143712-1](https://doi.org/10.1090/s0002-9947-1963-0143712-1)
+3. ✅ **Regularity and Positional Games**. Hales, Alfred W.; Jewett, Robert I., 1963. _Transactions of the American Mathematical Society_. `research · paper · milestone`. [DOI 10.1090/s0002-9947-1963-0143712-1](https://doi.org/10.1090/s0002-9947-1963-0143712-1)
    The Hales-Jewett theorem: high-dimensional tic-tac-toe can never end in a draw. A powerful abstract Ramsey theorem that implies van der Waerden's theorem.
-4. **After Nearly a Century, a New Limit for Patterns in Graphs**. Quanta Magazine, 2023. _Quanta Magazine_. `popular · popular-book · learning`. [link](https://www.quantamagazine.org/after-nearly-a-century-a-new-limit-for-patterns-in-graphs-20230502/)
+4. ✅ **After Nearly a Century, a New Limit for Patterns in Graphs**. Quanta Magazine, 2023. _Quanta Magazine_. `popular · popular-book · learning`. [link](https://www.quantamagazine.org/after-nearly-a-century-a-new-limit-for-patterns-in-graphs-20230502/)
    A plain-language article explaining Ramsey numbers and the 2023 exponential improvement by Campos, Griffiths, Morris and Sahasrabudhe.
 5. **The Man Who Loved Only Numbers: The Story of Paul Erdős**. Hoffman, Paul, 1998. _Hyperion_. `popular · popular-book · learning`
    A lively biography of Erdős and his world of collaborators, problems and prizes, a good human door into combinatorics.
-6. **Erdős Problems database**. Bloom, Thomas, 2023. _erdosproblems.com_. `research · problem-list · survey`. [link](https://www.erdosproblems.com/)
+6. ✅ **Erdős Problems database**. Bloom, Thomas, 2023. _erdosproblems.com_. `research · problem-list · survey`. [link](https://www.erdosproblems.com/)
    A searchable catalogue of the hundreds of problems Paul Erdős posed, with their status; many are being solved in 2023 to 2026, some with computer and AI assistance.
 
 ---

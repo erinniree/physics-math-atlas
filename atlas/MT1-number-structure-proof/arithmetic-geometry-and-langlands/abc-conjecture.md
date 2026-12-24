@@ -34,15 +34,25 @@ It would imply a large number of other results (an effective Mordell theorem, Fe
 
 1. **Nouvelles approches du "théorème" de Fermat**. Oesterlé, Joseph, 1988. _Séminaire Bourbaki, exposé 694 (Astérisque 161-162)_. `research · paper · origin`
    Bourbaki seminar formulating, with Masser (1985), the abc conjecture and explaining its consequences for Fermat-type equations.
-2. **Inter-universal Teichmüller Theory I: Construction of Hodge Theaters**. Mochizuki, Shinichi, 2021. _Publications of the Research Institute for Mathematical Sciences_. `research · paper · origin`. [DOI 10.4171/prims/57-1-1](https://doi.org/10.4171/prims/57-1-1)
+2. ✅ **Inter-universal Teichmüller Theory I: Construction of Hodge Theaters**. Mochizuki, Shinichi, 2021. _Publications of the Research Institute for Mathematical Sciences_. `research · paper · origin`. [DOI 10.4171/prims/57-1-1](https://doi.org/10.4171/prims/57-1-1)
    First of four papers claiming a proof of the abc conjecture; published in a journal Mochizuki edits, while most experts (after Scholze and Stix) do not accept the proof as complete.
-3. **Why abc is still a conjecture**. Scholze, Peter; Stix, Jakob, 2018. _Manuscript, hosted at University of Bonn_. `research · critique · critique`. [link](https://www.math.uni-bonn.de/people/scholze/WhyABCisStillaConjecture.pdf)
+3. ⚠️ **Why abc is still a conjecture**. Scholze, Peter; Stix, Jakob, 2018. _Manuscript, hosted at University of Bonn_. `research · critique · critique`. [link](https://www.math.uni-bonn.de/people/scholze/WhyABCisStillaConjecture.pdf)
    Scholze and Stix's report after a week of discussions in Kyoto, arguing that a key step (Corollary 3.12) of Mochizuki's claimed proof of abc does not hold; the main reason most experts do not accept the proof.
 
 ## SHOULD read/watch
 
 1. **It's as easy as abc**. Granville, Andrew; Tucker, Thomas J., 2002. _Notices of the American Mathematical Society_. `undergrad · survey · survey`
    An accessible survey of the abc conjecture and the many famous results it would imply.
+2. **abc Conjecture - Numberphile**. Numberphile, 2012. _Numberphile (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=RkBl7WKzzRw)
+   A popular explanation of the abc conjecture, which says that when a + b = c the product of the distinct primes dividing them is rarely much smaller than c.
+3. **Titans of Mathematics Clash Over Epic Proof of ABC Conjecture**. Erica Klarreich, 2018. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/titans-of-mathematics-clash-over-epic-proof-of-abc-conjecture-20180920/)
+   Reports Scholze and Stix's objection to Mochizuki's claimed proof of abc, and why the community does not accept it, a case study in how proofs are judged.
+
+<details><summary>Also worth a look (COULD)</summary>
+
+- **Find your own ABC Conjecture Triple**. Stand-up Maths, 2021. _Stand-up Maths (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=ueEOHk1UzrA)
+
+</details>
 
 ---
 

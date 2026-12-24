@@ -8,7 +8,7 @@ _Also known as:_ Rydberg blockade, tweezer arrays
 |---|---|---|---|---|
 | technique | active-research | ★★★★☆ | 2010 | Saffman, Mark; Lukin, Mikhail; Browaeys, Antoine |
 
-**Origin work:** [Quantum information with Rydberg atoms](https://doi.org/10.1103/RevModPhys.82.2313) (Saffman et al., 2010)
+**Origin work:** ✅ [Quantum information with Rydberg atoms](https://doi.org/10.1103/RevModPhys.82.2313) (Saffman et al., 2010)
 
 ## What it is
 
@@ -31,17 +31,27 @@ Rydberg atoms link the 1890 Rydberg formula to 21st-century quantum computing: a
 
 ## MUST read/watch
 
-1. **Quantum information with Rydberg atoms**. Saffman, Mark; Walker, Thad G.; Mølmer, Klaus, 2010. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.82.2313](https://doi.org/10.1103/revmodphys.82.2313)
+1. ✅ **Quantum information with Rydberg atoms**. Saffman, Mark; Walker, Thad G.; Mølmer, Klaus, 2010. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.82.2313](https://doi.org/10.1103/revmodphys.82.2313)
    Review of how huge, highly excited atoms interact strongly over long distances, enabling gates and quantum simulation.
-2. **Probing many-body dynamics on a 51-atom quantum simulator**. Bernien, Hannes; Schwartz, Sylvain; Keesling, Alexander et al., 2017. _Nature_. `research · paper · milestone`. [DOI 10.1038/nature24622](https://doi.org/10.1038/nature24622)
+2. ✅ **Probing many-body dynamics on a 51-atom quantum simulator**. Bernien, Hannes; Schwartz, Sylvain; Keesling, Alexander et al., 2017. _Nature_. `research · paper · milestone`. [DOI 10.1038/nature24622](https://doi.org/10.1038/nature24622)
    Arrays of single atoms held in optical tweezers and excited to Rydberg states act as a programmable 51-qubit quantum simulator, the start of the neutral-atom quantum computing boom.
 
 ## SHOULD read/watch
 
-1. **An atom-by-atom assembler of defect-free arbitrary two-dimensional atomic arrays**. Barredo, Daniel; de Léséleuc, Sylvain; Lienhard, Vincent et al., 2016. _Science_. `research · paper · milestone`. [DOI 10.1126/science.aah3778](https://doi.org/10.1126/science.aah3778)
+1. ✅ **An atom-by-atom assembler of defect-free arbitrary two-dimensional atomic arrays**. Barredo, Daniel; de Léséleuc, Sylvain; Lienhard, Vincent et al., 2016. _Science_. `research · paper · milestone`. [DOI 10.1126/science.aah3778](https://doi.org/10.1126/science.aah3778)
    Uses moving optical tweezers to arrange single atoms into any chosen pattern, the hardware basis of neutral-atom quantum processors.
 2. **Exploring the Quantum: Atoms, Cavities, and Photons**. Haroche, Serge; Raimond, Jean-Michel, 2006. _Oxford University Press_. `grad · textbook · textbook`
    How single atoms and photons in cavities (and ions in traps) reveal entanglement and decoherence, by a Nobel laureate.
+3. **The Nobel Prize in Physics 2012 - Popular information (controlling single quantum systems)**. Royal Swedish Academy of Sciences, 2012. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2012/popular-information/)
+   Explains Wineland's trapped ions and Haroche's Rydberg atoms with photons in a cavity: measuring and controlling single quantum systems, the road to quantum computers.
+4. **Mikhail Lukin: Programmable quantum simulators based on Rydberg atom arrays**. Lukin, Mikhail, 2019. _YouTube (QuICS)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=fGF93VRAzzs)
+   Talk by Mikhail Lukin on arrays of tweezer-held atoms excited to Rydberg states as programmable quantum simulators.
+
+<details><summary>Also worth a look (COULD)</summary>
+
+- **Neutral Atom Quantum Computers - Concept of Operation**. QuEra Computing, 2025. _YouTube (QuEra Computing)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=JmnZVhQc-H8)
+
+</details>
 
 ---
 

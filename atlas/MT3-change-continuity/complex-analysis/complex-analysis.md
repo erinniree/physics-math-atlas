@@ -74,7 +74,7 @@ _Also linked, but not yet in the atlas:_ `complex-numbers`
    Alternates chapters of gentle mathematics with history to take a general reader all the way to what the Riemann hypothesis says and why random matrices appear.
 6. **The Music of the Primes**. du Sautoy, Marcus, 2003. _Fourth Estate / HarperCollins_. `popular · popular-book · learning`. [link](https://archive.org/details/musicofprimes00marc) · ISBN [9780060935580](https://openlibrary.org/isbn/9780060935580)
    Narrative history of the Riemann hypothesis and the people who chased it, from Gauss to quantum chaos and cryptography.
-7. **The Princeton Companion to Mathematics**. Gowers, Timothy; Barrow-Green, June; Leader, Imre, 2008. _Princeton University Press_. `undergrad · encyclopedia · survey`. [link](https://zbmath.org/5356592) · [DOI 10.1515/9781400830398](https://doi.org/10.1515/9781400830398) · ISBN [9780691118802](https://openlibrary.org/isbn/9780691118802)
+7. ✅ **The Princeton Companion to Mathematics**. Gowers, Timothy; Barrow-Green, June; Leader, Imre, 2008. _Princeton University Press_. `undergrad · encyclopedia · survey`. [link](https://zbmath.org/5356592) · [DOI 10.1515/9781400830398](https://doi.org/10.1515/9781400830398) · ISBN [9780691118802](https://openlibrary.org/isbn/9780691118802)
    A one-volume encyclopedia of modern mathematics by leading mathematicians, with clear articles on geometry, topology, manifolds, knots, Ricci flow and their history. The best single map of the whole subject for a serious amateur.
 8. ✅ **Mathematical Thought from Ancient to Modern Times**. Kline, Morris, 1972. _Oxford University Press_. `intro · book · survey`. [link](https://openlibrary.org/works/OL1947921W) · ISBN [9780195061352](https://openlibrary.org/isbn/9780195061352)
    A comprehensive one-author history of mathematics with long chapters on the calculus, series, differential equations, complex functions and the rigorization of analysis.
@@ -82,12 +82,12 @@ _Also linked, but not yet in the atlas:_ `complex-numbers`
    The standard one-volume toolkit of mathematics for physics students: series, matrices, vector calculus, Fourier methods and differential equations.
 10. ✅ **Zur Theorie der Überlagerungsflächen**. Ahlfors, Lars, 1935. _Acta Mathematica_. `research · paper · origin`. [DOI 10.1007/bf02420945](https://doi.org/10.1007/bf02420945)
    Ahlfors gave a geometric theory of covering surfaces that explained Nevanlinna's theory of how often complex functions take each value; cited for the first Fields Medal.
-11. **18.04 Complex Variables with Applications (Spring 2018)**. Orloff, Jeremy, 2018. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/)
+11. ✅ **18.04 Complex Variables with Applications (Spring 2018)**. Orloff, Jeremy, 2018. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/)
    Calculus with complex numbers: analytic functions, contour integrals and residues, with applications to physics and engineering. Shows why complex numbers are a practical tool rather than a curiosity.
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **The Chicago Undergraduate Mathematics Bibliography**. University of Chicago students, 1998. _mirror at OCF Berkeley_. `undergrad · lecture-notes · learning`. [link](https://www.ocf.berkeley.edu/~abhishek/chicmath.htm)
+- ✅ **The Chicago Undergraduate Mathematics Bibliography**. University of Chicago students, 1998. _mirror at OCF Berkeley_. `undergrad · lecture-notes · learning`. [link](https://www.ocf.berkeley.edu/~abhishek/chicmath.htm)
 
 </details>
 

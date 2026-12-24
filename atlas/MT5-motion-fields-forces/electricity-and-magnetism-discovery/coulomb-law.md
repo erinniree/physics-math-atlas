@@ -42,9 +42,9 @@ Coulomb's torsion-balance measurements (1785) made electricity a precise mathema
    Berkeley Physics Course volume 2: introduces magnetism as a consequence of relativity applied to electric charges, a beautiful physical insight; ideal for strong first-year students.
 2. **A History of the Theories of Aether and Electricity**. Whittaker, Edmund T., 1910. _Longmans, Green (enlarged 2 vols. 1951-1953)_. `grad · book · survey`. [link](https://openlibrary.org/works/OL1317804W)
    The classic, detailed history of electricity, magnetism and optics from Descartes to the electron and relativity; still the standard reference (its later volume's treatment of Einstein is famously controversial).
-3. **8.02 Physics II: Electricity and Magnetism (Walter Lewin video lectures, recorded 2002)**. Lewin, Walter, 2007. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/8-02-physics-ii-electricity-and-magnetism-spring-2007/)
+3. 🔗 **8.02 Physics II: Electricity and Magnetism (Walter Lewin video lectures, recorded 2002)**. Lewin, Walter, 2007. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/8-02-physics-ii-electricity-and-magnetism-spring-2007/)
    MIT's first-year electricity and magnetism course; Lewin's 36 lectures (also at videolectures.net) are famous for spectacular demonstrations.
-4. **MIT 8.02 Electricity and Magnetism, Spring 2002 (36 lectures)**. Lewin, Walter, 2002. _videolectures.net / MIT_. `intro · video · learning`. [link](https://videolectures.net/mit802s02_electricity_magnetism)
+4. 🔗 **MIT 8.02 Electricity and Magnetism, Spring 2002 (36 lectures)**. Lewin, Walter, 2002. _videolectures.net / MIT_. `intro · video · learning`. [link](https://videolectures.net/mit802s02_electricity_magnetism)
    Video recordings of Lewin's legendary demonstration-rich E&M lectures.
 5. **Electricity in the 17th and 18th Centuries: A Study of Early Modern Physics**. Heilbron, John L., 1979. _University of California Press_. `grad · book · survey`
    The standard history of early electrical science from Gilbert to Coulomb.

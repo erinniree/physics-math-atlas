@@ -38,11 +38,11 @@ It disproved the belief, based on von Neumann's 1932 proof, that hidden variable
 
 ## SHOULD read/watch
 
-1. **A Suggested Interpretation of the Quantum Theory in Terms of "Hidden" Variables. II**. Bohm, David, 1952. _Physical Review 85(2), 180-193_. `research · paper · origin`. [DOI 10.1103/physrev.85.180](https://doi.org/10.1103/physrev.85.180)
+1. ✅ **A Suggested Interpretation of the Quantum Theory in Terms of "Hidden" Variables. II**. Bohm, David, 1952. _Physical Review 85(2), 180-193_. `research · paper · origin`. [DOI 10.1103/physrev.85.180](https://doi.org/10.1103/physrev.85.180)
    Second part: applies the pilot-wave theory to measurement, showing how apparent collapse arises.
-2. **Quantum equilibrium and the origin of absolute uncertainty**. Dürr, Detlef; Goldstein, Sheldon; Zanghì, Nino, 1992. _Journal of Statistical Physics 67, 843-907_. `research · paper · milestone`. [DOI 10.1007/bf01049004](https://doi.org/10.1007/bf01049004)
+2. ✅ **Quantum equilibrium and the origin of absolute uncertainty**. Dürr, Detlef; Goldstein, Sheldon; Zanghì, Nino, 1992. _Journal of Statistical Physics 67, 843-907_. `research · paper · milestone`. [DOI 10.1007/bf01049004](https://doi.org/10.1007/bf01049004)
    Shows how the Born rule's probabilities emerge in Bohmian mechanics from a 'quantum equilibrium' of particle positions; the standard modern foundation of the pilot-wave programme.
-3. **Bohmian Mechanics**. Goldstein, Sheldon, 2025. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/qm-bohm/)
+3. ✅ **Bohmian Mechanics**. Goldstein, Sheldon, 2025. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/qm-bohm/)
    Authoritative overview of the pilot-wave theory: its equations, how it solves the measurement problem, and its non-locality.
 4. **Quantum Theory at the Crossroads: Reconsidering the 1927 Solvay Conference**. Bacciagaluppi, Guido; Valentini, Antony, 2009. _Cambridge University Press_. `grad · book · survey`. [link](https://arxiv.org/abs/quant-ph/0609184) · [arXiv:quant-ph/0609184](https://arxiv.org/abs/quant-ph/0609184) · ISBN [9780521814218](https://openlibrary.org/isbn/9780521814218)
    Translates and analyses the famous 1927 Solvay conference, showing that de Broglie's pilot-wave theory and Schrödinger's wave view were serious rivals to the Copenhagen view, not cranks.
@@ -52,7 +52,7 @@ It disproved the belief, based on von Neumann's 1932 proof, that hidden variable
    A crisp guide for non-specialists to what quantum theory says about reality, comparing pilot waves, collapse and many worlds.
 7. **What Is Real? The Unfinished Quest for the Meaning of Quantum Physics**. Becker, Adam, 2018. _Basic Books_. `popular · popular-book · critique`
    History of the fight over what quantum mechanics means, from Bohr and Einstein to Bell, Bohm and Everett, critical of the Copenhagen orthodoxy.
-8. **On the Problem of Hidden Variables in Quantum Mechanics**. Bell, John S., 1966. _Reviews of Modern Physics 38(3), 447-452_. `research · paper · critique`. [DOI 10.1103/revmodphys.38.447](https://doi.org/10.1103/revmodphys.38.447)
+8. ✅ **On the Problem of Hidden Variables in Quantum Mechanics**. Bell, John S., 1966. _Reviews of Modern Physics 38(3), 447-452_. `research · paper · critique`. [DOI 10.1103/revmodphys.38.447](https://doi.org/10.1103/revmodphys.38.447)
    Bell shows that von Neumann's famous no-hidden-variables proof rests on an unreasonable assumption, and proves a contextuality theorem close to Kochen-Specker's.
 
 ---

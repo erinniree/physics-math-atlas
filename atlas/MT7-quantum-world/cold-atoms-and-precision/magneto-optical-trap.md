@@ -37,11 +37,11 @@ The MOT is the standard first step of almost every cold-atom experiment, atomic 
 
 ## SHOULD read/watch
 
-1. **Nobel Lecture: Laser cooling and trapping of neutral atoms**. Phillips, William D., 1998. _Reviews of Modern Physics_. `undergrad · survey · survey`. [DOI 10.1103/revmodphys.70.721](https://doi.org/10.1103/revmodphys.70.721)
+1. ✅ **Nobel Lecture: Laser cooling and trapping of neutral atoms**. Phillips, William D., 1998. _Reviews of Modern Physics_. `undergrad · survey · survey`. [DOI 10.1103/revmodphys.70.721](https://doi.org/10.1103/revmodphys.70.721)
    The clearest overview of laser cooling: Zeeman slowing, optical molasses, the surprise of sub-Doppler temperatures and the road to atomic clocks.
 2. **Laser Cooling and Trapping**. Metcalf, Harold J.; van der Straten, Peter, 1999. _Springer_. `grad · textbook · textbook`
    The standard monograph on the mechanisms of laser cooling and atom trapping.
-3. **The Nobel Prize in Physics 1997: Popular information (laser cooling and trapping)**. Royal Swedish Academy of Sciences, 1997. _NobelPrize.org_. `popular · popular-book · learning`. [link](https://www.nobelprize.org/prizes/physics/1997/popular-information/)
+3. ⚠️ **The Nobel Prize in Physics 1997: Popular information (laser cooling and trapping)**. Royal Swedish Academy of Sciences, 1997. _NobelPrize.org_. `popular · popular-book · learning`. [link](https://www.nobelprize.org/prizes/physics/1997/summary/)
    Short non-technical explanation of how laser light cools and traps atoms.
 
 ---

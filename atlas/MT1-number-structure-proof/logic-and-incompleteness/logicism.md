@@ -37,9 +37,9 @@ Logicism produced modern logic itself, but Russell’s paradox wrecked Frege’s
 
 ## SHOULD read/watch
 
-1. **Gottlob Frege**. Stanford Encyclopedia of Philosophy, 1995. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/frege/)
+1. ✅ **Gottlob Frege**. Stanford Encyclopedia of Philosophy, 1995. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/frege/)
    Frege’s life and work: the invention of modern logic and the logicist programme.
-2. **Principia Mathematica**. Stanford Encyclopedia of Philosophy, 1996. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/principia-mathematica/)
+2. ✅ **Principia Mathematica**. Stanford Encyclopedia of Philosophy, 1996. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/principia-mathematica/)
    Guide to Whitehead and Russell’s system, its notation and its influence.
 3. **Logicomix: An Epic Search for Truth**. Doxiadis, Apostolos; Papadimitriou, Christos H., 2009. _Bloomsbury_. `popular · popular-book · learning`
    A graphic novel telling the story of Russell’s quest for certain foundations, with Frege, Hilbert and Gödel as characters.

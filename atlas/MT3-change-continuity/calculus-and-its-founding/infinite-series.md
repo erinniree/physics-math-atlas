@@ -34,7 +34,7 @@ Newton and Euler treated power series as 'infinite polynomials' and used them to
 
 ## MUST read/watch
 
-1. ✅ **Introductio in analysin infinitorum**. Euler, Leonhard, 1748. _Marcum-Michaelem Bousquet, Lausanne (English: Introduction to Analysis of the Infinite, trans. J. Blanton, Springer 1988)_. `undergrad · historical-text · origin`. [link](https://openlibrary.org/works/OL8059251W) · ISBN [9780387971322](https://openlibrary.org/isbn/9780387971322)
+1. **Introductio in analysin infinitorum**. Euler, Leonhard, 1748. _Marcum-Michaelem Bousquet, Lausanne (English: Introduction to Analysis of the Infinite, trans. J. Blanton, Springer 1988)_. `undergrad · historical-text · origin`. [link](https://openlibrary.org/works/OL8059251W) · ISBN [9780387971322](https://openlibrary.org/isbn/9780387971322)
    Euler made the function, not the curve, the central object of analysis, and developed exponentials, logarithms and trigonometric functions through infinite series and products, including the formula linking the exponential with sine and cosine. Often called the most influential textbook since Euclid.
 2. **The Calculus Gallery: Masterpieces from Newton to Lebesgue**. Dunham, William, 2005. _Princeton University Press_. `intro · popular-book · learning`. [link](https://openlibrary.org/works/OL2040047W) · ISBN [9780691184548](https://openlibrary.org/isbn/9780691184548)
    Thirteen landmark theorems of analysis, from Newton's series to Lebesgue's integral, explained through the original arguments; an excellent guided tour for a curious reader with school calculus.
@@ -48,7 +48,7 @@ Newton and Euler treated power series as 'infinite polynomials' and used them to
 3. ✅ **Cours d'analyse de l'École royale polytechnique. Ire partie: Analyse algébrique**. Cauchy, Augustin-Louis, 1821. _Debure frères, Paris_. `undergrad · historical-text · origin`. [link](https://archive.org/details/coursdanalysedel00cauc)
    Cauchy's lectures put calculus on the idea of a limit: continuity, convergence of series and the 'Cauchy criterion' are defined precisely here for the first time in a textbook. It is the founding document of rigorous analysis.
 4. **A Radical Approach to Real Analysis**. Bressoud, David M., 1994. _Mathematical Association of America_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL14861748W) · ISBN [9780883857014](https://openlibrary.org/isbn/9780883857014)
-   Starts from the crisis Fourier series created in 1807 and develops real analysis as the answer to it; the best book for seeing why analysis looks the way it does.
+   Teaches real analysis through the crises that forced it, Fourier series that broke the old calculus, and shows how Cauchy, Dirichlet, Riemann and Weierstrass rebuilt calculus on precise statements about numbers.
 5. **Théorie des fonctions analytiques**. Lagrange, Joseph-Louis, 1797. _Imprimerie de la République, Paris_. `undergrad · historical-text · milestone`
    Lagrange tried to rid calculus of infinitesimals by defining derivatives through power-series expansions; the attempt failed but introduced the prime notation f'(x) and the remainder term of Taylor's theorem, and it set the problem that Cauchy later solved.
 6. **Essence of Calculus (video series)**. Sanderson, Grant (3Blue1Brown), 2017. _3Blue1Brown (YouTube)_. `popular · video · learning`. [link](https://3blue1brown.com/topics/calculus)

@@ -86,11 +86,11 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
 | 1 | [The Laws of Thermodynamics: A Very Short Introduction](https://openlibrary.org/works/OL15588367W) — Atkins | 2010 | popular | popular-book | [The laws of thermodynamics](thermodynamics-laws.md), [Third law of thermodynamics (Nernst heat theorem)](third-law-of-thermodynamics.md) |
-| 2 | [The Most Misunderstood Concept in Physics](https://www.youtube.com/watch?v=DxL2HoqLbyA) — Veritasium (Muller | 2023 | popular | video | [Carnot cycle and the Carnot limit on efficiency](carnot-cycle.md), [Second law of thermodynamics](second-law-of-thermodynamics.md), [Entropy](entropy.md) |
+| 2 | ✅ [The Most Misunderstood Concept in Physics](https://www.youtube.com/watch?v=DxL2HoqLbyA) — Veritasium (Muller | 2023 | popular | video | [Carnot cycle and the Carnot limit on efficiency](carnot-cycle.md), [Second law of thermodynamics](second-law-of-thermodynamics.md), [Entropy](entropy.md) |
 | 3 | ✅ [On the mechanical equivalent of heat](https://doi.org/10.1098/rstl.1850.0004) — Joule | 1850 | undergrad | historical-text | [Conservation of energy and the mechanical equivalent of heat](conservation-of-energy.md) |
 | 4 | [Thermodynamics and an Introduction to Thermostatistics](https://openlibrary.org/works/OL5476988W) — Callen | 1985 | undergrad | textbook | [Second law of thermodynamics](second-law-of-thermodynamics.md), [The laws of thermodynamics](thermodynamics-laws.md), [Free energy and thermodynamic potentials](thermodynamic-potentials.md) |
 | 5 | [An Introduction to Thermal Physics](https://openlibrary.org/isbn/9780201380279) — Schroeder | 2000 | undergrad | textbook | [Absolute (Kelvin) temperature](absolute-temperature.md), [First law of thermodynamics](first-law-of-thermodynamics.md), [Chemical potential](chemical-potential.md) |
-| 6 | [Statistical Mechanics: Entropy, Order Parameters, and Complexity](https://sethna.lassp.cornell.edu/statistical_mechanics_entropy_order_parameters_and_complexity) — Sethna | 2006 | undergrad | textbook | [Entropy](entropy.md) |
+| 6 | ✅ [Statistical Mechanics: Entropy, Order Parameters, and Complexity](https://sethna.lassp.cornell.edu/statistical_mechanics_entropy_order_parameters_and_complexity) — Sethna | 2006 | undergrad | textbook | [Entropy](entropy.md) |
 | 7 | ✅ [Reflexions sur la puissance motrice du feu et sur les machines propres a developper cette puissance](https://www.gutenberg.org/ebooks/78610) — Carnot | 1824 | research | historical-text | [Carnot cycle and the Carnot limit on efficiency](carnot-cycle.md) |
 | 8 | ✅ [Uber die Erhaltung der Kraft](https://repositum.tuwien.at/handle/20.500.12708/223063) — Helmholtz | 1847 | research | historical-text | [Conservation of energy and the mechanical equivalent of heat](conservation-of-energy.md) |
 | 9 | On an Absolute Thermometric Scale founded on Carnot's Theory of the Motive Power of Heat — Thomson | 1848 | research | paper | [Absolute (Kelvin) temperature](absolute-temperature.md) |
@@ -109,7 +109,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | [First law of thermodynamics](first-law-of-thermodynamics.md) | law | 1850 | ★★☆☆☆ | settled | 2 | 2 |
 | [Second law of thermodynamics](second-law-of-thermodynamics.md) | law | 1850 | ★★☆☆☆ | settled | 3 | 5 |
 | [The laws of thermodynamics](thermodynamics-laws.md) | law | 1850 | ★★☆☆☆ | settled | 3 | 14 |
-| [Entropy](entropy.md) | structure | 1865 | ★★☆☆☆ | settled | 3 | 28 |
+| [Entropy](entropy.md) | structure | 1865 | ★★☆☆☆ | settled | 3 | 29 |
 | [Chemical potential](chemical-potential.md) | structure | 1876 | ★★★☆☆ | settled | 2 | 2 |
 | [Free energy and thermodynamic potentials](thermodynamic-potentials.md) | technique | 1876 | ★★★☆☆ | settled | 2 | 2 |
 | [Gibbs phase rule](gibbs-phase-rule.md) | theorem | 1876 | ★★★☆☆ | settled | 1 | 1 |

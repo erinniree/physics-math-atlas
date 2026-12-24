@@ -91,7 +91,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 7 | ✅ [Black hole explosions?](https://doi.org/10.1038/248030a0) — Hawking | 1974 | grad | paper | [Hawking radiation](hawking-radiation.md) |
 | 8 | [General Relativity](https://openlibrary.org/isbn/9780226870335) — Wald | 1984 | grad | textbook | [Singularity theorems (Penrose, Hawking-Penrose)](singularity-theorems.md), [No-hair theorem (black-hole uniqueness)](no-hair-theorem.md) |
 | 9 | [Spacetime and Geometry: An Introduction to General Relativity](https://openlibrary.org/isbn/9780805387322) — Carroll | 2004 | grad | textbook | [Schwarzschild solution](schwarzschild-solution.md), [Black holes and event horizons](black-holes.md) |
-| 10 | [The entropy of Hawking radiation](https://arxiv.org/abs/2006.06872) — Almheiri et al. | 2021 | grad | survey | [Black-hole information paradox](black-hole-information-paradox.md) |
+| 10 | ✅ [The entropy of Hawking radiation](https://arxiv.org/abs/2006.06872) — Almheiri et al. | 2021 | grad | survey | [Black-hole information paradox](black-hole-information-paradox.md) |
 | 11 | ✅ [Gravitational Field of a Spinning Mass as an Example of Algebraically Special Metrics](https://doi.org/10.1103/PhysRevLett.11.237) — Kerr | 1963 | research | paper | [Kerr solution (spinning black holes)](kerr-solution.md) |
 | 12 | ✅ [Gravitational Collapse and Space-Time Singularities](https://doi.org/10.1103/PhysRevLett.14.57) — Penrose | 1965 | research | paper | [Singularity theorems (Penrose, Hawking-Penrose)](singularity-theorems.md) |
 | 13 | ✅ [Event Horizons in Static Vacuum Space-Times](https://doi.org/10.1103/PhysRev.164.1776) — Israel | 1967 | research | paper | [No-hair theorem (black-hole uniqueness)](no-hair-theorem.md) |
@@ -101,9 +101,9 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 17 | ✅ [The Four Laws of Black Hole Mechanics](https://doi.org/10.1007/BF01645742) — Bardeen et al. | 1973 | research | paper | [Black-hole thermodynamics and entropy](black-hole-thermodynamics.md) |
 | 18 | ✅ [Particle Creation by Black Holes](https://doi.org/10.1007/BF02345020) — Hawking | 1975 | research | paper | [Hawking radiation](hawking-radiation.md), [Black-hole information paradox](black-hole-information-paradox.md) |
 | 19 | ✅ [Breakdown of predictability in gravitational collapse](https://doi.org/10.1103/PhysRevD.14.2460) — Hawking | 1976 | research | paper | [Black-hole information paradox](black-hole-information-paradox.md) |
-| 20 | [The Global Nonlinear Stability of the Minkowski Space](https://doi.org/10.1515/9781400863174) — Christodoulou and Klainerman | 1993 | research | book | [Stability of black holes and of Minkowski space](black-hole-stability.md) |
-| 21 | [The Kerr metric](https://doi.org/10.1088/0264-9381/32/12/124006) — Teukolsky | 2015 | research | survey | [Kerr solution (spinning black holes)](kerr-solution.md) |
-| 22 | [Kerr stability for small angular momentum](https://arxiv.org/abs/2104.11857) — Klainerman and Szeftel | 2021 | research | paper | [Stability of black holes and of Minkowski space](black-hole-stability.md) |
+| 20 | ✅ [The Global Nonlinear Stability of the Minkowski Space](https://doi.org/10.1515/9781400863174) — Christodoulou and Klainerman | 1993 | research | book | [Stability of black holes and of Minkowski space](black-hole-stability.md) |
+| 21 | ✅ [The Kerr metric](https://doi.org/10.1088/0264-9381/32/12/124006) — Teukolsky | 2015 | research | survey | [Kerr solution (spinning black holes)](kerr-solution.md) |
+| 22 | ✅ [Kerr stability for small angular momentum](https://arxiv.org/abs/2104.11857) — Klainerman and Szeftel | 2021 | research | paper | [Stability of black holes and of Minkowski space](black-hole-stability.md) |
 
 ## Concepts
 
@@ -111,12 +111,12 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 |---|---|---|---|---|---|---|
 | [Schwarzschild solution](schwarzschild-solution.md) | discovery | 1916 | ★★★☆☆ | settled | 3 | 3 |
 | [Black holes and event horizons](black-holes.md) | discovery | 1939 | ★★★☆☆ | settled | 4 | 29 |
-| [Kerr solution (spinning black holes)](kerr-solution.md) | discovery | 1963 | ★★★★☆ | settled | 2 | 6 |
+| [Kerr solution (spinning black holes)](kerr-solution.md) | discovery | 1963 | ★★★★☆ | settled | 2 | 11 |
 | [Singularity theorems (Penrose, Hawking-Penrose)](singularity-theorems.md) | theorem | 1965 | ★★★★★ | active-research | 3 | 8 |
-| [No-hair theorem (black-hole uniqueness)](no-hair-theorem.md) | theorem | 1967 | ★★★★☆ | settled | 2 | 5 |
-| [Black-hole thermodynamics and entropy](black-hole-thermodynamics.md) | theory | 1973 | ★★★★☆ | settled | 3 | 11 |
+| [No-hair theorem (black-hole uniqueness)](no-hair-theorem.md) | theorem | 1967 | ★★★★☆ | settled | 2 | 7 |
+| [Black-hole thermodynamics and entropy](black-hole-thermodynamics.md) | theory | 1973 | ★★★★☆ | settled | 3 | 14 |
 | [Hawking radiation](hawking-radiation.md) | discovery | 1974 | ★★★★★ | settled | 3 | 8 |
 | [Black-hole information paradox](black-hole-information-paradox.md) | problem | 1976 | ★★★★★ | active-research | 4 | 10 |
-| [Stability of black holes and of Minkowski space](black-hole-stability.md) | theorem | 1993 | ★★★★★ | active-research | 2 | 2 |
+| [Stability of black holes and of Minkowski space](black-hole-stability.md) | theorem | 1993 | ★★★★★ | active-research | 2 | 3 |
 
 **Badges.** ✅ verified: an outside database (Crossref, OpenAlex, arXiv, Open Library, YouTube) or the page itself confirmed the title · 🔗 reachable: the link opens but the title was not machine-confirmed · 🔒 the site refuses automated checks, open it yourself · ⚠️ unverified: treat as a lead, not a citation · no badge: not checked yet (or the check services did not answer; rerun `tools/verify.py --retry-failed`).

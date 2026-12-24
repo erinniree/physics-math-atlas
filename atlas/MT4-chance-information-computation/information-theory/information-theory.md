@@ -50,16 +50,16 @@ It is the theory behind the digital age (phones, internet, storage) and gives a 
    Founded information theory: it defines information as reduction of uncertainty, measures it in bits (entropy), and proves that data can be compressed down to its entropy and sent reliably over a noisy channel at any rate below its capacity. Almost all of digital communication rests on it.
 2. **Elements of Information Theory**. Cover, Thomas M.; Thomas, Joy A., 1991. _Wiley_. `grad · textbook · textbook`. [link](https://archive.org/details/elementsofinform0000cove) · ISBN [9780471062592](https://openlibrary.org/isbn/9780471062592)
    The standard textbook of information theory: entropy, data compression, channel capacity, rate-distortion, network information theory and links to statistics and gambling.
-3. **Information Theory, Inference, and Learning Algorithms**. MacKay, David J. C., 2003. _Cambridge University Press (free online)_. `grad · textbook · textbook`. [link](http://www.inference.phy.cam.ac.uk/mackay/itila/) · ISBN [9780521642989](https://openlibrary.org/isbn/9780521642989)
-   A lively, free textbook that teaches information theory, coding and Bayesian inference together, showing they are one subject; with MacKay's recorded Cambridge lectures.
+3. ✅ **Information Theory, Inference, and Learning Algorithms**. MacKay, David J. C., 2003. _Cambridge University Press (free online)_. `grad · textbook · textbook`. [link](http://www.inference.phy.cam.ac.uk/mackay/itila/) · ISBN [9780521642989](https://openlibrary.org/isbn/9780521642989)
+   A free, beautifully written textbook covering Shannon's source and channel coding theorems, relative entropy, LDPC and turbo codes, and Monte Carlo methods including MCMC.
 
 ## SHOULD read/watch
 
-1. **Transmission of Information**. Hartley, Ralph V. L., 1928. _Bell System Technical Journal_. `research · paper · origin`. [DOI 10.1002/j.1538-7305.1928.tb01236.x](https://doi.org/10.1002/j.1538-7305.1928.tb01236.x)
+1. ✅ **Transmission of Information**. Hartley, Ralph V. L., 1928. _Bell System Technical Journal_. `research · paper · origin`. [DOI 10.1002/j.1538-7305.1928.tb01236.x](https://doi.org/10.1002/j.1538-7305.1928.tb01236.x)
    Proposes measuring information by the logarithm of the number of possible messages, the direct precursor of Shannon's entropy.
-2. **Communication in the Presence of Noise**. Shannon, Claude E., 1949. _Proceedings of the IRE_. `research · paper · milestone`. [DOI 10.1109/jrproc.1949.232969](https://doi.org/10.1109/jrproc.1949.232969)
+2. ✅ **Communication in the Presence of Noise**. Shannon, Claude E., 1949. _Proceedings of the IRE_. `research · paper · milestone`. [DOI 10.1109/jrproc.1949.232969](https://doi.org/10.1109/jrproc.1949.232969)
    Proves the sampling theorem and the capacity formula for a band-limited channel with Gaussian noise, the Shannon-Hartley law that sets the speed limit for every modem and phone link.
-3. **Communication Theory of Secrecy Systems**. Shannon, Claude E., 1949. _Bell System Technical Journal_. `research · paper · origin`. [DOI 10.1002/j.1538-7305.1949.tb00928.x](https://doi.org/10.1002/j.1538-7305.1949.tb00928.x)
+3. ✅ **Communication Theory of Secrecy Systems**. Shannon, Claude E., 1949. _Bell System Technical Journal_. `research · paper · origin`. [DOI 10.1002/j.1538-7305.1949.tb00928.x](https://doi.org/10.1002/j.1538-7305.1949.tb00928.x)
    Brings information theory to cryptography and proves that the one-time pad is perfectly secret, founding mathematical cryptography.
 4. ✅ **Irreversibility and Heat Generation in the Computing Process**. Landauer, Rolf, 1961. _IBM Journal of Research and Development_. `research · paper · origin`. [DOI 10.1147/rd.53.0183](https://doi.org/10.1147/rd.53.0183)
    Landauer's principle: erasing one bit of information must release a minimum amount of heat. 'Information is physical' links Shannon entropy to thermodynamic entropy.

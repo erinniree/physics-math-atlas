@@ -8,7 +8,7 @@ _Also known as:_ price of anarchy, PPAD, mechanism design, complexity of equilib
 |---|---|---|---|---|
 | framework | active-research | ★★★★☆ | 2002 | Papadimitriou, Christos; Koutsoupias, Elias; Roughgarden, Tim; Tardos, Éva; Nisan, Noam; Daskalakis, Constantinos |
 
-**Origin work:** [How bad is selfish routing?](https://doi.org/10.1145/506147.506153) (Roughgarden and Tardos, 2002)
+**Origin work:** ✅ [How bad is selfish routing?](https://doi.org/10.1145/506147.506153) (Roughgarden and Tardos, 2002)
 
 ## What it is
 
@@ -30,16 +30,16 @@ _Nothing listed yet._
 
 ## MUST read/watch
 
-1. **Algorithmic Game Theory**. Nisan, Noam; Roughgarden, Tim; Tardos, Éva et al., 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://www.cs.cmu.edu/~sandholm/cs15-892F13/algorithmic-game-theory.pdf)
+1. 🔗 **Algorithmic Game Theory**. Nisan, Noam; Roughgarden, Tim; Tardos, Éva et al., 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://www.cs.cmu.edu/~sandholm/cs15-892F13/algorithmic-game-theory.pdf)
    The founding textbook of algorithmic game theory: equilibria computation, mechanism design, price of anarchy.
-2. **The Complexity of Computing a Nash Equilibrium**. Daskalakis, Constantinos; Goldberg, Paul W.; Papadimitriou, Christos H., 2009. _SIAM Journal on Computing_. `research · paper · milestone`. [DOI 10.1137/070699652](https://doi.org/10.1137/070699652)
+2. ✅ **The Complexity of Computing a Nash Equilibrium**. Daskalakis, Constantinos; Goldberg, Paul W.; Papadimitriou, Christos H., 2009. _SIAM Journal on Computing_. `research · paper · milestone`. [DOI 10.1137/070699652](https://doi.org/10.1137/070699652)
    Shows that finding a Nash equilibrium is PPAD-complete, so probably no fast algorithm exists: if computers cannot find equilibria, markets may not either. Kalai Prize 2008.
 
 ## SHOULD read/watch
 
-1. **How bad is selfish routing?**. Roughgarden, Tim; Tardos, Éva, 2002. _Journal of the ACM_. `research · paper · milestone`. [DOI 10.1145/506147.506153](https://doi.org/10.1145/506147.506153)
+1. ✅ **How bad is selfish routing?**. Roughgarden, Tim; Tardos, Éva, 2002. _Journal of the ACM_. `research · paper · milestone`. [DOI 10.1145/506147.506153](https://doi.org/10.1145/506147.506153)
    Measures the "price of anarchy": how much worse traffic gets when every driver picks their own fastest route rather than following a planner (at most 4/3 for linear delays). Gödel Prize 2012.
-2. **Twenty Lectures on Algorithmic Game Theory**. Roughgarden, Tim, 2016. _Cambridge University Press_. `undergrad · textbook · learning`. [link](https://timroughgarden.org/books.html)
+2. ✅ **Twenty Lectures on Algorithmic Game Theory**. Roughgarden, Tim, 2016. _Cambridge University Press_. `undergrad · textbook · learning`. [link](https://timroughgarden.org/books.html)
    A short course turning Roughgarden's Stanford lectures (with free videos) into an approachable introduction.
 
 ---

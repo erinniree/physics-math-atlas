@@ -121,7 +121,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 6 | [Principles of Optics (7th ed.)](https://openlibrary.org/works/OL717864W) — Born and Wolf | 1999 | grad | textbook | [Huygens' principle (Huygens-Fresnel principle)](huygens-principle.md), [Wave optics: interference and diffraction](wave-optics.md), [The diffraction limit and super-resolution microscopy](diffraction-limit-and-microscopy.md) |
 | 7 | [Introduction to Fourier Optics (3rd ed.)](https://openlibrary.org/works/OL3008985W) — Goodman | 2005 | grad | textbook | [Holography](holography.md) |
 | 8 | Plasmonics: Fundamentals and Applications — Maier | 2007 | grad | textbook | [Plasmonics and surface plasmons](plasmonics.md) |
-| 9 | [Photonic Crystals: Molding the Flow of Light (2nd ed.)](http://ab-initio.mit.edu/book/) — Joannopoulos et al. | 2008 | grad | textbook | [Photonic crystals and photonic band gaps](photonic-crystals.md) |
+| 9 | 🔗 [Photonic Crystals: Molding the Flow of Light (2nd ed.)](http://ab-initio.mit.edu/book/) — Joannopoulos et al. | 2008 | grad | textbook | [Photonic crystals and photonic band gaps](photonic-crystals.md) |
 | 10 | [Principles of Nano-Optics (2nd ed.)](https://openlibrary.org/works/OL21404599W) — Novotny and Hecht | 2012 | grad | textbook | [Optical tweezers and optical trapping](optical-trapping.md) |
 | 11 | [Nonlinear Optics (4th ed.)](https://openlibrary.org/works/OL4079855W) — Boyd | 2020 | grad | textbook | [Nonlinear optics](nonlinear-optics.md) |
 | 12 | 🔗 [Kitab al-Manazir (Book of Optics); Latin ed. Opticae Thesaurus (1572)](https://archive.org/details/bub_gb_V27nL0HJd78C) — (Alhazen) | 1021 | research | historical-text | [Geometric optics: rays, reflection and refraction](ray-optics-and-refraction.md) |
@@ -132,21 +132,21 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 17 | 🔗 [Oeuvres complètes d'Augustin Fresnel (incl. Mémoire sur la diffraction de la lumière, 1818)](https://archive.org/details/oeuvrescomplte02fresuoft) — Fresnel | 1866 | research | historical-text | [Polarisation of light](polarization-of-light.md) |
 | 18 | ✅ [Beiträge zur Theorie des Mikroskops und der mikroskopischen Wahrnehmung](https://doi.org/10.1007/BF02956173) — Abbe | 1873 | research | paper | [The diffraction limit and super-resolution microscopy](diffraction-limit-and-microscopy.md) |
 | 19 | ✅ [A New Microscopic Principle](https://doi.org/10.1038/161777a0) — Gabor | 1948 | research | paper | [Holography](holography.md) |
-| 20 | [Plasma Losses by Fast Electrons in Thin Films](https://doi.org/10.1103/PhysRev.106.874) — Ritchie | 1957 | research | paper | [Plasmonics and surface plasmons](plasmonics.md) |
+| 20 | ✅ [Plasma Losses by Fast Electrons in Thin Films](https://doi.org/10.1103/PhysRev.106.874) — Ritchie | 1957 | research | paper | [Plasmonics and surface plasmons](plasmonics.md) |
 | 21 | ✅ [Generation of Optical Harmonics](https://doi.org/10.1103/PhysRevLett.7.118) — Franken et al. | 1961 | research | paper | [Nonlinear optics](nonlinear-optics.md) |
 | 22 | ✅ [The Quantum Theory of Optical Coherence](https://doi.org/10.1103/PhysRev.130.2529) — Glauber | 1963 | research | paper | [Coherence of light and the start of quantum optics](optical-coherence.md) |
 | 23 | ✅ [Dielectric-Fibre Surface Waveguides for Optical Frequencies](https://doi.org/10.1049/piee.1966.0189) — Kao and Hockham | 1966 | research | paper | [Optical fibres and fibre communication](fiber-optics.md) |
-| 24 | [Charge Coupled Semiconductor Devices](https://doi.org/10.1002/j.1538-7305.1970.tb01790.x) — Boyle and Smith | 1970 | research | paper | [Optoelectronics: LEDs and image sensors](optoelectronics.md) |
+| 24 | ✅ [Charge Coupled Semiconductor Devices](https://doi.org/10.1002/j.1538-7305.1970.tb01790.x) — Boyle and Smith | 1970 | research | paper | [Optoelectronics: LEDs and image sensors](optoelectronics.md) |
 | 25 | ✅ [Compression of Amplified Chirped Optical Pulses](https://doi.org/10.1016/0030-4018%2885%2990151-8) — Strickland and Mourou | 1985 | research | paper | [Ultrafast optics: chirped pulses, frequency combs and attosecond light](ultrafast-and-attosecond-optics.md) |
 | 26 | ✅ [Observation of a single-beam gradient force optical trap for dielectric particles](https://doi.org/10.1364/OL.11.000288) — Ashkin et al. | 1986 | research | paper | [Optical tweezers and optical trapping](optical-trapping.md) |
 | 27 | ✅ [Inhibited Spontaneous Emission in Solid-State Physics and Electronics](https://doi.org/10.1103/PhysRevLett.58.2059) — Yablonovitch | 1987 | research | paper | [Photonic crystals and photonic band gaps](photonic-crystals.md) |
 | 28 | ✅ [Breaking the Diffraction Resolution Limit by Stimulated Emission: Stimulated-Emission-Depletion Fluorescence Microscopy](https://doi.org/10.1364/OL.19.000780) — Hell and Wichmann | 1994 | research | paper | [The diffraction limit and super-resolution microscopy](diffraction-limit-and-microscopy.md) |
-| 29 | [Negative Refraction Makes a Perfect Lens](https://doi.org/10.1103/PhysRevLett.85.3966) — Pendry | 2000 | research | paper | [Metamaterials, negative refraction and transformation optics](metamaterials-and-transformation-optics.md) |
-| 30 | [Observation of a Train of Attosecond Pulses from High Harmonic Generation](https://doi.org/10.1126/science.1059413) — Paul et al. | 2001 | research | paper | [Ultrafast optics: chirped pulses, frequency combs and attosecond light](ultrafast-and-attosecond-optics.md) |
-| 31 | [Controlling Electromagnetic Fields](https://doi.org/10.1126/science.1125907) — Pendry et al. | 2006 | research | paper | [Metamaterials, negative refraction and transformation optics](metamaterials-and-transformation-optics.md) |
-| 32 | [Possible Realization of Directional Optical Waveguides in Photonic Crystals with Broken Time-Reversal Symmetry](https://doi.org/10.1103/PhysRevLett.100.013904) — Haldane and Raghu | 2008 | research | paper | [Topological photonics](topological-photonics.md) |
-| 33 | [Topological Photonics](https://doi.org/10.1103/RevModPhys.91.015006) — Ozawa et al. | 2019 | research | survey | [Topological photonics](topological-photonics.md) |
-| 34 | [Optical frequency metrology](https://doi.org/10.1038/416233a) — Udem et al. | 2002 | survey | paper | [Ultrafast optics: chirped pulses, frequency combs and attosecond light](ultrafast-and-attosecond-optics.md) |
+| 29 | ✅ [Negative Refraction Makes a Perfect Lens](https://doi.org/10.1103/PhysRevLett.85.3966) — Pendry | 2000 | research | paper | [Metamaterials, negative refraction and transformation optics](metamaterials-and-transformation-optics.md) |
+| 30 | ✅ [Observation of a Train of Attosecond Pulses from High Harmonic Generation](https://doi.org/10.1126/science.1059413) — Paul et al. | 2001 | research | paper | [Ultrafast optics: chirped pulses, frequency combs and attosecond light](ultrafast-and-attosecond-optics.md) |
+| 31 | ✅ [Controlling Electromagnetic Fields](https://doi.org/10.1126/science.1125907) — Pendry et al. | 2006 | research | paper | [Metamaterials, negative refraction and transformation optics](metamaterials-and-transformation-optics.md) |
+| 32 | ✅ [Possible Realization of Directional Optical Waveguides in Photonic Crystals with Broken Time-Reversal Symmetry](https://doi.org/10.1103/PhysRevLett.100.013904) — Haldane and Raghu | 2008 | research | paper | [Topological photonics](topological-photonics.md) |
+| 33 | ✅ [Topological Photonics](https://doi.org/10.1103/RevModPhys.91.015006) — Ozawa et al. | 2019 | research | survey | [Topological photonics](topological-photonics.md) |
+| 34 | ✅ [Optical frequency metrology](https://doi.org/10.1038/416233a) — Udem et al. | 2002 | survey | paper | [Ultrafast optics: chirped pulses, frequency combs and attosecond light](ultrafast-and-attosecond-optics.md) |
 
 ## Concepts
 
@@ -161,15 +161,15 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | [Polarisation of light](polarization-of-light.md) | discovery | 1808 | ★★☆☆☆ | settled | 2 | 8 |
 | [The diffraction limit and super-resolution microscopy](diffraction-limit-and-microscopy.md) | law | 1873 | ★★★☆☆ | active-research | 3 | 5 |
 | [Holography](holography.md) | technique | 1948 | ★★★☆☆ | settled | 2 | 4 |
-| [Plasmonics and surface plasmons](plasmonics.md) | structure | 1957 | ★★★★☆ | active-research | 2 | 3 |
+| [Plasmonics and surface plasmons](plasmonics.md) | structure | 1957 | ★★★★☆ | active-research | 2 | 5 |
 | [Nonlinear optics](nonlinear-optics.md) | theory | 1961 | ★★★★☆ | settled | 2 | 7 |
-| [Coherence of light and the start of quantum optics](optical-coherence.md) | theory | 1963 | ★★★★☆ | settled | 2 | 2 |
+| [Coherence of light and the start of quantum optics](optical-coherence.md) | theory | 1963 | ★★★★☆ | settled | 2 | 3 |
 | [Optical fibres and fibre communication](fiber-optics.md) | technique | 1966 | ★★☆☆☆ | settled | 2 | 5 |
 | [Optoelectronics: LEDs and image sensors](optoelectronics.md) | technique | 1970 | ★★★☆☆ | settled | 2 | 2 |
 | [Ultrafast optics: chirped pulses, frequency combs and attosecond light](ultrafast-and-attosecond-optics.md) | technique | 1985 | ★★★★☆ | active-research | 3 | 6 |
 | [Optical tweezers and optical trapping](optical-trapping.md) | technique | 1986 | ★★★☆☆ | settled | 2 | 2 |
 | [Photonic crystals and photonic band gaps](photonic-crystals.md) | structure | 1987 | ★★★★☆ | active-research | 2 | 2 |
-| [Metamaterials, negative refraction and transformation optics](metamaterials-and-transformation-optics.md) | structure | 2000 | ★★★★☆ | active-research | 2 | 3 |
-| [Topological photonics](topological-photonics.md) | discovery | 2008 | ★★★★★ | active-research | 2 | 4 |
+| [Metamaterials, negative refraction and transformation optics](metamaterials-and-transformation-optics.md) | structure | 2000 | ★★★★☆ | active-research | 2 | 4 |
+| [Topological photonics](topological-photonics.md) | discovery | 2008 | ★★★★★ | active-research | 2 | 5 |
 
 **Badges.** ✅ verified: an outside database (Crossref, OpenAlex, arXiv, Open Library, YouTube) or the page itself confirmed the title · 🔗 reachable: the link opens but the title was not machine-confirmed · 🔒 the site refuses automated checks, open it yourself · ⚠️ unverified: treat as a lead, not a citation · no badge: not checked yet (or the check services did not answer; rerun `tools/verify.py --retry-failed`).

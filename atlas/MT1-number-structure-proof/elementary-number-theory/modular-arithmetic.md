@@ -54,7 +54,7 @@ Congruences let you reason about huge or infinite questions by checking finitely
 
 ## SHOULD read/watch
 
-1. **An Introduction to the Theory of Numbers**. Hardy, G. H.; Wright, E. M., 2008. _Oxford University Press (6th ed., revised by D. R. Heath-Brown and J. H. Silverman; 1st ed. 1938)_. `undergrad · textbook · textbook`. [link](https://india.oup.com/product/an-introduction-to-the-theory-of-numbers-sixth-edition-9780199219865) · ISBN [9780199219865](https://openlibrary.org/isbn/9780199219865)
+1. ✅ **An Introduction to the Theory of Numbers**. Hardy, G. H.; Wright, E. M., 2008. _Oxford University Press (6th ed., revised by D. R. Heath-Brown and J. H. Silverman; 1st ed. 1938)_. `undergrad · textbook · textbook`. [link](https://india.oup.com/product/an-introduction-to-the-theory-of-numbers-sixth-edition-9780199219865) · ISBN [9780199219865](https://openlibrary.org/isbn/9780199219865)
    The classic tour of elementary and analytic number theory since 1938: primes, congruences, continued fractions, partitions, transcendence; the 6th edition adds elliptic curves.
 2. **Number Theory Revealed: A Masterclass**. Granville, Andrew, 2019. _American Mathematical Society_. `undergrad · textbook · textbook`
    A modern undergraduate textbook by a leading analytic number theorist that links elementary topics to current research themes.
@@ -64,14 +64,14 @@ Congruences let you reason about huge or infinite questions by checking finitely
    Biography of Ramanujan and his collaboration with Hardy, conveying partitions, modular forms and the culture of Cambridge mathematics.
 5. ✅ **A method for obtaining digital signatures and public-key cryptosystems**. Rivest, Ronald L.; Shamir, Adi; Adleman, Leonard, 1978. _Communications of the ACM_. `undergrad · paper · origin`. [DOI 10.1145/359340.359342](https://doi.org/10.1145/359340.359342)
    The RSA system: security rests on the fact that multiplying two big primes is easy but factoring the product is hard. Turned pure number theory (Fermat-Euler theorem) into the backbone of internet security; Turing Award 2002.
-6. **6.042J Mathematics for Computer Science (Fall 2010)**. Leighton, Tom; Dijk, Marten van, 2010. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/)
+6. ✅ **6.042J Mathematics for Computer Science (Fall 2010)**. Leighton, Tom; Dijk, Marten van, 2010. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/)
    An introduction to proofs, counting, number theory, graphs and discrete probability, with a free textbook. A friendly route into proof-based mathematics for people coming from computing.
-7. **Numberphile (YouTube channel)**. Haran, Brady, 2011. _YouTube_. `popular · video · learning`. [link](https://www.youtube.com/@numberphile)
+7. ✅ **Numberphile (YouTube channel)**. Haran, Brady, 2011. _YouTube_. `popular · video · learning`. [link](https://www.youtube.com/@numberphile)
    Brady Haran's interviews with mathematicians on numbers, primes and famous problems; a gateway to the culture of mathematics.
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **Richard E. Borcherds (YouTube channel: lecture courses in algebra, number theory, Lie groups)**. Borcherds, Richard E., 2020. _YouTube_. `grad · video · learning`. [link](https://www.youtube.com/@richarde.borcherds7998)
+- 🔗 **Richard E. Borcherds (YouTube channel: lecture courses in algebra, number theory, Lie groups)**. Borcherds, Richard E., 2020. _YouTube_. `grad · video · learning`. [link](https://www.youtube.com/@richarde.borcherds7998)
 
 </details>
 

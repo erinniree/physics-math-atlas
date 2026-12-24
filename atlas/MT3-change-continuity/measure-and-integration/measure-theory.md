@@ -8,7 +8,7 @@ _Also known as:_ Lebesgue measure, sigma-algebra, Borel measure
 |---|---|---|---|---|
 | framework | settled | ★★★★☆ | 1902 | Borel, Émile; Lebesgue, Henri; Carathéodory, Constantin |
 
-**Origin work:** [Intégrale, longueur, aire (thèse)](https://doi.org/10.1007/BF02420592) (Lebesgue, 1902)
+**Origin work:** ✅ [Intégrale, longueur, aire (thèse)](https://doi.org/10.1007/BF02420592) (Lebesgue, 1902)
 
 ## What it is
 
@@ -41,7 +41,7 @@ It gave analysis an integral strong enough to handle limits, and in 1933 Kolmogo
 
 ## MUST read/watch
 
-1. **Intégrale, longueur, aire (thèse)**. Lebesgue, Henri, 1902. _Annali di Matematica Pura ed Applicata (3) 7, 231-359_. `research · paper · origin`. [DOI 10.1007/bf02420592](https://doi.org/10.1007/bf02420592)
+1. ✅ **Intégrale, longueur, aire (thèse)**. Lebesgue, Henri, 1902. _Annali di Matematica Pura ed Applicata (3) 7, 231-359_. `research · paper · origin`. [DOI 10.1007/bf02420592](https://doi.org/10.1007/bf02420592)
    Lebesgue's thesis defines the measure of sets and the integral that now bears his name, and proves that limits and integrals can be exchanged under mild conditions. It is the foundation of modern analysis and probability.
 2. **Real Analysis: Measure Theory, Integration, and Hilbert Spaces (Princeton Lectures in Analysis III)**. Stein, Elias M.; Shakarchi, Rami, 2005. _Princeton University Press_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A1081.28001) · ISBN [9780691113869](https://openlibrary.org/isbn/9780691113869)
    A motivated introduction to Lebesgue measure and integration and Hilbert spaces, always tied back to the Fourier-analysis problems that created them.
@@ -58,7 +58,7 @@ It gave analysis an integral strong enough to handle limits, and in 1933 Kolmogo
    A historically motivated introduction to measure and the Lebesgue integral, following the problems from Riemann to Lebesgue that forced the new theory.
 4. **Real and Complex Analysis**. Rudin, Walter, 1966. _McGraw-Hill (3rd ed. 1987)_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0142.01701)
    'Big Rudin', the standard graduate text that develops measure theory, Lp and Hilbert spaces, and complex analysis as one unified subject.
-5. **The Princeton Companion to Mathematics**. Gowers, Timothy; Barrow-Green, June; Leader, Imre, 2008. _Princeton University Press_. `undergrad · encyclopedia · survey`. [link](https://zbmath.org/5356592) · [DOI 10.1515/9781400830398](https://doi.org/10.1515/9781400830398) · ISBN [9780691118802](https://openlibrary.org/isbn/9780691118802)
+5. ✅ **The Princeton Companion to Mathematics**. Gowers, Timothy; Barrow-Green, June; Leader, Imre, 2008. _Princeton University Press_. `undergrad · encyclopedia · survey`. [link](https://zbmath.org/5356592) · [DOI 10.1515/9781400830398](https://doi.org/10.1515/9781400830398) · ISBN [9780691118802](https://openlibrary.org/isbn/9780691118802)
    A one-volume encyclopedia of modern mathematics by leading mathematicians, with clear articles on geometry, topology, manifolds, knots, Ricci flow and their history. The best single map of the whole subject for a serious amateur.
 6. ✅ **Grundbegriffe der Wahrscheinlichkeitsrechnung (Foundations of the Theory of Probability)**. Kolmogorov, Andrey N., 1933. _Springer, Berlin (Ergebnisse der Mathematik)_. `grad · historical-text · origin`. [DOI 10.1007/978-3-642-49888-6](https://doi.org/10.1007/978-3-642-49888-6) · ISBN [9783642495960](https://openlibrary.org/isbn/9783642495960)
    A 62-page book that put probability on rigorous footing using measure theory: probability is a measure of total mass one, random variables are measurable functions, and conditional expectation is defined in general. Answered part of Hilbert's sixth problem and is the basis of all modern probability.

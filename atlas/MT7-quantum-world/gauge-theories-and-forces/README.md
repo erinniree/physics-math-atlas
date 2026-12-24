@@ -120,14 +120,14 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 1 | ✅ [Gauge Theories of the Forces between Elementary Particles](https://doi.org/10.1038/scientificamerican0680-104) — 't Hooft | 1980 | popular | survey | [Gauge theory](gauge-theory.md) |
 | 2 | [The Lightness of Being: Mass, Ether, and the Unification of Forces](https://archive.org/details/lightnessofbeing0000wilc) — Wilczek | 2008 | popular | popular-book | [Asymptotic freedom](asymptotic-freedom.md), [Quantum chromodynamics](quantum-chromodynamics.md), [Colour confinement](color-confinement.md) |
 | 3 | The Particle at the End of the Universe: How the Hunt for the Higgs Boson Leads Us to the Edge of a New World — Carroll | 2012 | popular | popular-book | [Higgs mechanism](higgs-mechanism.md) |
-| 4 | [Introduction to Elementary Particles (2nd revised edition)](https://www.wiley-vch.de/en/areas-interest/natural-sciences/introduction-to-elementary-particles-978-3-527-40601-2) — Griffiths | 2008 | undergrad | textbook | [Fermi's theory of the weak interaction](fermi-theory-weak-interaction.md), [Yukawa's meson theory of the nuclear force](yukawa-meson-theory.md) |
+| 4 | ✅ [Introduction to Elementary Particles (2nd revised edition)](https://www.wiley-vch.de/en/areas-interest/natural-sciences/introduction-to-elementary-particles-978-3-527-40601-2) — Griffiths | 2008 | undergrad | textbook | [Fermi's theory of the weak interaction](fermi-theory-weak-interaction.md), [Yukawa's meson theory of the nuclear force](yukawa-meson-theory.md) |
 | 5 | ✅ [Question of Parity Conservation in Weak Interactions](https://doi.org/10.1103/PhysRev.104.254) — Lee and Yang | 1956 | grad | paper | [Parity violation](parity-violation.md) |
 | 6 | [An Introduction to Quantum Field Theory](https://openlibrary.org/isbn/9780201503975) — Peskin and Schroeder | 1995 | grad | textbook | [Yang-Mills theory](yang-mills-theory.md) |
-| 7 | [Nobel Lecture: A confrontation with infinity](https://doi.org/10.1103/RevModPhys.72.333) — 't Hooft | 2000 | grad | survey | [Renormalisability of gauge theories](renormalizability-of-gauge-theories.md) |
+| 7 | ✅ [Nobel Lecture: A confrontation with infinity](https://doi.org/10.1103/RevModPhys.72.333) — 't Hooft | 2000 | grad | survey | [Renormalisability of gauge theories](renormalizability-of-gauge-theories.md) |
 | 8 | [Quantum Field Theory in a Nutshell](https://openlibrary.org/isbn/9780691010199) — Zee | 2003 | grad | textbook | [Gauge theory](gauge-theory.md) |
-| 9 | [Nobel Lecture: Spontaneous symmetry breaking in particle physics: A case of cross fertilization](https://doi.org/10.1103/RevModPhys.81.1015) — Nambu | 2009 | grad | survey | [Spontaneous symmetry breaking](spontaneous-symmetry-breaking.md) |
-| 10 | [Quantum Chromodynamics on the Lattice: An Introductory Presentation](https://doi.org/10.1007/978-3-642-01850-3) — Gattringer and Lang | 2010 | grad | textbook | [Lattice gauge theory and lattice QCD](lattice-gauge-theory.md) |
-| 11 | [Quantum Field Theory and the Standard Model](https://www.cambridge.org/us/9781107034730) — Schwartz | 2014 | grad | textbook | [Gauge theory](gauge-theory.md), [Quantum chromodynamics](quantum-chromodynamics.md) |
+| 9 | ✅ [Nobel Lecture: Spontaneous symmetry breaking in particle physics: A case of cross fertilization](https://doi.org/10.1103/RevModPhys.81.1015) — Nambu | 2009 | grad | survey | [Spontaneous symmetry breaking](spontaneous-symmetry-breaking.md) |
+| 10 | ✅ [Quantum Chromodynamics on the Lattice: An Introductory Presentation](https://doi.org/10.1007/978-3-642-01850-3) — Gattringer and Lang | 2010 | grad | textbook | [Lattice gauge theory and lattice QCD](lattice-gauge-theory.md) |
+| 11 | 🔒 [Quantum Field Theory and the Standard Model](https://www.cambridge.org/us/9781107034730) — Schwartz | 2014 | grad | textbook | [Gauge theory](gauge-theory.md), [Quantum chromodynamics](quantum-chromodynamics.md) |
 | 12 | ✅ [Versuch einer Theorie der ?-Strahlen. I](https://doi.org/10.1007/BF01351864) — Fermi | 1934 | research | paper | [Fermi's theory of the weak interaction](fermi-theory-weak-interaction.md) |
 | 13 | ✅ [On the Interaction of Elementary Particles. I](https://doi.org/10.11429/ppmsj1919.17.0_48) — Yukawa | 1935 | research | paper | [Yukawa's meson theory of the nuclear force](yukawa-meson-theory.md) |
 | 14 | ✅ [Conservation of Isotopic Spin and Isotopic Gauge Invariance](https://doi.org/10.1103/PhysRev.96.191) — Yang and Mills | 1954 | research | paper | [Gauge theory](gauge-theory.md), [Yang-Mills theory](yang-mills-theory.md) |
@@ -148,9 +148,9 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 29 | ✅ [Reliable Perturbative Results for Strong Interactions?](https://doi.org/10.1103/PhysRevLett.30.1346) — Politzer | 1973 | research | paper | [Asymptotic freedom](asymptotic-freedom.md), [Quantum chromodynamics](quantum-chromodynamics.md) |
 | 30 | ✅ [Ultraviolet Behavior of Non-Abelian Gauge Theories](https://doi.org/10.1103/PhysRevLett.30.1343) — Gross and Wilczek | 1973 | research | paper | [Asymptotic freedom](asymptotic-freedom.md), [Quantum chromodynamics](quantum-chromodynamics.md) |
 | 31 | ✅ [Confinement of quarks](https://doi.org/10.1103/PhysRevD.10.2445) — Wilson | 1974 | research | paper | [Colour confinement](color-confinement.md), [Lattice gauge theory and lattice QCD](lattice-gauge-theory.md) |
-| 32 | [Monte Carlo study of quantized SU(2) gauge theory](https://doi.org/10.1103/PhysRevD.21.2308) — Creutz | 1980 | research | paper | [Colour confinement](color-confinement.md) |
-| 33 | [Quantum Yang-Mills Theory (Clay Millennium Prize problem description)](https://www.arthurjaffe.com/Assets/pdf/QuantumYangMillsWebRevised.pdf) — Jaffe and Witten | 2000 | research | problem-list | [Yang-Mills existence and mass gap](yang-mills-mass-gap.md) |
-| 34 | [Ab Initio Determination of Light Hadron Masses](https://doi.org/10.1126/science.1163233) — Dürr | 2008 | research | paper | [Lattice gauge theory and lattice QCD](lattice-gauge-theory.md) |
+| 32 | ✅ [Monte Carlo study of quantized SU(2) gauge theory](https://doi.org/10.1103/PhysRevD.21.2308) — Creutz | 1980 | research | paper | [Colour confinement](color-confinement.md) |
+| 33 | 🔗 [Quantum Yang-Mills Theory (Clay Millennium Prize problem description)](https://www.arthurjaffe.com/Assets/pdf/QuantumYangMillsWebRevised.pdf) — Jaffe and Witten | 2000 | research | problem-list | [Yang-Mills existence and mass gap](yang-mills-mass-gap.md) |
+| 34 | ✅ [Ab Initio Determination of Light Hadron Masses](https://doi.org/10.1126/science.1163233) — Dürr | 2008 | research | paper | [Lattice gauge theory and lattice QCD](lattice-gauge-theory.md) |
 
 ## Concepts
 
@@ -163,13 +163,13 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | [Parity violation](parity-violation.md) | discovery | 1956 | ★★☆☆☆ | settled | 2 | 3 |
 | [V minus A theory of the weak force](v-a-theory.md) | theory | 1958 | ★★★☆☆ | settled | 2 | 2 |
 | [Spontaneous symmetry breaking](spontaneous-symmetry-breaking.md) | framework | 1961 | ★★★★☆ | settled | 3 | 12 |
-| [Higgs mechanism](higgs-mechanism.md) | theory | 1964 | ★★★★☆ | settled | 4 | 9 |
+| [Higgs mechanism](higgs-mechanism.md) | theory | 1964 | ★★★★☆ | settled | 4 | 10 |
 | [Electroweak unification](electroweak-unification.md) | theory | 1967 | ★★★★☆ | settled | 4 | 14 |
 | [Renormalisability of gauge theories](renormalizability-of-gauge-theories.md) | theorem | 1971 | ★★★★★ | settled | 3 | 5 |
 | [Asymptotic freedom](asymptotic-freedom.md) | discovery | 1973 | ★★★★☆ | settled | 3 | 6 |
 | [Quantum chromodynamics](quantum-chromodynamics.md) | theory | 1973 | ★★★★☆ | settled | 5 | 12 |
 | [Colour confinement](color-confinement.md) | problem | 1974 | ★★★★★ | open-problem | 3 | 3 |
-| [Lattice gauge theory and lattice QCD](lattice-gauge-theory.md) | technique | 1974 | ★★★★★ | active-research | 3 | 4 |
-| [Yang-Mills existence and mass gap](yang-mills-mass-gap.md) | problem | 2000 | ★★★★★ | open-problem | 1 | 4 |
+| [Lattice gauge theory and lattice QCD](lattice-gauge-theory.md) | technique | 1974 | ★★★★★ | active-research | 3 | 6 |
+| [Yang-Mills existence and mass gap](yang-mills-mass-gap.md) | problem | 2000 | ★★★★★ | open-problem | 1 | 6 |
 
 **Badges.** ✅ verified: an outside database (Crossref, OpenAlex, arXiv, Open Library, YouTube) or the page itself confirmed the title · 🔗 reachable: the link opens but the title was not machine-confirmed · 🔒 the site refuses automated checks, open it yourself · ⚠️ unverified: treat as a lead, not a citation · no badge: not checked yet (or the check services did not answer; rerun `tools/verify.py --retry-failed`).

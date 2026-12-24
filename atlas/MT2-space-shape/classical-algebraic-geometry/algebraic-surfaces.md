@@ -42,6 +42,14 @@ Surfaces are where new phenomena first appear (blowing up points, exceptional cu
    The complex-analytic approach to algebraic geometry: Kähler manifolds, Hodge theory, Riemann surfaces and Jacobians, algebraic surfaces, residues. The standard reference for the transcendental side of the subject.
 2. **Le superficie algebriche**. Enriques, Federigo, 1949. _Zanichelli, Bologna_. `research · historical-text · milestone`
    Enriques' summing-up of the Italian school's classification of algebraic surfaces, brilliant in intuition but criticised for gaps in rigour, which prompted Zariski's and Weil's rebuilding of foundations.
+3. 🔗 **Algebraic geometry 1 Introduction**. Borcherds, Richard E., 2020. _Richard E Borcherds (YouTube)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=JZKDmTIFR7A)
+   First lecture of a free undergraduate-level course on classical algebraic geometry: varieties, the Zariski topology, curves, surfaces and singularities.
+4. ⚠️ **Undergraduate Algebraic Geometry**. Reid, Miles, 1988. _Cambridge University Press (LMS Student Texts 12)_. `undergrad · textbook · textbook`
+   A short, witty student introduction to varieties and the Zariski topology, ending with an essay on the history of the subject from the Italian school to Weil, Zariski and Grothendieck.
+5. **A brief overview of the Minimal Model Program-Paolo Cascini**. Cascini, Paolo, 2021. _Geometry and TACoS (YouTube)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=Md9fyxYpqsE)
+   An overview talk on the minimal model programme, starting from the classical classification of surfaces by contracting curves.
+6. ✅ **Complex Algebraic Surfaces**. Beauville, Arnaud, 1996. _Cambridge University Press (LMS Student Texts 34, 2nd ed.)_. `grad · textbook · textbook`
+   The short standard student text on the Enriques-Castelnuovo classification of algebraic surfaces, the crowning achievement of the Italian school, in modern language.
 
 <details><summary>Also worth a look (COULD)</summary>
 

@@ -32,14 +32,14 @@ The same mathematics describes sound, water waves, light, radio and quantum matt
 
 ## MUST read/watch
 
-1. **8.03SC Physics III: Vibrations and Waves**. MIT Physics, 2016. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/)
+1. ✅ **8.03SC Physics III: Vibrations and Waves**. MIT Physics, 2016. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/)
    MIT's course on oscillations, waves, interference and diffraction, linking mechanical waves to light.
 2. 🔗 **Recherches sur la courbe que forme une corde tendue mise en vibration**. d'Alembert, Jean le Rond, 1747. _Histoire de l'Académie royale des sciences et belles-lettres de Berlin (année 1747, printed 1749-50), pp. 214-219_. `grad · paper · origin`. [link](https://webusers.imj-prg.fr/~david.aubin/cours/Textes/Dalembert-HAB-1747-cordes-vibrantes.pdf)
    D'Alembert writes down the one-dimensional wave equation for a vibrating string and solves it as two travelling waves; the first PDE ever solved, and the start of the vibrating-string controversy with Euler and Bernoulli about what counts as a function.
 
 ## SHOULD read/watch
 
-1. **The Theory of Sound**. Strutt, John William (Lord Rayleigh), 1877. _Macmillan, London_. `research · book · milestone`. [link](https://archive.org/details/theorysound06raylgoog)
+1. ✅ **The Theory of Sound**. Strutt, John William (Lord Rayleigh), 1877. _Macmillan, London_. `research · book · milestone`. [link](https://archive.org/details/theorysound06raylgoog)
    Rayleigh's classic treatise on vibrations and waves, the general mathematics of oscillation, resonance and wave propagation shared by sound and light.
 2. **Waves (Berkeley Physics Course, Vol. 3)**. Crawford, Frank S., 1968. _McGraw-Hill_. `undergrad · textbook · textbook`
    An experiment-rich introduction to oscillations and waves, famous for its home experiments with slinkies, glasses of water and polarisers.

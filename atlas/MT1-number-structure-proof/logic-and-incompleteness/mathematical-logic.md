@@ -49,12 +49,12 @@ Logic turned the question "what is a proof?" into mathematics, which made it pos
    Frege invents modern logic: quantifiers ("for all", "there exists"), variables and a precise proof system. Often called the most important single work in logic since Aristotle.
 2. **A Mathematical Introduction to Logic**. Enderton, Herbert B., 1972. _Academic Press_. `undergrad · textbook · textbook`. [link](https://archive.org/details/mathematicalintr00ende) · ISBN [9780122384509](https://openlibrary.org/isbn/9780122384509)
    The classic undergraduate logic text: propositional and first-order logic, completeness, compactness, and an introduction to incompleteness.
-3. **Sets, Logic, Computation: An Open Introduction to Metalogic**. Zach, Richard; Open Logic Project, 2017. _Open Logic Project (free, CC BY)_. `undergrad · textbook · learning`. [link](https://slc.openlogicproject.org)
+3. ✅ **Sets, Logic, Computation: An Open Introduction to Metalogic**. Zach, Richard; Open Logic Project, 2017. _Open Logic Project (free, CC BY)_. `undergrad · textbook · learning`. [link](https://slc.openlogicproject.org)
    A free, regularly updated undergraduate textbook covering sets, first-order logic, completeness, Turing machines and incompleteness: the whole core of this sub-domain in one open book.
 
 ## SHOULD read/watch
 
-1. **Physics (in The Complete Works of Aristotle, Revised Oxford Translation, ed. J. Barnes)**. Aristotle; Barnes, Jonathan, 350 BCE. _Princeton University Press, 1984_. `undergrad · historical-text · origin`. [link](https://openlibrary.org/works/OL17572307W) · ISBN [9780691016511](https://openlibrary.org/isbn/9780691016511)
+1. ✅ **Physics (in The Complete Works of Aristotle, Revised Oxford Translation, ed. J. Barnes)**. Aristotle; Barnes, Jonathan, 350 BCE. _Princeton University Press, 1984_. `undergrad · historical-text · origin`. [link](https://openlibrary.org/works/OL17572307W) · ISBN [9780691016511](https://openlibrary.org/isbn/9780691016511)
    The first systematic theory of nature and motion: natural motions toward natural places, violent motions needing a mover, and no void; it dominated thought for almost 2000 years and was the theory Galileo and Newton overturned.
 2. ✅ **An Investigation of the Laws of Thought**. Boole, George, 1854. _Walton and Maberly; Project Gutenberg #15114_. `undergrad · historical-text · origin`. [link](https://www.gutenberg.org/ebooks/15114)
    Boole turns logical reasoning into algebra, with variables taking the values 1 (true) and 0 (false). Boolean algebra later became the mathematics of digital circuits and computers.
@@ -62,23 +62,23 @@ Logic turned the question "what is a proof?" into mathematics, which made it pos
    English translations, with expert introductions, of the founding papers of logic from Frege to Gödel (Peano, Russell, Zermelo, Skolem, Hilbert, Brouwer...). The standard primary-source collection.
 4. **The Universal Computer: The Road from Leibniz to Turing (Engines of Logic)**. Davis, Martin, 2000. _W. W. Norton_. `popular · popular-book · learning`
    A logician tells the story from Leibniz’s dream of a calculus of reasoning through Boole, Frege, Cantor, Hilbert and Gödel to Turing and the computer.
-5. **Beginning Mathematical Logic: A Study Guide**. Smith, Peter, 2024. _Logic Matters (free PDF)_. `intro · lecture-notes · learning`. [link](https://www.logicmatters.net/tyl/)
+5. ✅ **Beginning Mathematical Logic: A Study Guide**. Smith, Peter, 2024. _Logic Matters (free PDF)_. `intro · lecture-notes · learning`. [link](https://www.logicmatters.net/tyl/)
    A free annotated reading map of the whole of mathematical logic (successor of "Teach Yourself Logic"), saying which book to read first for each topic and why. Ideal for self-learners.
 6. **Gödel’s Proof**. Nagel, Ernest; Newman, James R., 1958. _New York University Press_. `popular · popular-book · learning`. ISBN [9780814758168](https://openlibrary.org/isbn/9780814758168)
    A short, clear walk through the idea of Gödel’s proof for non-specialists, still one of the best first readings.
 7. 🔒 **Gödel, Escher, Bach: An Eternal Golden Braid**. Hofstadter, Douglas R., 1979. _Basic Books_. `popular · popular-book · learning`. [link](https://www.pulitzer.org/winners/douglas-r-hofstadter) · ISBN [9780465026562](https://openlibrary.org/isbn/9780465026562)
    Pulitzer-winning exploration of self-reference in Gödel, Escher’s art and Bach’s music, and what it might say about minds. Teaches formal systems through games and dialogues.
-8. **How to Prove It: A Structured Approach (2nd ed.)**. Velleman, Daniel J., 2006. _Cambridge University Press_. `intro · textbook · learning`. [DOI 10.1017/cbo9780511808234](https://doi.org/10.1017/cbo9780511808234) · ISBN [9780521441162](https://openlibrary.org/isbn/9780521441162)
+8. ✅ **How to Prove It: A Structured Approach (2nd ed.)**. Velleman, Daniel J., 2006. _Cambridge University Press_. `intro · textbook · learning`. [DOI 10.1017/cbo9780511808234](https://doi.org/10.1017/cbo9780511808234) · ISBN [9780521441162](https://openlibrary.org/isbn/9780521441162)
    The standard bridge course book teaching how to read and write proofs using logic and sets; a 3rd edition (2019) adds Lean-style proof thinking.
 9. 🔗 **Principia Mathematica (3 vols., 1910–1913)**. Whitehead, Alfred North; Russell, Bertrand, 1910. _Cambridge University Press; vol. 1 on Project Gutenberg #78050_. `research · historical-text · origin`. [link](https://www.gutenberg.org/ebooks/78050)
    A monumental attempt to derive all of mathematics from pure logic, using ramified type theory to avoid the paradoxes (1+1=2 appears after hundreds of pages). It was the system Gödel showed must be incomplete.
-10. **18.404J Theory of Computation (Fall 2020)**. Sipser, Michael, 2020. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/)
+10. ✅ **18.404J Theory of Computation (Fall 2020)**. Sipser, Michael, 2020. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/)
    Michael Sipser's video lectures on automata, Turing machines, undecidability and P versus NP, following his standard textbook. Explains what computers can and cannot do in principle.
-11. **Stanford Encyclopedia of Philosophy**. Zalta, Edward N., 1995. _Stanford University_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/)
+11. ✅ **Stanford Encyclopedia of Philosophy**. Zalta, Edward N., 1995. _Stanford University_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/)
    Peer-reviewed, free encyclopedia whose entries on the foundations of mathematics and the philosophy of physics are the best careful summaries of contested ideas.
-12. **Godel's Incompleteness Theorems (SEP entry)**. Raatikainen, Panu, 2013. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/goedel-incompleteness/)
+12. ✅ **Godel's Incompleteness Theorems (SEP entry)**. Raatikainen, Panu, 2013. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/goedel-incompleteness/)
    What Godel's incompleteness theorems actually say, how they are proved and what they do and do not imply.
-13. **Book of Proof**. Hammack, Richard, 2009. _Virginia Commonwealth University (free online)_. `intro · textbook · learning`. [link](https://www.people.vcu.edu/~rhammack/BookOfProof/)
+13. ⚠️ **Book of Proof**. Hammack, Richard, 2009. _Virginia Commonwealth University (free online)_. `intro · textbook · learning`. [link](https://www.people.vcu.edu/~rhammack/BookOfProof/)
    A free, gentle introduction to sets, logic and proof techniques, an alternative to Velleman.
 
 <details><summary>Also worth a look (COULD)</summary>
@@ -86,7 +86,7 @@ Logic turned the question "what is a proof?" into mathematics, which made it pos
 - **Alan Turing: The Enigma**. Hodges, Andrew, 1983. _Burnett Books / Simon and Schuster_. `popular · popular-book · survey`. [link](https://archive.org/details/alanturingenigma00hodg) · ISBN [9780671492076](https://openlibrary.org/isbn/9780671492076)
 - **Roads to Infinity: The Mathematics of Truth and Proof**. Stillwell, John, 2010. _A K Peters_. `intro · popular-book · learning`. [link](https://archive.org/details/roadstoinfinitym0000stil) · ISBN [9781568814667](https://openlibrary.org/isbn/9781568814667)
 - **Introduction to Mathematical Thinking (Coursera)**. Devlin, Keith, 2012. _Stanford University / Coursera_. `intro · course · learning`. [link](https://www.coursera.org/learn/mathematical-thinking)
-- **Lean prover and Mathlib (Lean community)**. Lean community, 2017. _leanprover-community_. `undergrad · software · learning`. [link](https://leanprover-community.github.io/)
+- ✅ **Lean prover and Mathlib (Lean community)**. Lean community, 2017. _leanprover-community_. `undergrad · software · learning`. [link](https://leanprover-community.github.io/)
 
 </details>
 

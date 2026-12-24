@@ -43,12 +43,18 @@ It put Boltzmann's ergodic hypothesis, the bridge between mechanics and statisti
 
 ## SHOULD read/watch
 
-1. **Ergodic Theory with a view towards Number Theory**. Einsiedler, Manfred; Ward, Thomas, 2011. _Springer (Graduate Texts in Mathematics 259)_. `grad · textbook · textbook`. [DOI 10.1007/978-0-85729-021-2](https://doi.org/10.1007/978-0-85729-021-2)
+1. ✅ **Ergodic Theory with a view towards Number Theory**. Einsiedler, Manfred; Ward, Thomas, 2011. _Springer (Graduate Texts in Mathematics 259)_. `grad · textbook · textbook`. [DOI 10.1007/978-0-85729-021-2](https://doi.org/10.1007/978-0-85729-021-2)
    A modern graduate text showing how ergodic theory proves results in number theory, from Furstenberg's proof of Szemerédi's theorem to homogeneous dynamics.
 2. ✅ **Dynamical systems with elastic reflections**. Sinai, Yakov G., 1970. _Russian Mathematical Surveys 25(2)_. `research · paper · milestone`. [DOI 10.1070/rm1970v025n02abeh003794](https://doi.org/10.1070/rm1970v025n02abeh003794)
    Sinai proved that a billiard with convex scatterers (a model of gas molecules bouncing) is ergodic and mixing, the first rigorous step toward Boltzmann's ergodic hypothesis for a physical system.
-3. **Introduction to the Modern Theory of Dynamical Systems**. Katok, Anatole; Hasselblatt, Boris, 1995. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511809187](https://doi.org/10.1017/cbo9780511809187)
+3. ✅ **Introduction to the Modern Theory of Dynamical Systems**. Katok, Anatole; Hasselblatt, Boris, 1995. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511809187](https://doi.org/10.1017/cbo9780511809187)
    The comprehensive graduate reference on modern dynamics: hyperbolicity, entropy, ergodic theory, Hamiltonian systems and low-dimensional dynamics.
+4. **Introduction to Dynamical Systems**. Brin, Michael; Stuck, Garrett, 2002. _Cambridge University Press_. `undergrad · textbook · textbook`
+   A clear advanced-undergraduate text covering hyperbolic dynamics and structural stability, Birkhoff and von Neumann ergodic theorems, Kolmogorov-Sinai entropy and examples from geodesic and homogeneous flows.
+5. **Invitation to Ergodic Theory**. Silva, César E., 2008. _American Mathematical Society (Student Mathematical Library 42)_. `undergrad · textbook · textbook`
+   An undergraduate introduction to measure-preserving maps, recurrence and the ergodic theorems, with many concrete examples.
+6. **Recurrence in Ergodic Theory and Combinatorial Number Theory**. Furstenberg, Hillel, 1981. _Princeton University Press_. `grad · textbook · textbook`
+   Furstenberg's own lectures turning Szemerédi's theorem into a statement about recurrence in dynamical systems and proving it by ergodic theory.
 
 ---
 

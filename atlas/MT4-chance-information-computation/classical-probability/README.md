@@ -81,21 +81,21 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
 | 1 | Essai philosophique sur les probabilités (A Philosophical Essay on Probabilities) — Laplace | 1814 | popular | historical-text | [Interpretations of probability (frequency vs degree of belief)](interpretations-of-probability.md) |
-| 2 | [Bayes theorem, the geometry of changing beliefs](https://www.3blue1brown.com/lessons/bayes-theorem) — Sanderson | 2019 | popular | video | [Bayes' theorem](bayes-theorem.md) |
-| 3 | [But what is the Central Limit Theorem?](https://www.3blue1brown.com/lessons/clt) — Sanderson | 2023 | popular | video | [Normal (Gaussian) distribution](normal-distribution.md), [Central limit theorem](central-limit-theorem.md) |
+| 2 | ✅ [Bayes theorem, the geometry of changing beliefs](https://www.3blue1brown.com/lessons/bayes-theorem) — Sanderson | 2019 | popular | video | [Bayes' theorem](bayes-theorem.md) |
+| 3 | ✅ [But what is the Central Limit Theorem?](https://www.3blue1brown.com/lessons/clt) — Sanderson | 2023 | popular | video | [Normal (Gaussian) distribution](normal-distribution.md), [Central limit theorem](central-limit-theorem.md) |
 | 4 | Correspondence between Pascal and Fermat on the problem of points — Pascal and Fermat | 1654 | intro | historical-text | [Classical probability (counting equally likely cases)](classical-probability-foundations.md), [Expected value](expected-value.md) |
 | 5 | ✅ [De ratiociniis in ludo aleae (On Reasoning in Games of Chance)](https://web.universiteitleiden.nl/fsw/verduin/stathist/huygens/factfigs.htm) — Huygens | 1657 | intro | historical-text | [Classical probability (counting equally likely cases)](classical-probability-foundations.md), [Expected value](expected-value.md) |
 | 6 | 🔒 [Liber de ludo aleae (The Book on Games of Chance)](https://press.princeton.edu/isbn/9780691607085) — Cardano | 1663 | intro | historical-text | [Classical probability (counting equally likely cases)](classical-probability-foundations.md) |
 | 7 | The Emergence of Probability — Hacking | 1975 | intro | book | [Interpretations of probability (frequency vs degree of belief)](interpretations-of-probability.md) |
 | 8 | [Ars Conjectandi (The Art of Conjecturing)](https://openlibrary.org/isbn/9780801882357) — Bernoulli | 1713 | undergrad | historical-text | [Law of large numbers](law-of-large-numbers.md) |
 | 9 | ✅ [The Doctrine of Chances: or, A Method of Calculating the Probability of Events in Play](https://archive.org/details/b30412390) — de Moivre | 1718 | undergrad | historical-text | [Normal (Gaussian) distribution](normal-distribution.md), [Central limit theorem](central-limit-theorem.md) |
-| 10 | [Statistics 110: Probability (Harvard), lecture videos and handouts](https://stat110.hsites.harvard.edu/) — Blitzstein | 2013 | undergrad | course | [Conditional probability and independence](conditional-probability.md) |
-| 11 | [Introduction to Probability (2nd edition)](http://probabilitybook.net) — Blitzstein and Hwang | 2019 | undergrad | textbook | [Classical probability (counting equally likely cases)](classical-probability-foundations.md), [Expected value](expected-value.md), [Law of large numbers](law-of-large-numbers.md) |
-| 12 | [Probability: Theory and Examples (5th edition)](https://sites.math.duke.edu/~rtd/PTE/pte.html) — Durrett | 2019 | grad | textbook | [Law of large numbers](law-of-large-numbers.md), [Central limit theorem](central-limit-theorem.md) |
+| 10 | ✅ [Statistics 110: Probability (Harvard), lecture videos and handouts](https://stat110.hsites.harvard.edu/) — Blitzstein | 2013 | undergrad | course | [Conditional probability and independence](conditional-probability.md) |
+| 11 | 🔗 [Introduction to Probability (2nd edition)](http://probabilitybook.net) — Blitzstein and Hwang | 2019 | undergrad | textbook | [Classical probability (counting equally likely cases)](classical-probability-foundations.md), [Expected value](expected-value.md), [Law of large numbers](law-of-large-numbers.md) |
+| 12 | ✅ [Probability: Theory and Examples (5th edition)](https://sites.math.duke.edu/~rtd/PTE/pte.html) — Durrett | 2019 | grad | textbook | [Law of large numbers](law-of-large-numbers.md), [Central limit theorem](central-limit-theorem.md) |
 | 13 | ✅ [An essay towards solving a problem in the doctrine of chances](https://doi.org/10.1098/rstl.1763.0053) — Bayes | 1763 | research | historical-text | [Bayes' theorem](bayes-theorem.md) |
 | 14 | 🔗 [Theoria motus corporum coelestium in sectionibus conicis solem ambientium](https://www.deutsche-digitale-bibliothek.de/item/E7SLYTM4YCZMDOJWNL3BGN23Y34JGYXJ) — Gauss | 1809 | research | historical-text | [Normal (Gaussian) distribution](normal-distribution.md) |
 | 15 | ✅ [Théorie analytique des probabilités](https://archive.org/details/thorieanalytiqu01laplgoog) — Laplace | 1812 | research | historical-text | [Central limit theorem](central-limit-theorem.md) |
-| 16 | [Probability, Frequency and Reasonable Expectation](https://doi.org/10.1119/1.1990764) — Cox | 1946 | research | paper | [Interpretations of probability (frequency vs degree of belief)](interpretations-of-probability.md) |
+| 16 | ✅ [Probability, Frequency and Reasonable Expectation](https://doi.org/10.1119/1.1990764) — Cox | 1946 | research | paper | [Interpretations of probability (frequency vs degree of belief)](interpretations-of-probability.md) |
 
 ## Concepts
 

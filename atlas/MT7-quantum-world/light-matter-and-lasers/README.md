@@ -90,9 +90,9 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 1 | Atomic Physics — Foot | 2005 | undergrad | textbook | [Stimulated emission (Einstein A and B coefficients)](stimulated-emission.md), [Magnetic resonance (molecular-beam resonance, NMR, MRI)](magnetic-resonance.md) |
 | 2 | Quantum Optics: An Introduction — Fox | 2006 | undergrad | textbook | [Cavity quantum electrodynamics](cavity-qed.md), [Quantum optics: photons, coherence and photon statistics](quantum-optics-photon-statistics.md) |
 | 3 | Principles of Lasers (5th edition) — Svelto | 2010 | undergrad | textbook | [Ultrafast and ultra-intense lasers (chirped pulse amplification)](ultrafast-intense-lasers.md) |
-| 4 | [Nobel Lecture: Controlling photons in a box and exploring the quantum to classical boundary](https://doi.org/10.1103/RevModPhys.85.1083) — Haroche | 2013 | undergrad | survey | [Cavity quantum electrodynamics](cavity-qed.md) |
+| 4 | ✅ [Nobel Lecture: Controlling photons in a box and exploring the quantum to classical boundary](https://doi.org/10.1103/RevModPhys.85.1083) — Haroche | 2013 | undergrad | survey | [Cavity quantum electrodynamics](cavity-qed.md) |
 | 5 | [Lasers](https://openlibrary.org/works/OL9215354W) — Siegman | 1986 | grad | textbook | [Maser and laser](lasers.md) |
-| 6 | [Optical Dipole Traps for Neutral Atoms](https://doi.org/10.1016/S1049-250X%2808%2960186-X) — Grimm et al. | 2000 | grad | survey | [Optical tweezers and optical dipole traps](optical-tweezers.md) |
+| 6 | ✅ [Optical Dipole Traps for Neutral Atoms](https://doi.org/10.1016/S1049-250X%2808%2960186-X) — Grimm et al. | 2000 | grad | survey | [Optical tweezers and optical dipole traps](optical-tweezers.md) |
 | 7 | The Quantum Theory of Light (3rd edition) — Loudon | 2000 | grad | textbook | [Quantum optics: photons, coherence and photon statistics](quantum-optics-photon-statistics.md) |
 | 8 | Zur Quantentheorie der Strahlung — Einstein | 1917 | research | paper | [Stimulated emission (Einstein A and B coefficients)](stimulated-emission.md) |
 | 9 | ✅ [A New Method of Measuring Nuclear Magnetic Moment](https://doi.org/10.1103/PhysRev.53.318) — Rabi et al. | 1938 | research | paper | [Magnetic resonance (molecular-beam resonance, NMR, MRI)](magnetic-resonance.md) |
@@ -101,15 +101,15 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 12 | ✅ [The Maser—New Type of Microwave Amplifier, Frequency Standard, and Spectrometer](https://doi.org/10.1103/PhysRev.99.1264) — Gordon et al. | 1955 | research | paper | [Maser and laser](lasers.md) |
 | 13 | ✅ [Infrared and Optical Masers](https://doi.org/10.1103/PhysRev.112.1940) — Schawlow and Townes | 1958 | research | paper | [Maser and laser](lasers.md) |
 | 14 | ✅ [Stimulated Optical Radiation in Ruby](https://doi.org/10.1038/187493a0) — Maiman | 1960 | research | paper | [Maser and laser](lasers.md) |
-| 15 | [Comparison of quantum and semiclassical radiation theories with application to the beam maser](https://doi.org/10.1109/PROC.1963.1664) — Jaynes and Cummings | 1963 | research | paper | [Cavity quantum electrodynamics](cavity-qed.md) |
+| 15 | ✅ [Comparison of quantum and semiclassical radiation theories with application to the beam maser](https://doi.org/10.1109/PROC.1963.1664) — Jaynes and Cummings | 1963 | research | paper | [Cavity quantum electrodynamics](cavity-qed.md) |
 | 16 | ✅ [The Quantum Theory of Optical Coherence](https://doi.org/10.1103/PhysRev.130.2529) — Glauber | 1963 | research | paper | [Quantum optics: photons, coherence and photon statistics](quantum-optics-photon-statistics.md) |
-| 17 | [Acceleration and Trapping of Particles by Radiation Pressure](https://doi.org/10.1103/PhysRevLett.24.156) — Ashkin | 1970 | research | paper | [Optical tweezers and optical dipole traps](optical-tweezers.md) |
+| 17 | ✅ [Acceleration and Trapping of Particles by Radiation Pressure](https://doi.org/10.1103/PhysRevLett.24.156) — Ashkin | 1970 | research | paper | [Optical tweezers and optical dipole traps](optical-tweezers.md) |
 | 18 | ✅ [Compression of amplified chirped optical pulses](https://doi.org/10.1016/0030-4018%2885%2990120-8) — Strickland and Mourou | 1985 | research | paper | [Chirped pulse amplification](chirped-pulse-amplification.md), [Ultrafast and ultra-intense lasers (chirped pulse amplification)](ultrafast-intense-lasers.md) |
 | 19 | ✅ [Observation of a single-beam gradient force optical trap for dielectric particles](https://doi.org/10.1364/OL.11.000288) — Ashkin et al. | 1986 | research | paper | [Optical tweezers and optical dipole traps](optical-tweezers.md) |
 | 20 | ✅ [Multiple-harmonic conversion of 1064 nm radiation in rare gases](https://doi.org/10.1088/0953-4075/21/3/001) — Ferray et al. | 1988 | research | paper | [Attosecond physics and high-harmonic generation](attosecond-physics.md), [High-harmonic generation](high-harmonic-generation.md) |
 | 21 | ✅ [Plasma perspective on strong field multiphoton ionization](https://doi.org/10.1103/PhysRevLett.71.1994) — Corkum | 1993 | research | paper | [High-harmonic generation](high-harmonic-generation.md) |
-| 22 | [Attosecond Metrology](https://doi.org/10.1038/35107000) — Hentschel et al. | 2001 | research | experiment | [Attosecond physics and high-harmonic generation](attosecond-physics.md) |
-| 23 | [Observation of a Train of Attosecond Pulses from High Harmonic Generation](https://doi.org/10.1126/science.1059413) — Paul et al. | 2001 | research | paper | [Attosecond physics and high-harmonic generation](attosecond-physics.md) |
+| 22 | ✅ [Attosecond Metrology](https://doi.org/10.1038/35107000) — Hentschel et al. | 2001 | research | experiment | [Attosecond physics and high-harmonic generation](attosecond-physics.md) |
+| 23 | ✅ [Observation of a Train of Attosecond Pulses from High Harmonic Generation](https://doi.org/10.1126/science.1059413) — Paul et al. | 2001 | research | paper | [Attosecond physics and high-harmonic generation](attosecond-physics.md) |
 
 ## Concepts
 
@@ -120,10 +120,10 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | [Maser and laser](lasers.md) | technique | 1960 | ★★☆☆☆ | settled | 4 | 14 |
 | [Cavity quantum electrodynamics](cavity-qed.md) | framework | 1963 | ★★★★☆ | active-research | 3 | 4 |
 | [Quantum optics: photons, coherence and photon statistics](quantum-optics-photon-statistics.md) | theory | 1963 | ★★★★☆ | settled | 3 | 8 |
-| [Chirped pulse amplification](chirped-pulse-amplification.md) | technique | 1985 | ★★★☆☆ | settled | 1 | 0 |
+| [Chirped pulse amplification](chirped-pulse-amplification.md) | technique | 1985 | ★★★☆☆ | settled | 1 | 2 |
 | [Ultrafast and ultra-intense lasers (chirped pulse amplification)](ultrafast-intense-lasers.md) | technique | 1985 | ★★★☆☆ | settled | 2 | 2 |
 | [Optical tweezers and optical dipole traps](optical-tweezers.md) | technique | 1986 | ★★★☆☆ | settled | 3 | 6 |
 | [Attosecond physics and high-harmonic generation](attosecond-physics.md) | technique | 1988 | ★★★★☆ | active-research | 3 | 3 |
-| [High-harmonic generation](high-harmonic-generation.md) | discovery | 1988 | ★★★★☆ | active-research | 2 | 1 |
+| [High-harmonic generation](high-harmonic-generation.md) | discovery | 1988 | ★★★★☆ | active-research | 2 | 2 |
 
 **Badges.** ✅ verified: an outside database (Crossref, OpenAlex, arXiv, Open Library, YouTube) or the page itself confirmed the title · 🔗 reachable: the link opens but the title was not machine-confirmed · 🔒 the site refuses automated checks, open it yourself · ⚠️ unverified: treat as a lead, not a citation · no badge: not checked yet (or the check services did not answer; rerun `tools/verify.py --retry-failed`).

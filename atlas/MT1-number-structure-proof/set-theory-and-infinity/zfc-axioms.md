@@ -43,11 +43,11 @@ ZFC is the agreed foundation on which almost all mathematicians implicitly work.
 
 ## SHOULD read/watch
 
-1. **Set Theory**. Stanford Encyclopedia of Philosophy, 2014. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/set-theory/)
+1. ✅ **Set Theory**. Stanford Encyclopedia of Philosophy, 2014. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/set-theory/)
    Overview of set theory from Cantor through ZFC, forcing and large cardinals.
 2. **From Frege to Gödel: A Source Book in Mathematical Logic, 1879–1931**. van Heijenoort, Jean, 1967. _Harvard University Press_. `research · book · survey`. ISBN [9780674324497](https://openlibrary.org/isbn/9780674324497)
    English translations, with expert introductions, of the founding papers of logic from Frege to Gödel (Peano, Russell, Zermelo, Skolem, Hilbert, Brouwer...). The standard primary-source collection.
-3. **Set Theory: The Third Millennium Edition, Revised and Expanded**. Jech, Thomas, 2003. _Springer (Springer Monographs in Mathematics)_. `grad · textbook · textbook`. [DOI 10.1007/3-540-44761-x](https://doi.org/10.1007/3-540-44761-x) · ISBN [9783540440857](https://openlibrary.org/isbn/9783540440857)
+3. ✅ **Set Theory: The Third Millennium Edition, Revised and Expanded**. Jech, Thomas, 2003. _Springer (Springer Monographs in Mathematics)_. `grad · textbook · textbook`. [DOI 10.1007/3-540-44761-x](https://doi.org/10.1007/3-540-44761-x) · ISBN [9783540440857](https://openlibrary.org/isbn/9783540440857)
    The encyclopedic reference for modern set theory: ordinals, cardinals, forcing, large cardinals, descriptive set theory and inner models.
 
 ---

@@ -35,24 +35,24 @@ _Also linked, but not yet in the atlas:_ `astrobiology`
 
 1. ✅ **A Jupiter-mass companion to a solar-type star**. Mayor, Michel; Queloz, Didier, 1995. _Nature_. `undergrad · paper · origin`. [DOI 10.1038/378355a0](https://doi.org/10.1038/378355a0)
    Discovery of 51 Pegasi b, the first planet around a Sun-like star, from the wobble it induces in its star; a "hot Jupiter" nobody expected. Nobel Prize 2019.
-2. **Kepler Planet-Detection Mission: Introduction and First Results**. Borucki, W. J.; et al., 2010. _Science_. `undergrad · paper · milestone`. [DOI 10.1126/science.1185402](https://doi.org/10.1126/science.1185402)
+2. ✅ **Kepler Planet-Detection Mission: Introduction and First Results**. Borucki, W. J.; et al., 2010. _Science_. `undergrad · paper · milestone`. [DOI 10.1126/science.1185402](https://doi.org/10.1126/science.1185402)
    First results of NASA's Kepler mission, which went on to find thousands of planets by transits and show that small planets are common around other stars.
 
 ## SHOULD read/watch
 
-1. **A planetary system around the millisecond pulsar PSR1257+12**. Wolszczan, A.; Frail, D. A., 1992. _Nature_. `undergrad · paper · origin`. [DOI 10.1038/355145a0](https://doi.org/10.1038/355145a0)
+1. ✅ **A planetary system around the millisecond pulsar PSR1257+12**. Wolszczan, A.; Frail, D. A., 1992. _Nature_. `undergrad · paper · origin`. [DOI 10.1038/355145a0](https://doi.org/10.1038/355145a0)
    The first confirmed planets beyond the Solar System, found orbiting a dead star (a pulsar) by tiny delays in its pulses.
-2. **Detection of Planetary Transits Across a Sun-like Star**. Charbonneau, D.; Brown, T. M.; Latham, D. W. et al., 2000. _The Astrophysical Journal Letters_. `undergrad · paper · milestone`. [DOI 10.1086/312457](https://doi.org/10.1086/312457)
+2. ✅ **Detection of Planetary Transits Across a Sun-like Star**. Charbonneau, D.; Brown, T. M.; Latham, D. W. et al., 2000. _The Astrophysical Journal Letters_. `undergrad · paper · milestone`. [DOI 10.1086/312457](https://doi.org/10.1086/312457)
    First exoplanet seen passing in front of its star (HD 209458 b), giving its size and opening the transit method used by Kepler and TESS.
-3. **Seven temperate terrestrial planets around the nearby ultracool dwarf star TRAPPIST-1**. Gillon, M.; et al., 2017. _Nature_. `undergrad · paper · milestone`. [DOI 10.1038/nature21360](https://doi.org/10.1038/nature21360)
+3. ✅ **Seven temperate terrestrial planets around the nearby ultracool dwarf star TRAPPIST-1**. Gillon, M.; et al., 2017. _Nature_. `undergrad · paper · milestone`. [DOI 10.1038/nature21360](https://doi.org/10.1038/nature21360)
    Seven Earth-sized planets around a tiny nearby star, several in the zone where liquid water could exist.
-4. **Identification of carbon dioxide in an exoplanet atmosphere**. JWST Transiting Exoplanet Community Early Release Science Team, 2023. _Nature_. `research · paper · milestone`. [DOI 10.1038/s41586-022-05269-w](https://doi.org/10.1038/s41586-022-05269-w)
+4. ✅ **Identification of carbon dioxide in an exoplanet atmosphere**. JWST Transiting Exoplanet Community Early Release Science Team, 2023. _Nature_. `research · paper · milestone`. [DOI 10.1038/s41586-022-05269-w](https://doi.org/10.1038/s41586-022-05269-w)
    JWST's first clear detection of carbon dioxide in an exoplanet atmosphere (WASP-39b), opening detailed chemistry of other worlds.
 5. **The Exoplanet Handbook (2nd edition)**. Perryman, Michael, 2018. _Cambridge University Press_. `grad · textbook · textbook`
    Comprehensive reference on how exoplanets are found and what they are like.
 6. **Exoplanet Atmospheres: Physical Processes**. Seager, Sara, 2010. _Princeton University Press_. `grad · textbook · textbook`
    Graduate text on the physics of exoplanet atmospheres and how to read their spectra.
-7. **ASTR 160: Frontiers and Controversies in Astrophysics**. Bailyn, Charles, 2007. _Open Yale Courses_. `intro · course · learning`. [link](https://oyc.yale.edu/astronomy/astr-160)
+7. ✅ **ASTR 160: Frontiers and Controversies in Astrophysics**. Bailyn, Charles, 2007. _Open Yale Courses_. `intro · course · learning`. [link](https://oyc.yale.edu/astronomy/astr-160)
    Free 24-lecture video course for non-specialists on three fast-moving frontiers: exoplanets, black holes and dark energy, with later update lectures.
 
 ---

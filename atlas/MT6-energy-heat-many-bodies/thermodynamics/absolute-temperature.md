@@ -38,7 +38,7 @@ Kelvin's 1848 idea turned temperature from a reading on mercury into a fundament
 
 1. **Inventing Temperature: Measurement and Scientific Progress**. Chang, Hasok, 2004. _Oxford University Press_. `intro · book · survey`
    Historian-philosopher's account of how scientists managed to define and measure temperature at all, culminating in Kelvin's absolute scale.
-2. **An Account of Carnot's Theory of the Motive Power of Heat; with Numerical Results deduced from Regnault's Experiments on Steam**. Thomson, William (Lord Kelvin), 1849. _Transactions of the Royal Society of Edinburgh 16, 541_. `research · paper · milestone`. [DOI 10.1017/s0080456800022481](https://doi.org/10.1017/s0080456800022481)
+2. ✅ **An Account of Carnot's Theory of the Motive Power of Heat; with Numerical Results deduced from Regnault's Experiments on Steam**. Thomson, William (Lord Kelvin), 1849. _Transactions of the Royal Society of Edinburgh 16, 541_. `research · paper · milestone`. [DOI 10.1017/s0080456800022481](https://doi.org/10.1017/s0080456800022481)
    Rescues Carnot's forgotten theory and brings it to wide attention, setting up the clash with Joule that Clausius and Thomson then resolved.
 
 ---

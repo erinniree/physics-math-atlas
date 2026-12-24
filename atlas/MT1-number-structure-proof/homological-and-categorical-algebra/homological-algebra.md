@@ -43,18 +43,18 @@ Born from algebraic topology (Hilbert's syzygies, Poincaré's homology) and syst
 
 ## SHOULD read/watch
 
-1. **Algebra (revised third edition)**. Lang, Serge, 2002. _Springer (Graduate Texts in Mathematics 211)_. `grad · textbook · textbook`. [DOI 10.1007/978-1-4613-0041-0](https://doi.org/10.1007/978-1-4613-0041-0)
+1. ✅ **Algebra (revised third edition)**. Lang, Serge, 2002. _Springer (Graduate Texts in Mathematics 211)_. `grad · textbook · textbook`. [DOI 10.1007/978-1-4613-0041-0](https://doi.org/10.1007/978-1-4613-0041-0)
    The encyclopedic graduate reference for algebra (first edition 1965): groups, rings, modules, fields, Galois theory, representations and homological algebra, written in the Bourbaki-era abstract style.
-2. **Algebra: Chapter 0**. Aluffi, Paolo, 2009. _American Mathematical Society (Graduate Studies in Mathematics 104)_. `grad · textbook · textbook`. [DOI 10.1090/gsm/104](https://doi.org/10.1090/gsm/104)
+2. ✅ **Algebra: Chapter 0**. Aluffi, Paolo, 2009. _American Mathematical Society (Graduate Studies in Mathematics 104)_. `grad · textbook · textbook`. [DOI 10.1090/gsm/104](https://doi.org/10.1090/gsm/104)
    A graduate algebra course that uses the language of categories from the start and ends with homological algebra; a modern bridge between classical algebra and categorical thinking.
-3. **Methods of Homological Algebra**. Gelfand, Sergei I.; Manin, Yuri I., 2003. _Springer (2nd ed.; 1st Russian ed. 1988)_. `grad · textbook · textbook`. [DOI 10.1007/978-3-662-12492-5](https://doi.org/10.1007/978-3-662-12492-5)
+3. ✅ **Methods of Homological Algebra**. Gelfand, Sergei I.; Manin, Yuri I., 2003. _Springer (2nd ed.; 1st Russian ed. 1988)_. `grad · textbook · textbook`. [DOI 10.1007/978-3-662-12492-5](https://doi.org/10.1007/978-3-662-12492-5)
    Standard text on derived categories and triangulated categories, the modern framework for homological algebra used in algebraic geometry and mathematical physics.
 4. **Abstract Algebra**. Dummit, David S.; Foote, Richard M., 1991. _Wiley (3rd ed. 2004)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL1968605W) · ISBN [9780471433347](https://openlibrary.org/isbn/9780471433347)
    The most widely used comprehensive undergraduate/first-year graduate algebra book, with thousands of exercises, from groups to Galois theory and an introduction to homological algebra.
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **Higher Algebra**. Lurie, Jacob, 2017. _author's website (IAS)_. `research · lecture-notes · learning`. [link](https://www.math.ias.edu/~lurie/papers/HA.pdf)
+- 🔗 **Higher Algebra**. Lurie, Jacob, 2017. _author's website (IAS)_. `research · lecture-notes · learning`. [link](https://www.math.ias.edu/~lurie/papers/HA.pdf)
 
 </details>
 

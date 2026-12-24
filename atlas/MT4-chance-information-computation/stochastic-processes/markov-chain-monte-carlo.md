@@ -36,27 +36,29 @@ _Also linked, but not yet in the atlas:_ `optimization`
 
 1. ✅ **Equation of State Calculations by Fast Computing Machines**. Metropolis, Nicholas; Rosenbluth, Arianna W.; Rosenbluth, Marshall N. et al., 1953. _The Journal of Chemical Physics_. `research · paper · origin`. [DOI 10.1063/1.1699114](https://doi.org/10.1063/1.1699114)
    Introduces the Metropolis algorithm: a random walk that samples states with the right probabilities so averages can be computed by simulation. It is the origin of Markov chain Monte Carlo, used in physics, chemistry and Bayesian statistics.
-2. **The Markov chain Monte Carlo revolution**. Diaconis, Persi, 2008. _Bulletin of the American Mathematical Society_. `undergrad · survey · survey`. [DOI 10.1090/s0273-0979-08-01238-x](https://doi.org/10.1090/s0273-0979-08-01238-x)
+2. ✅ **The Markov chain Monte Carlo revolution**. Diaconis, Persi, 2008. _Bulletin of the American Mathematical Society_. `undergrad · survey · survey`. [DOI 10.1090/s0273-0979-08-01238-x](https://doi.org/10.1090/s0273-0979-08-01238-x)
    A readable survey (starting with decoding a prison message) of how MCMC works and why it converges, and how it changed science.
-3. **Bayesian Data Analysis (3rd edition)**. Gelman, Andrew; Carlin, John B.; Stern, Hal S. et al., 2013. _Chapman and Hall/CRC_. `grad · textbook · textbook`. [link](https://sites.stat.columbia.edu/gelman/book/) · ISBN [9781439840955](https://openlibrary.org/isbn/9781439840955)
+3. ✅ **Bayesian Data Analysis (3rd edition)**. Gelman, Andrew; Carlin, John B.; Stern, Hal S. et al., 2013. _Chapman and Hall/CRC_. `grad · textbook · textbook`. [link](https://sites.stat.columbia.edu/gelman/book/) · ISBN [9781439840955](https://openlibrary.org/isbn/9781439840955)
    The standard textbook of applied Bayesian statistics: building hierarchical models, computing posteriors with MCMC, and checking models against data. Free PDF for non-commercial use.
 
 ## SHOULD read/watch
 
-1. **Monte Carlo Sampling Methods Using Markov Chains and Their Applications**. Hastings, W. Keith, 1970. _Biometrika_. `research · paper · milestone`. [DOI 10.1093/biomet/57.1.97](https://doi.org/10.1093/biomet/57.1.97)
+1. ✅ **Monte Carlo Sampling Methods Using Markov Chains and Their Applications**. Hastings, W. Keith, 1970. _Biometrika_. `research · paper · milestone`. [DOI 10.1093/biomet/57.1.97](https://doi.org/10.1093/biomet/57.1.97)
    Generalises the Metropolis algorithm to arbitrary proposal moves (Metropolis-Hastings), bringing MCMC to statisticians.
-2. **Stochastic Relaxation, Gibbs Distributions, and the Bayesian Restoration of Images**. Geman, Stuart; Geman, Donald, 1984. _IEEE Transactions on Pattern Analysis and Machine Intelligence_. `research · paper · origin`. [DOI 10.1109/tpami.1984.4767596](https://doi.org/10.1109/tpami.1984.4767596)
+2. ✅ **Stochastic Relaxation, Gibbs Distributions, and the Bayesian Restoration of Images**. Geman, Stuart; Geman, Donald, 1984. _IEEE Transactions on Pattern Analysis and Machine Intelligence_. `research · paper · origin`. [DOI 10.1109/tpami.1984.4767596](https://doi.org/10.1109/tpami.1984.4767596)
    Introduces the Gibbs sampler (and simulated annealing for images): update one variable at a time from its conditional distribution.
-3. **Sampling-Based Approaches to Calculating Marginal Densities**. Gelfand, Alan E.; Smith, Adrian F. M., 1990. _Journal of the American Statistical Association_. `research · paper · milestone`. [DOI 10.1080/01621459.1990.10476213](https://doi.org/10.1080/01621459.1990.10476213)
+3. ✅ **Sampling-Based Approaches to Calculating Marginal Densities**. Gelfand, Alan E.; Smith, Adrian F. M., 1990. _Journal of the American Statistical Association_. `research · paper · milestone`. [DOI 10.1080/01621459.1990.10476213](https://doi.org/10.1080/01621459.1990.10476213)
    Showed statisticians that Gibbs sampling can compute Bayesian answers for realistic models, sparking the MCMC revolution and the Bayesian revival of the 1990s.
 4. **Monte Carlo Statistical Methods (2nd edition)**. Robert, Christian P.; Casella, George, 2004. _Springer_. `grad · textbook · textbook`
    Graduate text on simulation-based statistics: random variable generation, Monte Carlo integration, Metropolis-Hastings and Gibbs sampling.
 5. **Markov Chains and Mixing Times (2nd edition)**. Levin, David A.; Peres, Yuval; Wilmer, Elizabeth L., 2017. _American Mathematical Society_. `grad · textbook · textbook`
    How fast does a random process forget where it started (how many shuffles mix a deck)? The standard modern text on mixing times, free PDF from the authors.
-6. **Optimization by Simulated Annealing**. Kirkpatrick, Scott; Gelatt, C. D.; Vecchi, Mario P., 1983. _Science_. `research · paper · origin`. [DOI 10.1126/science.220.4598.671](https://doi.org/10.1126/science.220.4598.671)
+6. ✅ **Optimization by Simulated Annealing**. Kirkpatrick, Scott; Gelatt, C. D.; Vecchi, Mario P., 1983. _Science_. `research · paper · origin`. [DOI 10.1126/science.220.4598.671](https://doi.org/10.1126/science.220.4598.671)
    Borrows the physics of slowly cooling metal to search huge combinatorial spaces such as chip layouts and travelling-salesman tours. A bridge between statistical mechanics and optimisation.
-7. **Information Theory, Inference, and Learning Algorithms**. MacKay, David J. C., 2003. _Cambridge University Press (free online)_. `grad · textbook · textbook`. [link](http://www.inference.phy.cam.ac.uk/mackay/itila/) · ISBN [9780521642989](https://openlibrary.org/isbn/9780521642989)
-   A lively, free textbook that teaches information theory, coding and Bayesian inference together, showing they are one subject; with MacKay's recorded Cambridge lectures.
+7. ✅ **Information Theory, Inference, and Learning Algorithms**. MacKay, David J. C., 2003. _Cambridge University Press (free online)_. `grad · textbook · textbook`. [link](http://www.inference.phy.cam.ac.uk/mackay/itila/) · ISBN [9780521642989](https://openlibrary.org/isbn/9780521642989)
+   A free, beautifully written textbook covering Shannon's source and channel coding theorems, relative entropy, LDPC and turbo codes, and Monte Carlo methods including MCMC.
+8. **Markov Chain Monte Carlo Explained in 10 Minutes**. SISL, 2025. _YouTube_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=3qodjHRUxAo)
+   A short explanation of how a cleverly designed random walk, such as Metropolis-Hastings, samples from a distribution that cannot be computed directly.
 
 ---
 

@@ -39,11 +39,11 @@ _Also linked, but not yet in the atlas:_ `optimization`
 
 1. **Information, Physics, and Computation**. Mezard, Marc; Montanari, Andrea, 2009. _Oxford University Press_. `grad · textbook · textbook`
    Graduate text joining spin-glass physics, coding theory and computer science.
-2. **Analytic and Algorithmic Solution of Random Satisfiability Problems**. Mezard, M.; Parisi, G.; Zecchina, R., 2002. _Science 297, 812_. `research · paper · milestone`. [DOI 10.1126/science.1073287](https://doi.org/10.1126/science.1073287)
+2. ✅ **Analytic and Algorithmic Solution of Random Satisfiability Problems**. Mezard, M.; Parisi, G.; Zecchina, R., 2002. _Science 297, 812_. `research · paper · milestone`. [DOI 10.1126/science.1073287](https://doi.org/10.1126/science.1073287)
    Spin-glass methods export to computer science: they predict where hard random logic puzzles become unsolvable and give a fast algorithm (survey propagation).
-3. **The Parisi formula**. Talagrand, Michel, 2006. _Annals of Mathematics 163, 221_. `research · paper · milestone`. [DOI 10.4007/annals.2006.163.221](https://doi.org/10.4007/annals.2006.163.221)
+3. ✅ **The Parisi formula**. Talagrand, Michel, 2006. _Annals of Mathematics 163, 221_. `research · paper · milestone`. [DOI 10.4007/annals.2006.163.221](https://doi.org/10.4007/annals.2006.163.221)
    Rigorous proof, building on Guerra, that Parisi's replica-symmetry-breaking formula for the Sherrington-Kirkpatrick spin glass is correct; part of Talagrand's 2024 Abel Prize.
-4. **The Nobel Prize in Physics 2021: press release (Parisi, Manabe, Hasselmann)**. Royal Swedish Academy of Sciences, 2021. _nobelprize.org_. `popular · encyclopedia · learning`. [link](https://www.nobelprize.org/prizes/physics/2021/press-release/)
+4. ✅ **The Nobel Prize in Physics 2021: press release (Parisi, Manabe, Hasselmann)**. Royal Swedish Academy of Sciences, 2021. _nobelprize.org_. `popular · encyclopedia · learning`. [link](https://www.nobelprize.org/prizes/physics/2021/press-release/)
    Official plain-language account of the 2021 prize "for the discovery of the interplay of disorder and fluctuations in physical systems from atomic to planetary scales", explaining spin glasses and complex systems.
 
 ---

@@ -38,11 +38,11 @@ It gives the first rigorous definition of randomness for individual sequences, l
 
 ## SHOULD read/watch
 
-1. **A formal theory of inductive inference. Part I**. Solomonoff, Ray J., 1964. _Information and Control_. `research · paper · origin`. [link](https://doi.org/10.1016/S0019-9958%2864%2990223-2) · [DOI 10.1016/s0019-9958(64)90223-2](https://doi.org/10.1016/s0019-9958%2864%2990223-2)
+1. ✅ **A formal theory of inductive inference. Part I**. Solomonoff, Ray J., 1964. _Information and Control_. `research · paper · origin`. [link](https://doi.org/10.1016/S0019-9958%2864%2990223-2) · [DOI 10.1016/s0019-9958(64)90223-2](https://doi.org/10.1016/s0019-9958%2864%2990223-2)
    Solomonoff defines a universal prior over predictions based on program length, the first version of algorithmic information and a theory of ideal learning.
-2. **On the Length of Programs for Computing Finite Binary Sequences**. Chaitin, Gregory J., 1966. _Journal of the ACM_. `research · paper · origin`. [DOI 10.1145/321356.321363](https://doi.org/10.1145/321356.321363)
+2. ✅ **On the Length of Programs for Computing Finite Binary Sequences**. Chaitin, Gregory J., 1966. _Journal of the ACM_. `research · paper · origin`. [DOI 10.1145/321356.321363](https://doi.org/10.1145/321356.321363)
    Independent discovery of program-size complexity; Chaitin later used it to show incompleteness is everywhere (most true statements about randomness cannot be proved).
-3. **The definition of random sequences**. Martin-Löf, Per, 1966. _Information and Control_. `research · paper · origin`. [link](https://doi.org/10.1016/S0019-9958%2866%2980018-9) · [DOI 10.1016/s0019-9958(66)80018-9](https://doi.org/10.1016/s0019-9958%2866%2980018-9)
+3. ✅ **The definition of random sequences**. Martin-Löf, Per, 1966. _Information and Control_. `research · paper · origin`. [link](https://doi.org/10.1016/S0019-9958%2866%2980018-9) · [DOI 10.1016/s0019-9958(66)80018-9](https://doi.org/10.1016/s0019-9958%2866%2980018-9)
    Gives the first satisfactory definition of an individual random sequence (one that passes every effective statistical test), solving a problem von Mises had raised.
 4. **Elements of Information Theory**. Cover, Thomas M.; Thomas, Joy A., 1991. _Wiley_. `grad · textbook · textbook`. [link](https://archive.org/details/elementsofinform0000cove) · ISBN [9780471062592](https://openlibrary.org/isbn/9780471062592)
    The standard textbook of information theory: entropy, data compression, channel capacity, rate-distortion, network information theory and links to statistics and gambling.

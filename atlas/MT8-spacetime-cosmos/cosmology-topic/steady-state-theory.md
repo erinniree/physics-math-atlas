@@ -31,7 +31,7 @@ It was a serious, testable alternative that sharpened cosmology. It failed when 
 
 1. ✅ **The Steady-State Theory of the Expanding Universe**. Bondi, H.; Gold, T., 1948. _Monthly Notices of the Royal Astronomical Society_. `undergrad · paper · origin`. [DOI 10.1093/mnras/108.3.252](https://doi.org/10.1093/mnras/108.3.252)
    Bondi and Gold proposed that the universe looks the same at all times and places, with matter continuously created as it expands: the main rival to the Big Bang until 1965.
-2. **A New Model for the Expanding Universe**. Hoyle, F., 1948. _Monthly Notices of the Royal Astronomical Society_. `grad · paper · origin`. [DOI 10.1093/mnras/108.5.372](https://doi.org/10.1093/mnras/108.5.372)
+2. ✅ **A New Model for the Expanding Universe**. Hoyle, F., 1948. _Monthly Notices of the Royal Astronomical Society_. `grad · paper · origin`. [DOI 10.1093/mnras/108.5.372](https://doi.org/10.1093/mnras/108.5.372)
    Hoyle's field-theory version of the steady-state universe with continuous creation of matter.
 
 ## SHOULD read/watch

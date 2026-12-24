@@ -34,14 +34,14 @@ It makes Bézout's and Schubert's counts rigorous (Hilbert's 15th problem) and i
 
 1. ✅ **Intersection Theory**. Fulton, William, 1984. _Springer (Ergebnisse; 2nd ed 1998)_. `research · textbook · textbook`. [link](https://link.springer.com/book/10.1007/978-1-4612-1700-8) · [DOI 10.1007/978-3-662-02421-8](https://doi.org/10.1007/978-3-662-02421-8) · ISBN [9780387985497](https://openlibrary.org/isbn/9780387985497)
    The definitive foundation of intersection theory (with MacPherson), making classical counting rigorous and proving Riemann-Roch theorems; winner of the Steele Prize for exposition.
-2. **3264 and All That: A Second Course in Algebraic Geometry**. Eisenbud, David; Harris, Joe, 2016. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://www.cambridge.org/core/books/3264-and-all-that/DC062983CC5F8B7CDD37CFEBCCA5FEA4) · [DOI 10.1017/cbo9781139062046](https://doi.org/10.1017/cbo9781139062046) · ISBN [9781107017085](https://openlibrary.org/isbn/9781107017085)
+2. ✅ **3264 and All That: A Second Course in Algebraic Geometry**. Eisenbud, David; Harris, Joe, 2016. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://www.cambridge.org/core/books/3264-and-all-that/DC062983CC5F8B7CDD37CFEBCCA5FEA4) · [DOI 10.1017/cbo9781139062046](https://doi.org/10.1017/cbo9781139062046) · ISBN [9781107017085](https://openlibrary.org/isbn/9781107017085)
    Teaches intersection theory through classic counting problems, including the 3264 conics tangent to five given conics and the 27 lines. The best modern route into enumerative geometry.
 
 ## SHOULD read/watch
 
 1. ✅ **Foundations of Algebraic Geometry**. Weil, André, 1946. _American Mathematical Society Colloquium Publications 29_. `research · book · origin`. [link](https://en.wikipedia.org/wiki/Foundations_of_Algebraic_Geometry)
    Weil gives algebraic geometry rigorous foundations over any field, including a theory of intersection multiplicities, as needed for his proof of the Riemann hypothesis for curves over finite fields.
-2. ⚠️ **Algebraic Curves: An Introduction to Algebraic Geometry**. Fulton, William, 1969. _W. A. Benjamin; free author edition 2008_. `undergrad · textbook · learning`. [link](https://dept.math.lsa.umich.edu/~wfulton/CurveBook.pdf)
+2. ⚠️ **Algebraic Curves: An Introduction to Algebraic Geometry**. Fulton, William, 1969. _W. A. Benjamin; free author edition 2008_. `undergrad · textbook · learning`
    A compact, free classic proving Bézout's theorem and Riemann-Roch for plane curves using only basic algebra. Ideal first contact with how algebra and geometry meet.
 
 ---

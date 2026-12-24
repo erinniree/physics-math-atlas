@@ -34,7 +34,7 @@ Nuclear physics explains radioactivity, why stars shine, where the elements came
 - [Big Bang nucleosynthesis](../../MT8-spacetime-cosmos/cosmology-topic/big-bang-nucleosynthesis.md) _(Cosmology, Spacetime and the cosmos)_
 - [Fermi's theory of the weak interaction](../gauge-theories-and-forces/fermi-theory-weak-interaction.md) _(Gauge theories and the forces)_
 - [GW170817 and multi-messenger astronomy](../../MT8-spacetime-cosmos/gravitational-waves-and-tests/gw170817-multimessenger.md) _(Gravitational waves and tests of gravity, Spacetime and the cosmos)_
-- [High-energy neutrino astronomy](high-energy-neutrino-astronomy.md)
+- [High-energy neutrino astronomy](../../MT8-spacetime-cosmos/stars-and-compact-objects/high-energy-neutrino-astronomy.md) _(Stars, white dwarfs and neutron stars, Spacetime and the cosmos)_
 - [Neutron stars](../../MT8-spacetime-cosmos/stars-and-compact-objects/neutron-stars.md) _(Stars, white dwarfs and neutron stars, Spacetime and the cosmos)_
 - [Nuclear binding energy and mass defect](nuclear-binding-energy.md)
 - [Nuclear fission](nuclear-fission.md)
@@ -53,12 +53,12 @@ Nuclear physics explains radioactivity, why stars shine, where the elements came
    Explains why a few alpha particles bounce straight back from gold foil: almost all of an atom's mass and positive charge sits in a tiny central nucleus. It replaced the "plum pudding" picture and set up every later atomic model.
 3. ✅ **Possible Existence of a Neutron**. Chadwick, James, 1932. _Nature_. `research · paper · origin`. [DOI 10.1038/129312a0](https://doi.org/10.1038/129312a0)
    A short letter showing that a penetrating radiation from beryllium is a neutral particle about as heavy as a proton. The neutron explained isotopes and nuclear masses and became the key to nuclear reactions and fission.
-4. **22.01 Introduction to Nuclear Engineering and Ionizing Radiation (Fall 2016)**. Short, Michael, 2016. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/22-01-introduction-to-nuclear-engineering-and-ionizing-radiation-fall-2016/)
+4. ✅ **22.01 Introduction to Nuclear Engineering and Ionizing Radiation (Fall 2016)**. Short, Michael, 2016. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/22-01-introduction-to-nuclear-engineering-and-ionizing-radiation-fall-2016/)
    An approachable, fully video-recorded first course on nuclear physics, radiation, reactors and fusion; a good entry point for non-specialists.
 
 ## SHOULD read/watch
 
-1. **Electron Scattering and Nuclear Structure**. Hofstadter, Robert, 1956. _Reviews of Modern Physics_. `research · paper · milestone`. [DOI 10.1103/revmodphys.28.214](https://doi.org/10.1103/revmodphys.28.214)
+1. ✅ **Electron Scattering and Nuclear Structure**. Hofstadter, Robert, 1956. _Reviews of Modern Physics_. `research · paper · milestone`. [DOI 10.1103/revmodphys.28.214](https://doi.org/10.1103/revmodphys.28.214)
    Bouncing fast electrons off nuclei maps their size and charge distribution, showing nuclei have nearly constant density and that the proton itself has size.
 2. **Particles and Nuclei: An Introduction to the Physical Concepts**. Povh, Bogdan; Rith, Klaus; Scholz, Christoph et al., 1995. _Springer_. `undergrad · textbook · textbook`
    A concise conceptual tour of nuclei and particles, built around scattering experiments that reveal structure.
@@ -68,11 +68,11 @@ Nuclear physics explains radioactivity, why stars shine, where the elements came
    Pulitzer Prize-winning history from Rutherford's nucleus through Chadwick, Hahn-Meitner, Fermi's pile and the Manhattan Project. The best way into nuclear physics for a non-specialist.
 5. **Inward Bound: Of Matter and Forces in the Physical World**. Pais, Abraham, 1986. _Oxford University Press_. `undergrad · survey · survey`. [link](https://archive.org/details/inwardboundofmat0000pais) · ISBN [9780198519713](https://openlibrary.org/isbn/9780198519713)
    A physicist-historian's detailed history of subatomic physics from radioactivity to the gauge theories of the 1980s.
-6. **22.02 Introduction to Applied Nuclear Physics (Spring 2012)**. MIT Department of Nuclear Science and Engineering, 2012. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/22-02-introduction-to-applied-nuclear-physics-spring-2012/)
+6. ✅ **22.02 Introduction to Applied Nuclear Physics (Spring 2012)**. MIT Department of Nuclear Science and Engineering, 2012. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/22-02-introduction-to-applied-nuclear-physics-spring-2012/)
    Free undergraduate course on nuclear structure, decays and reactions using quantum mechanics.
 7. ✅ **Energy Production in Stars**. Bethe, Hans Albrecht, 1939. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.55.434](https://doi.org/10.1103/physrev.55.434)
    Works out which nuclear reactions power the Sun and stars: the proton-proton chain and the carbon-nitrogen-oxygen cycle, both fusing hydrogen into helium. It answered the old question of why stars shine for billions of years.
-8. **Nuclear Energy Level Argument for a Spheroidal Nuclear Model**. Rainwater, James, 1950. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.79.432](https://doi.org/10.1103/physrev.79.432)
+8. ✅ **Nuclear Energy Level Argument for a Spheroidal Nuclear Model**. Rainwater, James, 1950. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.79.432](https://doi.org/10.1103/physrev.79.432)
    Argues that many nuclei are not spherical but squashed or stretched, uniting the shell and liquid-drop pictures.
 9. ✅ **On Closed Shells in Nuclei. II**. Mayer, Maria Goeppert, 1949. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.75.1969](https://doi.org/10.1103/physrev.75.1969)
    Explains the "magic numbers" (2, 8, 20, 28, 50, 82, 126) of extra-stable nuclei by adding a strong spin-orbit force to a shell picture of protons and neutrons. The nucleus turned out to have shells like an atom.
@@ -91,7 +91,7 @@ Nuclear physics explains radioactivity, why stars shine, where the elements came
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **HyperPhysics**. Nave, Carl R., 1998. _Georgia State University_. `intro · encyclopedia · learning`. [link](http://hyperphysics.phy-astr.gsu.edu/hbase/hframe.html)
+- 🔗 **HyperPhysics**. Nave, Carl R., 1998. _Georgia State University_. `intro · encyclopedia · learning`. [link](http://hyperphysics.phy-astr.gsu.edu/hbase/hframe.html)
 
 </details>
 

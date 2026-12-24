@@ -43,7 +43,7 @@ _Also linked, but not yet in the atlas:_ `symmetry`
 
 ## SHOULD read/watch
 
-1. **Sur la dynamique de l'électron**. Poincaré, Henri, 1906. _Rendiconti del Circolo Matematico di Palermo 21, 129-176_. `research · paper · origin`. [DOI 10.1007/bf03013466](https://doi.org/10.1007/bf03013466)
+1. ✅ **Sur la dynamique de l'électron**. Poincaré, Henri, 1906. _Rendiconti del Circolo Matematico di Palermo 21, 129-176_. `research · paper · origin`. [DOI 10.1007/bf03013466](https://doi.org/10.1007/bf03013466)
    Poincaré showed the Lorentz transformations form a mathematical group and noticed that time can be treated like a fourth, imaginary coordinate, anticipating Minkowski's spacetime.
 2. **Special Relativity: For the Enthusiastic Beginner**. Morin, David, 2017. _CreateSpace Independent Publishing_. `intro · textbook · textbook`
    A friendly modern introduction with many solved problems and paradoxes (twins, ladders, trains), from a Harvard teacher.

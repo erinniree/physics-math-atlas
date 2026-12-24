@@ -42,7 +42,7 @@ Fine structure was explained exactly by Dirac's relativistic equation, a triumph
    The definitive reference on hydrogen and helium, including relativistic and QED corrections.
 2. **Physics of Atoms and Molecules (2nd edition)**. Bransden, B. H.; Joachain, C. J., 2003. _Prentice Hall / Pearson_. `undergrad · textbook · textbook`
    The comprehensive classic covering atomic structure, molecules and their spectra, and atom-light interaction, with history.
-3. **8.421 Atomic and Optical Physics I (Spring 2014)**. Ketterle, Wolfgang, 2014. _MIT OpenCourseWare_. `grad · course · learning`. [link](https://ocw.mit.edu/courses/8-421-atomic-and-optical-physics-i-spring-2014/)
+3. ✅ **8.421 Atomic and Optical Physics I (Spring 2014)**. Ketterle, Wolfgang, 2014. _MIT OpenCourseWare_. `grad · course · learning`. [link](https://ocw.mit.edu/courses/8-421-atomic-and-optical-physics-i-spring-2014/)
    Free MIT graduate course by a BEC Nobel laureate: atoms, resonance, fine and hyperfine structure, atom-light interaction.
 
 ---

@@ -8,7 +8,7 @@ _Also known as:_ viscous flow equations
 |---|---|---|---|---|
 | law | settled | ★★★☆☆ | 1822 | Navier, Claude-Louis; Stokes, George Gabriel; Poisson, Siméon Denis; Saint-Venant, Adhémar Barré de |
 
-**Origin work:** [Mémoire sur les lois du mouvement des fluides](https://www.archive.org/download/mmoiresdelacad06memo/mmoiresdelacad06memo_bw.pdf) (Navier, 1822)
+**Origin work:** 🔗 [Mémoire sur les lois du mouvement des fluides](https://www.archive.org/download/mmoiresdelacad06memo/mmoiresdelacad06memo_bw.pdf) (Navier, 1822)
 
 ## What it is
 
@@ -42,13 +42,13 @@ They describe essentially all everyday flows, from tea and blood to air over win
 
 ## SHOULD read/watch
 
-1. **Mémoire sur les lois du mouvement des fluides**. Navier, Claude-Louis, 1822. _Mémoires de l'Académie royale des sciences de l'Institut de France 6 (année 1823, publ. 1827), 389-440_. `grad · paper · origin`. [link](https://www.archive.org/download/mmoiresdelacad06memo/mmoiresdelacad06memo_bw.pdf)
+1. 🔗 **Mémoire sur les lois du mouvement des fluides**. Navier, Claude-Louis, 1822. _Mémoires de l'Académie royale des sciences de l'Institut de France 6 (année 1823, publ. 1827), 389-440_. `grad · paper · origin`. [link](https://www.archive.org/download/mmoiresdelacad06memo/mmoiresdelacad06memo_bw.pdf)
    Read in 1822, Navier's memoir first wrote the equations of viscous flow, deriving the friction term from a model of molecular forces; Stokes later re-derived them on firmer ground.
 2. **Fluid Mechanics (Course of Theoretical Physics, Vol. 6)**. Landau, Lev; Lifshitz, Evgeny, 1959. _Pergamon (2nd ed. 1987, Butterworth-Heinemann)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL15017291W) · ISBN [9780750627672](https://openlibrary.org/isbn/9780750627672)
    A physicist's compact tour of fluids: ideal and viscous flow, turbulence with Kolmogorov's scaling ideas, shock waves and sound; dense but deep.
-3. **Lectures on Fluid Mechanics**. Tong, David, 2024. _University of Cambridge, DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/fluids.html)
+3. ✅ **Lectures on Fluid Mechanics**. Tong, David, 2024. _University of Cambridge, DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/fluids.html)
    Tong's free notes on fluid mechanics for physicists: ideal flow, vortices, Navier-Stokes, waves, instabilities and turbulence, with historical papers such as Reynolds 1883 hosted alongside.
-4. **Worlds of Flow: A History of Hydrodynamics from the Bernoullis to Prandtl**. Darrigol, Olivier, 2005. _Oxford University Press_. `undergrad · book · survey`. [DOI 10.1093/oso/9780198568438.001.0001](https://doi.org/10.1093/oso/9780198568438.001.0001)
+4. ✅ **Worlds of Flow: A History of Hydrodynamics from the Bernoullis to Prandtl**. Darrigol, Olivier, 2005. _Oxford University Press_. `undergrad · book · survey`. [DOI 10.1093/oso/9780198568438.001.0001](https://doi.org/10.1093/oso/9780198568438.001.0001)
    The authoritative history of fluid mechanics: why the elegant equations of Euler failed to describe real flows for 150 years and how viscosity, instability, turbulence and the boundary layer reconciled theory with engineering.
 5. ✅ **Sur le mouvement d'un liquide visqueux emplissant l'espace**. Leray, Jean, 1934. _Acta Mathematica 63, 193-248_. `research · paper · origin`. [DOI 10.1007/bf02547354](https://doi.org/10.1007/bf02547354)
    Leray proves that the 3D Navier-Stokes equations have 'turbulent' (weak) solutions for all time, introducing weak solutions and energy methods to PDE, and asks whether smooth solutions can blow up; English translation on arXiv (1604.02484).

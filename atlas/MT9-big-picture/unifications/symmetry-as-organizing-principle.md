@@ -38,9 +38,9 @@ _Also linked, but not yet in the atlas:_ `symmetry`
 
 1. ✅ **Invariante Variationsprobleme (English: Invariant Variation Problems, transl. M. A. Tavel)**. Noether, Emmy, 1918. _Nachrichten der Gesellschaft der Wissenschaften zu Göttingen; English translation on arXiv_. `grad · historical-text · origin`. [link](https://arxiv.org/abs/physics/0503066) · [DOI 10.1080/00411457108231446](https://doi.org/10.1080/00411457108231446) · [arXiv:physics/0503066](https://arxiv.org/abs/physics/0503066)
    Proves that every continuous symmetry of a physical law gives a conserved quantity (time symmetry gives energy, space symmetry gives momentum) and clarifies energy in general relativity. Perhaps the most important single link between symmetry and physics.
-2. **The role of symmetry in fundamental physics**. Gross, David J., 1996. _Proceedings of the National Academy of Sciences 93(25)_. `intro · paper · survey`. [DOI 10.1073/pnas.93.25.14256](https://doi.org/10.1073/pnas.93.25.14256)
+2. ✅ **The role of symmetry in fundamental physics**. Gross, David J., 1996. _Proceedings of the National Academy of Sciences 93(25)_. `intro · paper · survey`. [DOI 10.1073/pnas.93.25.14256](https://doi.org/10.1073/pnas.93.25.14256)
    A short readable essay by a Nobel laureate on how symmetry went from a property of solutions to the principle that dictates the laws themselves, from Einstein to gauge theories.
-3. **Fearful Symmetry: The Search for Beauty in Modern Physics**. Zee, Anthony, 1986. _Princeton University Press_. `popular · popular-book · learning`. [DOI 10.1515/9781400874507](https://doi.org/10.1515/9781400874507) · ISBN [9781400874507](https://openlibrary.org/isbn/9781400874507)
+3. ✅ **Fearful Symmetry: The Search for Beauty in Modern Physics**. Zee, Anthony, 1986. _Princeton University Press_. `popular · popular-book · learning`. [DOI 10.1515/9781400874507](https://doi.org/10.1515/9781400874507) · ISBN [9781400874507](https://openlibrary.org/isbn/9781400874507)
    A popular account of how symmetry became the guiding principle of fundamental physics, from relativity to gauge theories and grand unification.
 
 ## SHOULD read/watch
@@ -53,7 +53,7 @@ _Also linked, but not yet in the atlas:_ `symmetry`
    Klein proposed that a geometry is defined by its group of symmetries: Euclidean geometry studies what rigid motions preserve, projective geometry what projections preserve, and so on. This organised the zoo of 19th-century geometries into one family and made symmetry groups the central idea of geometry and later of physics.
 4. ✅ **The Character of Physical Law**. Feynman, Richard P., 1965. _MIT Press (from the 1964 Cornell Messenger Lectures)_. `popular · popular-book · learning`. [DOI 10.7551/mitpress/11068.001.0001](https://doi.org/10.7551/mitpress/11068.001.0001) · ISBN [9780262060165](https://openlibrary.org/isbn/9780262060165)
    Feynman's seven lectures on what physical laws have in common: gravitation as the model law, the role of mathematics, conservation, symmetry, the arrow of time and quantum behaviour.
-5. **Symmetry and Symmetry Breaking**. Brading, Katherine; Castellani, Elena; Teh, Nicholas, 2003. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/symmetry-breaking/)
+5. ✅ **Symmetry and Symmetry Breaking**. Brading, Katherine; Castellani, Elena; Teh, Nicholas, 2003. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/symmetry-breaking/)
    History and philosophy of symmetry in physics from Curie and Klein to Noether, gauge symmetry and spontaneous symmetry breaking.
 6. 🔒 **The Character of Physical Law: Messenger Lectures at Cornell (7 filmed lectures, BBC)**. Feynman, Richard P., 1964. _Feynman Lectures website (Caltech) / CornellCast_. `popular · video · learning`. [link](https://www.feynmanlectures.caltech.edu/messenger.html)
    The filmed lectures behind the book: Feynman on gravitation, the relation of mathematics to physics, conservation, symmetry, time's arrow and quantum mechanics, free online.

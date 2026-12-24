@@ -8,7 +8,7 @@ _Also known as:_ random processes
 |---|---|---|---|---|
 | framework | settled | ★★★☆☆ | 1931 | Kolmogorov, Andrey N.; Wiener, Norbert; Lévy, Paul; Doob, Joseph L. |
 
-**Origin work:** [Über die analytischen Methoden in der Wahrscheinlichkeitsrechnung](https://doi.org/10.1007/BF01457949) (Kolmogorov, 1931)
+**Origin work:** ✅ [Über die analytischen Methoden in der Wahrscheinlichkeitsrechnung](https://doi.org/10.1007/BF01457949) (Kolmogorov, 1931)
 
 ## What it is
 
@@ -47,12 +47,12 @@ Random processes are how probability models change: from the diffusion of molecu
    Doob's treatise put the theory of stochastic processes on Kolmogorov's foundations and developed martingale theory (convergence theorems, optional stopping), which became one of probability's main tools.
 2. **Probability and Random Processes (3rd edition)**. Grimmett, Geoffrey; Stirzaker, David, 2001. _Oxford University Press_. `undergrad · textbook · textbook`
    A comprehensive undergraduate-to-graduate text on probability and random processes (Markov chains, queues, martingales, diffusion), with a large companion problem book.
-3. **Über die analytischen Methoden in der Wahrscheinlichkeitsrechnung**. Kolmogorov, Andrey N., 1931. _Mathematische Annalen_. `research · paper · origin`. [DOI 10.1007/bf01457949](https://doi.org/10.1007/bf01457949)
+3. ✅ **Über die analytischen Methoden in der Wahrscheinlichkeitsrechnung**. Kolmogorov, Andrey N., 1931. _Mathematische Annalen_. `research · paper · origin`. [DOI 10.1007/bf01457949](https://doi.org/10.1007/bf01457949)
    Founds the general theory of continuous-time Markov processes and derives the Kolmogorov forward and backward equations, linking random processes to differential equations (diffusion).
 
 ## SHOULD read/watch
 
-1. **Probability: Theory and Examples (5th edition)**. Durrett, Rick, 2019. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://sites.math.duke.edu/~rtd/PTE/pte.html) · ISBN [9781108473682](https://openlibrary.org/isbn/9781108473682)
+1. ✅ **Probability: Theory and Examples (5th edition)**. Durrett, Rick, 2019. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://sites.math.duke.edu/~rtd/PTE/pte.html) · ISBN [9781108473682](https://openlibrary.org/isbn/9781108473682)
    The standard graduate probability text: measure-theoretic foundations, laws of large numbers, central limit theorems, random walks, martingales, Markov chains and Brownian motion, with many examples. The author's page hosts a PDF.
 2. **Brownian Motion and Stochastic Calculus (2nd edition)**. Karatzas, Ioannis; Shreve, Steven E., 1991. _Springer (Graduate Texts in Mathematics 113)_. `grad · textbook · textbook`
    The standard rigorous graduate text on continuous-time martingales, Brownian motion and Itô calculus.
@@ -66,7 +66,7 @@ Random processes are how probability models change: from the diffusion of molecu
    Hasselmann showed how fast random weather drives slow climate changes, and how to separate human fingerprints from natural noise.
 7. **An Introduction to Probability Theory and Its Applications, Vol. 1**. Feller, William, 1950. _Wiley_. `undergrad · textbook · textbook`. [link](https://archive.org/details/introductiontopr0001fell_edi2) · ISBN [9780471257097](https://openlibrary.org/isbn/9780471257097)
    The classic that made probability a mainstream mathematical subject, rich in random walks and surprising examples.
-8. **6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)**. Tsitsiklis, John, 2010. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/)
+8. ✅ **6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)**. Tsitsiklis, John, 2010. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/)
    John Tsitsiklis's clear video lectures on probability, random processes and inference, following the Bertsekas-Tsitsiklis textbook.
 
 <details><summary>Also worth a look (COULD)</summary>

@@ -43,10 +43,10 @@ Shannon's entropy has the same formula as Boltzmann and Gibbs's entropy in physi
 
 ## SHOULD read/watch
 
-1. **Transmission of Information**. Hartley, Ralph V. L., 1928. _Bell System Technical Journal_. `research · paper · origin`. [DOI 10.1002/j.1538-7305.1928.tb01236.x](https://doi.org/10.1002/j.1538-7305.1928.tb01236.x)
+1. ✅ **Transmission of Information**. Hartley, Ralph V. L., 1928. _Bell System Technical Journal_. `research · paper · origin`. [DOI 10.1002/j.1538-7305.1928.tb01236.x](https://doi.org/10.1002/j.1538-7305.1928.tb01236.x)
    Proposes measuring information by the logarithm of the number of possible messages, the direct precursor of Shannon's entropy.
-2. **Information Theory, Inference, and Learning Algorithms**. MacKay, David J. C., 2003. _Cambridge University Press (free online)_. `grad · textbook · textbook`. [link](http://www.inference.phy.cam.ac.uk/mackay/itila/) · ISBN [9780521642989](https://openlibrary.org/isbn/9780521642989)
-   A lively, free textbook that teaches information theory, coding and Bayesian inference together, showing they are one subject; with MacKay's recorded Cambridge lectures.
+2. ✅ **Information Theory, Inference, and Learning Algorithms**. MacKay, David J. C., 2003. _Cambridge University Press (free online)_. `grad · textbook · textbook`. [link](http://www.inference.phy.cam.ac.uk/mackay/itila/) · ISBN [9780521642989](https://openlibrary.org/isbn/9780521642989)
+   A free, beautifully written textbook covering Shannon's source and channel coding theorems, relative entropy, LDPC and turbo codes, and Monte Carlo methods including MCMC.
 3. ✅ **Information Theory and Statistical Mechanics**. Jaynes, Edwin T., 1957. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.106.620](https://doi.org/10.1103/physrev.106.620)
    Jaynes argues that statistical mechanics is just inference: pick the probability distribution with maximum Shannon entropy given what you know. It bridges information theory and physics.
 4. ✅ **Irreversibility and Heat Generation in the Computing Process**. Landauer, Rolf, 1961. _IBM Journal of Research and Development_. `research · paper · origin`. [DOI 10.1147/rd.53.0183](https://doi.org/10.1147/rd.53.0183)

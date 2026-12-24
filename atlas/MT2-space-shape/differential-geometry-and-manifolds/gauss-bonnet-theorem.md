@@ -40,18 +40,18 @@ It is the prototype of a deep theme: local geometry (curvature) adds up to globa
 
 ## SHOULD read/watch
 
-1. **Euler's Gem: The Polyhedron Formula and the Birth of Topology**. Richeson, David S., 2008. _Princeton University Press_. `popular · popular-book · learning`. [DOI 10.1515/9781400838561](https://doi.org/10.1515/9781400838561) · ISBN [9780691126777](https://openlibrary.org/isbn/9780691126777)
+1. ✅ **Euler's Gem: The Polyhedron Formula and the Birth of Topology**. Richeson, David S., 2008. _Princeton University Press_. `popular · popular-book · learning`. [DOI 10.1515/9781400838561](https://doi.org/10.1515/9781400838561) · ISBN [9780691126777](https://openlibrary.org/isbn/9780691126777)
    A popular history that follows Euler's V - E + F = 2 from Greek polyhedra through surfaces, knots, Gauss-Bonnet and the Poincare conjecture. The best single book for seeing how topology grew from one formula.
-2. **Visual Differential Geometry and Forms: A Mathematical Drama in Five Acts**. Needham, Tristan, 2021. _Princeton University Press_. `undergrad · textbook · learning`. [DOI 10.1515/9780691219899](https://doi.org/10.1515/9780691219899) · ISBN [9780691203706](https://openlibrary.org/isbn/9780691203706)
+2. ✅ **Visual Differential Geometry and Forms: A Mathematical Drama in Five Acts**. Needham, Tristan, 2021. _Princeton University Press_. `undergrad · textbook · learning`. [DOI 10.1515/9780691219899](https://doi.org/10.1515/9780691219899) · ISBN [9780691203706](https://openlibrary.org/isbn/9780691203706)
    Explains curvature, parallel transport, the Theorema Egregium, Gauss-Bonnet, Einstein's curved spacetime and differential forms through hundreds of geometric pictures instead of computations. The most intuitive route into differential geometry for a non-specialist willing to think hard.
-3. **Discrete Differential Geometry: An Applied Introduction (course notes and video lectures, CMU 15-458/858)**. Crane, Keenan, 2025. _Carnegie Mellon University_. `undergrad · lecture-notes · learning`. [link](https://www.cs.cmu.edu/~kmcrane/Projects/DDG/)
+3. 🔗 **Discrete Differential Geometry: An Applied Introduction (course notes and video lectures, CMU 15-458/858)**. Crane, Keenan, 2025. _Carnegie Mellon University_. `undergrad · lecture-notes · learning`. [link](https://www.cs.cmu.edu/~kmcrane/Projects/DDG/)
    Free notes and a full video lecture course that teach curvature, parallel transport, exterior calculus and de Rham cohomology through computer graphics on triangle meshes. A vivid, hands-on modern route into differential geometry.
-4. **Introduction to Riemannian Manifolds (2nd edition)**. Lee, John M., 2018. _Springer, Graduate Texts in Mathematics 176_. `grad · textbook · textbook`. [DOI 10.1007/978-3-319-91755-9](https://doi.org/10.1007/978-3-319-91755-9) · ISBN [9783319917542](https://openlibrary.org/isbn/9783319917542)
+4. ✅ **Introduction to Riemannian Manifolds (2nd edition)**. Lee, John M., 2018. _Springer, Graduate Texts in Mathematics 176_. `grad · textbook · textbook`. [DOI 10.1007/978-3-319-91755-9](https://doi.org/10.1007/978-3-319-91755-9) · ISBN [9783319917542](https://openlibrary.org/isbn/9783319917542)
    A clear, modern graduate text on metrics, connections, geodesics and curvature, ending with Gauss-Bonnet and comparison theorems. Successor to Lee's 1997 'Riemannian Manifolds: An Introduction to Curvature'.
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **Elementary Differential Geometry (2nd edition)**. Pressley, Andrew, 2010. _Springer Undergraduate Mathematics Series_. `undergrad · textbook · textbook`. [DOI 10.1007/978-1-84882-891-9](https://doi.org/10.1007/978-1-84882-891-9) · ISBN [9781848828902](https://openlibrary.org/isbn/9781848828902)
+- ✅ **Elementary Differential Geometry (2nd edition)**. Pressley, Andrew, 2010. _Springer Undergraduate Mathematics Series_. `undergrad · textbook · textbook`. [DOI 10.1007/978-1-84882-891-9](https://doi.org/10.1007/978-1-84882-891-9) · ISBN [9781848828902](https://openlibrary.org/isbn/9781848828902)
 
 </details>
 

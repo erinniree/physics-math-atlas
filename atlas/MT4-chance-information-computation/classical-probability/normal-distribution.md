@@ -38,7 +38,7 @@ The bell curve appears everywhere, from measurement errors to heights to the vel
    The leading probability textbook of the 18th century. Its 1738 edition contains de Moivre's discovery that the binomial distribution is approximated by the bell curve, the first central limit theorem.
 2. 🔗 **Theoria motus corporum coelestium in sectionibus conicis solem ambientium**. Gauss, Carl Friedrich, 1809. _Perthes and Besser, Hamburg_. `research · historical-text · origin`. [link](https://www.deutsche-digitale-bibliothek.de/item/E7SLYTM4YCZMDOJWNL3BGN23Y34JGYXJ)
    Gauss's work on planetary orbits in which he justified the method of least squares and used systematic elimination to solve its equations, the source of the name Gaussian elimination.
-3. **But what is the Central Limit Theorem?**. Sanderson, Grant, 2023. _3Blue1Brown (YouTube)_. `popular · video · learning`. [link](https://www.3blue1brown.com/lessons/clt)
+3. ✅ **But what is the Central Limit Theorem?**. Sanderson, Grant, 2023. _3Blue1Brown (YouTube)_. `popular · video · learning`. [link](https://www.3blue1brown.com/lessons/clt)
    A 31-minute visual explanation, starting from a Galton board and dice, of why sums of many random things end up bell-shaped. The best first stop for the central limit theorem.
 
 ## SHOULD read/watch
@@ -47,7 +47,7 @@ The bell curve appears everywhere, from measurement errors to heights to the vel
    Laplace's great synthesis of probability: generating functions, the general central limit theorem, inverse (Bayesian) probability, and least squares justified by probability. It defined the field for a century.
 2. **The History of Statistics: The Measurement of Uncertainty before 1900**. Stigler, Stephen M., 1986. _Harvard University Press_. `intro · book · survey`
    The standard history of how astronomers and social scientists combined observations, from least squares (Legendre, Gauss, Laplace) to Galton's regression and Pearson's correlation.
-3. **Introduction to Probability (2nd edition)**. Blitzstein, Joseph K.; Hwang, Jessica, 2019. _Chapman and Hall/CRC (free online edition)_. `undergrad · textbook · textbook`. [link](http://probabilitybook.net)
+3. 🔗 **Introduction to Probability (2nd edition)**. Blitzstein, Joseph K.; Hwang, Jessica, 2019. _Chapman and Hall/CRC (free online edition)_. `undergrad · textbook · textbook`. [link](http://probabilitybook.net)
    The textbook for Harvard's popular Stat 110 course, with free lecture videos and a free book; builds strong probabilistic intuition through stories.
 
 ---

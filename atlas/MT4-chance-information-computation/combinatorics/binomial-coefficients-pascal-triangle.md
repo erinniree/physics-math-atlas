@@ -42,9 +42,9 @@ Counting choices is the seed of all combinatorics and of probability: Pascal's t
    Bernoulli proves the first law of large numbers ('golden theorem'): with enough trials, the observed frequency is almost certainly close to the true chance. It is the first bridge from probability to learning about the world from data.
 2. **Invitation to Discrete Mathematics**. Matoušek, Jiří; Nešetřil, Jaroslav, 1998. _Oxford University Press_. `undergrad · textbook · learning`
    A warm, careful first course in discrete mathematics, from counting to graphs, with many pictures and exercises.
-3. **Mathematics for Computer Science (MIT 6.042J, free textbook and lectures)**. Lehman, Eric; Leighton, F. Thomson; Meyer, Albert R., 2017. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/)
+3. ✅ **Mathematics for Computer Science (MIT 6.042J, free textbook and lectures)**. Lehman, Eric; Leighton, F. Thomson; Meyer, Albert R., 2017. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/)
    MIT's free introductory course and 1,000-page textbook on proofs, counting, graphs and discrete probability; an ideal first contact for a self-learner.
-4. **Enumerative Combinatorics, Volume 1 (2nd ed.)**. Stanley, Richard P., 2011. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://math.mit.edu/~rstan/ec/)
+4. 🔗 **Enumerative Combinatorics, Volume 1 (2nd ed.)**. Stanley, Richard P., 2011. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://math.mit.edu/~rstan/ec/)
    The standard graduate reference on counting: generating functions, posets and Möbius inversion, with hundreds of graded exercises (first edition 1986).
 
 ---

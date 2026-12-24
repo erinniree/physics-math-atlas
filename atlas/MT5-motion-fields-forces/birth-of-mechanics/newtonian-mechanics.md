@@ -84,67 +84,67 @@ Newton's laws unified the motion of stones, tides and planets in one mathematica
 
 1. **Classical Mechanics**. Taylor, John R., 2005. _University Science Books_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL8010160W) · ISBN [9781891389221](https://openlibrary.org/isbn/9781891389221)
    The most widely used modern undergraduate text: a friendly path from Newton's laws through Lagrange and Hamilton to chaos and continuum mechanics, with many worked examples.
-2. **8.01 Physics I: Classical Mechanics (Fall 1999 video lectures)**. Lewin, Walter, 1999. _MIT OpenCourseWare, archived at Internet Archive_. `intro · video · learning`. [link](https://archive.org/details/MIT8.01F99/)
+2. ✅ **8.01 Physics I: Classical Mechanics (Fall 1999 video lectures)**. Lewin, Walter, 1999. _MIT OpenCourseWare, archived at Internet Archive_. `intro · video · learning`. [link](https://archive.org/details/MIT8.01F99/)
    Walter Lewin's famously theatrical first-year MIT lectures with live demonstrations (riding a pendulum, a wrecking ball to the chin) that make Newton's laws and energy conservation unforgettable.
-3. **8.01SC Classical Mechanics (Fall 2016)**. Chakrabarty, Deepto; Dourmashkin, Peter, 2016. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/)
+3. ✅ **8.01SC Classical Mechanics (Fall 2016)**. Chakrabarty, Deepto; Dourmashkin, Peter, 2016. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/)
    MIT's self-paced first-year mechanics course with short videos, worked problems and Dourmashkin's free course notes; a structured way to learn Newtonian mechanics from scratch.
 4. **Never at Rest: A Biography of Isaac Newton**. Westfall, Richard S., 1980. _Cambridge University Press_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL2940690W) · ISBN [9780521231435](https://openlibrary.org/isbn/9780521231435)
    The definitive scholarly biography of Newton; shows how the Principia grew out of his work on calculus, optics, alchemy and theology and his rivalry with Hooke and Leibniz.
-5. **The Principia: Mathematical Principles of Natural Philosophy, a new translation, preceded by A Guide to Newton's Principia**. Cohen, I. Bernard; Whitman, Anne; Newton, Isaac, 1999. _University of California Press_. `undergrad · book · learning`. [DOI 10.1525/9780520964785](https://doi.org/10.1525/9780520964785)
+5. ✅ **The Principia: Mathematical Principles of Natural Philosophy, a new translation, preceded by A Guide to Newton's Principia**. Cohen, I. Bernard; Whitman, Anne; Newton, Isaac, 1999. _University of California Press_. `undergrad · book · learning`. [DOI 10.1525/9780520964785](https://doi.org/10.1525/9780520964785)
    The authoritative modern English Principia, opened by Cohen's long guide that explains in plain terms what Newton actually proved, how, and why it mattered.
-6. **The Mechanical Universe ... and Beyond (52-episode telecourse)**. Goodstein, David L., 1985. _Caltech / Annenberg; full series free on YouTube since 2016_. `intro · video · learning`. [link](https://www.pma.caltech.edu/news/pioneering-physics-show-mechanical-universe-now-youtube-53331)
+6. ✅ **The Mechanical Universe ... and Beyond (52-episode telecourse)**. Goodstein, David L., 1985. _Caltech / Annenberg; full series free on YouTube since 2016_. `intro · video · learning`. [link](https://www.pma.caltech.edu/news/pioneering-physics-show-mechanical-universe-now-youtube-53331)
    A celebrated 52-part television course mixing history, animation and lectures, covering Galileo, Kepler and Newton through energy, angular momentum and oscillations; excellent for seeing the story and the ideas together.
-7. **Newton's Philosophiae Naturalis Principia Mathematica**. Smith, George E., 2007. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/newton-principia/)
+7. ✅ **Newton's Philosophiae Naturalis Principia Mathematica**. Smith, George E., 2007. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/newton-principia/)
    A thorough free overview of the Principia: its three editions, the laws of motion, absolute space and time, the argument for universal gravity and Newton's method of reasoning from phenomena.
 8. ✅ **Solutio problematis ad geometriam situs pertinentis**. Euler, Leonhard, 1736. _Commentarii academiae scientiarum Petropolitanae (Euler Archive E53)_. `intro · historical-text · origin`. [link](https://scholarlycommons.pacific.edu/euler-works/53/)
    Euler's solution of the Königsberg bridges puzzle: a walk crossing every bridge once exists only if at most two land masses touch an odd number of bridges. Regarded as the first paper of graph theory and an early piece of topology.
-9. **Infinite Powers: How Calculus Reveals the Secrets of the Universe**. Strogatz, Steven, 2019. _Houghton Mifflin Harcourt_. `popular · popular-book · learning`. ISBN [9781328879981](https://openlibrary.org/isbn/9781328879981)
-   A lively popular history of calculus from Archimedes to modern applications such as GPS and epidemics, built around the 'infinity principle' of slicing hard problems into infinitely many easy pieces.
-10. **The Construction of Modern Science: Mechanisms and Mechanics**. Westfall, Richard S., 1971. _Wiley / Cambridge University Press_. `intro · book · survey`. [link](https://archive.org/details/constructionofmo0000west)
-   Short classic textbook on the 17th-century scientific revolution, organised around the tension between the mechanical philosophy and mathematical description.
-11. **The Theoretical Minimum: What You Need to Know to Start Doing Physics**. Susskind, Leonard; Hrabovsky, George, 2013. _Basic Books_. `intro · textbook · learning`. [link](https://theoreticalminimum.com/)
-   The gentlest real introduction to analytical mechanics, written for a curious adult: what a state is, the principle of least action, symmetry and conservation, Hamilton's equations and phase space, with just enough calculus.
-12. **Course of Theoretical Physics (10 volumes)**. Landau, L. D.; Lifshitz, E. M., 1938. _Pergamon Press_. `grad · textbook · textbook`
-   The legendary ten-volume course written by the 1962 laureate and his student, covering all of theoretical physics; still the standard reference for graduate students.
-13. **8.01SC Classical Mechanics (Fall 2016)**. Dourmashkin, Peter, 2016. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/)
-   MIT's first physics course for self-learners: Newton's laws, energy, momentum, rotation and gravitation with short videos and worked problems. The foundation on which all later physics is built.
-14. **Veritasium (YouTube channel)**. Muller, Derek, 2010. _YouTube_. `popular · video · learning`. [link](https://www.youtube.com/@veritasium)
-   Derek Muller's science channel, with classic videos on misconceptions in physics, chaos, Godel's incompleteness and the history of mathematics.
-15. ✅ **The Character of Physical Law**. Feynman, Richard P., 1965. _MIT Press (from the 1964 Cornell Messenger Lectures)_. `popular · popular-book · learning`. [DOI 10.7551/mitpress/11068.001.0001](https://doi.org/10.7551/mitpress/11068.001.0001) · ISBN [9780262060165](https://openlibrary.org/isbn/9780262060165)
-   Feynman's seven lectures on what physical laws have in common: gravitation as the model law, the role of mathematics, conservation, symmetry, the arrow of time and quantum behaviour.
-16. **Khan Academy: Math and Physics**. Khan, Salman, 2008. _Khan Academy_. `intro · course · learning`. [link](https://www.khanacademy.org/math)
-   Free practice and short videos from arithmetic through multivariable calculus and linear algebra, with physics courses; the standard remedial path.
-17. **The Biggest Ideas in the Universe: Space, Time, and Motion**. Carroll, Sean, 2022. _Dutton_. `intro · popular-book · learning`
-   First volume of Carroll's series that teaches the real equations of physics to non-specialists, from conservation laws to Einstein's equation.
-18. **To Explain the World: The Discovery of Modern Science**. Weinberg, Steven, 2015. _Harper_. `popular · survey · survey`. [link](https://archive.org/details/toexplainworlddi0000wein) · ISBN [9780141980874](https://openlibrary.org/isbn/9780141980874)
+9. ✅ **The Structure of Scientific Revolutions**. Kuhn, Thomas S., 1962. _University of Chicago Press_. `popular · book · origin`. [DOI 10.7208/chicago/9780226458144.001.0001](https://doi.org/10.7208/chicago/9780226458144.001.0001) · ISBN [9780226458038](https://openlibrary.org/isbn/9780226458038)
+   Kuhn's short, widely read book arguing that science alternates between normal puzzle-solving inside a paradigm and revolutions that replace it, as with Copernicus, Newton and Einstein.
+10. **To Explain the World: The Discovery of Modern Science**. Weinberg, Steven, 2015. _Harper_. `popular · survey · survey`. [link](https://archive.org/details/toexplainworlddi0000wein) · ISBN [9780141980874](https://openlibrary.org/isbn/9780141980874)
    A Nobel physicist's history of science from the Greeks to Newton, arguing that modern science was the discovery of how to learn about the world through mathematical laws tested by experiment.
-19. **Lectures on Dynamics and Relativity**. Tong, David, 2013. _University of Cambridge, DAMTP_. `intro · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/relativity.html)
+11. 🔗 **The Theoretical Minimum: What You Need to Know to Start Doing Physics**. Susskind, Leonard; Hrabovsky, George, 2013. _Basic Books_. `intro · textbook · learning`. [link](https://theoreticalminimum.com/)
+   The gentlest real introduction to analytical mechanics, written for a curious adult: what a state is, the principle of least action, symmetry and conservation, Hamilton's equations and phase space, with just enough calculus.
+12. **Infinite Powers: How Calculus Reveals the Secrets of the Universe**. Strogatz, Steven, 2019. _Houghton Mifflin Harcourt_. `popular · popular-book · learning`. ISBN [9781328879981](https://openlibrary.org/isbn/9781328879981)
+   A lively popular history of calculus from Archimedes to modern applications such as GPS and epidemics, built around the 'infinity principle' of slicing hard problems into infinitely many easy pieces.
+13. ✅ **The Construction of Modern Science: Mechanisms and Mechanics**. Westfall, Richard S., 1971. _Wiley / Cambridge University Press_. `intro · book · survey`. [link](https://archive.org/details/constructionofmo0000west)
+   Short classic textbook on the 17th-century scientific revolution, organised around the tension between the mechanical philosophy and mathematical description.
+14. **Course of Theoretical Physics (10 volumes)**. Landau, L. D.; Lifshitz, E. M., 1938. _Pergamon Press_. `grad · textbook · textbook`
+   The legendary ten-volume course written by the 1962 laureate and his student, covering all of theoretical physics; still the standard reference for graduate students.
+15. ✅ **8.01SC Classical Mechanics (Fall 2016)**. Dourmashkin, Peter, 2016. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/)
+   MIT's first physics course for self-learners: Newton's laws, energy, momentum, rotation and gravitation with short videos and worked problems. The foundation on which all later physics is built.
+16. ✅ **Veritasium (YouTube channel)**. Muller, Derek, 2010. _YouTube_. `popular · video · learning`. [link](https://www.youtube.com/@veritasium)
+   Derek Muller's science channel, with classic videos on misconceptions in physics, chaos, Godel's incompleteness and the history of mathematics.
+17. ✅ **The Character of Physical Law**. Feynman, Richard P., 1965. _MIT Press (from the 1964 Cornell Messenger Lectures)_. `popular · popular-book · learning`. [DOI 10.7551/mitpress/11068.001.0001](https://doi.org/10.7551/mitpress/11068.001.0001) · ISBN [9780262060165](https://openlibrary.org/isbn/9780262060165)
+   Feynman's seven lectures on what physical laws have in common: gravitation as the model law, the role of mathematics, conservation, symmetry, the arrow of time and quantum behaviour.
+18. 🔗 **Khan Academy: Math and Physics**. Khan, Salman, 2008. _Khan Academy_. `intro · course · learning`. [link](https://www.khanacademy.org/math)
+   Free practice and short videos from arithmetic through multivariable calculus and linear algebra, with physics courses; the standard remedial path.
+19. **The Biggest Ideas in the Universe: Space, Time, and Motion**. Carroll, Sean, 2022. _Dutton_. `intro · popular-book · learning`
+   First volume of Carroll's series that teaches the real equations of physics to non-specialists, from conservation laws to Einstein's equation.
+20. ✅ **Lectures on Dynamics and Relativity**. Tong, David, 2013. _University of Cambridge, DAMTP_. `intro · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/relativity.html)
    Tong's first-year Cambridge notes on Newtonian mechanics and special relativity.
-20. **University Physics, Volumes 1-3**. Ling, Samuel J.; Sanny, Jeff; Moebs, William, 2016. _OpenStax, Rice University_. `intro · textbook · textbook`. [link](https://openstax.org/details/books/university-physics-volume-1)
+21. 🔗 **University Physics, Volumes 1-3**. Ling, Samuel J.; Sanny, Jeff; Moebs, William, 2016. _OpenStax, Rice University_. `intro · textbook · textbook`. [link](https://openstax.org/details/books/university-physics-volume-1)
    A free, peer-reviewed calculus-based introductory physics textbook in three volumes.
-21. **PHYS 200: Fundamentals of Physics I**. Shankar, Ramamurti, 2006. _Open Yale Courses_. `intro · course · learning`. [link](https://oyc.yale.edu/physics/phys-200)
+22. ✅ **PHYS 200: Fundamentals of Physics I**. Shankar, Ramamurti, 2006. _Open Yale Courses_. `intro · course · learning`. [link](https://oyc.yale.edu/physics/phys-200)
    Ramamurti Shankar's warm, complete video course on mechanics, relativity and thermodynamics for beginners.
-22. **So You Want to Learn Physics...**. Rigetti, Susan, 2021. _Author's website_. `intro · lecture-notes · learning`. [link](https://www.susanrigetti.com/physics)
+23. ✅ **So You Want to Learn Physics...**. Rigetti, Susan, 2021. _Author's website_. `intro · lecture-notes · learning`. [link](https://www.susanrigetti.com/physics)
    A popular, carefully sequenced self-study curriculum for physics from high-school mathematics to graduate topics, naming one textbook per step.
-23. **Six Easy Pieces: Essentials of Physics Explained by Its Most Brilliant Teacher**. Feynman, Richard P., 1994. _Addison-Wesley_. `popular · popular-book · learning`. [link](https://archive.org/details/B-001-001-233-NLA)
+24. **Six Easy Pieces: Essentials of Physics Explained by Its Most Brilliant Teacher**. Feynman, Richard P., 1994. _Addison-Wesley_. `popular · popular-book · learning`. [link](https://archive.org/details/B-001-001-233-NLA)
    The six most accessible chapters of the Feynman Lectures, starting with the famous idea that everything is made of atoms.
-24. ✅ **The Structure of Scientific Revolutions**. Kuhn, Thomas S., 1962. _University of Chicago Press_. `popular · book · origin`. [DOI 10.7208/chicago/9780226458144.001.0001](https://doi.org/10.7208/chicago/9780226458144.001.0001) · ISBN [9780226458038](https://openlibrary.org/isbn/9780226458038)
-   Kuhn's account of normal science, crises and paradigm shifts, one of the most cited books of the 20th century and the basis of modern history and sociology of science.
-25. **The Theoretical Minimum lecture series (Stanford Continuing Studies)**. Susskind, Leonard, 2011. _Stanford University / theoreticalminimum.com_. `intro · video · learning`. [link](https://theoreticalminimum.com/courses)
+25. 🔗 **The Theoretical Minimum lecture series (Stanford Continuing Studies)**. Susskind, Leonard, 2011. _Stanford University / theoreticalminimum.com_. `intro · video · learning`. [link](https://theoreticalminimum.com/courses)
    Susskind's full video lecture courses for adult learners, from classical mechanics through quantum theory, relativity, cosmology, particle physics and statistical mechanics. A complete self-study physics curriculum.
-26. **David Tong: Lectures on Theoretical Physics (index of all notes)**. Tong, David, 2005. _University of Cambridge, DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/teaching.html)
+26. ✅ **David Tong: Lectures on Theoretical Physics (index of all notes)**. Tong, David, 2005. _University of Cambridge, DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/teaching.html)
    Index page of all of David Tong's free lecture notes, covering almost the whole Cambridge theoretical physics curriculum in clear prose. Many self-learners use it as a complete free library.
 27. **Fundamentals of Physics (originally Physics)**. Halliday, David; Resnick, Robert; Walker, Jearl, 1960. _Wiley_. `intro · textbook · textbook`. ISBN [9780470103272](https://openlibrary.org/isbn/9780470103272)
    The classic calculus-based introductory physics textbook covering all of first-year physics.
-28. **MacTutor History of Mathematics: Orbits and gravitation**. O'Connor, John J.; Robertson, Edmund F., 2003. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/Gravitation/)
+28. ✅ **MacTutor History of Mathematics: Orbits and gravitation**. O'Connor, John J.; Robertson, Edmund F., 2003. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/Gravitation/)
    From Ptolemy and Copernicus through Kepler and Galileo to Newton's law of gravitation.
 
 <details><summary>Also worth a look (COULD)</summary>
 
 - **The Great Equations: Breakthroughs in Science from Pythagoras to Heisenberg**. Crease, Robert P., 2008. _W. W. Norton_. `popular · popular-book · learning`. [link](https://archive.org/details/greatequationsbr0000crea) · ISBN [9780393062045](https://openlibrary.org/isbn/9780393062045)
-- **The Royal Institution (YouTube channel; Christmas Lectures)**. Royal Institution of Great Britain, 2009. _YouTube_. `popular · video · learning`. [link](https://www.youtube.com/@TheRoyalInstitution)
-- **HyperPhysics**. Nave, Carl R., 1998. _Georgia State University_. `intro · encyclopedia · learning`. [link](http://hyperphysics.phy-astr.gsu.edu/hbase/hframe.html)
-- **Kevin Zhou: physics handouts and textbook reviews**. Zhou, Kevin, 2020. _Author's website_. `undergrad · lecture-notes · learning`. [link](https://knzhou.github.io/)
+- 🔗 **The Royal Institution (YouTube channel; Christmas Lectures)**. Royal Institution of Great Britain, 2009. _YouTube_. `popular · video · learning`. [link](https://www.youtube.com/@TheRoyalInstitution)
+- 🔗 **HyperPhysics**. Nave, Carl R., 1998. _Georgia State University_. `intro · encyclopedia · learning`. [link](http://hyperphysics.phy-astr.gsu.edu/hbase/hframe.html)
+- 🔗 **Kevin Zhou: physics handouts and textbook reviews**. Zhou, Kevin, 2020. _Author's website_. `undergrad · lecture-notes · learning`. [link](https://knzhou.github.io/)
 - **Theory of Elasticity (Course of Theoretical Physics, Vol. 7)**. Landau, Lev; Lifshitz, Evgeny, 1959. _Pergamon (3rd ed. 1986)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL26482177W) · ISBN [9780750626330](https://openlibrary.org/isbn/9780750626330)
 
 </details>

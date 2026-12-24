@@ -54,22 +54,22 @@ How the smooth physics of atoms produces sharp changes puzzled physicists for a 
 
 1. **Lectures on Phase Transitions and the Renormalization Group**. Goldenfeld, Nigel, 1992. _Addison-Wesley_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL4289742W) · ISBN [9780201554090](https://openlibrary.org/isbn/9780201554090)
    Beloved, physically intuitive lectures on why phase transitions happen and how the renormalization group explains universality.
-2. **Lectures on Statistical Physics**. Tong, David, 2012. _University of Cambridge, DAMTP (Part II course)_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/statphys.html)
-   Free, clear 190-page notes: ensembles, classical and quantum gases, classical thermodynamics and an introduction to phase transitions. Probably the best free first course.
-3. **Statistical Theory of Equations of State and Phase Transitions. I. Theory of Condensation**. Yang, Chen Ning; Lee, T. D., 1952. _Physical Review 87, 404_. `research · paper · origin`. [DOI 10.1103/physrev.87.404](https://doi.org/10.1103/physrev.87.404)
+2. ✅ **Lectures on Statistical Physics**. Tong, David, 2012. _University of Cambridge, DAMTP (Part II course)_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/statphys.html)
+   Cambridge undergraduate notes: ensembles, quantum gases (with white-dwarf degeneracy pressure), the Ising model, critical points and Landau theory, written with unusual clarity.
+3. ✅ **Statistical Theory of Equations of State and Phase Transitions. I. Theory of Condensation**. Yang, Chen Ning; Lee, T. D., 1952. _Physical Review 87, 404_. `research · paper · origin`. [DOI 10.1103/physrev.87.404](https://doi.org/10.1103/physrev.87.404)
    Explains how sharp phase transitions can arise only in the limit of infinitely large systems, via zeros of the partition function approaching the real axis (Lee-Yang theory).
 
 ## SHOULD read/watch
 
 1. **Over de Continuiteit van den Gas- en Vloeistoftoestand**. van der Waals, Johannes Diderik, 1873. _Doctoral thesis, Leiden_. `research · historical-text · origin`
    The van der Waals equation: molecules with size and mutual attraction explain why gases condense to liquids and why there is a critical point; Nobel Prize 1910.
-2. **More is the Same; Phase Transitions and Mean Field Theories**. Kadanoff, Leo P., 2009. _Journal of Statistical Physics 137, 777_. `grad · survey · survey`. [DOI 10.1007/s10955-009-9814-1](https://doi.org/10.1007/s10955-009-9814-1)
+2. ✅ **More is the Same; Phase Transitions and Mean Field Theories**. Kadanoff, Leo P., 2009. _Journal of Statistical Physics 137, 777_. `grad · survey · survey`. [DOI 10.1007/s10955-009-9814-1](https://doi.org/10.1007/s10955-009-9814-1)
    Kadanoff's historical tour of mean-field theories from van der Waals to Landau and why phase transitions need infinitely many parts.
-3. **Statistical Mechanics: Entropy, Order Parameters, and Complexity**. Sethna, James P., 2006. _Oxford University Press (2nd ed. 2021); free PDF from author_. `undergrad · textbook · textbook`. [link](https://sethna.lassp.cornell.edu/statistical_mechanics_entropy_order_parameters_and_complexity) · ISBN [9780198566762](https://openlibrary.org/isbn/9780198566762)
+3. ✅ **Statistical Mechanics: Entropy, Order Parameters, and Complexity**. Sethna, James P., 2006. _Oxford University Press (2nd ed. 2021); free PDF from author_. `undergrad · textbook · textbook`. [link](https://sethna.lassp.cornell.edu/statistical_mechanics_entropy_order_parameters_and_complexity) · ISBN [9780198566762](https://openlibrary.org/isbn/9780198566762)
    Modern, broad and free: entropy as information, order parameters, critical phenomena and applications from biology to computer science.
 4. **Statistical Physics (Course of Theoretical Physics, Vol. 5)**. Landau, L. D.; Lifshitz, E. M., 1958. _Pergamon (English ed.; Russian original 1951)_. `grad · textbook · textbook`
    The terse, authoritative Landau-Lifshitz volume; contains Landau's own account of phase transitions and the order parameter.
-5. **Critical percolation in the plane: conformal invariance, Cardy's formula, scaling limits**. Smirnov, Stanislav, 2001. _Comptes Rendus de l'Académie des Sciences, Série I_. `research · paper · milestone`. [link](https://doi.org/10.1016/S0764-4442%2801%2901991-7) · [DOI 10.1016/s0764-4442(01)01991-7](https://doi.org/10.1016/s0764-4442%2801%2901991-7)
+5. ✅ **Critical percolation in the plane: conformal invariance, Cardy's formula, scaling limits**. Smirnov, Stanislav, 2001. _Comptes Rendus de l'Académie des Sciences, Série I_. `research · paper · milestone`. [link](https://doi.org/10.1016/S0764-4442%2801%2901991-7) · [DOI 10.1016/s0764-4442(01)01991-7](https://doi.org/10.1016/s0764-4442%2801%2901991-7)
    Proves that critical percolation on the triangular lattice is conformally invariant in the scaling limit (Cardy's formula), confirming physicists' predictions; part of the work cited for Smirnov's 2010 Fields Medal.
 6. ✅ **Beitrag zur Theorie des Ferromagnetismus**. Ising, Ernst, 1925. _Zeitschrift für Physik_. `research · paper · origin`. [DOI 10.1007/bf02980577](https://doi.org/10.1007/bf02980577)
    Solves the one-dimensional Ising model of up/down spins and finds no transition; the model in 2D and 3D became the fruit fly of statistical physics (boundary with statistical mechanics).
@@ -93,7 +93,7 @@ How the smooth physics of atoms produces sharp changes puzzled physicists for a 
 <details><summary>Also worth a look (COULD)</summary>
 
 - **Introduction to Phase Transitions and Critical Phenomena**. Stanley, H. Eugene, 1971. _Oxford University Press_. `grad · textbook · textbook`
-- **Phase Transition for a Hard Sphere System**. Alder, B. J.; Wainwright, T. E., 1957. _Journal of Chemical Physics 27, 1208_. `research · paper · origin`. [DOI 10.1063/1.1743957](https://doi.org/10.1063/1.1743957)
+- ✅ **Phase Transition for a Hard Sphere System**. Alder, B. J.; Wainwright, T. E., 1957. _Journal of Chemical Physics 27, 1208_. `research · paper · origin`. [DOI 10.1063/1.1743957](https://doi.org/10.1063/1.1743957)
 
 </details>
 

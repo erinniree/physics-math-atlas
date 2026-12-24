@@ -8,7 +8,7 @@ _Also known as:_ Chern classes, Pontryagin classes, Stiefel-Whitney classes, Eul
 |---|---|---|---|---|
 | technique | settled | ★★★★☆ | 1946 | Chern, Shiing-Shen; Pontryagin, Lev; Stiefel, Eduard; Whitney, Hassler |
 
-**Origin work:** [Characteristic classes of Hermitian manifolds](https://doi.org/10.2307/1969037) (Chern, 1946)
+**Origin work:** ✅ [Characteristic classes of Hermitian manifolds](https://doi.org/10.2307/1969037) (Chern, 1946)
 
 ## What it is
 
@@ -42,21 +42,25 @@ Emerging from Stiefel, Whitney, Pontryagin and Chern in the 1930s-40s, they beca
 
 ## SHOULD read/watch
 
-1. **Characteristic classes of Hermitian manifolds**. Chern, Shiing-Shen, 1946. _Annals of Mathematics 47_. `research · paper · origin`. [DOI 10.2307/1969037](https://doi.org/10.2307/1969037)
+1. ✅ **Characteristic classes of Hermitian manifolds**. Chern, Shiing-Shen, 1946. _Annals of Mathematics 47_. `research · paper · origin`. [DOI 10.2307/1969037](https://doi.org/10.2307/1969037)
    Introduced Chern classes for complex vector bundles, computable from curvature. They became among the most used invariants in geometry, topology, algebraic geometry and physics (Chern numbers, Chern-Simons theory).
 2. 🔒 **Differential Forms in Algebraic Topology**. Bott, Raoul; Tu, Loring W., 1982. _Springer, Graduate Texts in Mathematics 82_. `grad · textbook · textbook`. [link](https://zbmath.org/3782042)
    Teaches algebraic topology through calculus: de Rham cohomology, Poincare duality, spectral sequences and characteristic classes, all built from differential forms. Loved by physicists and geometers as the friendliest route to the topology they actually use.
-3. **Neue topologische Methoden in der algebraischen Geometrie (Topological Methods in Algebraic Geometry)**. Hirzebruch, Friedrich, 1956. _Ergebnisse der Mathematik 9, Springer_. `research · book · milestone`. [link](https://zbmath.org/3117161)
+3. 🔒 **Neue topologische Methoden in der algebraischen Geometrie (Topological Methods in Algebraic Geometry)**. Hirzebruch, Friedrich, 1956. _Ergebnisse der Mathematik 9, Springer_. `research · book · milestone`. [link](https://zbmath.org/3117161)
    Contains the Hirzebruch signature theorem and Hirzebruch-Riemann-Roch theorem, expressing algebraic counts through characteristic classes. These were the direct forerunners of the Atiyah-Singer index theorem.
-4. **Gravitation, gauge theories and differential geometry**. Eguchi, Tohru; Gilkey, Peter B.; Hanson, Andrew J., 1980. _Physics Reports 66_. `grad · survey · survey`. [link](https://doi.org/10.1016/0370-1573%2880%2990130-1) · [DOI 10.1016/0370-1573(80)90130-1](https://doi.org/10.1016/0370-1573%2880%2990130-1)
+4. ✅ **Gravitation, gauge theories and differential geometry**. Eguchi, Tohru; Gilkey, Peter B.; Hanson, Andrew J., 1980. _Physics Reports 66_. `grad · survey · survey`. [link](https://doi.org/10.1016/0370-1573%2880%2990130-1) · [DOI 10.1016/0370-1573(80)90130-1](https://doi.org/10.1016/0370-1573%2880%2990130-1)
    The classic review that taught a generation of physicists the mathematics of bundles, connections, characteristic classes and index theorems, with gravitational and gauge instantons as examples. A key bridge text between geometry and physics.
 5. ✅ **Quelques proprietes globales des varietes differentiables**. Thom, Rene, 1954. _Commentarii Mathematici Helvetici 28_. `research · paper · origin`. [DOI 10.1007/bf02566923](https://doi.org/10.1007/bf02566923)
    Thom founded cobordism theory, classifying manifolds up to 'being the boundary of something' and computing the answer with characteristic classes and homotopy theory. A cornerstone of differential topology; Fields Medal 1958.
-6. **Geometry, Topology and Physics (2nd edition)**. Nakahara, Mikio, 2003. _Institute of Physics Publishing (1st ed. Adam Hilger 1990)_. `grad · textbook · textbook`. [link](https://zbmath.org/2018408) · ISBN [9780750306065](https://openlibrary.org/isbn/9780750306065)
+6. ✅ **Algebraic Topology**. Hatcher, Allen, 2002. _Cambridge University Press (free online edition)_. `grad · textbook · textbook`. [link](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+   The standard modern textbook of algebraic topology, geometric and picture-rich, covering fundamental group, covering spaces, homology, cohomology and homotopy theory. Legally free online from the author's site, it is where most students first learn the subject.
+7. **Dan Freed | The Atiyah-Singer Index Theorem**. Freed, Daniel S., 2021. _Harvard CMSA (YouTube)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=AJHKp9kYm90)
+   An overview lecture on the index theorem: the number of solutions of an elliptic equation, an analytic quantity, equals a topological count built from characteristic classes.
+8. 🔒 **Geometry, Topology and Physics (2nd edition)**. Nakahara, Mikio, 2003. _Institute of Physics Publishing (1st ed. Adam Hilger 1990)_. `grad · textbook · textbook`. [link](https://zbmath.org/2018408) · ISBN [9780750306065](https://openlibrary.org/isbn/9780750306065)
    The standard physicist's textbook of modern geometry and topology: homotopy, homology, manifolds, bundles, connections, characteristic classes and index theorems, with gauge theory, monopoles and anomalies as examples.
-7. 🔒 **The Topology of Fibre Bundles**. Steenrod, Norman, 1951. _Princeton University Press, Princeton Mathematical Series 14_. `grad · book · origin`. [link](https://zbmath.org/3086604) · ISBN [9780691005485](https://openlibrary.org/isbn/9780691005485)
+9. 🔒 **The Topology of Fibre Bundles**. Steenrod, Norman, 1951. _Princeton University Press, Princeton Mathematical Series 14_. `grad · book · origin`. [link](https://zbmath.org/3086604) · ISBN [9780691005485](https://openlibrary.org/isbn/9780691005485)
    The first book on fibre bundles; it fixed the definitions and showed how obstruction theory and characteristic classes classify them. It made bundles a standard tool of topology and geometry.
-8. **Topological invariance of rational Pontrjagin classes**. Novikov, S. P., 1965. _Doklady Akademii Nauk SSSR_. `research · paper · origin`
+10. **Topological invariance of rational Pontrjagin classes**. Novikov, S. P., 1965. _Doklady Akademii Nauk SSSR_. `research · paper · origin`
    Novikov proved that certain curvature-type invariants of manifolds depend only on topology.
 
 ---

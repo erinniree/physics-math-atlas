@@ -36,9 +36,9 @@ Ashkin's work (1970, 1986; Nobel 2018) turned the tiny forces of light into a pr
 
 ## SHOULD read/watch
 
-1. **Acceleration and Trapping of Particles by Radiation Pressure**. Ashkin, Arthur, 1970. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.24.156](https://doi.org/10.1103/physrevlett.24.156)
+1. ✅ **Acceleration and Trapping of Particles by Radiation Pressure**. Ashkin, Arthur, 1970. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.24.156](https://doi.org/10.1103/physrevlett.24.156)
    First demonstration that laser light can push and trap micron-sized particles, turning radiation pressure into a laboratory tool.
-2. **The Nobel Prize in Physics 2018 (Ashkin; Mourou and Strickland)**. Nobel Prize Outreach, 2018. _NobelPrize.org_. `popular · encyclopedia · learning`. [link](https://www.nobelprize.org/prizes/physics/2018/summary/)
+2. ✅ **The Nobel Prize in Physics 2018 (Ashkin; Mourou and Strickland)**. Nobel Prize Outreach, 2018. _NobelPrize.org_. `popular · encyclopedia · learning`. [link](https://www.nobelprize.org/prizes/physics/2018/summary/)
    Prize page with popular and advanced explanations of optical tweezers and chirped pulse amplification.
 
 ---

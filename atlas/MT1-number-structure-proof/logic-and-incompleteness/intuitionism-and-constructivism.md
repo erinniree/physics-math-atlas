@@ -35,7 +35,7 @@ It was the main rival of Hilbert’s formalism in the 1920s. Bishop later showed
    Brouwer’s thesis launches intuitionism: mathematics is a construction of the mind, so an object exists only when you can build it. Later he rejects the law of excluded middle for infinite collections.
 2. **Foundations of Constructive Analysis**. Bishop, Errett, 1967. _McGraw-Hill_. `research · book · milestone`
    Bishop shows that a large part of real analysis can be done constructively without Brouwer’s mysticism, reviving constructive mathematics and later inspiring type-theoretic proof assistants.
-3. **Intuitionism in the Philosophy of Mathematics**. Stanford Encyclopedia of Philosophy, 2008. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/intuitionism/)
+3. ✅ **Intuitionism in the Philosophy of Mathematics**. Stanford Encyclopedia of Philosophy, 2008. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/intuitionism/)
    Brouwer’s view that mathematics is mental construction, and its technical consequences such as rejecting the law of excluded middle.
 
 ## SHOULD read/watch
@@ -44,13 +44,13 @@ It was the main rival of Hilbert’s formalism in the 1920s. Bishop later showed
    Written as a dialogue between a classical mathematician, an intuitionist and others, by the logician who formalised intuitionistic logic (1930).
 2. **Constructivism in Mathematics: An Introduction (2 vols.)**. Troelstra, Anne S.; van Dalen, Dirk, 1988. _North-Holland_. `grad · textbook · textbook`
    The standard comprehensive treatment of intuitionistic logic and constructive mathematics.
-3. **Zur Deutung der intuitionistischen Logik**. Kolmogorov, Andrey N., 1932. _Mathematische Zeitschrift 35_. `research · paper · origin`. [DOI 10.1007/bf01186549](https://doi.org/10.1007/bf01186549)
+3. ✅ **Zur Deutung der intuitionistischen Logik**. Kolmogorov, Andrey N., 1932. _Mathematische Zeitschrift 35_. `research · paper · origin`. [DOI 10.1007/bf01186549](https://doi.org/10.1007/bf01186549)
    Kolmogorov reads intuitionistic logic as a logic of problems and solutions, one root of the BHK interpretation and of the later idea that proofs are programs.
-4. **Intuitionistic Logic**. Stanford Encyclopedia of Philosophy, 1999. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/logic-intuitionistic/)
+4. ✅ **Intuitionistic Logic**. Stanford Encyclopedia of Philosophy, 1999. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/logic-intuitionistic/)
    The formal logic of constructive reasoning (Heyting) and its interpretations.
-5. **Constructive Mathematics**. Stanford Encyclopedia of Philosophy, 1997. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/mathematics-constructive/)
+5. ✅ **Constructive Mathematics**. Stanford Encyclopedia of Philosophy, 1997. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/mathematics-constructive/)
    Bishop-style and other constructive mathematics, where every existence proof must give a construction.
-6. **Luitzen Egbertus Jan Brouwer**. Stanford Encyclopedia of Philosophy, 2003. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/brouwer/)
+6. ✅ **Luitzen Egbertus Jan Brouwer**. Stanford Encyclopedia of Philosophy, 2003. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/brouwer/)
    Brouwer’s topology and intuitionism, and his clash with Hilbert.
 7. **Das Kontinuum**. Weyl, Hermann, 1918. _Veit, Leipzig_. `research · book · origin`
    Weyl rebuilds analysis "predicatively", avoiding definitions that quantify over the totality being defined; an early alternative foundation that influenced later proof theory.
@@ -59,7 +59,7 @@ It was the main rival of Hilbert’s formalism in the 1920s. Bishop later showed
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **Über eine bisher noch nicht benützte Erweiterung des finiten Standpunktes**. Gödel, Kurt, 1958. _Dialectica 12_. `research · paper · origin`. [DOI 10.1111/j.1746-8361.1958.tb01464.x](https://doi.org/10.1111/j.1746-8361.1958.tb01464.x)
+- ✅ **Über eine bisher noch nicht benützte Erweiterung des finiten Standpunktes**. Gödel, Kurt, 1958. _Dialectica 12_. `research · paper · origin`. [DOI 10.1111/j.1746-8361.1958.tb01464.x](https://doi.org/10.1111/j.1746-8361.1958.tb01464.x)
 
 </details>
 

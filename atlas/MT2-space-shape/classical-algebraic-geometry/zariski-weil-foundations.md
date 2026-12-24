@@ -40,8 +40,16 @@ Working over arbitrary fields made it possible to do geometry with number-theore
 
 1. **History of Algebraic Geometry: An Outline of the History and Development of Algebraic Geometry**. Dieudonné, Jean, 1985. _Wadsworth (French original 1974)_. `undergrad · book · survey`
    Grothendieck's collaborator traces the subject in seven periods, from the Greeks through the Italians to schemes; the standard history.
-2. **Basic Algebraic Geometry 1: Varieties in Projective Space (3rd edition)**. Shafarevich, Igor R., 2013. _Springer (translated by Miles Reid); first Russian edition 1972_. `grad · textbook · textbook`. [link](https://link.springer.com/book/10.1007/978-3-642-37956-7) · [DOI 10.1007/978-3-642-37956-7](https://doi.org/10.1007/978-3-642-37956-7) · ISBN [9783642379550](https://openlibrary.org/isbn/9783642379550)
+2. ✅ **Basic Algebraic Geometry 1: Varieties in Projective Space (3rd edition)**. Shafarevich, Igor R., 2013. _Springer (translated by Miles Reid); first Russian edition 1972_. `grad · textbook · textbook`. [link](https://link.springer.com/book/10.1007/978-3-642-37956-7) · [DOI 10.1007/978-3-642-37956-7](https://doi.org/10.1007/978-3-642-37956-7) · ISBN [9783642379550](https://openlibrary.org/isbn/9783642379550)
    A geometric, example-driven introduction to varieties, curves and surfaces with minimal machinery; volume 2 introduces schemes and complex manifolds. A gentler partner to Hartshorne.
+3. **Undergraduate Commutative Algebra**. Reid, Miles, 1995. _Cambridge University Press (LMS Student Texts 29)_. `undergrad · textbook · textbook`
+   A short, opinionated student text on rings and modules aimed at geometry: Noetherian rings, Hilbert's basis theorem and Nullstellensatz, and how they underpin varieties and the Zariski topology.
+4. 🔗 **Algebraic geometry 1 Introduction**. Borcherds, Richard E., 2020. _Richard E Borcherds (YouTube)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=JZKDmTIFR7A)
+   First lecture of a free undergraduate-level course on classical algebraic geometry: varieties, the Zariski topology, curves, surfaces and singularities.
+5. **What is algebraic geometry?**. Aleph 0, 2023. _Aleph 0 (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=MflpyJwhMhQ)
+   A popular overview of algebraic geometry from curves defined by equations to Grothendieck's idea of studying spaces through the functions on them.
+6. ⚠️ **Undergraduate Algebraic Geometry**. Reid, Miles, 1988. _Cambridge University Press (LMS Student Texts 12)_. `undergrad · textbook · textbook`
+   A short, witty student introduction to varieties and the Zariski topology, ending with an essay on the history of the subject from the Italian school to Weil, Zariski and Grothendieck.
 
 ---
 

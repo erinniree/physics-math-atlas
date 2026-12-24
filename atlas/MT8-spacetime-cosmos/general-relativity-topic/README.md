@@ -79,34 +79,34 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
 | 1 | [Black Holes and Time Warps: Einstein's Outrageous Legacy](https://archive.org/details/blackholestimewa0000thor_l6u6) — Thorne | 1994 | popular | popular-book | [General relativity and the Einstein field equations](general-relativity.md), [Wormholes and closed timelike curves (time travel in GR)](closed-timelike-curves-wormholes.md) |
-| 2 | [Die Mechanik in ihrer Entwickelung historisch-kritisch dargestellt (The Science of Mechanics)](https://archive.org/details/sciencemechanic00machgoog) — Mach | 1883 | undergrad | historical-text | [Mach's principle](machs-principle.md) |
+| 2 | 🔗 [Die Mechanik in ihrer Entwickelung historisch-kritisch dargestellt (The Science of Mechanics)](https://archive.org/details/sciencemechanic00machgoog) — Mach | 1883 | undergrad | historical-text | [Mach's principle](machs-principle.md) |
 | 3 | [Gravity: An Introduction to Einstein's General Relativity](https://openlibrary.org/isbn/9780805386622) — Hartle | 2003 | undergrad | textbook | [Equivalence principle](equivalence-principle.md), [General relativity and the Einstein field equations](general-relativity.md) |
-| 4 | [Gravity Probe B: Final Results of a Space Experiment to Test General Relativity](https://doi.org/10.1103/PhysRevLett.106.221101) — Everitt and DeBra | 2011 | undergrad | experiment | [Frame dragging (Lense-Thirring effect)](frame-dragging.md) |
+| 4 | ✅ [Gravity Probe B: Final Results of a Space Experiment to Test General Relativity](https://doi.org/10.1103/PhysRevLett.106.221101) — Everitt and DeBra | 2011 | undergrad | experiment | [Frame dragging (Lense-Thirring effect)](frame-dragging.md) |
 | 5 | Über das Relativitätsprinzip und die aus demselben gezogenen Folgerungen — Einstein | 1907 | grad | paper | [Equivalence principle](equivalence-principle.md) |
 | 6 | 🔗 [Die Feldgleichungen der Gravitation (The Field Equations of Gravitation)](https://articles.adsabs.harvard.edu/pdf/1915SPAW.......844E) — Einstein | 1915 | grad | paper | [General relativity and the Einstein field equations](general-relativity.md) |
 | 7 | ✅ [Die Grundlage der allgemeinen Relativitätstheorie (The Foundation of the General Theory of Relativity)](https://doi.org/10.1002/andp.19163540702) — Einstein | 1916 | grad | paper | [General relativity and the Einstein field equations](general-relativity.md) |
 | 8 | [Gravitation](https://openlibrary.org/isbn/9780691177793) — Misner et al. | 1973 | grad | textbook | [Mach's principle](machs-principle.md), [General relativity and the Einstein field equations](general-relativity.md) |
 | 9 | [General Relativity](https://openlibrary.org/isbn/9780226870335) — Wald | 1984 | grad | textbook | [Initial-value problem and 3+1 (ADM) formulation of GR](gr-initial-value-problem.md), [Positive mass (energy) theorem](positive-mass-theorem.md) |
-| 10 | [Wormholes in spacetime and their use for interstellar travel: A tool for teaching general relativity](https://doi.org/10.1119/1.15620) — Morris and Thorne | 1988 | grad | paper | [Wormholes and closed timelike curves (time travel in GR)](closed-timelike-curves-wormholes.md) |
+| 10 | ✅ [Wormholes in spacetime and their use for interstellar travel: A tool for teaching general relativity](https://doi.org/10.1119/1.15620) — Morris and Thorne | 1988 | grad | paper | [Wormholes and closed timelike curves (time travel in GR)](closed-timelike-curves-wormholes.md) |
 | 11 | [Spacetime and Geometry: An Introduction to General Relativity](https://openlibrary.org/isbn/9780805387322) — Carroll | 2004 | grad | textbook | [Einstein-Hilbert action](einstein-hilbert-action.md), [General relativity and the Einstein field equations](general-relativity.md) |
-| 12 | [The Confrontation between General Relativity and Experiment](https://doi.org/10.12942/lrr-2014-4) — Will | 2014 | grad | survey | [Equivalence principle](equivalence-principle.md) |
+| 12 | ✅ [The Confrontation between General Relativity and Experiment](https://doi.org/10.12942/lrr-2014-4) — Will | 2014 | grad | survey | [Equivalence principle](equivalence-principle.md) |
 | 13 | Die Grundlagen der Physik (Erste Mitteilung) — Hilbert | 1915 | research | paper | [Einstein-Hilbert action](einstein-hilbert-action.md) |
 | 14 | Über den Einfluß der Eigenrotation der Zentralkörper auf die Bewegung der Planeten und Monde — Lense and Thirring | 1918 | research | paper | [Frame dragging (Lense-Thirring effect)](frame-dragging.md) |
 | 15 | ✅ [Théorème d'existence pour certains systèmes d'équations aux dérivées partielles non linéaires](https://doi.org/10.1007/BF02392131) — Fourès-Bruhat | 1952 | research | paper | [Initial-value problem and 3+1 (ADM) formulation of GR](gr-initial-value-problem.md) |
 | 16 | ✅ [On the proof of the positive mass conjecture in general relativity](https://doi.org/10.1007/BF01940959) — Schoen and Yau | 1979 | research | paper | [Positive mass (energy) theorem](positive-mass-theorem.md) |
-| 17 | [The Dynamics of General Relativity (republication of the 1962 ADM article)](https://doi.org/10.1007/s10714-008-0661-1) — Arnowitt et al. | 2008 | research | paper | [Initial-value problem and 3+1 (ADM) formulation of GR](gr-initial-value-problem.md) |
+| 17 | ✅ [The Dynamics of General Relativity (republication of the 1962 ADM article)](https://doi.org/10.1007/s10714-008-0661-1) — Arnowitt et al. | 2008 | research | paper | [Initial-value problem and 3+1 (ADM) formulation of GR](gr-initial-value-problem.md) |
 
 ## Concepts
 
 | Concept | Kind | Since | Difficulty | Status | MUST | SHOULD |
 |---|---|---|---|---|---|---|
-| [Mach's principle](machs-principle.md) | problem | 1883 | ★★★☆☆ | active-research | 2 | 3 |
+| [Mach's principle](machs-principle.md) | problem | 1883 | ★★★☆☆ | active-research | 2 | 4 |
 | [Equivalence principle](equivalence-principle.md) | law | 1907 | ★★☆☆☆ | settled | 3 | 14 |
-| [Einstein-Hilbert action](einstein-hilbert-action.md) | technique | 1915 | ★★★★☆ | settled | 2 | 4 |
-| [General relativity and the Einstein field equations](general-relativity.md) | theory | 1915 | ★★★★☆ | settled | 6 | 49 |
+| [Einstein-Hilbert action](einstein-hilbert-action.md) | technique | 1915 | ★★★★☆ | settled | 2 | 5 |
+| [General relativity and the Einstein field equations](general-relativity.md) | theory | 1915 | ★★★★☆ | settled | 6 | 50 |
 | [Frame dragging (Lense-Thirring effect)](frame-dragging.md) | discovery | 1918 | ★★★☆☆ | settled | 2 | 2 |
 | [Wormholes and closed timelike curves (time travel in GR)](closed-timelike-curves-wormholes.md) | problem | 1935 | ★★★★☆ | open-problem | 2 | 4 |
-| [Initial-value problem and 3+1 (ADM) formulation of GR](gr-initial-value-problem.md) | theorem | 1952 | ★★★★★ | settled | 3 | 3 |
-| [Positive mass (energy) theorem](positive-mass-theorem.md) | theorem | 1979 | ★★★★★ | settled | 2 | 2 |
+| [Initial-value problem and 3+1 (ADM) formulation of GR](gr-initial-value-problem.md) | theorem | 1952 | ★★★★★ | settled | 3 | 6 |
+| [Positive mass (energy) theorem](positive-mass-theorem.md) | theorem | 1979 | ★★★★★ | settled | 2 | 3 |
 
 **Badges.** ✅ verified: an outside database (Crossref, OpenAlex, arXiv, Open Library, YouTube) or the page itself confirmed the title · 🔗 reachable: the link opens but the title was not machine-confirmed · 🔒 the site refuses automated checks, open it yourself · ⚠️ unverified: treat as a lead, not a citation · no badge: not checked yet (or the check services did not answer; rerun `tools/verify.py --retry-failed`).

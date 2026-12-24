@@ -40,15 +40,15 @@ It shows that Diophantine equations are as complicated as computation itself: an
 
 ## SHOULD read/watch
 
-1. **The Decision Problem for Exponential Diophantine Equations**. Davis, Martin; Putnam, Hilary; Robinson, Julia, 1961. _Annals of Mathematics_. `research · paper · milestone`. [DOI 10.2307/1970289](https://doi.org/10.2307/1970289)
+1. ✅ **The Decision Problem for Exponential Diophantine Equations**. Davis, Martin; Putnam, Hilary; Robinson, Julia, 1961. _Annals of Mathematics_. `research · paper · milestone`. [DOI 10.2307/1970289](https://doi.org/10.2307/1970289)
    Shows there is no algorithm for exponential Diophantine equations; the step that left only one gap (filled by Matiyasevich in 1970) in the negative solution of Hilbert's tenth problem.
-2. **Definability and Decision Problems in Arithmetic**. Robinson, Julia, 1949. _Journal of Symbolic Logic 14_. `research · paper · origin`. [DOI 10.2307/2266510](https://doi.org/10.2307/2266510)
+2. ✅ **Definability and Decision Problems in Arithmetic**. Robinson, Julia, 1949. _Journal of Symbolic Logic 14_. `research · paper · origin`. [DOI 10.2307/2266510](https://doi.org/10.2307/2266510)
    Julia Robinson’s work on what can be defined in arithmetic, which supplied a key hypothesis in the eventual negative solution of Hilbert’s tenth problem.
-3. **Hilbert’s Tenth Problem**. Matiyasevich, Yuri V., 1993. _MIT Press_. `grad · book · textbook`
-   The full story and proof, written by the man who completed it.
+3. **Hilbert's Tenth Problem**. Matiyasevich, Yuri V., 1993. _MIT Press_. `undergrad · textbook · textbook`
+   The solver's own self-contained account of why no algorithm can decide whether a polynomial equation has whole-number solutions, explaining Diophantine sets and the Fibonacci-number trick that finished the proof.
 4. ✅ **Mathematical Problems (English translation of the 1900 Paris ICM address)**. Hilbert, David, 1902. _Bulletin of the American Mathematical Society 8(10)_. `undergrad · historical-text · origin`. [DOI 10.1090/s0002-9904-1902-00923-3](https://doi.org/10.1090/s0002-9904-1902-00923-3)
    Hilbert's 1900 list of 23 problems, given at the Paris International Congress, set the research agenda of 20th-century mathematics: some were solved (e.g. the 7th, 10th, 18th), some shown undecidable (the 1st), and some, like the Riemann hypothesis (8th), remain open.
-5. **Diophantine Representation of Enumerable Predicates**. Matiyasevich, Yuri V., 1971. _Mathematics of the USSR-Izvestiya 5_. `research · paper · origin`. [DOI 10.1070/im1971v005n01abeh001004](https://doi.org/10.1070/im1971v005n01abeh001004)
+5. ✅ **Diophantine Representation of Enumerable Predicates**. Matiyasevich, Yuri V., 1971. _Mathematics of the USSR-Izvestiya 5_. `research · paper · origin`. [DOI 10.1070/im1971v005n01abeh001004](https://doi.org/10.1070/im1971v005n01abeh001004)
    The full write-up of Matiyasevich’s solution of Hilbert’s tenth problem.
 
 ---

@@ -40,11 +40,11 @@ It resolved d'Alembert's paradox, explained lift and drag, and made aeronautical
 
 1. ✅ **Elementary Fluid Dynamics**. Acheson, David J., 1990. _Oxford University Press (Oxford Applied Mathematics and Computing Science Series)_. `undergrad · textbook · textbook`. [DOI 10.1093/oso/9780198596608.001.0001](https://doi.org/10.1093/oso/9780198596608.001.0001)
    The friendliest rigorous introduction to fluid dynamics, full of real-world puzzles (why does a wing lift? why do vortices tilt?) and short historical notes; the best first textbook on fluids.
-2. **Ludwig Prandtl's Boundary Layer**. Anderson, John D., 2005. _Physics Today 58(12), 42-48_. `popular · paper · survey`. [DOI 10.1063/1.2169443](https://doi.org/10.1063/1.2169443)
+2. ✅ **Ludwig Prandtl's Boundary Layer**. Anderson, John D., 2005. _Physics Today 58(12), 42-48_. `popular · paper · survey`. [DOI 10.1063/1.2169443](https://doi.org/10.1063/1.2169443)
    An accessible history of how Prandtl's eight-page 1904 paper transformed fluid dynamics and aeronautics, by a leading historian of flight.
 3. **Grenzschicht-Theorie / Boundary-Layer Theory**. Schlichting, Hermann; Gersten, Klaus, 1951. _Braun, Karlsruhe (1951); Springer 8th English ed. 2000, 9th ed. 2017_. `grad · textbook · textbook`
    The engineering bible of boundary layers from Prandtl's Göttingen school, covering laminar and turbulent layers, separation and transition.
-4. **Worlds of Flow: A History of Hydrodynamics from the Bernoullis to Prandtl**. Darrigol, Olivier, 2005. _Oxford University Press_. `undergrad · book · survey`. [DOI 10.1093/oso/9780198568438.001.0001](https://doi.org/10.1093/oso/9780198568438.001.0001)
+4. ✅ **Worlds of Flow: A History of Hydrodynamics from the Bernoullis to Prandtl**. Darrigol, Olivier, 2005. _Oxford University Press_. `undergrad · book · survey`. [DOI 10.1093/oso/9780198568438.001.0001](https://doi.org/10.1093/oso/9780198568438.001.0001)
    The authoritative history of fluid mechanics: why the elegant equations of Euler failed to describe real flows for 150 years and how viscosity, instability, turbulence and the boundary layer reconciled theory with engineering.
 
 ---

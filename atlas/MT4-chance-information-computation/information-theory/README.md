@@ -81,10 +81,10 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
 | 1 | ✅ [A Mathematical Theory of Communication](https://doi.org/10.1002/j.1538-7305.1948.tb01338.x) — Shannon | 1948 | undergrad | paper | [Channel capacity and the noisy-channel coding theorem](channel-capacity.md), [Information theory](information-theory.md), [Shannon entropy (information content)](shannon-entropy.md) |
-| 2 | [Statistical Mechanics: Entropy, Order Parameters, and Complexity](https://sethna.lassp.cornell.edu/statistical_mechanics_entropy_order_parameters_and_complexity) — Sethna | 2006 | undergrad | textbook | [Maximum entropy principle](maximum-entropy-principle.md) |
+| 2 | ✅ [Statistical Mechanics: Entropy, Order Parameters, and Complexity](https://sethna.lassp.cornell.edu/statistical_mechanics_entropy_order_parameters_and_complexity) — Sethna | 2006 | undergrad | textbook | [Maximum entropy principle](maximum-entropy-principle.md) |
 | 3 | [Elements of Information Theory](https://archive.org/details/elementsofinform0000cove) — Cover and Thomas | 1991 | grad | textbook | [Channel capacity and the noisy-channel coding theorem](channel-capacity.md), [Information theory](information-theory.md), [Shannon entropy (information content)](shannon-entropy.md) |
-| 4 | [Information Theory, Inference, and Learning Algorithms](http://www.inference.phy.cam.ac.uk/mackay/itila/) — MacKay | 2003 | grad | textbook | [Channel capacity and the noisy-channel coding theorem](channel-capacity.md), [Information theory](information-theory.md) |
-| 5 | [Probability Theory: The Logic of Science](https://doi.org/10.1017/CBO9780511790423) — Jaynes | 2003 | grad | textbook | [Maximum entropy principle](maximum-entropy-principle.md) |
+| 4 | ✅ [Information Theory, Inference, and Learning Algorithms](http://www.inference.phy.cam.ac.uk/mackay/itila/) — MacKay | 2003 | grad | textbook | [Channel capacity and the noisy-channel coding theorem](channel-capacity.md), [Information theory](information-theory.md) |
+| 5 | ✅ [Probability Theory: The Logic of Science](https://doi.org/10.1017/CBO9780511790423) — Jaynes | 2003 | grad | textbook | [Maximum entropy principle](maximum-entropy-principle.md) |
 | 6 | An Introduction to Kolmogorov Complexity and Its Applications (3rd edition) — Li and Vitányi | 2008 | grad | textbook | [Kolmogorov complexity (algorithmic information)](kolmogorov-complexity.md) |
 | 7 | ✅ [On Information and Sufficiency](https://doi.org/10.1214/aoms/1177729694) — Kullback and Leibler | 1951 | research | paper | [Relative entropy (Kullback-Leibler divergence)](kl-divergence-relative-entropy.md) |
 | 8 | ✅ [Information Theory and Statistical Mechanics](https://doi.org/10.1103/PhysRev.106.620) — Jaynes | 1957 | research | paper | [Maximum entropy principle](maximum-entropy-principle.md) |
@@ -94,11 +94,11 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 
 | Concept | Kind | Since | Difficulty | Status | MUST | SHOULD |
 |---|---|---|---|---|---|---|
-| [Channel capacity and the noisy-channel coding theorem](channel-capacity.md) | theorem | 1948 | ★★★☆☆ | settled | 3 | 2 |
+| [Channel capacity and the noisy-channel coding theorem](channel-capacity.md) | theorem | 1948 | ★★★☆☆ | settled | 3 | 4 |
 | [Information theory](information-theory.md) | theory | 1948 | ★★☆☆☆ | settled | 3 | 7 |
 | [Shannon entropy (information content)](shannon-entropy.md) | structure | 1948 | ★★☆☆☆ | settled | 2 | 5 |
-| [Source coding theorem and data compression](source-coding-theorem.md) | theorem | 1948 | ★★★☆☆ | settled | 2 | 3 |
-| [Relative entropy (Kullback-Leibler divergence)](kl-divergence-relative-entropy.md) | structure | 1951 | ★★★☆☆ | settled | 2 | 2 |
+| [Source coding theorem and data compression](source-coding-theorem.md) | theorem | 1948 | ★★★☆☆ | settled | 2 | 4 |
+| [Relative entropy (Kullback-Leibler divergence)](kl-divergence-relative-entropy.md) | structure | 1951 | ★★★☆☆ | settled | 2 | 3 |
 | [Maximum entropy principle](maximum-entropy-principle.md) | framework | 1957 | ★★★☆☆ | active-research | 3 | 3 |
 | [Kolmogorov complexity (algorithmic information)](kolmogorov-complexity.md) | theory | 1965 | ★★★★☆ | active-research | 2 | 5 |
 

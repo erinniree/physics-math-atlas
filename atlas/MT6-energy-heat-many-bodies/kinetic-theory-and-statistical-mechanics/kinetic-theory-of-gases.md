@@ -34,18 +34,18 @@ From Bernoulli through Clausius and Maxwell, it was the first successful derivat
 
 1. ✅ **Illustrations of the dynamical theory of gases. Part I. On the motions and collisions of perfectly elastic spheres**. Maxwell, James Clerk, 1860. _Philosophical Magazine 19, 19_. `research · paper · origin`. [DOI 10.1080/14786446008642818](https://doi.org/10.1080/14786446008642818)
    Introduces probability into physics: the molecules of a gas have a bell-shaped spread of speeds (the Maxwell distribution), from which viscosity and other properties follow.
-2. **Lectures on Kinetic Theory**. Tong, David, 2012. _University of Cambridge, DAMTP_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/kinetic.html)
-   Free notes on non-equilibrium physics: Brownian motion and the Langevin and Fokker-Planck equations, the Boltzmann equation and the H-theorem, and hydrodynamics.
+2. ✅ **Lectures on Kinetic Theory**. Tong, David, 2012. _University of Cambridge, DAMTP_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/kinetic.html)
+   Notes on how macroscopic irreversible behaviour emerges: Brownian motion and the Langevin and Fokker-Planck equations, the Boltzmann equation and H-theorem, and the derivation of fluid equations.
 
 ## SHOULD read/watch
 
 1. **The Kind of Motion We Call Heat: A History of the Kinetic Theory of Gases in the 19th Century**. Brush, Stephen G., 1976. _North-Holland_. `undergrad · book · survey`
    The standard history of kinetic theory and statistical mechanics from Bernoulli to Boltzmann.
-2. **On the dynamical theory of gases**. Maxwell, James Clerk, 1867. _Philosophical Transactions of the Royal Society 157, 49_. `research · paper · milestone`. [DOI 10.1098/rstl.1867.0004](https://doi.org/10.1098/rstl.1867.0004)
+2. ✅ **On the dynamical theory of gases**. Maxwell, James Clerk, 1867. _Philosophical Transactions of the Royal Society 157, 49_. `research · paper · milestone`. [DOI 10.1098/rstl.1867.0004](https://doi.org/10.1098/rstl.1867.0004)
    Maxwell's improved derivation of the velocity distribution from collisions and the transport equations, the direct model for Boltzmann's work.
 3. **Fundamentals of Statistical and Thermal Physics**. Reif, F., 1965. _McGraw-Hill_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL3523481W) · ISBN [9780070518001](https://openlibrary.org/isbn/9780070518001)
    Long-standard undergraduate text building thermodynamics from probability and the counting of microscopic states, with transport theory.
-4. **The Feynman Lectures on Physics, Vol. I, ch. 39-46 (kinetic theory, statistical mechanics, Brownian motion, laws of thermodynamics, ratchet and pawl)**. Feynman, Richard P.; Leighton, Robert B.; Sands, Matthew, 1963. _Addison-Wesley; free online at Caltech_. `intro · lecture-notes · learning`. [link](https://www.feynmanlectures.caltech.edu/I_44.html)
+4. 🔒 **The Feynman Lectures on Physics, Vol. I, ch. 39-46 (kinetic theory, statistical mechanics, Brownian motion, laws of thermodynamics, ratchet and pawl)**. Feynman, Richard P.; Leighton, Robert B.; Sands, Matthew, 1963. _Addison-Wesley; free online at Caltech_. `intro · lecture-notes · learning`. [link](https://www.feynmanlectures.caltech.edu/I_44.html)
    Feynman's free lectures on heat: kinetic theory, the Boltzmann law, Brownian motion, the laws of thermodynamics, and the famous ratchet-and-pawl chapter on why you cannot extract work from equilibrium noise.
 5. **Concepts in Thermal Physics**. Blundell, Stephen J.; Blundell, Katherine M., 2009. _Oxford University Press (2nd ed.)_. `undergrad · textbook · textbook`
    Modern undergraduate text with short chapters, history boxes and applications from stars to information theory.

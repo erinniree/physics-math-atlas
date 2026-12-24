@@ -67,18 +67,18 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
 | 1 | [Symmetry and the Monster: One of the Greatest Quests of Mathematics](https://openlibrary.org/works/OL4646546W) — Ronan | 2006 | popular | popular-book | [Classification of finite simple groups](finite-simple-groups-classification.md), [The Monster group and monstrous moonshine](monster-group-and-moonshine.md) |
-| 2 | [Group theory, abstraction, and the 196,883-dimensional monster](https://www.youtube.com/watch?v=mH0oCDa74tE) — Sanderson | 2020 | popular | video | [Group theory](group-theory.md) |
+| 2 | ✅ [Group theory, abstraction, and the 196,883-dimensional monster](https://www.youtube.com/watch?v=mH0oCDa74tE) — Sanderson | 2020 | popular | video | [Group theory](group-theory.md) |
 | 3 | [Visual Group Theory](https://openlibrary.org/works/OL16132145W) — Carter | 2009 | intro | textbook | [Group theory](group-theory.md) |
 | 4 | [Abstract Algebra](https://openlibrary.org/works/OL1968605W) — Dummit and Foote | 1991 | undergrad | textbook | [Jordan-Hölder theorem (composition series)](jordan-holder-theorem.md), [Sylow theorems](sylow-theorems.md) |
 | 5 | [Algebra](https://openlibrary.org/works/OL19825343W) — Artin | 1991 | undergrad | textbook | [Group theory](group-theory.md) |
-| 6 | [A brief history of the classification of the finite simple groups](https://doi.org/10.1090/S0273-0979-01-00909-0) — Solomon | 2001 | undergrad | survey | [Classification of finite simple groups](finite-simple-groups-classification.md) |
+| 6 | ✅ [A brief history of the classification of the finite simple groups](https://doi.org/10.1090/S0273-0979-01-00909-0) — Solomon | 2001 | undergrad | survey | [Classification of finite simple groups](finite-simple-groups-classification.md) |
 | 7 | ✅ [On the theory of groups, as depending on the symbolic equation θ^n = 1](https://doi.org/10.1080/14786445408647421) — Cayley | 1854 | research | paper | [Group theory](group-theory.md) |
 | 8 | ✅ [Traité des substitutions et des équations algébriques](https://archive.org/details/traitdessubsti00jorduoft) — Jordan | 1870 | research | historical-text | [Group theory](group-theory.md), [Jordan-Hölder theorem (composition series)](jordan-holder-theorem.md) |
 | 9 | ✅ [Théorèmes sur les groupes de substitutions](https://doi.org/10.1007/BF01442913) — Sylow | 1872 | research | paper | [Sylow theorems](sylow-theorems.md) |
-| 10 | [Theory of Groups of Finite Order](https://archive.org/details/cu31924086163726) — Burnside | 1897 | research | textbook | [Burnside problem](burnside-problem.md) |
+| 10 | ✅ [Theory of Groups of Finite Order](https://archive.org/details/cu31924086163726) — Burnside | 1897 | research | textbook | [Burnside problem](burnside-problem.md) |
 | 11 | ✅ [Solvability of groups of odd order](https://doi.org/10.2140/pjm.1963.13.775) — Feit and Thompson | 1963 | research | paper | [Classification of finite simple groups](finite-simple-groups-classification.md) |
 | 12 | ✅ [Monstrous Moonshine](https://doi.org/10.1112/blms/11.3.308) — Conway and Norton | 1979 | research | paper | [The Monster group and monstrous moonshine](monster-group-and-moonshine.md) |
-| 13 | [Solution of the restricted Burnside problem for groups of odd exponent](https://doi.org/10.1070/IM1991v036n01ABEH001946) — Zelmanov | 1991 | research | paper | [Burnside problem](burnside-problem.md) |
+| 13 | ✅ [Solution of the restricted Burnside problem for groups of odd exponent](https://doi.org/10.1070/IM1991v036n01ABEH001946) — Zelmanov | 1991 | research | paper | [Burnside problem](burnside-problem.md) |
 | 14 | ✅ [Monstrous moonshine and monstrous Lie superalgebras](https://doi.org/10.1007/BF01232032) — Borcherds | 1992 | research | paper | [The Monster group and monstrous moonshine](monster-group-and-moonshine.md) |
 
 ## Concepts
@@ -88,7 +88,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | [Group theory](group-theory.md) | structure | 1854 | ★★☆☆☆ | settled | 5 | 32 |
 | [Jordan-Hölder theorem (composition series)](jordan-holder-theorem.md) | theorem | 1870 | ★★★☆☆ | settled | 2 | 2 |
 | [Sylow theorems](sylow-theorems.md) | theorem | 1872 | ★★★☆☆ | settled | 2 | 4 |
-| [Burnside problem](burnside-problem.md) | problem | 1902 | ★★★★☆ | settled | 2 | 0 |
+| [Burnside problem](burnside-problem.md) | problem | 1902 | ★★★★☆ | settled | 2 | 1 |
 | [Classification of finite simple groups](finite-simple-groups-classification.md) | theorem | 1963 | ★★★★★ | settled | 3 | 8 |
 | [The Monster group and monstrous moonshine](monster-group-and-moonshine.md) | discovery | 1979 | ★★★★★ | active-research | 3 | 9 |
 

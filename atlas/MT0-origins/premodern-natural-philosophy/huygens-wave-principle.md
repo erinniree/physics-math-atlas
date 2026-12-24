@@ -31,15 +31,17 @@ His wave picture lost out to Newton's particles for a century but was revived by
 
 1. 🔗 **Traité de la lumière (Treatise on Light)**. Huygens, Christiaan, 1690. _Pieter van der Aa, Leiden_. `undergrad · historical-text · origin`. [link](https://archive.org/details/bub_gb_kVxsaYdZaaoC)
    Huygens treated light as a wave spreading through a medium, with each point of a wavefront acting as a new source (Huygens' principle); this explains reflection and refraction and became the core of the wave optics of Young and Fresnel.
-2. **MacTutor History of Mathematics: Light through the ages: ancient Greece to Maxwell**. O'Connor, John J.; Robertson, Edmund F., 2002. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/Light_1/)
+2. ✅ **MacTutor History of Mathematics: Light through the ages: ancient Greece to Maxwell**. O'Connor, John J.; Robertson, Edmund F., 2002. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/Light_1/)
    History of theories of light from Euclid's and Ptolemy's optics through Ibn al-Haytham and Kepler to Huygens, Newton and beyond.
 
 ## SHOULD read/watch
 
-1. **MacTutor History of Mathematics: Christiaan Huygens**. O'Connor, John J.; Robertson, Edmund F., 1997. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Huygens/)
+1. ✅ **MacTutor History of Mathematics: Christiaan Huygens**. O'Connor, John J.; Robertson, Edmund F., 1997. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Huygens/)
    Huygens' pendulum clock, wave theory of light and probability.
 2. ✅ **Opticks: or, A Treatise of the Reflexions, Refractions, Inflexions and Colours of Light**. Newton, Isaac, 1704. _Sam. Smith and Benj. Walford, London_. `intro · historical-text · origin`. [link](https://archive.org/details/optickstreatise00newta)
    Newton's experiments showing white light is a mixture of colours separated by a prism, plus Newton's rings and the famous 'Queries' speculating on light as particles; dominated optics for a century.
+3. **University Physics Volume 3, 1.6 Huygens’s Principle**. Ling, Samuel J.; Sanny, Jeff; Moebs, William, 2016. _OpenStax_. `intro · textbook · textbook`. [link](https://openstax.org/books/university-physics-volume-3/pages/1-6-huygenss-principle)
+   A free textbook section showing how Huygens' rule, every point of a wavefront acts as a new source of wavelets, explains reflection, refraction and diffraction.
 
 ---
 

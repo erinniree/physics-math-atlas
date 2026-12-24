@@ -8,7 +8,7 @@ _Also known as:_ Heisenberg picture, canonical commutation relation
 |---|---|---|---|---|
 | theory | settled | ★★★☆☆ | 1925 | Heisenberg, Werner; Born, Max; Jordan, Pascual; Dirac, P. A. M. |
 
-**Origin work:** [Über quantentheoretische Umdeutung kinematischer und mechanischer Beziehungen](https://doi.org/10.1007/BF01328377) (Heisenberg, 1925)
+**Origin work:** ✅ [Über quantentheoretische Umdeutung kinematischer und mechanischer Beziehungen](https://doi.org/10.1007/BF01328377) (Heisenberg, 1925)
 
 ## What it is
 
@@ -32,7 +32,7 @@ By keeping only what can be observed (spectral lines) and dropping unobservable 
 
 ## MUST read/watch
 
-1. **Über quantentheoretische Umdeutung kinematischer und mechanischer Beziehungen**. Heisenberg, Werner, 1925. _Zeitschrift für Physik 33, 879-893_. `research · paper · origin`. [DOI 10.1007/bf01328377](https://doi.org/10.1007/bf01328377)
+1. ✅ **Über quantentheoretische Umdeutung kinematischer und mechanischer Beziehungen**. Heisenberg, Werner, 1925. _Zeitschrift für Physik 33, 879-893_. `research · paper · origin`. [DOI 10.1007/bf01328377](https://doi.org/10.1007/bf01328377)
    Heisenberg abandons unobservable electron orbits and keeps only observable quantities such as spectral line frequencies and intensities, arranged in tables that multiply in an unusual, order-dependent way. This 'reinterpretation' paper is the founding document of quantum mechanics (Nobel 1932).
 2. ✅ **Zur Quantenmechanik**. Born, Max; Jordan, Pascual, 1925. _Zeitschrift für Physik 34, 858-888_. `research · paper · origin`. [DOI 10.1007/bf01328531](https://doi.org/10.1007/bf01328531)
    Born and Jordan recognise Heisenberg's tables as matrices and write the fundamental commutation rule: position times momentum minus momentum times position equals i times h-bar. This turned Heisenberg's idea into a mathematical theory.
@@ -41,7 +41,7 @@ By keeping only what can be observed (spectral lines) and dropping unobservable 
 
 1. ✅ **Zur Quantenmechanik II**. Born, Max; Heisenberg, Werner; Jordan, Pascual, 1926. _Zeitschrift für Physik 35, 557-615_. `research · paper · origin`. [DOI 10.1007/bf01379806](https://doi.org/10.1007/bf01379806)
    The 'three-man paper' gives the first complete, systematic formulation of matrix mechanics, including angular momentum, perturbation theory and a first quantised field.
-2. **The fundamental equations of quantum mechanics**. Dirac, P. A. M., 1925. _Proceedings of the Royal Society A 109, 642-653_. `research · paper · origin`. [DOI 10.1098/rspa.1925.0150](https://doi.org/10.1098/rspa.1925.0150)
+2. ✅ **The fundamental equations of quantum mechanics**. Dirac, P. A. M., 1925. _Proceedings of the Royal Society A 109, 642-653_. `research · paper · origin`. [DOI 10.1098/rspa.1925.0150](https://doi.org/10.1098/rspa.1925.0150)
    Independently of Born and Jordan, Dirac shows that quantum commutators play the role of classical Poisson brackets, a deep bridge between Hamilton's classical mechanics and the new quantum theory.
 3. **Über das Wasserstoffspektrum vom Standpunkte der neuen Quantenmechanik**. Pauli, Wolfgang, 1926. _Zeitschrift für Physik 36, 336-363_. `research · paper · milestone`. [link](https://zbmath.org/?q=an:52.0978.02)
    Pauli solves the hydrogen atom with matrix mechanics, using a hidden symmetry, which convinced physicists that the new theory really worked.

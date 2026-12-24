@@ -34,7 +34,7 @@ Approximation theory explains why some numerical methods converge astonishingly 
 
 1. **Approximation Theory and Approximation Practice**. Trefethen, Lloyd N., 2013. _SIAM (extended ed. 2019)_. `undergrad · textbook · textbook`
    A lively, computation-driven book on approximating functions by polynomials (Chebyshev), explaining why some approximations converge astonishingly fast and others fail.
-2. **Spectral Methods in MATLAB**. Trefethen, Lloyd N., 2000. _SIAM_. `grad · textbook · textbook`. [DOI 10.1137/1.9780898719598](https://doi.org/10.1137/1.9780898719598)
+2. ✅ **Spectral Methods in MATLAB**. Trefethen, Lloyd N., 2000. _SIAM_. `grad · textbook · textbook`. [DOI 10.1137/1.9780898719598](https://doi.org/10.1137/1.9780898719598)
    Short programs that teach spectral methods: solving differential equations with global polynomial or Fourier approximations for extreme accuracy.
 
 ## SHOULD read/watch

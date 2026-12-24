@@ -42,8 +42,8 @@ Bose's 1924 counting re-derived Planck's law; Einstein extended it to atoms. It 
    Applies Bose's counting to atoms and predicts that below a critical temperature a finite fraction gathers in the lowest state, the condensate realised in 1995.
 2. **Statistical Mechanics**. Pathria, R. K., 1972. _Pergamon; later editions with Beale (Academic Press)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL1624664W) · ISBN [9780080189949](https://openlibrary.org/isbn/9780080189949)
    Standard graduate textbook: ensembles, quantum gases, phase transitions and fluctuations, widely used for problem sets and qualifying exams.
-3. **Lectures on Statistical Physics**. Tong, David, 2012. _University of Cambridge, DAMTP (Part II course)_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/statphys.html)
-   Free, clear 190-page notes: ensembles, classical and quantum gases, classical thermodynamics and an introduction to phase transitions. Probably the best free first course.
+3. ✅ **Lectures on Statistical Physics**. Tong, David, 2012. _University of Cambridge, DAMTP (Part II course)_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/statphys.html)
+   Cambridge undergraduate notes: ensembles, quantum gases (with white-dwarf degeneracy pressure), the Ising model, critical points and Landau theory, written with unusual clarity.
 4. **An Introduction to Thermal Physics**. Schroeder, Daniel V., 2000. _Addison Wesley Longman; later Oxford University Press_. `undergrad · textbook · textbook`. ISBN [9780201380279](https://openlibrary.org/isbn/9780201380279)
    The friendliest undergraduate textbook: starts by counting microstates of simple systems, builds entropy and temperature from them, then covers engines, free energy and quantum gases.
 

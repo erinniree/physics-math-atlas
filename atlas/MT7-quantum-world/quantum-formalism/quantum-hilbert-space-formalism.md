@@ -8,7 +8,7 @@ _Also known as:_ Dirac-von Neumann axioms, bra-ket notation, state vectors and o
 |---|---|---|---|---|
 | framework | settled | ★★★★☆ | 1932 | Dirac, P. A. M.; von Neumann, John; Weyl, Hermann; Wigner, Eugene |
 
-**Origin work:** [Mathematische Grundlagen der Quantenmechanik](https://zbmath.org/?q=an%3A58.0929.06) (von Neumann, 1932)
+**Origin work:** 🔒 [Mathematische Grundlagen der Quantenmechanik](https://zbmath.org/?q=an%3A58.0929.06) (von Neumann, 1932)
 
 ## What it is
 
@@ -38,9 +38,9 @@ It showed that matrix and wave mechanics are two views of the same theory, put q
 
 ## MUST read/watch
 
-1. **Mathematische Grundlagen der Quantenmechanik**. von Neumann, John, 1932. _Springer, Berlin (English: Mathematical Foundations of Quantum Mechanics, Princeton 1955)_. `research · book · origin`. [link](https://zbmath.org/?q=an%3A58.0929.06) · ISBN [9780691080031](https://openlibrary.org/isbn/9780691080031)
+1. 🔒 **Mathematische Grundlagen der Quantenmechanik**. von Neumann, John, 1932. _Springer, Berlin (English: Mathematical Foundations of Quantum Mechanics, Princeton 1955)_. `research · book · origin`. [link](https://zbmath.org/?q=an%3A58.0929.06) · ISBN [9780691080031](https://openlibrary.org/isbn/9780691080031)
    Von Neumann puts quantum mechanics on rigorous footing: states as vectors in Hilbert space, observables as self-adjoint operators, the density matrix, quantum entropy, and a precise account of measurement and 'collapse'. It also contains his famous (and later criticised) no-hidden-variables proof.
-2. **The Principles of Quantum Mechanics**. Dirac, P. A. M., 1930. _Clarendon Press, Oxford (4th ed. 1958)_. `grad · textbook · origin`. [link](https://zbmath.org/?q=an:56.0745.05)
+2. 🔒 **The Principles of Quantum Mechanics**. Dirac, P. A. M., 1930. _Clarendon Press, Oxford (4th ed. 1958)_. `grad · textbook · origin`. [link](https://zbmath.org/?q=an:56.0745.05)
    Dirac's book presents quantum mechanics as one abstract theory of states and operators (with his bra-ket notation), unifying the matrix and wave versions. It is still read as a model of clarity.
 3. ✅ **Principles of Quantum Mechanics**. Shankar, Ramamurti, 1980. _Plenum_. `undergrad · textbook · textbook`. [DOI 10.1007/978-1-4757-0576-8](https://doi.org/10.1007/978-1-4757-0576-8) · ISBN [9780306403972](https://openlibrary.org/isbn/9780306403972)
    Self-contained advanced undergraduate text with an excellent opening chapter on the linear algebra of Hilbert spaces and a strong treatment of path integrals.
@@ -55,15 +55,15 @@ It showed that matrix and wave mechanics are two views of the same theory, put q
    Wigner's systematic use of group representations to classify atomic states; part of the work honoured by his 1963 Nobel Prize, and the source of Wigner's theorem on symmetries.
 4. **Quantum Theory for Mathematicians**. Hall, Brian C., 2013. _Springer (Graduate Texts in Mathematics 267)_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an:1273.81001) · ISBN 978146147115
    Rigorous introduction to quantum mechanics for mathematicians: spectral theorem, unbounded operators, Lie groups and quantisation.
-5. **8.05 Quantum Physics II (Fall 2013)**. Zwiebach, Barton, 2013. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-05-quantum-physics-ii-fall-2013/)
+5. ✅ **8.05 Quantum Physics II (Fall 2013)**. Zwiebach, Barton, 2013. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-05-quantum-physics-ii-fall-2013/)
    The mathematical heart of quantum mechanics: state spaces, operators, spin, angular momentum and entanglement, taught on video by Barton Zwiebach.
-6. **Modern Quantum Mechanics (3rd ed.)**. Sakurai, J. J.; Napolitano, Jim, 2020. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/9781108587280](https://doi.org/10.1017/9781108587280) · ISBN [9780201539295](https://openlibrary.org/isbn/9780201539295)
+6. ✅ **Modern Quantum Mechanics (3rd ed.)**. Sakurai, J. J.; Napolitano, Jim, 2020. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/9781108587280](https://doi.org/10.1017/9781108587280) · ISBN [9780201539295](https://openlibrary.org/isbn/9780201539295)
    The standard first-year graduate text; famous for opening with the Stern-Gerlach experiment and building everything from states and operators.
-7. **On the Quantum Correction For Thermodynamic Equilibrium**. Wigner, Eugene P., 1932. _Physical Review 40(5), 749-759_. `research · paper · origin`. [DOI 10.1103/physrev.40.749](https://doi.org/10.1103/physrev.40.749)
+7. ✅ **On the Quantum Correction For Thermodynamic Equilibrium**. Wigner, Eugene P., 1932. _Physical Review 40(5), 749-759_. `research · paper · origin`. [DOI 10.1103/physrev.40.749](https://doi.org/10.1103/physrev.40.749)
    Introduces the Wigner function, a way of writing a quantum state as a quasi-probability on position-momentum space; it can go negative, a signature of non-classical behaviour, and is a key tool in quantum optics.
 8. **Informational derivation of quantum theory**. Chiribella, Giulio; D'Ariano, Giacomo Mauro; Perinotti, Paolo, 2011. _Physical Review A 84, 012311_. `research · paper · milestone`. [DOI 10.1103/physreva.84.012311](https://doi.org/10.1103/physreva.84.012311)
    Derives the whole Hilbert-space structure of quantum theory from a few principles about information processing, part of the 'reconstruction' programme begun by Hardy (2001).
-9. **Introduction to Quantum Mechanics (3rd ed.)**. Griffiths, David J.; Schroeter, Darrell F., 2018. _Cambridge University Press_. `undergrad · textbook · textbook`. [DOI 10.1017/9781316995433](https://doi.org/10.1017/9781316995433) · ISBN [9780131118928](https://openlibrary.org/isbn/9780131118928)
+9. ✅ **Introduction to Quantum Mechanics (3rd ed.)**. Griffiths, David J.; Schroeter, Darrell F., 2018. _Cambridge University Press_. `undergrad · textbook · textbook`. [DOI 10.1017/9781316995433](https://doi.org/10.1017/9781316995433) · ISBN [9780131118928](https://openlibrary.org/isbn/9780131118928)
    The most widely used first course in quantum mechanics: clear, friendly, problem-driven, from the Schrödinger equation through spin, identical particles and approximation methods, ending with a short afterword on Bell and interpretation.
 10. **Quantum Mechanics (2 vols; 2nd ed. 3 vols 2019-2020)**. Cohen-Tannoudji, Claude; Diu, Bernard; Laloë, Franck, 1977. _Wiley / Hermann_. `grad · textbook · textbook`
    Exhaustive, carefully structured reference textbook with many worked complements, by a future Nobel laureate.

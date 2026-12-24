@@ -41,7 +41,7 @@ It destroyed the belief that continuity implies smoothness almost everywhere and
 1. **Analysis by Its History**. Hairer, Ernst; Wanner, Gerhard, 1996. _Springer (Undergraduate Texts in Mathematics)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL3744331W) · ISBN [9780387770314](https://openlibrary.org/isbn/9780387770314)
    Teaches real analysis in historical order, with original figures and problems from Newton, Euler and Cauchy, so the reader sees why each rigorous definition was needed.
 2. **A Radical Approach to Real Analysis**. Bressoud, David M., 1994. _Mathematical Association of America_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL14861748W) · ISBN [9780883857014](https://openlibrary.org/isbn/9780883857014)
-   Starts from the crisis Fourier series created in 1807 and develops real analysis as the answer to it; the best book for seeing why analysis looks the way it does.
+   Teaches real analysis through the crises that forced it, Fourier series that broke the old calculus, and shows how Cauchy, Dirichlet, Riemann and Weierstrass rebuilt calculus on precise statements about numbers.
 
 ---
 

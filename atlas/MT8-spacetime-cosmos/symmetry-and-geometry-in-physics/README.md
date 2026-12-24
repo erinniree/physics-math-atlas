@@ -78,17 +78,17 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
 | 1 | [Group Theory in a Nutshell for Physicists](https://openlibrary.org/works/OL17929814W) — Zee | 2016 | undergrad | textbook | [Group theory and representations in quantum mechanics](group-theory-in-quantum-mechanics.md) |
-| 2 | [The Theory of Groups and Quantum Mechanics (Gruppentheorie und Quantenmechanik, 1928)](https://archive.org/details/theoryofgroupsqu0000herm_z6t8) — Weyl | 1928 | grad | historical-text | [Group theory and representations in quantum mechanics](group-theory-in-quantum-mechanics.md) |
+| 2 | 🔗 [The Theory of Groups and Quantum Mechanics (Gruppentheorie und Quantenmechanik, 1928)](https://archive.org/details/theoryofgroupsqu0000herm_z6t8) — Weyl | 1928 | grad | historical-text | [Group theory and representations in quantum mechanics](group-theory-in-quantum-mechanics.md) |
 | 3 | ✅ [Aspects of Symmetry: Selected Erice Lectures](https://doi.org/10.1017/cbo9780511565045) — Coleman | 1985 | grad | book | [Magnetic monopoles and charge quantization](magnetic-monopole.md), [Instantons](instantons.md) |
 | 4 | [Classical Electrodynamics (3rd ed.)](https://openlibrary.org/works/OL2743722W) — Jackson | 1999 | grad | textbook | [Magnetic monopoles and charge quantization](magnetic-monopole.md) |
-| 5 | [Geometry, Topology and Physics (2nd edition)](https://zbmath.org/2018408) — Nakahara | 2003 | grad | textbook | [Gauge fields as connections on fibre bundles](gauge-fields-as-connections.md) |
+| 5 | 🔒 [Geometry, Topology and Physics (2nd edition)](https://zbmath.org/2018408) — Nakahara | 2003 | grad | textbook | [Gauge fields as connections on fibre bundles](gauge-fields-as-connections.md) |
 | 6 | ✅ [On the Unification Problem in Physics (Zum Unitätsproblem der Physik, English translation)](https://arxiv.org/abs/1803.08616) — Kaluza | 1921 | research | historical-text | [Kaluza-Klein theory and extra dimensions](kaluza-klein.md) |
 | 7 | ✅ [Quantentheorie und funfdimensionale Relativitatstheorie](https://doi.org/10.1007/BF01397481) — Klein | 1926 | research | paper | [Kaluza-Klein theory and extra dimensions](kaluza-klein.md) |
 | 8 | ✅ [Quantised singularities in the electromagnetic field,](https://doi.org/10.1098/rspa.1931.0130) — Dirac | 1931 | research | paper | [Magnetic monopoles and charge quantization](magnetic-monopole.md) |
 | 9 | ✅ [Conservation of Isotopic Spin and Isotopic Gauge Invariance](https://doi.org/10.1103/PhysRev.96.191) — Yang and Mills | 1954 | research | paper | [Gauge fields as connections on fibre bundles](gauge-fields-as-connections.md) |
 | 10 | ✅ [Concept of nonintegrable phase factors and global formulation of gauge fields](https://doi.org/10.1103/PhysRevD.12.3845) — Wu and Yang | 1975 | research | paper | [Gauge fields as connections on fibre bundles](gauge-fields-as-connections.md) |
 | 11 | [Pseudoparticle solutions of the Yang-Mills equations](https://doi.org/10.1016/0370-2693%2875%2990163-X) — Belavin et al. | 1975 | research | paper | [Instantons](instantons.md) |
-| 12 | [Magnetic monopoles as gauge particles?](https://doi.org/10.1016/0370-2693%2877%2990076-4) — Montonen and Olive | 1977 | research | paper | [Electric-magnetic duality (S-duality)](electric-magnetic-duality.md) |
+| 12 | ✅ [Magnetic monopoles as gauge particles?](https://doi.org/10.1016/0370-2693%2877%2990076-4) — Montonen and Olive | 1977 | research | paper | [Electric-magnetic duality (S-duality)](electric-magnetic-duality.md) |
 | 13 | ✅ [A polynomial invariant for knots via von Neumann algebras](https://doi.org/10.1090/S0273-0979-1985-15304-2) — Jones | 1985 | research | paper | [Chern-Simons theory and knot invariants](chern-simons-knot-invariants.md) |
 | 14 | ✅ [Quantum field theory and the Jones polynomial](https://doi.org/10.1007/BF01217730) — Witten | 1989 | research | paper | [Chern-Simons theory and knot invariants](chern-simons-knot-invariants.md) |
 | 15 | ✅ [Electric-magnetic duality, monopole condensation, and confinement in N=2 supersymmetric Yang-Mills theory](https://doi.org/10.1016/0550-3213%2894%2990124-4) — Seiberg and Witten | 1994 | research | paper | [Electric-magnetic duality (S-duality)](electric-magnetic-duality.md), [Seiberg-Witten theory](seiberg-witten-theory.md) |
@@ -100,11 +100,11 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 |---|---|---|---|---|---|---|
 | [Kaluza-Klein theory and extra dimensions](kaluza-klein.md) | theory | 1921 | ★★★☆☆ | settled | 2 | 1 |
 | [Group theory and representations in quantum mechanics](group-theory-in-quantum-mechanics.md) | framework | 1928 | ★★★☆☆ | settled | 2 | 3 |
-| [Magnetic monopoles and charge quantization](magnetic-monopole.md) | theory | 1931 | ★★★★☆ | active-research | 3 | 4 |
+| [Magnetic monopoles and charge quantization](magnetic-monopole.md) | theory | 1931 | ★★★★☆ | active-research | 3 | 5 |
 | [Gauge fields as connections on fibre bundles](gauge-fields-as-connections.md) | framework | 1975 | ★★★★☆ | settled | 3 | 3 |
-| [Instantons](instantons.md) | discovery | 1975 | ★★★★★ | settled | 2 | 3 |
-| [Electric-magnetic duality (S-duality)](electric-magnetic-duality.md) | theory | 1977 | ★★★★★ | active-research | 2 | 2 |
+| [Instantons](instantons.md) | discovery | 1975 | ★★★★★ | settled | 2 | 4 |
+| [Electric-magnetic duality (S-duality)](electric-magnetic-duality.md) | theory | 1977 | ★★★★★ | active-research | 2 | 4 |
 | [Chern-Simons theory and knot invariants](chern-simons-knot-invariants.md) | theory | 1989 | ★★★★★ | active-research | 2 | 3 |
-| [Seiberg-Witten theory](seiberg-witten-theory.md) | theory | 1994 | ★★★★★ | settled | 2 | 3 |
+| [Seiberg-Witten theory](seiberg-witten-theory.md) | theory | 1994 | ★★★★★ | settled | 2 | 4 |
 
 **Badges.** ✅ verified: an outside database (Crossref, OpenAlex, arXiv, Open Library, YouTube) or the page itself confirmed the title · 🔗 reachable: the link opens but the title was not machine-confirmed · 🔒 the site refuses automated checks, open it yourself · ⚠️ unverified: treat as a lead, not a citation · no badge: not checked yet (or the check services did not answer; rerun `tools/verify.py --retry-failed`).

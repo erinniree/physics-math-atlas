@@ -8,7 +8,7 @@ _Also known as:_ magic-angle graphene, twistronics, moiré superlattice, flat ba
 |---|---|---|---|---|
 | discovery | active-research | ★★★★☆ | 2018 | Bistritzer, Rafi; MacDonald, Allan H.; Cao, Yuan; Jarillo-Herrero, Pablo |
 
-**Origin work:** [Unconventional superconductivity in magic-angle graphene superlattices](https://doi.org/10.1038/nature26160) (Cao et al., 2018)
+**Origin work:** ✅ [Unconventional superconductivity in magic-angle graphene superlattices](https://doi.org/10.1038/nature26160) (Cao et al., 2018)
 
 ## What it is
 
@@ -33,18 +33,18 @@ Predicted by Bistritzer-MacDonald (2011) and seen by Cao and Jarillo-Herrero (20
 
 ## MUST read/watch
 
-1. **Moiré bands in twisted double-layer graphene**. Bistritzer, Rafi; MacDonald, Allan H., 2011. _Proceedings of the National Academy of Sciences_. `research · paper · origin`. [DOI 10.1073/pnas.1108174108](https://doi.org/10.1073/pnas.1108174108) · [arXiv:1009.4203](https://arxiv.org/abs/1009.4203)
+1. ✅ **Moiré bands in twisted double-layer graphene**. Bistritzer, Rafi; MacDonald, Allan H., 2011. _Proceedings of the National Academy of Sciences_. `research · paper · origin`. [DOI 10.1073/pnas.1108174108](https://doi.org/10.1073/pnas.1108174108) · [arXiv:1009.4203](https://arxiv.org/abs/1009.4203)
    Predicts that at a 'magic' twist angle of about 1.1 degrees between two graphene sheets, electron bands become almost flat, so electron interactions should dominate.
-2. **Unconventional superconductivity in magic-angle graphene superlattices**. Cao, Yuan; Fatemi, Valla; Fang, Shiang et al., 2018. _Nature_. `research · paper · milestone`. [DOI 10.1038/nature26160](https://doi.org/10.1038/nature26160) · [arXiv:1803.02342](https://arxiv.org/abs/1803.02342)
+2. ✅ **Unconventional superconductivity in magic-angle graphene superlattices**. Cao, Yuan; Fatemi, Valla; Fang, Shiang et al., 2018. _Nature_. `research · paper · milestone`. [DOI 10.1038/nature26160](https://doi.org/10.1038/nature26160) · [arXiv:1803.02342](https://arxiv.org/abs/1803.02342)
    Shows that magic-angle twisted bilayer graphene becomes a superconductor that can be switched on with a gate voltage, launching 'twistronics' and moiré materials.
 
 ## SHOULD read/watch
 
-1. **Correlated insulator behaviour at half-filling in magic-angle graphene superlattices**. Cao, Yuan; Fatemi, Valla; Demir, Ahmet et al., 2018. _Nature_. `research · paper · milestone`. [DOI 10.1038/nature26154](https://doi.org/10.1038/nature26154)
+1. ✅ **Correlated insulator behaviour at half-filling in magic-angle graphene superlattices**. Cao, Yuan; Fatemi, Valla; Demir, Ahmet et al., 2018. _Nature_. `research · paper · milestone`. [DOI 10.1038/nature26154](https://doi.org/10.1038/nature26154)
    Companion paper: the same device becomes an insulator caused by electron repulsion, echoing the copper-oxide high-Tc materials.
-2. **Signatures of fractional quantum anomalous Hall states in twisted MoTe2**. Cai, Jiaqi; Anderson, Eric; Wang, Chong et al., 2023. _Nature_. `research · paper · milestone`. [DOI 10.1038/s41586-023-06289-w](https://doi.org/10.1038/s41586-023-06289-w)
+2. ✅ **Signatures of fractional quantum anomalous Hall states in twisted MoTe2**. Cai, Jiaqi; Anderson, Eric; Wang, Chong et al., 2023. _Nature_. `research · paper · milestone`. [DOI 10.1038/s41586-023-06289-w](https://doi.org/10.1038/s41586-023-06289-w)
    Moiré crystals of MoTe2 show fractional quantum Hall-like states with no magnetic field, a new frontier for anyons.
-3. **Fractional quantum anomalous Hall effect in multilayer graphene**. Lu, Zhengguang; Han, Tonghang; Yao, Yuxuan et al., 2024. _Nature_. `research · paper · milestone`. [DOI 10.1038/s41586-023-07010-7](https://doi.org/10.1038/s41586-023-07010-7)
+3. ✅ **Fractional quantum anomalous Hall effect in multilayer graphene**. Lu, Zhengguang; Han, Tonghang; Yao, Yuxuan et al., 2024. _Nature_. `research · paper · milestone`. [DOI 10.1038/s41586-023-07010-7](https://doi.org/10.1038/s41586-023-07010-7)
    Fractional quantized Hall resistance at zero magnetic field in rhombohedral pentalayer graphene on a moiré substrate.
 4. **Magic-Angle Graphene Superlattices: Pablo Jarillo-Herrero**. Jarillo-Herrero, Pablo, 2018. _YouTube (American Physical Society)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=O2HVCjhuJlE)
    Talk by the discoverer on how twisting two graphene sheets by about 1.1 degrees gives flat bands, correlated insulators and superconductivity.

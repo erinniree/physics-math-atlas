@@ -6,7 +6,7 @@
 
 Long before universities and journals, people in Babylon, Egypt, Greece, China, India, the Islamic world and medieval Europe counted, measured land, tracked the sky and argued about why things move. This part of the atlas follows those first ideas: place-value numbers and zero, the first proofs, the geometry of Euclid, Archimedes' clever handling of the infinite, algebra, astronomy and the first theories of motion, up to the scientific revolution around 1700. Almost every later idea in the atlas has a root here.
 
-2 topics · 69 concepts · 105 MUST works · 91 SHOULD works
+2 topics · 69 concepts · 105 MUST works · 122 SHOULD works
 
 ## How its topics connect
 

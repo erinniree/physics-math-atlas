@@ -8,7 +8,7 @@ _Also known as:_ twistronics, moiré materials
 |---|---|---|---|---|
 | discovery | active-research | ★★★★☆ | 2011 | Bistritzer, Rafi; MacDonald, Allan H.; Jarillo-Herrero, Pablo |
 
-**Origin work:** [Moiré bands in twisted double-layer graphene](https://doi.org/10.1073/pnas.1108174108) (Bistritzer and MacDonald, 2011)
+**Origin work:** ✅ [Moiré bands in twisted double-layer graphene](https://doi.org/10.1073/pnas.1108174108) (Bistritzer and MacDonald, 2011)
 
 ## What it is
 
@@ -29,14 +29,14 @@ _Nothing listed yet._
 
 ## MUST read/watch
 
-1. **Moiré bands in twisted double-layer graphene**. Bistritzer, Rafi; MacDonald, Allan H., 2011. _Proceedings of the National Academy of Sciences_. `research · paper · origin`. [DOI 10.1073/pnas.1108174108](https://doi.org/10.1073/pnas.1108174108) · [arXiv:1009.4203](https://arxiv.org/abs/1009.4203)
+1. ✅ **Moiré bands in twisted double-layer graphene**. Bistritzer, Rafi; MacDonald, Allan H., 2011. _Proceedings of the National Academy of Sciences_. `research · paper · origin`. [DOI 10.1073/pnas.1108174108](https://doi.org/10.1073/pnas.1108174108) · [arXiv:1009.4203](https://arxiv.org/abs/1009.4203)
    Predicts that at a 'magic' twist angle of about 1.1 degrees between two graphene sheets, electron bands become almost flat, so electron interactions should dominate.
-2. **Unconventional superconductivity in magic-angle graphene superlattices**. Cao, Yuan; Fatemi, Valla; Fang, Shiang et al., 2018. _Nature_. `research · paper · milestone`. [DOI 10.1038/nature26160](https://doi.org/10.1038/nature26160) · [arXiv:1803.02342](https://arxiv.org/abs/1803.02342)
+2. ✅ **Unconventional superconductivity in magic-angle graphene superlattices**. Cao, Yuan; Fatemi, Valla; Fang, Shiang et al., 2018. _Nature_. `research · paper · milestone`. [DOI 10.1038/nature26160](https://doi.org/10.1038/nature26160) · [arXiv:1803.02342](https://arxiv.org/abs/1803.02342)
    Shows that magic-angle twisted bilayer graphene becomes a superconductor that can be switched on with a gate voltage, launching 'twistronics' and moiré materials.
 
 ## SHOULD read/watch
 
-1. **Electric Field Effect in Atomically Thin Carbon Films**. Novoselov, K. S.; Geim, A. K.; Morozov, S. V. et al., 2004. _Science_. `grad · paper · experiment`. [DOI 10.1126/science.1102896](https://doi.org/10.1126/science.1102896) · [arXiv:cond-mat/0410550](https://arxiv.org/abs/cond-mat/0410550)
+1. ✅ **Electric Field Effect in Atomically Thin Carbon Films**. Novoselov, K. S.; Geim, A. K.; Morozov, S. V. et al., 2004. _Science_. `grad · paper · experiment`. [DOI 10.1126/science.1102896](https://doi.org/10.1126/science.1102896) · [arXiv:cond-mat/0410550](https://arxiv.org/abs/cond-mat/0410550)
    Isolates single layers of carbon atoms (graphene) with sticky tape and shows their electrical properties can be tuned with a gate, opening the field of 2D materials (Nobel 2010).
 2. **Magic-Angle Graphene Superlattices: Pablo Jarillo-Herrero**. Jarillo-Herrero, Pablo, 2018. _YouTube (American Physical Society)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=O2HVCjhuJlE)
    Talk by the discoverer on how twisting two graphene sheets by about 1.1 degrees gives flat bands, correlated insulators and superconductivity.

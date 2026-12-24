@@ -33,7 +33,7 @@ These experiments proved that quantum mechanics holds for engineered objects con
    Shows that an entire electric circuit, with billions of electrons, behaves as a single quantum object with discrete energy levels and tunnelling. This is the foundation of superconducting qubits and won the 2025 Nobel Prize.
 2. ✅ **Measurements of Macroscopic Quantum Tunneling out of the Zero-Voltage State of a Current-Biased Josephson Junction**. Devoret, Michel H.; Martinis, John M.; Clarke, John, 1985. _Physical Review Letters_. `research · paper · experiment`. [DOI 10.1103/physrevlett.55.1908](https://doi.org/10.1103/physrevlett.55.1908)
    The whole circuit's current tunnels through an energy barrier as a single quantum object, testing Leggett's idea of macroscopic quantum behaviour.
-3. **The Nobel Prize in Physics 2025 (Clarke, Devoret, Martinis)**. Nobel Committee for Physics, 2025. _NobelPrize.org_. `popular · encyclopedia · learning`. [link](https://www.nobelprize.org/prizes/physics/2025/summary/)
+3. ✅ **The Nobel Prize in Physics 2025 (Clarke, Devoret, Martinis)**. Nobel Committee for Physics, 2025. _NobelPrize.org_. `popular · encyclopedia · learning`. [link](https://www.nobelprize.org/prizes/physics/2025/summary/)
    Prize page explaining the discovery of macroscopic quantum tunnelling and energy quantization in an electric circuit, the root of superconducting quantum computers.
 
 ## SHOULD read/watch

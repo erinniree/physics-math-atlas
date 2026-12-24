@@ -40,6 +40,8 @@ It is the basic mechanism by which stars, galaxies and all cosmic structure form
 
 1. **Principles of Physical Cosmology**. Peebles, P. J. E., 1993. _Princeton University Press_. `grad · textbook · textbook`. ISBN [9780691019338](https://openlibrary.org/isbn/9780691019338)
    Peebles's comprehensive text on how the universe evolved from a hot dense state to galaxies, by the theorist who turned cosmology into a precision science.
+2. ✅ **Lectures on Cosmology**. Tong, David, 2019. _University of Cambridge, DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/cosmo.html)
+   Undergraduate notes on the expanding universe, hot big bang and nucleosynthesis, and structure formation: Jeans instability, inflationary fluctuations, acoustic oscillations and CMB anisotropies.
 
 ---
 

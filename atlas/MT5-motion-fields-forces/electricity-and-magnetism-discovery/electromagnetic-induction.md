@@ -43,9 +43,9 @@ Faraday's 1831 discovery is the principle of every electric generator, transform
    Faraday's collected laboratory series (1831-1855): induction, electrochemistry, dielectrics, diamagnetism and the lines-of-force picture, written almost without mathematics.
 2. **Introduction to Electrodynamics (4th ed.)**. Griffiths, David J., 2017. _Cambridge University Press (earlier Pearson)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL1999763W) · ISBN [9780321856562](https://openlibrary.org/isbn/9780321856562)
    The most popular undergraduate electromagnetism textbook, famous for its clear, friendly explanations from vector calculus to radiation and relativity. The best first serious book.
-3. **8.02 Physics II: Electricity and Magnetism (Walter Lewin video lectures, recorded 2002)**. Lewin, Walter, 2007. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/8-02-physics-ii-electricity-and-magnetism-spring-2007/)
+3. 🔗 **8.02 Physics II: Electricity and Magnetism (Walter Lewin video lectures, recorded 2002)**. Lewin, Walter, 2007. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/8-02-physics-ii-electricity-and-magnetism-spring-2007/)
    MIT's first-year electricity and magnetism course; Lewin's 36 lectures (also at videolectures.net) are famous for spectacular demonstrations.
-4. **MIT 8.02 Electricity and Magnetism, Spring 2002 (36 lectures)**. Lewin, Walter, 2002. _videolectures.net / MIT_. `intro · video · learning`. [link](https://videolectures.net/mit802s02_electricity_magnetism)
+4. 🔗 **MIT 8.02 Electricity and Magnetism, Spring 2002 (36 lectures)**. Lewin, Walter, 2002. _videolectures.net / MIT_. `intro · video · learning`. [link](https://videolectures.net/mit802s02_electricity_magnetism)
    Video recordings of Lewin's legendary demonstration-rich E&M lectures.
 
 ---

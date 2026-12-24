@@ -112,12 +112,12 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 12 | ✅ [Sur la structure des groupes de transformations finis et continus (thesis)](https://archive.org/details/IA41539921_0003) — Cartan | 1894 | research | historical-text | [Killing-Cartan classification of simple Lie algebras](killing-cartan-classification.md) |
 | 13 | Über Gruppencharaktere — Frobenius | 1896 | research | paper | [Character theory of finite groups](character-theory.md) |
 | 14 | ✅ [Theorie der Darstellung kontinuierlicher halbeinfacher Gruppen durch lineare Transformationen I](https://doi.org/10.1007/BF01506234) — Weyl | 1925 | research | paper | [Representation theory](representation-theory.md), [Weyl character formula](weyl-character-formula.md) |
-| 15 | [Die Vollständigkeit der primitiven Darstellungen einer geschlossenen kontinuierlichen Gruppe](https://doi.org/10.1007/BF01447892) — Peter and Weyl | 1927 | research | paper | [Peter-Weyl theorem](peter-weyl-theorem.md) |
+| 15 | ✅ [Die Vollständigkeit der primitiven Darstellungen einer geschlossenen kontinuierlichen Gruppe](https://doi.org/10.1007/BF01447892) — Peter and Weyl | 1927 | research | paper | [Peter-Weyl theorem](peter-weyl-theorem.md) |
 | 16 | ✅ [On Unitary Representations of the Inhomogeneous Lorentz Group](https://doi.org/10.2307/1968551) — Wigner | 1939 | research | paper | [Wigner's classification of particles](wigner-classification.md) |
 | 17 | ✅ [Symmetries of Baryons and Mesons](https://doi.org/10.1103/PhysRev.125.1067) — Gell-Mann | 1962 | research | paper | [The eightfold way (SU(3) flavour symmetry)](eightfold-way.md) |
-| 18 | [A new class of Lie algebras](https://doi.org/10.1016/0021-8693%2868%2990096-3) — Moody | 1968 | research | paper | [Kac-Moody algebras](kac-moody-algebras.md) |
-| 19 | [Simple irreducible graded Lie algebras of finite growth](https://doi.org/10.1070/IM1968v002n06ABEH000729) — Kac | 1968 | research | paper | [Kac-Moody algebras](kac-moody-algebras.md) |
-| 20 | [A q-difference analogue of U(g) and the Yang-Baxter equation](https://doi.org/10.1007/BF00704588) — Jimbo | 1985 | research | paper | [Quantum groups and Hopf algebras](quantum-groups.md) |
+| 18 | ✅ [A new class of Lie algebras](https://doi.org/10.1016/0021-8693%2868%2990096-3) — Moody | 1968 | research | paper | [Kac-Moody algebras](kac-moody-algebras.md) |
+| 19 | ✅ [Simple irreducible graded Lie algebras of finite growth](https://doi.org/10.1070/IM1968v002n06ABEH000729) — Kac | 1968 | research | paper | [Kac-Moody algebras](kac-moody-algebras.md) |
+| 20 | ✅ [A q-difference analogue of U(g) and the Yang-Baxter equation](https://doi.org/10.1007/BF00704588) — Jimbo | 1985 | research | paper | [Quantum groups and Hopf algebras](quantum-groups.md) |
 | 21 | [Vertex Operator Algebras and the Monster](https://openlibrary.org/works/OL3922298W) — Frenkel et al. | 1988 | research | textbook | [Vertex operator algebras](vertex-operator-algebras.md) |
 | 22 | ✅ [Monstrous moonshine and monstrous Lie superalgebras](https://doi.org/10.1007/BF01232032) — Borcherds | 1992 | research | paper | [Vertex operator algebras](vertex-operator-algebras.md) |
 
@@ -131,10 +131,10 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | [Representation theory](representation-theory.md) | theory | 1896 | ★★★★☆ | active-research | 3 | 20 |
 | [Weyl character formula](weyl-character-formula.md) | theorem | 1925 | ★★★★☆ | settled | 2 | 4 |
 | [Peter-Weyl theorem](peter-weyl-theorem.md) | theorem | 1927 | ★★★★☆ | settled | 2 | 1 |
-| [Wigner's classification of particles](wigner-classification.md) | theorem | 1939 | ★★★★★ | settled | 3 | 3 |
+| [Wigner's classification of particles](wigner-classification.md) | theorem | 1939 | ★★★★★ | settled | 3 | 4 |
 | [The eightfold way (SU(3) flavour symmetry)](eightfold-way.md) | discovery | 1961 | ★★★★☆ | settled | 2 | 2 |
-| [Kac-Moody algebras](kac-moody-algebras.md) | structure | 1968 | ★★★★★ | active-research | 2 | 3 |
-| [Vertex operator algebras](vertex-operator-algebras.md) | structure | 1984 | ★★★★★ | active-research | 2 | 2 |
-| [Quantum groups and Hopf algebras](quantum-groups.md) | structure | 1985 | ★★★★★ | active-research | 1 | 4 |
+| [Kac-Moody algebras](kac-moody-algebras.md) | structure | 1968 | ★★★★★ | active-research | 2 | 6 |
+| [Vertex operator algebras](vertex-operator-algebras.md) | structure | 1984 | ★★★★★ | active-research | 2 | 5 |
+| [Quantum groups and Hopf algebras](quantum-groups.md) | structure | 1985 | ★★★★★ | active-research | 1 | 5 |
 
 **Badges.** ✅ verified: an outside database (Crossref, OpenAlex, arXiv, Open Library, YouTube) or the page itself confirmed the title · 🔗 reachable: the link opens but the title was not machine-confirmed · 🔒 the site refuses automated checks, open it yourself · ⚠️ unverified: treat as a lead, not a citation · no badge: not checked yet (or the check services did not answer; rerun `tools/verify.py --retry-failed`).

@@ -36,16 +36,16 @@ _Also linked, but not yet in the atlas:_ `complex-numbers`
 
 1. ✅ **An Algorithm for the Machine Calculation of Complex Fourier Series**. Cooley, James W.; Tukey, John W., 1965. _Mathematics of Computation_. `research · paper · milestone`. [DOI 10.1090/s0025-5718-1965-0178586-1](https://doi.org/10.1090/s0025-5718-1965-0178586-1)
    The fast Fourier transform, which cuts the work of analysing frequencies from N squared to about N log N steps. A boundary item with numerical analysis; one of the most important algorithms of the 20th century.
-2. **Gauss and the history of the fast Fourier transform**. Heideman, Michael T.; Johnson, Don H.; Burrus, C. Sidney, 1984. _IEEE ASSP Magazine 1(4)_. `undergrad · survey · survey`. [DOI 10.1109/massp.1984.1162257](https://doi.org/10.1109/massp.1984.1162257)
+2. ✅ **Gauss and the history of the fast Fourier transform**. Heideman, Michael T.; Johnson, Don H.; Burrus, C. Sidney, 1984. _IEEE ASSP Magazine 1(4)_. `undergrad · survey · survey`. [DOI 10.1109/massp.1984.1162257](https://doi.org/10.1109/massp.1984.1162257)
    Revealed that Gauss had found the FFT around 1805 for computing asteroid orbits, a century and a half before Cooley and Tukey.
 
 ## SHOULD read/watch
 
-1. **The Design and Implementation of FFTW3**. Frigo, Matteo; Johnson, Steven G., 2005. _Proceedings of the IEEE 93_. `research · software · milestone`. [DOI 10.1109/jproc.2004.840301](https://doi.org/10.1109/jproc.2004.840301)
+1. ✅ **The Design and Implementation of FFTW3**. Frigo, Matteo; Johnson, Steven G., 2005. _Proceedings of the IEEE 93_. `research · software · milestone`. [DOI 10.1109/jproc.2004.840301](https://doi.org/10.1109/jproc.2004.840301)
    FFTW, the self-tuning FFT library behind most scientific software, showing how algorithm and hardware are optimised together.
-2. **Guest Editors' Introduction: The Top 10 Algorithms**. Dongarra, Jack; Sullivan, Francis, 2000. _Computing in Science & Engineering 2(1)_. `intro · survey · survey`. [DOI 10.1109/mcise.2000.814652](https://doi.org/10.1109/mcise.2000.814652)
+2. ✅ **Guest Editors' Introduction: The Top 10 Algorithms**. Dongarra, Jack; Sullivan, Francis, 2000. _Computing in Science & Engineering 2(1)_. `intro · survey · survey`. [DOI 10.1109/mcise.2000.814652](https://doi.org/10.1109/mcise.2000.814652)
    The famous list of the ten algorithms with the greatest influence on 20th-century science and engineering: Monte Carlo, simplex, Krylov methods, matrix decompositions, Fortran, QR, quicksort, FFT, integer relations and fast multipole.
-3. **18.085 Computational Science and Engineering I (MIT OpenCourseWare)**. Strang, Gilbert, 2008. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/18-085-computational-science-and-engineering-i-fall-2008/)
+3. ✅ **18.085 Computational Science and Engineering I (MIT OpenCourseWare)**. Strang, Gilbert, 2008. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/18-085-computational-science-and-engineering-i-fall-2008/)
    Strang's video course on the core of applied maths: matrices from physics, differential equations, finite elements and Fourier methods.
 4. **Fourier Analysis: An Introduction (Princeton Lectures in Analysis I)**. Stein, Elias M.; Shakarchi, Rami, 2003. _Princeton University Press_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A1026.42001) · ISBN [9780691113845](https://openlibrary.org/isbn/9780691113845)
    An accessible first course on Fourier series and transforms with applications to the heat and wave equations, finite Fourier analysis and number theory; volume 1 of a four-volume series written to show analysis as one story.

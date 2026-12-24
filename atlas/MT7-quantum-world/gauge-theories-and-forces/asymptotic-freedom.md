@@ -42,17 +42,17 @@ Found in 1973 by Gross, Wilczek and Politzer, it explained the deep-inelastic sc
 
 ## SHOULD read/watch
 
-1. **Nobel Lecture: The discovery of asymptotic freedom and the emergence of QCD**. Gross, David J., 2005. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.77.837](https://doi.org/10.1103/revmodphys.77.837)
+1. ✅ **Nobel Lecture: The discovery of asymptotic freedom and the emergence of QCD**. Gross, David J., 2005. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.77.837](https://doi.org/10.1103/revmodphys.77.837)
    Gross's Nobel lecture: the history of asymptotic freedom and the emergence of QCD.
-2. **Nobel Lecture: Asymptotic freedom: From paradox to paradigm**. Wilczek, Frank, 2005. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.77.857](https://doi.org/10.1103/revmodphys.77.857)
+2. ✅ **Nobel Lecture: Asymptotic freedom: From paradox to paradigm**. Wilczek, Frank, 2005. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.77.857](https://doi.org/10.1103/revmodphys.77.857)
    Wilczek's Nobel lecture: how asymptotic freedom turned from paradox to paradigm.
-3. **Quantum Electrodynamics at Small Distances**. Gell-Mann, Murray; Low, Francis E., 1954. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.95.1300](https://doi.org/10.1103/physrev.95.1300)
+3. ✅ **Quantum Electrodynamics at Small Distances**. Gell-Mann, Murray; Low, Francis E., 1954. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.95.1300](https://doi.org/10.1103/physrev.95.1300)
    Showed that the effective strength of the electric charge depends on the distance scale at which you probe it, an early form of the running coupling and the renormalisation group.
 4. **An Introduction to Quantum Field Theory**. Peskin, Michael E.; Schroeder, Daniel V., 1995. _Addison-Wesley_. `grad · textbook · textbook`. ISBN [9780201503975](https://openlibrary.org/isbn/9780201503975)
    The standard graduate QFT textbook for thirty years: from Feynman diagrams and QED through renormalisation, non-abelian gauge theory, QCD and the electroweak theory, with the calculations worked out.
 5. ✅ **Hierarchy of Interactions in Unified Gauge Theories**. Georgi, Howard; Quinn, Helen R.; Weinberg, Steven, 1974. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.33.451](https://doi.org/10.1103/physrevlett.33.451)
    Showed how the three measured force strengths can run with energy to meet at one unification scale, giving the first quantitative test of grand unification.
-6. **QCD Made Simple**. Wilczek, Frank, 2000. _Physics Today_. `intro · survey · learning`. [DOI 10.1063/1.1310117](https://doi.org/10.1063/1.1310117)
+6. ✅ **QCD Made Simple**. Wilczek, Frank, 2000. _Physics Today_. `intro · survey · learning`. [DOI 10.1063/1.1310117](https://doi.org/10.1063/1.1310117)
    A beautifully clear magazine-level explanation of what QCD is and why it is so rich.
 
 ---

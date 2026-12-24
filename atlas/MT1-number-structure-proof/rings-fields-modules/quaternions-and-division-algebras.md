@@ -39,16 +39,16 @@ _Also linked, but not yet in the atlas:_ `complex-numbers`
 
 ## SHOULD read/watch
 
-1. **Ueber lineare Substitutionen und bilineare Formen**. Frobenius, Georg, 1878. _Journal für die reine und angewandte Mathematik 84_. `research · paper · milestone`. [DOI 10.1515/crll.1878.84.1](https://doi.org/10.1515/crll.1878.84.1)
+1. ✅ **Ueber lineare Substitutionen und bilineare Formen**. Frobenius, Georg, 1878. _Journal für die reine und angewandte Mathematik 84_. `research · paper · milestone`. [DOI 10.1515/crll.1878.84.1](https://doi.org/10.1515/crll.1878.84.1)
    Frobenius developed matrix theory systematically (minimal polynomial, Cayley-Hamilton in general) and proved that the only finite-dimensional real division algebras are the reals, complex numbers and quaternions.
-2. **Applications of Grassmann's Extensive Algebra**. Clifford, William Kingdon, 1878. _American Journal of Mathematics 1_. `research · paper · origin`. [DOI 10.2307/2369379](https://doi.org/10.2307/2369379)
+2. ✅ **Applications of Grassmann's Extensive Algebra**. Clifford, William Kingdon, 1878. _American Journal of Mathematics 1_. `research · paper · origin`. [DOI 10.2307/2369379](https://doi.org/10.2307/2369379)
    Clifford fused Grassmann's algebra of directions with Hamilton's quaternions into 'geometric' (Clifford) algebras, which later describe electron spin through the Dirac equation.
 3. **Why Beauty Is Truth: A History of Symmetry**. Stewart, Ian, 2007. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/whybeautyistruth00stew_0) · ISBN [9780465082360](https://openlibrary.org/isbn/9780465082360)
    The history of the mathematics of symmetry, from Babylonian equations through Galois to the Lie groups of particle physics.
 4. **A History of Abstract Algebra**. Kleiner, Israel, 2007. _Birkhäuser_. `undergrad · survey · survey`. [link](https://openlibrary.org/works/OL19505518W) · ISBN [9780817646851](https://openlibrary.org/isbn/9780817646851)
    A short, readable history of how equations, number theory and geometry turned into groups, rings, fields and linear algebra; the best single map of this sub-domain's story.
 5. ✅ **Mathematics and Its History**. Stillwell, John, 1989. _Springer, Undergraduate Texts in Mathematics (2nd ed. 2002, 3rd ed. 2010)_. `undergrad · book · learning`. [link](https://zbmath.org/1683527) · [DOI 10.1007/978-1-4419-6053-5](https://doi.org/10.1007/978-1-4419-6053-5) · ISBN [9780387953366](https://openlibrary.org/isbn/9780387953366)
-   Textbook that teaches real mathematics through its history, starting from Pythagorean triples, Greek geometry and Diophantus and moving to modern topics; ideal for a learner who wants to do the maths, not only read about it.
+   A history told through the mathematics itself: Greek exhaustion and Eudoxus, Pell's equation in Greece and India, cubic equations, the birth of calculus from tangent and area problems, elliptic and abelian integrals, and the later push for rigour.
 
 ---
 

@@ -40,7 +40,7 @@ It captures exactly what can be computed by any step-by-step procedure and is th
 
 ## SHOULD read/watch
 
-1. **Turing Machines**. Stanford Encyclopedia of Philosophy, 2018. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/turing-machine/)
+1. ✅ **Turing Machines**. Stanford Encyclopedia of Philosophy, 2018. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/turing-machine/)
    Turing’s machine model, the universal machine and the halting problem, with history.
 2. **Alan Turing: The Enigma**. Hodges, Andrew, 1983. _Burnett Books / Simon and Schuster_. `popular · popular-book · survey`. [link](https://archive.org/details/alanturingenigma00hodg) · ISBN [9780671492076](https://openlibrary.org/isbn/9780671492076)
    The definitive biography of Turing, explaining his work on computability, codebreaking and the foundations of computer science.

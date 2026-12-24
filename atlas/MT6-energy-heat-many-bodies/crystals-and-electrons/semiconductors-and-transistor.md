@@ -41,9 +41,9 @@ The 1947 Bell Labs transistor and Shockley's junction theory launched the inform
 
 ## SHOULD read/watch
 
-1. **The theory of electronic semi-conductors**. Wilson, Alan Herries, 1931. _Proceedings of the Royal Society A_. `research · paper · origin`. [DOI 10.1098/rspa.1931.0162](https://doi.org/10.1098/rspa.1931.0162)
+1. ✅ **The theory of electronic semi-conductors**. Wilson, Alan Herries, 1931. _Proceedings of the Royal Society A_. `research · paper · origin`. [DOI 10.1098/rspa.1931.0162](https://doi.org/10.1098/rspa.1931.0162)
    Uses band theory to explain the difference between metals, insulators and semiconductors: what matters is whether the energy bands are full, empty or partly filled. It is the conceptual birth of semiconductor physics.
-2. **New Phenomenon in Narrow Germanium p-n Junctions**. Esaki, Leo, 1958. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.109.603](https://doi.org/10.1103/physrev.109.603)
+2. ✅ **New Phenomenon in Narrow Germanium p-n Junctions**. Esaki, Leo, 1958. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.109.603](https://doi.org/10.1103/physrev.109.603)
    The tunnel diode: electrons quantum-tunnel through a thin p-n junction, the first device based on tunnelling in solids (Nobel 1973).
 3. ✅ **Candela-class high-brightness InGaN/AlGaN double-heterostructure blue-light-emitting diodes**. Nakamura, Shuji; Mukai, Takashi; Senoh, Masayuki, 1994. _Applied Physics Letters_. `grad · paper · origin`. [DOI 10.1063/1.111832](https://doi.org/10.1063/1.111832)
    Bright, efficient blue LEDs, which with phosphors made white LED lighting possible and cut electricity use worldwide.

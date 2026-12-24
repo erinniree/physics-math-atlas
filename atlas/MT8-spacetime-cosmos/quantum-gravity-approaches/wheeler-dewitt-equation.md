@@ -38,10 +38,18 @@ DeWitt's 1967 work started canonical quantum gravity, the root of loop quantum g
 
 ## SHOULD read/watch
 
-1. **Wave function of the Universe**. Hartle, James; Hawking, Stephen, 1983. _Physical Review D_. `research · paper · milestone`. [DOI 10.1103/physrevd.28.2960](https://doi.org/10.1103/physrevd.28.2960)
+1. ✅ **Wave function of the Universe**. Hartle, James; Hawking, Stephen, 1983. _Physical Review D_. `research · paper · milestone`. [DOI 10.1103/physrevd.28.2960](https://doi.org/10.1103/physrevd.28.2960)
    Proposes the 'no-boundary' quantum state for the whole universe, a famous application of quantum cosmology.
 2. **Quantum Gravity**. Rovelli, Carlo, 2004. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL8332051W) · ISBN [9780521715966](https://openlibrary.org/isbn/9780521715966)
    Rovelli's textbook on background-independent quantum gravity, with a strong conceptual first half on what space and time mean.
+3. **The Wheeler-DeWitt Equation - Renate Loll**. Loll, Renate, 2017. _YouTube (Nomen Nominandum)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=qjnA7yifOo8)
+   Renate Loll explains the Wheeler-DeWitt equation of canonical quantum gravity and why time seems to vanish from it.
+4. **Canonical Quantization of Gravity and the Wheeler-DeWitt Equation - T. Daniel**. Rutgers Graduate-Undergrad Seminar in Math-Phys, 2023. _YouTube (Rutgers Graduate-Undergrad Seminar in Math-Phys)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=5BMQCZj0ml8)
+   Student seminar deriving the ADM Hamiltonian form of GR and the Wheeler-DeWitt equation.
+5. **The End of Time: The Next Revolution in Physics**. Barbour, Julian, 1999. _Weidenfeld & Nicolson / Oxford University Press_. `popular · popular-book · learning`
+   Argues from Mach's principle and the timeless Wheeler-DeWitt equation that time is not fundamental.
+6. **The Order of Time**. Rovelli, Carlo, 2018. _Allen Lane / Riverhead_. `popular · popular-book · learning`. [link](https://archive.org/details/the-order-of-time-carlo-rovelli)
+   Short, lyrical popular book on the nature of time, including how quantum gravity equations lack a time variable.
 
 ---
 

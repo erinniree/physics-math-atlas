@@ -37,9 +37,9 @@ It is a 150-year story connecting quadratic forms, transcendence, modular functi
 
 ## SHOULD read/watch
 
-1. **Heegner points and derivatives of L-series**. Gross, Benedict H.; Zagier, Don, 1986. _Inventiones mathematicae_. `research · paper · milestone`. [DOI 10.1007/bf01388809](https://doi.org/10.1007/bf01388809)
+1. ✅ **Heegner points and derivatives of L-series**. Gross, Benedict H.; Zagier, Don, 1986. _Inventiones mathematicae_. `research · paper · milestone`. [DOI 10.1007/bf01388809](https://doi.org/10.1007/bf01388809)
    Links special 'Heegner' points on elliptic curves to the slope of the curve's L-function, giving the strongest evidence for Birch and Swinnerton-Dyer and (with Goldfeld) solving Gauss's class number problem effectively.
-2. **Linear forms in the logarithms of algebraic numbers (III)**. Baker, Alan, 1967. _Mathematika_. `research · paper · milestone`. [DOI 10.1112/s0025579300003843](https://doi.org/10.1112/s0025579300003843)
+2. ✅ **Linear forms in the logarithms of algebraic numbers (III)**. Baker, Alan, 1967. _Mathematika_. `research · paper · milestone`. [DOI 10.1112/s0025579300003843](https://doi.org/10.1112/s0025579300003843)
    Part of Baker's series on linear forms in logarithms (begun 1966), giving effective bounds for solutions of many Diophantine equations and the class-number-one problem; Fields Medal 1970.
 3. ✅ **Disquisitiones Arithmeticae**. Gauss, Carl Friedrich, 1801. _Leipzig: Fleischer (English translation by A. A. Clarke, Springer 1986)_. `undergrad · historical-text · origin`. [link](https://archive.org/details/disquisitionesa00gaus) · ISBN [9780387962542](https://openlibrary.org/isbn/9780387962542)
    The book that founded number theory as a systematic discipline: congruence notation, the first proof of quadratic reciprocity, the theory of binary quadratic forms, and constructible polygons.

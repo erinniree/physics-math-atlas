@@ -48,16 +48,16 @@ The Hamiltonian view is the gateway to statistical mechanics (counting states in
    Hamilton carried his optics of light rays over to moving bodies: all motion follows from one 'characteristic function' (the action), leading to the Hamiltonian form of mechanics, in which position and momentum play equal roles; this later became the doorway to quantum mechanics.
 2. **Classical Mechanics**. Goldstein, Herbert; Poole, Charles; Safko, John, 1950. _Addison-Wesley (3rd ed. 2002 with Poole and Safko)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL6211080W) · ISBN [9780201029185](https://openlibrary.org/isbn/9780201029185)
    The standard graduate textbook of analytical mechanics for seventy years: Lagrange's and Hamilton's reformulations, rigid bodies, small oscillations, canonical transformations and Hamilton-Jacobi theory, written as a bridge to quantum mechanics.
-3. **Lectures on Classical Dynamics**. Tong, David, 2005. _University of Cambridge, DAMTP (updated 2015); expanded as book 'Classical Mechanics' (David Tong Lectures Vol. 1)_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/dynamics.htm)
+3. ✅ **Lectures on Classical Dynamics**. Tong, David, 2005. _University of Cambridge, DAMTP (updated 2015); expanded as book 'Classical Mechanics' (David Tong Lectures Vol. 1)_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/dynamics.htm)
    Free, clear 130-page Cambridge notes covering Newton, Lagrange, rigid bodies and Hamilton, ending with Liouville's theorem, action-angle variables and a taste of chaos; the best free modern route into analytical mechanics.
 
 ## SHOULD read/watch
 
-1. **Second Essay on a General Method in Dynamics**. Hamilton, William Rowan, 1835. _Philosophical Transactions of the Royal Society, part I for 1835, 95-144_. `grad · paper · origin`. [link](https://emis.univie.ac.at/classics/Hamilton/SecEssay.pdf)
+1. ⚠️ **Second Essay on a General Method in Dynamics**. Hamilton, William Rowan, 1835. _Philosophical Transactions of the Royal Society, part I for 1835, 95-144_. `grad · paper · origin`. [link](https://emis.univie.ac.at/classics/Hamilton/SecEssay.pdf)
    Introduces Hamilton's canonical equations, the pair of first-order equations for position and momentum used in every Hamiltonian mechanics course today.
 2. **Mathematical Methods of Classical Mechanics**. Arnold, Vladimir I., 1978. _Springer, Graduate Texts in Mathematics 60 (transl. Vogtmann and Weinstein)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL27378785W) · ISBN [9781475716931](https://openlibrary.org/isbn/9781475716931)
    Rewrites classical mechanics in the language of modern geometry (manifolds, differential forms, symplectic structure); the book that made mechanics a living branch of mathematics again.
-3. **The Theoretical Minimum: What You Need to Know to Start Doing Physics**. Susskind, Leonard; Hrabovsky, George, 2013. _Basic Books_. `intro · textbook · learning`. [link](https://theoreticalminimum.com/)
+3. 🔗 **The Theoretical Minimum: What You Need to Know to Start Doing Physics**. Susskind, Leonard; Hrabovsky, George, 2013. _Basic Books_. `intro · textbook · learning`. [link](https://theoreticalminimum.com/)
    The gentlest real introduction to analytical mechanics, written for a curious adult: what a state is, the principle of least action, symmetry and conservation, Hamilton's equations and phase space, with just enough calculus.
 4. **Mechanics (Course of Theoretical Physics, Vol. 1)**. Landau, Lev D.; Lifshitz, Evgeny M., 1960. _Pergamon Press_. `grad · textbook · textbook`. [link](https://archive.org/details/mechanicsland)
    A famously compact derivation of all of classical mechanics from the principle of least action and the symmetries of space and time. Volume 1 of the Landau-Lifshitz course, the 20th century's most influential physics textbook series.
@@ -67,17 +67,17 @@ The Hamiltonian view is the gateway to statistical mechanics (counting states in
    Arnold's full proof of Kolmogorov's theorem for analytic Hamiltonian systems, completing the KAM theorem: under small perturbations most invariant tori persist, while chaos fills thin gaps between them.
 7. **Classical Mechanics**. Taylor, John R., 2005. _University Science Books_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL8010160W) · ISBN [9781891389221](https://openlibrary.org/isbn/9781891389221)
    The most widely used modern undergraduate text: a friendly path from Newton's laws through Lagrange and Hamilton to chaos and continuum mechanics, with many worked examples.
-8. **8.09 Classical Mechanics III (Fall 2014)**. Stewart, Iain, 2014. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-09-classical-mechanics-iii-fall-2014)
+8. ✅ **8.09 Classical Mechanics III (Fall 2014)**. Stewart, Iain, 2014. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-09-classical-mechanics-iii-fall-2014)
    MIT's advanced undergraduate mechanics course with recorded lectures and notes: Lagrangian and Hamiltonian mechanics, symmetries and conservation laws, perturbation theory and an introduction to fluids and chaos, using Goldstein.
-9. **The Theoretical Minimum: Classical Mechanics (Stanford Continuing Studies, Fall 2011)**. Susskind, Leonard, 2011. _Stanford University (YouTube / podcast)_. `intro · video · learning`. [link](https://podcasts.apple.com/us/podcast/modern-physics-classical-mechanics-fall-2011/id489919246)
+9. ✅ **The Theoretical Minimum: Classical Mechanics (Stanford Continuing Studies, Fall 2011)**. Susskind, Leonard, 2011. _Stanford University (YouTube / podcast)_. `intro · video · learning`. [link](https://podcasts.apple.com/us/podcast/modern-physics-classical-mechanics-fall-2011/id489919246)
    Ten evening lectures for adults with rusty mathematics, building from vectors to the Lagrangian, Hamiltonian, Poisson brackets and Liouville's theorem; the companion to the book.
-10. **Lectures on the Geometrical Anatomy of Theoretical Physics**. Schuller, Frederic P., 2015. _YouTube (lectures at Friedrich-Alexander-Universitat Erlangen-Nurnberg)_. `grad · video · learning`. [link](https://www.youtube.com/playlist?list=PLPH7f_7ZlzxTi6kS4vCmv4ZKm9u8g5yic)
+10. ✅ **Lectures on the Geometrical Anatomy of Theoretical Physics**. Schuller, Frederic P., 2015. _YouTube (lectures at Friedrich-Alexander-Universitat Erlangen-Nurnberg)_. `grad · video · learning`. [link](https://www.youtube.com/playlist?list=PLPH7f_7ZlzxTi6kS4vCmv4ZKm9u8g5yic)
    Frederic Schuller's celebrated course building the mathematics of physics from logic and sets up to manifolds, Lie groups and fibre bundles, with complete precision.
 
 <details><summary>Also worth a look (COULD)</summary>
 
 - **Structure and Interpretation of Classical Mechanics**. Sussman, Gerald Jay; Wisdom, Jack, 2001. _MIT Press (free online)_. `grad · textbook · learning`. [link](https://openlibrary.org/works/OL16797774W) · ISBN [9780262194556](https://openlibrary.org/isbn/9780262194556)
-- **Foundations of Mechanics**. Abraham, Ralph; Marsden, Jerrold E., 1978. _Benjamin/Cummings (2nd ed.); AMS Chelsea reprint 2008_. `research · textbook · textbook`. [DOI 10.1090/chel/364](https://doi.org/10.1090/chel/364)
+- ✅ **Foundations of Mechanics**. Abraham, Ralph; Marsden, Jerrold E., 1978. _Benjamin/Cummings (2nd ed.); AMS Chelsea reprint 2008_. `research · textbook · textbook`. [DOI 10.1090/chel/364](https://doi.org/10.1090/chel/364)
 
 </details>
 

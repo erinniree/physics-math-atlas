@@ -8,7 +8,7 @@ _Also known as:_ convex programming, semidefinite programming, gradient descent
 |---|---|---|---|---|
 | framework | settled | ★★★☆☆ | 1951 | Kuhn, Harold; Tucker, Albert; Nesterov, Yurii; Nemirovski, Arkadi; Boyd, Stephen; Vandenberghe, Lieven |
 
-**Origin work:** [Convex Optimization](https://web.stanford.edu/~boyd/cvxbook/) (Boyd and Vandenberghe, 2004)
+**Origin work:** ✅ [Convex Optimization](https://web.stanford.edu/~boyd/cvxbook/) (Boyd and Vandenberghe, 2004)
 
 ## What it is
 
@@ -34,19 +34,23 @@ _Also linked, but not yet in the atlas:_ `optimization`
 
 ## MUST read/watch
 
-1. **Convex Optimization**. Boyd, Stephen; Vandenberghe, Lieven, 2004. _Cambridge University Press (free PDF)_. `grad · textbook · textbook`. [link](https://web.stanford.edu/~boyd/cvxbook/)
-   The standard, freely available textbook on recognising and solving convex optimisation problems.
-2. **EE364a: Convex Optimization I (Stanford, with video lectures)**. Boyd, Stephen, 2004. _Stanford University_. `grad · course · learning`. [link](https://web.stanford.edu/class/ee364a/)
+1. ✅ **Convex Optimization**. Boyd, Stephen; Vandenberghe, Lieven, 2004. _Cambridge University Press (free PDF)_. `undergrad · textbook · textbook`. [link](https://web.stanford.edu/~boyd/cvxbook/)
+   The standard free textbook: convex sets and functions, duality (including minimax and saddle points), least squares, and interior-point methods that solve convex problems efficiently.
+2. ✅ **EE364a: Convex Optimization I (Stanford, with video lectures)**. Boyd, Stephen, 2004. _Stanford University_. `grad · course · learning`. [link](https://web.stanford.edu/class/ee364a/)
    Boyd's course built around the textbook, with lecture videos and exercises.
 
 ## SHOULD read/watch
 
 1. ✅ **A new polynomial-time algorithm for linear programming**. Karmarkar, Narendra, 1984. _Combinatorica_. `research · paper · milestone`. [DOI 10.1007/bf02579150](https://doi.org/10.1007/bf02579150)
    Introduces an interior-point method that cuts through the inside of the feasible region rather than walking its edges, and is both provably fast and fast in practice. It launched the interior-point revolution in optimisation.
-2. **On the Shannon capacity of a graph**. Lovász, László, 1979. _IEEE Transactions on Information Theory_. `research · paper · milestone`. [DOI 10.1109/tit.1979.1055985](https://doi.org/10.1109/tit.1979.1055985)
+2. ✅ **On the Shannon capacity of a graph**. Lovász, László, 1979. _IEEE Transactions on Information Theory_. `research · paper · milestone`. [DOI 10.1109/tit.1979.1055985](https://doi.org/10.1109/tit.1979.1055985)
    Introduces the Lovász theta function to compute how many error-free messages a confusable channel can carry; a forerunner of semidefinite programming in combinatorics (Lovász Abel Prize 2021).
-3. **The Design of Approximation Algorithms**. Williamson, David P.; Shmoys, David B., 2011. _Cambridge University Press (free electronic edition)_. `grad · textbook · textbook`
-   The standard text on approximation algorithms, organised by technique (greedy, LP rounding, semidefinite programming).
+3. **The Design of Approximation Algorithms**. Williamson, David P.; Shmoys, David B., 2011. _Cambridge University Press (free electronic edition)_. `undergrad · textbook · textbook`. [link](https://www.designofapproxalgs.com/)
+   The standard textbook, free online, on algorithms that provably find near-optimal answers to NP-hard problems, through greedy methods, linear programming rounding and semidefinite programming.
+4. **Stanford EE364A Convex Optimization I Stephen Boyd I 2023 I Lecture 1**. Boyd, Stephen, 2024. _Stanford Online (YouTube)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=kV1ru-Inzl4)
+   First lecture of Stanford's convex optimization course, which comes with a full free video series.
+5. **The Karush–Kuhn–Tucker (KKT) Conditions and the Interior Point Method for Convex Optimization**. Visually Explained, 2021. _Visually Explained (YouTube)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=uh1Dk68cfWs)
+   An animated explanation of optimality conditions and how interior-point methods follow a central path through the feasible region.
 
 ---
 

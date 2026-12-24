@@ -80,8 +80,8 @@ Founded by Maxwell, Boltzmann and Gibbs, it explained thermodynamics from atoms,
 
 1. ✅ **Elementary Principles in Statistical Mechanics**. Gibbs, J. Willard, 1902. _Charles Scribner's Sons, New York_. `research · historical-text · origin`. [link](https://archive.org/details/elementaryprinci00gibbuoft)
    Names and systematises statistical mechanics: imagine many copies of a system (an ensemble) and average over them; introduces the microcanonical, canonical and grand canonical ensembles.
-2. **Lectures on Statistical Physics**. Tong, David, 2012. _University of Cambridge, DAMTP (Part II course)_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/statphys.html)
-   Free, clear 190-page notes: ensembles, classical and quantum gases, classical thermodynamics and an introduction to phase transitions. Probably the best free first course.
+2. ✅ **Lectures on Statistical Physics**. Tong, David, 2012. _University of Cambridge, DAMTP (Part II course)_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/statphys.html)
+   Cambridge undergraduate notes: ensembles, quantum gases (with white-dwarf degeneracy pressure), the Ising model, critical points and Landau theory, written with unusual clarity.
 3. **Statistical Mechanics**. Pathria, R. K., 1972. _Pergamon; later editions with Beale (Academic Press)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL1624664W) · ISBN [9780080189949](https://openlibrary.org/isbn/9780080189949)
    Standard graduate textbook: ensembles, quantum gases, phase transitions and fluctuations, widely used for problem sets and qualifying exams.
 
@@ -95,13 +95,13 @@ Founded by Maxwell, Boltzmann and Gibbs, it explained thermodynamics from atoms,
    Classic graduate text with strong treatment of kinetic theory, the Boltzmann equation and quantum statistical mechanics.
 4. **Statistical Physics (Course of Theoretical Physics, Vol. 5)**. Landau, L. D.; Lifshitz, E. M., 1958. _Pergamon (English ed.; Russian original 1951)_. `grad · textbook · textbook`
    The terse, authoritative Landau-Lifshitz volume; contains Landau's own account of phase transitions and the order parameter.
-5. **8.333 Statistical Mechanics I: Statistical Mechanics of Particles (Fall 2013)**. Kardar, Mehran, 2013. _MIT OpenCourseWare_. `grad · course · learning`. [link](https://ocw.mit.edu/courses/8-333-statistical-mechanics-i-statistical-mechanics-of-particles-fall-2013/)
+5. ✅ **8.333 Statistical Mechanics I: Statistical Mechanics of Particles (Fall 2013)**. Kardar, Mehran, 2013. _MIT OpenCourseWare_. `grad · course · learning`. [link](https://ocw.mit.edu/courses/8-333-statistical-mechanics-i-statistical-mechanics-of-particles-fall-2013/)
    Full MIT graduate course with video lectures, notes, problem sets and exams: thermodynamics, probability, kinetic theory, classical and quantum statistical mechanics.
-6. ✅ **Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung von in ruhenden Flüssigkeiten suspendierten Teilchen**. Einstein, Albert, 1905. _Annalen der Physik_. `research · paper · origin`. [DOI 10.1002/andp.19053220806](https://doi.org/10.1002/andp.19053220806)
+6. ✅ **Lectures on Kinetic Theory**. Tong, David, 2012. _University of Cambridge, DAMTP_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/kinetic.html)
+   Notes on how macroscopic irreversible behaviour emerges: Brownian motion and the Langevin and Fokker-Planck equations, the Boltzmann equation and H-theorem, and the derivation of fluid equations.
+7. ✅ **Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung von in ruhenden Flüssigkeiten suspendierten Teilchen**. Einstein, Albert, 1905. _Annalen der Physik_. `research · paper · origin`. [DOI 10.1002/andp.19053220806](https://doi.org/10.1002/andp.19053220806)
    Einstein explains the jittering of pollen grains (Brownian motion) as kicks from invisible molecules and predicts how far they drift, linking diffusion to random walks. Perrin's experiments confirming it convinced the world that atoms exist.
-7. **Lectures on Kinetic Theory**. Tong, David, 2012. _University of Cambridge, DAMTP_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/kinetic.html)
-   Free notes on non-equilibrium physics: Brownian motion and the Langevin and Fokker-Planck equations, the Boltzmann equation and the H-theorem, and hydrodynamics.
-8. **Modern Physics: Statistical Mechanics (The Theoretical Minimum, Spring 2013)**. Susskind, Leonard, 2013. _Stanford Continuing Studies_. `intro · video · learning`. [link](https://theoreticalminimum.com/node/505)
+8. ✅ **Modern Physics: Statistical Mechanics (The Theoretical Minimum, Spring 2013)**. Susskind, Leonard, 2013. _Stanford Continuing Studies_. `intro · video · learning`. [link](https://theoreticalminimum.com/node/505)
    Ten informal recorded lectures for adults with some calculus: entropy as conservation of information, the Boltzmann distribution, and phase transitions.
 9. **An Introduction to Thermal Physics**. Schroeder, Daniel V., 2000. _Addison Wesley Longman; later Oxford University Press_. `undergrad · textbook · textbook`. ISBN [9780201380279](https://openlibrary.org/isbn/9780201380279)
    The friendliest undergraduate textbook: starts by counting microstates of simple systems, builds entropy and temperature from them, then covers engines, free energy and quantum gases.
@@ -111,21 +111,21 @@ Founded by Maxwell, Boltzmann and Gibbs, it explained thermodynamics from atoms,
    Friendly undergraduate text that starts from quantum states and counting, reaching Fermi and Bose gases and applications quickly.
 12. **Statistical Physics of Fields**. Kardar, Mehran, 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL8332704W) · ISBN [9780511815881](https://openlibrary.org/isbn/9780511815881)
    The companion volume on collective behaviour: Landau-Ginzburg theory, scaling, the renormalization group, and topological transitions.
-13. **The connective constant of the honeycomb lattice equals sqrt(2+sqrt 2)**. Duminil-Copin, Hugo; Smirnov, Stanislav, 2012. _Annals of Mathematics_. `research · paper · origin`. [DOI 10.4007/annals.2012.175.3.14](https://doi.org/10.4007/annals.2012.175.3.14) · [arXiv:1007.0575](https://arxiv.org/abs/1007.0575)
+13. ✅ **The connective constant of the honeycomb lattice equals sqrt(2+sqrt 2)**. Duminil-Copin, Hugo; Smirnov, Stanislav, 2012. _Annals of Mathematics_. `research · paper · origin`. [DOI 10.4007/annals.2012.175.3.14](https://doi.org/10.4007/annals.2012.175.3.14) · [arXiv:1007.0575](https://arxiv.org/abs/1007.0575)
    An exact count of self-avoiding walks on the honeycomb lattice; Duminil-Copin's work made phase transitions in statistical physics rigorous.
-14. **The constitution of matter: Existence of thermodynamics for systems composed of electrons and nuclei**. Lieb, Elliott H.; Lebowitz, Joel L., 1972. _Advances in Mathematics_. `research · paper · origin`. [link](https://doi.org/10.1016/0001-8708%2872%2990023-0) · [DOI 10.1016/0001-8708(72)90023-0](https://doi.org/10.1016/0001-8708%2872%2990023-0)
+14. ✅ **The constitution of matter: Existence of thermodynamics for systems composed of electrons and nuclei**. Lieb, Elliott H.; Lebowitz, Joel L., 1972. _Advances in Mathematics_. `research · paper · origin`. [link](https://doi.org/10.1016/0001-8708%2872%2990023-0) · [DOI 10.1016/0001-8708(72)90023-0](https://doi.org/10.1016/0001-8708%2872%2990023-0)
    Proof that thermodynamics makes sense for Coulomb matter (Dirac 2022).
 15. **Course of Theoretical Physics (10 volumes)**. Landau, L. D.; Lifshitz, E. M., 1938. _Pergamon Press_. `grad · textbook · textbook`
    The legendary ten-volume course written by the 1962 laureate and his student, covering all of theoretical physics; still the standard reference for graduate students.
-16. **8.044 Statistical Physics I (Spring 2013)**. Greytak, Thomas, 2013. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-044-statistical-physics-i-spring-2013/)
+16. ✅ **8.044 Statistical Physics I (Spring 2013)**. Greytak, Thomas, 2013. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-044-statistical-physics-i-spring-2013/)
    MIT's undergraduate course on heat, entropy and the probabilistic view of matter.
-17. **So You Want to Learn Physics...**. Rigetti, Susan, 2021. _Author's website_. `intro · lecture-notes · learning`. [link](https://www.susanrigetti.com/physics)
+17. ✅ **So You Want to Learn Physics...**. Rigetti, Susan, 2021. _Author's website_. `intro · lecture-notes · learning`. [link](https://www.susanrigetti.com/physics)
    A popular, carefully sequenced self-study curriculum for physics from high-school mathematics to graduate topics, naming one textbook per step.
-18. **The Theoretical Minimum lecture series (Stanford Continuing Studies)**. Susskind, Leonard, 2011. _Stanford University / theoreticalminimum.com_. `intro · video · learning`. [link](https://theoreticalminimum.com/courses)
+18. 🔗 **The Theoretical Minimum lecture series (Stanford Continuing Studies)**. Susskind, Leonard, 2011. _Stanford University / theoreticalminimum.com_. `intro · video · learning`. [link](https://theoreticalminimum.com/courses)
    Susskind's full video lecture courses for adult learners, from classical mechanics through quantum theory, relativity, cosmology, particle physics and statistical mechanics. A complete self-study physics curriculum.
-19. **David Tong: Lectures on Theoretical Physics (index of all notes)**. Tong, David, 2005. _University of Cambridge, DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/teaching.html)
+19. ✅ **David Tong: Lectures on Theoretical Physics (index of all notes)**. Tong, David, 2005. _University of Cambridge, DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/teaching.html)
    Index page of all of David Tong's free lecture notes, covering almost the whole Cambridge theoretical physics curriculum in clear prose. Many self-learners use it as a complete free library.
-20. **How to Become a GOOD Theoretical Physicist**. 't Hooft, Gerard, 2002. _Author's website_. `intro · lecture-notes · learning`. [link](https://www.goodtheorist.science/)
+20. ✅ **How to Become a GOOD Theoretical Physicist**. 't Hooft, Gerard, 2002. _Author's website_. `intro · lecture-notes · learning`. [link](https://www.goodtheorist.science/)
    Nobel laureate Gerard 't Hooft's step-by-step free curriculum from basic mathematics to string theory, with links to open notes for each step. A widely cited map of what a theorist must learn and in what order.
 21. **Statistical Physics, Part 1 (Course of Theoretical Physics, Vol. 5)**. Landau, Lev D.; Lifshitz, Evgeny M., 1958. _Pergamon Press_. `grad · textbook · textbook`. ISBN [9780080503509](https://openlibrary.org/isbn/9780080503509)
    Statistical mechanics and thermodynamics including Landau's own theory of phase transitions, a cornerstone reference.

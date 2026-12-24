@@ -33,14 +33,14 @@ The discovery showed that 'smooth structure' is extra information on a shape, no
 
 1. ✅ **On Manifolds Homeomorphic to the 7-Sphere**. Milnor, John, 1956. _Annals of Mathematics 64_. `research · paper · origin`. [DOI 10.2307/1969983](https://doi.org/10.2307/1969983)
    Milnor found shapes that are the 7-dimensional sphere as far as stretching and bending goes, yet cannot be smoothly identified with it: 'exotic spheres'. This showed that 'smooth' is a genuinely extra layer of structure on a shape and launched modern differential topology; it was central to his 1962 Fields Medal.
-2. **Groups of Homotopy Spheres: I**. Kervaire, Michel A.; Milnor, John, 1963. _Annals of Mathematics 77_. `research · paper · milestone`. [DOI 10.2307/1970128](https://doi.org/10.2307/1970128)
+2. ✅ **Groups of Homotopy Spheres: I**. Kervaire, Michel A.; Milnor, John, 1963. _Annals of Mathematics 77_. `research · paper · milestone`. [DOI 10.2307/1970128](https://doi.org/10.2307/1970128)
    Counted the exotic spheres in each dimension (for example 28 smooth 7-spheres) by turning the question into one about homotopy groups. Founded surgery theory, the main tool for classifying high-dimensional manifolds.
 
 ## SHOULD read/watch
 
 1. ✅ **Topology from the Differentiable Viewpoint**. Milnor, John, 1965. _University Press of Virginia; reprinted Princeton Landmarks in Mathematics 1997_. `undergrad · textbook · textbook`. [link](https://zbmath.org/1950480) · [DOI 10.2307/2314613](https://doi.org/10.2307/2314613) · ISBN [9780691048338](https://openlibrary.org/isbn/9780691048338)
    A 64-page masterpiece that proves big theorems (Brouwer fixed point, hairy ball, degree of a map, Poincare-Hopf) using only calculus on smooth shapes. Often called the most beautiful short math book; the ideal first taste of differential topology.
-2. **On the nonexistence of elements of Kervaire invariant one**. Hill, Michael A.; Hopkins, Michael J.; Ravenel, Douglas C., 2016. _Annals of Mathematics 184_. `research · paper · milestone`. [DOI 10.4007/annals.2016.184.1.1](https://doi.org/10.4007/annals.2016.184.1.1)
+2. ✅ **On the nonexistence of elements of Kervaire invariant one**. Hill, Michael A.; Hopkins, Michael J.; Ravenel, Douglas C., 2016. _Annals of Mathematics 184_. `research · paper · milestone`. [DOI 10.4007/annals.2016.184.1.1](https://doi.org/10.4007/annals.2016.184.1.1)
    Settled a 50-year-old question from Kervaire and Milnor's study of exotic spheres, showing certain 'framed' manifolds exist in only a handful of dimensions (with 126 resolved later, in 2024, by Lin, Wang and Xu). A showcase of modern homotopy theory.
 
 ---

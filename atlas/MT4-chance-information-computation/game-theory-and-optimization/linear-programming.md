@@ -46,7 +46,7 @@ Kantorovich (1939) and Koopmans, then Dantzig (1947) created it to plan producti
    The ellipsoid method, which proved for the first time that linear programs can be solved in polynomial time. Slow in practice, but theoretically decisive, and a tool for combinatorial optimisation (Grötschel-Lovász-Schrijver).
 2. **Theory of Linear and Integer Programming**. Schrijver, Alexander, 1986. _Wiley_. `research · textbook · textbook`
    The authoritative reference on the theory and history of linear and integer programming, including the ellipsoid method.
-3. **Maximum matching and a polyhedron with 0,1-vertices**. Edmonds, Jack, 1965. _Journal of Research of the National Bureau of Standards B_. `research · paper · origin`. [DOI 10.6028/jres.069b.013](https://doi.org/10.6028/jres.069b.013)
+3. ✅ **Maximum matching and a polyhedron with 0,1-vertices**. Edmonds, Jack, 1965. _Journal of Research of the National Bureau of Standards B_. `research · paper · origin`. [DOI 10.6028/jres.069b.013](https://doi.org/10.6028/jres.069b.013)
    Describes the matching problem as a linear program over a polytope, founding polyhedral combinatorics.
 4. ✅ **A new polynomial-time algorithm for linear programming**. Karmarkar, Narendra, 1984. _Combinatorica_. `research · paper · milestone`. [DOI 10.1007/bf02579150](https://doi.org/10.1007/bf02579150)
    Introduces an interior-point method that cuts through the inside of the feasible region rather than walking its edges, and is both provably fast and fast in practice. It launched the interior-point revolution in optimisation.

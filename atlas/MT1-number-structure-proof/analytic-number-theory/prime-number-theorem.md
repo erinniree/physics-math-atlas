@@ -49,11 +49,11 @@ It was the first precise law describing how primes thin out, and its proof showe
    The classic graduate route through Dirichlet L-functions, the prime number theorem in progressions, and the large sieve, with historical notes on who proved what.
 3. **Mémoire sur les nombres premiers**. Chebyshev, Pafnuty, 1852. _Journal de mathématiques pures et appliquées_. `research · paper · milestone`
    Proves the number of primes up to x is within constant factors of x/ln x, and Bertrand's postulate; the first rigorous progress towards the prime number theorem.
-4. **Multiplicative Number Theory I: Classical Theory**. Montgomery, Hugh L.; Vaughan, Robert C., 2006. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511618314](https://doi.org/10.1017/cbo9780511618314)
+4. ✅ **Multiplicative Number Theory I: Classical Theory**. Montgomery, Hugh L.; Vaughan, Robert C., 2006. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511618314](https://doi.org/10.1017/cbo9780511618314)
    Modern, carefully written graduate text on classical prime distribution and the zeta function, with many exercises.
-5. **On a New Method in Elementary Number Theory Which Leads to An Elementary Proof of the Prime Number Theorem**. Erdős, Paul, 1949. _Proceedings of the National Academy of Sciences_. `research · paper · milestone`. [DOI 10.1073/pnas.35.7.374](https://doi.org/10.1073/pnas.35.7.374)
+5. ✅ **On a New Method in Elementary Number Theory Which Leads to An Elementary Proof of the Prime Number Theorem**. Erdős, Paul, 1949. _Proceedings of the National Academy of Sciences_. `research · paper · milestone`. [DOI 10.1073/pnas.35.7.374](https://doi.org/10.1073/pnas.35.7.374)
    Erdős's companion elementary proof of the prime number theorem, the subject of a famous priority dispute with Selberg.
-6. **Prime Numbers and the Riemann Hypothesis**. Mazur, Barry; Stein, William, 2016. _Cambridge University Press_. `intro · popular-book · learning`. [DOI 10.1017/cbo9781316182277](https://doi.org/10.1017/cbo9781316182277)
+6. ✅ **Prime Numbers and the Riemann Hypothesis**. Mazur, Barry; Stein, William, 2016. _Cambridge University Press_. `intro · popular-book · learning`. [DOI 10.1017/cbo9781316182277](https://doi.org/10.1017/cbo9781316182277)
    Two leading number theorists explain the Riemann hypothesis with pictures and minimal formulas, building from counting primes to the spectrum of zeta zeros; aimed at curious non-specialists.
 7. 🔗 **Ueber die Anzahl der Primzahlen unter einer gegebenen Grösse (On the Number of Prime Numbers less than a Given Quantity)**. Riemann, Bernhard, 1859. _Monatsberichte der Berliner Akademie (English translation D. R. Wilkins, 1998)_. `grad · historical-text · origin`. [link](https://www.claymath.org/wp-content/uploads/2023/04/Wilkins-translation.pdf)
    Riemann's only paper on number theory, eight pages long: extends zeta to complex numbers, proves its functional equation, links its zeros to an exact formula for primes, and states the Riemann hypothesis in passing.
@@ -63,7 +63,7 @@ It was the first precise law describing how primes thin out, and its proof showe
    Reads Riemann's 1859 paper line by line and explains the mathematics needed to understand it and its sequels (Hadamard, de la Vallée Poussin, Hardy, Siegel).
 10. **Essai sur la théorie des nombres**. Legendre, Adrien-Marie, 1798. _Paris: Duprat_. `undergrad · historical-text · origin`
    The first textbook devoted to number theory; introduces the Legendre symbol, states quadratic reciprocity (with a flawed proof) and conjectures the prime number theorem's x/(ln x - 1.08) approximation.
-11. **New large value estimates for Dirichlet polynomials**. Guth, Larry; Maynard, James, 2026. _Annals of Mathematics_. `research · paper · milestone`. [link](https://arxiv.org/abs/2405.20552) · [DOI 10.4007/annals.2026.203.2.6](https://doi.org/10.4007/annals.2026.203.2.6) · [arXiv:2405.20552](https://arxiv.org/abs/2405.20552)
+11. ✅ **New large value estimates for Dirichlet polynomials**. Guth, Larry; Maynard, James, 2026. _Annals of Mathematics_. `research · paper · milestone`. [link](https://arxiv.org/abs/2405.20552) · [DOI 10.4007/annals.2026.203.2.6](https://doi.org/10.4007/annals.2026.203.2.6) · [arXiv:2405.20552](https://arxiv.org/abs/2405.20552)
    First improvement in 80 years (since Ingham 1940) of the zero-density bound for the zeta function, giving better estimates for primes in short intervals; preprint 2024.
 
 ---

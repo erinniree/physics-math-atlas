@@ -39,20 +39,20 @@ DFT (1964-1965) made it possible to predict material properties from quantum mec
 
 ## SHOULD read/watch
 
-1. **Nobel Lecture: Electronic structure of matter: wave functions and density functionals**. Kohn, Walter, 1999. _Reviews of Modern Physics_. `grad · survey · learning`. [DOI 10.1103/revmodphys.71.1253](https://doi.org/10.1103/revmodphys.71.1253)
+1. ✅ **Nobel Lecture: Electronic structure of matter: wave functions and density functionals**. Kohn, Walter, 1999. _Reviews of Modern Physics_. `grad · survey · learning`. [DOI 10.1103/revmodphys.71.1253](https://doi.org/10.1103/revmodphys.71.1253)
    Kohn's own clear explanation of why wavefunctions become unmanageable for many electrons and how densities solve this.
-2. **Generalized Gradient Approximation Made Simple**. Perdew, John P.; Burke, Kieron; Ernzerhof, Matthias, 1996. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.77.3865](https://doi.org/10.1103/physrevlett.77.3865)
+2. ✅ **Generalized Gradient Approximation Made Simple**. Perdew, John P.; Burke, Kieron; Ernzerhof, Matthias, 1996. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.77.3865](https://doi.org/10.1103/physrevlett.77.3865)
    The PBE approximation, the default recipe for the unknown 'exchange-correlation' piece of DFT in materials work and one of the most cited papers in all of science.
-3. **Unified Approach for Molecular Dynamics and Density-Functional Theory**. Car, Roberto; Parrinello, Michele, 1985. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.55.2471](https://doi.org/10.1103/physrevlett.55.2471)
+3. ✅ **Unified Approach for Molecular Dynamics and Density-Functional Theory**. Car, Roberto; Parrinello, Michele, 1985. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.55.2471](https://doi.org/10.1103/physrevlett.55.2471)
    Lets atoms move while their electrons are computed with DFT on the fly ('first-principles molecular dynamics'), making simulations of liquids, chemistry and materials possible from quantum mechanics alone.
 4. **Density Functional Theory: A Practical Introduction**. Sholl, David S.; Steckel, Janice A., 2009. _Wiley_. `undergrad · textbook · textbook`
    A gentle hands-on introduction to running DFT calculations for real materials problems.
-5. **On the Constitution of Metallic Sodium**. Wigner, Eugene P.; Seitz, Frederick, 1933. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.43.804](https://doi.org/10.1103/physrev.43.804)
+5. ✅ **On the Constitution of Metallic Sodium**. Wigner, Eugene P.; Seitz, Frederick, 1933. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.43.804](https://doi.org/10.1103/physrev.43.804)
    First realistic calculation of a metal's band structure and cohesion (the Wigner-Seitz cell), the start of quantitative electronic-structure calculation.
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **8.511 Theory of Solids I (MIT OpenCourseWare)**. MIT OpenCourseWare, 2004. _MIT OpenCourseWare_. `grad · course · learning`. [link](https://ocw.mit.edu/courses/8-511-theory-of-solids-i-fall-2004/)
+- ✅ **8.511 Theory of Solids I (MIT OpenCourseWare)**. MIT OpenCourseWare, 2004. _MIT OpenCourseWare_. `grad · course · learning`. [link](https://ocw.mit.edu/courses/8-511-theory-of-solids-i-fall-2004/)
 
 </details>
 

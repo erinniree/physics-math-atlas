@@ -68,39 +68,40 @@ This is the hub of the whole sub-domain: the solution of the hydrogen atom by Sc
    A physicist-historian's detailed history of subatomic physics from radioactivity to the gauge theories of the 1980s.
 3. **Atomic Spectra and Atomic Structure**. Herzberg, Gerhard, 1944. _Dover_. `undergrad · textbook · textbook`
    The short classic introduction to reading atomic spectra, by the later Nobel laureate in molecular spectroscopy.
-4. **8.421 Atomic and Optical Physics I (Spring 2014)**. Ketterle, Wolfgang, 2014. _MIT OpenCourseWare_. `grad · course · learning`. [link](https://ocw.mit.edu/courses/8-421-atomic-and-optical-physics-i-spring-2014/)
+4. ✅ **8.421 Atomic and Optical Physics I (Spring 2014)**. Ketterle, Wolfgang, 2014. _MIT OpenCourseWare_. `grad · course · learning`. [link](https://ocw.mit.edu/courses/8-421-atomic-and-optical-physics-i-spring-2014/)
    Free MIT graduate course by a BEC Nobel laureate: atoms, resonance, fine and hyperfine structure, atom-light interaction.
-5. ✅ **The Effect of Magnetisation on the Nature of Light Emitted by a Substance**. Zeeman, Pieter, 1897. _Nature_. `research · paper · origin`. [DOI 10.1038/055347a0](https://doi.org/10.1038/055347a0)
+5. ✅ **Lectures on Topics in Quantum Mechanics**. Tong, David, 2017. _University of Cambridge, DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/aqm.html)
+   Undergraduate notes on applied quantum mechanics: particles in magnetic fields and Berry phase, atoms, band structure, scattering and quantum foundations (Bell and Kochen-Specker).
+6. **The God Particle: If the Universe Is the Answer, What Is the Question?**. Lederman, Leon; Teresi, Dick, 1993. _Houghton Mifflin_. `popular · popular-book · learning`. [link](https://archive.org/details/godparticleifthe00lede) · ISBN [9780395558492](https://openlibrary.org/isbn/9780395558492)
+   Humorous popular history of particle physics by the discoverer of the bottom quark, written as the top-quark hunt neared its end.
+7. ✅ **The Effect of Magnetisation on the Nature of Light Emitted by a Substance**. Zeeman, Pieter, 1897. _Nature_. `research · paper · origin`. [DOI 10.1038/055347a0](https://doi.org/10.1038/055347a0)
    A magnetic field splits spectral lines into several close lines. Lorentz explained it with tiny charged particles inside atoms, and its puzzling "anomalous" forms later pointed to electron spin.
-6. ✅ **Cathode Rays**. Thomson, Joseph John, 1897. _Philosophical Magazine_. `research · paper · origin`. [DOI 10.1080/14786449708621070](https://doi.org/10.1080/14786449708621070)
+8. ✅ **Cathode Rays**. Thomson, Joseph John, 1897. _Philosophical Magazine_. `research · paper · origin`. [DOI 10.1080/14786449708621070](https://doi.org/10.1080/14786449708621070)
    Shows that cathode rays are streams of tiny negatively charged particles far lighter than any atom, measuring their charge-to-mass ratio. This is the discovery of the electron: the first sign that atoms have parts.
-7. ✅ **On a New Kind of Rays**. Röntgen, Wilhelm Conrad, 1896. _Nature (English translation of the 1895 Würzburg report)_. `research · paper · origin`. [DOI 10.1038/053274b0](https://doi.org/10.1038/053274b0)
+9. ✅ **On a New Kind of Rays**. Röntgen, Wilhelm Conrad, 1896. _Nature (English translation of the 1895 Würzburg report)_. `research · paper · origin`. [DOI 10.1038/053274b0](https://doi.org/10.1038/053274b0)
    Announces X-rays, an invisible radiation that passes through flesh but not bone. The discovery triggered Becquerel's search that found radioactivity months later, and gave medicine its first look inside the body.
-8. ✅ **Ersetzung der Hypothese vom unmechanischen Zwang durch eine Forderung bezüglich des inneren Verhaltens jedes einzelnen Elektrons**. Uhlenbeck, George E.; Goudsmit, Samuel, 1925. _Die Naturwissenschaften_. `research · paper · origin`. [DOI 10.1007/bf01558878](https://doi.org/10.1007/bf01558878)
+10. ✅ **Ersetzung der Hypothese vom unmechanischen Zwang durch eine Forderung bezüglich des inneren Verhaltens jedes einzelnen Elektrons**. Uhlenbeck, George E.; Goudsmit, Samuel, 1925. _Die Naturwissenschaften_. `research · paper · origin`. [DOI 10.1007/bf01558878](https://doi.org/10.1007/bf01558878)
    Two students propose that the electron spins like a tiny magnet with two possible orientations. Spin explained the doubled spectral lines and the anomalous Zeeman effect.
-9. ✅ **Über den Zusammenhang des Abschlusses der Elektronengruppen im Atom mit der Komplexstruktur der Spektren**. Pauli, Wolfgang, 1925. _Zeitschrift für Physik_. `research · paper · origin`. [DOI 10.1007/bf02980631](https://doi.org/10.1007/bf02980631)
+11. ✅ **Über den Zusammenhang des Abschlusses der Elektronengruppen im Atom mit der Komplexstruktur der Spektren**. Pauli, Wolfgang, 1925. _Zeitschrift für Physik_. `research · paper · origin`. [DOI 10.1007/bf02980631](https://doi.org/10.1007/bf02980631)
    States the exclusion principle: no two electrons in an atom can share the same set of quantum numbers. This single rule explains how electrons fill shells and hence the whole periodic table and chemistry.
-10. **Introduction to Quantum Mechanics (3rd ed.)**. Griffiths, David J.; Schroeter, Darrell F., 2018. _Cambridge University Press_. `undergrad · textbook · textbook`. [DOI 10.1017/9781316995433](https://doi.org/10.1017/9781316995433) · ISBN [9780131118928](https://openlibrary.org/isbn/9780131118928)
+12. ✅ **Introduction to Quantum Mechanics (3rd ed.)**. Griffiths, David J.; Schroeter, Darrell F., 2018. _Cambridge University Press_. `undergrad · textbook · textbook`. [DOI 10.1017/9781316995433](https://doi.org/10.1017/9781316995433) · ISBN [9780131118928](https://openlibrary.org/isbn/9780131118928)
    The most widely used first course in quantum mechanics: clear, friendly, problem-driven, from the Schrödinger equation through spin, identical particles and approximation methods, ending with a short afterword on Bell and interpretation.
-11. **Quantum Mechanics: Non-Relativistic Theory (Course of Theoretical Physics, Vol. 3)**. Landau, Lev D.; Lifshitz, Evgeny M., 1958. _Pergamon Press_. `grad · textbook · textbook`. [link](https://archive.org/details/quantummechanics0000land_c4s3)
+13. **Quantum Mechanics: Non-Relativistic Theory (Course of Theoretical Physics, Vol. 3)**. Landau, Lev D.; Lifshitz, Evgeny M., 1958. _Pergamon Press_. `grad · textbook · textbook`. [link](https://archive.org/details/quantummechanics0000land_c4s3)
    The classic graduate treatment of non-relativistic quantum mechanics, rich in exactly solved problems on atoms, molecules and scattering.
-12. **Lectures on Topics in Quantum Mechanics**. Tong, David, 2017. _University of Cambridge, DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/aqm.html)
-   Quantum mechanics applied to atoms, solids and band structure, scattering and particles in magnetic fields.
-13. **The Making of the Atomic Bomb**. Rhodes, Richard, 1986. _Simon and Schuster_. `popular · survey · survey`. [link](https://archive.org/details/makingofatomicbo0000rhod) · ISBN [9780671441333](https://openlibrary.org/isbn/9780671441333)
+14. **The Making of the Atomic Bomb**. Rhodes, Richard, 1986. _Simon and Schuster_. `popular · survey · survey`. [link](https://archive.org/details/makingofatomicbo0000rhod) · ISBN [9780671441333](https://openlibrary.org/isbn/9780671441333)
    Pulitzer Prize-winning history from Rutherford's nucleus through Chadwick, Hahn-Meitner, Fermi's pile and the Manhattan Project. The best way into nuclear physics for a non-specialist.
-14. **8.06 Quantum Physics III (Spring 2018)**. Zwiebach, Barton, 2018. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/)
+15. ✅ **8.06 Quantum Physics III (Spring 2018)**. Zwiebach, Barton, 2018. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/)
    Approximation methods that make quantum mechanics usable for real atoms and materials: perturbation theory, scattering and the adiabatic theorem.
-15. **Six Easy Pieces: Essentials of Physics Explained by Its Most Brilliant Teacher**. Feynman, Richard P., 1994. _Addison-Wesley_. `popular · popular-book · learning`. [link](https://archive.org/details/B-001-001-233-NLA)
+16. **Six Easy Pieces: Essentials of Physics Explained by Its Most Brilliant Teacher**. Feynman, Richard P., 1994. _Addison-Wesley_. `popular · popular-book · learning`. [link](https://archive.org/details/B-001-001-233-NLA)
    The six most accessible chapters of the Feynman Lectures, starting with the famous idea that everything is made of atoms.
 
 <details><summary>Also worth a look (COULD)</summary>
 
 - **One Two Three... Infinity: Facts and Speculations of Science**. Gamow, George, 1947. _Viking Press_. `popular · popular-book · learning`. [link](https://archive.org/details/bwb_W9-CTS-648)
-- **The God Particle: If the Universe Is the Answer, What Is the Question?**. Lederman, Leon; Teresi, Dick, 1993. _Houghton Mifflin_. `popular · popular-book · learning`. [link](https://archive.org/details/godparticleifthe00lede) · ISBN [9780395558492](https://openlibrary.org/isbn/9780395558492)
-- **HyperPhysics**. Nave, Carl R., 1998. _Georgia State University_. `intro · encyclopedia · learning`. [link](http://hyperphysics.phy-astr.gsu.edu/hbase/hframe.html)
+- 🔗 **HyperPhysics**. Nave, Carl R., 1998. _Georgia State University_. `intro · encyclopedia · learning`. [link](http://hyperphysics.phy-astr.gsu.edu/hbase/hframe.html)
 - **The spectra of the fluorescent Röntgen radiations**. Barkla, Charles G., 1911. _Philosophical Magazine_. `undergrad · paper · milestone`
-- **Beobachtungen über den Effekt des elektrischen Feldes auf Spektrallinien**. Stark, Johannes, 1914. _Annalen der Physik_. `undergrad · paper · origin`. [DOI 10.1002/andp.19153531805](https://doi.org/10.1002/andp.19153531805)
-- **The Spectroscopy of X-Rays**. Siegbahn, Manne, 1925. _Oxford University Press_. `grad · book · milestone`. [DOI 10.1259/rss.1926.0016](https://doi.org/10.1259/rss.1926.0016)
+- ✅ **Beobachtungen über den Effekt des elektrischen Feldes auf Spektrallinien**. Stark, Johannes, 1914. _Annalen der Physik_. `undergrad · paper · origin`. [DOI 10.1002/andp.19153531805](https://doi.org/10.1002/andp.19153531805)
+- ✅ **The Spectroscopy of X-Rays**. Siegbahn, Manne, 1925. _Oxford University Press_. `grad · book · milestone`. [DOI 10.1259/rss.1926.0016](https://doi.org/10.1259/rss.1926.0016)
 
 </details>
 

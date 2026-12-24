@@ -33,13 +33,17 @@ Proposed by Bombelli, Lee, Meyer and Sorkin in 1987, it is the most minimal disc
 
 1. ✅ **Space-time as a causal set**. Bombelli, Luca; Lee, Joohan; Meyer, David et al., 1987. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.59.521](https://doi.org/10.1103/physrevlett.59.521)
    Proposes that spacetime is fundamentally a discrete set of events ordered by cause and effect, with geometry emerging from counting.
-2. **The causal set approach to quantum gravity**. Surya, Sumati, 2019. _Living Reviews in Relativity_. `grad · survey · survey`. [link](https://arxiv.org/abs/1903.11544) · [DOI 10.1007/s41114-019-0023-1](https://doi.org/10.1007/s41114-019-0023-1) · [arXiv:1903.11544](https://arxiv.org/abs/1903.11544)
+2. ✅ **The causal set approach to quantum gravity**. Surya, Sumati, 2019. _Living Reviews in Relativity_. `grad · survey · survey`. [link](https://arxiv.org/abs/1903.11544) · [DOI 10.1007/s41114-019-0023-1](https://doi.org/10.1007/s41114-019-0023-1) · [arXiv:1903.11544](https://arxiv.org/abs/1903.11544)
    Comprehensive modern review of causal set theory, including its prediction of a fluctuating cosmological constant.
 
 ## SHOULD read/watch
 
 1. **Quantum Gravity**. Kiefer, Claus, 2004. _Oxford University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL13630043W) · ISBN [9780199212521](https://openlibrary.org/isbn/9780199212521)
    A balanced survey textbook of all approaches to quantum gravity, strong on quantum cosmology and the problem of time.
+2. **Causal Set Theory Explained | Fay Dowker**. Dowker, Fay, 2024. _YouTube (Curt Jaimungal)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=ef-kMKjpAEw)
+   Fay Dowker explains the idea that spacetime is a discrete set of events ordered by cause and effect.
+3. **Causal Set Theory: a Status Report | Sumati Surya**. Surya, Sumati, 2021. _YouTube (International Society for Quantum Gravity)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=0VCZVoTbFl8)
+   Short status talk on causal set quantum gravity and its prediction of a fluctuating cosmological constant.
 
 ---
 

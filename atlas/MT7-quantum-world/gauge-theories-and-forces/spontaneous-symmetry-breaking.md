@@ -49,18 +49,18 @@ _Also linked, but not yet in the atlas:_ `symmetry`
    Modelled the nucleon's mass as arising from a spontaneously broken symmetry, with the light pion as its leftover massless particle, the first use of spontaneous symmetry breaking in particle physics.
 2. ✅ **Field theories with « Superconductor » solutions**. Goldstone, Jeffrey, 1961. _Il Nuovo Cimento_. `research · paper · origin`. [DOI 10.1007/bf02812722](https://doi.org/10.1007/bf02812722)
    Showed with simple field models that when a continuous symmetry is spontaneously broken, a massless particle (a Goldstone boson) appears.
-3. **Nobel Lecture: Spontaneous symmetry breaking in particle physics: A case of cross fertilization**. Nambu, Yoichiro, 2009. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.81.1015](https://doi.org/10.1103/revmodphys.81.1015)
+3. ✅ **Nobel Lecture: Spontaneous symmetry breaking in particle physics: A case of cross fertilization**. Nambu, Yoichiro, 2009. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.81.1015](https://doi.org/10.1103/revmodphys.81.1015)
    Nambu's Nobel lecture on carrying spontaneous symmetry breaking from superconductivity into particle physics.
 
 ## SHOULD read/watch
 
-1. **Quasi-Particles and Gauge Invariance in the Theory of Superconductivity**. Nambu, Yoichiro, 1960. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.117.648](https://doi.org/10.1103/physrev.117.648)
+1. ✅ **Quasi-Particles and Gauge Invariance in the Theory of Superconductivity**. Nambu, Yoichiro, 1960. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.117.648](https://doi.org/10.1103/physrev.117.648)
    Analysed how superconductivity hides the symmetry of electromagnetism, the key analogy that carried symmetry breaking from solids into particle physics.
-2. **Broken Symmetries**. Goldstone, Jeffrey; Salam, Abdus; Weinberg, Steven, 1962. _Physical Review_. `research · paper · milestone`. [DOI 10.1103/physrev.127.965](https://doi.org/10.1103/physrev.127.965)
+2. ✅ **Broken Symmetries**. Goldstone, Jeffrey; Salam, Abdus; Weinberg, Steven, 1962. _Physical Review_. `research · paper · milestone`. [DOI 10.1103/physrev.127.965](https://doi.org/10.1103/physrev.127.965)
    General proof of the Goldstone theorem, which seemed to rule out symmetry breaking for real particle physics because no such massless particles were seen.
 3. ✅ **Aspects of Symmetry: Selected Erice Lectures**. Coleman, Sidney, 1985. _Cambridge University Press_. `grad · book · survey`. [DOI 10.1017/cbo9780511565045](https://doi.org/10.1017/cbo9780511565045) · ISBN [9780521318273](https://openlibrary.org/isbn/9780521318273)
    Coleman's celebrated lectures on symmetry breaking, instantons, large-N and other gauge-theory topics; a model of clear exposition.
-4. **Quantum Field Theory for the Gifted Amateur**. Lancaster, Tom; Blundell, Stephen J., 2014. _Oxford University Press_. `undergrad · textbook · learning`. [link](https://tomlancaster.webspace.durham.ac.uk/?p=13) · ISBN [9780199699339](https://openlibrary.org/isbn/9780199699339)
+4. ✅ **Quantum Field Theory for the Gifted Amateur**. Lancaster, Tom; Blundell, Stephen J., 2014. _Oxford University Press_. `undergrad · textbook · learning`. [link](https://tomlancaster.webspace.durham.ac.uk/?p=13) · ISBN [9780199699339](https://openlibrary.org/isbn/9780199699339)
    The gentlest serious introduction to QFT, written for motivated readers with undergraduate physics, in short chapters that build intuition step by step.
 5. ✅ **More Is Different**. Anderson, Philip W., 1972. _Science 177(4047)_. `popular · paper · origin`. [DOI 10.1126/science.177.4047.393](https://doi.org/10.1126/science.177.4047.393)
    Anderson argues that knowing the fundamental laws does not let you rebuild the world: at each level of complexity (atoms, solids, life) new properties and laws emerge, often through broken symmetry; the founding manifesto of emergence in physics.
@@ -68,9 +68,9 @@ _Also linked, but not yet in the atlas:_ `symmetry`
    Covers non-abelian gauge theories, the renormalisation group, symmetry breaking and anomalies from Weinberg's distinctive viewpoint.
 7. **Quantum Field Theory in a Nutshell**. Zee, Anthony, 2003. _Princeton University Press_. `grad · textbook · learning`. ISBN [9780691010199](https://openlibrary.org/isbn/9780691010199)
    A lively, idea-first tour of quantum field theory that favours physical insight over formal detail; the best first QFT book for many (second edition 2010).
-8. **Conceptual foundations of the unified theory of weak and electromagnetic interactions**. Weinberg, Steven, 1980. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.52.515](https://doi.org/10.1103/revmodphys.52.515)
+8. ✅ **Conceptual foundations of the unified theory of weak and electromagnetic interactions**. Weinberg, Steven, 1980. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.52.515](https://doi.org/10.1103/revmodphys.52.515)
    Weinberg's Nobel lecture explaining the ideas of symmetry and symmetry breaking that led to the electroweak theory.
-9. **Nobel Lecture: Evading the Goldstone theorem**. Higgs, Peter W., 2014. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.86.851](https://doi.org/10.1103/revmodphys.86.851)
+9. ✅ **Nobel Lecture: Evading the Goldstone theorem**. Higgs, Peter W., 2014. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.86.851](https://doi.org/10.1103/revmodphys.86.851)
    Higgs's Nobel lecture recounting how gauge theories evade the Goldstone theorem.
 10. ✅ **Broken Symmetry and the Mass of Gauge Vector Mesons**. Englert, François; Brout, Robert, 1964. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.13.321](https://doi.org/10.1103/physrevlett.13.321)
    Showed that in a gauge theory a spontaneously broken symmetry gives mass to the force-carrying particles instead of producing massless Goldstone bosons.

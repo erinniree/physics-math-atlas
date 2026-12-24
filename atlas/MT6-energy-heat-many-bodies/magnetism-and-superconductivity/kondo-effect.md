@@ -37,7 +37,7 @@ The Kondo problem could not be solved by ordinary approximations and became the 
 
 ## SHOULD read/watch
 
-1. **The renormalization group: Critical phenomena and the Kondo problem**. Wilson, Kenneth G., 1975. _Reviews of Modern Physics 47, 773_. `research · paper · milestone`. [DOI 10.1103/revmodphys.47.773](https://doi.org/10.1103/revmodphys.47.773)
+1. ✅ **The renormalization group: Critical phenomena and the Kondo problem**. Wilson, Kenneth G., 1975. _Reviews of Modern Physics 47, 773_. `research · paper · milestone`. [DOI 10.1103/revmodphys.47.773](https://doi.org/10.1103/revmodphys.47.773)
    Shows the renormalization group as a numerical tool, solving the Kondo problem of a magnetic impurity in a metal; a showcase that the method is general.
 2. **The Kondo Problem: History and Overview.**. PhysicsOH, 2021. _YouTube (PhysicsOH)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=3nX4frKyT2E)
    History and overview of why resistance rises at low temperature in metals with magnetic impurities, and how Kondo and Wilson explained it.

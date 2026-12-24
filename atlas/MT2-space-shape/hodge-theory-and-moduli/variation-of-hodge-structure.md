@@ -31,15 +31,17 @@ These tools let geometers read off moduli and degenerations from integrals (peri
 
 1. **Periods of integrals on algebraic manifolds I, II**. Griffiths, Phillip, 1968. _American Journal of Mathematics 90_. `research · paper · origin`
    Founds the theory of variations of Hodge structure and period maps, describing how Hodge structures change in families.
-2. **Théorie de Hodge II**. Deligne, Pierre, 1971. _Publications Mathématiques de l'IHÉS 40, 5-57_. `research · paper · origin`. [link](https://numdam.org/item/PMIHES_1971__40__5_0/) · [DOI 10.1007/bf02684692](https://doi.org/10.1007/bf02684692)
+2. ✅ **Théorie de Hodge II**. Deligne, Pierre, 1971. _Publications Mathématiques de l'IHÉS 40, 5-57_. `research · paper · origin`. [link](https://numdam.org/item/PMIHES_1971__40__5_0/) · [DOI 10.1007/bf02684692](https://doi.org/10.1007/bf02684692)
    Introduces mixed Hodge structures on the cohomology of any complex algebraic variety, guided by the analogy with weights in the Weil conjectures.
 
 ## SHOULD read/watch
 
-1. **Hodge Theory and Complex Algebraic Geometry I and II**. Voisin, Claire, 2002. _Cambridge University Press (Cambridge Studies in Advanced Mathematics 76, 77)_. `research · textbook · textbook`. [link](https://www.cambridge.org/core/books/hodge-theory-and-complex-algebraic-geometry-i/A6E52939BA107FFCB5A901D5B5D88025) · [DOI 10.1017/cbo9780511615344](https://doi.org/10.1017/cbo9780511615344) · ISBN [9780521802604](https://openlibrary.org/isbn/9780521802604)
+1. ✅ **Hodge Theory and Complex Algebraic Geometry I and II**. Voisin, Claire, 2002. _Cambridge University Press (Cambridge Studies in Advanced Mathematics 76, 77)_. `research · textbook · textbook`. [link](https://www.cambridge.org/core/books/hodge-theory-and-complex-algebraic-geometry-i/A6E52939BA107FFCB5A901D5B5D88025) · [DOI 10.1017/cbo9780511615344](https://doi.org/10.1017/cbo9780511615344) · ISBN [9780521802604](https://openlibrary.org/isbn/9780521802604)
    The standard modern textbook on Hodge theory, variations of Hodge structure and algebraic cycles, by a leading expert on the Hodge conjecture.
 2. **On the locus of Hodge classes**. Cattani, Eduardo; Deligne, Pierre; Kaplan, Aroldo, 1995. _Journal of the American Mathematical Society 8, 483-506_. `research · paper · milestone`
    Proves that Hodge classes vary in algebraic families, strong evidence for the Hodge conjecture.
+3. **Intro to Hodge Theory - Benjamin Thomas Bakker**. Bakker, Benjamin, 2025. _Institute for Advanced Study (YouTube)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=rI20Vp46JJU)
+   Introductory lectures on Hodge theory: harmonic forms on Kähler manifolds, the Hodge decomposition, and how Hodge structures vary in families.
 
 ---
 

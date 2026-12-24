@@ -36,13 +36,13 @@ Bak, Tang and Wiesenfeld (1987) offered it as a common explanation for power law
 
 ## SHOULD read/watch
 
-1. **Statistical Mechanics: Entropy, Order Parameters, and Complexity**. Sethna, James P., 2006. _Oxford University Press (2nd ed. 2021); free PDF from author_. `undergrad · textbook · textbook`. [link](https://sethna.lassp.cornell.edu/statistical_mechanics_entropy_order_parameters_and_complexity) · ISBN [9780198566762](https://openlibrary.org/isbn/9780198566762)
+1. ✅ **Statistical Mechanics: Entropy, Order Parameters, and Complexity**. Sethna, James P., 2006. _Oxford University Press (2nd ed. 2021); free PDF from author_. `undergrad · textbook · textbook`. [link](https://sethna.lassp.cornell.edu/statistical_mechanics_entropy_order_parameters_and_complexity) · ISBN [9780198566762](https://openlibrary.org/isbn/9780198566762)
    Modern, broad and free: entropy as information, order parameters, critical phenomena and applications from biology to computer science.
 2. **Complexity: A Guided Tour**. Mitchell, Melanie, 2009. _Oxford University Press_. `popular · popular-book · learning`
    Clear popular tour of complex-systems science: information, computation, evolution, networks and scaling.
-3. **Introduction to Complexity**. Mitchell, Melanie, 2013. _Santa Fe Institute, Complexity Explorer_. `intro · course · learning`. [link](https://www.complexityexplorer.org/courses/185-introduction-to-complexity)
+3. ✅ **Introduction to Complexity**. Mitchell, Melanie, 2013. _Santa Fe Institute, Complexity Explorer_. `intro · course · learning`. [link](https://www.complexityexplorer.org/courses/185-introduction-to-complexity)
    Free online course with no prerequisites: dynamics and chaos, fractals, information, self-organisation, networks and scaling in complex systems.
-4. **Self-organized critical state of sandpile automaton models**. Dhar, Deepak, 1990. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.64.1613](https://doi.org/10.1103/physrevlett.64.1613)
+4. ✅ **Self-organized critical state of sandpile automaton models**. Dhar, Deepak, 1990. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.64.1613](https://doi.org/10.1103/physrevlett.64.1613)
    Exact solution of the sandpile model of self-organised criticality (Dirac 2026).
 
 ---

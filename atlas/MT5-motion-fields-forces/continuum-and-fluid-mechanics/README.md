@@ -100,7 +100,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 10 | [Theory of Elasticity (Course of Theoretical Physics, Vol. 7)](https://openlibrary.org/works/OL26482177W) — Landau and Lifshitz | 1959 | grad | textbook | [Theory of elasticity](elasticity-theory.md), [Continuum mechanics and the Cauchy stress tensor](continuum-mechanics-cauchy-stress.md) |
 | 11 | [An Introduction to Fluid Dynamics](https://openlibrary.org/works/OL1345783W) — Batchelor | 1967 | grad | textbook | [Fluid dynamics](fluid-dynamics.md), [Euler equations of fluid motion](euler-fluid-equations.md), [Navier-Stokes equations](navier-stokes-equations.md) |
 | 12 | An Introduction to Continuum Mechanics — Gurtin | 1981 | grad | textbook | [Continuum mechanics and the Cauchy stress tensor](continuum-mechanics-cauchy-stress.md) |
-| 13 | [Turbulence: The Legacy of A. N. Kolmogorov](https://doi.org/10.1017/cbo9781139170666) — Frisch | 1995 | grad | textbook | [Turbulence and Kolmogorov's 1941 theory](turbulence-kolmogorov-1941.md) |
+| 13 | ✅ [Turbulence: The Legacy of A. N. Kolmogorov](https://doi.org/10.1017/cbo9781139170666) — Frisch | 1995 | grad | textbook | [Turbulence and Kolmogorov's 1941 theory](turbulence-kolmogorov-1941.md) |
 | 14 | ✅ [On the change of form of long waves advancing in a rectangular canal, and on a new type of long stationary waves](https://doi.org/10.1080/14786449508620739) — Korteweg and de Vries | 1895 | research | paper | [Solitons and nonlinear waves](solitons.md) |
 | 15 | ✅ [The local structure of turbulence in incompressible viscous fluid for very large Reynolds numbers](https://courses.physics.ucsd.edu/2019/Spring/physics235/kolmogorov41.pdf) — Kolmogorov | 1941 | research | paper | [Turbulence and Kolmogorov's 1941 theory](turbulence-kolmogorov-1941.md) |
 | 16 | ✅ [Interaction of 'Solitons' in a Collisionless Plasma and the Recurrence of Initial States](https://doi.org/10.1103/PhysRevLett.15.240) — Zabusky and Kruskal | 1965 | research | paper | [Solitons and nonlinear waves](solitons.md) |
@@ -110,11 +110,11 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | Concept | Kind | Since | Difficulty | Status | MUST | SHOULD |
 |---|---|---|---|---|---|---|
 | [Hydrostatics and Archimedes' principle](hydrostatics-archimedes.md) | law | 250 BCE | ★☆☆☆☆ | settled | 2 | 1 |
-| [Theory of elasticity](elasticity-theory.md) | theory | 1678 | ★★★☆☆ | settled | 2 | 5 |
+| [Theory of elasticity](elasticity-theory.md) | theory | 1678 | ★★★☆☆ | settled | 2 | 7 |
 | [Bernoulli's principle](bernoulli-principle.md) | law | 1738 | ★★☆☆☆ | settled | 2 | 3 |
 | [Fluid dynamics](fluid-dynamics.md) | theory | 1738 | ★★★☆☆ | active-research | 3 | 17 |
 | [Euler equations of fluid motion](euler-fluid-equations.md) | law | 1757 | ★★★☆☆ | active-research | 2 | 4 |
-| [Continuum mechanics and the Cauchy stress tensor](continuum-mechanics-cauchy-stress.md) | framework | 1822 | ★★★☆☆ | settled | 2 | 2 |
+| [Continuum mechanics and the Cauchy stress tensor](continuum-mechanics-cauchy-stress.md) | framework | 1822 | ★★★☆☆ | settled | 2 | 6 |
 | [Navier-Stokes equations](navier-stokes-equations.md) | law | 1822 | ★★★☆☆ | settled | 3 | 5 |
 | [Solitons and nonlinear waves](solitons.md) | discovery | 1834 | ★★★★☆ | active-research | 2 | 3 |
 | [Vortex dynamics and circulation theorems](vortex-dynamics.md) | theorem | 1858 | ★★★☆☆ | settled | 2 | 4 |

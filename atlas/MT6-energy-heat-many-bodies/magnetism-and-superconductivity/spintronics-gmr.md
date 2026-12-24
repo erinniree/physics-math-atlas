@@ -32,7 +32,7 @@ Discovered independently by Fert and Grünberg in 1988 (Nobel 2007), GMR quickly
 
 1. ✅ **Giant Magnetoresistance of (001)Fe/(001)Cr Magnetic Superlattices**. Baibich, M. N.; Broto, J. M.; Fert, A. et al., 1988. _Physical Review Letters_. `grad · paper · experiment`. [DOI 10.1103/physrevlett.61.2472](https://doi.org/10.1103/physrevlett.61.2472)
    Discovers giant magnetoresistance: stacks of nanometre magnetic layers change resistance hugely in a field because electron spin matters for conduction. It made hard-disk read heads and spintronics possible (Nobel 2007).
-2. **Enhanced magnetoresistance in layered magnetic structures with antiferromagnetic interlayer exchange**. Binasch, G.; Grünberg, Peter; Saurenbach, F. et al., 1989. _Physical Review B_. `research · paper · origin`. [DOI 10.1103/physrevb.39.4828](https://doi.org/10.1103/physrevb.39.4828)
+2. ✅ **Enhanced magnetoresistance in layered magnetic structures with antiferromagnetic interlayer exchange**. Binasch, G.; Grünberg, Peter; Saurenbach, F. et al., 1989. _Physical Review B_. `research · paper · origin`. [DOI 10.1103/physrevb.39.4828](https://doi.org/10.1103/physrevb.39.4828)
    Grünberg's independent discovery of giant magnetoresistance (Nobel 2007).
 3. **Magnetism in Condensed Matter**. Blundell, Stephen, 2001. _Oxford University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780198505921) · ISBN [9780198505921](https://openlibrary.org/isbn/9780198505921)
    The standard accessible textbook on magnetism, from atoms to exchange, order, domains and spin glasses.

@@ -34,20 +34,20 @@ Distances are the hardest thing to measure in astronomy, and every big discovery
 
 1. 🔗 **Periods of 25 Variable Stars in the Small Magellanic Cloud**. Leavitt, Henrietta S.; Pickering, Edward C., 1912. _Harvard College Observatory Circular 173_. `intro · paper · origin`. [link](https://ui.adsabs.harvard.edu/abs/1912HarCi.173....1L/abstract)
    Leavitt found that brighter Cepheid variable stars pulse more slowly, so their pulse period reveals their true brightness and hence distance. This "standard candle" opened up the measurement of the universe.
-2. **Final Results from the Hubble Space Telescope Key Project to Measure the Hubble Constant**. Freedman, W. L.; et al., 2001. _The Astrophysical Journal_. `undergrad · paper · milestone`. [DOI 10.1086/320638](https://doi.org/10.1086/320638)
+2. ✅ **Final Results from the Hubble Space Telescope Key Project to Measure the Hubble Constant**. Freedman, W. L.; et al., 2001. _The Astrophysical Journal_. `undergrad · paper · milestone`. [DOI 10.1086/320638](https://doi.org/10.1086/320638)
    Using Cepheids observed by Hubble Space Telescope, the Key Project measured the expansion rate as 72 km/s/Mpc to about 10%, ending a decades-long factor-of-two dispute.
 
 ## SHOULD read/watch
 
-1. **A letter ... giving an account of a new discovered motion of the fix'd stars (aberration of light)**. Bradley, James, 1728. _Philosophical Transactions of the Royal Society of London_. `intro · historical-text · milestone`. [DOI 10.1098/rstl.1727.0064](https://doi.org/10.1098/rstl.1727.0064)
+1. ✅ **A letter ... giving an account of a new discovered motion of the fix'd stars (aberration of light)**. Bradley, James, 1728. _Philosophical Transactions of the Royal Society of London_. `intro · historical-text · milestone`. [DOI 10.1098/rstl.1727.0064](https://doi.org/10.1098/rstl.1727.0064)
    While trying to measure star distances, Bradley discovered the aberration of starlight: the first direct proof that the Earth moves around the Sun, and a measurement of the speed of light.
-2. **A Comprehensive Measurement of the Local Value of the Hubble Constant with 1 km/s/Mpc Uncertainty from the Hubble Space Telescope and the SH0ES Team**. Riess, A. G.; et al., 2022. _The Astrophysical Journal Letters_. `research · paper · milestone`. [DOI 10.3847/2041-8213/ac5c5b](https://doi.org/10.3847/2041-8213/ac5c5b)
+2. ✅ **A Comprehensive Measurement of the Local Value of the Hubble Constant with 1 km/s/Mpc Uncertainty from the Hubble Space Telescope and the SH0ES Team**. Riess, A. G.; et al., 2022. _The Astrophysical Journal Letters_. `research · paper · milestone`. [DOI 10.3847/2041-8213/ac5c5b](https://doi.org/10.3847/2041-8213/ac5c5b)
    The SH0ES team's distance-ladder value of the Hubble constant, about 73, disagrees with the Planck value at about five standard deviations, making the Hubble tension a serious problem.
 3. **The Glass Universe: How the Ladies of the Harvard Observatory Took the Measure of the Stars**. Sobel, Dava, 2016. _Viking_. `popular · popular-book · learning`. ISBN [9780670016952](https://openlibrary.org/isbn/9780670016952)
    The story of the Harvard "computers" (Cannon, Leavitt, Payne and others) whose work on glass photographic plates founded stellar classification and the distance scale.
-4. **Distance measures in cosmology**. Hogg, David W., 1999. _arXiv_. `grad · lecture-notes · learning`
+4. ⚠️ **Distance measures in cosmology**. Hogg, David W., 1999. _arXiv_. `grad · lecture-notes · learning`
    Short, much-used note explaining the many different "distances" in an expanding universe and how to compute them.
-5. **Gaia Data Release 3: Summary of the content and survey properties**. Gaia Collaboration; Vallenari, A.; et al., 2023. _Astronomy & Astrophysics_. `research · dataset · milestone`. [DOI 10.1051/0004-6361/202243940](https://doi.org/10.1051/0004-6361/202243940)
+5. ✅ **Gaia Data Release 3: Summary of the content and survey properties**. Gaia Collaboration; Vallenari, A.; et al., 2023. _Astronomy & Astrophysics_. `research · dataset · milestone`. [DOI 10.1051/0004-6361/202243940](https://doi.org/10.1051/0004-6361/202243940)
    The Gaia satellite's catalogue of positions, distances (parallaxes) and motions for nearly two billion stars: the modern bottom rung of the distance ladder and a 3D map of the Milky Way.
 
 ---

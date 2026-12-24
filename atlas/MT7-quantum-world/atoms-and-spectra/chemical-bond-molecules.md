@@ -39,7 +39,7 @@ Heitler-London and Born-Oppenheimer turned chemistry into applied quantum physic
 
 ## SHOULD read/watch
 
-1. **A New Type of Secondary Radiation**. Raman, C. V.; Krishnan, K. S., 1928. _Nature_. `research · paper · origin`. [DOI 10.1038/121501c0](https://doi.org/10.1038/121501c0)
+1. ✅ **A New Type of Secondary Radiation**. Raman, C. V.; Krishnan, K. S., 1928. _Nature_. `research · paper · origin`. [DOI 10.1038/121501c0](https://doi.org/10.1038/121501c0)
    Light scattered by molecules comes out with slightly shifted colours that reveal molecular vibrations. Raman spectroscopy became a standard way to fingerprint molecules.
 
 ---

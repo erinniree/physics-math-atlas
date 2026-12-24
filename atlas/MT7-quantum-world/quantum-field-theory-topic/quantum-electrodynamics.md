@@ -61,32 +61,32 @@ QED, completed in 1947-49 by Tomonaga, Schwinger, Feynman and Dyson, was the fir
 
 1. ✅ **Fine Structure of the Hydrogen Atom by a Microwave Method**. Lamb, Willis E.; Retherford, Robert C., 1947. _Physical Review_. `research · experiment · milestone`. [DOI 10.1103/physrev.72.241](https://doi.org/10.1103/physrev.72.241)
    A microwave measurement showed two hydrogen energy levels that Dirac's theory says are equal are slightly split (the Lamb shift), a tiny effect of the quantum vacuum that QED had to explain.
-2. **The Magnetic Moment of the Electron**. Kusch, Polykarp; Foley, H. M., 1948. _Physical Review_. `research · experiment · milestone`. [DOI 10.1103/physrev.74.250](https://doi.org/10.1103/physrev.74.250)
+2. ✅ **The Magnetic Moment of the Electron**. Kusch, Polykarp; Foley, H. M., 1948. _Physical Review_. `research · experiment · milestone`. [DOI 10.1103/physrev.74.250](https://doi.org/10.1103/physrev.74.250)
    Measured that the electron's magnet strength is about 0.1 percent larger than Dirac predicted, the anomalous magnetic moment that QED soon explained.
 3. ✅ **The Electromagnetic Shift of Energy Levels**. Bethe, Hans A., 1947. _Physical Review_. `research · paper · milestone`. [DOI 10.1103/physrev.72.339](https://doi.org/10.1103/physrev.72.339)
    Bethe computed the Lamb shift by absorbing the infinite part of the calculation into the electron's observed mass, getting a finite answer that matched experiment: the first working use of renormalisation.
-4. **Quantum Electrodynamics. I. A Covariant Formulation**. Schwinger, Julian, 1948. _Physical Review_. `research · paper · milestone`. [DOI 10.1103/physrev.74.1439](https://doi.org/10.1103/physrev.74.1439)
+4. ✅ **Quantum Electrodynamics. I. A Covariant Formulation**. Schwinger, Julian, 1948. _Physical Review_. `research · paper · milestone`. [DOI 10.1103/physrev.74.1439](https://doi.org/10.1103/physrev.74.1439)
    The first of Schwinger's systematic papers giving a fully relativistic formulation of QED.
-5. **QED and the Men Who Made It: Dyson, Feynman, Schwinger, and Tomonaga**. Schweber, Silvan S., 1994. _Princeton University Press_. `undergrad · book · survey`. [DOI 10.1515/9780691213286](https://doi.org/10.1515/9780691213286) · ISBN [9780691213286](https://openlibrary.org/isbn/9780691213286)
+5. ✅ **QED and the Men Who Made It: Dyson, Feynman, Schwinger, and Tomonaga**. Schweber, Silvan S., 1994. _Princeton University Press_. `undergrad · book · survey`. [DOI 10.1515/9780691213286](https://doi.org/10.1515/9780691213286) · ISBN [9780691213286](https://openlibrary.org/isbn/9780691213286)
    The definitive history of how QED and renormalisation were created in the late 1940s, with the physics explained alongside the people.
-6. **The Development of the Space-Time View of Quantum Electrodynamics**. Feynman, Richard P., 1966. _Science_. `grad · survey · survey`. [DOI 10.1126/science.153.3737.699](https://doi.org/10.1126/science.153.3737.699)
+6. ✅ **The Development of the Space-Time View of Quantum Electrodynamics**. Feynman, Richard P., 1966. _Science_. `grad · survey · survey`. [DOI 10.1126/science.153.3737.699](https://doi.org/10.1126/science.153.3737.699)
    Feynman's Nobel lecture: an unusually candid account of the false starts and intuitions behind his space-time view of QED.
-7. **Quantum Field Theory (University of Cambridge Part III lecture notes)**. Tong, David, 2006. _DAMTP, University of Cambridge_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/qft.html)
+7. ✅ **Quantum Field Theory (University of Cambridge Part III lecture notes)**. Tong, David, 2006. _DAMTP, University of Cambridge_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/qft.html)
    Free, beautifully clear notes (with companion video lectures) taking you from classical fields to QED; used as the main text in Cambridge and Imperial master's courses.
-8. ✅ **The Quantum Theory of Optical Coherence**. Glauber, Roy J., 1963. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.130.2529](https://doi.org/10.1103/physrev.130.2529)
-   Builds the quantum theory of light detection and coherence, explaining what distinguishes laser light from lamp light at the level of photons. It founded quantum optics.
-9. **Inward Bound: Of Matter and Forces in the Physical World**. Pais, Abraham, 1986. _Oxford University Press_. `undergrad · survey · survey`. [link](https://archive.org/details/inwardboundofmat0000pais) · ISBN [9780198519713](https://openlibrary.org/isbn/9780198519713)
-   A physicist-historian's detailed history of subatomic physics from radioactivity to the gauge theories of the 1980s.
-10. ✅ **The quantum theory of the emission and absorption of radiation**. Dirac, Paul A. M., 1927. _Proceedings of the Royal Society A_. `research · paper · origin`. [DOI 10.1098/rspa.1927.0039](https://doi.org/10.1098/rspa.1927.0039)
-   Dirac quantised the electromagnetic field itself, treating light as a collection of oscillators whose excitations are photons that can be created and destroyed. This is the birth certificate of quantum field theory: particles become ripples of an underlying field.
-11. **The anomalous magnetic moment of the muon in the Standard Model**. Aoyama, T., 2020. _Physics Reports_. `research · survey · survey`. [DOI 10.1016/j.physrep.2020.07.006](https://doi.org/10.1016/j.physrep.2020.07.006)
-   The Muon g-2 Theory Initiative's consensus Standard Model prediction (2020), using measured electron-positron data for the hardest strong-force piece; it disagreed with experiment by about four standard deviations.
-12. **8.323 Relativistic Quantum Field Theory I**. MIT OpenCourseWare. _MIT OpenCourseWare_. `grad · course · learning`
-   MIT's first graduate QFT course with free notes and problem sets.
-13. **The Douglas Robb Memorial Lectures (QED lectures, University of Auckland, 1979)**. Feynman, Richard P., 1979. _University of Auckland / Vega Science Trust_. `popular · video · learning`. [link](http://www.vega.org.uk/video/subseries/8)
-   Four filmed lectures where Feynman explains quantum electrodynamics with arrows and no equations; the basis of his book QED.
-14. **Lectures on Quantum Field Theory**. Tong, David, 2007. _University of Cambridge, DAMTP_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/qft.html)
+8. ✅ **Lectures on Quantum Field Theory**. Tong, David, 2007. _University of Cambridge, DAMTP_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/qft.html)
    David Tong's widely used free notes for Cambridge Part III quantum field theory: free fields, interactions, Feynman diagrams and QED.
+9. ✅ **The Quantum Theory of Optical Coherence**. Glauber, Roy J., 1963. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.130.2529](https://doi.org/10.1103/physrev.130.2529)
+   Builds the quantum theory of light detection and coherence, explaining what distinguishes laser light from lamp light at the level of photons. It founded quantum optics.
+10. **Inward Bound: Of Matter and Forces in the Physical World**. Pais, Abraham, 1986. _Oxford University Press_. `undergrad · survey · survey`. [link](https://archive.org/details/inwardboundofmat0000pais) · ISBN [9780198519713](https://openlibrary.org/isbn/9780198519713)
+   A physicist-historian's detailed history of subatomic physics from radioactivity to the gauge theories of the 1980s.
+11. ✅ **The quantum theory of the emission and absorption of radiation**. Dirac, Paul A. M., 1927. _Proceedings of the Royal Society A_. `research · paper · origin`. [DOI 10.1098/rspa.1927.0039](https://doi.org/10.1098/rspa.1927.0039)
+   Dirac quantised the electromagnetic field itself, treating light as a collection of oscillators whose excitations are photons that can be created and destroyed. This is the birth certificate of quantum field theory: particles become ripples of an underlying field.
+12. ✅ **The anomalous magnetic moment of the muon in the Standard Model**. Aoyama, T., 2020. _Physics Reports_. `research · survey · survey`. [DOI 10.1016/j.physrep.2020.07.006](https://doi.org/10.1016/j.physrep.2020.07.006)
+   The Muon g-2 Theory Initiative's consensus Standard Model prediction (2020), using measured electron-positron data for the hardest strong-force piece; it disagreed with experiment by about four standard deviations.
+13. ⚠️ **8.323 Relativistic Quantum Field Theory I**. MIT OpenCourseWare. _MIT OpenCourseWare_. `grad · course · learning`
+   MIT's first graduate QFT course with free notes and problem sets.
+14. 🔗 **The Douglas Robb Memorial Lectures (QED lectures, University of Auckland, 1979)**. Feynman, Richard P., 1979. _University of Auckland / Vega Science Trust_. `popular · video · learning`. [link](http://www.vega.org.uk/video/subseries/8)
+   Four filmed lectures where Feynman explains quantum electrodynamics with arrows and no equations; the basis of his book QED.
 
 <details><summary>Also worth a look (COULD)</summary>
 

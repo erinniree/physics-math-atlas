@@ -34,14 +34,14 @@ The Bourbaki view, that mathematics studies structures rather than particular ob
 
 1. ✅ **The Architecture of Mathematics**. Bourbaki, Nicolas, 1950. _The American Mathematical Monthly 57(4)_. `undergrad · paper · origin`. [DOI 10.2307/2305937](https://doi.org/10.2307/2305937)
    Bourbaki's manifesto that mathematics is a hierarchy of structures (algebraic, order, topological), explaining the plan behind the Elements of Mathematics.
-2. **Modern Algebra and the Rise of Mathematical Structures**. Corry, Leo, 1996. _Birkhauser_. `grad · book · survey`. [DOI 10.1007/978-3-0348-7917-0](https://doi.org/10.1007/978-3-0348-7917-0)
+2. ✅ **Modern Algebra and the Rise of Mathematical Structures**. Corry, Leo, 1996. _Birkhauser_. `grad · book · survey`. [DOI 10.1007/978-3-0348-7917-0](https://doi.org/10.1007/978-3-0348-7917-0)
    A history of how algebra turned into the study of structures, from Dedekind and Noether to Bourbaki and category theory.
 
 ## SHOULD read/watch
 
 1. **Bourbaki: A Secret Society of Mathematicians**. Mashaal, Maurice, 2006. _American Mathematical Society_. `popular · popular-book · learning`
    Readable history of the Bourbaki group, its methods and its influence on modern mathematics.
-2. **What Numbers Could Not Be**. Benacerraf, Paul, 1965. _The Philosophical Review 74(1)_. `undergrad · paper · origin`. [DOI 10.2307/2183530](https://doi.org/10.2307/2183530)
+2. ✅ **What Numbers Could Not Be**. Benacerraf, Paul, 1965. _The Philosophical Review 74(1)_. `undergrad · paper · origin`. [DOI 10.2307/2183530](https://doi.org/10.2307/2183530)
    Argues numbers cannot be particular sets because many set constructions work equally well; what matters is the structure, launching mathematical structuralism in philosophy.
 
 ---

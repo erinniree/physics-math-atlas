@@ -8,7 +8,7 @@ _Also known as:_ Apollonius' conics, ellipse, parabola, hyperbola
 |---|---|---|---|---|
 | theory | settled | ★★☆☆☆ | 200 BCE | Menaechmus; Apollonius of Perga |
 
-**Origin work:** [Apollonius of Perga: Treatise on Conic Sections (ed. T. L. Heath)](https://openlibrary.org/works/OL26167259W) (Perga and Heath, 200 BCE)
+**Origin work:** ✅ [Apollonius of Perga: Treatise on Conic Sections (ed. T. L. Heath)](https://openlibrary.org/works/OL26167259W) (Perga and Heath, 200 BCE)
 
 ## What it is
 
@@ -32,20 +32,20 @@ Studied for their own beauty, they turned out to be nature's curves: Kepler foun
 
 ## MUST read/watch
 
-1. **Apollonius of Perga: Treatise on Conic Sections (ed. T. L. Heath)**. Apollonius of Perga; Heath, Thomas Little, 200 BCE. _Cambridge University Press, 1896 (reprints)_. `undergrad · historical-text · origin`. [link](https://openlibrary.org/works/OL26167259W) · ISBN [9781446021262](https://openlibrary.org/isbn/9781446021262)
+1. ✅ **Apollonius of Perga: Treatise on Conic Sections (ed. T. L. Heath)**. Apollonius of Perga; Heath, Thomas Little, 200 BCE. _Cambridge University Press, 1896 (reprints)_. `undergrad · historical-text · origin`. [link](https://openlibrary.org/works/OL26167259W) · ISBN [9781446021262](https://openlibrary.org/isbn/9781446021262)
    The eight books of Conics define the ellipse, parabola and hyperbola as slices of a cone and derive their properties; this theory waited 1800 years to become the orbits of Kepler and Newton.
-2. **MacTutor History of Mathematics: Apollonius of Perga**. O'Connor, John J.; Robertson, Edmund F., 1999. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Apollonius/)
+2. ✅ **MacTutor History of Mathematics: Apollonius of Perga**. O'Connor, John J.; Robertson, Edmund F., 1999. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Apollonius/)
    Apollonius and the eight books of the Conics.
 
 ## SHOULD read/watch
 
 1. **A History of Greek Mathematics (2 vols)**. Heath, Thomas Little, 1921. _Clarendon Press, Oxford (Dover reprint 1981)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL1099251W) · ISBN [9780486240732](https://openlibrary.org/isbn/9780486240732)
    The classic two-volume survey of Greek mathematics from Thales to the late commentators, still the standard English reference for who proved what and how.
-2. **MacTutor History of Mathematics: Doubling the cube**. O'Connor, John J.; Robertson, Edmund F., 1999. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/Doubling_the_cube/)
+2. ✅ **MacTutor History of Mathematics: Doubling the cube**. O'Connor, John J.; Robertson, Edmund F., 1999. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/Doubling_the_cube/)
    The Delian problem and the ingenious Greek solutions by Hippocrates, Archytas and Menaechmus, whose solution introduced the conic sections.
 3. ✅ **Mathematics and Its History**. Stillwell, John, 1989. _Springer, Undergraduate Texts in Mathematics (2nd ed. 2002, 3rd ed. 2010)_. `undergrad · book · learning`. [link](https://zbmath.org/1683527) · [DOI 10.1007/978-1-4419-6053-5](https://doi.org/10.1007/978-1-4419-6053-5) · ISBN [9780387953366](https://openlibrary.org/isbn/9780387953366)
-   Textbook that teaches real mathematics through its history, starting from Pythagorean triples, Greek geometry and Diophantus and moving to modern topics; ideal for a learner who wants to do the maths, not only read about it.
-4. **MathHistory: A course in the History of Mathematics (YouTube lecture series)**. Wildberger, N. J., 2011. _UNSW / YouTube_. `undergrad · video · learning`. [link](https://www.youtube.com/playlist?list=PL55C7C83781CF4316)
+   A history told through the mathematics itself: Greek exhaustion and Eudoxus, Pell's equation in Greece and India, cubic equations, the birth of calculus from tangent and area problems, elliptic and abelian integrals, and the later push for rigour.
+4. ⚠️ **MathHistory: A course in the History of Mathematics (YouTube lecture series)**. Wildberger, N. J., 2011. _UNSW / YouTube_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=dW8Cy6WrO94)
    About 40 university lectures that follow Stillwell's Mathematics and Its History, working through the actual mathematics of Pythagoras, Greek infinity, Asian number theory, cubic equations, analytic geometry and mechanics; idiosyncratic views in places.
 
 ---

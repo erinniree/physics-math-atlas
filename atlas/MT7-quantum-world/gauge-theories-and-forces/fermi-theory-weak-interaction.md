@@ -34,7 +34,7 @@ It was the first theory in which particles (the electron and neutrino) are creat
 
 1. ✅ **Versuch einer Theorie der ?-Strahlen. I**. Fermi, Enrico, 1934. _Zeitschrift für Physik_. `research · paper · origin`. [DOI 10.1007/bf01351864](https://doi.org/10.1007/bf01351864)
    Fermi explained radioactive beta decay as a neutron turning into a proton while creating an electron and Pauli's neutrino on the spot, the first theory of the weak force and the first field theory where matter particles are created.
-2. **Introduction to Elementary Particles (2nd revised edition)**. Griffiths, David, 2008. _Wiley-VCH_. `undergrad · textbook · textbook`. [link](https://www.wiley-vch.de/en/areas-interest/natural-sciences/introduction-to-elementary-particles-978-3-527-40601-2) · ISBN [9783527406012](https://openlibrary.org/isbn/9783527406012)
+2. ✅ **Introduction to Elementary Particles (2nd revised edition)**. Griffiths, David, 2008. _Wiley-VCH_. `undergrad · textbook · textbook`. [link](https://www.wiley-vch.de/en/areas-interest/natural-sciences/introduction-to-elementary-particles-978-3-527-40601-2) · ISBN [9783527406012](https://openlibrary.org/isbn/9783527406012)
    The standard undergraduate introduction to particle physics, opening with a famous historical chapter on how the particle zoo was discovered and tamed, then teaching Feynman diagrams, QED, QCD and the weak force.
 
 ## SHOULD read/watch

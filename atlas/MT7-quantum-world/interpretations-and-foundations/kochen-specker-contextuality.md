@@ -33,17 +33,27 @@ Together with Bell's theorem it rules out the simplest picture of hidden pre-set
 
 1. **The Problem of Hidden Variables in Quantum Mechanics**. Kochen, Simon; Specker, E. P., 1967. _Journal of Mathematics and Mechanics 17(1), 59-87_. `research · paper · origin`
    Proves that quantum properties cannot all have pre-assigned values independent of which other properties are measured alongside them: quantum mechanics is 'contextual'. With Bell it is the main no-go theorem against naive hidden variables.
-2. **On the Problem of Hidden Variables in Quantum Mechanics**. Bell, John S., 1966. _Reviews of Modern Physics 38(3), 447-452_. `research · paper · critique`. [DOI 10.1103/revmodphys.38.447](https://doi.org/10.1103/revmodphys.38.447)
+2. ✅ **On the Problem of Hidden Variables in Quantum Mechanics**. Bell, John S., 1966. _Reviews of Modern Physics 38(3), 447-452_. `research · paper · critique`. [DOI 10.1103/revmodphys.38.447](https://doi.org/10.1103/revmodphys.38.447)
    Bell shows that von Neumann's famous no-hidden-variables proof rests on an unreasonable assumption, and proves a contextuality theorem close to Kochen-Specker's.
 
 ## SHOULD read/watch
 
 1. **Measures on the Closed Subspaces of a Hilbert Space**. Gleason, Andrew M., 1957. _Journal of Mathematics and Mechanics 6(6), 885-893_. `research · paper · origin`. [link](https://zbmath.org/?q=an:0078.28803)
    Gleason's theorem: in three or more dimensions the only consistent way to assign probabilities to measurement outcomes is the Born rule, a deep justification of quantum probabilities that also implies contextuality.
-2. **The Kochen-Specker Theorem**. Held, Carsten, 2022. _Stanford Encyclopedia of Philosophy_. `grad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/kochen-specker/)
+2. ✅ **The Kochen-Specker Theorem**. Held, Carsten, 2022. _Stanford Encyclopedia of Philosophy_. `grad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/kochen-specker/)
    Survey of the theorem, its proofs and its consequences for hidden variables.
 3. **Quantum Theory: Concepts and Methods**. Peres, Asher, 1993. _Kluwer Academic_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an:0820.00011)
    A foundations-oriented textbook by a co-inventor of teleportation; the best single text on Bell, Kochen-Specker and measurement as operational tools.
+4. ✅ **Lectures on Topics in Quantum Mechanics**. Tong, David, 2017. _University of Cambridge, DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/aqm.html)
+   Undergraduate notes on applied quantum mechanics: particles in magnetic fields and Berry phase, atoms, band structure, scattering and quantum foundations (Bell and Kochen-Specker).
+5. **Lecture on Quantum Contextuality**. Centre for Quantum Technologies, 2015. _YouTube (Centre for Quantum Technologies)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=fZdmv6HC5OM)
+   University lecture on the Kochen-Specker theorem: quantum outcomes cannot be pre-assigned independently of which other measurements are made.
+
+<details><summary>Also worth a look (COULD)</summary>
+
+- **The Nobel Prize in Physics 2022 - Popular science background (entangled states)**. Royal Swedish Academy of Sciences, 2022. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2022/popular-information/)
+
+</details>
 
 ---
 

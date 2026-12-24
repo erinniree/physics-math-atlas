@@ -48,7 +48,7 @@ _Also linked, but not yet in the atlas:_ `symmetry`
    A physicist-historian's detailed history of subatomic physics from radioactivity to the gauge theories of the 1980s.
 3. **Particles and Nuclei: An Introduction to the Physical Concepts**. Povh, Bogdan; Rith, Klaus; Scholz, Christoph et al., 1995. _Springer_. `undergrad · textbook · textbook`
    A concise conceptual tour of nuclei and particles, built around scattering experiments that reveal structure.
-4. **22.02 Introduction to Applied Nuclear Physics (Spring 2012)**. MIT Department of Nuclear Science and Engineering, 2012. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/22-02-introduction-to-applied-nuclear-physics-spring-2012/)
+4. ✅ **22.02 Introduction to Applied Nuclear Physics (Spring 2012)**. MIT Department of Nuclear Science and Engineering, 2012. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/22-02-introduction-to-applied-nuclear-physics-spring-2012/)
    Free undergraduate course on nuclear structure, decays and reactions using quantum mechanics.
 
 ---

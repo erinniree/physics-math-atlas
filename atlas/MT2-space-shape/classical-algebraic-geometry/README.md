@@ -105,15 +105,15 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
-| 1 | ⚠️ [Algebraic Curves: An Introduction to Algebraic Geometry](https://dept.math.lsa.umich.edu/~wfulton/CurveBook.pdf) — Fulton | 1969 | undergrad | textbook | [Algebraic curves](algebraic-curves.md), [Bézout's theorem](bezout-theorem.md), [Riemann-Roch theorem](riemann-roch-theorem.md) |
-| 2 | ⚠️ [Undergraduate Algebraic Geometry (LMS Student Texts 12)](https://old.maa.org/node/106884) — Reid | 1988 | undergrad | textbook | [Algebraic geometry](algebraic-geometry.md), [Algebraic varieties and projective space](algebraic-varieties.md), [The 27 lines on a cubic surface](cubic-surface-27-lines.md) |
-| 3 | 🔗 [Complex Algebraic Curves (LMS Student Texts 23)](https://www.cambridge.org/core/books/complex-algebraic-curves/1DA895ACD18127789DC05F212A8330E7) — Kirwan | 1992 | undergrad | textbook | [Algebraic curves](algebraic-curves.md), [Riemann surfaces](riemann-surfaces.md) |
-| 4 | [Ideals, Varieties, and Algorithms: An Introduction to Computational Algebraic Geometry and Commutative Algebra (4th edition)](https://link.springer.com/10.1007/978-3-319-16721-3) — Cox et al. | 2015 | undergrad | textbook | [Algebraic geometry](algebraic-geometry.md), [Hilbert's Nullstellensatz and basis theorem](hilbert-nullstellensatz.md) |
+| 1 | ⚠️ Algebraic Curves: An Introduction to Algebraic Geometry — Fulton | 1969 | undergrad | textbook | [Algebraic curves](algebraic-curves.md), [Bézout's theorem](bezout-theorem.md), [Riemann-Roch theorem](riemann-roch-theorem.md) |
+| 2 | [Undergraduate Algebraic Geometry (LMS Student Texts 12)](https://old.maa.org/node/106884) — Reid | 1988 | undergrad | textbook | [Algebraic geometry](algebraic-geometry.md), [Algebraic varieties and projective space](algebraic-varieties.md), [The 27 lines on a cubic surface](cubic-surface-27-lines.md) |
+| 3 | [Complex Algebraic Curves (LMS Student Texts 23)](https://www.cambridge.org/core/books/complex-algebraic-curves/1DA895ACD18127789DC05F212A8330E7) — Kirwan | 1992 | undergrad | textbook | [Algebraic curves](algebraic-curves.md), [Riemann surfaces](riemann-surfaces.md) |
+| 4 | ✅ [Ideals, Varieties, and Algorithms: An Introduction to Computational Algebraic Geometry and Commutative Algebra (4th edition)](https://link.springer.com/10.1007/978-3-319-16721-3) — Cox et al. | 2015 | undergrad | textbook | [Algebraic geometry](algebraic-geometry.md), [Hilbert's Nullstellensatz and basis theorem](hilbert-nullstellensatz.md) |
 | 5 | ⚠️ [Algebraic Geometry (Graduate Texts in Mathematics 52)](https://link.springer.com/978-0-387-90244-9) — Hartshorne | 1977 | grad | textbook | [Algebraic geometry](algebraic-geometry.md), [Riemann-Roch theorem](riemann-roch-theorem.md), [Algebraic surfaces](algebraic-surfaces.md) |
 | 6 | [Complex Algebraic Surfaces (2nd edition, LMS Student Texts 34)](https://doi.org/10.1017/CBO9780511623936) — Beauville | 1996 | grad | textbook | [Algebraic surfaces](algebraic-surfaces.md), [The Italian school and birational classification of surfaces](italian-school-birational-geometry.md) |
 | 7 | Lectures on Resolution of Singularities (Annals of Mathematics Studies 166) — Kollár | 2007 | grad | textbook | [Resolution of singularities](resolution-of-singularities.md) |
-| 8 | [Basic Algebraic Geometry 1: Varieties in Projective Space (3rd edition)](https://link.springer.com/book/10.1007/978-3-642-37956-7) — Shafarevich | 2013 | grad | textbook | [Algebraic varieties and projective space](algebraic-varieties.md) |
-| 9 | [3264 and All That: A Second Course in Algebraic Geometry](https://www.cambridge.org/core/books/3264-and-all-that/DC062983CC5F8B7CDD37CFEBCCA5FEA4) — Eisenbud and Harris | 2016 | grad | textbook | [Intersection theory](intersection-theory.md) |
+| 8 | ✅ [Basic Algebraic Geometry 1: Varieties in Projective Space (3rd edition)](https://link.springer.com/book/10.1007/978-3-642-37956-7) — Shafarevich | 2013 | grad | textbook | [Algebraic varieties and projective space](algebraic-varieties.md) |
+| 9 | ✅ [3264 and All That: A Second Course in Algebraic Geometry](https://www.cambridge.org/core/books/3264-and-all-that/DC062983CC5F8B7CDD37CFEBCCA5FEA4) — Eisenbud and Harris | 2016 | grad | textbook | [Intersection theory](intersection-theory.md) |
 | 10 | 🔒 [Théorie générale des équations algébriques](https://press.princeton.edu/isbn/9780691114323) — Bézout | 1779 | research | historical-text | [Bézout's theorem](bezout-theorem.md) |
 | 11 | Mémoire sur une propriété générale d'une classe très étendue de fonctions transcendantes — Abel | 1841 | research | historical-text | [Abel's theorem, Jacobians and abelian varieties](abelian-integrals-and-jacobians.md) |
 | 12 | On the triple tangent planes of surfaces of the third order — Cayley | 1849 | research | historical-text | [The 27 lines on a cubic surface](cubic-surface-27-lines.md) |
@@ -127,8 +127,8 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 20 | Abelian Varieties — Mumford | 1970 | research | textbook | [Abel's theorem, Jacobians and abelian varieties](abelian-integrals-and-jacobians.md) |
 | 21 | ✅ [Threefolds Whose Canonical Bundles Are Not Numerically Effective](https://doi.org/10.2307/2007050) — Mori | 1982 | research | paper | [Minimal model programme (Mori programme)](minimal-model-program.md) |
 | 22 | ✅ [Intersection Theory](https://link.springer.com/book/10.1007/978-1-4612-1700-8) — Fulton | 1984 | research | textbook | [Intersection theory](intersection-theory.md) |
-| 23 | [Birational Geometry of Algebraic Varieties (Cambridge Tracts in Mathematics 134)](https://search.worldcat.org/oclc/39147883) — Kollár and Mori | 1998 | research | textbook | [Minimal model programme (Mori programme)](minimal-model-program.md) |
-| 24 | [Existence of minimal models for varieties of log general type](https://arxiv.org/abs/math/0610203) — Birkar et al. | 2010 | research | paper | [Minimal model programme (Mori programme)](minimal-model-program.md) |
+| 23 | ⚠️ [Birational Geometry of Algebraic Varieties (Cambridge Tracts in Mathematics 134)](https://search.worldcat.org/oclc/39147883) — Kollár and Mori | 1998 | research | textbook | [Minimal model programme (Mori programme)](minimal-model-program.md) |
+| 24 | ✅ [Existence of minimal models for varieties of log general type](https://arxiv.org/abs/math/0610203) — Birkar et al. | 2010 | research | paper | [Minimal model programme (Mori programme)](minimal-model-program.md) |
 
 ## Concepts
 
@@ -138,16 +138,16 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | [Algebraic curves](algebraic-curves.md) | structure | 1704 | ★★☆☆☆ | settled | 2 | 9 |
 | [Bézout's theorem](bezout-theorem.md) | theorem | 1779 | ★★☆☆☆ | settled | 2 | 2 |
 | [Algebraic varieties and projective space](algebraic-varieties.md) | structure | 1822 | ★★☆☆☆ | settled | 2 | 7 |
-| [Abel's theorem, Jacobians and abelian varieties](abelian-integrals-and-jacobians.md) | theorem | 1826 | ★★★★☆ | settled | 2 | 2 |
+| [Abel's theorem, Jacobians and abelian varieties](abelian-integrals-and-jacobians.md) | theorem | 1826 | ★★★★☆ | settled | 2 | 4 |
 | [The 27 lines on a cubic surface](cubic-surface-27-lines.md) | theorem | 1849 | ★★★☆☆ | settled | 2 | 2 |
 | [Riemann surfaces](riemann-surfaces.md) | structure | 1857 | ★★★☆☆ | settled | 2 | 4 |
 | [Riemann-Roch theorem](riemann-roch-theorem.md) | theorem | 1865 | ★★★☆☆ | settled | 3 | 2 |
 | [Hilbert's Nullstellensatz and basis theorem](hilbert-nullstellensatz.md) | theorem | 1893 | ★★★☆☆ | settled | 2 | 5 |
-| [Algebraic surfaces](algebraic-surfaces.md) | structure | 1896 | ★★★★☆ | settled | 2 | 2 |
-| [The Italian school and birational classification of surfaces](italian-school-birational-geometry.md) | theory | 1896 | ★★★★☆ | settled | 2 | 3 |
-| [Zariski-Weil foundations (abstract varieties, Zariski topology)](zariski-weil-foundations.md) | framework | 1944 | ★★★★☆ | settled | 2 | 2 |
+| [Algebraic surfaces](algebraic-surfaces.md) | structure | 1896 | ★★★★☆ | settled | 2 | 6 |
+| [The Italian school and birational classification of surfaces](italian-school-birational-geometry.md) | theory | 1896 | ★★★★☆ | settled | 2 | 6 |
+| [Zariski-Weil foundations (abstract varieties, Zariski topology)](zariski-weil-foundations.md) | framework | 1944 | ★★★★☆ | settled | 2 | 6 |
 | [Intersection theory](intersection-theory.md) | theory | 1946 | ★★★★☆ | settled | 2 | 2 |
-| [Resolution of singularities](resolution-of-singularities.md) | theorem | 1964 | ★★★★☆ | active-research | 2 | 2 |
-| [Minimal model programme (Mori programme)](minimal-model-program.md) | framework | 1982 | ★★★★★ | active-research | 3 | 4 |
+| [Resolution of singularities](resolution-of-singularities.md) | theorem | 1964 | ★★★★☆ | active-research | 2 | 4 |
+| [Minimal model programme (Mori programme)](minimal-model-program.md) | framework | 1982 | ★★★★★ | active-research | 3 | 7 |
 
 **Badges.** ✅ verified: an outside database (Crossref, OpenAlex, arXiv, Open Library, YouTube) or the page itself confirmed the title · 🔗 reachable: the link opens but the title was not machine-confirmed · 🔒 the site refuses automated checks, open it yourself · ⚠️ unverified: treat as a lead, not a citation · no badge: not checked yet (or the check services did not answer; rerun `tools/verify.py --retry-failed`).

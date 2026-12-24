@@ -39,7 +39,7 @@ Kalman's 1960 filter guided Apollo to the Moon and now runs in GPS, phones, airc
 ## SHOULD read/watch
 
 1. **Data-Driven Science and Engineering: Machine Learning, Dynamical Systems, and Control**. Brunton, Steven L.; Kutz, J. Nathan, 2019. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/9781108380690](https://doi.org/10.1017/9781108380690)
-   A modern textbook joining SVD, Fourier and wavelet methods, machine learning, dynamical systems and control, with a companion YouTube lecture series.
+   A textbook with free lecture videos on SVD, randomized linear algebra, compressed sensing, dynamic mode decomposition and SINDy, the toolbox for learning dynamics from data.
 
 ---
 

@@ -39,7 +39,7 @@ It created 'quantum topology', a flood of new invariants of knots and 3-manifold
 
 ## SHOULD read/watch
 
-1. **A categorification of the Jones polynomial**. Khovanov, Mikhail, 2000. _Duke Mathematical Journal 101_. `research · paper · milestone`. [link](https://arxiv.org/abs/math/9908171) · [DOI 10.1215/s0012-7094-00-10131-7](https://doi.org/10.1215/s0012-7094-00-10131-7) · [arXiv:math/9908171](https://arxiv.org/abs/math/9908171)
+1. ✅ **A categorification of the Jones polynomial**. Khovanov, Mikhail, 2000. _Duke Mathematical Journal 101_. `research · paper · milestone`. [link](https://arxiv.org/abs/math/9908171) · [DOI 10.1215/s0012-7094-00-10131-7](https://doi.org/10.1215/s0012-7094-00-10131-7) · [arXiv:math/9908171](https://arxiv.org/abs/math/9908171)
    Replaced the Jones polynomial by a richer object (Khovanov homology) whose 'shadow' is the polynomial. It detects the unknot and launched the categorification programme in low-dimensional topology.
 2. ✅ **Topological quantum field theories**. Atiyah, Michael, 1988. _Publications Mathematiques de l'IHES 68_. `research · paper · origin`. [DOI 10.1007/bf02698547](https://doi.org/10.1007/bf02698547)
    A ten-page paper giving the axioms of a topological quantum field theory: a rule assigning vector spaces to spaces and linear maps to the shapes between them. It made Witten's physical ideas into precise mathematics and organised quantum topology.

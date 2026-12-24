@@ -66,7 +66,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 1 | [K-Theory](https://openlibrary.org/works/OL4475226W) — Atiyah | 1967 | grad | textbook | [K-theory](algebraic-k-theory.md) |
 | 2 | [Algebraic K-Theory and Its Applications](https://openlibrary.org/works/OL27347488W) — Rosenberg | 1994 | grad | textbook | [K-theory](algebraic-k-theory.md) |
 | 3 | [An Introduction to Homological Algebra](https://openlibrary.org/works/OL3919724W) — Weibel | 1994 | grad | textbook | [Homological algebra](homological-algebra.md), [Abelian categories](abelian-categories.md), [Derived and triangulated categories](derived-categories.md) |
-| 4 | [Methods of Homological Algebra](https://doi.org/10.1007/978-3-662-12492-5) — Gelfand and Manin | 2003 | grad | textbook | [Derived and triangulated categories](derived-categories.md) |
+| 4 | ✅ [Methods of Homological Algebra](https://doi.org/10.1007/978-3-662-12492-5) — Gelfand and Manin | 2003 | grad | textbook | [Derived and triangulated categories](derived-categories.md) |
 | 5 | ✅ [On the Structure of Abstract Algebras](https://doi.org/10.1017/S0305004100013463) — Birkhoff | 1935 | research | paper | [Universal algebra](universal-algebra.md) |
 | 6 | [Homological Algebra](https://openlibrary.org/works/OL20988751W) — Cartan and Eilenberg | 1956 | research | textbook | [Homological algebra](homological-algebra.md) |
 | 7 | ✅ [Sur quelques points d'algèbre homologique](https://www.jstage.jst.go.jp/article/tmj1949/9/2/9_2_119/_article) — Grothendieck | 1957 | research | paper | [Homological algebra](homological-algebra.md), [Abelian categories](abelian-categories.md) |
@@ -78,8 +78,8 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 |---|---|---|---|---|---|---|
 | [Universal algebra](universal-algebra.md) | framework | 1935 | ★★★★☆ | settled | 1 | 2 |
 | [Homological algebra](homological-algebra.md) | framework | 1956 | ★★★★☆ | settled | 3 | 4 |
-| [Abelian categories](abelian-categories.md) | framework | 1957 | ★★★★★ | settled | 2 | 1 |
-| [K-theory](algebraic-k-theory.md) | theory | 1957 | ★★★★★ | active-research | 3 | 2 |
-| [Derived and triangulated categories](derived-categories.md) | framework | 1967 | ★★★★★ | active-research | 2 | 2 |
+| [Abelian categories](abelian-categories.md) | framework | 1957 | ★★★★★ | settled | 2 | 2 |
+| [K-theory](algebraic-k-theory.md) | theory | 1957 | ★★★★★ | active-research | 3 | 3 |
+| [Derived and triangulated categories](derived-categories.md) | framework | 1967 | ★★★★★ | active-research | 2 | 3 |
 
 **Badges.** ✅ verified: an outside database (Crossref, OpenAlex, arXiv, Open Library, YouTube) or the page itself confirmed the title · 🔗 reachable: the link opens but the title was not machine-confirmed · 🔒 the site refuses automated checks, open it yourself · ⚠️ unverified: treat as a lead, not a citation · no badge: not checked yet (or the check services did not answer; rerun `tools/verify.py --retry-failed`).

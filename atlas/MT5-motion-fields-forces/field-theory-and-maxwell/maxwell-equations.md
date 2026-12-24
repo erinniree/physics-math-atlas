@@ -76,9 +76,9 @@ Maxwell's 1865 theory unified electricity, magnetism and optics in one framework
    Maxwell's two-volume synthesis of all electricity and magnetism as a field theory; predicts the pressure of light and became the bible of the 'Maxwellians' who reshaped it into today's equations.
 2. 🔒 **The Feynman Lectures on Physics, Volume II: Mainly Electromagnetism and Matter**. Feynman, Richard P.; Leighton, Robert B.; Sands, Matthew, 1964. _Addison-Wesley; free online edition, Caltech_. `undergrad · textbook · textbook`. [link](https://www.feynmanlectures.caltech.edu/II_toc.html)
    Electromagnetism from vector calculus to Maxwell's equations, plus elasticity, fluids and the principle of least action. Includes Feynman's celebrated lecture on least action.
-3. **Lectures on Electromagnetism**. Tong, David, 2015. _University of Cambridge, DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/em.html)
-   Free, beautifully clear Cambridge lecture notes covering electrostatics to radiation and relativistic electrodynamics.
-4. **8.02 Physics II: Electricity and Magnetism (Walter Lewin video lectures, recorded 2002)**. Lewin, Walter, 2007. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/8-02-physics-ii-electricity-and-magnetism-spring-2007/)
+3. ✅ **Lectures on Electromagnetism**. Tong, David, 2015. _University of Cambridge, DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/em.html)
+   Undergraduate notes from Maxwell's equations to the Lorentz force, radiation and Rayleigh scattering (why the sky is blue), with a note on monopoles.
+4. 🔗 **8.02 Physics II: Electricity and Magnetism (Walter Lewin video lectures, recorded 2002)**. Lewin, Walter, 2007. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/8-02-physics-ii-electricity-and-magnetism-spring-2007/)
    MIT's first-year electricity and magnetism course; Lewin's 36 lectures (also at videolectures.net) are famous for spectacular demonstrations.
 5. **Faraday, Maxwell, and the Electromagnetic Field: How Two Men Revolutionized Physics**. Forbes, Nancy; Mahon, Basil, 2014. _Prometheus Books_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL19709660W) · ISBN [9781616149420](https://openlibrary.org/isbn/9781616149420)
    The best popular account of how Faraday's experiments and Maxwell's mathematics created the field concept and the theory of light.
@@ -98,9 +98,9 @@ Maxwell's 1865 theory unified electricity, magnetism and optics in one framework
    How FitzGerald, Lodge, Heaviside and Hertz turned Maxwell's difficult treatise into modern electromagnetic theory.
 13. ✅ **Electromagnetic phenomena in a system moving with any velocity smaller than that of light**. Lorentz, Hendrik A., 1904. _Proceedings of the Royal Netherlands Academy of Arts and Sciences 6, 809-831_. `grad · paper · origin`. [link](https://www.dwc.knaw.nl/DL/publications/PU00014148.pdf)
    Lorentz gives the transformations (now named after him) that keep Maxwell's equations nearly unchanged in moving frames, explaining all ether-drift null results within the ether theory.
-14. **Lectures on Vector Calculus**. Tong, David, 2022. _University of Cambridge, DAMTP_. `intro · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/vc.html)
+14. ✅ **Lectures on Vector Calculus**. Tong, David, 2022. _University of Cambridge, DAMTP_. `intro · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/vc.html)
    Free notes on grad, div, curl, line and surface integrals and the integral theorems used everywhere in physics.
-15. **MIT 8.02 Electricity and Magnetism, Spring 2002 (36 lectures)**. Lewin, Walter, 2002. _videolectures.net / MIT_. `intro · video · learning`. [link](https://videolectures.net/mit802s02_electricity_magnetism)
+15. 🔗 **MIT 8.02 Electricity and Magnetism, Spring 2002 (36 lectures)**. Lewin, Walter, 2002. _videolectures.net / MIT_. `intro · video · learning`. [link](https://videolectures.net/mit802s02_electricity_magnetism)
    Video recordings of Lewin's legendary demonstration-rich E&M lectures.
 16. **Special Relativity and Classical Field Theory: The Theoretical Minimum**. Susskind, Leonard; Friedman, Art, 2017. _Basic Books_. `intro · textbook · learning`. ISBN [9780241293324](https://openlibrary.org/isbn/9780241293324)
    For motivated non-specialists: derives Maxwell's equations from relativity and an action principle, with gauge invariance, at a gentle mathematical level.
@@ -108,17 +108,17 @@ Maxwell's 1865 theory unified electricity, magnetism and optics in one framework
    Maxwell's mechanical model of the ether as spinning vortices and idle wheels; along the way he invents the displacement current and first notices that the waves of his model move at the speed of light.
 18. 🔗 **Electromagnetic Theory (3 vols.)**. Heaviside, Oliver, 1893. _The Electrician Printing and Publishing Co., London_. `research · historical-text · origin`. [link](https://archive.org/details/electromagnetict01heavrich)
    Heaviside rewrites Maxwell's twenty equations as the four compact vector equations we use today and develops transmission-line and operational calculus methods.
-19. **8.02 Physics II: Electricity and Magnetism (Spring 2007)**. Belcher, John, 2007. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/8-02-physics-ii-electricity-and-magnetism-spring-2007/)
+19. ✅ **8.02 Physics II: Electricity and Magnetism (Spring 2007)**. Belcher, John, 2007. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/8-02-physics-ii-electricity-and-magnetism-spring-2007/)
    First-year electricity and magnetism, building up to Maxwell's equations and light as an electromagnetic wave, with notable field-line visualisations.
-20. **8.02 Electricity and Magnetism (Spring 2002), video lectures**. Lewin, Walter, 2002. _MIT OpenCourseWare (archived at the Internet Archive)_. `intro · video · learning`. [link](https://archive.org/details/MIT8.02S02)
+20. 🔗 **8.02 Electricity and Magnetism (Spring 2002), video lectures**. Lewin, Walter, 2002. _MIT OpenCourseWare (archived at the Internet Archive)_. `intro · video · learning`. [link](https://archive.org/details/MIT8.02S02)
    Lewin's electricity and magnetism lectures with spectacular demonstrations.
 21. **In Pursuit of the Unknown: 17 Equations That Changed the World**. Stewart, Ian, 2012. _Basic Books / Profile_. `popular · popular-book · learning`. [link](https://archive.org/details/inpursuitofunkno0000stew) · ISBN [9780465029730](https://openlibrary.org/isbn/9780465029730)
    Seventeen equations, from Pythagoras to Black-Scholes, each explained with its history and its consequences: a compact map of how mathematics shaped physics and society.
-22. **University Physics, Volumes 1-3**. Ling, Samuel J.; Sanny, Jeff; Moebs, William, 2016. _OpenStax, Rice University_. `intro · textbook · textbook`. [link](https://openstax.org/details/books/university-physics-volume-1)
+22. 🔗 **University Physics, Volumes 1-3**. Ling, Samuel J.; Sanny, Jeff; Moebs, William, 2016. _OpenStax, Rice University_. `intro · textbook · textbook`. [link](https://openstax.org/details/books/university-physics-volume-1)
    A free, peer-reviewed calculus-based introductory physics textbook in three volumes.
-23. **PHYS 201: Fundamentals of Physics II**. Shankar, Ramamurti, 2010. _Open Yale Courses_. `intro · course · learning`. [link](https://oyc.yale.edu/physics/phys-201)
+23. ✅ **PHYS 201: Fundamentals of Physics II**. Shankar, Ramamurti, 2010. _Open Yale Courses_. `intro · course · learning`. [link](https://oyc.yale.edu/physics/phys-201)
    Shankar's video sequel on electricity, magnetism, optics and an introduction to quantum mechanics.
-24. **David Tong: Lectures on Theoretical Physics (index of all notes)**. Tong, David, 2005. _University of Cambridge, DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/teaching.html)
+24. ✅ **David Tong: Lectures on Theoretical Physics (index of all notes)**. Tong, David, 2005. _University of Cambridge, DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/teaching.html)
    Index page of all of David Tong's free lecture notes, covering almost the whole Cambridge theoretical physics curriculum in clear prose. Many self-learners use it as a complete free library.
 25. **Electricity and Magnetism (Berkeley Physics Course, Vol. 2)**. Purcell, Edward M.; Morin, David J., 1965. _McGraw-Hill; 3rd ed. Cambridge University Press 2013_. `intro · textbook · textbook`. ISBN [9780070049086](https://openlibrary.org/isbn/9780070049086)
    An elegant first course in electromagnetism that shows magnetism as a consequence of relativity applied to electric charges.
@@ -128,11 +128,11 @@ Maxwell's 1865 theory unified electricity, magnetism and optics in one framework
 <details><summary>Also worth a look (COULD)</summary>
 
 - **The Great Equations: Breakthroughs in Science from Pythagoras to Heisenberg**. Crease, Robert P., 2008. _W. W. Norton_. `popular · popular-book · learning`. [link](https://archive.org/details/greatequationsbr0000crea) · ISBN [9780393062045](https://openlibrary.org/isbn/9780393062045)
-- **HyperPhysics**. Nave, Carl R., 1998. _Georgia State University_. `intro · encyclopedia · learning`. [link](http://hyperphysics.phy-astr.gsu.edu/hbase/hframe.html)
-- **Physics Explained (YouTube channel)**. Physics Explained, 2019. _YouTube_. `intro · video · learning`. [link](https://www.youtube.com/@PhysicsExplainedVideos)
-- **8.311 Electromagnetic Theory**. MIT Physics, 2004. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-311-electromagnetic-theory-spring-2004/)
-- **8.07 Electromagnetism II (Fall 2012)**. Liu, Hong, 2012. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-07-electromagnetism-ii-fall-2012/)
-- **Kevin Zhou: physics handouts and textbook reviews**. Zhou, Kevin, 2020. _Author's website_. `undergrad · lecture-notes · learning`. [link](https://knzhou.github.io/)
+- 🔗 **HyperPhysics**. Nave, Carl R., 1998. _Georgia State University_. `intro · encyclopedia · learning`. [link](http://hyperphysics.phy-astr.gsu.edu/hbase/hframe.html)
+- 🔗 **Physics Explained (YouTube channel)**. Physics Explained, 2019. _YouTube_. `intro · video · learning`. [link](https://www.youtube.com/@PhysicsExplainedVideos)
+- ✅ **8.311 Electromagnetic Theory**. MIT Physics, 2004. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-311-electromagnetic-theory-spring-2004/)
+- ✅ **8.07 Electromagnetism II (Fall 2012)**. Liu, Hong, 2012. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-07-electromagnetism-ii-fall-2012/)
+- 🔗 **Kevin Zhou: physics handouts and textbook reviews**. Zhou, Kevin, 2020. _Author's website_. `undergrad · lecture-notes · learning`. [link](https://knzhou.github.io/)
 - **Electromagnetic Theory**. Stratton, Julius Adams, 1941. _McGraw-Hill_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL10446190W)
 - **Classical Electricity and Magnetism (2nd ed.)**. Panofsky, Wolfgang K. H.; Phillips, Melba, 1962. _Addison-Wesley_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL12573762W)
 - **Electrodynamics of Continuous Media (Course of Theoretical Physics vol. 8)**. Landau, Lev D.; Lifshitz, Evgeny M.; Pitaevskii, Lev P., 1984. _Pergamon_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL29386466W) · ISBN [9780080570600](https://openlibrary.org/isbn/9780080570600)

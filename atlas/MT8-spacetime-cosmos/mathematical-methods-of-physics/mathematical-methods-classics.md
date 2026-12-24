@@ -8,7 +8,7 @@ _Also known as:_ methods of mathematical physics
 |---|---|---|---|---|
 | technique | settled | ★★☆☆☆ | 1924 | Courant, Richard; Hilbert, David |
 
-**Origin work:** [Methods of Mathematical Physics](https://archive.org/details/methodsofmathema0002cour) (Courant and Hilbert, 1924)
+**Origin work:** ✅ [Methods of Mathematical Physics](https://archive.org/details/methodsofmathema0002cour) (Courant and Hilbert, 1924)
 
 ## What it is
 
@@ -36,7 +36,7 @@ Courant and Hilbert's 1924 book was ready just as quantum mechanics arrived and 
    The standard one-volume toolkit of mathematics for physics students: series, matrices, vector calculus, Fourier methods and differential equations.
 2. **Mathematical Methods for Physicists**. Arfken, George; Weber, Hans; Harris, Frank, 1966. _Academic Press (7th ed. 2013)_. `undergrad · textbook · textbook`. [link](https://archive.org/details/mathematicalmeth0000arfk) · ISBN [9780120598151](https://openlibrary.org/isbn/9780120598151)
    The standard upper-undergraduate reference of mathematical methods: vectors, complex variables, special functions, group theory, integral transforms.
-3. **Methods of Mathematical Physics**. Courant, Richard; Hilbert, David, 1924. _Springer (German) / Interscience (English 1953)_. `grad · textbook · textbook`. [link](https://archive.org/details/methodsofmathema0002cour)
+3. ✅ **Methods of Mathematical Physics**. Courant, Richard; Hilbert, David, 1924. _Springer (German) / Interscience (English 1953)_. `grad · textbook · textbook`. [link](https://archive.org/details/methodsofmathema0002cour)
    The classic text on eigenvalue problems, differential equations and variational methods that was ready just when quantum mechanics needed it.
 
 ## SHOULD read/watch

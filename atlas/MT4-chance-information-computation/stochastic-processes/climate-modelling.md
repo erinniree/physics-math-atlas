@@ -37,7 +37,12 @@ _Nothing listed yet._
 
 ## SHOULD read/watch
 
-_None listed yet._
+1. **The Math Behind Climate Models (in 4 levels of complexity)**. Bazett, Trefor, 2025. _Dr. Trefor Bazett (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=gM3dLL6f0ms)
+   Builds up climate models step by step, from a one-number energy balance to the fluid equations solved on a global grid.
+2. **Beyond Global Warming: How Numerical Models Revealed the Secrets of Climate Change**. Manabe, Syukuro; Broccoli, Anthony J., 2020. _Princeton University Press_. `popular · popular-book · learning`
+   The Nobel laureate who built the first physical climate models explains, for general readers, how such models work and what they revealed.
+3. **A Vast Machine: Computer Models, Climate Data, and the Politics of Global Warming**. Edwards, Paul N., 2010. _MIT Press_. `popular · popular-book · learning`
+   A history of how weather and climate models and the global data networks behind them were built, and how model and data depend on each other.
 
 ---
 

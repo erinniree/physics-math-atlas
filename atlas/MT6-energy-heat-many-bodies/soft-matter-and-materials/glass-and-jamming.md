@@ -8,7 +8,7 @@ _Also known as:_ glass transition, supercooled liquids, jamming, amorphous solid
 |---|---|---|---|---|
 | problem | open-problem | ★★★★☆ | 1998 | Liu, Andrea J.; Nagel, Sidney R.; Debenedetti, Pablo; Stillinger, Frank; Parisi, Giorgio |
 
-**Origin work:** [Jamming is not just cool any more](https://doi.org/10.1038/23819) (Liu and Nagel, 1998)
+**Origin work:** ✅ [Jamming is not just cool any more](https://doi.org/10.1038/23819) (Liu and Nagel, 1998)
 
 ## What it is
 
@@ -31,9 +31,9 @@ Anderson called the nature of glass perhaps the deepest unsolved problem in soli
 
 ## MUST read/watch
 
-1. **Supercooled liquids and the glass transition**. Debenedetti, Pablo G.; Stillinger, Frank H., 2001. _Nature 410, 259_. `research · survey · survey`. [DOI 10.1038/35065704](https://doi.org/10.1038/35065704)
+1. ✅ **Supercooled liquids and the glass transition**. Debenedetti, Pablo G.; Stillinger, Frank H., 2001. _Nature 410, 259_. `research · survey · survey`. [DOI 10.1038/35065704](https://doi.org/10.1038/35065704)
    Review of why cooling a liquid fast enough produces a glass, a solid without crystal order, and why this remains a deep unsolved problem.
-2. **Jamming is not just cool any more**. Liu, Andrea J.; Nagel, Sidney R., 1998. _Nature_. `research · paper · origin`. [DOI 10.1038/23819](https://doi.org/10.1038/23819)
+2. ✅ **Jamming is not just cool any more**. Liu, Andrea J.; Nagel, Sidney R., 1998. _Nature_. `research · paper · origin`. [DOI 10.1038/23819](https://doi.org/10.1038/23819)
    Proposes one 'jamming' picture uniting how glasses, sand piles and foams become rigid.
 
 ## SHOULD read/watch

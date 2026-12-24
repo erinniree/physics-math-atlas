@@ -48,24 +48,24 @@ The list defined what "important" meant in 20th-century mathematics and is the m
    Davis’s famous expository account of the Davis–Putnam–Robinson–Matiyasevich theorem: there is no algorithm that decides whether a polynomial equation has whole-number solutions. Won the Chauvenet and Lester Ford prizes.
 2. **The Hilbert Challenge**. Gray, Jeremy J., 2000. _Oxford University Press_. `intro · book · survey`
    A historian's account of why Hilbert chose his problems and how they shaped 20th-century mathematics.
-3. **Mathematical Developments Arising from Hilbert Problems (Proceedings of Symposia in Pure Mathematics 28)**. Browder, Felix E., 1976. _American Mathematical Society_. `research · survey · survey`. [link](https://www.ams.org/books/pspum/028.1/)
+3. 🔒 **Mathematical Developments Arising from Hilbert Problems (Proceedings of Symposia in Pure Mathematics 28)**. Browder, Felix E., 1976. _American Mathematical Society_. `research · survey · survey`. [link](https://www.ams.org/books/pspum/028.1/)
    Expert reports, one per problem, on progress up to 1974, plus a new list of problems; the research-level status report.
 4. ✅ **The Independence of the Continuum Hypothesis**. Cohen, Paul J., 1963. _Proceedings of the National Academy of Sciences 50_. `research · paper · origin`. [link](https://europepmc.org/articles/PMC221287) · [DOI 10.1073/pnas.50.6.1143](https://doi.org/10.1073/pnas.50.6.1143)
    Cohen invents forcing, a way to build new mathematical universes, and uses it to show that the Continuum Hypothesis cannot be proved from ZFC either. Together with Gödel 1938 this makes CH independent; it won the 1966 Fields Medal.
-5. **A proof of the Kepler conjecture**. Hales, Thomas C., 2005. _Annals of Mathematics 162_. `research · paper · milestone`. [DOI 10.4007/annals.2005.162.1065](https://doi.org/10.4007/annals.2005.162.1065)
+5. ✅ **A proof of the Kepler conjecture**. Hales, Thomas C., 2005. _Annals of Mathematics 162_. `research · paper · milestone`. [DOI 10.4007/annals.2005.162.1065](https://doi.org/10.4007/annals.2005.162.1065)
    Proved Kepler's 1611 claim that the greengrocer's stacking of oranges is the densest packing of balls in 3D space, using massive computer case-checking. Doubts about verifying it led to a full computer-checked formal proof (Flyspeck, 2017).
 6. ✅ **Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I**. Gödel, Kurt, 1931. _Monatshefte für Mathematik und Physik 38_. `research · paper · origin`. [DOI 10.1007/bf01700692](https://doi.org/10.1007/bf01700692)
    Gödel shows that any consistent formal system strong enough for arithmetic contains true statements it cannot prove, and cannot prove its own consistency. It ended the hope of a complete, self-certifying foundation and is the most famous result in logic.
 7. 🔗 **Enumerable sets are Diophantine**. Matiyasevich, Yuri V., 1970. _Doklady Akademii Nauk SSSR 191 (English: Soviet Mathematics Doklady 11)_. `research · paper · origin`. [link](https://mathnet.ru/eng/dan35274)
    The final step (with Davis, Putnam and Robinson) showing that no algorithm can decide whether a whole-number polynomial equation has solutions, answering Hilbert’s tenth problem in the negative.
-8. **A formal proof of the Kepler conjecture**. Hales, Thomas; Adams, Mark; Bauer, Gertrud, 2017. _Forum of Mathematics, Pi 5_. `research · paper · milestone`. [link](https://arxiv.org/abs/1501.02155) · [DOI 10.1017/fmp.2017.1](https://doi.org/10.1017/fmp.2017.1) · [arXiv:1501.02155](https://arxiv.org/abs/1501.02155)
+8. ✅ **A formal proof of the Kepler conjecture**. Hales, Thomas; Adams, Mark; Bauer, Gertrud, 2017. _Forum of Mathematics, Pi 5_. `research · paper · milestone`. [link](https://arxiv.org/abs/1501.02155) · [DOI 10.1017/fmp.2017.1](https://doi.org/10.1017/fmp.2017.1) · [arXiv:1501.02155](https://arxiv.org/abs/1501.02155)
    The Flyspeck project: the whole Kepler conjecture proof re-checked line by line by computer proof assistants (HOL Light, Isabelle). A milestone for machine-verified mathematics, answering referees who could not fully check the 1998 proof.
 9. **Mathematische Probleme (Vortrag, gehalten auf dem internationalen Mathematiker-Congress zu Paris 1900)**. Hilbert, David, 1900. _Nachrichten von der Königlichen Gesellschaft der Wissenschaften zu Göttingen, 253-297_. `grad · paper · milestone`. [link](https://zbmath.org/?q=an%3A31.0068.03)
    Hilbert's famous list of 23 problems; numbers 19, 20 and 23 (regularity of variational problems, boundary-value problems, calculus of variations) set the agenda for 20th-century PDE.
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **Unsolved Problems in Group Theory. The Kourovka Notebook**. Khukhro, E. I.; Mazurov, V. D., 2014. _arXiv (continuously updated)_. `research · problem-list · survey`. [link](https://arxiv.org/abs/1401.0300) · [arXiv:1401.0300](https://arxiv.org/abs/1401.0300)
+- ✅ **Unsolved Problems in Group Theory. The Kourovka Notebook**. Khukhro, E. I.; Mazurov, V. D., 2014. _arXiv (continuously updated)_. `research · problem-list · survey`. [link](https://arxiv.org/abs/1401.0300) · [arXiv:1401.0300](https://arxiv.org/abs/1401.0300)
 
 </details>
 

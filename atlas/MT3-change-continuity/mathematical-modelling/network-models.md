@@ -8,7 +8,7 @@ _Also known as:_ network science, small-world networks, scale-free networks
 |---|---|---|---|---|
 | structure | active-research | ★★☆☆☆ | 1998 | Watts, Duncan J.; Strogatz, Steven H.; Barabási, Albert-László; Albert, Réka |
 
-**Origin work:** [Collective dynamics of small-world networks](https://doi.org/10.1038/30918) (Watts and Strogatz, 1998)
+**Origin work:** ✅ [Collective dynamics of small-world networks](https://doi.org/10.1038/30918) (Watts and Strogatz, 1998)
 
 ## What it is
 
@@ -32,9 +32,9 @@ Network science (1998-1999 onward) changed how epidemics, synchronisation, the i
 
 ## MUST read/watch
 
-1. **Collective dynamics of small-world networks**. Watts, Duncan J.; Strogatz, Steven H., 1998. _Nature_. `research · paper · origin`. [DOI 10.1038/30918](https://doi.org/10.1038/30918)
+1. ✅ **Collective dynamics of small-world networks**. Watts, Duncan J.; Strogatz, Steven H., 1998. _Nature_. `research · paper · origin`. [DOI 10.1038/30918](https://doi.org/10.1038/30918)
    Shows that adding a few random shortcuts to a regular network makes everyone only a few steps apart ("six degrees of separation"). It launched network science across physics, biology and sociology.
-2. **Emergence of Scaling in Random Networks**. Barabási, Albert-László; Albert, Réka, 1999. _Science_. `research · paper · origin`. [DOI 10.1126/science.286.5439.509](https://doi.org/10.1126/science.286.5439.509)
+2. ✅ **Emergence of Scaling in Random Networks**. Barabási, Albert-László; Albert, Réka, 1999. _Science_. `research · paper · origin`. [DOI 10.1126/science.286.5439.509](https://doi.org/10.1126/science.286.5439.509)
    Explains why the web and many real networks have a few huge hubs: new nodes prefer to link to already popular ones ("rich get richer"). Founding paper of scale-free networks.
 
 ## SHOULD read/watch

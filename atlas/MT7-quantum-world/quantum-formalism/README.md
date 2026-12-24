@@ -96,23 +96,23 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 1 | [Quantum Mechanics: The Theoretical Minimum](https://zbmath.org/?q=an:1327.81003) — Susskind and Friedman | 2014 | intro | popular-book | [Quantum mechanics](quantum-mechanics.md) |
 | 2 | 🔒 [The Feynman Lectures on Physics, Vol. III: Quantum Mechanics](https://www.feynmanlectures.caltech.edu/III_toc.html) — Feynman et al. | 1965 | undergrad | textbook | [Quantum mechanics](quantum-mechanics.md) |
 | 3 | ✅ [Principles of Quantum Mechanics](https://doi.org/10.1007/978-1-4757-0576-8) — Shankar | 1980 | undergrad | textbook | [Hilbert-space formalism of quantum mechanics](quantum-hilbert-space-formalism.md), [Feynman path integral](path-integral.md) |
-| 4 | [Introduction to Quantum Mechanics (3rd ed.)](https://doi.org/10.1017/9781316995433) — Griffiths and Schroeter | 2018 | undergrad | textbook | [Quantum mechanics](quantum-mechanics.md), [Born rule](born-rule.md), [Schrödinger equation](schrodinger-equation.md) |
-| 5 | [The Principles of Quantum Mechanics](https://zbmath.org/?q=an:56.0745.05) — Dirac | 1930 | grad | textbook | [Quantum mechanics](quantum-mechanics.md), [Hilbert-space formalism of quantum mechanics](quantum-hilbert-space-formalism.md) |
-| 6 | [Quantum Computation and Quantum Information (10th Anniversary Edition)](https://doi.org/10.1017/CBO9780511976667) — Nielsen and Chuang | 2010 | grad | textbook | [Density matrix and open quantum systems](density-matrix-open-systems.md) |
-| 7 | [Modern Quantum Mechanics (3rd ed.)](https://doi.org/10.1017/9781108587280) — Sakurai and Napolitano | 2020 | grad | textbook | [Aharonov-Bohm effect](aharonov-bohm-effect.md) |
+| 4 | ✅ [Introduction to Quantum Mechanics (3rd ed.)](https://doi.org/10.1017/9781316995433) — Griffiths and Schroeter | 2018 | undergrad | textbook | [Quantum mechanics](quantum-mechanics.md), [Born rule](born-rule.md), [Schrödinger equation](schrodinger-equation.md) |
+| 5 | 🔒 [The Principles of Quantum Mechanics](https://zbmath.org/?q=an:56.0745.05) — Dirac | 1930 | grad | textbook | [Quantum mechanics](quantum-mechanics.md), [Hilbert-space formalism of quantum mechanics](quantum-hilbert-space-formalism.md) |
+| 6 | ✅ [Quantum Computation and Quantum Information (10th Anniversary Edition)](https://doi.org/10.1017/CBO9780511976667) — Nielsen and Chuang | 2010 | grad | textbook | [Density matrix and open quantum systems](density-matrix-open-systems.md) |
+| 7 | ✅ [Modern Quantum Mechanics (3rd ed.)](https://doi.org/10.1017/9781108587280) — Sakurai and Napolitano | 2020 | grad | textbook | [Aharonov-Bohm effect](aharonov-bohm-effect.md) |
 | 8 | ✅ [Plancks Gesetz und Lichtquantenhypothese](https://doi.org/10.1007/BF01327326) — Bose | 1924 | research | paper | [Bose-Einstein and Fermi-Dirac statistics](quantum-statistics.md) |
 | 9 | ✅ [Zur Quantenmechanik](https://doi.org/10.1007/BF01328531) — Born and Jordan | 1925 | research | paper | [Matrix mechanics](matrix-mechanics.md) |
-| 10 | [Über quantentheoretische Umdeutung kinematischer und mechanischer Beziehungen](https://doi.org/10.1007/BF01328377) — Heisenberg | 1925 | research | paper | [Matrix mechanics](matrix-mechanics.md), [Quantum mechanics](quantum-mechanics.md) |
-| 11 | [On the theory of quantum mechanics](https://doi.org/10.1098/rspa.1926.0133) — Dirac | 1926 | research | paper | [Bose-Einstein and Fermi-Dirac statistics](quantum-statistics.md) |
+| 10 | ✅ [Über quantentheoretische Umdeutung kinematischer und mechanischer Beziehungen](https://doi.org/10.1007/BF01328377) — Heisenberg | 1925 | research | paper | [Matrix mechanics](matrix-mechanics.md), [Quantum mechanics](quantum-mechanics.md) |
+| 11 | ✅ [On the theory of quantum mechanics](https://doi.org/10.1098/rspa.1926.0133) — Dirac | 1926 | research | paper | [Bose-Einstein and Fermi-Dirac statistics](quantum-statistics.md) |
 | 12 | ✅ [Quantisierung als Eigenwertproblem (Erste Mitteilung)](https://doi.org/10.1002/andp.19263840404) — Schrödinger | 1926 | research | paper | [Quantum mechanics](quantum-mechanics.md), [Schrödinger equation](schrodinger-equation.md) |
-| 13 | [Zur Quantenmechanik der Stoßvorgänge](https://doi.org/10.1007/BF01397477) — Born | 1926 | research | paper | [Born rule](born-rule.md) |
+| 13 | ✅ [Zur Quantenmechanik der Stoßvorgänge](https://doi.org/10.1007/BF01397477) — Born | 1926 | research | paper | [Born rule](born-rule.md) |
 | 14 | ✅ [Über den anschaulichen Inhalt der quantentheoretischen Kinematik und Mechanik](https://doi.org/10.1007/BF01397280) — Heisenberg | 1927 | research | paper | [Heisenberg uncertainty principle](uncertainty-principle.md) |
 | 15 | ✅ [Zur Quantentheorie des Atomkernes](https://doi.org/10.1007/BF01343196) — Gamow | 1928 | research | paper | [Quantum tunnelling](quantum-tunneling.md) |
-| 16 | [Mathematische Grundlagen der Quantenmechanik](https://zbmath.org/?q=an%3A58.0929.06) — von Neumann | 1932 | research | book | [Density matrix and open quantum systems](density-matrix-open-systems.md), [Hilbert-space formalism of quantum mechanics](quantum-hilbert-space-formalism.md) |
+| 16 | 🔒 [Mathematische Grundlagen der Quantenmechanik](https://zbmath.org/?q=an%3A58.0929.06) — von Neumann | 1932 | research | book | [Density matrix and open quantum systems](density-matrix-open-systems.md), [Hilbert-space formalism of quantum mechanics](quantum-hilbert-space-formalism.md) |
 | 17 | ✅ [Space-Time Approach to Non-Relativistic Quantum Mechanics](https://doi.org/10.1103/RevModPhys.20.367) — Feynman | 1948 | research | paper | [Feynman path integral](path-integral.md) |
 | 18 | ✅ [Significance of Electromagnetic Potentials in the Quantum Theory](https://doi.org/10.1103/PhysRev.115.485) — Aharonov and Bohm | 1959 | research | paper | [Aharonov-Bohm effect](aharonov-bohm-effect.md) |
 | 19 | ✅ [Energy-Level Quantization in the Zero-Voltage State of a Current-Biased Josephson Junction](https://doi.org/10.1103/PhysRevLett.55.1543) — Martinis et al. | 1985 | research | paper | [Quantum tunnelling](quantum-tunneling.md) |
-| 20 | [Evidence for Aharonov-Bohm Effect with Magnetic Field Completely Shielded from Electron Wave](https://doi.org/10.1103/PhysRevLett.56.792) — Tonomura et al. | 1986 | research | experiment | [Aharonov-Bohm effect](aharonov-bohm-effect.md) |
+| 20 | ✅ [Evidence for Aharonov-Bohm Effect with Magnetic Field Completely Shielded from Electron Wave](https://doi.org/10.1103/PhysRevLett.56.792) — Tonomura et al. | 1986 | research | experiment | [Aharonov-Bohm effect](aharonov-bohm-effect.md) |
 
 ## Concepts
 
@@ -125,7 +125,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | [Schrödinger equation](schrodinger-equation.md) | law | 1926 | ★★★☆☆ | settled | 2 | 12 |
 | [Heisenberg uncertainty principle](uncertainty-principle.md) | theorem | 1927 | ★★☆☆☆ | settled | 2 | 13 |
 | [Quantum tunnelling](quantum-tunneling.md) | discovery | 1928 | ★★★☆☆ | settled | 3 | 5 |
-| [Density matrix and open quantum systems](density-matrix-open-systems.md) | framework | 1932 | ★★★★☆ | settled | 2 | 5 |
+| [Density matrix and open quantum systems](density-matrix-open-systems.md) | framework | 1932 | ★★★★☆ | settled | 2 | 9 |
 | [Hilbert-space formalism of quantum mechanics](quantum-hilbert-space-formalism.md) | framework | 1932 | ★★★★☆ | settled | 3 | 12 |
 | [Feynman path integral](path-integral.md) | technique | 1948 | ★★★★☆ | settled | 2 | 3 |
 | [Aharonov-Bohm effect](aharonov-bohm-effect.md) | discovery | 1959 | ★★★★☆ | settled | 3 | 5 |

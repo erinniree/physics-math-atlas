@@ -8,7 +8,7 @@ _Also known as:_ ancient Greek geared calculator
 |---|---|---|---|---|
 | discovery | active-research | ★☆☆☆☆ | 150 BCE | Freeth, Tony |
 
-**Origin work:** [Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism](https://doi.org/10.1038/nature05357) (Freeth et al., 2006)
+**Origin work:** ✅ [Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism](https://doi.org/10.1038/nature05357) (Freeth et al., 2006)
 
 ## What it is
 
@@ -28,13 +28,19 @@ It is the oldest known geared calculating machine, showing that Greek astronomic
 
 ## MUST read/watch
 
-1. **Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism**. Freeth, T.; Bitsakis, Y.; Moussas, X., 2006. _Nature 444, 587-591_. `research · paper · milestone`. [DOI 10.1038/nature05357](https://doi.org/10.1038/nature05357)
+1. ✅ **Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism**. Freeth, T.; Bitsakis, Y.; Moussas, X., 2006. _Nature 444, 587-591_. `research · paper · milestone`. [DOI 10.1038/nature05357](https://doi.org/10.1038/nature05357)
    X-ray tomography of the Antikythera Mechanism (about 150-100 BC) revealed a geared calculator modelling the Moon's varying speed and predicting eclipses, showing Greek astronomical theory built into machinery.
 
 ## SHOULD read/watch
 
-1. **MacTutor History of Mathematics: Greek astronomy**. O'Connor, John J.; Robertson, Edmund F., 1999. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/Greek_astronomy/)
+1. ✅ **MacTutor History of Mathematics: Greek astronomy**. O'Connor, John J.; Robertson, Edmund F., 1999. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/Greek_astronomy/)
    From Thales and Eudoxus' nested spheres to Aristarchus, Hipparchus and Ptolemy.
+2. **The History and Practice of Ancient Astronomy**. Evans, James, 1998. _Oxford University Press_. `undergrad · textbook · textbook`
+   Teaches ancient astronomy by doing it: measuring the Earth, building epicycle and eccentric models of the Sun, Moon and planets, and reading Ptolemy, with hands-on exercises.
+3. **Decoding the Heavens: Solving the Mystery of the World's First Computer**. Marchant, Jo, 2009. _Da Capo Press / William Heinemann_. `popular · popular-book · learning`
+   The story of the Antikythera mechanism, a Greek bronze gearwork that modelled the movements of the Sun and Moon and predicted eclipses, and of the century of research that decoded it.
+4. **The machine that changed our understanding of human history - Max G. Levy**. Levy, Max G., 2026. _TED-Ed (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=XNEHP6qFeCs)
+   An animated short on what the Antikythera mechanism is, how it was recovered and X-rayed, and what its gears computed.
 
 ---
 

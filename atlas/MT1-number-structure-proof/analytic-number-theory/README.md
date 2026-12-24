@@ -85,45 +85,45 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
-| 1 | [Prime Numbers and the Riemann Hypothesis](https://doi.org/10.1017/CBO9781316182277) — Mazur and Stein | 2016 | intro | popular-book | [Riemann hypothesis](riemann-hypothesis.md) |
+| 1 | ✅ [Prime Numbers and the Riemann Hypothesis](https://doi.org/10.1017/CBO9781316182277) — Mazur and Stein | 2016 | intro | popular-book | [Riemann hypothesis](riemann-hypothesis.md) |
 | 2 | ✅ [Variae observationes circa series infinitas (E72)](https://scholarlycommons.pacific.edu/euler-works/72/) — Euler | 1737 | undergrad | historical-text | [Riemann zeta function and the Euler product](riemann-zeta-function.md) |
 | 3 | ✅ [Über die Zahl pi](https://doi.org/10.1007/BF01446522) — Lindemann | 1882 | undergrad | paper | [Diophantine approximation and transcendental numbers](diophantine-approximation-and-transcendence.md) |
 | 4 | ✅ [Introduction to Analytic Number Theory](https://doi.org/10.1007/978-1-4757-5579-4) — Apostol | 1976 | undergrad | textbook | [Prime number theorem](prime-number-theorem.md) |
-| 5 | ⚠️ [Beweis des Satzes, dass jede unbegrenzte arithmetische Progression ... unendlich viele Primzahlen enthält](https://arxiv.org/abs/0808.1408) — Dirichlet | 1837 | grad | historical-text | [Dirichlet's theorem on primes in arithmetic progressions and L-functions](dirichlet-primes-in-progressions.md) |
+| 5 | 🔗 [Beweis des Satzes, dass jede unbegrenzte arithmetische Progression ... unendlich viele Primzahlen enthält](https://arxiv.org/abs/0808.1408) — Dirichlet | 1837 | grad | historical-text | [Dirichlet's theorem on primes in arithmetic progressions and L-functions](dirichlet-primes-in-progressions.md) |
 | 6 | 🔗 [Ueber die Anzahl der Primzahlen unter einer gegebenen Grösse (On the Number of Prime Numbers less than a Given Quantity)](https://www.claymath.org/wp-content/uploads/2023/04/Wilkins-translation.pdf) — Riemann | 1859 | grad | historical-text | [Riemann hypothesis](riemann-hypothesis.md), [Riemann zeta function and the Euler product](riemann-zeta-function.md) |
 | 7 | Riemann's Zeta Function — Edwards | 1974 | grad | textbook | [Riemann zeta function and the Euler product](riemann-zeta-function.md) |
 | 8 | ✅ [Multiplicative Number Theory](https://doi.org/10.1007/978-1-4757-5927-3) — Davenport | 1980 | grad | textbook | [Dirichlet's theorem on primes in arithmetic progressions and L-functions](dirichlet-primes-in-progressions.md) |
-| 9 | [The Hardy-Littlewood Method](https://doi.org/10.1017/CBO9780511470929) — Vaughan | 1997 | grad | textbook | [Hardy-Littlewood circle method](hardy-littlewood-circle-method.md) |
-| 10 | [Zeroes of zeta functions and symmetry](https://doi.org/10.1090/S0273-0979-99-00766-1) — Katz and Sarnak | 1999 | grad | survey | [Zeta zeros and random matrices (Montgomery-Dyson)](random-matrix-theory-and-zeta.md) |
-| 11 | [The Riemann Hypothesis (official Clay Millennium Problem description)](https://www.claymath.org/millennium/riemann-hypothesis/) — Bombieri | 2000 | grad | survey | [Riemann hypothesis](riemann-hypothesis.md) |
-| 12 | [Additive Combinatorics](https://doi.org/10.1017/CBO9780511755149) — Tao and Vu | 2006 | grad | textbook | [Green-Tao theorem (primes in arithmetic progressions)](green-tao-theorem.md) |
+| 9 | ✅ [The Hardy-Littlewood Method](https://doi.org/10.1017/CBO9780511470929) — Vaughan | 1997 | grad | textbook | [Hardy-Littlewood circle method](hardy-littlewood-circle-method.md) |
+| 10 | ✅ [Zeroes of zeta functions and symmetry](https://doi.org/10.1090/S0273-0979-99-00766-1) — Katz and Sarnak | 1999 | grad | survey | [Zeta zeros and random matrices (Montgomery-Dyson)](random-matrix-theory-and-zeta.md) |
+| 11 | 🔗 [The Riemann Hypothesis (official Clay Millennium Problem description)](https://www.claymath.org/millennium/riemann-hypothesis/) — Bombieri | 2000 | grad | survey | [Riemann hypothesis](riemann-hypothesis.md) |
+| 12 | ✅ [Additive Combinatorics](https://doi.org/10.1017/CBO9780511755149) — Tao and Vu | 2006 | grad | textbook | [Green-Tao theorem (primes in arithmetic progressions)](green-tao-theorem.md) |
 | 13 | Recherches analytiques sur la théorie des nombres premiers — de la Vallée Poussin | 1896 | research | paper | [Prime number theorem](prime-number-theorem.md) |
 | 14 | ✅ [Sur la distribution des zéros de la fonction zeta(s) et ses conséquences arithmétiques](https://doi.org/10.24033/bsmf.545) — Hadamard | 1896 | research | paper | [Prime number theorem](prime-number-theorem.md) |
 | 15 | ✅ [Some problems of 'Partitio numerorum'; III: On the expression of a number as a sum of primes](https://doi.org/10.1007/BF02403921) — Hardy and Littlewood | 1923 | research | paper | [Hardy-Littlewood circle method](hardy-littlewood-circle-method.md) |
 | 16 | Representation of an odd number as a sum of three primes — Vinogradov | 1937 | research | paper | [Goldbach conjecture (strong and weak)](goldbach-conjecture.md) |
 | 17 | ✅ [Rational approximations to algebraic numbers](https://doi.org/10.1112/S0025579300000644) — Roth | 1955 | research | paper | [Diophantine approximation and transcendental numbers](diophantine-approximation-and-transcendence.md) |
 | 18 | 🔗 [The pair correlation of zeros of the zeta function](https://public.websites.umich.edu/~hlm/paircor1.pdf) — Montgomery | 1973 | research | paper | [Zeta zeros and random matrices (Montgomery-Dyson)](random-matrix-theory-and-zeta.md) |
-| 19 | [On the Distribution of Spacings Between Zeros of the Zeta Function](https://doi.org/10.1090/S0025-5718-1987-0866115-0) — Odlyzko | 1987 | research | paper | [Zeta zeros and random matrices (Montgomery-Dyson)](random-matrix-theory-and-zeta.md) |
-| 20 | [The primes contain arbitrarily long arithmetic progressions](https://doi.org/10.4007/annals.2008.167.481) — Green and Tao | 2008 | research | paper | [Green-Tao theorem (primes in arithmetic progressions)](green-tao-theorem.md) |
-| 21 | [Opera de Cribro](https://doi.org/10.1090/coll/057) — Friedlander and Iwaniec | 2010 | research | textbook | [Sieve methods](sieve-methods.md) |
-| 22 | [The ternary Goldbach conjecture is true](https://arxiv.org/abs/1312.7748) — Helfgott | 2013 | research | paper | [Goldbach conjecture (strong and weak)](goldbach-conjecture.md) |
-| 23 | [Bounded gaps between primes](https://doi.org/10.4007/annals.2014.179.3.7) — Zhang | 2014 | research | paper | [Bounded gaps between primes and the twin prime conjecture](bounded-gaps-between-primes.md) |
-| 24 | [Small gaps between primes](https://doi.org/10.4007/annals.2015.181.1.7) — Maynard | 2015 | research | paper | [Sieve methods](sieve-methods.md), [Bounded gaps between primes and the twin prime conjecture](bounded-gaps-between-primes.md) |
+| 19 | ✅ [On the Distribution of Spacings Between Zeros of the Zeta Function](https://doi.org/10.1090/S0025-5718-1987-0866115-0) — Odlyzko | 1987 | research | paper | [Zeta zeros and random matrices (Montgomery-Dyson)](random-matrix-theory-and-zeta.md) |
+| 20 | ✅ [The primes contain arbitrarily long arithmetic progressions](https://doi.org/10.4007/annals.2008.167.481) — Green and Tao | 2008 | research | paper | [Green-Tao theorem (primes in arithmetic progressions)](green-tao-theorem.md) |
+| 21 | ✅ [Opera de Cribro](https://doi.org/10.1090/coll/057) — Friedlander and Iwaniec | 2010 | research | textbook | [Sieve methods](sieve-methods.md) |
+| 22 | ✅ [The ternary Goldbach conjecture is true](https://arxiv.org/abs/1312.7748) — Helfgott | 2013 | research | paper | [Goldbach conjecture (strong and weak)](goldbach-conjecture.md) |
+| 23 | ✅ [Bounded gaps between primes](https://doi.org/10.4007/annals.2014.179.3.7) — Zhang | 2014 | research | paper | [Bounded gaps between primes and the twin prime conjecture](bounded-gaps-between-primes.md) |
+| 24 | ✅ [Small gaps between primes](https://doi.org/10.4007/annals.2015.181.1.7) — Maynard | 2015 | research | paper | [Sieve methods](sieve-methods.md), [Bounded gaps between primes and the twin prime conjecture](bounded-gaps-between-primes.md) |
 
 ## Concepts
 
 | Concept | Kind | Since | Difficulty | Status | MUST | SHOULD |
 |---|---|---|---|---|---|---|
-| [Goldbach conjecture (strong and weak)](goldbach-conjecture.md) | problem | 1742 | ★★☆☆☆ | open-problem | 2 | 4 |
+| [Goldbach conjecture (strong and weak)](goldbach-conjecture.md) | problem | 1742 | ★★☆☆☆ | open-problem | 2 | 7 |
 | [Dirichlet's theorem on primes in arithmetic progressions and L-functions](dirichlet-primes-in-progressions.md) | theorem | 1837 | ★★★☆☆ | settled | 2 | 6 |
 | [Riemann hypothesis](riemann-hypothesis.md) | problem | 1859 | ★★★☆☆ | open-problem | 3 | 10 |
 | [Riemann zeta function and the Euler product](riemann-zeta-function.md) | structure | 1859 | ★★★☆☆ | settled | 3 | 9 |
 | [Diophantine approximation and transcendental numbers](diophantine-approximation-and-transcendence.md) | theorem | 1882 | ★★★☆☆ | active-research | 2 | 2 |
 | [Prime number theorem](prime-number-theorem.md) | theorem | 1896 | ★★★☆☆ | settled | 3 | 11 |
-| [Sieve methods](sieve-methods.md) | technique | 1919 | ★★★★☆ | active-research | 2 | 8 |
-| [Hardy-Littlewood circle method](hardy-littlewood-circle-method.md) | technique | 1923 | ★★★★☆ | settled | 2 | 2 |
+| [Sieve methods](sieve-methods.md) | technique | 1919 | ★★★★☆ | active-research | 2 | 12 |
+| [Hardy-Littlewood circle method](hardy-littlewood-circle-method.md) | technique | 1923 | ★★★★☆ | settled | 2 | 3 |
 | [Zeta zeros and random matrices (Montgomery-Dyson)](random-matrix-theory-and-zeta.md) | discovery | 1973 | ★★★★☆ | active-research | 3 | 5 |
-| [Green-Tao theorem (primes in arithmetic progressions)](green-tao-theorem.md) | theorem | 2008 | ★★★★☆ | settled | 2 | 2 |
-| [Bounded gaps between primes and the twin prime conjecture](bounded-gaps-between-primes.md) | theorem | 2014 | ★★★★☆ | active-research | 2 | 5 |
+| [Green-Tao theorem (primes in arithmetic progressions)](green-tao-theorem.md) | theorem | 2008 | ★★★★☆ | settled | 2 | 5 |
+| [Bounded gaps between primes and the twin prime conjecture](bounded-gaps-between-primes.md) | theorem | 2014 | ★★★★☆ | active-research | 2 | 10 |
 
 **Badges.** ✅ verified: an outside database (Crossref, OpenAlex, arXiv, Open Library, YouTube) or the page itself confirmed the title · 🔗 reachable: the link opens but the title was not machine-confirmed · 🔒 the site refuses automated checks, open it yourself · ⚠️ unverified: treat as a lead, not a citation · no badge: not checked yet (or the check services did not answer; rerun `tools/verify.py --retry-failed`).

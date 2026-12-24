@@ -8,7 +8,7 @@ _Also known as:_ U(1) gauge symmetry, local phase invariance, Weyl gauge princip
 |---|---|---|---|---|
 | framework | settled | ★★★★☆ | 1929 | Weyl, Hermann; Yang, Chen Ning; Mills, Robert; Wu, Tai Tsun |
 
-**Origin work:** [Elektron und Gravitation I](https://doi.org/10.1007/BF01339504) (Weyl, 1929)
+**Origin work:** ✅ [Elektron und Gravitation I](https://doi.org/10.1007/BF01339504) (Weyl, 1929)
 
 ## What it is
 
@@ -38,11 +38,11 @@ _Also linked, but not yet in the atlas:_ `symmetry`
 
 ## MUST read/watch
 
-1. **Elektron und Gravitation I**. Weyl, Hermann, 1929. _Zeitschrift für Physik_. `research · paper · origin`. [DOI 10.1007/bf01339504](https://doi.org/10.1007/bf01339504)
+1. ✅ **Elektron und Gravitation I**. Weyl, Hermann, 1929. _Zeitschrift für Physik_. `research · paper · origin`. [DOI 10.1007/bf01339504](https://doi.org/10.1007/bf01339504)
    Weyl recasts his earlier 'gauge' idea as a change of the quantum phase, showing that demanding this local phase freedom forces the existence of the electromagnetic field: the birth of modern gauge theory.
 2. ✅ **Conservation of Isotopic Spin and Isotopic Gauge Invariance**. Yang, Chen Ning; Mills, Robert L., 1954. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.96.191](https://doi.org/10.1103/physrev.96.191)
    Yang and Mills generalised the symmetry behind electromagnetism to symmetries whose operations do not commute, giving force-carrying fields that interact with each other. Ignored at first because the carriers seemed massless, it became the template for all forces in the Standard Model.
-3. **Historical Roots of Gauge Invariance**. Jackson, J. D.; Okun, L. B., 2001. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.73.663](https://doi.org/10.1103/revmodphys.73.663)
+3. ✅ **Historical Roots of Gauge Invariance**. Jackson, J. D.; Okun, L. B., 2001. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.73.663](https://doi.org/10.1103/revmodphys.73.663)
    Readable history of how gauge freedom of the potentials, from Lorenz and Maxwell to Weyl, Fock and London, became the gauge principle of modern physics.
 
 ## SHOULD read/watch
@@ -51,8 +51,8 @@ _Also linked, but not yet in the atlas:_ `symmetry`
    Wu and Yang showed that gauge fields such as electromagnetism are precisely connections on fibre bundles, and that the magnetic monopole needs a twisted bundle. Its 'dictionary' between physicists' and mathematicians' terms opened the modern geometry-physics dialogue.
 2. **The Dawning of Gauge Theory**. O'Raifeartaigh, Lochlainn, 1997. _Princeton University Press_. `research · book · survey`
    History plus translations of the founding gauge papers by Weyl, Fock, London, Klein, Yang-Mills and others.
-3. **Lectures on Gauge Theory**. Tong, David, 2018. _University of Cambridge, DAMTP_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/gaugetheory.html)
-   Graduate notes starting from electromagnetism's gauge structure, Dirac monopoles and topology, then Yang-Mills theory.
+3. ✅ **Lectures on Gauge Theory**. Tong, David, 2018. _University of Cambridge, DAMTP_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/gaugetheory.html)
+   Graduate notes on the non-perturbative side of gauge theory: theta angle and axions, instantons, monopoles and duality, confinement, lattice gauge theory, anomalies and large-N.
 4. **Gauge Fields, Knots and Gravity**. Baez, John; Muniain, Javier, 1994. _World Scientific_. `undergrad · textbook · learning`. [link](https://archive.org/details/gaugefieldsknots0000baez) · ISBN [9789810217297](https://openlibrary.org/isbn/9789810217297)
    A friendly introduction to the geometry of gauge fields, knot invariants and the loop approach to gravity, aimed at strong undergraduates.
 5. **Special Relativity and Classical Field Theory: The Theoretical Minimum**. Susskind, Leonard; Friedman, Art, 2017. _Basic Books_. `intro · textbook · learning`. ISBN [9780241293324](https://openlibrary.org/isbn/9780241293324)

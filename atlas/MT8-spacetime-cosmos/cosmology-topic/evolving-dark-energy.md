@@ -8,7 +8,7 @@ _Also known as:_ dynamical dark energy, w0-wa
 |---|---|---|---|---|
 | discovery | active-research | ★★★★☆ | 2024 | DESI Collaboration |
 
-**Origin work:** [DESI 2024 VI: cosmological constraints from the measurements of baryon acoustic oscillations](https://doi.org/10.48550/arXiv.2404.03002) (Collaboration et al., 2025)
+**Origin work:** ✅ [DESI 2024 VI: cosmological constraints from the measurements of baryon acoustic oscillations](https://doi.org/10.48550/arXiv.2404.03002) (Collaboration et al., 2025)
 
 ## What it is
 
@@ -30,14 +30,14 @@ If confirmed, dark energy is not Einstein's cosmological constant and Lambda-CDM
 
 ## MUST read/watch
 
-1. **DESI 2024 VI: cosmological constraints from the measurements of baryon acoustic oscillations**. DESI Collaboration; Adame, A. G.; et al., 2025. _Journal of Cosmology and Astroparticle Physics_. `research · paper · milestone`. [DOI 10.48550/arxiv.2404.03002](https://doi.org/10.48550/arxiv.2404.03002) · [arXiv:2404.03002](https://arxiv.org/abs/2404.03002)
+1. ✅ **DESI 2024 VI: cosmological constraints from the measurements of baryon acoustic oscillations**. DESI Collaboration; Adame, A. G.; et al., 2025. _Journal of Cosmology and Astroparticle Physics_. `research · paper · milestone`. [DOI 10.48550/arxiv.2404.03002](https://doi.org/10.48550/arxiv.2404.03002) · [arXiv:2404.03002](https://arxiv.org/abs/2404.03002)
    DESI's first-year galaxy map measured the expansion history with baryon acoustic oscillations and, combined with other data, hinted that dark energy may be weakening over time. (Released on arXiv in 2024; DOI registered via arXiv.)
 
 ## SHOULD read/watch
 
-1. **Planck 2018 results. VI. Cosmological parameters**. Planck Collaboration; Aghanim, N.; et al., 2020. _Astronomy & Astrophysics_. `grad · paper · milestone`. [DOI 10.1051/0004-6361/201833910](https://doi.org/10.1051/0004-6361/201833910) · [arXiv:1807.06209](https://arxiv.org/abs/1807.06209)
+1. ✅ **Planck 2018 results. VI. Cosmological parameters**. Planck Collaboration; Aghanim, N.; et al., 2020. _Astronomy & Astrophysics_. `grad · paper · milestone`. [DOI 10.1051/0004-6361/201833910](https://doi.org/10.1051/0004-6361/201833910) · [arXiv:1807.06209](https://arxiv.org/abs/1807.06209)
    The most precise map-based measurement of the universe's ingredients: about 5% ordinary matter, 27% dark matter, 68% dark energy, age 13.8 billion years. It is the reference point of the standard model of cosmology, and its low expansion rate is one side of the Hubble tension.
-2. **PBS Space Time (video series)**. O'Dowd, Matt, 2015. _PBS Digital Studios / YouTube_. `popular · video · learning`. [link](https://www.pbs.org/show/pbs-space-time/)
+2. ✅ **PBS Space Time (video series)**. O'Dowd, Matt, 2015. _PBS Digital Studios / YouTube_. `popular · video · learning`. [link](https://www.pbs.org/show/pbs-space-time/)
    Weekly video series by astrophysicist Matt O'Dowd explaining cosmology and astrophysics in depth for non-specialists, including current debates such as the Hubble tension and fading dark energy.
 
 ---

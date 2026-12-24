@@ -43,21 +43,21 @@ Inflation explains why the universe is uniform and flat and, crucially, predicts
 
 1. ✅ **A new type of isotropic cosmological models without singularity**. Starobinsky, Alexei A., 1980. _Physics Letters B_. `research · paper · origin`. [link](https://doi.org/10.1016/0370-2693%2880%2990670-X) · [DOI 10.1016/0370-2693(80)90670-x](https://doi.org/10.1016/0370-2693%2880%2990670-x)
    An early inflation-like model driven by quantum corrections to gravity; today "Starobinsky inflation" fits the Planck data very well.
-2. **Cosmology for Grand Unified Theories with Radiatively Induced Symmetry Breaking**. Albrecht, Andreas; Steinhardt, Paul J., 1982. _Physical Review Letters_. `grad · paper · origin`. [DOI 10.1103/physrevlett.48.1220](https://doi.org/10.1103/physrevlett.48.1220)
+2. ✅ **Cosmology for Grand Unified Theories with Radiatively Induced Symmetry Breaking**. Albrecht, Andreas; Steinhardt, Paul J., 1982. _Physical Review Letters_. `grad · paper · origin`. [DOI 10.1103/physrevlett.48.1220](https://doi.org/10.1103/physrevlett.48.1220)
    Independent proposal of "new inflation" with a smooth exit, published at the same time as Linde.
-3. **Cosmology**. Baumann, Daniel, 2022. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/9781108937092](https://doi.org/10.1017/9781108937092) · ISBN [9781108838078](https://openlibrary.org/isbn/9781108838078)
+3. ✅ **Cosmology**. Baumann, Daniel, 2022. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/9781108937092](https://doi.org/10.1017/9781108937092) · ISBN [9781108838078](https://openlibrary.org/isbn/9781108838078)
    Modern, self-contained textbook grown from Baumann's celebrated Cambridge Part III lectures; especially strong on inflation and the physics of the early universe.
-4. **8.286 The Early Universe (Fall 2013)**. Guth, Alan, 2013. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-286-the-early-universe-fall-2013/)
+4. ✅ **8.286 The Early Universe (Fall 2013)**. Guth, Alan, 2013. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-286-the-early-universe-fall-2013/)
    Full video lecture course by the inventor of inflation, from Newtonian cosmology and the microwave background to inflation and the multiverse; uses Ryden as textbook.
-5. **Inflationary paradigm in trouble after Planck2013**. Ijjas, A.; Steinhardt, P. J.; Loeb, A., 2013. _Physics Letters B_. `research · paper · critique`. [DOI 10.1016/j.physletb.2013.05.023](https://doi.org/10.1016/j.physletb.2013.05.023)
+5. ✅ **Inflationary paradigm in trouble after Planck2013**. Ijjas, A.; Steinhardt, P. J.; Loeb, A., 2013. _Physics Letters B_. `research · paper · critique`. [DOI 10.1016/j.physletb.2013.05.023](https://doi.org/10.1016/j.physletb.2013.05.023)
    Prominent critique (by one of inflation's founders) arguing that the simplest inflation models are disfavoured and that inflation, via the multiverse, risks being untestable.
-6. **Joint Analysis of BICEP2/Keck Array and Planck Data**. BICEP2/Keck and Planck Collaborations; Ade, P. A. R.; et al., 2015. _Physical Review Letters_. `research · paper · critique`. [DOI 10.1103/physrevlett.114.101301](https://doi.org/10.1103/physrevlett.114.101301)
+6. ✅ **Joint Analysis of BICEP2/Keck Array and Planck Data**. BICEP2/Keck and Planck Collaborations; Ade, P. A. R.; et al., 2015. _Physical Review Letters_. `research · paper · critique`. [DOI 10.1103/physrevlett.114.101301](https://doi.org/10.1103/physrevlett.114.101301)
    Showed that the 2014 BICEP2 "discovery" of primordial gravitational waves from inflation was explained by dust in our own Galaxy: a famous cautionary tale.
 7. **The Early Universe**. Kolb, Edward W.; Turner, Michael S., 1990. _Addison-Wesley (Frontiers in Physics)_. `grad · textbook · textbook`
    The standard text on particle physics in the early universe: nucleosynthesis, relic particles, phase transitions and inflation.
 8. **Physical Foundations of Cosmology**. Mukhanov, Viatcheslav, 2005. _Cambridge University Press_. `grad · textbook · textbook`
    Graduate text by a co-discoverer of inflation's quantum origin of structure; excellent on cosmological perturbations.
-9. **PBS Space Time (video series)**. O'Dowd, Matt, 2015. _PBS Digital Studios / YouTube_. `popular · video · learning`. [link](https://www.pbs.org/show/pbs-space-time/)
+9. ✅ **PBS Space Time (video series)**. O'Dowd, Matt, 2015. _PBS Digital Studios / YouTube_. `popular · video · learning`. [link](https://www.pbs.org/show/pbs-space-time/)
    Weekly video series by astrophysicist Matt O'Dowd explaining cosmology and astrophysics in depth for non-specialists, including current debates such as the Hubble tension and fading dark energy.
 10. ✅ **Fluctuations in the New Inflationary Universe**. Guth, A. H.; Pi, S.-Y., 1982. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.49.1110](https://doi.org/10.1103/physrevlett.49.1110)
    Showed that quantum fluctuations during inflation produce nearly scale-invariant density ripples, the seeds of galaxies.

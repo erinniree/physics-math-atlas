@@ -72,15 +72,15 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
 | 1 | 🔗 [Recherches sur les mouvements d'Uranus (and subsequent notes on the position of the new planet)](https://academie-sciences.fr/pdf/dossiers/ama/images/CR_LeVerrier_P38.pdf) — Le Verrier | 1846 | undergrad | paper | [Discovery of Neptune by calculation](discovery-of-neptune.md) |
-| 2 | [From Le Verrier's first works to the discovery of Neptune](https://comptes-rendus.academie-sciences.fr/physique/item/10.1016/j.crhy.2017.10.011.pdf) — Laskar | 2017 | undergrad | paper | [Discovery of Neptune by calculation](discovery-of-neptune.md) |
+| 2 | ⚠️ [From Le Verrier's first works to the discovery of Neptune](https://comptes-rendus.academie-sciences.fr/physique/item/10.1016/j.crhy.2017.10.011.pdf) — Laskar | 2017 | undergrad | paper | [Discovery of Neptune by calculation](discovery-of-neptune.md) |
 | 3 | [Mathematical Methods of Classical Mechanics](https://openlibrary.org/works/OL27378785W) — Arnold | 1978 | grad | textbook | [KAM theorem (Kolmogorov-Arnold-Moser)](kam-theorem.md) |
-| 4 | [Solar System Dynamics](https://doi.org/10.1017/cbo9781139174817) — Murray and Dermott | 1999 | grad | textbook | [Perturbation theory in celestial mechanics](celestial-perturbation-theory.md), [Orbital resonances and Kirkwood gaps](orbital-resonances.md) |
+| 4 | ✅ [Solar System Dynamics](https://doi.org/10.1017/cbo9781139174817) — Murray and Dermott | 1999 | grad | textbook | [Perturbation theory in celestial mechanics](celestial-perturbation-theory.md), [Orbital resonances and Kirkwood gaps](orbital-resonances.md) |
 | 5 | 🔗 [Traité de mécanique céleste (5 vols.)](https://lillonum.univ-lille.fr/s/lillonum/ark:/72505/bi6SV8) — Laplace | 1799 | research | historical-text | [Perturbation theory in celestial mechanics](celestial-perturbation-theory.md) |
 | 6 | 🔒 [Sur le problème des trois corps et les équations de la dynamique](https://zbmath.org/?q=an:22.0907.01) — Poincaré | 1890 | research | paper | [Stability of the solar system](stability-of-solar-system.md) |
 | 7 | ⚠️ [On the conservation of conditionally periodic motions under small perturbation of the Hamiltonian](https://doi.org/10.1007/bfb0021737) — Kolmogorov | 1954 | research | paper | [KAM theorem (Kolmogorov-Arnold-Moser)](kam-theorem.md) |
 | 8 | ✅ [Proof of a theorem of A. N. Kolmogorov on the invariance of quasi-periodic motions under small perturbations of the Hamiltonian](https://doi.org/10.1070/RM1963v018n05ABEH004130) — Arnold | 1963 | research | paper | [KAM theorem (Kolmogorov-Arnold-Moser)](kam-theorem.md) |
-| 9 | [Small denominators and problems of stability of motion in classical and celestial mechanics](https://doi.org/10.1070/rm1963v018n06abeh001143) — Arnold | 1963 | research | paper | [KAM theorem (Kolmogorov-Arnold-Moser)](kam-theorem.md) |
-| 10 | [Numerical Evidence That the Motion of Pluto Is Chaotic](https://doi.org/10.1126/science.241.4864.433) — Sussman and Wisdom | 1988 | research | paper | [Long-term numerical integration of the planets](computational-celestial-mechanics.md) |
+| 9 | ✅ [Small denominators and problems of stability of motion in classical and celestial mechanics](https://doi.org/10.1070/rm1963v018n06abeh001143) — Arnold | 1963 | research | paper | [KAM theorem (Kolmogorov-Arnold-Moser)](kam-theorem.md) |
+| 10 | ✅ [Numerical Evidence That the Motion of Pluto Is Chaotic](https://doi.org/10.1126/science.241.4864.433) — Sussman and Wisdom | 1988 | research | paper | [Long-term numerical integration of the planets](computational-celestial-mechanics.md) |
 | 11 | ✅ [A numerical experiment on the chaotic behaviour of the Solar System](https://ui.adsabs.harvard.edu/abs/1989Natur.338..237L/abstract) — Laskar | 1989 | research | paper | [Stability of the solar system](stability-of-solar-system.md), [Long-term numerical integration of the planets](computational-celestial-mechanics.md) |
 
 ## Concepts
@@ -88,10 +88,10 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | Concept | Kind | Since | Difficulty | Status | MUST | SHOULD |
 |---|---|---|---|---|---|---|
 | [Stability of the solar system](stability-of-solar-system.md) | problem | 1773 | ★★★★☆ | active-research | 2 | 8 |
-| [Perturbation theory in celestial mechanics](celestial-perturbation-theory.md) | technique | 1799 | ★★★★☆ | settled | 2 | 3 |
+| [Perturbation theory in celestial mechanics](celestial-perturbation-theory.md) | technique | 1799 | ★★★★☆ | settled | 2 | 5 |
 | [Discovery of Neptune by calculation](discovery-of-neptune.md) | discovery | 1846 | ★★☆☆☆ | settled | 2 | 1 |
 | [Orbital resonances and Kirkwood gaps](orbital-resonances.md) | discovery | 1867 | ★★★☆☆ | active-research | 1 | 3 |
 | [KAM theorem (Kolmogorov-Arnold-Moser)](kam-theorem.md) | theorem | 1954 | ★★★★★ | settled | 4 | 4 |
-| [Long-term numerical integration of the planets](computational-celestial-mechanics.md) | technique | 1988 | ★★★★☆ | active-research | 2 | 3 |
+| [Long-term numerical integration of the planets](computational-celestial-mechanics.md) | technique | 1988 | ★★★★☆ | active-research | 2 | 5 |
 
 **Badges.** ✅ verified: an outside database (Crossref, OpenAlex, arXiv, Open Library, YouTube) or the page itself confirmed the title · 🔗 reachable: the link opens but the title was not machine-confirmed · 🔒 the site refuses automated checks, open it yourself · ⚠️ unverified: treat as a lead, not a citation · no badge: not checked yet (or the check services did not answer; rerun `tools/verify.py --retry-failed`).

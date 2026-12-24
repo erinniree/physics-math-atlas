@@ -36,12 +36,12 @@ It replaced Thomson's "plum pudding" atom and split physics in two: the electron
 
 1. ✅ **The scattering of alpha and beta particles by matter and the structure of the atom**. Rutherford, Ernest, 1911. _Philosophical Magazine_. `research · paper · origin`. [DOI 10.1080/14786440508637080](https://doi.org/10.1080/14786440508637080)
    Explains why a few alpha particles bounce straight back from gold foil: almost all of an atom's mass and positive charge sits in a tiny central nucleus. It replaced the "plum pudding" picture and set up every later atomic model.
-2. **On a diffuse reflection of the α-particles**. Geiger, Hans; Marsden, Ernest, 1909. _Proceedings of the Royal Society A_. `research · paper · experiment`. [DOI 10.1098/rspa.1909.0054](https://doi.org/10.1098/rspa.1909.0054)
+2. ✅ **On a diffuse reflection of the α-particles**. Geiger, Hans; Marsden, Ernest, 1909. _Proceedings of the Royal Society A_. `research · paper · experiment`. [DOI 10.1098/rspa.1909.0054](https://doi.org/10.1098/rspa.1909.0054)
    The gold-foil observation that about 1 in 8000 alpha particles bounce backwards, which Rutherford later explained with the nucleus.
 
 ## SHOULD read/watch
 
-1. **The laws of deflexion of α particles through large angles**. Geiger, Hans; Marsden, Ernest, 1913. _Philosophical Magazine_. `research · paper · experiment`. [DOI 10.1080/14786440408634197](https://doi.org/10.1080/14786440408634197)
+1. ✅ **The laws of deflexion of α particles through large angles**. Geiger, Hans; Marsden, Ernest, 1913. _Philosophical Magazine_. `research · paper · experiment`. [DOI 10.1080/14786440408634197](https://doi.org/10.1080/14786440408634197)
    Systematic tests that confirm every prediction of Rutherford's scattering formula, settling the nuclear atom.
 2. **The Making of the Atomic Bomb**. Rhodes, Richard, 1986. _Simon and Schuster_. `popular · survey · survey`. [link](https://archive.org/details/makingofatomicbo0000rhod) · ISBN [9780671441333](https://openlibrary.org/isbn/9780671441333)
    Pulitzer Prize-winning history from Rutherford's nucleus through Chadwick, Hahn-Meitner, Fermi's pile and the Manhattan Project. The best way into nuclear physics for a non-specialist.

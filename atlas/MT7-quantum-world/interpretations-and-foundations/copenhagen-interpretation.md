@@ -40,7 +40,7 @@ It became the textbook orthodoxy and let physicists get on with calculating, but
 
 ## SHOULD read/watch
 
-1. **Copenhagen Interpretation of Quantum Mechanics**. Faye, Jan, 2024. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/qm-copenhagen/)
+1. ✅ **Copenhagen Interpretation of Quantum Mechanics**. Faye, Jan, 2024. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/qm-copenhagen/)
    Clear survey of what Bohr, Heisenberg and others actually claimed, and why 'the Copenhagen interpretation' is less a single doctrine than a family of views.
 2. **Physics and Philosophy: The Revolution in Modern Science**. Heisenberg, Werner, 1958. _Harper & Brothers_. `popular · popular-book · learning`
    Heisenberg's own accessible account of quantum theory and of the 'Copenhagen interpretation', a name he helped popularise in these lectures.

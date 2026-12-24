@@ -37,7 +37,7 @@ This is the first relativity principle and the starting point of Newton's mechan
    Contains the famous 'ship' thought experiment: inside a smoothly moving ship below deck, no experiment can tell you are moving. This is the first statement of the principle of relativity that Einstein later extended to light.
 2. ✅ **Spacetime Physics: Introduction to Special Relativity (2nd edition)**. Taylor, Edwin F.; Wheeler, John Archibald, 1992. _W. H. Freeman (1st edition 1966)_. `intro · textbook · textbook`. [link](https://www.eftaylor.com/spacetimephysics/) · ISBN [9780716723271](https://openlibrary.org/isbn/9780716723271)
    The beloved introduction to special relativity through spacetime diagrams and the invariant 'interval'; needs only high-school algebra. Free PDF from the author's site.
-3. **Stanford Encyclopedia of Philosophy: Galileo Galilei**. Miller, David Marshall, 2005. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/galileo/)
+3. ✅ **Stanford Encyclopedia of Philosophy: Galileo Galilei**. Miller, David Marshall, 2005. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/galileo/)
    Galileo's physics, astronomy, method and the Church controversy.
 
 ## SHOULD read/watch
@@ -48,7 +48,7 @@ This is the first relativity principle and the starting point of Newton's mechan
    Poincare's best-selling essays on number, space, force and probability, arguing that some foundations of science (such as the choice of geometry) are conventions; read by the young Einstein.
 3. 🔗 **Dialogues Concerning Two New Sciences (tr. H. Crew and A. de Salvio)**. Galilei, Galileo; Crew, Henry; de Salvio, Alfonso, 1638. _Elzevir, Leiden 1638; English tr. Macmillan 1914_. `undergrad · historical-text · origin`. [link](https://archive.org/details/dialoguesconcern00galiuoft)
    Galileo's mature work founding two sciences, the strength of materials and the mathematics of motion: falling bodies speed up uniformly so distance grows as the square of time, and projectiles follow parabolas. It is the starting point of modern mechanics.
-4. **Le Livre du ciel et du monde (ed. A. D. Menut and A. J. Denomy)**. Oresme, Nicole; Menut, Albert D.; Denomy, Alexander J., 1377. _University of Wisconsin Press, 1968_. `undergrad · historical-text · origin`. [link](https://archive.org/details/lelivreducieletd0000ores)
+4. ✅ **Le Livre du ciel et du monde (ed. A. D. Menut and A. J. Denomy)**. Oresme, Nicole; Menut, Albert D.; Denomy, Alexander J., 1377. _University of Wisconsin Press, 1968_. `undergrad · historical-text · origin`. [link](https://archive.org/details/lelivreducieletd0000ores)
    Oresme's French commentary on Aristotle's On the Heavens in which he argued that the daily rotation of the Earth could not be refuted by observation or reason: a key medieval step toward Copernicus.
 
 ---

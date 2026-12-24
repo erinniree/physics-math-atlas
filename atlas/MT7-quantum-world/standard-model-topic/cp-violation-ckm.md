@@ -40,20 +40,20 @@ The prediction of a third generation came true (bottom 1977, top 1995) and B-mes
    Showed that CP violation fits naturally into the gauge theory of weak interactions if there are at least three generations of quarks, predicting new quarks before even the charm quark was found.
 2. ✅ **Evidence for the 2 π Decay of the K 2 0 Meson**. Christenson, J. H.; Cronin, James W.; Fitch, Val L. et al., 1964. _Physical Review Letters_. `research · experiment · origin`. [DOI 10.1103/physrevlett.13.138](https://doi.org/10.1103/physrevlett.13.138)
    Observed a long-lived neutral kaon decaying into two pions, showing that nature is not perfectly symmetric under swapping matter for antimatter combined with mirror reflection (CP violation).
-3. **Nobel Lecture: CP violation and flavor mixing**. Kobayashi, Makoto, 2009. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.81.1019](https://doi.org/10.1103/revmodphys.81.1019)
+3. ✅ **Nobel Lecture: CP violation and flavor mixing**. Kobayashi, Makoto, 2009. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.81.1019](https://doi.org/10.1103/revmodphys.81.1019)
    Kobayashi's Nobel lecture on CP violation and flavour mixing.
 
 ## SHOULD read/watch
 
-1. **Unitary Symmetry and Leptonic Decays**. Cabibbo, Nicola, 1963. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.10.531](https://doi.org/10.1103/physrevlett.10.531)
+1. ✅ **Unitary Symmetry and Leptonic Decays**. Cabibbo, Nicola, 1963. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.10.531](https://doi.org/10.1103/physrevlett.10.531)
    Explained why weak decays of strange particles are weaker by introducing a mixing angle between quark types, the seed of the CKM matrix.
-2. **Observation of CP Violation in the B0 Meson System**. Aubert, B., 2001. _Physical Review Letters_. `research · experiment · milestone`. [DOI 10.1103/physrevlett.87.091801](https://doi.org/10.1103/physrevlett.87.091801)
+2. ✅ **Observation of CP Violation in the B0 Meson System**. Aubert, B., 2001. _Physical Review Letters_. `research · experiment · milestone`. [DOI 10.1103/physrevlett.87.091801](https://doi.org/10.1103/physrevlett.87.091801)
    BaBar at SLAC observed CP violation in B mesons as predicted by the Kobayashi-Maskawa mechanism.
-3. **Observation of Large CP Violation in the Neutral B Meson System**. Abe, K., 2001. _Physical Review Letters_. `research · experiment · milestone`. [DOI 10.1103/physrevlett.87.091802](https://doi.org/10.1103/physrevlett.87.091802)
+3. ✅ **Observation of Large CP Violation in the Neutral B Meson System**. Abe, K., 2001. _Physical Review Letters_. `research · experiment · milestone`. [DOI 10.1103/physrevlett.87.091802](https://doi.org/10.1103/physrevlett.87.091802)
    Belle at KEK simultaneously observed large CP violation in B mesons, confirming the CKM picture.
-4. **Violation of CP invariance, C asymmetry, and baryon asymmetry of the universe**. Sakharov, Andrei D., 1967. _JETP Letters (English reprint Soviet Physics Uspekhi 1991)_. `research · paper · origin`. [DOI 10.1070/pu1991v034n05abeh002497](https://doi.org/10.1070/pu1991v034n05abeh002497)
+4. ✅ **Violation of CP invariance, C asymmetry, and baryon asymmetry of the universe**. Sakharov, Andrei D., 1967. _JETP Letters (English reprint Soviet Physics Uspekhi 1991)_. `research · paper · origin`. [DOI 10.1070/pu1991v034n05abeh002497](https://doi.org/10.1070/pu1991v034n05abeh002497)
    Sakharov listed the three conditions needed for the universe to make more matter than antimatter, including CP violation and baryon-number violation.
-5. **Modern Particle Physics**. Thomson, Mark, 2013. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://www.cambridge.org/core/books/modern-particle-physics/CDFEBC9AE513DA60AA12DE015181A948) · ISBN [9781107034266](https://openlibrary.org/isbn/9781107034266)
+5. ✅ **Modern Particle Physics**. Thomson, Mark, 2013. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://www.cambridge.org/core/books/modern-particle-physics/CDFEBC9AE513DA60AA12DE015181A948) · ISBN [9781107034266](https://openlibrary.org/isbn/9781107034266)
    An up-to-date undergraduate textbook connecting the Standard Model's theory to the actual experiments (LEP, LHC, neutrino oscillations), by a leading experimentalist.
 
 ---

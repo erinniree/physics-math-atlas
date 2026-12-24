@@ -8,7 +8,7 @@ _Also known as:_ quantum search, amplitude amplification
 |---|---|---|---|---|
 | technique | settled | ★★★☆☆ | 1996 | Grover, Lov |
 
-**Origin work:** [A fast quantum mechanical algorithm for database search](https://doi.org/10.1145/237814.237866) (Grover, 1996)
+**Origin work:** ✅ [A fast quantum mechanical algorithm for database search](https://doi.org/10.1145/237814.237866) (Grover, 1996)
 
 ## What it is
 
@@ -31,16 +31,16 @@ _Also linked, but not yet in the atlas:_ `optimization`
 
 ## MUST read/watch
 
-1. **A fast quantum mechanical algorithm for database search**. Grover, Lov K., 1996. _Proceedings of the 28th Annual ACM Symposium on Theory of Computing (STOC), 212-219_. `research · paper · origin`. [DOI 10.1145/237814.237866](https://doi.org/10.1145/237814.237866) · [arXiv:quant-ph/9605043](https://arxiv.org/abs/quant-ph/9605043)
+1. ✅ **A fast quantum mechanical algorithm for database search**. Grover, Lov K., 1996. _Proceedings of the 28th Annual ACM Symposium on Theory of Computing (STOC), 212-219_. `research · paper · origin`. [DOI 10.1145/237814.237866](https://doi.org/10.1145/237814.237866) · [arXiv:quant-ph/9605043](https://arxiv.org/abs/quant-ph/9605043)
    Grover's algorithm finds a marked item among N possibilities in about the square root of N steps instead of N. The speed-up is only quadratic but applies to a huge range of search problems and is provably optimal.
-2. **But what is quantum computing? (Grover's Algorithm)**. Sanderson, Grant, 2025. _3Blue1Brown (YouTube)_. `intro · video · learning`. [link](https://www.3blue1brown.com/lessons/grover)
+2. ✅ **But what is quantum computing? (Grover's Algorithm)**. Sanderson, Grant, 2025. _3Blue1Brown (YouTube)_. `intro · video · learning`. [link](https://www.3blue1brown.com/lessons/grover)
    A beautifully animated explanation of qubits, state vectors and Grover's search that dispels the myth that quantum computers just 'try every answer in parallel'. With its follow-up 'Where my explanation of Grover's algorithm failed'.
-3. **Quantum Computation and Quantum Information (10th Anniversary Edition)**. Nielsen, Michael A.; Chuang, Isaac L., 2010. _Cambridge University Press (1st ed. 2000)_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511976667](https://doi.org/10.1017/cbo9780511976667) · ISBN [9780511976667](https://openlibrary.org/isbn/9780511976667)
+3. ✅ **Quantum Computation and Quantum Information (10th Anniversary Edition)**. Nielsen, Michael A.; Chuang, Isaac L., 2010. _Cambridge University Press (1st ed. 2000)_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511976667](https://doi.org/10.1017/cbo9780511976667) · ISBN [9780511976667](https://openlibrary.org/isbn/9780511976667)
    'Mike and Ike', the standard textbook of the field: qubits, circuits, algorithms, noise, error correction and quantum information theory, all from scratch.
 
 ## SHOULD read/watch
 
-1. **Quantum Mechanics Helps in Searching for a Needle in a Haystack**. Grover, Lov K., 1997. _Physical Review Letters 79(2), 325-328_. `research · paper · origin`. [DOI 10.1103/physrevlett.79.325](https://doi.org/10.1103/physrevlett.79.325)
+1. ✅ **Quantum Mechanics Helps in Searching for a Needle in a Haystack**. Grover, Lov K., 1997. _Physical Review Letters 79(2), 325-328_. `research · paper · origin`. [DOI 10.1103/physrevlett.79.325](https://doi.org/10.1103/physrevlett.79.325)
    Physics-journal presentation of Grover search.
 2. **Quantum Computer Science: An Introduction**. Mermin, N. David, 2007. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an:1148.81001) · ISBN [9780521876582](https://openlibrary.org/isbn/9780521876582)
    Concise introduction to quantum computing written for computer scientists, assuming no physics.

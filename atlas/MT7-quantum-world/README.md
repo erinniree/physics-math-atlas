@@ -6,7 +6,7 @@
 
 Around 1900 physics found that energy comes in small packets and that particles behave like waves. Quantum mechanics, built in the 1920s, explains atoms, chemistry, lasers and the stability of matter, but asks us to accept probability, uncertainty and entanglement at the heart of nature. Quantum field theory then merged quantum mechanics with special relativity and produced the Standard Model of particle physics, the most precisely tested theory ever. Quantum information turns the strangeness into technology.
 
-12 topics · 140 concepts · 280 MUST works · 396 SHOULD works
+12 topics · 139 concepts · 278 MUST works · 413 SHOULD works
 
 ## How its topics connect
 
@@ -25,7 +25,7 @@ flowchart TD
   t_atoms_and_spectra["Atoms and their light<br/>15 concepts"]
   t_light_matter_and_lasers["Light, matter and lasers<br/>10 concepts"]
   t_cold_atoms_and_precision["Cold atoms and precision measurement<br/>11 concepts"]
-  t_nuclear_and_radiation["Nuclear physics and radioactivity<br/>20 concepts"]
+  t_nuclear_and_radiation["Nuclear physics and radioactivity<br/>19 concepts"]
   t_quantum_formalism -->|15| t_interpretations_and_foundations
   t_gauge_theories_and_forces -->|14| t_standard_model_topic
   t_interpretations_and_foundations -->|14| t_quantum_information_and_computation
@@ -69,7 +69,6 @@ flowchart TD
   t_quantum_field_theory_topic -->|1| t_nuclear_and_radiation
   t_quantum_formalism -->|1| t_standard_model_topic
   t_quantum_information_and_computation -->|1| t_interpretations_and_foundations
-  t_standard_model_topic -->|1| t_nuclear_and_radiation
   x_MT8_spacetime_cosmos(["Spacetime and the cosmos"])
   style x_MT8_spacetime_cosmos fill:#f6f6f6,stroke:#bcbd22,stroke-dasharray:4 3
   x_MT6_energy_heat_many_bodies(["Energy, heat and many bodies"])
@@ -89,7 +88,7 @@ flowchart TD
   x_MT5_motion_fields_forces -.->|12| t_quantum_field_theory_topic
   x_MT6_energy_heat_many_bodies -.->|11| t_quantum_information_and_computation
   t_beyond_the_standard_model -.->|11| x_MT8_spacetime_cosmos
-  t_nuclear_and_radiation -.->|10| x_MT8_spacetime_cosmos
+  t_nuclear_and_radiation -.->|11| x_MT8_spacetime_cosmos
   x_MT1_number_structure_proof -.->|9| t_quantum_information_and_computation
   x_MT5_motion_fields_forces -.->|8| t_atoms_and_spectra
   t_quantum_formalism -.->|8| x_MT8_spacetime_cosmos
@@ -141,13 +140,13 @@ flowchart TD
 | [Atoms and their light](atoms-and-spectra/README.md) | From the idea of atoms to the electron, the nucleus and the patterns of light (spectra) that atoms emit, the fingerprints that led to quantum theory. | 15 | 22 |
 | [Light, matter and lasers](light-matter-and-lasers/README.md) | How light and atoms exchange energy, leading to magnetic resonance (MRI), the maser and the laser, optical tweezers and attosecond pulses. | 10 | 23 |
 | [Cold atoms and precision measurement](cold-atoms-and-precision/README.md) | Cooling atoms with lasers to a hair above absolute zero, creating Bose-Einstein condensates, and building atomic clocks and frequency combs that measure time to astonishing precision. | 11 | 28 |
-| [Nuclear physics and radioactivity](nuclear-and-radiation/README.md) | Radioactivity, the atomic nucleus, the neutron, nuclear models, fission and fusion: the physics behind nuclear power, nuclear weapons and the energy of the stars. | 20 | 35 |
+| [Nuclear physics and radioactivity](nuclear-and-radiation/README.md) | Radioactivity, the atomic nucleus, the neutron, nuclear models, fission and fusion: the physics behind nuclear power, nuclear weapons and the energy of the stars. | 19 | 33 |
 
 ## Links to other meta-themes
 
 | Other meta-theme | Links from there into here | Links from here to there |
 |---|---|---|
-| [Spacetime and the cosmos](../MT8-spacetime-cosmos/README.md) | 24 | 65 |
+| [Spacetime and the cosmos](../MT8-spacetime-cosmos/README.md) | 24 | 67 |
 | [Energy, heat and many bodies](../MT6-energy-heat-many-bodies/README.md) | 40 | 48 |
 | [Motion, fields and forces (classical physics)](../MT5-motion-fields-forces/README.md) | 60 | 11 |
 | [Number, structure and proof](../MT1-number-structure-proof/README.md) | 37 | 2 |

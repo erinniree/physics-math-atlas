@@ -42,32 +42,38 @@ This was a shock: an object of pure geometry has entropy, so it must have hidden
 
 ## SHOULD read/watch
 
-1. **The Thermodynamics of Black Holes**. Wald, Robert M., 2001. _Living Reviews in Relativity 4, 6_. `research · survey · survey`. [DOI 10.12942/lrr-2001-6](https://doi.org/10.12942/lrr-2001-6) · [arXiv:gr-qc/9912119](https://arxiv.org/abs/gr-qc/9912119)
+1. ✅ **The Thermodynamics of Black Holes**. Wald, Robert M., 2001. _Living Reviews in Relativity 4, 6_. `research · survey · survey`. [DOI 10.12942/lrr-2001-6](https://doi.org/10.12942/lrr-2001-6) · [arXiv:gr-qc/9912119](https://arxiv.org/abs/gr-qc/9912119)
    Authoritative review of black-hole thermodynamics, from the four laws to Hawking radiation and open questions.
-2. **Microscopic Origin of the Bekenstein-Hawking Entropy**. Strominger, Andrew; Vafa, Cumrun, 1996. _Physics Letters B_. `research · paper · origin`. [link](https://arxiv.org/abs/hep-th/9601029) · [DOI 10.1016/0370-2693(96)00345-0](https://doi.org/10.1016/0370-2693%2896%2900345-0) · [arXiv:hep-th/9601029](https://arxiv.org/abs/hep-th/9601029)
+2. ✅ **Microscopic Origin of the Bekenstein-Hawking Entropy**. Strominger, Andrew; Vafa, Cumrun, 1996. _Physics Letters B_. `research · paper · origin`. [link](https://arxiv.org/abs/hep-th/9601029) · [DOI 10.1016/0370-2693(96)00345-0](https://doi.org/10.1016/0370-2693%2896%2900345-0) · [arXiv:hep-th/9601029](https://arxiv.org/abs/hep-th/9601029)
    Counts the quantum states of a black hole built from D-branes and gets exactly the entropy Bekenstein and Hawking predicted, the first microscopic explanation of black hole entropy.
-3. **GW250114: Testing Hawking's Area Law and the Kerr Nature of Black Holes**. Abbott, A. G.; LIGO, Virgo and KAGRA Collaborations, 2025. _Physical Review Letters 135, 111403_. `research · paper · milestone`. [link](https://arxiv.org/abs/2509.08054) · [arXiv:2509.08054](https://arxiv.org/abs/2509.08054)
+3. ✅ **GW250114: Testing Hawking's Area Law and the Kerr Nature of Black Holes**. Abbott, A. G.; LIGO, Virgo and KAGRA Collaborations, 2025. _Physical Review Letters 135, 111403_. `research · paper · milestone`. [link](https://arxiv.org/abs/2509.08054) · [arXiv:2509.08054](https://arxiv.org/abs/2509.08054)
    The loudest black-hole merger yet detected allowed a clean check that the final horizon area exceeds the initial areas (Hawking's area theorem) and that the remnant rings like a Kerr black hole.
 4. **General Relativity**. Wald, Robert M., 1984. _University of Chicago Press_. `grad · textbook · textbook`. ISBN [9780226870335](https://openlibrary.org/isbn/9780226870335)
    The rigorous, mathematically careful graduate standard, strongest on causal structure, singularity theorems, black holes and the initial-value problem.
-5. **Part 3 Black Holes lecture notes**. Reall, Harvey S., 2024. _University of Cambridge (DAMTP)_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/hsr1000/black_holes_lectures_2024.pdf)
+5. 🔗 **Part 3 Black Holes lecture notes**. Reall, Harvey S., 2024. _University of Cambridge (DAMTP)_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/hsr1000/black_holes_lectures_2024.pdf)
    Free Cambridge graduate notes on black holes: collapse, causal structure, Kerr, the laws of black-hole mechanics and Hawking radiation.
-6. **What Survives Inside A Black Hole?**. PBS Space Time, 2018. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=GscfuQWZFAo)
+6. ✅ **Lectures on General Relativity**. Tong, David, 2019. _University of Cambridge (DAMTP)_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/gr.html)
+   Notes building GR from geometry to the Einstein-Hilbert action, gravitational waves and black holes including the rotating Kerr solution.
+7. **Black Holes and Time Warps: Einstein's Outrageous Legacy**. Thorne, Kip S., 1994. _W. W. Norton_. `popular · popular-book · learning`. [link](https://archive.org/details/blackholestimewa0000thor_l6u6) · ISBN [9780330331623](https://openlibrary.org/isbn/9780330331623)
+   Kip Thorne's story of black-hole physics: Chandrasekhar's limit, neutron stars, spinning Kerr holes, no-hair and Hawking radiation, told through the people involved.
+8. **The Black Hole War: My Battle with Stephen Hawking to Make the World Safe for Quantum Mechanics**. Susskind, Leonard, 2008. _Little, Brown_. `popular · popular-book · learning`. [link](https://archive.org/details/blackholewarmyba0000suss) · ISBN [9780316016407](https://openlibrary.org/isbn/9780316016407)
+   Susskind's account of the information paradox, black-hole entropy and holography, the background to ER=EPR.
+9. **What Survives Inside A Black Hole?**. PBS Space Time, 2018. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=GscfuQWZFAo)
    Why a black hole keeps only mass, spin and charge (the no-hair theorem) and how that clashes with information and entropy.
-7. **The Black Hole Entropy Enigma**. PBS Space Time, 2018. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=Ab8JIzckx_M)
+10. **The Black Hole Entropy Enigma**. PBS Space Time, 2018. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=Ab8JIzckx_M)
    Tells the Bekenstein-Hawking story: why black holes must carry entropy proportional to horizon area and what that hints about quantum gravity.
-8. **The Black Hole Information Paradox**. PBS Space Time, 2018. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=9XkHBmE-N34)
+11. **The Black Hole Information Paradox**. PBS Space Time, 2018. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=9XkHBmE-N34)
    Hawking radiation and the puzzle of whether information that falls into a black hole is lost.
-9. ✅ **Particle Creation by Black Holes**. Hawking, Stephen W., 1975. _Communications in Mathematical Physics 43, 199-220_. `research · paper · origin`. [DOI 10.1007/bf02345020](https://doi.org/10.1007/bf02345020)
+12. ✅ **Particle Creation by Black Holes**. Hawking, Stephen W., 1975. _Communications in Mathematical Physics 43, 199-220_. `research · paper · origin`. [DOI 10.1007/bf02345020](https://doi.org/10.1007/bf02345020)
    The full calculation of Hawking radiation: quantum fields near a horizon produce thermal radiation at a temperature set by the black hole's mass, making Bekenstein's entropy literal.
-10. **Action integrals and partition functions in quantum gravity**. Gibbons, G. W.; Hawking, S. W., 1977. _Physical Review D_. `research · paper · origin`. [DOI 10.1103/physrevd.15.2752](https://doi.org/10.1103/physrevd.15.2752)
+13. ✅ **Action integrals and partition functions in quantum gravity**. Gibbons, G. W.; Hawking, S. W., 1977. _Physical Review D_. `research · paper · origin`. [DOI 10.1103/physrevd.15.2752](https://doi.org/10.1103/physrevd.15.2752)
    Black-hole thermodynamics from the gravitational path integral (Dirac 2025).
-11. **Black hole entropy is the Noether charge**. Wald, Robert M., 1993. _Physical Review D_. `research · paper · origin`. [DOI 10.1103/physrevd.48.r3427](https://doi.org/10.1103/physrevd.48.r3427) · [arXiv:gr-qc/9307038](https://arxiv.org/abs/gr-qc/9307038)
+14. ✅ **Black hole entropy is the Noether charge**. Wald, Robert M., 1993. _Physical Review D_. `research · paper · origin`. [DOI 10.1103/physrevd.48.r3427](https://doi.org/10.1103/physrevd.48.r3427) · [arXiv:gr-qc/9307038](https://arxiv.org/abs/gr-qc/9307038)
    Wald's general formula for black-hole entropy in any theory of gravity (Dirac 2025).
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **Black Holes: Lecture notes**. Townsend, P. K., 1997. _arXiv lecture notes (Cambridge Part III)_. `grad · lecture-notes · learning`. [link](https://arxiv.org/abs/gr-qc/9707012) · [arXiv:gr-qc/9707012](https://arxiv.org/abs/gr-qc/9707012)
+- ✅ **Black Holes: Lecture notes**. Townsend, P. K., 1997. _arXiv lecture notes (Cambridge Part III)_. `grad · lecture-notes · learning`. [link](https://arxiv.org/abs/gr-qc/9707012) · [arXiv:gr-qc/9707012](https://arxiv.org/abs/gr-qc/9707012)
 
 </details>
 

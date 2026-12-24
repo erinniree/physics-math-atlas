@@ -33,25 +33,25 @@ Logarithm tables and the slide rule were the main calculating aids of science fo
 
 1. 🔗 **Mirifici logarithmorum canonis descriptio (Description of the Wonderful Canon of Logarithms)**. Napier, John, 1614. _Andro Hart, Edinburgh_. `intro · historical-text · origin`. [link](https://archive.org/details/mirificilogarit00napi)
    Napier's announcement of logarithms with tables: a way to turn multiplication into addition. It cut the labour of astronomical and navigational calculation dramatically, and led via Briggs to base-10 logarithms and later to the number e.
-2. **MacTutor History of Mathematics: John Napier**. O'Connor, John J.; Robertson, Edmund F., 1998. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Napier/)
+2. ✅ **MacTutor History of Mathematics: John Napier**. O'Connor, John J.; Robertson, Edmund F., 1998. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Napier/)
    Napier and the invention of logarithms.
-3. **e: The Story of a Number**. Maor, Eli, 1994. _Princeton University Press_. `popular · popular-book · learning`. [link](https://archive.org/details/estoryofnumber0000maor) · ISBN [9780691033907](https://openlibrary.org/isbn/9780691033907)
+3. ✅ **e: The Story of a Number**. Maor, Eli, 1994. _Princeton University Press_. `popular · popular-book · learning`. [link](https://archive.org/details/estoryofnumber0000maor) · ISBN [9780691033907](https://openlibrary.org/isbn/9780691033907)
    How Napier's logarithms, compound interest and the area under a hyperbola led to the number e; a gentle bridge from pre-1700 calculation to calculus.
 
 ## SHOULD read/watch
 
-1. **Arithmetica logarithmica**. Briggs, Henry, 1624. _William Jones, London_. `intro · historical-text · milestone`. [link](https://archive.org/details/bim_early-english-books-1475-1640_arithmetica-logarithmica_briggs-h_1624)
+1. ✅ **Arithmetica logarithmica**. Briggs, Henry, 1624. _William Jones, London_. `intro · historical-text · milestone`. [link](https://archive.org/details/bim_early-english-books-1475-1640_arithmetica-logarithmica_briggs-h_1624)
    Briggs's tables of common (base-10) logarithms of the numbers 1 to 20,000 and 90,000 to 100,000 to fourteen places, which made logarithms the everyday calculating tool of science for 350 years.
 2. **A History of Mathematics: An Introduction (3rd ed.)**. Katz, Victor J., 2009. _Addison-Wesley / Pearson_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL1835829W) · ISBN [9780321387004](https://openlibrary.org/isbn/9780321387004)
-   The standard university textbook on the history of mathematics, covering all civilisations with real mathematics in it; the best single route from Babylon to the eve of calculus.
-3. **A Source Book in Mathematics, 1200-1800**. Struik, Dirk J., 1969. _Harvard University Press_. `undergrad · book · survey`. [link](https://archive.org/details/sourcebookinmath0000stru)
+   The standard university history of mathematics, unusually strong on Egypt, China, India and the Islamic world; it works through the actual methods (Egyptian fractions, kuttaka, chakravala, Khayyam's cubics, Fermat's tangents) so the reader can redo them.
+3. ✅ **A Source Book in Mathematics, 1200-1800**. Struik, Dirk J., 1969. _Harvard University Press_. `undergrad · book · survey`. [link](https://archive.org/details/sourcebookinmath0000stru)
    Translated excerpts of the key European texts from Fibonacci to Lagrange, including Cardano, Viète, Napier, Descartes, Fermat, Pascal and Cavalieri.
-4. **Taming the Infinite: The Story of Mathematics (US title: The Story of Mathematics)**. Stewart, Ian, 2008. _Quercus_. `popular · popular-book · learning`. [link](https://archive.org/details/taminginfinitest0000stew_x7m0)
+4. ✅ **Taming the Infinite: The Story of Mathematics (US title: The Story of Mathematics)**. Stewart, Ian, 2008. _Quercus_. `popular · popular-book · learning`. [link](https://archive.org/details/taminginfinitest0000stew_x7m0)
    A broad and well-illustrated popular history of mathematics from tally marks to chaos theory, with clear chapters on the ancient and early modern periods.
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **A Source Book in Mathematics**. Smith, David Eugene, 1929. _McGraw-Hill (Dover reprint 1959)_. `undergrad · book · survey`. [link](https://archive.org/details/sourcebookinmath0000unse_s1g5)
+- ✅ **A Source Book in Mathematics**. Smith, David Eugene, 1929. _McGraw-Hill (Dover reprint 1959)_. `undergrad · book · survey`. [link](https://archive.org/details/sourcebookinmath0000unse_s1g5)
 
 </details>
 

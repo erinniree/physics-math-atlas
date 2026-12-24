@@ -33,12 +33,13 @@ _Also linked, but not yet in the atlas:_ `spintronics`
 
 1. ✅ **Giant Magnetoresistance of (001)Fe/(001)Cr Magnetic Superlattices**. Baibich, M. N.; Broto, J. M.; Fert, A. et al., 1988. _Physical Review Letters_. `grad · paper · experiment`. [DOI 10.1103/physrevlett.61.2472](https://doi.org/10.1103/physrevlett.61.2472)
    Discovers giant magnetoresistance: stacks of nanometre magnetic layers change resistance hugely in a field because electron spin matters for conduction. It made hard-disk read heads and spintronics possible (Nobel 2007).
-2. **Enhanced magnetoresistance in layered magnetic structures with antiferromagnetic interlayer exchange**. Binasch, G.; Grünberg, Peter; Saurenbach, F. et al., 1989. _Physical Review B_. `research · paper · origin`. [DOI 10.1103/physrevb.39.4828](https://doi.org/10.1103/physrevb.39.4828)
+2. ✅ **Enhanced magnetoresistance in layered magnetic structures with antiferromagnetic interlayer exchange**. Binasch, G.; Grünberg, Peter; Saurenbach, F. et al., 1989. _Physical Review B_. `research · paper · origin`. [DOI 10.1103/physrevb.39.4828](https://doi.org/10.1103/physrevb.39.4828)
    Grünberg's independent discovery of giant magnetoresistance (Nobel 2007).
 
 ## SHOULD read/watch
 
-_None listed yet._
+1. **The 2007 Nobel Prize in Physics - Popular information (giant magnetoresistance)**. Royal Swedish Academy of Sciences, 2007. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2007/popular-information/)
+   Explains how Fert and Grünberg found that thin magnetic layers change resistance hugely with magnetic field, the effect behind modern hard-disk read heads.
 
 ---
 

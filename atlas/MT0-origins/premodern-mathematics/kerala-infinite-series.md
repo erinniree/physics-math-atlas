@@ -32,8 +32,8 @@ These results came about 250 years before Gregory, Newton and Leibniz found the 
 ## MUST read/watch
 
 1. **Mathematics in India**. Plofker, Kim, 2009. _Princeton University Press_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL12710695W) · ISBN [9780691120676](https://openlibrary.org/isbn/9780691120676)
-   The standard scholarly history of Indian mathematics from the Vedic altar geometry to the Kerala school, read in the context of Sanskrit astronomy and verse.
-2. **MacTutor History of Mathematics: Madhava of Sangamagrama**. O'Connor, John J.; Robertson, Edmund F., 2000. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Madhava/)
+   The modern scholarly-but-readable account of Indian mathematics from the Vedic period to Kerala, with the sine tables of astronomy, Aryabhata's kuttaka, Brahmagupta's rules for zero and negatives, and the chakravala method for Pell's equation.
+2. ✅ **MacTutor History of Mathematics: Madhava of Sangamagrama**. O'Connor, John J.; Robertson, Edmund F., 2000. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Madhava/)
    Madhava, founder of the Kerala school, who found infinite series for pi, sine and cosine about 250 years before Europe.
 3. **Ganita-Yukti-Bhasa (Rationales in Mathematical Astronomy) of Jyesthadeva, tr. K. V. Sarma**. Jyesthadeva; Sarma, K. V.; Ramasubramanian, K. et al., 2008. _Hindustan Book Agency / Springer_. `research · historical-text · origin`
    Malayalam text of about 1530 giving proofs of the Kerala school's infinite series for pi, sine and cosine (found by Madhava around 1400), with English translation and explanatory notes; the main evidence that these series were derived, not guessed.
@@ -41,25 +41,25 @@ These results came about 250 years before Gregory, Newton and Leibniz found the 
 ## SHOULD read/watch
 
 1. **The Crest of the Peacock: Non-European Roots of Mathematics**. Joseph, George Gheverghese, 1991. _I. B. Tauris / Penguin (3rd ed. Princeton 2011)_. `popular · popular-book · survey`. [link](https://openlibrary.org/works/OL4212351W) · ISBN [9781400836369](https://openlibrary.org/isbn/9781400836369)
-   Readable history that corrects the Europe-only story, tracing major ideas through Egypt, Mesopotamia, China, India and the Islamic world.
+   A readable survey of Egyptian, Mesopotamian, Chinese, Indian and Islamic mathematics that shows how place value, zero and negatives, indeterminate equations, sine tables and numerical root-finding grew outside Europe.
 2. **On the Hindu Quadrature of the Circle, and the infinite series of the proportion of the circumference to the diameter exhibited in the four Sastras**. Whish, Charles M., 1834. _Transactions of the Royal Asiatic Society of Great Britain and Ireland 3_. `research · paper · milestone`
    The paper that first told European scholars that Kerala astronomers had infinite series for pi long before Gregory and Leibniz.
-3. **MacTutor History of Mathematics: An overview of Indian mathematics**. O'Connor, John J.; Robertson, Edmund F., 2000. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_mathematics/)
+3. ✅ **MacTutor History of Mathematics: An overview of Indian mathematics**. O'Connor, John J.; Robertson, Edmund F., 2000. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_mathematics/)
    Overview of Indian mathematics from the Indus civilisation and the Vedic period to the Kerala school, including the debate about its transmission.
 4. **A History of Mathematics: An Introduction (3rd ed.)**. Katz, Victor J., 2009. _Addison-Wesley / Pearson_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL1835829W) · ISBN [9780321387004](https://openlibrary.org/isbn/9780321387004)
-   The standard university textbook on the history of mathematics, covering all civilisations with real mathematics in it; the best single route from Babylon to the eve of calculus.
-5. **MacTutor History of Mathematics: A history of Pi**. O'Connor, John J.; Robertson, Edmund F., 2001. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/Pi_through_the_ages/)
+   The standard university history of mathematics, unusually strong on Egypt, China, India and the Islamic world; it works through the actual methods (Egyptian fractions, kuttaka, chakravala, Khayyam's cubics, Fermat's tangents) so the reader can redo them.
+5. ✅ **MacTutor History of Mathematics: A history of Pi**. O'Connor, John J.; Robertson, Edmund F., 2001. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/Pi_through_the_ages/)
    From the Rhind papyrus and Archimedes' polygons through Liu Hui, Zu Chongzhi, Madhava and al-Kashi to the series of the 17th century.
-6. **Ideas of Calculus in Islam and India**. Katz, Victor J., 1995. _Mathematics Magazine 68(3), 163-174_. `undergrad · paper · survey`. [DOI 10.2307/2691411](https://doi.org/10.2307/2691411)
+6. ✅ **Ideas of Calculus in Islam and India**. Katz, Victor J., 1995. _Mathematics Magazine 68(3), 163-174_. `undergrad · paper · survey`. [DOI 10.2307/2691411](https://doi.org/10.2307/2691411)
    Short, readable article showing that Ibn al-Haytham summed powers of integers to find volumes and that Kerala mathematicians derived power series for sine, cosine and arctangent, both centuries before European calculus.
-7. **The Mathematics of Egypt, Mesopotamia, China, India, and Islam: A Sourcebook**. Katz, Victor J.; Imhausen, Annette; Robson, Eleanor et al., 2007. _Princeton University Press_. `undergrad · book · survey`. [link](https://archive.org/details/mathematicsofegy0000unse)
+7. ✅ **The Mathematics of Egypt, Mesopotamia, China, India, and Islam: A Sourcebook**. Katz, Victor J.; Imhausen, Annette; Robson, Eleanor et al., 2007. _Princeton University Press_. `undergrad · book · survey`. [link](https://archive.org/details/mathematicsofegy0000unse)
    Translations of key original texts from five non-European traditions, each section edited by the leading specialist with clear introductions: the best single book for reading the sources yourself.
-8. **The Story of Maths (4-part BBC/Open University TV series)**. du Sautoy, Marcus, 2008. _BBC Four / Open University_. `popular · video · learning`. [link](https://www.open.ac.uk/library/digital-archive/video:LAAK550W)
+8. 🔒 **The Story of Maths (4-part BBC/Open University TV series)**. du Sautoy, Marcus, 2008. _BBC Four / Open University_. `popular · video · learning`. [link](https://www.open.ac.uk/library/digital-archive/video:LAAK550W)
    Four hour-long programmes; the first three (The Language of the Universe, The Genius of the East, The Frontiers of Space) cover Egypt, Mesopotamia, Greece, China, India, the Islamic world and 17th-century Europe: the best video overview of this whole sweep.
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **Tantrasangraha**. Nilakantha Somayaji, 1500. _Sanskrit astronomical treatise (Whish collection manuscript, archive.org)_. `research · historical-text · origin`. [link](https://archive.org/details/raswhishNA-131)
+- 🔗 **Tantrasangraha**. Nilakantha Somayaji, 1500. _Sanskrit astronomical treatise (Whish collection manuscript, archive.org)_. `research · historical-text · origin`. [link](https://archive.org/details/raswhishNA-131)
 
 </details>
 

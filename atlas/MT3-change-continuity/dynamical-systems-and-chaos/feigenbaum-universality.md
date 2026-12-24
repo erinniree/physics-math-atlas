@@ -36,9 +36,9 @@ Feigenbaum showed chaos has precise, predictable laws, explained by the renormal
 
 ## SHOULD read/watch
 
-1. **Period doubling cascade in mercury, a quantitative measurement**. Libchaber, Albert; Laroche, C.; Fauve, Stéphan, 1982. _Journal de Physique Lettres 43_. `research · experiment · milestone`. [DOI 10.1051/jphyslet:01982004307021100](https://doi.org/10.1051/jphyslet:01982004307021100)
+1. ✅ **Period doubling cascade in mercury, a quantitative measurement**. Libchaber, Albert; Laroche, C.; Fauve, Stéphan, 1982. _Journal de Physique Lettres 43_. `research · experiment · milestone`. [DOI 10.1051/jphyslet:01982004307021100](https://doi.org/10.1051/jphyslet:01982004307021100)
    A convection experiment in liquid mercury showed the period-doubling route to chaos with the rate predicted by Feigenbaum, confirming that universality is real physics; Libchaber and Feigenbaum shared the 1986 Wolf Prize.
-2. **This equation will change how you see the world (the logistic map)**. Veritasium (Muller, Derek), 2020. _YouTube_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=ovJcsL7vyrk)
+2. ✅ **This equation will change how you see the world (the logistic map)**. Veritasium (Muller, Derek), 2020. _YouTube_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=ovJcsL7vyrk)
    A popular video on the logistic map, period doubling and Feigenbaum's constant, including its appearance in real experiments.
 3. **Nonlinear Dynamics and Chaos**. Strogatz, Steven H., 1994. _Addison-Wesley / Westview_. `undergrad · textbook · textbook`. ISBN [9780201543445](https://openlibrary.org/isbn/9780201543445)
    The best first textbook on the subject: geometric, picture-driven and full of real applications, from fixed points and bifurcations to the Lorenz equations, the logistic map and fractals, needing only calculus.

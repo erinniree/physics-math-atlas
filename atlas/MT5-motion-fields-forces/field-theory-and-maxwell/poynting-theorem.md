@@ -40,7 +40,7 @@ Poynting (1884) showed energy reaches a light bulb through the space around the 
 
 1. 🔒 **The Feynman Lectures on Physics, Volume II: Mainly Electromagnetism and Matter**. Feynman, Richard P.; Leighton, Robert B.; Sands, Matthew, 1964. _Addison-Wesley; free online edition, Caltech_. `undergrad · textbook · textbook`. [link](https://www.feynmanlectures.caltech.edu/II_toc.html)
    Electromagnetism from vector calculus to Maxwell's equations, plus elasticity, fluids and the principle of least action. Includes Feynman's celebrated lecture on least action.
-2. **Colloquium: Momentum of an Electromagnetic Wave in Dielectric Media**. Pfeifer, Robert N. C.; Nieminen, Timo A.; Heckenberg, Norman R. et al., 2007. _Reviews of Modern Physics_. `grad · survey · critique`. [DOI 10.1103/revmodphys.79.1197](https://doi.org/10.1103/revmodphys.79.1197)
+2. ✅ **Colloquium: Momentum of an Electromagnetic Wave in Dielectric Media**. Pfeifer, Robert N. C.; Nieminen, Timo A.; Heckenberg, Norman R. et al., 2007. _Reviews of Modern Physics_. `grad · survey · critique`. [DOI 10.1103/revmodphys.79.1197](https://doi.org/10.1103/revmodphys.79.1197)
    Review of the century-old Abraham-Minkowski controversy: how much momentum light carries inside glass or water, and how the two answers are reconciled.
 3. **Classical Electrodynamics (3rd ed.)**. Jackson, John David, 1999. _Wiley_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL2743722W) · ISBN [9780471309321](https://openlibrary.org/isbn/9780471309321)
    The standard graduate textbook ('Jackson') since 1962: rigorous treatment of boundary-value problems, radiation, scattering, relativity and self-force. Demanding but definitive.

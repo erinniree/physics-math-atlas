@@ -37,9 +37,9 @@ It settled ancient problems (squaring the circle is impossible) and gave the too
 
 ## SHOULD read/watch
 
-1. **Linear forms in the logarithms of algebraic numbers (III)**. Baker, Alan, 1967. _Mathematika_. `research · paper · milestone`. [DOI 10.1112/s0025579300003843](https://doi.org/10.1112/s0025579300003843)
+1. ✅ **Linear forms in the logarithms of algebraic numbers (III)**. Baker, Alan, 1967. _Mathematika_. `research · paper · milestone`. [DOI 10.1112/s0025579300003843](https://doi.org/10.1112/s0025579300003843)
    Part of Baker's series on linear forms in logarithms (begun 1966), giving effective bounds for solutions of many Diophantine equations and the class-number-one problem; Fields Medal 1970.
-2. **An Introduction to the Theory of Numbers**. Hardy, G. H.; Wright, E. M., 2008. _Oxford University Press (6th ed., revised by D. R. Heath-Brown and J. H. Silverman; 1st ed. 1938)_. `undergrad · textbook · textbook`. [link](https://india.oup.com/product/an-introduction-to-the-theory-of-numbers-sixth-edition-9780199219865) · ISBN [9780199219865](https://openlibrary.org/isbn/9780199219865)
+2. ✅ **An Introduction to the Theory of Numbers**. Hardy, G. H.; Wright, E. M., 2008. _Oxford University Press (6th ed., revised by D. R. Heath-Brown and J. H. Silverman; 1st ed. 1938)_. `undergrad · textbook · textbook`. [link](https://india.oup.com/product/an-introduction-to-the-theory-of-numbers-sixth-edition-9780199219865) · ISBN [9780199219865](https://openlibrary.org/isbn/9780199219865)
    The classic tour of elementary and analytic number theory since 1938: primes, congruences, continued fractions, partitions, transcendence; the 6th edition adds elliptic curves.
 
 ---

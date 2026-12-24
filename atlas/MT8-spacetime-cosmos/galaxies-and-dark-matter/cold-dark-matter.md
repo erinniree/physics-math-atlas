@@ -41,19 +41,27 @@ Proposed in 1982-85 (Peebles; Blumenthal, Faber, Primack and Rees; Davis, Efstat
 
 ## SHOULD read/watch
 
-1. **The evolution of large-scale structure in a universe dominated by cold dark matter**. Davis, M.; Efstathiou, G.; Frenk, C. S. et al., 1985. _The Astrophysical Journal_. `research · paper · milestone`. [DOI 10.1086/163168](https://doi.org/10.1086/163168)
+1. ✅ **The evolution of large-scale structure in a universe dominated by cold dark matter**. Davis, M.; Efstathiou, G.; Frenk, C. S. et al., 1985. _The Astrophysical Journal_. `research · paper · milestone`. [DOI 10.1086/163168](https://doi.org/10.1086/163168)
    Early computer simulations ("DEFW") showing that cold dark matter grows a cosmic web resembling the observed galaxy distribution.
-2. **Core condensation in heavy halos: a two-stage theory for galaxy formation and clustering**. White, S. D. M.; Rees, M. J., 1978. _Monthly Notices of the Royal Astronomical Society_. `research · paper · origin`. [DOI 10.1093/mnras/183.3.341](https://doi.org/10.1093/mnras/183.3.341)
+2. ✅ **Core condensation in heavy halos: a two-stage theory for galaxy formation and clustering**. White, S. D. M.; Rees, M. J., 1978. _Monthly Notices of the Royal Astronomical Society_. `research · paper · origin`. [DOI 10.1093/mnras/183.3.341](https://doi.org/10.1093/mnras/183.3.341)
    Proposed that galaxies form when gas cools and sinks at the centres of dark matter halos that grow by merging: the basic picture of modern galaxy formation.
-3. **Formation of Galaxies and Clusters of Galaxies by Self-Similar Gravitational Condensation**. Press, W. H.; Schechter, P., 1974. _The Astrophysical Journal_. `research · paper · origin`. [DOI 10.1086/152650](https://doi.org/10.1086/152650)
+3. ✅ **Formation of Galaxies and Clusters of Galaxies by Self-Similar Gravitational Condensation**. Press, W. H.; Schechter, P., 1974. _The Astrophysical Journal_. `research · paper · origin`. [DOI 10.1086/152650](https://doi.org/10.1086/152650)
    The Press-Schechter formula predicts how many collapsed objects of each mass exist at each cosmic time: a simple, still-used tool for structure formation.
-4. **The Structure of Cold Dark Matter Halos**. Navarro, Julio F.; Frenk, Carlos S.; White, Simon D. M., 1996. _The Astrophysical Journal_. `research · paper · origin`. [DOI 10.1086/177173](https://doi.org/10.1086/177173) · [arXiv:astro-ph/9508025](https://arxiv.org/abs/astro-ph/9508025)
+4. ✅ **The Structure of Cold Dark Matter Halos**. Navarro, Julio F.; Frenk, Carlos S.; White, Simon D. M., 1996. _The Astrophysical Journal_. `research · paper · origin`. [DOI 10.1086/177173](https://doi.org/10.1086/177173) · [arXiv:astro-ph/9508025](https://arxiv.org/abs/astro-ph/9508025)
    Simulations showed that dark matter halos of all sizes share one universal density profile (the NFW profile), now a standard tool.
-5. **Simulations of the formation, evolution and clustering of galaxies and quasars**. Springel, V.; et al., 2005. _Nature_. `research · paper · milestone`. [DOI 10.1038/nature03597](https://doi.org/10.1038/nature03597)
+5. ✅ **Simulations of the formation, evolution and clustering of galaxies and quasars**. Springel, V.; et al., 2005. _Nature_. `research · paper · milestone`. [DOI 10.1038/nature03597](https://doi.org/10.1038/nature03597)
    The Millennium Simulation: 10 billion particles following cold dark matter from early ripples to today's cosmic web.
-6. **Principles of Physical Cosmology**. Peebles, P. J. E., 1993. _Princeton University Press_. `grad · textbook · textbook`. ISBN [9780691019338](https://openlibrary.org/isbn/9780691019338)
+6. **The Nobel Prize in Physics 2019 - Popular science background (Peebles and cosmology)**. Royal Swedish Academy of Sciences, 2019. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2019/popular-information/)
+   Explains Peebles's theoretical framework: how ripples in the cosmic microwave background and cold dark matter grew into today's galaxies.
+7. ✅ **Lectures on Cosmology**. Tong, David, 2019. _University of Cambridge, DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/cosmo.html)
+   Undergraduate notes on the expanding universe, hot big bang and nucleosynthesis, and structure formation: Jeans instability, inflationary fluctuations, acoustic oscillations and CMB anisotropies.
+8. ✅ **ASTR 160: Frontiers and Controversies in Astrophysics**. Bailyn, Charles, 2007. _Open Yale Courses_. `intro · course · learning`. [link](https://oyc.yale.edu/astronomy/astr-160)
+   Free 24-lecture video course for non-specialists on three fast-moving frontiers: exoplanets, black holes and dark energy, with later update lectures.
+9. **The Cosmic Cocktail: Three Parts Dark Matter**. Freese, Katherine, 2014. _Princeton University Press_. `popular · popular-book · learning`
+   A dark matter researcher's accessible account of the evidence and the hunt for WIMPs, axions and other candidates.
+10. **Principles of Physical Cosmology**. Peebles, P. J. E., 1993. _Princeton University Press_. `grad · textbook · textbook`. ISBN [9780691019338](https://openlibrary.org/isbn/9780691019338)
    Peebles's comprehensive text on how the universe evolved from a hot dense state to galaxies, by the theorist who turned cosmology into a precision science.
-7. **The Sloan Digital Sky Survey: Technical Summary**. York, D. G.; et al., 2000. _The Astronomical Journal_. `research · paper · milestone`. [DOI 10.1086/301513](https://doi.org/10.1086/301513)
+11. ✅ **The Sloan Digital Sky Survey: Technical Summary**. York, D. G.; et al., 2000. _The Astronomical Journal_. `research · paper · milestone`. [DOI 10.1086/301513](https://doi.org/10.1086/301513)
    Description of the SDSS, the survey that mapped millions of galaxies and quasars in 3D and transformed the study of large-scale structure.
 
 <details><summary>Also worth a look (COULD)</summary>

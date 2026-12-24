@@ -41,7 +41,7 @@ A problem of thermodynamics and statistical mechanics became the birth of quantu
    Derives Planck's law by counting light quanta as indistinguishable particles. Einstein extended the counting to atoms and predicted that a cold gas would collapse into one state: the Bose-Einstein condensate.
 2. **An Introduction to Thermal Physics**. Schroeder, Daniel V., 2000. _Addison Wesley Longman; later Oxford University Press_. `undergrad · textbook · textbook`. ISBN [9780201380279](https://openlibrary.org/isbn/9780201380279)
    The friendliest undergraduate textbook: starts by counting microstates of simple systems, builds entropy and temperature from them, then covers engines, free energy and quantum gases.
-3. **Ueber die Energievertheilung im Emissionsspectrum eines schwarzen Körpers**. Wien, Wilhelm, 1896. _Annalen der Physik_. `undergrad · paper · milestone`. [DOI 10.1002/andp.18962940803](https://doi.org/10.1002/andp.18962940803)
+3. ✅ **Ueber die Energievertheilung im Emissionsspectrum eines schwarzen Körpers**. Wien, Wilhelm, 1896. _Annalen der Physik_. `undergrad · paper · milestone`. [DOI 10.1002/andp.18962940803](https://doi.org/10.1002/andp.18962940803)
    Wien's radiation law for hot bodies; its failure at long wavelengths forced Planck to invent energy quanta.
 
 ---

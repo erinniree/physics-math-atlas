@@ -33,7 +33,7 @@ Making Schubert's rules rigorous was Hilbert's 15th problem; the answer connects
 
 1. ✅ **Kalkül der abzählenden Geometrie**. Schubert, Hermann, 1879. _B. G. Teubner, Leipzig_. `research · historical-text · origin`. [link](https://archive.org/download/kalkulderabza00schurich/kalkulderabza00schurich.pdf) · [DOI 10.1007/978-3-642-67228-6](https://doi.org/10.1007/978-3-642-67228-6)
    Schubert's calculus for counting geometric figures (lines meeting given lines, conics tangent to given conics) by formal rules. Making it rigorous became Hilbert's 15th problem and led to modern intersection theory.
-2. **3264 and All That: A Second Course in Algebraic Geometry**. Eisenbud, David; Harris, Joe, 2016. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://www.cambridge.org/core/books/3264-and-all-that/DC062983CC5F8B7CDD37CFEBCCA5FEA4) · [DOI 10.1017/cbo9781139062046](https://doi.org/10.1017/cbo9781139062046) · ISBN [9781107017085](https://openlibrary.org/isbn/9781107017085)
+2. ✅ **3264 and All That: A Second Course in Algebraic Geometry**. Eisenbud, David; Harris, Joe, 2016. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://www.cambridge.org/core/books/3264-and-all-that/DC062983CC5F8B7CDD37CFEBCCA5FEA4) · [DOI 10.1017/cbo9781139062046](https://doi.org/10.1017/cbo9781139062046) · ISBN [9781107017085](https://openlibrary.org/isbn/9781107017085)
    Teaches intersection theory through classic counting problems, including the 3264 conics tangent to five given conics and the 27 lines. The best modern route into enumerative geometry.
 
 ## SHOULD read/watch
@@ -42,6 +42,10 @@ Making Schubert's rules rigorous was Hilbert's 15th problem; the answer connects
    Surveys how Hilbert's 15th problem on making Schubert calculus rigorous was addressed by intersection theory.
 2. ✅ **Intersection Theory**. Fulton, William, 1984. _Springer (Ergebnisse; 2nd ed 1998)_. `research · textbook · textbook`. [link](https://link.springer.com/book/10.1007/978-1-4612-1700-8) · [DOI 10.1007/978-3-662-02421-8](https://doi.org/10.1007/978-3-662-02421-8) · ISBN [9780387985497](https://openlibrary.org/isbn/9780387985497)
    The definitive foundation of intersection theory (with MacPherson), making classical counting rigorous and proving Riemann-Roch theorems; winner of the Steele Prize for exposition.
+3. **Enumerative Geometry and String Theory**. Katz, Sheldon, 2006. _American Mathematical Society (Student Mathematical Library 32)_. `undergrad · textbook · textbook`
+   An undergraduate-level book that starts with counting lines meeting other lines (Schubert calculus) and leads to Gromov-Witten invariants and mirror symmetry from string theory.
+4. **Schubert Calculus**. Kleiman, S. L.; Laksov, Dan, 1972. _American Mathematical Monthly 79_. `undergrad · paper · learning`
+   A classic expository article making Schubert's nineteenth-century enumerative calculus rigorous using the intersection theory of Grassmannians.
 
 ---
 

@@ -94,48 +94,48 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 2 | Order Out of Chaos: Man's New Dialogue with Nature — Prigogine and Stengers | 1984 | popular | popular-book | [Dissipative structures and self-organisation](dissipative-structures.md) |
 | 3 | How Nature Works: The Science of Self-Organized Criticality — Bak | 1996 | popular | popular-book | [Self-organized criticality](self-organized-criticality.md) |
 | 4 | Complexity: A Guided Tour — Mitchell | 2009 | popular | popular-book | [Emergence and complex systems](emergence.md) |
-| 5 | [The Theory of Everything](https://doi.org/10.1073/pnas.97.1.28) — Laughlin and Pines | 2000 | intro | paper | [Emergence and complex systems](emergence.md) |
-| 6 | [Introduction to Complexity](https://www.complexityexplorer.org/courses/185-introduction-to-complexity) — Mitchell | 2013 | intro | course | [Emergence and complex systems](emergence.md) |
-| 7 | [Paul Langevin's 1908 paper "On the Theory of Brownian Motion"](https://doi.org/10.1119/1.18725) — Lemons and Gythiel | 1997 | undergrad | paper | [Langevin equation](langevin-equation.md) |
-| 8 | [Network Science](http://barabasi.com/networksciencebook) — Barabasi | 2016 | undergrad | textbook | [Small-world networks](small-world-networks.md), [Scale-free networks and preferential attachment](scale-free-networks.md) |
+| 5 | ✅ [The Theory of Everything](https://doi.org/10.1073/pnas.97.1.28) — Laughlin and Pines | 2000 | intro | paper | [Emergence and complex systems](emergence.md) |
+| 6 | ✅ [Introduction to Complexity](https://www.complexityexplorer.org/courses/185-introduction-to-complexity) — Mitchell | 2013 | intro | course | [Emergence and complex systems](emergence.md) |
+| 7 | ✅ [Paul Langevin's 1908 paper "On the Theory of Brownian Motion"](https://doi.org/10.1119/1.18725) — Lemons and Gythiel | 1997 | undergrad | paper | [Langevin equation](langevin-equation.md) |
+| 8 | ✅ [Network Science](http://barabasi.com/networksciencebook) — Barabasi | 2016 | undergrad | textbook | [Small-world networks](small-world-networks.md), [Scale-free networks and preferential attachment](scale-free-networks.md) |
 | 9 | Stochastic Processes in Physics and Chemistry — van Kampen | 1981 | grad | textbook | [Langevin equation](langevin-equation.md) |
 | 10 | [Principles of Condensed Matter Physics](https://openlibrary.org/isbn/9780521794503) — Chaikin and Lubensky | 1995 | grad | textbook | [Onsager reciprocal relations](onsager-reciprocal-relations.md) |
-| 11 | [Stochastic thermodynamics, fluctuation theorems and molecular machines](https://doi.org/10.1088/0034-4885/75/12/126001) — Seifert | 2012 | grad | survey | [Fluctuation theorems (Jarzynski and Crooks)](fluctuation-theorems.md), [Stochastic thermodynamics](stochastic-thermodynamics.md) |
-| 12 | [Thermodynamics of information](https://doi.org/10.1038/nphys3230) — Parrondo et al. | 2015 | grad | survey | [Maxwell's demon](maxwell-demon.md), [Landauer's principle](landauer-principle.md), [Stochastic thermodynamics](stochastic-thermodynamics.md) |
-| 13 | [Uber die Entropieverminderung in einem thermodynamischen System bei Eingriffen intelligenter Wesen](https://doi.org/10.1007/BF01341281) — Szilard | 1929 | research | paper | [Maxwell's demon](maxwell-demon.md) |
+| 11 | ✅ [Stochastic thermodynamics, fluctuation theorems and molecular machines](https://doi.org/10.1088/0034-4885/75/12/126001) — Seifert | 2012 | grad | survey | [Fluctuation theorems (Jarzynski and Crooks)](fluctuation-theorems.md), [Stochastic thermodynamics](stochastic-thermodynamics.md) |
+| 12 | ✅ [Thermodynamics of information](https://doi.org/10.1038/nphys3230) — Parrondo et al. | 2015 | grad | survey | [Maxwell's demon](maxwell-demon.md), [Landauer's principle](landauer-principle.md), [Stochastic thermodynamics](stochastic-thermodynamics.md) |
+| 13 | ✅ [Uber die Entropieverminderung in einem thermodynamischen System bei Eingriffen intelligenter Wesen](https://doi.org/10.1007/BF01341281) — Szilard | 1929 | research | paper | [Maxwell's demon](maxwell-demon.md) |
 | 14 | ✅ [Reciprocal Relations in Irreversible Processes. I.](https://doi.org/10.1103/PhysRev.37.405) — Onsager | 1931 | research | paper | [Onsager reciprocal relations](onsager-reciprocal-relations.md) |
-| 15 | [Irreversibility and Generalized Noise](https://doi.org/10.1103/PhysRev.83.34) — Callen and Welton | 1951 | research | paper | [Fluctuation-dissipation theorem and linear response](fluctuation-dissipation-theorem.md) |
+| 15 | ✅ [Irreversibility and Generalized Noise](https://doi.org/10.1103/PhysRev.83.34) — Callen and Welton | 1951 | research | paper | [Fluctuation-dissipation theorem and linear response](fluctuation-dissipation-theorem.md) |
 | 16 | ✅ [The chemical basis of morphogenesis](https://doi.org/10.1098/rstb.1952.0012) — Turing | 1952 | research | paper | [Dissipative structures and self-organisation](dissipative-structures.md) |
-| 17 | [Statistical-Mechanical Theory of Irreversible Processes. I.](https://doi.org/10.1143/JPSJ.12.570) — Kubo | 1957 | research | paper | [Fluctuation-dissipation theorem and linear response](fluctuation-dissipation-theorem.md) |
+| 17 | ✅ [Statistical-Mechanical Theory of Irreversible Processes. I.](https://doi.org/10.1143/JPSJ.12.570) — Kubo | 1957 | research | paper | [Fluctuation-dissipation theorem and linear response](fluctuation-dissipation-theorem.md) |
 | 18 | ✅ [Irreversibility and Heat Generation in the Computing Process](https://doi.org/10.1147/rd.53.0183) — Landauer | 1961 | research | paper | [Landauer's principle](landauer-principle.md) |
 | 19 | Thermodynamic Theory of Structure, Stability and Fluctuations — Glansdorff and Prigogine | 1971 | research | book | [Dissipative structures and self-organisation](dissipative-structures.md) |
-| 20 | [The thermodynamics of computation - a review](https://doi.org/10.1007/BF02084158) — Bennett | 1982 | research | survey | [Maxwell's demon](maxwell-demon.md) |
-| 21 | [Dynamic Scaling of Growing Interfaces](https://doi.org/10.1103/PhysRevLett.56.889) — Kardar et al. | 1986 | research | paper | [KPZ universality of growing interfaces](kpz-universality.md) |
+| 20 | ✅ [The thermodynamics of computation - a review](https://doi.org/10.1007/BF02084158) — Bennett | 1982 | research | survey | [Maxwell's demon](maxwell-demon.md) |
+| 21 | ✅ [Dynamic Scaling of Growing Interfaces](https://doi.org/10.1103/PhysRevLett.56.889) — Kardar et al. | 1986 | research | paper | [KPZ universality of growing interfaces](kpz-universality.md) |
 | 22 | ✅ [Self-organized criticality: An explanation of the 1/f noise](https://doi.org/10.1103/PhysRevLett.59.381) — Bak et al. | 1987 | research | paper | [Self-organized criticality](self-organized-criticality.md) |
-| 23 | [Novel Type of Phase Transition in a System of Self-Driven Particles](https://doi.org/10.1103/PhysRevLett.75.1226) — Vicsek et al. | 1995 | research | paper | [Active matter and flocking](active-matter.md) |
-| 24 | [Nonequilibrium Equality for Free Energy Differences](https://doi.org/10.1103/PhysRevLett.78.2690) — Jarzynski | 1997 | research | paper | [Fluctuation theorems (Jarzynski and Crooks)](fluctuation-theorems.md) |
-| 25 | [Collective dynamics of small-world networks](https://doi.org/10.1038/30918) — Watts and Strogatz | 1998 | research | paper | [Small-world networks](small-world-networks.md) |
-| 26 | [Emergence of Scaling in Random Networks](https://doi.org/10.1126/science.286.5439.509) — Barabási and Albert | 1999 | research | paper | [Scale-free networks and preferential attachment](scale-free-networks.md) |
-| 27 | [Entropy production fluctuation theorem and the nonequilibrium work relation for free energy differences](https://doi.org/10.1103/PhysRevE.60.2721) — Crooks | 1999 | research | paper | [Fluctuation theorems (Jarzynski and Crooks)](fluctuation-theorems.md) |
-| 28 | [Hydrodynamics of soft active matter](https://doi.org/10.1103/RevModPhys.85.1143) — Marchetti et al. | 2013 | research | survey | [Active matter and flocking](active-matter.md) |
+| 23 | ✅ [Novel Type of Phase Transition in a System of Self-Driven Particles](https://doi.org/10.1103/PhysRevLett.75.1226) — Vicsek et al. | 1995 | research | paper | [Active matter and flocking](active-matter.md) |
+| 24 | ✅ [Nonequilibrium Equality for Free Energy Differences](https://doi.org/10.1103/PhysRevLett.78.2690) — Jarzynski | 1997 | research | paper | [Fluctuation theorems (Jarzynski and Crooks)](fluctuation-theorems.md) |
+| 25 | ✅ [Collective dynamics of small-world networks](https://doi.org/10.1038/30918) — Watts and Strogatz | 1998 | research | paper | [Small-world networks](small-world-networks.md) |
+| 26 | ✅ [Emergence of Scaling in Random Networks](https://doi.org/10.1126/science.286.5439.509) — Barabási and Albert | 1999 | research | paper | [Scale-free networks and preferential attachment](scale-free-networks.md) |
+| 27 | ✅ [Entropy production fluctuation theorem and the nonequilibrium work relation for free energy differences](https://doi.org/10.1103/PhysRevE.60.2721) — Crooks | 1999 | research | paper | [Fluctuation theorems (Jarzynski and Crooks)](fluctuation-theorems.md) |
+| 28 | ✅ [Hydrodynamics of soft active matter](https://doi.org/10.1103/RevModPhys.85.1143) — Marchetti et al. | 2013 | research | survey | [Active matter and flocking](active-matter.md) |
 
 ## Concepts
 
 | Concept | Kind | Since | Difficulty | Status | MUST | SHOULD |
 |---|---|---|---|---|---|---|
-| [Langevin equation](langevin-equation.md) | technique | 1908 | ★★★☆☆ | settled | 2 | 3 |
+| [Langevin equation](langevin-equation.md) | technique | 1908 | ★★★☆☆ | settled | 2 | 4 |
 | [Maxwell's demon](maxwell-demon.md) | problem | 1929 | ★★☆☆☆ | settled | 3 | 6 |
 | [Onsager reciprocal relations](onsager-reciprocal-relations.md) | theorem | 1931 | ★★★★☆ | settled | 2 | 3 |
-| [Fluctuation-dissipation theorem and linear response](fluctuation-dissipation-theorem.md) | theorem | 1951 | ★★★★☆ | settled | 2 | 6 |
+| [Fluctuation-dissipation theorem and linear response](fluctuation-dissipation-theorem.md) | theorem | 1951 | ★★★★☆ | settled | 2 | 7 |
 | [Dissipative structures and self-organisation](dissipative-structures.md) | theory | 1952 | ★★★☆☆ | settled | 3 | 3 |
 | [Landauer's principle](landauer-principle.md) | law | 1961 | ★★★☆☆ | settled | 2 | 6 |
 | [Emergence and complex systems](emergence.md) | framework | 1972 | ★★☆☆☆ | active-research | 4 | 8 |
-| [KPZ universality of growing interfaces](kpz-universality.md) | law | 1986 | ★★★★★ | active-research | 1 | 3 |
+| [KPZ universality of growing interfaces](kpz-universality.md) | law | 1986 | ★★★★★ | active-research | 1 | 4 |
 | [Self-organized criticality](self-organized-criticality.md) | theory | 1987 | ★★★☆☆ | active-research | 2 | 4 |
-| [Active matter and flocking](active-matter.md) | theory | 1995 | ★★★★☆ | active-research | 2 | 2 |
+| [Active matter and flocking](active-matter.md) | theory | 1995 | ★★★★☆ | active-research | 2 | 3 |
 | [Fluctuation theorems (Jarzynski and Crooks)](fluctuation-theorems.md) | theorem | 1997 | ★★★★☆ | active-research | 3 | 7 |
 | [Small-world networks](small-world-networks.md) | discovery | 1998 | ★★☆☆☆ | settled | 2 | 5 |
 | [Scale-free networks and preferential attachment](scale-free-networks.md) | theory | 1999 | ★★☆☆☆ | active-research | 2 | 7 |
-| [Stochastic thermodynamics](stochastic-thermodynamics.md) | framework | 2012 | ★★★★☆ | active-research | 2 | 4 |
+| [Stochastic thermodynamics](stochastic-thermodynamics.md) | framework | 2012 | ★★★★☆ | active-research | 2 | 5 |
 
 **Badges.** ✅ verified: an outside database (Crossref, OpenAlex, arXiv, Open Library, YouTube) or the page itself confirmed the title · 🔗 reachable: the link opens but the title was not machine-confirmed · 🔒 the site refuses automated checks, open it yourself · ⚠️ unverified: treat as a lead, not a citation · no badge: not checked yet (or the check services did not answer; rerun `tools/verify.py --retry-failed`).

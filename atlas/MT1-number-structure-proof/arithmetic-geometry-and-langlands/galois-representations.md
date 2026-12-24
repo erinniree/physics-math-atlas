@@ -8,7 +8,7 @@ _Also known as:_ l-adic representations, Serre modularity conjecture
 |---|---|---|---|---|
 | structure | active-research | ★★★★★ | 1987 | Serre, Jean-Pierre; Deligne, Pierre; Ribet, Kenneth; Khare, Chandrashekhar; Wintenberger, Jean-Pierre |
 
-**Origin work:** [Sur les représentations modulaires de degré 2 de Gal(Q-bar/Q)](https://doi.org/10.1215/S0012-7094-87-05413-5) (Serre, 1987)
+**Origin work:** ✅ [Sur les représentations modulaires de degré 2 de Gal(Q-bar/Q)](https://doi.org/10.1215/S0012-7094-87-05413-5) (Serre, 1987)
 
 ## What it is
 
@@ -34,24 +34,24 @@ Galois representations are the 'arithmetic side' of the Langlands correspondence
 
 ## MUST read/watch
 
-1. **Sur les représentations modulaires de degré 2 de Gal(Q-bar/Q)**. Serre, Jean-Pierre, 1987. _Duke Mathematical Journal_. `research · paper · origin`. [DOI 10.1215/s0012-7094-87-05413-5](https://doi.org/10.1215/s0012-7094-87-05413-5)
+1. ✅ **Sur les représentations modulaires de degré 2 de Gal(Q-bar/Q)**. Serre, Jean-Pierre, 1987. _Duke Mathematical Journal_. `research · paper · origin`. [DOI 10.1215/s0012-7094-87-05413-5](https://doi.org/10.1215/s0012-7094-87-05413-5)
    States Serre's modularity conjecture predicting exactly which two-dimensional mod-p Galois representations come from modular forms; it framed the route to Fermat and was proved by Khare-Wintenberger.
-2. **A First Course in Modular Forms**. Diamond, Fred; Shurman, Jerry, 2005. _Springer, Graduate Texts in Mathematics 228_. `grad · textbook · textbook`. [DOI 10.1007/978-0-387-27226-9](https://doi.org/10.1007/978-0-387-27226-9)
+2. ✅ **A First Course in Modular Forms**. Diamond, Fred; Shurman, Jerry, 2005. _Springer, Graduate Texts in Mathematics 228_. `grad · textbook · textbook`. [DOI 10.1007/978-0-387-27226-9](https://doi.org/10.1007/978-0-387-27226-9)
    Builds modular forms, Hecke operators, modular curves and Galois representations up to a precise statement of the modularity theorem: the standard entry to the mathematics of Wiles's proof.
 
 ## SHOULD read/watch
 
 1. ✅ **On modular representations of Gal(Q-bar/Q) arising from modular forms**. Ribet, Kenneth A., 1990. _Inventiones mathematicae_. `research · paper · origin`. [DOI 10.1007/bf01231195](https://doi.org/10.1007/bf01231195)
    Proves Serre's 'epsilon conjecture': a counterexample to Fermat would yield a non-modular elliptic curve (the Frey curve). This reduced Fermat's Last Theorem to the Taniyama-Shimura conjecture.
-2. **Serre's modularity conjecture (I)**. Khare, Chandrashekhar; Wintenberger, Jean-Pierre, 2009. _Inventiones mathematicae_. `research · paper · milestone`. [DOI 10.1007/s00222-009-0205-7](https://doi.org/10.1007/s00222-009-0205-7)
+2. ✅ **Serre's modularity conjecture (I)**. Khare, Chandrashekhar; Wintenberger, Jean-Pierre, 2009. _Inventiones mathematicae_. `research · paper · milestone`. [DOI 10.1007/s00222-009-0205-7](https://doi.org/10.1007/s00222-009-0205-7)
    Proves Serre's modularity conjecture, a sweeping generalisation of the modularity results behind Fermat's Last Theorem.
-3. **Modular Forms and Fermat's Last Theorem**. Cornell, Gary; Silverman, Joseph H.; Stevens, Glenn, 1997. _Springer_. `research · book · survey`. [DOI 10.1007/978-1-4612-1974-3](https://doi.org/10.1007/978-1-4612-1974-3)
+3. ✅ **Modular Forms and Fermat's Last Theorem**. Cornell, Gary; Silverman, Joseph H.; Stevens, Glenn, 1997. _Springer_. `research · book · survey`. [DOI 10.1007/978-1-4612-1974-3](https://doi.org/10.1007/978-1-4612-1974-3)
    Proceedings of the 1995 Boston conference: expert expositions of every ingredient of the proof of Fermat's Last Theorem.
 4. **Fearless Symmetry: Exposing the Hidden Patterns of Numbers**. Ash, Avner; Gross, Robert, 2006. _Princeton University Press_. `popular · popular-book · learning`. ISBN [9780691124926](https://openlibrary.org/isbn/9780691124926)
    Explains Galois groups, representations and reciprocity laws for a general reader, building up to what Wiles proved and the Langlands idea.
-5. **On torsion in the cohomology of locally symmetric varieties**. Scholze, Peter, 2015. _Annals of Mathematics_. `research · paper · milestone`. [DOI 10.4007/annals.2015.182.3.3](https://doi.org/10.4007/annals.2015.182.3.3)
+5. ✅ **On torsion in the cohomology of locally symmetric varieties**. Scholze, Peter, 2015. _Annals of Mathematics_. `research · paper · milestone`. [DOI 10.4007/annals.2015.182.3.3](https://doi.org/10.4007/annals.2015.182.3.3)
    Uses perfectoid methods to attach Galois representations to torsion classes, a major new input into modularity beyond the classical setting.
-6. **Modular Elliptic Curves and Fermat's Last Theorem**. Wiles, Andrew, 1995. _Annals of Mathematics_. `research · paper · origin`. [DOI 10.2307/2118559](https://doi.org/10.2307/2118559)
+6. ✅ **Modular Elliptic Curves and Fermat's Last Theorem**. Wiles, Andrew, 1995. _Annals of Mathematics_. `research · paper · origin`. [DOI 10.2307/2118559](https://doi.org/10.2307/2118559)
    Proves that a large class of elliptic curves are 'modular' (secretly built from modular forms), which by Ribet's earlier work forces Fermat's Last Theorem to be true. It ended a 358-year hunt and launched the modern era of modularity lifting.
 
 ---

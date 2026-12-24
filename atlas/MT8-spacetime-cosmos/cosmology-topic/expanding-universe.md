@@ -35,7 +35,7 @@ It replaced the age-old picture of an eternal, unchanging cosmos with a universe
    Friedmann showed that Einstein's equations allow a universe whose size changes with time, giving the equations that every cosmology model still uses.
 2. **Un Univers homogène de masse constante et de rayon croissant rendant compte de la vitesse radiale des nébuleuses extra-galactiques**. Lemaître, Georges, 1927. _Annales de la Société Scientifique de Bruxelles_. `grad · paper · origin`
    The original French paper in which Lemaître proposed that the universe expands and that galaxy redshifts measure that expansion; it is why the law is now called the Hubble-Lemaître law.
-3. **Introduction to Cosmology (2nd edition)**. Ryden, Barbara, 2017. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://www.cambridge.org/9781107154834) · ISBN [9781107154834](https://openlibrary.org/isbn/9781107154834)
+3. 🔒 **Introduction to Cosmology (2nd edition)**. Ryden, Barbara, 2017. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://www.cambridge.org/9781107154834) · ISBN [9781107154834](https://openlibrary.org/isbn/9781107154834)
    The friendliest undergraduate cosmology textbook: expansion, the Friedmann equations, dark matter, the microwave background and inflation with only first-year mathematics. Required text for MIT 8.286.
 
 ## SHOULD read/watch
@@ -46,12 +46,12 @@ It replaced the age-old picture of an eternal, unchanging cosmos with a universe
    Nobel laureate Steven Weinberg explains what happened in the first minutes after the big bang and how the cosmic microwave background proved it.
 3. **The Day We Found the Universe**. Bartusiak, Marcia, 2009. _Pantheon_. `popular · popular-book · learning`
    History of the 1900-1930 discoveries (Leavitt, Slipher, Shapley, Hubble, Lemaître) that revealed galaxies and cosmic expansion.
-4. ✅ **A relation between distance and radial velocity among extra-galactic nebulae**. Hubble, Edwin, 1929. _Proceedings of the National Academy of Sciences_. `intro · paper · origin`. [DOI 10.1073/pnas.15.3.168](https://doi.org/10.1073/pnas.15.3.168)
-   Hubble plotted the distances of nearby galaxies against how fast they recede and found a straight line: farther galaxies flee faster. This is the observational birth of the expanding universe.
-5. **Lectures on Cosmology (Cambridge Part II)**. Tong, David, 2019. _University of Cambridge DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/cosmo.html)
-   Free, beautifully clear lecture notes (~170 pages) on the expanding universe, the hot Big Bang and structure formation.
-6. **8.286 The Early Universe (Fall 2013)**. Guth, Alan, 2013. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-286-the-early-universe-fall-2013/)
+4. ✅ **8.286 The Early Universe (Fall 2013)**. Guth, Alan, 2013. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-286-the-early-universe-fall-2013/)
    Full video lecture course by the inventor of inflation, from Newtonian cosmology and the microwave background to inflation and the multiverse; uses Ryden as textbook.
+5. ✅ **A relation between distance and radial velocity among extra-galactic nebulae**. Hubble, Edwin, 1929. _Proceedings of the National Academy of Sciences_. `intro · paper · origin`. [DOI 10.1073/pnas.15.3.168](https://doi.org/10.1073/pnas.15.3.168)
+   Hubble plotted the distances of nearby galaxies against how fast they recede and found a straight line: farther galaxies flee faster. This is the observational birth of the expanding universe.
+6. ✅ **Lectures on Cosmology (Cambridge Part II)**. Tong, David, 2019. _University of Cambridge DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/cosmo.html)
+   Free, beautifully clear lecture notes (~170 pages) on the expanding universe, the hot Big Bang and structure formation.
 
 ---
 

@@ -8,7 +8,7 @@ _Also known as:_ Teichmuller theory, moduli space of Riemann surfaces
 |---|---|---|---|---|
 | structure | active-research | ★★★★★ | 1940 | Dehn, Max; Teichmuller, Oswald; Thurston, William; Mirzakhani, Maryam |
 
-**Origin work:** [Growth of the number of simple closed geodesics on hyperbolic surfaces](https://doi.org/10.4007/annals.2008.168.97) (Mirzakhani, 2008)
+**Origin work:** ✅ [Growth of the number of simple closed geodesics on hyperbolic surfaces](https://doi.org/10.4007/annals.2008.168.97) (Mirzakhani, 2008)
 
 ## What it is
 
@@ -31,14 +31,14 @@ These objects sit where topology, hyperbolic geometry, algebraic geometry, dynam
 
 ## MUST read/watch
 
-1. **A Primer on Mapping Class Groups**. Farb, Benson; Margalit, Dan, 2011. _Princeton University Press, Princeton Mathematical Series 49_. `grad · textbook · textbook`. [link](https://zbmath.org/5960418) · ISBN [9780691147949](https://openlibrary.org/isbn/9780691147949)
+1. 🔒 **A Primer on Mapping Class Groups**. Farb, Benson; Margalit, Dan, 2011. _Princeton University Press, Princeton Mathematical Series 49_. `grad · textbook · textbook`. [link](https://zbmath.org/5960418) · ISBN [9780691147949](https://openlibrary.org/isbn/9780691147949)
    The standard textbook on mapping class groups of surfaces, the symmetries of surfaces up to deformation, including Dehn twists, Teichmuller space and Thurston's classification. Readable and full of pictures.
-2. **Growth of the number of simple closed geodesics on hyperbolic surfaces**. Mirzakhani, Maryam, 2008. _Annals of Mathematics 168_. `research · paper · milestone`. [DOI 10.4007/annals.2008.168.97](https://doi.org/10.4007/annals.2008.168.97)
+2. ✅ **Growth of the number of simple closed geodesics on hyperbolic surfaces**. Mirzakhani, Maryam, 2008. _Annals of Mathematics 168_. `research · paper · milestone`. [DOI 10.4007/annals.2008.168.97](https://doi.org/10.4007/annals.2008.168.97)
    Mirzakhani counted how many non-self-crossing closed 'straight lines' of length at most L lie on a hyperbolic surface, using volumes of moduli spaces. Part of the work for which she became the first woman to win the Fields Medal (2014).
 
 ## SHOULD read/watch
 
-1. **Three-Dimensional Geometry and Topology, Volume 1 (ed. Silvio Levy)**. Thurston, William P., 1997. _Princeton University Press, Princeton Mathematical Series 35_. `grad · textbook · textbook`. [link](https://zbmath.org/1014124) · ISBN [9780691083049](https://openlibrary.org/isbn/9780691083049)
+1. 🔒 **Three-Dimensional Geometry and Topology, Volume 1 (ed. Silvio Levy)**. Thurston, William P., 1997. _Princeton University Press, Princeton Mathematical Series 35_. `grad · textbook · textbook`. [link](https://zbmath.org/1014124) · ISBN [9780691083049](https://openlibrary.org/isbn/9780691083049)
    Thurston's own intuitive introduction to the eight geometries, hyperbolic geometry, orbifolds and how geometric structures live on 3-manifolds. Builds geometric intuition rather than formalism.
 
 ---

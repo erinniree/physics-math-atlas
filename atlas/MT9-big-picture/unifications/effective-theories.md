@@ -36,18 +36,18 @@ Effective theories explain why physics can progress without knowing the final th
 
 1. ✅ **Phenomenological Lagrangians**. Weinberg, Steven, 1979. _Physica A 96_. `research · paper · origin`. [link](https://doi.org/10.1016/0378-4371%2879%2990223-1) · [DOI 10.1016/0378-4371(79)90223-1](https://doi.org/10.1016/0378-4371%2879%2990223-1)
    Weinberg's "folk theorem": any theory consistent with the basic principles and symmetries looks, at low energy, like the most general effective theory with those symmetries; the founding statement of modern effective field theory.
-2. **Effective Field Theory**. Georgi, Howard, 1993. _Annual Review of Nuclear and Particle Science 43_. `grad · survey · survey`. [DOI 10.1146/annurev.ns.43.120193.001233](https://doi.org/10.1146/annurev.ns.43.120193.001233)
+2. ✅ **Effective Field Theory**. Georgi, Howard, 1993. _Annual Review of Nuclear and Particle Science 43_. `grad · survey · survey`. [DOI 10.1146/annurev.ns.43.120193.001233](https://doi.org/10.1146/annurev.ns.43.120193.001233)
    Explains the philosophy that each energy scale has its own effective theory, so we can do physics without knowing the final theory; a standard reference point for effective field theory.
 
 ## SHOULD read/watch
 
-1. **Effective Field Theory, Past and Future**. Weinberg, Steven, 2009. _arXiv (Proceedings of Science CD09)_. `grad · paper · survey`. [link](https://arxiv.org/abs/0908.1964) · [arXiv:0908.1964](https://arxiv.org/abs/0908.1964)
+1. ✅ **Effective Field Theory, Past and Future**. Weinberg, Steven, 2009. _arXiv (Proceedings of Science CD09)_. `grad · paper · survey`. [link](https://arxiv.org/abs/0908.1964) · [arXiv:0908.1964](https://arxiv.org/abs/0908.1964)
    Weinberg's personal history of effective field theory and his view that even the Standard Model and general relativity are probably effective theories of something deeper.
-2. **Effective Field Theory and the Fermi Surface**. Polchinski, Joseph, 1992. _TASI lectures, arXiv_. `grad · lecture-notes · learning`. [link](https://arxiv.org/abs/hep-th/9210046) · [arXiv:hep-th/9210046](https://arxiv.org/abs/hep-th/9210046)
+2. ✅ **Effective Field Theory and the Fermi Surface**. Polchinski, Joseph, 1992. _TASI lectures, arXiv_. `grad · lecture-notes · learning`. [link](https://arxiv.org/abs/hep-th/9210046) · [arXiv:hep-th/9210046](https://arxiv.org/abs/hep-th/9210046)
    Much-cited lectures showing how the effective-theory and renormalization-group way of thinking explains why metals behave simply; a bridge between particle and condensed-matter physics.
 3. ✅ **Renormalization Group and Critical Phenomena. I. Renormalization Group and the Kadanoff Scaling Picture**. Wilson, Kenneth G., 1971. _Physical Review B 4, 3174_. `research · paper · origin`. [DOI 10.1103/physrevb.4.3174](https://doi.org/10.1103/physrevb.4.3174)
    Turns Kadanoff's block-spin intuition into a working renormalization group: systems are described at ever larger scales, and critical behaviour is controlled by fixed points of this flow. Basis of the 1982 Nobel Prize.
-4. **Intertheory Relations in Physics**. Batterman, Robert, 2016. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/physics-interrelate/)
+4. ✅ **Intertheory Relations in Physics**. Batterman, Robert, 2016. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/physics-interrelate/)
    How physical theories relate across scales (Newton to Einstein, thermodynamics to statistical mechanics), and why limits between theories are often singular.
 5. **The Big Picture: On the Origins of Life, Meaning, and the Universe Itself**. Carroll, Sean, 2016. _Dutton_. `popular · popular-book · learning`
    Explains how emergent levels (people, life, chemistry) fit with the core theory of physics, using the ideas of effective theories and "poetic naturalism".

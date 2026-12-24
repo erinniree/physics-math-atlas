@@ -8,7 +8,7 @@ _Also known as:_ island formula, quantum extremal surfaces
 |---|---|---|---|---|
 | discovery | active-research | ★★★★★ | 2019 | Page, Don; Penington, Geoff; Almheiri, Ahmed; Engelhardt, Netta; Marolf, Donald; Maxfield, Henry; Maldacena, Juan |
 
-**Origin work:** [Entanglement Wedge Reconstruction and the Information Paradox](https://arxiv.org/abs/1905.08255) (Penington, 2020)
+**Origin work:** ✅ [Entanglement Wedge Reconstruction and the Information Paradox](https://arxiv.org/abs/1905.08255) (Penington, 2020)
 
 ## What it is
 
@@ -34,22 +34,22 @@ Penington and Almheiri-Engelhardt-Marolf-Maxfield (2019), explained by replica w
 
 1. ✅ **Information in Black Hole Radiation**. Page, Don, 1993. _Physical Review Letters_. `research · paper · origin`. [link](https://arxiv.org/abs/hep-th/9306083) · [DOI 10.1103/physrevlett.71.3743](https://doi.org/10.1103/physrevlett.71.3743) · [arXiv:hep-th/9306083](https://arxiv.org/abs/hep-th/9306083)
    Shows that if black hole evaporation preserves information, the entanglement of the radiation must rise then fall (the Page curve). Reproducing this curve became the test for any solution of the paradox.
-2. **Entanglement Wedge Reconstruction and the Information Paradox**. Penington, Geoff, 2020. _Journal of High Energy Physics 2020(9), 2_. `research · paper · milestone`. [link](https://arxiv.org/abs/1905.08255) · [arXiv:1905.08255](https://arxiv.org/abs/1905.08255)
+2. ✅ **Entanglement Wedge Reconstruction and the Information Paradox**. Penington, Geoff, 2020. _Journal of High Energy Physics 2020(9), 2_. `research · paper · milestone`. [link](https://arxiv.org/abs/1905.08255) · [arXiv:1905.08255](https://arxiv.org/abs/1905.08255)
    With Almheiri et al. (2019) shows that semiclassical gravity with 'quantum extremal surfaces' (islands) reproduces the Page curve, a breakthrough toward resolving the paradox.
-3. **The entropy of bulk quantum fields and the entanglement wedge of an evaporating black hole**. Almheiri, Ahmed; Engelhardt, Netta; Marolf, Donald et al., 2019. _Journal of High Energy Physics_. `research · paper · origin`. [link](https://arxiv.org/abs/1905.08762) · [DOI 10.1007/jhep12(2019)063](https://doi.org/10.1007/jhep12%282019%29063) · [arXiv:1905.08762](https://arxiv.org/abs/1905.08762)
+3. ✅ **The entropy of bulk quantum fields and the entanglement wedge of an evaporating black hole**. Almheiri, Ahmed; Engelhardt, Netta; Marolf, Donald et al., 2019. _Journal of High Energy Physics_. `research · paper · origin`. [link](https://arxiv.org/abs/1905.08762) · [DOI 10.1007/jhep12(2019)063](https://doi.org/10.1007/jhep12%282019%29063) · [arXiv:1905.08762](https://arxiv.org/abs/1905.08762)
    Simultaneously with Penington, computes the entropy of Hawking radiation with a quantum version of the Ryu-Takayanagi rule and finds the Page curve, showing information is not lost.
-4. **The entropy of Hawking radiation**. Almheiri, Ahmed; Hartman, Thomas; Maldacena, Juan et al., 2021. _Reviews of Modern Physics_. `grad · survey · survey`. [link](https://arxiv.org/abs/2006.06872) · [DOI 10.1103/revmodphys.93.035002](https://doi.org/10.1103/revmodphys.93.035002) · [arXiv:2006.06872](https://arxiv.org/abs/2006.06872)
+4. ✅ **The entropy of Hawking radiation**. Almheiri, Ahmed; Hartman, Thomas; Maldacena, Juan et al., 2021. _Reviews of Modern Physics_. `grad · survey · survey`. [link](https://arxiv.org/abs/2006.06872) · [DOI 10.1103/revmodphys.93.035002](https://doi.org/10.1103/revmodphys.93.035002) · [arXiv:2006.06872](https://arxiv.org/abs/2006.06872)
    A readable review, written for non-specialist physicists, of how the information paradox was largely resolved in 2019: islands, the Page curve and replica wormholes.
 
 ## SHOULD read/watch
 
-1. **The Page curve of Hawking radiation from semiclassical geometry**. Almheiri, Ahmed; Mahajan, Raghu; Maldacena, Juan et al., 2020. _Journal of High Energy Physics_. `research · paper · milestone`. [link](https://arxiv.org/abs/1908.10996) · [DOI 10.1007/jhep03(2020)149](https://doi.org/10.1007/jhep03%282020%29149) · [arXiv:1908.10996](https://arxiv.org/abs/1908.10996)
+1. ✅ **The Page curve of Hawking radiation from semiclassical geometry**. Almheiri, Ahmed; Mahajan, Raghu; Maldacena, Juan et al., 2020. _Journal of High Energy Physics_. `research · paper · milestone`. [link](https://arxiv.org/abs/1908.10996) · [DOI 10.1007/jhep03(2020)149](https://doi.org/10.1007/jhep03%282020%29149) · [arXiv:1908.10996](https://arxiv.org/abs/1908.10996)
    Introduces 'islands': regions inside the black hole that count as part of the radiation outside. With them, ordinary gravity calculations give the Page curve.
-2. **Replica wormholes and the black hole interior**. Penington, Geoff; Shenker, Stephen; Stanford, Douglas et al., 2019. _Journal of High Energy Physics_. `research · paper · milestone`. [link](https://arxiv.org/abs/1911.11977) · [arXiv:1911.11977](https://arxiv.org/abs/1911.11977)
+2. ✅ **Replica wormholes and the black hole interior**. Penington, Geoff; Shenker, Stephen; Stanford, Douglas et al., 2019. _Journal of High Energy Physics_. `research · paper · milestone`. [link](https://arxiv.org/abs/1911.11977) · [arXiv:1911.11977](https://arxiv.org/abs/1911.11977)
    Explains where islands come from: wormhole geometries connecting copies of the system appear in the gravitational path integral and fix the entropy count.
-3. **Replica Wormholes and the Entropy of Hawking Radiation**. Almheiri, Ahmed; Hartman, Thomas; Maldacena, Juan et al., 2019. _Journal of High Energy Physics_. `research · paper · milestone`. [link](https://arxiv.org/abs/1911.12333) · [DOI 10.1007/jhep05(2020)013](https://doi.org/10.1007/jhep05%282020%29013) · [arXiv:1911.12333](https://arxiv.org/abs/1911.12333)
+3. ✅ **Replica Wormholes and the Entropy of Hawking Radiation**. Almheiri, Ahmed; Hartman, Thomas; Maldacena, Juan et al., 2019. _Journal of High Energy Physics_. `research · paper · milestone`. [link](https://arxiv.org/abs/1911.12333) · [DOI 10.1007/jhep05(2020)013](https://doi.org/10.1007/jhep05%282020%29013) · [arXiv:1911.12333](https://arxiv.org/abs/1911.12333)
    Derives the island rule from replica wormholes in the gravitational path integral, independently of Penington et al.
-4. **The Most Famous Paradox in Physics Nears Its End (Quanta Magazine)**. Musser, George, 2020. _Quanta Magazine_. `popular · video · learning`. [link](https://www.quantamagazine.org/the-black-hole-information-paradox-comes-to-an-end-20201029/)
+4. ✅ **The Most Famous Paradox in Physics Nears Its End (Quanta Magazine)**. Musser, George, 2020. _Quanta Magazine_. `popular · video · learning`. [link](https://www.quantamagazine.org/the-black-hole-information-paradox-comes-to-an-end-20201029/)
    Clear long-form journalism on the 2019 island and replica wormhole results.
 
 ---

@@ -39,13 +39,13 @@ The predicted light-element amounts match observations and fix how much ordinary
 
 ## SHOULD read/watch
 
-1. **Expanding Universe and the Origin of Elements**. Gamow, George, 1946. _Physical Review_. `undergrad · paper · origin`. [DOI 10.1103/physrev.70.572.2](https://doi.org/10.1103/physrev.70.572.2)
+1. ✅ **Expanding Universe and the Origin of Elements**. Gamow, George, 1946. _Physical Review_. `undergrad · paper · origin`. [DOI 10.1103/physrev.70.572.2](https://doi.org/10.1103/physrev.70.572.2)
    Gamow's short letter proposing that the elements were built in the rapidly expanding, hot early universe.
-2. **On the Synthesis of Elements at Very High Temperatures**. Wagoner, R. V.; Fowler, W. A.; Hoyle, F., 1967. _The Astrophysical Journal_. `research · paper · milestone`. [DOI 10.1086/149126](https://doi.org/10.1086/149126)
+2. ✅ **On the Synthesis of Elements at Very High Temperatures**. Wagoner, R. V.; Fowler, W. A.; Hoyle, F., 1967. _The Astrophysical Journal_. `research · paper · milestone`. [DOI 10.1086/149126](https://doi.org/10.1086/149126)
    The first detailed computer calculation of the light elements made in the Big Bang, matching observed helium and deuterium.
 3. **The Early Universe**. Kolb, Edward W.; Turner, Michael S., 1990. _Addison-Wesley (Frontiers in Physics)_. `grad · textbook · textbook`
    The standard text on particle physics in the early universe: nucleosynthesis, relic particles, phase transitions and inflation.
-4. **Lectures on Cosmology (Cambridge Part II)**. Tong, David, 2019. _University of Cambridge DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/cosmo.html)
+4. ✅ **Lectures on Cosmology (Cambridge Part II)**. Tong, David, 2019. _University of Cambridge DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/cosmo.html)
    Free, beautifully clear lecture notes (~170 pages) on the expanding universe, the hot Big Bang and structure formation.
 
 ---

@@ -32,7 +32,7 @@ It is the most-used tool in the theory of curves and the model for later index t
 
 1. **Ueber die Anzahl der willkürlichen Constanten in algebraischen Functionen**. Roch, Gustav, 1865. _Journal für die reine und angewandte Mathematik 64, 372-376_. `research · historical-text · origin`
    Roch, Riemann's student, completes Riemann's inequality into an exact formula, the Riemann-Roch theorem, which counts how many independent functions with prescribed poles a curve carries.
-2. ⚠️ **Algebraic Curves: An Introduction to Algebraic Geometry**. Fulton, William, 1969. _W. A. Benjamin; free author edition 2008_. `undergrad · textbook · learning`. [link](https://dept.math.lsa.umich.edu/~wfulton/CurveBook.pdf)
+2. ⚠️ **Algebraic Curves: An Introduction to Algebraic Geometry**. Fulton, William, 1969. _W. A. Benjamin; free author edition 2008_. `undergrad · textbook · learning`
    A compact, free classic proving Bézout's theorem and Riemann-Roch for plane curves using only basic algebra. Ideal first contact with how algebra and geometry meet.
 3. ⚠️ **Algebraic Geometry (Graduate Texts in Mathematics 52)**. Hartshorne, Robin, 1977. _Springer-Verlag_. `grad · textbook · textbook`. [link](https://link.springer.com/978-0-387-90244-9) · ISBN [9780387902449](https://openlibrary.org/isbn/9780387902449)
    The classic graduate text that made Grothendieck's schemes and sheaf cohomology learnable, followed by curves and surfaces; its appendix outlines the Weil conjectures. Nearly every algebraic geometer of the last 45 years learned from it.

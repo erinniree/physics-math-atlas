@@ -43,6 +43,14 @@ The stress tensor is the common language of elasticity, fluids, geophysics and m
    Cauchy's theory of stress: at each point of a material the internal forces are described by a symmetric table of numbers, the stress tensor; the foundation of all continuum mechanics.
 2. **A Treatise on the Mathematical Theory of Elasticity**. Love, Augustus Edward Hough, 1892. _Cambridge University Press (4th ed. 1927, Dover reprint)_. `grad · textbook · milestone`. [link](https://openlibrary.org/works/OL240586W)
    The great classical synthesis of elasticity theory, including an influential historical introduction tracing the subject from Galileo, Hooke and Euler to Cauchy, Navier and Saint-Venant.
+3. ✅ **Lectures on Fluid Mechanics**. Tong, David, 2024. _University of Cambridge, DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/fluids.html)
+   Tong's free notes on fluid mechanics for physicists: ideal flow, vortices, Navier-Stokes, waves, instabilities and turbulence, with historical papers such as Reynolds 1883 hosted alongside.
+4. **Feynman Lectures Vol. II, Ch. 31: Tensors**. Feynman, Richard P.; Leighton, Robert B.; Sands, Matthew, 1964. _The Feynman Lectures on Physics (Caltech online edition)_. `undergrad · textbook · textbook`. [link](https://www.feynmanlectures.caltech.edu/II_31.html)
+   Introduces tensors via the stress tensor and polarizability, the language of continuum mechanics.
+5. **The stress tensor**. Storey, Brian, 2014. _YouTube (Brian Storey)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=uO_bW2zzrNU)
+   Clear short lecture on Cauchy's stress tensor: how forces on any surface inside a material follow from nine numbers.
+6. **Structures: Or Why Things Don't Fall Down**. Gordon, J. E., 1978. _Penguin_. `popular · popular-book · learning`
+   Classic witty popular book on stress, strain, Hooke's law and elasticity in bridges, bones and ships.
 
 ---
 

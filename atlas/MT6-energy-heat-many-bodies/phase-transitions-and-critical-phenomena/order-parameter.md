@@ -32,7 +32,7 @@ Choosing the right order parameter turns a messy many-body problem into a simple
 
 1. **On the theory of phase transitions**. Landau, Lev D., 1937. _Zhurnal Eksperimental'noi i Teoreticheskoi Fiziki 7, 19; English in Collected Papers of L. D. Landau (1965)_. `research · paper · origin`
    Describes every continuous phase transition by an order parameter and a free energy expanded in it, with symmetry dictating the allowed terms; the universal first-pass theory of transitions.
-2. **Statistical Mechanics: Entropy, Order Parameters, and Complexity**. Sethna, James P., 2006. _Oxford University Press (2nd ed. 2021); free PDF from author_. `undergrad · textbook · textbook`. [link](https://sethna.lassp.cornell.edu/statistical_mechanics_entropy_order_parameters_and_complexity) · ISBN [9780198566762](https://openlibrary.org/isbn/9780198566762)
+2. ✅ **Statistical Mechanics: Entropy, Order Parameters, and Complexity**. Sethna, James P., 2006. _Oxford University Press (2nd ed. 2021); free PDF from author_. `undergrad · textbook · textbook`. [link](https://sethna.lassp.cornell.edu/statistical_mechanics_entropy_order_parameters_and_complexity) · ISBN [9780198566762](https://openlibrary.org/isbn/9780198566762)
    Modern, broad and free: entropy as information, order parameters, critical phenomena and applications from biology to computer science.
 
 ## SHOULD read/watch

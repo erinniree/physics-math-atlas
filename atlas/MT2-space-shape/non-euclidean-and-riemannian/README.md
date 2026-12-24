@@ -68,8 +68,8 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 4 | ✅ [A comparative review of recent researches in geometry (Erlangen Programme, English translation of the 1872 Vergleichende Betrachtungen)](https://doi.org/10.1090/S0002-9904-1893-00147-X) — Klein | 1893 | undergrad | historical-text | [Klein's Erlangen programme](erlangen-program.md) |
 | 5 | 🔒 [Euclidean and Non-Euclidean Geometries: Development and History](https://zbmath.org/3461018) — Greenberg | 1974 | undergrad | textbook | [Non-Euclidean (hyperbolic and elliptic) geometry](non-euclidean-geometry.md) |
 | 6 | 🔒 [Riemannian Geometry](https://zbmath.org/52737) — do Carmo | 1992 | grad | textbook | [Riemannian geometry](riemannian-geometry.md), [Connections and parallel transport](connections-parallel-transport.md) |
-| 7 | [Introduction to Riemannian Manifolds (2nd edition)](https://doi.org/10.1007/978-3-319-91755-9) — Lee | 2018 | grad | textbook | [Riemannian geometry](riemannian-geometry.md) |
-| 8 | [Nozione di parallelismo in una varieta qualunque e conseguente specificazione geometrica della curvatura riemanniana](https://doi.org/10.1007/BF03014898) — Levi-Civita | 1917 | research | paper | [Connections and parallel transport](connections-parallel-transport.md) |
+| 7 | ✅ [Introduction to Riemannian Manifolds (2nd edition)](https://doi.org/10.1007/978-3-319-91755-9) — Lee | 2018 | grad | textbook | [Riemannian geometry](riemannian-geometry.md) |
+| 8 | ✅ [Nozione di parallelismo in una varieta qualunque e conseguente specificazione geometrica della curvatura riemanniana](https://doi.org/10.1007/BF03014898) — Levi-Civita | 1917 | research | paper | [Connections and parallel transport](connections-parallel-transport.md) |
 
 ## Concepts
 

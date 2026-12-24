@@ -8,7 +8,7 @@ _Also known as:_ neutron-star merger, kilonova, speed of gravity
 |---|---|---|---|---|
 | discovery | settled | ★★★☆☆ | 2017 | LIGO Scientific Collaboration; Virgo Collaboration |
 
-**Origin work:** [GW170817: Observation of Gravitational Waves from a Binary Neutron Star Inspiral](https://doi.org/10.1103/PhysRevLett.119.161101) (Abbott and Collaboration, 2017)
+**Origin work:** ✅ [GW170817: Observation of Gravitational Waves from a Binary Neutron Star Inspiral](https://doi.org/10.1103/PhysRevLett.119.161101) (Abbott and Collaboration, 2017)
 
 ## What it is
 
@@ -31,18 +31,18 @@ One event showed that gravitational waves travel at the speed of light (ruling o
 
 ## MUST read/watch
 
-1. **GW170817: Observation of Gravitational Waves from a Binary Neutron Star Inspiral**. Abbott, B. P.; LIGO Scientific Collaboration and Virgo Collaboration, 2017. _Physical Review Letters 119, 161101_. `research · paper · milestone`. [DOI 10.1103/physrevlett.119.161101](https://doi.org/10.1103/physrevlett.119.161101) · [arXiv:1710.05832](https://arxiv.org/abs/1710.05832)
+1. ✅ **GW170817: Observation of Gravitational Waves from a Binary Neutron Star Inspiral**. Abbott, B. P.; LIGO Scientific Collaboration and Virgo Collaboration, 2017. _Physical Review Letters 119, 161101_. `research · paper · milestone`. [DOI 10.1103/physrevlett.119.161101](https://doi.org/10.1103/physrevlett.119.161101) · [arXiv:1710.05832](https://arxiv.org/abs/1710.05832)
    First detection of two neutron stars merging, seen in gravitational waves and then by telescopes across the spectrum: proved gravitational waves travel at light speed and that such mergers forge gold and other heavy elements.
-2. **Multi-messenger Observations of a Binary Neutron Star Merger**. Abbott, B. P.; LIGO, Virgo and partner collaborations, 2017. _Astrophysical Journal Letters 848, L12_. `research · paper · milestone`. [DOI 10.3847/2041-8213/aa91c9](https://doi.org/10.3847/2041-8213/aa91c9) · [arXiv:1710.05833](https://arxiv.org/abs/1710.05833)
+2. ✅ **Multi-messenger Observations of a Binary Neutron Star Merger**. Abbott, B. P.; LIGO, Virgo and partner collaborations, 2017. _Astrophysical Journal Letters 848, L12_. `research · paper · milestone`. [DOI 10.3847/2041-8213/aa91c9](https://doi.org/10.3847/2041-8213/aa91c9) · [arXiv:1710.05833](https://arxiv.org/abs/1710.05833)
    The same merger seen by about 70 observatories in gamma rays, light and radio: a "kilonova" making heavy elements by the r-process, founding multi-messenger astronomy.
 
 ## SHOULD read/watch
 
 1. **Gravitational Waves and Gamma-Rays from a Binary Neutron Star Merger: GW170817 and GRB 170817A**. Abbott, B. P.; LIGO, Virgo, Fermi GBM and INTEGRAL, 2017. _Astrophysical Journal Letters 848, L13_. `research · paper · milestone`. [DOI 10.3847/2041-8213/aa920c](https://doi.org/10.3847/2041-8213/aa920c)
    Gamma rays arrived 1.7 seconds after gravitational waves that had travelled 130 million light-years, showing gravity and light move at the same speed to about one part in a million billion and ruling out many alternative theories.
-2. **Gravitational Waves, Volume 1: Theory and Experiments**. Maggiore, Michele, 2008. _Oxford University Press_. `grad · textbook · textbook`. [DOI 10.1093/acprof:oso/9780198570745.001.0001](https://doi.org/10.1093/acprof:oso/9780198570745.001.0001)
+2. ✅ **Gravitational Waves, Volume 1: Theory and Experiments**. Maggiore, Michele, 2008. _Oxford University Press_. `grad · textbook · textbook`. [DOI 10.1093/acprof:oso/9780198570745.001.0001](https://doi.org/10.1093/acprof:oso/9780198570745.001.0001)
    The standard graduate text on gravitational waves: how they are produced, propagate and are detected.
-3. **Physics, Astrophysics and Cosmology with Gravitational Waves**. Sathyaprakash, B. S.; Schutz, Bernard F., 2009. _Living Reviews in Relativity 12, 2_. `research · survey · survey`. [DOI 10.12942/lrr-2009-2](https://doi.org/10.12942/lrr-2009-2) · [arXiv:0903.0338](https://arxiv.org/abs/0903.0338)
+3. ✅ **Physics, Astrophysics and Cosmology with Gravitational Waves**. Sathyaprakash, B. S.; Schutz, Bernard F., 2009. _Living Reviews in Relativity 12, 2_. `research · survey · survey`. [DOI 10.12942/lrr-2009-2](https://doi.org/10.12942/lrr-2009-2) · [arXiv:0903.0338](https://arxiv.org/abs/0903.0338)
    Wide-ranging review of what gravitational waves can teach us about physics, astrophysics and cosmology, written just before the first detection.
 4. **GW170817 Timeline of Binary Neutron Star Merger Discovery**. OzGrav ARC Centre of Excellence, 2017. _YouTube (OzGrav ARC Centre of Excellence)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=xBvz5ilc8rE)
    Two-minute timeline of the 2017 neutron-star merger seen in gravitational waves, gamma rays and light.

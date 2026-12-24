@@ -37,8 +37,8 @@ Induction became a basic proof method of all mathematics and computer science an
 ## SHOULD read/watch
 
 1. **A History of Mathematics: An Introduction (3rd ed.)**. Katz, Victor J., 2009. _Addison-Wesley / Pearson_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL1835829W) · ISBN [9780321387004](https://openlibrary.org/isbn/9780321387004)
-   The standard university textbook on the history of mathematics, covering all civilisations with real mathematics in it; the best single route from Babylon to the eve of calculus.
-2. **MacTutor History of Mathematics: Blaise Pascal**. O'Connor, John J.; Robertson, Edmund F., 1996. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Pascal/)
+   The standard university history of mathematics, unusually strong on Egypt, China, India and the Islamic world; it works through the actual methods (Egyptian fractions, kuttaka, chakravala, Khayyam's cubics, Fermat's tangents) so the reader can redo them.
+2. ✅ **MacTutor History of Mathematics: Blaise Pascal**. O'Connor, John J.; Robertson, Edmund F., 1996. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Pascal/)
    Pascal's triangle, his calculating machine, his work on probability and on air pressure.
 
 ---

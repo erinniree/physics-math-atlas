@@ -37,16 +37,16 @@ It is the computational twin of Gödel’s theorem, proved with the same diagona
    Turing describes an imaginary machine that captures everything a human calculator can do, a universal machine that can simulate any other, and proves no machine can decide every mathematical question. It founded computer science.
 2. **Introduction to the Theory of Computation**. Sipser, Michael, 1996. _PWS Publishing; later Cengage_. `undergrad · textbook · textbook`. [link](https://archive.org/details/introductiontoth00sips) · ISBN [9780534947286](https://openlibrary.org/isbn/9780534947286)
    The most widely used undergraduate text on automata, Turing machines, decidability and complexity, famous for clear proof ideas before each proof.
-3. **Math’s Fundamental Flaw**. Veritasium (Muller, Derek), 2021. _YouTube_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=HeQX2HjkcNo)
+3. ✅ **Math’s Fundamental Flaw**. Veritasium (Muller, Derek), 2021. _YouTube_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=HeQX2HjkcNo)
    A 34-minute story of Cantor, Hilbert, Gödel and Turing: how the dream of a complete, consistent, decidable mathematics collapsed, told with excellent visuals.
 
 ## SHOULD read/watch
 
-1. **Turing Machines**. Stanford Encyclopedia of Philosophy, 2018. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/turing-machine/)
+1. ✅ **Turing Machines**. Stanford Encyclopedia of Philosophy, 2018. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/turing-machine/)
    Turing’s machine model, the universal machine and the halting problem, with history.
 2. **The Annotated Turing**. Petzold, Charles, 2008. _Wiley_. `intro · popular-book · learning`
    Turing’s 1936 paper reproduced line by line with patient explanations for readers without a logic background.
-3. **A Theory of Program Size Formally Identical to Information Theory**. Chaitin, Gregory J., 1975. _Journal of the ACM 22_. `research · paper · origin`. [DOI 10.1145/321892.321894](https://doi.org/10.1145/321892.321894)
+3. ✅ **A Theory of Program Size Formally Identical to Information Theory**. Chaitin, Gregory J., 1975. _Journal of the ACM 22_. `research · paper · origin`. [DOI 10.1145/321892.321894](https://doi.org/10.1145/321892.321894)
    Algorithmic information theory: measures the complexity of a string by the shortest program that prints it, and defines Chaitin’s Omega, a number whose digits are unknowable. Links incompleteness to randomness.
 
 ---

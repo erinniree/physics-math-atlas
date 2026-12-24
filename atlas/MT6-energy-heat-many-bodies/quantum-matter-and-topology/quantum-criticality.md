@@ -35,7 +35,7 @@ Quantum criticality is a leading explanation for 'strange metals' and the odd no
 
 1. **Quantum Phase Transitions**. Sachdev, Subir, 1999. _Cambridge University Press (2nd ed. 2011)_. `research · textbook · textbook`. [link](https://openlibrary.org/isbn/9781139079464) · ISBN [9781139079464](https://openlibrary.org/isbn/9781139079464)
    The defining monograph on phase transitions at zero temperature driven by quantum fluctuations.
-2. **Quantum criticality**. Coleman, Piers; Schofield, Andrew J., 2005. _Nature_. `undergrad · survey · survey`. [DOI 10.1038/nature03279](https://doi.org/10.1038/nature03279)
+2. ✅ **Quantum criticality**. Coleman, Piers; Schofield, Andrew J., 2005. _Nature_. `undergrad · survey · survey`. [DOI 10.1038/nature03279](https://doi.org/10.1038/nature03279)
    Readable review of quantum phase transitions at absolute zero and the 'strange metals' found near them.
 
 ## SHOULD read/watch

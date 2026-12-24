@@ -38,11 +38,11 @@ These results explain smoke rings, tornadoes and the lift of a wing (through cir
 
 1. ✅ **Elementary Fluid Dynamics**. Acheson, David J., 1990. _Oxford University Press (Oxford Applied Mathematics and Computing Science Series)_. `undergrad · textbook · textbook`. [DOI 10.1093/oso/9780198596608.001.0001](https://doi.org/10.1093/oso/9780198596608.001.0001)
    The friendliest rigorous introduction to fluid dynamics, full of real-world puzzles (why does a wing lift? why do vortices tilt?) and short historical notes; the best first textbook on fluids.
-2. **Lectures on Fluid Mechanics**. Tong, David, 2024. _University of Cambridge, DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/fluids.html)
+2. ✅ **Lectures on Fluid Mechanics**. Tong, David, 2024. _University of Cambridge, DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/fluids.html)
    Tong's free notes on fluid mechanics for physicists: ideal flow, vortices, Navier-Stokes, waves, instabilities and turbulence, with historical papers such as Reynolds 1883 hosted alongside.
-3. **On Vortex Motion**. Thomson, William (Lord Kelvin), 1869. _Transactions of the Royal Society of Edinburgh 25, 217-260_. `research · paper · origin`. [DOI 10.1017/s0080456800028179](https://doi.org/10.1017/s0080456800028179)
+3. ✅ **On Vortex Motion**. Thomson, William (Lord Kelvin), 1869. _Transactions of the Royal Society of Edinburgh 25, 217-260_. `research · paper · origin`. [DOI 10.1017/s0080456800028179](https://doi.org/10.1017/s0080456800028179)
    Kelvin's paper containing the circulation theorem (circulation around a loop moving with an ideal fluid never changes), written to support his idea that atoms are knotted vortex rings in the ether.
-4. **A Treatise on the Mathematical Theory of the Motion of Fluids (later Hydrodynamics)**. Lamb, Horace, 1879. _Cambridge University Press (6th ed. 1932, Dover reprint)_. `grad · textbook · milestone`. [DOI 10.5962/bhl.title.18730](https://doi.org/10.5962/bhl.title.18730)
+4. ✅ **A Treatise on the Mathematical Theory of the Motion of Fluids (later Hydrodynamics)**. Lamb, Horace, 1879. _Cambridge University Press (6th ed. 1932, Dover reprint)_. `grad · textbook · milestone`. [DOI 10.5962/bhl.title.18730](https://doi.org/10.5962/bhl.title.18730)
    The classic Victorian treatise on ideal-fluid theory, waves and vortices, revised for fifty years; the reference that generations of applied mathematicians learned from.
 
 ---

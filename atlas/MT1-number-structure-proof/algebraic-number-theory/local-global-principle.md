@@ -40,7 +40,7 @@ It made 'study each prime separately, then glue' the central strategy of number 
 
 1. **Algebraic Number Theory (Proceedings of the Brighton instructional conference)**. Cassels, J. W. S.; Fröhlich, Albrecht, 1967. _Thompson / Academic Press; London Mathematical Society reprint 2010_. `grad · textbook · textbook`. ISBN [9780950273426](https://openlibrary.org/isbn/9780950273426)
    The classic 'Cassels-Fröhlich' volume: the cohomological treatment of local and global class field theory, plus Tate's thesis and the famous exercises.
-2. **p-adic Numbers: An Introduction**. Gouvêa, Fernando Q., 1997. _Springer, Universitext (2nd ed.)_. `undergrad · textbook · textbook`. [DOI 10.1007/978-3-642-59058-0](https://doi.org/10.1007/978-3-642-59058-0)
+2. ✅ **p-adic Numbers: An Introduction**. Gouvêa, Fernando Q., 1997. _Springer, Universitext (2nd ed.)_. `undergrad · textbook · textbook`. [DOI 10.1007/978-3-642-59058-0](https://doi.org/10.1007/978-3-642-59058-0)
    The friendliest introduction to p-adic numbers, with motivation from the local-global principle and lots of exercises.
 
 ---

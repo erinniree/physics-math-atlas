@@ -67,10 +67,10 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 3 | Probability and Measure (3rd edition) — Billingsley | 1995 | grad | textbook | [Probability theory on Kolmogorov's axioms](probability-theory.md) |
 | 4 | Large Deviations Techniques and Applications (2nd edition) — Dembo and Zeitouni | 1998 | grad | textbook | [Large deviations](large-deviations.md) |
 | 5 | An Introduction to Random Matrices — Anderson et al. | 2010 | grad | textbook | [Random matrix theory](random-matrix-theory.md) |
-| 6 | [Probability: Theory and Examples (5th edition)](https://sites.math.duke.edu/~rtd/PTE/pte.html) — Durrett | 2019 | grad | textbook | [Probability theory on Kolmogorov's axioms](probability-theory.md), [Martingales](martingales.md) |
+| 6 | ✅ [Probability: Theory and Examples (5th edition)](https://sites.math.duke.edu/~rtd/PTE/pte.html) — Durrett | 2019 | grad | textbook | [Probability theory on Kolmogorov's axioms](probability-theory.md), [Martingales](martingales.md) |
 | 7 | Stochastic Processes — Doob | 1953 | research | textbook | [Martingales](martingales.md) |
 | 8 | ✅ [Characteristic Vectors of Bordered Matrices With Infinite Dimensions](https://doi.org/10.2307/1970079) — Wigner | 1955 | research | paper | [Random matrix theory](random-matrix-theory.md) |
-| 9 | [Statistical Theory of the Energy Levels of Complex Systems. I](https://doi.org/10.1063/1.1703773) — Dyson | 1962 | research | paper | [Random matrix theory](random-matrix-theory.md) |
+| 9 | ✅ [Statistical Theory of the Energy Levels of Complex Systems. I](https://doi.org/10.1063/1.1703773) — Dyson | 1962 | research | paper | [Random matrix theory](random-matrix-theory.md) |
 | 10 | ✅ [Asymptotic probabilities and differential equations](https://doi.org/10.1002/cpa.3160190303) — Varadhan | 1966 | research | paper | [Large deviations](large-deviations.md) |
 
 ## Concepts
@@ -79,7 +79,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 |---|---|---|---|---|---|---|
 | [Probability theory on Kolmogorov's axioms](probability-theory.md) | framework | 1933 | ★★★★☆ | settled | 3 | 21 |
 | [Martingales](martingales.md) | structure | 1953 | ★★★★☆ | settled | 3 | 4 |
-| [Random matrix theory](random-matrix-theory.md) | theory | 1955 | ★★★★☆ | active-research | 3 | 5 |
-| [Large deviations](large-deviations.md) | theory | 1966 | ★★★★☆ | settled | 2 | 2 |
+| [Random matrix theory](random-matrix-theory.md) | theory | 1955 | ★★★★☆ | active-research | 3 | 8 |
+| [Large deviations](large-deviations.md) | theory | 1966 | ★★★★☆ | settled | 2 | 5 |
 
 **Badges.** ✅ verified: an outside database (Crossref, OpenAlex, arXiv, Open Library, YouTube) or the page itself confirmed the title · 🔗 reachable: the link opens but the title was not machine-confirmed · 🔒 the site refuses automated checks, open it yourself · ⚠️ unverified: treat as a lead, not a citation · no badge: not checked yet (or the check services did not answer; rerun `tools/verify.py --retry-failed`).

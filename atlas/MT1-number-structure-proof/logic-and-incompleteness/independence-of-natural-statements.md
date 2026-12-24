@@ -32,13 +32,13 @@ _Nothing listed yet._
 
 1. ✅ **A Mathematical Incompleteness in Peano Arithmetic**. Paris, Jeff; Harrington, Leo, 1977. _Handbook of Mathematical Logic (North-Holland)_. `research · paper · milestone`. [link](https://doi.org/10.1016/S0049-237X%2808%2971130-3) · [DOI 10.1016/s0049-237x(08)71130-3](https://doi.org/10.1016/s0049-237x%2808%2971130-3)
    The Paris–Harrington theorem: a natural variant of Ramsey’s combinatorial theorem is true but unprovable in Peano arithmetic. The first "natural" example of Gödel incompleteness.
-2. **Accessible Independence Results for Peano Arithmetic**. Kirby, Laurie; Paris, Jeff, 1982. _Bulletin of the London Mathematical Society 14_. `research · paper · milestone`. [DOI 10.1112/blms/14.4.285](https://doi.org/10.1112/blms/14.4.285)
+2. ✅ **Accessible Independence Results for Peano Arithmetic**. Kirby, Laurie; Paris, Jeff, 1982. _Bulletin of the London Mathematical Society 14_. `research · paper · milestone`. [DOI 10.1112/blms/14.4.285](https://doi.org/10.1112/blms/14.4.285)
    Shows that simple-sounding facts, such as that Hercules always kills the Hydra or that Goodstein sequences always return to zero, are true but unprovable in ordinary arithmetic. Gödel’s incompleteness made concrete.
 
 ## SHOULD read/watch
 
-1. **An Introduction to Gödel’s Theorems (2nd ed.)**. Smith, Peter, 2013. _Cambridge University Press_. `undergrad · textbook · textbook`. [DOI 10.1017/cbo9781139149105](https://doi.org/10.1017/cbo9781139149105)
-   The clearest full textbook treatment of the incompleteness theorems for students, with careful proofs and discussion.
+1. ✅ **An Introduction to Gödel’s Theorems (2nd ed.)**. Smith, Peter, 2013. _Cambridge University Press_. `undergrad · textbook · textbook`. [DOI 10.1017/cbo9781139149105](https://doi.org/10.1017/cbo9781139149105)
+   The standard undergraduate textbook on incompleteness, including a clear treatment of Tarski's definition of truth and his undefinability theorem.
 
 ---
 

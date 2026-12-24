@@ -8,7 +8,7 @@ _Also known as:_ Huang's theorem, Boolean function complexity measures
 |---|---|---|---|---|
 | theorem | settled | ★★★★☆ | 2019 | Nisan, Noam; Szegedy, Mario; Huang, Hao |
 
-**Origin work:** [Induced subgraphs of hypercubes and a proof of the Sensitivity Conjecture](https://doi.org/10.4007/annals.2019.190.3.6) (Huang, 2019)
+**Origin work:** ✅ [Induced subgraphs of hypercubes and a proof of the Sensitivity Conjecture](https://doi.org/10.4007/annals.2019.190.3.6) (Huang, 2019)
 
 ## What it is
 
@@ -30,13 +30,15 @@ Open since Nisan and Szegedy's work around 1992, it resisted many experts until 
 
 ## MUST read/watch
 
-1. **Induced subgraphs of hypercubes and a proof of the Sensitivity Conjecture**. Huang, Hao, 2019. _Annals of Mathematics_. `research · paper · milestone`. [DOI 10.4007/annals.2019.190.3.6](https://doi.org/10.4007/annals.2019.190.3.6) · [arXiv:1907.00847](https://arxiv.org/abs/1907.00847)
+1. ✅ **Induced subgraphs of hypercubes and a proof of the Sensitivity Conjecture**. Huang, Hao, 2019. _Annals of Mathematics_. `research · paper · milestone`. [DOI 10.4007/annals.2019.190.3.6](https://doi.org/10.4007/annals.2019.190.3.6) · [arXiv:1907.00847](https://arxiv.org/abs/1907.00847)
    A two-page proof of a 30-year-old conjecture about how sensitive yes/no functions are to flipping single input bits, using a clever signed matrix. Celebrated as a model of a short, surprising proof.
 
 ## SHOULD read/watch
 
-1. **P =? NP**. Aaronson, Scott, 2016. _Open Problems in Mathematics (Springer)_. `grad · survey · survey`. [DOI 10.1007/978-3-319-32162-2_1](https://doi.org/10.1007/978-3-319-32162-2_1)
+1. ✅ **P =? NP**. Aaronson, Scott, 2016. _Open Problems in Mathematics (Springer)_. `grad · survey · survey`. [DOI 10.1007/978-3-319-32162-2_1](https://doi.org/10.1007/978-3-319-32162-2_1)
    A 120-page survey of what is known about P versus NP, the barriers, and the main approaches, written with unusual clarity.
+2. **Decades-Old Computer Science Conjecture Solved in Two Pages**. Erica Klarreich, 2019. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/mathematician-solves-computer-science-conjecture-in-two-pages-20190725/)
+   How Hao Huang's two-page argument about subgraphs of the cube settled the sensitivity conjecture on how Boolean functions react to flipping single input bits.
 
 ---
 

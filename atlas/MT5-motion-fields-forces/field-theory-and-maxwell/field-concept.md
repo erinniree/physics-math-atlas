@@ -39,7 +39,7 @@ The field replaced Newton-style action at a distance with a physical thing that 
 
 ## SHOULD read/watch
 
-1. **Thoughts on Ray-Vibrations**. Faraday, Michael, 1846. _Philosophical Magazine_. `research · paper · origin`. [DOI 10.1080/14786444608645431](https://doi.org/10.1080/14786444608645431)
+1. ✅ **Thoughts on Ray-Vibrations**. Faraday, Michael, 1846. _Philosophical Magazine_. `research · paper · origin`. [DOI 10.1080/14786444608645431](https://doi.org/10.1080/14786444608645431)
    Faraday's speculation that light might be vibrations of the lines of force themselves, with no ether: an intuition Maxwell later turned into mathematics.
 2. ✅ **On Physical Lines of Force (Parts I-IV)**. Maxwell, James Clerk, 1861. _Philosophical Magazine_. `research · paper · origin`. [DOI 10.1080/14786446108643033](https://doi.org/10.1080/14786446108643033)
    Maxwell's mechanical model of the ether as spinning vortices and idle wheels; along the way he invents the displacement current and first notices that the waves of his model move at the speed of light.
@@ -49,7 +49,7 @@ The field replaced Newton-style action at a distance with a physical thing that 
    Electromagnetism from vector calculus to Maxwell's equations, plus elasticity, fluids and the principle of least action. Includes Feynman's celebrated lecture on least action.
 5. ✅ **Experimental Researches in Electricity (First Series)**. Faraday, Michael, 1832. _Philosophical Transactions of the Royal Society of London_. `research · paper · origin`. [DOI 10.1098/rstl.1832.0006](https://doi.org/10.1098/rstl.1832.0006)
    Faraday's report of electromagnetic induction: a changing magnetic situation drives an electric current. It is the principle behind every generator and transformer and the start of the field idea.
-6. **Experimental Researches in Electricity, Nineteenth Series: On the Magnetization of Light**. Faraday, Michael, 1846. _Philosophical Transactions of the Royal Society of London_. `research · paper · origin`. [DOI 10.1098/rstl.1846.0001](https://doi.org/10.1098/rstl.1846.0001)
+6. ✅ **Experimental Researches in Electricity, Nineteenth Series: On the Magnetization of Light**. Faraday, Michael, 1846. _Philosophical Transactions of the Royal Society of London_. `research · paper · origin`. [DOI 10.1098/rstl.1846.0001](https://doi.org/10.1098/rstl.1846.0001)
    The Faraday effect: a magnetic field rotates the polarisation of light in glass, the first evidence linking light and magnetism.
 7. ✅ **A Treatise on Electricity and Magnetism**. Maxwell, James Clerk, 1873. _Clarendon Press, Oxford_. `research · historical-text · origin`. [link](https://archive.org/details/electricandmagne01maxwrich)
    Maxwell's two-volume synthesis of all electricity and magnetism as a field theory; predicts the pressure of light and became the bible of the 'Maxwellians' who reshaped it into today's equations.

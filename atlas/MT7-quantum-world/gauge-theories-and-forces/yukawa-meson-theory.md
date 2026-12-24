@@ -34,12 +34,12 @@ This introduced the idea that every force is the exchange of a particle, a centr
 
 1. ✅ **On the Interaction of Elementary Particles. I**. Yukawa, Hideki, 1935. _Proceedings of the Physico-Mathematical Society of Japan_. `research · paper · origin`. [DOI 10.11429/ppmsj1919.17.0_48](https://doi.org/10.11429/ppmsj1919.17.0_48)
    Proposes that the short-range force holding protons and neutrons together is carried by a new particle of intermediate mass (the meson). It explained why the nuclear force has a short range and set the pattern of forces carried by particles.
-2. **Introduction to Elementary Particles (2nd revised edition)**. Griffiths, David, 2008. _Wiley-VCH_. `undergrad · textbook · textbook`. [link](https://www.wiley-vch.de/en/areas-interest/natural-sciences/introduction-to-elementary-particles-978-3-527-40601-2) · ISBN [9783527406012](https://openlibrary.org/isbn/9783527406012)
+2. ✅ **Introduction to Elementary Particles (2nd revised edition)**. Griffiths, David, 2008. _Wiley-VCH_. `undergrad · textbook · textbook`. [link](https://www.wiley-vch.de/en/areas-interest/natural-sciences/introduction-to-elementary-particles-978-3-527-40601-2) · ISBN [9783527406012](https://openlibrary.org/isbn/9783527406012)
    The standard undergraduate introduction to particle physics, opening with a famous historical chapter on how the particle zoo was discovered and tamed, then teaching Feynman diagrams, QED, QCD and the weak force.
 
 ## SHOULD read/watch
 
-1. **Observations on the Tracks of Slow Mesons in Photographic Emulsions**. Lattes, Cesar M. G.; Muirhead, H.; Occhialini, Giuseppe P. S. et al., 1947. _Nature_. `research · experiment · milestone`. [DOI 10.1038/160453a0](https://doi.org/10.1038/160453a0)
+1. ✅ **Observations on the Tracks of Slow Mesons in Photographic Emulsions**. Lattes, Cesar M. G.; Muirhead, H.; Occhialini, Giuseppe P. S. et al., 1947. _Nature_. `research · experiment · milestone`. [DOI 10.1038/160453a0](https://doi.org/10.1038/160453a0)
    Photographic emulsions flown at mountain altitude revealed the pion decaying into the muon, identifying Yukawa's predicted nuclear-force carrier.
 2. **Inward Bound: Of Matter and Forces in the Physical World**. Pais, Abraham, 1986. _Oxford University Press_. `undergrad · survey · survey`. [link](https://archive.org/details/inwardboundofmat0000pais) · ISBN [9780198519713](https://openlibrary.org/isbn/9780198519713)
    A physicist-historian's detailed history of subatomic physics from radioactivity to the gauge theories of the 1980s.

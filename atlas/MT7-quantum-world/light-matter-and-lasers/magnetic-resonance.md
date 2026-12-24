@@ -45,13 +45,13 @@ Rabi's 1938 beam method became NMR in bulk matter (Bloch, Purcell 1946), one of 
 
 1. ✅ **A Molecular Beam Resonance Method with Separated Oscillating Fields**. Ramsey, Norman F., 1950. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.78.695](https://doi.org/10.1103/physrev.78.695)
    Probing atoms with two short, separated pulses instead of one long one gives much sharper resonances. Ramsey's method is the heart of every caesium clock and of many quantum-computing operations.
-2. **Spin Echoes**. Hahn, Erwin L., 1950. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.80.580](https://doi.org/10.1103/physrev.80.580)
+2. ✅ **Spin Echoes**. Hahn, Erwin L., 1950. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.80.580](https://doi.org/10.1103/physrev.80.580)
    Discovers that a second radio pulse can make spinning nuclei refocus and "echo", a trick at the heart of MRI and of protecting quantum bits.
 3. ✅ **Image Formation by Induced Local Interactions: Examples Employing Nuclear Magnetic Resonance**. Lauterbur, Paul C., 1973. _Nature_. `research · paper · origin`. [DOI 10.1038/242190a0](https://doi.org/10.1038/242190a0)
    Adds magnetic field gradients to NMR so the signal reveals where it came from, producing the first MRI images.
-4. **Quelques suggestions concernant la production optique et la détection optique d'une inégalité de population des niveaux de quantification spatiale des atomes**. Kastler, Alfred, 1950. _Journal de Physique et le Radium_. `grad · paper · origin`. [DOI 10.1051/jphysrad:01950001106025500](https://doi.org/10.1051/jphysrad:01950001106025500)
+4. ✅ **Quelques suggestions concernant la production optique et la détection optique d'une inégalité de population des niveaux de quantification spatiale des atomes**. Kastler, Alfred, 1950. _Journal de Physique et le Radium_. `grad · paper · origin`. [DOI 10.1051/jphysrad:01950001106025500](https://doi.org/10.1051/jphysrad:01950001106025500)
    Optical pumping: using light to push atoms into chosen quantum states, a technique behind atomic clocks, magnetometers and laser cooling.
-5. **8.421 Atomic and Optical Physics I (Spring 2014)**. Ketterle, Wolfgang, 2014. _MIT OpenCourseWare_. `grad · course · learning`. [link](https://ocw.mit.edu/courses/8-421-atomic-and-optical-physics-i-spring-2014/)
+5. ✅ **8.421 Atomic and Optical Physics I (Spring 2014)**. Ketterle, Wolfgang, 2014. _MIT OpenCourseWare_. `grad · course · learning`. [link](https://ocw.mit.edu/courses/8-421-atomic-and-optical-physics-i-spring-2014/)
    Free MIT graduate course by a BEC Nobel laureate: atoms, resonance, fine and hyperfine structure, atom-light interaction.
 
 ---

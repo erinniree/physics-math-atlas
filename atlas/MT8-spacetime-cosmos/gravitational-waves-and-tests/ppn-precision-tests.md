@@ -33,9 +33,9 @@ Developed from the 1960s to 1970s (Nordtvedt, Will and others), it turned 'testi
 
 ## MUST read/watch
 
-1. **The Confrontation between General Relativity and Experiment**. Will, Clifford M., 2014. _Living Reviews in Relativity 17, 4_. `grad · survey · survey`. [DOI 10.12942/lrr-2014-4](https://doi.org/10.12942/lrr-2014-4) · [arXiv:1403.7377](https://arxiv.org/abs/1403.7377)
+1. ✅ **The Confrontation between General Relativity and Experiment**. Will, Clifford M., 2014. _Living Reviews in Relativity 17, 4_. `grad · survey · survey`. [DOI 10.12942/lrr-2014-4](https://doi.org/10.12942/lrr-2014-4) · [arXiv:1403.7377](https://arxiv.org/abs/1403.7377)
    The standard review of every experimental test of GR, organised by the parametrized post-Newtonian (PPN) framework; shows GR has passed every test so far.
-2. **Gravity: Newtonian, Post-Newtonian, Relativistic**. Poisson, Eric; Will, Clifford M., 2014. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/cbo9781139507486](https://doi.org/10.1017/cbo9781139507486)
+2. ✅ **Gravity: Newtonian, Post-Newtonian, Relativistic**. Poisson, Eric; Will, Clifford M., 2014. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/cbo9781139507486](https://doi.org/10.1017/cbo9781139507486)
    Explains gravity as astronomers actually use it: Newton plus successive relativistic corrections, leading to tests and gravitational-wave sources.
 
 ## SHOULD read/watch
@@ -54,9 +54,9 @@ Developed from the 1960s to 1970s (Nordtvedt, Will and others), it turned 'testi
    Popular account of how GR was tested from 1919 to the 1980s, by the leading expert on such tests.
 7. **Gravitation and Cosmology: Principles and Applications of the General Theory of Relativity**. Weinberg, Steven, 1972. _John Wiley and Sons_. `grad · textbook · textbook`
    A field-theory-flavoured approach that de-emphasises geometry and stresses the equivalence principle and experiments.
-8. **Gravity Probe B: Final Results of a Space Experiment to Test General Relativity**. Everitt, C. W. F.; DeBra, D. B., 2011. _Physical Review Letters 106, 221101_. `undergrad · experiment · milestone`. [DOI 10.1103/physrevlett.106.221101](https://doi.org/10.1103/physrevlett.106.221101)
+8. ✅ **Gravity Probe B: Final Results of a Space Experiment to Test General Relativity**. Everitt, C. W. F.; DeBra, D. B., 2011. _Physical Review Letters 106, 221101_. `undergrad · experiment · milestone`. [DOI 10.1103/physrevlett.106.221101](https://doi.org/10.1103/physrevlett.106.221101)
    Gyroscopes in orbit measured both the warping of space by Earth (geodetic effect) and the dragging of space by Earth's spin (frame dragging), confirming GR.
-9. **Tests of General Relativity from Timing the Double Pulsar**. Kramer, M.; Stairs, I. H., 2006. _Science 314, 97-102_. `grad · experiment · milestone`. [DOI 10.1126/science.1132305](https://doi.org/10.1126/science.1132305)
+9. ✅ **Tests of General Relativity from Timing the Double Pulsar**. Kramer, M.; Stairs, I. H., 2006. _Science 314, 97-102_. `grad · experiment · milestone`. [DOI 10.1126/science.1132305](https://doi.org/10.1126/science.1132305)
    The only known system of two pulsars orbiting each other gives several independent GR tests at once; all agree.
 
 ---

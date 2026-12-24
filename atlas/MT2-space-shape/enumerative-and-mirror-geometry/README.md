@@ -72,26 +72,26 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
-| 1 | [The Shape of Inner Space: String Theory and the Geometry of the Universe's Hidden Dimensions](https://www.publishersweekly.com/9780465020232) — Yau and Nadis | 2010 | popular | popular-book | [Calabi-Yau manifolds](calabi-yau-manifolds.md) |
-| 2 | [3264 and All That: A Second Course in Algebraic Geometry](https://www.cambridge.org/core/books/3264-and-all-that/DC062983CC5F8B7CDD37CFEBCCA5FEA4) — Eisenbud and Harris | 2016 | grad | textbook | [Enumerative geometry](enumerative-geometry.md), [Schubert calculus and Grassmannians](schubert-calculus.md) |
+| 1 | ✅ [The Shape of Inner Space: String Theory and the Geometry of the Universe's Hidden Dimensions](https://www.publishersweekly.com/9780465020232) — Yau and Nadis | 2010 | popular | popular-book | [Calabi-Yau manifolds](calabi-yau-manifolds.md) |
+| 2 | ✅ [3264 and All That: A Second Course in Algebraic Geometry](https://www.cambridge.org/core/books/3264-and-all-that/DC062983CC5F8B7CDD37CFEBCCA5FEA4) — Eisenbud and Harris | 2016 | grad | textbook | [Enumerative geometry](enumerative-geometry.md), [Schubert calculus and Grassmannians](schubert-calculus.md) |
 | 3 | ✅ [Kalkül der abzählenden Geometrie](https://archive.org/download/kalkulderabza00schurich/kalkulderabza00schurich.pdf) — Schubert | 1879 | research | historical-text | [Enumerative geometry](enumerative-geometry.md), [Schubert calculus and Grassmannians](schubert-calculus.md) |
 | 4 | ✅ [On the Ricci curvature of a compact Kahler manifold and the complex Monge-Ampere equation, I](https://doi.org/10.1002/cpa.3160310304) — Yau | 1978 | research | paper | [Calabi-Yau manifolds](calabi-yau-manifolds.md) |
 | 5 | ✅ [A pair of Calabi-Yau manifolds as an exactly soluble superconformal theory](https://doi.org/10.1016/0550-3213%2891%2990292-6) — Candelas et al. | 1991 | research | paper | [Mirror symmetry](mirror-symmetry.md) |
-| 6 | [Enumeration of rational curves via torus actions](https://arxiv.org/abs/hep-th/9405035) — Kontsevich | 1995 | research | paper | [Gromov-Witten invariants and quantum cohomology](gromov-witten-invariants.md) |
-| 7 | [Homological algebra of mirror symmetry](https://arxiv.org/abs/alg-geom/9411018) — Kontsevich | 1995 | research | paper | [Homological mirror symmetry](homological-mirror-symmetry.md) |
-| 8 | [Mirror Symmetry is T-Duality](https://arxiv.org/abs/hep-th/9606040) — Strominger et al. | 1996 | research | paper | [SYZ conjecture (mirror symmetry as T-duality)](syz-conjecture.md) |
-| 9 | [Mirror Symmetry (Clay Mathematics Monographs 1)](https://www.claymath.org/resource/mirror-symmetry/) — Hori et al. | 2003 | research | textbook | [Gromov-Witten invariants and quantum cohomology](gromov-witten-invariants.md), [Mirror symmetry](mirror-symmetry.md), [Homological mirror symmetry](homological-mirror-symmetry.md) |
+| 6 | ✅ [Enumeration of rational curves via torus actions](https://arxiv.org/abs/hep-th/9405035) — Kontsevich | 1995 | research | paper | [Gromov-Witten invariants and quantum cohomology](gromov-witten-invariants.md) |
+| 7 | ✅ [Homological algebra of mirror symmetry](https://arxiv.org/abs/alg-geom/9411018) — Kontsevich | 1995 | research | paper | [Homological mirror symmetry](homological-mirror-symmetry.md) |
+| 8 | ✅ [Mirror Symmetry is T-Duality](https://arxiv.org/abs/hep-th/9606040) — Strominger et al. | 1996 | research | paper | [SYZ conjecture (mirror symmetry as T-duality)](syz-conjecture.md) |
+| 9 | ✅ [Mirror Symmetry (Clay Mathematics Monographs 1)](https://www.claymath.org/resource/mirror-symmetry/) — Hori et al. | 2003 | research | textbook | [Gromov-Witten invariants and quantum cohomology](gromov-witten-invariants.md), [Mirror symmetry](mirror-symmetry.md), [Homological mirror symmetry](homological-mirror-symmetry.md) |
 
 ## Concepts
 
 | Concept | Kind | Since | Difficulty | Status | MUST | SHOULD |
 |---|---|---|---|---|---|---|
 | [Enumerative geometry](enumerative-geometry.md) | theory | 1879 | ★★★★☆ | active-research | 2 | 4 |
-| [Schubert calculus and Grassmannians](schubert-calculus.md) | technique | 1879 | ★★★★☆ | settled | 2 | 2 |
+| [Schubert calculus and Grassmannians](schubert-calculus.md) | technique | 1879 | ★★★★☆ | settled | 2 | 4 |
 | [Calabi-Yau manifolds](calabi-yau-manifolds.md) | structure | 1978 | ★★★★★ | active-research | 2 | 2 |
 | [Gromov-Witten invariants and quantum cohomology](gromov-witten-invariants.md) | theory | 1985 | ★★★★★ | active-research | 2 | 6 |
 | [Mirror symmetry](mirror-symmetry.md) | discovery | 1991 | ★★★★★ | active-research | 2 | 7 |
-| [Homological mirror symmetry](homological-mirror-symmetry.md) | framework | 1994 | ★★★★★ | active-research | 2 | 3 |
-| [SYZ conjecture (mirror symmetry as T-duality)](syz-conjecture.md) | problem | 1996 | ★★★★★ | open-problem | 1 | 1 |
+| [Homological mirror symmetry](homological-mirror-symmetry.md) | framework | 1994 | ★★★★★ | active-research | 2 | 6 |
+| [SYZ conjecture (mirror symmetry as T-duality)](syz-conjecture.md) | problem | 1996 | ★★★★★ | open-problem | 1 | 2 |
 
 **Badges.** ✅ verified: an outside database (Crossref, OpenAlex, arXiv, Open Library, YouTube) or the page itself confirmed the title · 🔗 reachable: the link opens but the title was not machine-confirmed · 🔒 the site refuses automated checks, open it yourself · ⚠️ unverified: treat as a lead, not a citation · no badge: not checked yet (or the check services did not answer; rerun `tools/verify.py --retry-failed`).

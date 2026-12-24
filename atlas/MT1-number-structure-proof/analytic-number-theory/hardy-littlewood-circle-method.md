@@ -34,8 +34,8 @@ It turned additive questions such as Waring's problem and Goldbach into problems
 
 1. ✅ **Some problems of 'Partitio numerorum'; III: On the expression of a number as a sum of primes**. Hardy, G. H.; Littlewood, J. E., 1923. _Acta Mathematica_. `research · paper · origin`. [DOI 10.1007/bf02403921](https://doi.org/10.1007/bf02403921)
    Develops the circle method for Goldbach-type problems and states the precise Hardy-Littlewood conjectures for how often twin primes and other prime patterns occur.
-2. **The Hardy-Littlewood Method**. Vaughan, Robert C., 1997. _Cambridge University Press (2nd ed.)_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511470929](https://doi.org/10.1017/cbo9780511470929)
-   The standard monograph on the circle method: Waring's problem, Goldbach-type problems and Vinogradov's method.
+2. ✅ **The Hardy-Littlewood Method**. Vaughan, Robert C., 1997. _Cambridge University Press (2nd ed.)_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511470929](https://doi.org/10.1017/cbo9780511470929)
+   The standard monograph on the circle method: writing a counting problem as an integral around a circle and separating major arcs (main term) from minor arcs (error).
 
 ## SHOULD read/watch
 
@@ -43,6 +43,8 @@ It turned additive questions such as Waring's problem and Goldbach into problems
    Finds an astonishingly accurate formula for the number of ways to split a whole number into a sum, inventing the "circle method". It showed how analysis can count discrete objects.
 2. **Representation of an odd number as a sum of three primes**. Vinogradov, Ivan M., 1937. _Doklady Akademii Nauk SSSR_. `research · paper · milestone`
    Proves every sufficiently large odd number is a sum of three primes, unconditionally, using new estimates for sums over primes.
+3. **Additive Number Theory: The Classical Bases**. Nathanson, Melvyn B., 1996. _Springer (Graduate Texts in Mathematics 164)_. `undergrad · textbook · textbook`
+   A carefully paced text that proves Waring's problem with the Hardy-Littlewood circle method, Vinogradov's three-primes theorem towards Goldbach and Chen's theorem with sieve methods.
 
 ---
 

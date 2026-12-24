@@ -64,8 +64,8 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 1 | [A Radical Approach to Lebesgue's Theory of Integration](https://openlibrary.org/works/OL14861746W) — Bressoud | 2008 | undergrad | textbook | [Lebesgue integral](lebesgue-integral.md) |
 | 2 | [Real Analysis: Measure Theory, Integration, and Hilbert Spaces (Princeton Lectures in Analysis III)](https://zbmath.org/?q=an%3A1081.28001) — Stein and Shakarchi | 2005 | grad | textbook | [Lebesgue integral](lebesgue-integral.md), [Measure theory](measure-theory.md), [Lp spaces and the Riesz-Fischer theorem](lp-spaces.md) |
 | 3 | [An Introduction to Measure Theory](https://zbmath.org/?q=an%3A1231.28001) — Tao | 2011 | grad | textbook | [Measure theory](measure-theory.md) |
-| 4 | [Intégrale, longueur, aire (thèse)](https://doi.org/10.1007/BF02420592) — Lebesgue | 1902 | research | paper | [Lebesgue integral](lebesgue-integral.md), [Measure theory](measure-theory.md) |
-| 5 | [Sur les systèmes orthogonaux de fonctions](https://zbmath.org/?q=an%3A38.0420.04) — Riesz | 1907 | research | paper | [Lp spaces and the Riesz-Fischer theorem](lp-spaces.md) |
+| 4 | ✅ [Intégrale, longueur, aire (thèse)](https://doi.org/10.1007/BF02420592) — Lebesgue | 1902 | research | paper | [Lebesgue integral](lebesgue-integral.md), [Measure theory](measure-theory.md) |
+| 5 | 🔒 [Sur les systèmes orthogonaux de fonctions](https://zbmath.org/?q=an%3A38.0420.04) — Riesz | 1907 | research | paper | [Lp spaces and the Riesz-Fischer theorem](lp-spaces.md) |
 
 ## Concepts
 
@@ -73,6 +73,6 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 |---|---|---|---|---|---|---|
 | [Lebesgue integral](lebesgue-integral.md) | technique | 1902 | ★★★★☆ | settled | 3 | 5 |
 | [Measure theory](measure-theory.md) | framework | 1902 | ★★★★☆ | settled | 3 | 6 |
-| [Lp spaces and the Riesz-Fischer theorem](lp-spaces.md) | structure | 1907 | ★★★★☆ | settled | 2 | 3 |
+| [Lp spaces and the Riesz-Fischer theorem](lp-spaces.md) | structure | 1907 | ★★★★☆ | settled | 2 | 6 |
 
 **Badges.** ✅ verified: an outside database (Crossref, OpenAlex, arXiv, Open Library, YouTube) or the page itself confirmed the title · 🔗 reachable: the link opens but the title was not machine-confirmed · 🔒 the site refuses automated checks, open it yourself · ⚠️ unverified: treat as a lead, not a citation · no badge: not checked yet (or the check services did not answer; rerun `tools/verify.py --retry-failed`).

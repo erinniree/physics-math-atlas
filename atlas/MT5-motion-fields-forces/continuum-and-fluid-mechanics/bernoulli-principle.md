@@ -41,7 +41,7 @@ It explains carburettors, perfume sprayers, the shape of water jets and part of 
    Feynman's legendary first-year Caltech lectures, free online; volume I explains motion, energy, gravitation and oscillation with unmatched physical intuition, and volume II chapter 19 is a classic talk on the principle of least action.
 2. **An Introduction to Fluid Dynamics**. Batchelor, George K., 1967. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL1345783W) · ISBN [9780521098175](https://openlibrary.org/isbn/9780521098175)
    The classic graduate fluid dynamics text from the Cambridge school: careful physical derivation of the equations of viscous flow, vorticity, boundary layers and irrotational flow.
-3. **Lectures on Fluid Mechanics**. Tong, David, 2024. _University of Cambridge, DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/fluids.html)
+3. ✅ **Lectures on Fluid Mechanics**. Tong, David, 2024. _University of Cambridge, DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/fluids.html)
    Tong's free notes on fluid mechanics for physicists: ideal flow, vortices, Navier-Stokes, waves, instabilities and turbulence, with historical papers such as Reynolds 1883 hosted alongside.
 
 ---

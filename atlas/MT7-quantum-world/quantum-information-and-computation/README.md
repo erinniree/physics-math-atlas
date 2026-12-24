@@ -94,13 +94,13 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
-| 1 | [But what is quantum computing? (Grover's Algorithm)](https://www.3blue1brown.com/lessons/grover) — Sanderson | 2025 | intro | video | [Quantum computing](quantum-computation.md), [Grover's search algorithm](grover-algorithm.md) |
-| 2 | [Quantum Computing in the NISQ era and beyond](https://doi.org/10.22331/q-2018-08-06-79) — Preskill | 2018 | undergrad | paper | [Quantum supremacy and advantage experiments](quantum-advantage-experiments.md) |
-| 3 | [Experimental quantum teleportation](https://doi.org/10.1038/37539) — Bouwmeester et al. | 1997 | grad | paper | [Quantum teleportation and superdense coding](quantum-teleportation.md) |
-| 4 | [Lecture Notes for Physics 219/Computer Science 219: Quantum Computation](http://theory.caltech.edu/~preskill/ph219/) — Preskill | 1998 | grad | lecture-notes | [Quantum information theory](quantum-information.md) |
+| 1 | ✅ [But what is quantum computing? (Grover's Algorithm)](https://www.3blue1brown.com/lessons/grover) — Sanderson | 2025 | intro | video | [Quantum computing](quantum-computation.md), [Grover's search algorithm](grover-algorithm.md) |
+| 2 | ✅ [Quantum Computing in the NISQ era and beyond](https://doi.org/10.22331/q-2018-08-06-79) — Preskill | 2018 | undergrad | paper | [Quantum supremacy and advantage experiments](quantum-advantage-experiments.md) |
+| 3 | ✅ [Experimental quantum teleportation](https://doi.org/10.1038/37539) — Bouwmeester et al. | 1997 | grad | paper | [Quantum teleportation and superdense coding](quantum-teleportation.md) |
+| 4 | ⚠️ [Lecture Notes for Physics 219/Computer Science 219: Quantum Computation](https://www.preskill.caltech.edu/ph219/) — Preskill | 1998 | grad | lecture-notes | [Quantum information theory](quantum-information.md) |
 | 5 | [The Physical Implementation of Quantum Computation](https://arxiv.org/abs/quant-ph/0002077) — DiVincenzo | 2000 | grad | paper | [Physical qubit platforms](physical-qubits.md) |
-| 6 | [Quantum Computation and Quantum Information (10th Anniversary Edition)](https://doi.org/10.1017/CBO9780511976667) — Nielsen and Chuang | 2010 | grad | textbook | [Quantum information theory](quantum-information.md), [No-cloning theorem](no-cloning-theorem.md), [Quantum computing](quantum-computation.md) |
-| 7 | [Quantum cryptography: Public key distribution and coin tossing](https://doi.org/10.1016/j.tcs.2014.05.025) — Bennett and Brassard | 2014 | grad | paper | [Quantum key distribution (quantum cryptography)](quantum-key-distribution.md) |
+| 6 | ✅ [Quantum Computation and Quantum Information (10th Anniversary Edition)](https://doi.org/10.1017/CBO9780511976667) — Nielsen and Chuang | 2010 | grad | textbook | [Quantum information theory](quantum-information.md), [No-cloning theorem](no-cloning-theorem.md), [Quantum computing](quantum-computation.md) |
+| 7 | ✅ [Quantum cryptography: Public key distribution and coin tossing](https://doi.org/10.1016/j.tcs.2014.05.025) — Bennett and Brassard | 2014 | grad | paper | [Quantum key distribution (quantum cryptography)](quantum-key-distribution.md) |
 | 8 | ✅ [A single quantum cannot be cloned](https://doi.org/10.1038/299802a0) — Wootters and Zurek | 1982 | research | paper | [No-cloning theorem](no-cloning-theorem.md) |
 | 9 | ✅ [Simulating physics with computers](https://doi.org/10.1007/BF02650179) — Feynman | 1982 | research | paper | [Quantum computing](quantum-computation.md) |
 | 10 | ✅ [Energy-Level Quantization in the Zero-Voltage State of a Current-Biased Josephson Junction](https://doi.org/10.1103/PhysRevLett.55.1543) — Martinis et al. | 1985 | research | paper | [Physical qubit platforms](physical-qubits.md) |
@@ -108,13 +108,13 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 12 | ✅ [Quantum cryptography based on Bell's theorem](https://doi.org/10.1103/PhysRevLett.67.661) — Ekert | 1991 | research | paper | [Quantum key distribution (quantum cryptography)](quantum-key-distribution.md) |
 | 13 | ✅ [Teleporting an unknown quantum state via dual classical and Einstein-Podolsky-Rosen channels](https://doi.org/10.1103/PhysRevLett.70.1895) — Bennett et al. | 1993 | research | paper | [Quantum teleportation and superdense coding](quantum-teleportation.md) |
 | 14 | ✅ [Algorithms for quantum computation: discrete logarithms and factoring](https://doi.org/10.1109/SFCS.1994.365700) — Shor | 1994 | research | paper | [Shor's algorithm](shor-algorithm.md) |
-| 15 | [Quantum Computations with Cold Trapped Ions](https://doi.org/10.1103/PhysRevLett.74.4091) — Cirac and Zoller | 1995 | research | paper | [Physical qubit platforms](physical-qubits.md) |
-| 16 | [Quantum coding](https://doi.org/10.1103/PhysRevA.51.2738) — Schumacher | 1995 | research | paper | [Quantum information theory](quantum-information.md) |
-| 17 | [Scheme for reducing decoherence in quantum computer memory](https://doi.org/10.1103/PhysRevA.52.R2493) — Shor | 1995 | research | paper | [Quantum error correction and fault tolerance](quantum-error-correction.md) |
-| 18 | [A fast quantum mechanical algorithm for database search](https://doi.org/10.1145/237814.237866) — Grover | 1996 | research | paper | [Grover's search algorithm](grover-algorithm.md) |
-| 19 | [Fault-tolerant quantum computation by anyons](https://doi.org/10.1016/S0003-4916%2802%2900018-0) — Kitaev | 2003 | research | paper | [Quantum error correction and fault tolerance](quantum-error-correction.md) |
-| 20 | [Quantum supremacy using a programmable superconducting processor](https://doi.org/10.1038/s41586-019-1666-5) — Arute and al. | 2019 | research | paper | [Quantum supremacy and advantage experiments](quantum-advantage-experiments.md) |
-| 21 | [Quantum error correction below the surface code threshold](https://doi.org/10.1038/s41586-024-08449-y) — Collaborators | 2025 | research | paper | [Quantum error correction and fault tolerance](quantum-error-correction.md) |
+| 15 | ✅ [Quantum Computations with Cold Trapped Ions](https://doi.org/10.1103/PhysRevLett.74.4091) — Cirac and Zoller | 1995 | research | paper | [Physical qubit platforms](physical-qubits.md) |
+| 16 | ✅ [Quantum coding](https://doi.org/10.1103/PhysRevA.51.2738) — Schumacher | 1995 | research | paper | [Quantum information theory](quantum-information.md) |
+| 17 | ✅ [Scheme for reducing decoherence in quantum computer memory](https://doi.org/10.1103/PhysRevA.52.R2493) — Shor | 1995 | research | paper | [Quantum error correction and fault tolerance](quantum-error-correction.md) |
+| 18 | ✅ [A fast quantum mechanical algorithm for database search](https://doi.org/10.1145/237814.237866) — Grover | 1996 | research | paper | [Grover's search algorithm](grover-algorithm.md) |
+| 19 | ✅ [Fault-tolerant quantum computation by anyons](https://doi.org/10.1016/S0003-4916%2802%2900018-0) — Kitaev | 2003 | research | paper | [Quantum error correction and fault tolerance](quantum-error-correction.md) |
+| 20 | ✅ [Quantum supremacy using a programmable superconducting processor](https://doi.org/10.1038/s41586-019-1666-5) — Arute and al. | 2019 | research | paper | [Quantum supremacy and advantage experiments](quantum-advantage-experiments.md) |
+| 21 | ✅ [Quantum error correction below the surface code threshold](https://doi.org/10.1038/s41586-024-08449-y) — Collaborators | 2025 | research | paper | [Quantum error correction and fault tolerance](quantum-error-correction.md) |
 
 ## Concepts
 
@@ -126,7 +126,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | [Quantum key distribution (quantum cryptography)](quantum-key-distribution.md) | technique | 1984 | ★★★☆☆ | settled | 3 | 4 |
 | [Quantum teleportation and superdense coding](quantum-teleportation.md) | technique | 1993 | ★★★☆☆ | settled | 3 | 5 |
 | [Shor's algorithm](shor-algorithm.md) | technique | 1994 | ★★★★☆ | settled | 2 | 4 |
-| [Physical qubit platforms](physical-qubits.md) | technique | 1995 | ★★★★☆ | active-research | 3 | 9 |
+| [Physical qubit platforms](physical-qubits.md) | technique | 1995 | ★★★★☆ | active-research | 3 | 12 |
 | [Quantum error correction and fault tolerance](quantum-error-correction.md) | technique | 1995 | ★★★★☆ | active-research | 4 | 12 |
 | [Grover's search algorithm](grover-algorithm.md) | technique | 1996 | ★★★☆☆ | settled | 3 | 2 |
 | [Quantum supremacy and advantage experiments](quantum-advantage-experiments.md) | experiment | 2019 | ★★★★☆ | active-research | 2 | 6 |

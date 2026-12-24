@@ -33,8 +33,8 @@ It explains viscosity, heat conduction and the approach to equilibrium, and is s
 
 1. **Weitere Studien uber das Warmegleichgewicht unter Gasmolekulen**. Boltzmann, Ludwig, 1872. _Sitzungsberichte der Kaiserlichen Akademie der Wissenschaften Wien 66, 275-370; English in Brush, Kinetic Theory vol. 2_. `research · paper · origin`
    Introduces the Boltzmann transport equation and the H-theorem: collisions drive any gas toward the Maxwell distribution while a quantity H only decreases, a mechanical picture of the second law.
-2. **Lectures on Kinetic Theory**. Tong, David, 2012. _University of Cambridge, DAMTP_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/kinetic.html)
-   Free notes on non-equilibrium physics: Brownian motion and the Langevin and Fokker-Planck equations, the Boltzmann equation and the H-theorem, and hydrodynamics.
+2. ✅ **Lectures on Kinetic Theory**. Tong, David, 2012. _University of Cambridge, DAMTP_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/kinetic.html)
+   Notes on how macroscopic irreversible behaviour emerges: Brownian motion and the Langevin and Fokker-Planck equations, the Boltzmann equation and H-theorem, and the derivation of fluid equations.
 
 ## SHOULD read/watch
 
@@ -42,13 +42,13 @@ It explains viscosity, heat conduction and the approach to equilibrium, and is s
    Classic graduate text with strong treatment of kinetic theory, the Boltzmann equation and quantum statistical mechanics.
 2. **Statistical Physics of Particles**. Kardar, Mehran, 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL8332705W) · ISBN [9780511815898](https://openlibrary.org/isbn/9780511815898)
    Compact MIT graduate course book: thermodynamics, probability, kinetic theory with the H-theorem, ensembles and quantum gases.
-3. **Time evolution of large classical systems**. Lanford, Oscar E., 1975. _Lecture Notes in Physics 38, Springer_. `research · paper · milestone`. [DOI 10.1007/3-540-07171-7_1](https://doi.org/10.1007/3-540-07171-7_1)
+3. ✅ **Time evolution of large classical systems**. Lanford, Oscar E., 1975. _Lecture Notes in Physics 38, Springer_. `research · paper · milestone`. [DOI 10.1007/3-540-07171-7_1](https://doi.org/10.1007/3-540-07171-7_1)
    First rigorous derivation of the Boltzmann equation from Newtonian hard spheres, valid for a short time; showed where irreversibility enters.
-4. **Hilbert's sixth problem: derivation of fluid equations via Boltzmann's kinetic theory**. Deng, Yu; Hani, Zaher; Ma, Xiao, 2025. _arXiv preprint_. `research · paper · milestone`. [link](https://arxiv.org/abs/2503.01800) · [arXiv:2503.01800](https://arxiv.org/abs/2503.01800)
+4. ✅ **Hilbert's sixth problem: derivation of fluid equations via Boltzmann's kinetic theory**. Deng, Yu; Hani, Zaher; Ma, Xiao, 2025. _arXiv preprint_. `research · paper · milestone`. [link](https://arxiv.org/abs/2503.01800) · [arXiv:2503.01800](https://arxiv.org/abs/2503.01800)
    Claims a full derivation of the equations of fluid flow from colliding hard spheres via the Boltzmann equation over long times, a major step on Hilbert's 1900 problem of axiomatising physics; scope disputed in a 2025 comment.
-5. **On the Cauchy Problem for Boltzmann Equations: Global Existence and Weak Stability**. DiPerna, R. J.; Lions, P. L., 1989. _Annals of Mathematics_. `research · paper · origin`. [DOI 10.2307/1971423](https://doi.org/10.2307/1971423)
+5. ✅ **On the Cauchy Problem for Boltzmann Equations: Global Existence and Weak Stability**. DiPerna, R. J.; Lions, P. L., 1989. _Annals of Mathematics_. `research · paper · origin`. [DOI 10.2307/1971423](https://doi.org/10.2307/1971423)
    Global solutions of the Boltzmann equation of gas dynamics, part of Lions's cited work on nonlinear PDE.
-6. **Long time derivation of Boltzmann equation from hard sphere dynamics**. Deng, Yu; Hani, Zaher; Ma, Xiao, 2024. _arXiv preprint_. `research · paper · milestone`. [link](https://arxiv.org/abs/2408.07818) · [arXiv:2408.07818](https://arxiv.org/abs/2408.07818)
+6. ✅ **Long time derivation of Boltzmann equation from hard sphere dynamics**. Deng, Yu; Hani, Zaher; Ma, Xiao, 2024. _arXiv preprint_. `research · paper · milestone`. [link](https://arxiv.org/abs/2408.07818) · [arXiv:2408.07818](https://arxiv.org/abs/2408.07818)
    A rigorous derivation of the Boltzmann gas equation from Newtonian colliding balls for long times, major progress on Hilbert's sixth problem.
 
 ---

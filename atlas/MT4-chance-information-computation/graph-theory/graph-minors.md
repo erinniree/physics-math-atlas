@@ -8,7 +8,7 @@ _Also known as:_ Wagner conjecture, well-quasi-ordering of graphs
 |---|---|---|---|---|
 | theorem | settled | ★★★★☆ | 2004 | Robertson, Neil; Seymour, Paul; Wagner, Klaus; Kuratowski, Kazimierz |
 
-**Origin work:** [Graph Minors. XX. Wagner's conjecture](https://doi.org/10.1016/j.jctb.2004.08.001) (Robertson and Seymour, 2004)
+**Origin work:** ✅ [Graph Minors. XX. Wagner's conjecture](https://doi.org/10.1016/j.jctb.2004.08.001) (Robertson and Seymour, 2004)
 
 ## What it is
 
@@ -29,15 +29,17 @@ Proved across 20 papers from 1983 to 2004, it generalises Kuratowski's 1930 desc
 
 ## MUST read/watch
 
-1. **Graph Minors. XX. Wagner's conjecture**. Robertson, Neil; Seymour, Paul D., 2004. _Journal of Combinatorial Theory, Series B_. `research · paper · milestone`. [DOI 10.1016/j.jctb.2004.08.001](https://doi.org/10.1016/j.jctb.2004.08.001)
+1. ✅ **Graph Minors. XX. Wagner's conjecture**. Robertson, Neil; Seymour, Paul D., 2004. _Journal of Combinatorial Theory, Series B_. `research · paper · milestone`. [DOI 10.1016/j.jctb.2004.08.001](https://doi.org/10.1016/j.jctb.2004.08.001)
    Completes the 20-paper, 500-page proof that in any infinite list of graphs one is contained in another as a minor. One of the deepest results in graph theory; it implies that every minor-closed property is testable in polynomial time.
-2. **Graph Theory (5th ed.)**. Diestel, Reinhard, 2017. _Springer (Graduate Texts in Mathematics 173; free electronic edition)_. `grad · textbook · textbook`. [link](https://diestel-graph-theory.com/)
+2. ✅ **Graph Theory (5th ed.)**. Diestel, Reinhard, 2017. _Springer (Graduate Texts in Mathematics 173; free electronic edition)_. `grad · textbook · textbook`. [link](https://diestel-graph-theory.com/)
    The standard graduate graph theory text, including the only textbook account of the graph minor theory; a free online edition is available (first edition 1997).
 
 ## SHOULD read/watch
 
-1. **Graph minor theory**. Lovász, László, 2006. _Bulletin of the American Mathematical Society_. `grad · survey · survey`. [DOI 10.1090/s0273-0979-05-01088-8](https://doi.org/10.1090/s0273-0979-05-01088-8)
+1. ✅ **Graph minor theory**. Lovász, László, 2006. _Bulletin of the American Mathematical Society_. `grad · survey · survey`. [DOI 10.1090/s0273-0979-05-01088-8](https://doi.org/10.1090/s0273-0979-05-01088-8)
    An expository survey of the Robertson-Seymour theory by a leading combinatorialist, the best entry point before the original papers.
+2. **What is...the Robertson-Seymour theorem?**. VisualMath, 2021. _VisualMath (YouTube)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=c8GPJy_WIDA)
+   A short explanation of the graph minor theorem: in any infinite list of graphs one is a minor of another, so every minor-closed property is described by finitely many forbidden minors.
 
 ---
 

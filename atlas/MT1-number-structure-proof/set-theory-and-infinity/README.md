@@ -82,26 +82,26 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
 | 1 | Logicomix: An Epic Search for Truth — Doxiadis and Papadimitriou | 2009 | popular | popular-book | [Russell’s paradox and the foundational crisis](russells-paradox.md) |
-| 2 | [Math’s Fundamental Flaw](https://www.youtube.com/watch?v=HeQX2HjkcNo) — Veritasium (Muller | 2021 | popular | video | [Cardinality, countability and the diagonal argument](cardinality-and-countability.md) |
+| 2 | ✅ [Math’s Fundamental Flaw](https://www.youtube.com/watch?v=HeQX2HjkcNo) — Veritasium (Muller | 2021 | popular | video | [Cardinality, countability and the diagonal argument](cardinality-and-countability.md) |
 | 3 | 🔒 [Über eine elementare Frage der Mannigfaltigkeitslehre](https://eudml.org/doc/144383) — Cantor | 1891 | undergrad | paper | [Cardinality, countability and the diagonal argument](cardinality-and-countability.md) |
 | 4 | ✅ [What is Cantor’s Continuum Problem?](https://doi.org/10.1080/00029890.1947.11991877) — Gödel | 1947 | undergrad | paper | [Continuum Hypothesis](continuum-hypothesis.md) |
 | 5 | ✅ [Naive Set Theory](https://doi.org/10.1007/978-1-4757-1645-0) — Halmos | 1960 | undergrad | textbook | [Set theory](set-theory.md), [Transfinite ordinal and cardinal numbers](transfinite-ordinals-and-cardinals.md) |
 | 6 | Elements of Set Theory — Enderton | 1977 | undergrad | textbook | [Zermelo–Fraenkel set theory with Choice (ZFC)](zfc-axioms.md) |
-| 7 | [Russell’s Paradox](https://plato.stanford.edu/entries/russell-paradox/) — Philosophy | 1995 | undergrad | encyclopedia | [Russell’s paradox and the foundational crisis](russells-paradox.md) |
-| 8 | [The Axiom of Choice](https://plato.stanford.edu/entries/axiom-choice/) — Philosophy | 2008 | undergrad | encyclopedia | [Axiom of Choice](axiom-of-choice.md) |
-| 9 | [Large Cardinals and Determinacy](https://plato.stanford.edu/entries/large-cardinals-determinacy/) — Philosophy | 2013 | undergrad | encyclopedia | [Large cardinals](large-cardinals.md) |
-| 10 | [The Continuum Hypothesis](https://plato.stanford.edu/entries/continuum-hypothesis/) — Philosophy | 2013 | undergrad | encyclopedia | [Continuum Hypothesis](continuum-hypothesis.md) |
-| 11 | [Set Theory](https://plato.stanford.edu/entries/set-theory/) — Philosophy | 2014 | undergrad | encyclopedia | [Set theory](set-theory.md) |
+| 7 | ✅ [Russell’s Paradox](https://plato.stanford.edu/entries/russell-paradox/) — Philosophy | 1995 | undergrad | encyclopedia | [Russell’s paradox and the foundational crisis](russells-paradox.md) |
+| 8 | ✅ [The Axiom of Choice](https://plato.stanford.edu/entries/axiom-choice/) — Philosophy | 2008 | undergrad | encyclopedia | [Axiom of Choice](axiom-of-choice.md) |
+| 9 | ✅ [Large Cardinals and Determinacy](https://plato.stanford.edu/entries/large-cardinals-determinacy/) — Philosophy | 2013 | undergrad | encyclopedia | [Large cardinals](large-cardinals.md) |
+| 10 | ✅ [The Continuum Hypothesis](https://plato.stanford.edu/entries/continuum-hypothesis/) — Philosophy | 2013 | undergrad | encyclopedia | [Continuum Hypothesis](continuum-hypothesis.md) |
+| 11 | ✅ [Set Theory](https://plato.stanford.edu/entries/set-theory/) — Philosophy | 2014 | undergrad | encyclopedia | [Set theory](set-theory.md) |
 | 12 | [Set Theory](https://openlibrary.org/isbn/9781848900509) — Kunen | 2011 | grad | textbook | [Zermelo–Fraenkel set theory with Choice (ZFC)](zfc-axioms.md), [Forcing](forcing.md) |
 | 13 | ✅ [Ueber eine Eigenschaft des Inbegriffs aller reellen algebraischen Zahlen](https://archive.org/download/crossref-pre-1909-scholarly-works/10.1515%252Fcrll.1870.72.370.zip/10.1515%252Fcrll.1874.77.258.pdf) — Cantor | 1874 | research | paper | [Cardinality, countability and the diagonal argument](cardinality-and-countability.md), [Set theory](set-theory.md) |
 | 14 | ✅ [Beiträge zur Begründung der transfiniten Mengenlehre (Contributions to the Founding of the Theory of Transfinite Numbers)](https://doi.org/10.1007/BF02124929) — Cantor | 1895 | research | paper | [Transfinite ordinal and cardinal numbers](transfinite-ordinals-and-cardinals.md) |
-| 15 | [Beweis, daß jede Menge wohlgeordnet werden kann](https://doi.org/10.1007/BF01445300) — Zermelo | 1904 | research | paper | [Axiom of Choice](axiom-of-choice.md) |
+| 15 | ✅ [Beweis, daß jede Menge wohlgeordnet werden kann](https://doi.org/10.1007/BF01445300) — Zermelo | 1904 | research | paper | [Axiom of Choice](axiom-of-choice.md) |
 | 16 | ✅ [Mathematical Logic as Based on the Theory of Types](https://archive.org/download/jstor-2369948/2369948.pdf) — Russell | 1908 | research | paper | [Russell’s paradox and the foundational crisis](russells-paradox.md) |
 | 17 | ✅ [Untersuchungen über die Grundlagen der Mengenlehre I](https://doi.org/10.1007/BF01449999) — Zermelo | 1908 | research | paper | [Zermelo–Fraenkel set theory with Choice (ZFC)](zfc-axioms.md) |
-| 18 | [Sur la décomposition des ensembles de points en parties respectivement congruentes](https://doi.org/10.4064/fm-6-1-244-277) — Banach and Tarski | 1924 | research | paper | [Banach–Tarski paradox](banach-tarski-paradox.md) |
+| 18 | ✅ [Sur la décomposition des ensembles de points en parties respectivement congruentes](https://doi.org/10.4064/fm-6-1-244-277) — Banach and Tarski | 1924 | research | paper | [Banach–Tarski paradox](banach-tarski-paradox.md) |
 | 19 | ✅ [The Consistency of the Axiom of Choice and of the Generalized Continuum-Hypothesis](https://pmc.ncbi.nlm.nih.gov/articles/PMC1077160/) — Gödel | 1938 | research | paper | [Continuum Hypothesis](continuum-hypothesis.md) |
 | 20 | ✅ [The Independence of the Continuum Hypothesis](https://europepmc.org/articles/PMC221287) — Cohen | 1963 | research | paper | [Continuum Hypothesis](continuum-hypothesis.md), [Forcing](forcing.md) |
-| 21 | [The Higher Infinite: Large Cardinals in Set Theory from Their Beginnings](https://doi.org/10.1007/978-3-540-88867-3) — Kanamori | 1994 | research | textbook | [Large cardinals](large-cardinals.md) |
+| 21 | ✅ [The Higher Infinite: Large Cardinals in Set Theory from Their Beginnings](https://doi.org/10.1007/978-3-540-88867-3) — Kanamori | 1994 | research | textbook | [Large cardinals](large-cardinals.md) |
 
 ## Concepts
 
@@ -109,13 +109,13 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 |---|---|---|---|---|---|---|
 | [Cardinality, countability and the diagonal argument](cardinality-and-countability.md) | theorem | 1874 | ★☆☆☆☆ | settled | 3 | 4 |
 | [Set theory](set-theory.md) | theory | 1874 | ★★☆☆☆ | settled | 3 | 23 |
-| [Continuum Hypothesis](continuum-hypothesis.md) | problem | 1878 | ★★★★☆ | open-problem | 4 | 7 |
+| [Continuum Hypothesis](continuum-hypothesis.md) | problem | 1878 | ★★★★☆ | open-problem | 4 | 13 |
 | [Transfinite ordinal and cardinal numbers](transfinite-ordinals-and-cardinals.md) | structure | 1883 | ★★★☆☆ | settled | 2 | 2 |
 | [Russell’s paradox and the foundational crisis](russells-paradox.md) | discovery | 1901 | ★☆☆☆☆ | settled | 3 | 2 |
 | [Axiom of Choice](axiom-of-choice.md) | structure | 1904 | ★★★☆☆ | settled | 2 | 4 |
 | [Zermelo–Fraenkel set theory with Choice (ZFC)](zfc-axioms.md) | framework | 1908 | ★★★☆☆ | settled | 3 | 3 |
-| [Banach–Tarski paradox](banach-tarski-paradox.md) | theorem | 1924 | ★★★☆☆ | settled | 1 | 2 |
-| [Large cardinals](large-cardinals.md) | structure | 1930 | ★★★★★ | active-research | 2 | 5 |
-| [Forcing](forcing.md) | technique | 1963 | ★★★★☆ | active-research | 2 | 6 |
+| [Banach–Tarski paradox](banach-tarski-paradox.md) | theorem | 1924 | ★★★☆☆ | settled | 1 | 4 |
+| [Large cardinals](large-cardinals.md) | structure | 1930 | ★★★★★ | active-research | 2 | 9 |
+| [Forcing](forcing.md) | technique | 1963 | ★★★★☆ | active-research | 2 | 9 |
 
 **Badges.** ✅ verified: an outside database (Crossref, OpenAlex, arXiv, Open Library, YouTube) or the page itself confirmed the title · 🔗 reachable: the link opens but the title was not machine-confirmed · 🔒 the site refuses automated checks, open it yourself · ⚠️ unverified: treat as a lead, not a citation · no badge: not checked yet (or the check services did not answer; rerun `tools/verify.py --retry-failed`).

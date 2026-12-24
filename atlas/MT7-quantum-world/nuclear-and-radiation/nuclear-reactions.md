@@ -8,7 +8,7 @@ _Also known as:_ particle accelerators, Cockcroft-Walton, nuclear cross sections
 |---|---|---|---|---|
 | technique | settled | ★★☆☆☆ | 1919 | Rutherford, Ernest; Cockcroft, John; Walton, Ernest; Lawrence, Ernest |
 
-**Origin work:** [Collision of α particles with light atoms. IV. An anomalous effect in nitrogen](https://doi.org/10.1080/14786440608635919) (Rutherford, 1919)
+**Origin work:** ✅ [Collision of α particles with light atoms. IV. An anomalous effect in nitrogen](https://doi.org/10.1080/14786440608635919) (Rutherford, 1919)
 
 ## What it is
 
@@ -32,14 +32,14 @@ Nuclear reactions discovered the proton, led to accelerators (Cockcroft-Walton, 
 
 ## MUST read/watch
 
-1. **Collision of α particles with light atoms. IV. An anomalous effect in nitrogen**. Rutherford, Ernest, 1919. _Philosophical Magazine_. `research · paper · origin`. [DOI 10.1080/14786440608635919](https://doi.org/10.1080/14786440608635919)
+1. ✅ **Collision of α particles with light atoms. IV. An anomalous effect in nitrogen**. Rutherford, Ernest, 1919. _Philosophical Magazine_. `research · paper · origin`. [DOI 10.1080/14786440608635919](https://doi.org/10.1080/14786440608635919)
    Alpha particles knock hydrogen nuclei (protons) out of nitrogen: the first artificial nuclear transmutation and the discovery of the proton as a nuclear building block.
 2. **Introductory Nuclear Physics**. Krane, Kenneth S., 1987. _Wiley_. `undergrad · textbook · textbook`
    The standard undergraduate nuclear physics textbook: nuclear sizes and masses, decays, models, reactions, fission, fusion and applications.
 
 ## SHOULD read/watch
 
-1. **Disintegration of Lithium by Swift Protons**. Cockcroft, John Douglas; Walton, Ernest T. S., 1932. _Nature_. `research · paper · milestone`. [DOI 10.1038/129649a0](https://doi.org/10.1038/129649a0)
+1. ✅ **Disintegration of Lithium by Swift Protons**. Cockcroft, John Douglas; Walton, Ernest T. S., 1932. _Nature_. `research · paper · milestone`. [DOI 10.1038/129649a0](https://doi.org/10.1038/129649a0)
    The first nucleus split by artificially accelerated particles; the energy released matched Einstein's E = mc squared, an early direct check of mass-energy equivalence.
 2. **Theoretical Nuclear Physics**. Blatt, John M.; Weisskopf, Victor F., 1952. _Wiley_. `grad · textbook · textbook`
    The classic post-war theory text that trained a generation of nuclear physicists.

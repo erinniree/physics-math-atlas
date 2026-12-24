@@ -37,9 +37,11 @@ If the theory of quarks and gluons had a large number N of colours instead of 3,
 
 ## SHOULD read/watch
 
-1. **Large N Field Theories, String Theory and Gravity**. Aharony, Ofer; Gubser, Steven; Maldacena, Juan et al., 2000. _Physics Reports_. `grad · survey · survey`. [link](https://arxiv.org/abs/hep-th/9905111) · [DOI 10.1016/s0370-1573(99)00083-6](https://doi.org/10.1016/s0370-1573%2899%2900083-6) · [arXiv:hep-th/9905111](https://arxiv.org/abs/hep-th/9905111)
+1. ✅ **Large N Field Theories, String Theory and Gravity**. Aharony, Ofer; Gubser, Steven; Maldacena, Juan et al., 2000. _Physics Reports_. `grad · survey · survey`. [link](https://arxiv.org/abs/hep-th/9905111) · [DOI 10.1016/s0370-1573(99)00083-6](https://doi.org/10.1016/s0370-1573%2899%2900083-6) · [arXiv:hep-th/9905111](https://arxiv.org/abs/hep-th/9905111)
    The classic review of the first years of AdS/CFT (often called 'MAGOO'). It collects the evidence, the dictionary and the early applications in one place.
-2. **The Large N Limit of Superconformal Field Theories and Supergravity**. Maldacena, Juan, 1997. _Advances in Theoretical and Mathematical Physics_. `research · paper · origin`. [link](https://arxiv.org/abs/hep-th/9711200) · [DOI 10.4310/atmp.1998.v2.n2.a1](https://doi.org/10.4310/atmp.1998.v2.n2.a1) · [arXiv:hep-th/9711200](https://arxiv.org/abs/hep-th/9711200)
+2. ✅ **Lectures on Gauge Theory**. Tong, David, 2018. _University of Cambridge, DAMTP_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/gaugetheory.html)
+   Graduate notes on the non-perturbative side of gauge theory: theta angle and axions, instantons, monopoles and duality, confinement, lattice gauge theory, anomalies and large-N.
+3. ✅ **The Large N Limit of Superconformal Field Theories and Supergravity**. Maldacena, Juan, 1997. _Advances in Theoretical and Mathematical Physics_. `research · paper · origin`. [link](https://arxiv.org/abs/hep-th/9711200) · [DOI 10.4310/atmp.1998.v2.n2.a1](https://doi.org/10.4310/atmp.1998.v2.n2.a1) · [arXiv:hep-th/9711200](https://arxiv.org/abs/hep-th/9711200)
    Proposes that a particular quantum theory of particles without gravity (a supersymmetric cousin of the theory of quarks and gluons) is exactly the same as string theory in a curved five-dimensional space. This 'AdS/CFT correspondence' became the most cited idea in modern theoretical physics and the main laboratory for quantum gravity.
 
 ---

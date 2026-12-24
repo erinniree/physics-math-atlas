@@ -45,15 +45,17 @@ _Also linked, but not yet in the atlas:_ `symmetry`
 
 1. **Statistical Physics (Course of Theoretical Physics, Vol. 5)**. Landau, L. D.; Lifshitz, E. M., 1958. _Pergamon (English ed.; Russian original 1951)_. `grad · textbook · textbook`
    The terse, authoritative Landau-Lifshitz volume; contains Landau's own account of phase transitions and the order parameter.
-2. **More is the Same; Phase Transitions and Mean Field Theories**. Kadanoff, Leo P., 2009. _Journal of Statistical Physics 137, 777_. `grad · survey · survey`. [DOI 10.1007/s10955-009-9814-1](https://doi.org/10.1007/s10955-009-9814-1)
+2. ✅ **More is the Same; Phase Transitions and Mean Field Theories**. Kadanoff, Leo P., 2009. _Journal of Statistical Physics 137, 777_. `grad · survey · survey`. [DOI 10.1007/s10955-009-9814-1](https://doi.org/10.1007/s10955-009-9814-1)
    Kadanoff's historical tour of mean-field theories from van der Waals to Landau and why phase transitions need infinitely many parts.
-3. **Lectures on Statistical Field Theory**. Tong, David, 2017. _University of Cambridge, DAMTP (Part III course)_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/sft.html)
-   Free graduate notes on phase transitions and the renormalization group, from the Ising model to the epsilon expansion.
+3. ✅ **Lectures on Statistical Field Theory**. Tong, David, 2017. _University of Cambridge, DAMTP (Part III course)_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/sft.html)
+   Graduate-entry notes on phase transitions: Ising and Landau-Ginzburg, critical exponents, scaling, Kadanoff's coarse-graining and Wilson's renormalization group, Mermin-Wagner and a first look at conformal symmetry.
 4. **Principles of Condensed Matter Physics**. Chaikin, Paul M.; Lubensky, Tom C., 1995. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780521794503) · ISBN [9780521794503](https://openlibrary.org/isbn/9780521794503)
    Graduate text on order, symmetry breaking, topological defects and response functions, with a statistical-mechanics viewpoint.
-5. **Lec 38 Landau Theory and Phase Transitions**. NPTEL - Indian Institute of Science, Bengaluru, 2024. _YouTube (NPTEL - Indian Institute of Science, Bengaluru)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=94MZXKqbjs8)
+5. ✅ **Lectures on Statistical Physics**. Tong, David, 2012. _University of Cambridge, DAMTP (Part II course)_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/statphys.html)
+   Cambridge undergraduate notes: ensembles, quantum gases (with white-dwarf degeneracy pressure), the Ising model, critical points and Landau theory, written with unusual clarity.
+6. **Lec 38 Landau Theory and Phase Transitions**. NPTEL - Indian Institute of Science, Bengaluru, 2024. _YouTube (NPTEL - Indian Institute of Science, Bengaluru)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=94MZXKqbjs8)
    University lecture on Landau's order-parameter expansion for phase transitions.
-6. **8.334 Statistical Mechanics II: Statistical Physics of Fields (Spring 2014)**. Kardar, Mehran, 2014. _MIT OpenCourseWare_. `grad · course · learning`. [link](https://ocw.mit.edu/courses/8-334-statistical-mechanics-ii-statistical-physics-of-fields-spring-2014/)
+7. ✅ **8.334 Statistical Mechanics II: Statistical Physics of Fields (Spring 2014)**. Kardar, Mehran, 2014. _MIT OpenCourseWare_. `grad · course · learning`. [link](https://ocw.mit.edu/courses/8-334-statistical-mechanics-ii-statistical-physics-of-fields-spring-2014/)
    MIT follow-up course on collective phenomena: Landau-Ginzburg theory, scaling and the renormalization group.
 
 ---

@@ -37,9 +37,9 @@ These 'optimal' algorithms turned simulations with millions of grid points or pa
 
 ## SHOULD read/watch
 
-1. **A Multigrid Tutorial**. Briggs, William L.; Henson, Van Emden; McCormick, Steve F., 2000. _SIAM (2nd ed.)_. `undergrad · textbook · textbook`. [DOI 10.1137/1.9780898719505](https://doi.org/10.1137/1.9780898719505)
+1. ✅ **A Multigrid Tutorial**. Briggs, William L.; Henson, Van Emden; McCormick, Steve F., 2000. _SIAM (2nd ed.)_. `undergrad · textbook · textbook`. [DOI 10.1137/1.9780898719505](https://doi.org/10.1137/1.9780898719505)
    The short standard introduction to multigrid methods.
-2. **Guest Editors' Introduction: The Top 10 Algorithms**. Dongarra, Jack; Sullivan, Francis, 2000. _Computing in Science & Engineering 2(1)_. `intro · survey · survey`. [DOI 10.1109/mcise.2000.814652](https://doi.org/10.1109/mcise.2000.814652)
+2. ✅ **Guest Editors' Introduction: The Top 10 Algorithms**. Dongarra, Jack; Sullivan, Francis, 2000. _Computing in Science & Engineering 2(1)_. `intro · survey · survey`. [DOI 10.1109/mcise.2000.814652](https://doi.org/10.1109/mcise.2000.814652)
    The famous list of the ten algorithms with the greatest influence on 20th-century science and engineering: Monte Carlo, simplex, Krylov methods, matrix decompositions, Fortran, QR, quicksort, FFT, integer relations and fast multipole.
 
 ---

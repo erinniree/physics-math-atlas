@@ -8,7 +8,7 @@ _Also known as:_ origin of inertia, relativity of rotation
 |---|---|---|---|---|
 | problem | active-research | ★★★☆☆ | 1883 | Mach, Ernst; Einstein, Albert |
 
-**Origin work:** [Die Mechanik in ihrer Entwickelung historisch-kritisch dargestellt (The Science of Mechanics)](https://archive.org/details/sciencemechanic00machgoog) (Mach, 1883)
+**Origin work:** 🔗 [Die Mechanik in ihrer Entwickelung historisch-kritisch dargestellt (The Science of Mechanics)](https://archive.org/details/sciencemechanic00machgoog) (Mach, 1883)
 
 ## What it is
 
@@ -29,7 +29,7 @@ Mach's critique of Newton helped inspire GR, yet GR only partly obeys it: frame 
 
 ## MUST read/watch
 
-1. **Die Mechanik in ihrer Entwickelung historisch-kritisch dargestellt (The Science of Mechanics)**. Mach, Ernst, 1883. _Brockhaus, Leipzig (English: Open Court; archive.org copy of a 1960 edition)_. `undergrad · historical-text · critique`. [link](https://archive.org/details/sciencemechanic00machgoog)
+1. 🔗 **Die Mechanik in ihrer Entwickelung historisch-kritisch dargestellt (The Science of Mechanics)**. Mach, Ernst, 1883. _Brockhaus, Leipzig (English: Open Court; archive.org copy of a 1960 edition)_. `undergrad · historical-text · critique`. [link](https://archive.org/details/sciencemechanic00machgoog)
    Mach attacked Newton's absolute space, arguing that inertia must come from the distant matter of the universe. Einstein named this 'Mach's principle' and it guided his search for general relativity.
 2. **Gravitation**. Misner, Charles W.; Thorne, Kip S.; Wheeler, John Archibald, 1973. _W. H. Freeman (reissued Princeton University Press 2017)_. `grad · textbook · textbook`. ISBN [9780691177793](https://openlibrary.org/isbn/9780691177793)
    'MTW', the giant black 1,200-page bible of GR: geometric, pictorial and encyclopedic, covering everything from tensors to black holes and gravitational-wave detection.
@@ -40,7 +40,9 @@ Mach's critique of Newton helped inspire GR, yet GR only partly obeys it: frame 
    The definitive scientific biography of Einstein by a physicist who knew him, tracing exactly how special and general relativity were discovered.
 2. **Über den Einfluß der Eigenrotation der Zentralkörper auf die Bewegung der Planeten und Monde**. Lense, Josef; Thirring, Hans, 1918. _Physikalische Zeitschrift 19, 156-163_. `research · paper · origin`
    Shows that a spinning mass drags spacetime around with it (the Lense-Thirring effect or frame dragging), later measured by Gravity Probe B and laser-tracked satellites.
-3. **Mach's Principle - Sixty Symbols**. Sixty Symbols, 2017. _YouTube (Sixty Symbols)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=cPEwkMHRjZU)
+3. **The End of Time: The Next Revolution in Physics**. Barbour, Julian, 1999. _Weidenfeld & Nicolson / Oxford University Press_. `popular · popular-book · learning`
+   Argues from Mach's principle and the timeless Wheeler-DeWitt equation that time is not fundamental.
+4. **Mach's Principle - Sixty Symbols**. Sixty Symbols, 2017. _YouTube (Sixty Symbols)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=cPEwkMHRjZU)
    Nottingham physicists discuss whether inertia comes from the distant universe and how that inspired Einstein.
 
 ---

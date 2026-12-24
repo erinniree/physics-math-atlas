@@ -32,14 +32,14 @@ Oseledets proved these rates are well defined, giving chaos a measurable quantit
 
 1. **A multiplicative ergodic theorem. Lyapunov characteristic numbers for dynamical systems**. Oseledets, Valery I., 1968. _Transactions of the Moscow Mathematical Society 19_. `research · paper · origin`
    Oseledets proved that the exponential rates at which nearby trajectories separate (Lyapunov exponents) are well defined for almost every starting point, giving chaos its standard quantitative measure.
-2. **Chaos in Dynamical Systems**. Ott, Edward, 1993. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511803260](https://doi.org/10.1017/cbo9780511803260)
+2. ✅ **Chaos in Dynamical Systems**. Ott, Edward, 1993. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511803260](https://doi.org/10.1017/cbo9780511803260)
    The physicist's graduate text on chaos: fractal dimensions of attractors, Lyapunov exponents, transient chaos, Hamiltonian chaos and the control of chaos.
 
 ## SHOULD read/watch
 
 1. **Chaos: An Introduction to Dynamical Systems**. Alligood, Kathleen T.; Sauer, Tim D.; Yorke, James A., 1996. _Springer_. `undergrad · textbook · textbook`
    An undergraduate text co-written by one of the people who named chaos, strong on computer experiments, fractal dimension and Lyapunov exponents.
-2. **Introduction to the Modern Theory of Dynamical Systems**. Katok, Anatole; Hasselblatt, Boris, 1995. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511809187](https://doi.org/10.1017/cbo9780511809187)
+2. ✅ **Introduction to the Modern Theory of Dynamical Systems**. Katok, Anatole; Hasselblatt, Boris, 1995. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511809187](https://doi.org/10.1017/cbo9780511809187)
    The comprehensive graduate reference on modern dynamics: hyperbolicity, entropy, ergodic theory, Hamiltonian systems and low-dimensional dynamics.
 
 ---

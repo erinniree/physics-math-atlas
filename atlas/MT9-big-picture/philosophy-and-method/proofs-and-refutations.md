@@ -37,16 +37,16 @@ It overturned the image of mathematics as an infallible chain of deductions and 
 
 ## SHOULD read/watch
 
-1. **Proofs and Refutations (I-IV)**. Lakatos, Imre, 1963. _British Journal for the Philosophy of Science 14 (book edition Cambridge University Press 1976)_. `popular · paper · critique`. [DOI 10.1093/bjps/xiv.53.1](https://doi.org/10.1093/bjps/xiv.53.1)
+1. ✅ **Proofs and Refutations (I-IV)**. Lakatos, Imre, 1963. _British Journal for the Philosophy of Science 14 (book edition Cambridge University Press 1976)_. `popular · paper · critique`. [DOI 10.1093/bjps/xiv.53.1](https://doi.org/10.1093/bjps/xiv.53.1)
    A classroom dialogue retracing the history of Euler's polyhedron formula and its 'monster' counterexamples to argue that mathematics grows by conjecture, refutation and refinement of definitions. A classic of the philosophy of mathematics.
-2. **The Mathematical Experience**. Davis, Philip J.; Hersh, Reuben, 1981. _Birkhauser_. `popular · popular-book · learning`. [link](https://archive.org/details/mathematicalexpe00davi) · ISBN [9780395321317](https://openlibrary.org/isbn/9780395321317)
+2. ✅ **The Mathematical Experience**. Davis, Philip J.; Hersh, Reuben, 1981. _Birkhauser_. `popular · popular-book · learning`. [link](https://archive.org/details/mathematicalexpe00davi) · ISBN [9780395321317](https://openlibrary.org/isbn/9780395321317)
    Award-winning essays on the nature, history and philosophy of mathematics: what proof is, why mathematics feels discovered, and how mathematicians work.
 3. ✅ **On proof and progress in mathematics**. Thurston, William P., 1994. _Bulletin of the American Mathematical Society 30_. `popular · paper · critique`. [link](https://arxiv.org/abs/math/9404236) · [DOI 10.1090/s0273-0979-1994-00502-6](https://doi.org/10.1090/s0273-0979-1994-00502-6) · [arXiv:math/9404236](https://arxiv.org/abs/math/9404236)
    Thurston's famous essay on how mathematicians actually understand things and why proof is a social as well as logical process, written partly in response to his own geometrization theorem being under-documented. Widely read across the sciences.
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **Imre Lakatos**. Musgrave, Alan; Pigden, Charles, 2016. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/lakatos/)
+- ✅ **Imre Lakatos**. Musgrave, Alan; Pigden, Charles, 2016. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/lakatos/)
 
 </details>
 

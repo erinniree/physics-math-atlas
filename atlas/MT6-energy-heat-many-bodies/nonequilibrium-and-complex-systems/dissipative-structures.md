@@ -42,9 +42,9 @@ Turing (1952) and Prigogine (Nobel in Chemistry 1977) showed that order can grow
 
 1. **Self-Organization in Nonequilibrium Systems**. Nicolis, G.; Prigogine, I., 1977. _Wiley_. `research · book · textbook`
    Book-length treatment of pattern formation and chemical oscillations (such as the Brusselator) far from equilibrium.
-2. **Introduction to Complexity**. Mitchell, Melanie, 2013. _Santa Fe Institute, Complexity Explorer_. `intro · course · learning`. [link](https://www.complexityexplorer.org/courses/185-introduction-to-complexity)
+2. ✅ **Introduction to Complexity**. Mitchell, Melanie, 2013. _Santa Fe Institute, Complexity Explorer_. `intro · course · learning`. [link](https://www.complexityexplorer.org/courses/185-introduction-to-complexity)
    Free online course with no prerequisites: dynamics and chaos, fractals, information, self-organisation, networks and scaling in complex systems.
-3. **The Nobel Prize in Chemistry 1977: Ilya Prigogine, press release**. Royal Swedish Academy of Sciences, 1977. _nobelprize.org_. `intro · encyclopedia · learning`. [link](https://www.nobelprize.org/prizes/chemistry/1977/press-release/)
+3. ✅ **The Nobel Prize in Chemistry 1977: Ilya Prigogine, press release**. Royal Swedish Academy of Sciences, 1977. _nobelprize.org_. `intro · encyclopedia · learning`. [link](https://www.nobelprize.org/prizes/chemistry/1977/press-release/)
    Official account of the prize "for his contributions to non-equilibrium thermodynamics, particularly the theory of dissipative structures", with Benard convection as the key example.
 
 ---

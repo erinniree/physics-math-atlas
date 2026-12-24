@@ -40,12 +40,12 @@ It explains Mercury's orbit and light bending around the Sun, and it is the simp
 
 ## SHOULD read/watch
 
-1. **Maximal Extension of Schwarzschild Metric**. Kruskal, M. D., 1960. _Physical Review 119, 1743-1745_. `grad · paper · origin`. [DOI 10.1103/physrev.119.1743](https://doi.org/10.1103/physrev.119.1743)
+1. ✅ **Maximal Extension of Schwarzschild Metric**. Kruskal, M. D., 1960. _Physical Review 119, 1743-1745_. `grad · paper · origin`. [DOI 10.1103/physrev.119.1743](https://doi.org/10.1103/physrev.119.1743)
    Gives the complete map of the Schwarzschild spacetime (Kruskal coordinates), showing black-hole and white-hole regions and the Einstein-Rosen bridge.
-2. **Exploring Black Holes: Introduction to General Relativity**. Taylor, Edwin F.; Wheeler, John Archibald, 2000. _Addison Wesley Longman (2nd edition with Bertschinger, 2018, free online)_. `undergrad · textbook · textbook`. [link](https://www.eftaylor.com/exploringblackholes/)
+2. ✅ **Exploring Black Holes: Introduction to General Relativity**. Taylor, Edwin F.; Wheeler, John Archibald, 2000. _Addison Wesley Longman (2nd edition with Bertschinger, 2018, free online)_. `undergrad · textbook · textbook`. [link](https://www.eftaylor.com/exploringblackholes/)
    Teaches GR without tensors, using the Schwarzschild and Kerr metrics directly to explore orbits, light bending and black holes.
-3. **Lectures on General Relativity**. Tong, David, 2019. _University of Cambridge (DAMTP)_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/gr.html)
-   Free, beautifully clear Cambridge Part III lecture notes covering geometry, Einstein's equations, black holes and gravitational waves.
+3. ✅ **Lectures on General Relativity**. Tong, David, 2019. _University of Cambridge (DAMTP)_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/gr.html)
+   Notes building GR from geometry to the Einstein-Hilbert action, gravitational waves and black holes including the rotating Kerr solution.
 
 <details><summary>Also worth a look (COULD)</summary>
 

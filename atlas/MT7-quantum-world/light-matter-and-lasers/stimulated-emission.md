@@ -45,7 +45,7 @@ Stimulated emission sat unused for almost 40 years, then became the working prin
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **Quelques suggestions concernant la production optique et la détection optique d'une inégalité de population des niveaux de quantification spatiale des atomes**. Kastler, Alfred, 1950. _Journal de Physique et le Radium_. `grad · paper · origin`. [DOI 10.1051/jphysrad:01950001106025500](https://doi.org/10.1051/jphysrad:01950001106025500)
+- ✅ **Quelques suggestions concernant la production optique et la détection optique d'une inégalité de population des niveaux de quantification spatiale des atomes**. Kastler, Alfred, 1950. _Journal de Physique et le Radium_. `grad · paper · origin`. [DOI 10.1051/jphysrad:01950001106025500](https://doi.org/10.1051/jphysrad:01950001106025500)
 
 </details>
 

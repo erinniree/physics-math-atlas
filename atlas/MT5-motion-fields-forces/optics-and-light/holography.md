@@ -37,13 +37,13 @@ Invented by Gabor in 1948 (Nobel 1971) to improve electron microscopes, holograp
 
 ## SHOULD read/watch
 
-1. **Reconstructed Wavefronts and Communication Theory**. Leith, Emmett N.; Upatnieks, Juris, 1962. _Journal of the Optical Society of America_. `research · paper · milestone`. [DOI 10.1364/josa.52.001123](https://doi.org/10.1364/josa.52.001123)
+1. ✅ **Reconstructed Wavefronts and Communication Theory**. Leith, Emmett N.; Upatnieks, Juris, 1962. _Journal of the Optical Society of America_. `research · paper · milestone`. [DOI 10.1364/josa.52.001123](https://doi.org/10.1364/josa.52.001123)
    Off-axis holography with a reference beam at an angle, which with the laser made sharp 3D holograms practical.
 2. **Optics (5th ed.)**. Hecht, Eugene, 2017. _Pearson_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL29783W) · ISBN [9780201028355](https://openlibrary.org/isbn/9780201028355)
    The standard undergraduate optics textbook: rays, lenses, waves, interference, diffraction, polarisation and lasers, richly illustrated with history.
-3. **Laser Beams and Resonators**. Kogelnik, H.; Li, T., 1966. _Applied Optics_. `grad · survey · survey`. [DOI 10.1364/ao.5.001550](https://doi.org/10.1364/ao.5.001550)
+3. ✅ **Laser Beams and Resonators**. Kogelnik, H.; Li, T., 1966. _Applied Optics_. `grad · survey · survey`. [DOI 10.1364/ao.5.001550](https://doi.org/10.1364/ao.5.001550)
    Classic review of Gaussian laser beams and optical cavities, the working language of laser optics.
-4. **2.71 Optics**. Barbastathis, George, 2009. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/2-71-optics-spring-2009/)
+4. ✅ **2.71 Optics**. Barbastathis, George, 2009. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/2-71-optics-spring-2009/)
    MIT optics course from geometric optics to Fourier optics, imaging and holography.
 
 ---

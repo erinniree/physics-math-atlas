@@ -34,10 +34,10 @@ A phase transition caused purely by quantum statistics, with no forces needed. I
 
 1. **Quantentheorie des einatomigen idealen Gases. Zweite Abhandlung**. Einstein, Albert, 1925. _Sitzungsberichte der Preussischen Akademie der Wissenschaften_. `research · paper · origin`
    Applies Bose's counting to atoms and predicts that below a critical temperature a finite fraction gathers in the lowest state, the condensate realised in 1995.
-2. **Observation of Bose-Einstein Condensation in a Dilute Atomic Vapor**. Anderson, Michael H.; Ensher, J. R.; Matthews, M. R. et al., 1995. _Science_. `research · paper · origin`. [DOI 10.1126/science.269.5221.198](https://doi.org/10.1126/science.269.5221.198)
+2. ✅ **Observation of Bose-Einstein Condensation in a Dilute Atomic Vapor**. Anderson, Michael H.; Ensher, J. R.; Matthews, M. R. et al., 1995. _Science_. `research · paper · origin`. [DOI 10.1126/science.269.5221.198](https://doi.org/10.1126/science.269.5221.198)
    Cools rubidium atoms to 170 billionths of a degree so that thousands of them fall into one single quantum state, a Bose-Einstein condensate predicted 70 years earlier. It opened the field of ultracold quantum gases.
-3. **Lectures on Statistical Physics**. Tong, David, 2012. _University of Cambridge, DAMTP (Part II course)_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/statphys.html)
-   Free, clear 190-page notes: ensembles, classical and quantum gases, classical thermodynamics and an introduction to phase transitions. Probably the best free first course.
+3. ✅ **Lectures on Statistical Physics**. Tong, David, 2012. _University of Cambridge, DAMTP (Part II course)_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/statphys.html)
+   Cambridge undergraduate notes: ensembles, quantum gases (with white-dwarf degeneracy pressure), the Ising model, critical points and Landau theory, written with unusual clarity.
 
 ## SHOULD read/watch
 

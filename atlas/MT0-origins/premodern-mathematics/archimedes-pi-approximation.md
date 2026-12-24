@@ -33,16 +33,16 @@ It is the first rigorous algorithm for a fundamental constant and a model of app
 
 1. **The Works of Archimedes**. Archimedes; Heath, Thomas L. (ed. and trans.), 1897. _Cambridge University Press_. `undergrad · historical-text · origin`. [link](https://openlibrary.org/works/OL5681640W) · ISBN [9780521661614](https://openlibrary.org/isbn/9780521661614)
    English translation of Archimedes' surviving treatises, including On the Sphere and Cylinder, Measurement of a Circle, The Sand Reckoner, On Floating Bodies and On the Equilibrium of Planes. It shows the high point of ancient mathematics: areas and volumes found by limiting arguments and the first mathematical physics of levers and floating.
-2. **MacTutor History of Mathematics: A history of Pi**. O'Connor, John J.; Robertson, Edmund F., 2001. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/Pi_through_the_ages/)
+2. ✅ **MacTutor History of Mathematics: A history of Pi**. O'Connor, John J.; Robertson, Edmund F., 2001. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/Pi_through_the_ages/)
    From the Rhind papyrus and Archimedes' polygons through Liu Hui, Zu Chongzhi, Madhava and al-Kashi to the series of the 17th century.
 
 ## SHOULD read/watch
 
-1. **Journey Through Genius: The Great Theorems of Mathematics**. Dunham, William, 1990. _Wiley_. `popular · popular-book · learning`. [link](https://archive.org/details/journeythroughge0000dunh)
+1. ✅ **Journey Through Genius: The Great Theorems of Mathematics**. Dunham, William, 1990. _Wiley_. `popular · popular-book · learning`. [link](https://archive.org/details/journeythroughge0000dunh)
    Walks through a dozen great theorems in their original form, half of them pre-1700 (Hippocrates, Euclid, Archimedes, Heron, Cardano): the best gentle introduction to reading historical proofs.
-2. **MacTutor History of Mathematics: Liu Hui**. O'Connor, John J.; Robertson, Edmund F., 2003. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Liu_Hui/)
+2. ✅ **MacTutor History of Mathematics: Liu Hui**. O'Connor, John J.; Robertson, Edmund F., 2003. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Liu_Hui/)
    Liu Hui's commentary on the Nine Chapters, his polygon method for pi and his Sea Island Mathematical Manual.
-3. **MacTutor History of Mathematics: Jamshid al-Kashi**. O'Connor, John J.; Robertson, Edmund F., 1999. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Al-Kashi/)
+3. ✅ **MacTutor History of Mathematics: Jamshid al-Kashi**. O'Connor, John J.; Robertson, Edmund F., 1999. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Al-Kashi/)
    Al-Kashi, who computed pi to 16 decimal places and wrote The Key to Arithmetic with decimal fractions.
 
 ---

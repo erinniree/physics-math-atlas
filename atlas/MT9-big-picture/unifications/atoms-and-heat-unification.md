@@ -8,7 +8,7 @@ _Also known as:_ kinetic theory, statistical explanation of entropy, energy cons
 |---|---|---|---|---|
 | theory | settled | ★★★☆☆ | 1877 | Joule, James Prescott; Boltzmann, Ludwig; Maxwell, James Clerk; Einstein, Albert; Perrin, Jean |
 
-**Origin work:** [Translation of Ludwig Boltzmann's 1877 paper "On the Relationship between the Second Fundamental Theorem of the Mechanical Theory of Heat and Probability Calculations Regarding the Conditions for Thermal Equilibrium"](https://doi.org/10.3390/e17041971) (Sharp and Matschinsky, 2015)
+**Origin work:** ✅ [Translation of Ludwig Boltzmann's 1877 paper "On the Relationship between the Second Fundamental Theorem of the Mechanical Theory of Heat and Probability Calculations Regarding the Conditions for Thermal Equilibrium"](https://doi.org/10.3390/e17041971) (Sharp and Matschinsky, 2015)
 
 ## What it is
 
@@ -35,7 +35,7 @@ This joined the science of heat engines to Newtonian mechanics through probabili
 
 ## MUST read/watch
 
-1. **Translation of Ludwig Boltzmann's 1877 paper "On the Relationship between the Second Fundamental Theorem of the Mechanical Theory of Heat and Probability Calculations Regarding the Conditions for Thermal Equilibrium"**. Sharp, Kim; Matschinsky, Franz, 2015. _Entropy 17(4)_. `grad · historical-text · origin`. [DOI 10.3390/e17041971](https://doi.org/10.3390/e17041971)
+1. ✅ **Translation of Ludwig Boltzmann's 1877 paper "On the Relationship between the Second Fundamental Theorem of the Mechanical Theory of Heat and Probability Calculations Regarding the Conditions for Thermal Equilibrium"**. Sharp, Kim; Matschinsky, Franz, 2015. _Entropy 17(4)_. `grad · historical-text · origin`. [DOI 10.3390/e17041971](https://doi.org/10.3390/e17041971)
    English translation of Boltzmann's 1877 paper linking entropy to counting microscopic arrangements, the bridge between heat and the mechanics of atoms.
 2. ✅ **On the mechanical equivalent of heat**. Joule, James Prescott, 1850. _Philosophical Transactions of the Royal Society of London 140_. `undergrad · historical-text · experiment`. [DOI 10.1098/rstl.1850.0004](https://doi.org/10.1098/rstl.1850.0004)
    Joule's precise paddle-wheel experiments showing a fixed amount of work always produces the same amount of heat, the experimental basis of energy conservation.
@@ -44,9 +44,13 @@ This joined the science of heat engines to Newtonian mechanics through probabili
 
 ## SHOULD read/watch
 
-1. **Hilbert's sixth problem: derivation of fluid equations via Boltzmann's kinetic theory**. Deng, Yu; Hani, Zaher; Ma, Xiao, 2025. _arXiv preprint_. `research · paper · milestone`. [link](https://arxiv.org/abs/2503.01800) · [arXiv:2503.01800](https://arxiv.org/abs/2503.01800)
+1. ✅ **Hilbert's sixth problem: derivation of fluid equations via Boltzmann's kinetic theory**. Deng, Yu; Hani, Zaher; Ma, Xiao, 2025. _arXiv preprint_. `research · paper · milestone`. [link](https://arxiv.org/abs/2503.01800) · [arXiv:2503.01800](https://arxiv.org/abs/2503.01800)
    Claims a full derivation of the equations of fluid flow from colliding hard spheres via the Boltzmann equation over long times, a major step on Hilbert's 1900 problem of axiomatising physics; scope disputed in a 2025 comment.
-2. **Les Atomes**. Perrin, Jean, 1913. _Felix Alcan, Paris_. `popular · historical-text · experiment`
+2. **Warmth Disperses and Time Passes: The History of Heat**. von Baeyer, Hans Christian, 1998. _Modern Library_. `popular · popular-book · learning`
+   A popular history of how heat went from an invisible fluid to the motion of atoms, via Carnot, Joule, Clausius, Maxwell and Boltzmann, ending in the statistical meaning of entropy.
+3. **The Feynman Lectures on Physics, Vol. I, Ch. 39: The Kinetic Theory of Gases**. Feynman, Richard P.; Leighton, Robert B.; Sands, Matthew, 1963. _Caltech (free online edition)_. `undergrad · textbook · textbook`. [link](https://www.feynmanlectures.caltech.edu/I_39.html)
+   Feynman derives gas pressure and temperature from molecules bouncing around, showing directly that heat is the mechanical motion of atoms.
+4. **Les Atomes**. Perrin, Jean, 1913. _Felix Alcan, Paris_. `popular · historical-text · experiment`
    Perrin's account of thirteen independent measurements of Avogadro's number, including his Brownian-motion experiments, which convinced nearly everyone that atoms are real; Nobel Prize 1926.
 
 ---

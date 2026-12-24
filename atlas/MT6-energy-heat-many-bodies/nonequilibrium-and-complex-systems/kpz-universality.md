@@ -8,7 +8,7 @@ _Also known as:_ Kardar-Parisi-Zhang equation
 |---|---|---|---|---|
 | law | active-research | ★★★★★ | 1986 | Kardar, Mehran; Parisi, Giorgio; Zhang, Yi-Cheng |
 
-**Origin work:** [Dynamic Scaling of Growing Interfaces](https://doi.org/10.1103/PhysRevLett.56.889) (Kardar et al., 1986)
+**Origin work:** ✅ [Dynamic Scaling of Growing Interfaces](https://doi.org/10.1103/PhysRevLett.56.889) (Kardar et al., 1986)
 
 ## What it is
 
@@ -30,16 +30,18 @@ Introduced in 1986, KPZ became the central example of universality out of equili
 
 ## MUST read/watch
 
-1. **Dynamic Scaling of Growing Interfaces**. Kardar, Mehran; Parisi, Giorgio; Zhang, Yi-Cheng, 1986. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.56.889](https://doi.org/10.1103/physrevlett.56.889)
+1. ✅ **Dynamic Scaling of Growing Interfaces**. Kardar, Mehran; Parisi, Giorgio; Zhang, Yi-Cheng, 1986. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.56.889](https://doi.org/10.1103/physrevlett.56.889)
    Introduces the KPZ equation for randomly growing surfaces (bacterial colonies, burning paper); its fluctuations turned out to follow the Tracy-Widom law.
 
 ## SHOULD read/watch
 
 1. **Statistical Physics of Fields**. Kardar, Mehran, 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL8332704W) · ISBN [9780511815881](https://openlibrary.org/isbn/9780511815881)
    The companion volume on collective behaviour: Landau-Ginzburg theory, scaling, the renormalization group, and topological transitions.
-2. **Solving the KPZ equation**. Hairer, Martin, 2013. _Annals of Mathematics 178, 559_. `research · paper · milestone`. [DOI 10.4007/annals.2013.178.2.4](https://doi.org/10.4007/annals.2013.178.2.4)
+2. ✅ **Solving the KPZ equation**. Hairer, Martin, 2013. _Annals of Mathematics 178, 559_. `research · paper · milestone`. [DOI 10.4007/annals.2013.178.2.4](https://doi.org/10.4007/annals.2013.178.2.4)
    Gives the KPZ equation a rigorous meaning, a step toward Hairer's theory of regularity structures and his 2014 Fields Medal.
-3. **The KPZ Universality Class and Equation - Ivan Corwin**. Corwin, Ivan, 2016. _YouTube (Institute for Advanced Study)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=T_KBG1mtdug)
+3. **1D KPZ equation: basics by Tomohiro Sasamoto**. Sasamoto, Tomohiro, 2015. _YouTube (International Centre for Theoretical Sciences)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=ZkHd3TE5bI8)
+   Lecture on the basics of the one-dimensional KPZ equation and its exact solutions.
+4. **The KPZ Universality Class and Equation - Ivan Corwin**. Corwin, Ivan, 2016. _YouTube (Institute for Advanced Study)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=T_KBG1mtdug)
    Lecture on the Kardar-Parisi-Zhang equation for growing interfaces and its universal fluctuations.
 
 ---

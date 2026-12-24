@@ -41,11 +41,11 @@ Ferromagnetism was a classical puzzle that only quantum mechanics could solve. T
 
 ## SHOULD read/watch
 
-1. **L'hypothèse du champ moléculaire et la propriété ferromagnétique**. Weiss, Pierre, 1907. _Journal de Physique Théorique et Appliquée_. `research · paper · origin`. [DOI 10.1051/jphystap:019070060066100](https://doi.org/10.1051/jphystap:019070060066100)
+1. ✅ **L'hypothèse du champ moléculaire et la propriété ferromagnétique**. Weiss, Pierre, 1907. _Journal de Physique Théorique et Appliquée_. `research · paper · origin`. [DOI 10.1051/jphystap:019070060066100](https://doi.org/10.1051/jphystap:019070060066100)
    Weiss's 'molecular field' and magnetic domains explain why magnets lose their magnetism above a critical temperature; the first mean-field theory, later given a quantum basis by Heisenberg.
 2. ✅ **Beitrag zur Theorie des Ferromagnetismus**. Ising, Ernst, 1925. _Zeitschrift für Physik_. `research · paper · origin`. [DOI 10.1007/bf02980577](https://doi.org/10.1007/bf02980577)
    Solves the one-dimensional Ising model of up/down spins and finds no transition; the model in 2D and 3D became the fruit fly of statistical physics (boundary with statistical mechanics).
-3. **Absence of Ferromagnetism or Antiferromagnetism in One- or Two-Dimensional Isotropic Heisenberg Models**. Mermin, N. D.; Wagner, H., 1966. _Physical Review Letters 17, 1133_. `research · paper · origin`. [DOI 10.1103/physrevlett.17.1133](https://doi.org/10.1103/physrevlett.17.1133)
+3. ✅ **Absence of Ferromagnetism or Antiferromagnetism in One- or Two-Dimensional Isotropic Heisenberg Models**. Mermin, N. D.; Wagner, H., 1966. _Physical Review Letters 17, 1133_. `research · paper · origin`. [DOI 10.1103/physrevlett.17.1133](https://doi.org/10.1103/physrevlett.17.1133)
    Proves that in one and two dimensions thermal jiggling destroys order that has a continuous symmetry; the no-go result that the Kosterlitz-Thouless transition then cleverly sidesteps.
 4. **Introduction to Solid State Physics**. Kittel, Charles, 1953. _Wiley (8th ed. 2005)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780471415268) · ISBN [9780471415268](https://openlibrary.org/isbn/9780471415268)
    The standard undergraduate textbook since 1953: a broad, practical tour of crystals, phonons, bands, magnetism and superconductivity.

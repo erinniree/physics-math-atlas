@@ -38,12 +38,12 @@ Laplace and Poisson used it for gravitation around 1800, and Green (1828) and Ga
 
 ## SHOULD read/watch
 
-1. **Methoden der mathematischen Physik (English: Methods of Mathematical Physics, 2 vols.)**. Courant, Richard; Hilbert, David, 1924. _Springer, Berlin (vol. II 1937; English Interscience 1953-1962)_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0156.23201)
+1. 🔒 **Methoden der mathematischen Physik (English: Methods of Mathematical Physics, 2 vols.)**. Courant, Richard; Hilbert, David, 1924. _Springer, Berlin (vol. II 1937; English Interscience 1953-1962)_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0156.23201)
    'Courant-Hilbert', the great synthesis of Göttingen analysis for physics: eigenvalue problems, integral equations, the calculus of variations and the theory of PDE. It provided the mathematics just as quantum mechanics arrived.
 2. **Elliptic Partial Differential Equations of Second Order**. Gilbarg, David; Trudinger, Neil S., 1977. _Springer (Grundlehren der mathematischen Wissenschaften 224)_. `research · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0361.35003)
    The standard research reference on elliptic regularity: Schauder estimates, Sobolev-space methods and the De Giorgi-Nash-Moser theory for equations with rough coefficients.
 3. **Partial Differential Equations: An Introduction**. Strauss, Walter A., 1992. _Wiley (2nd ed. 2008)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0817.35001) · ISBN [9780471548683](https://openlibrary.org/isbn/9780471548683)
-   The most widely used undergraduate PDE text: the wave, heat and Laplace equations, Fourier series methods, Green's functions and a first look at distributions.
+   The standard undergraduate PDE text: heat, wave and Laplace equations, Dirichlet's principle as energy minimization, distributions and an introduction to finite-difference methods.
 
 ---
 

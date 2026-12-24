@@ -49,13 +49,19 @@ The quasiparticle idea, born in Landau's work on helium (1941) and metals (1956)
    Classic account of Landau Fermi-liquid theory and collective modes in electron liquids and helium-3.
 2. **Methods of Quantum Field Theory in Statistical Physics**. Abrikosov, A. A.; Gorkov, L. P.; Dzyaloshinski, I. E., 1963. _Prentice-Hall (Dover reprint)_. `research · textbook · textbook`. [link](https://openlibrary.org/isbn/9780486632285) · ISBN [9780486632285](https://openlibrary.org/isbn/9780486632285)
    The 'AGD' classic that brought Feynman diagrams into condensed matter; historic reference for Fermi liquids and superconductivity.
-3. **'Luttinger liquid theory' of one-dimensional quantum fluids**. Haldane, F. Duncan M., 1981. _Journal of Physics C_. `research · paper · origin`. [DOI 10.1088/0022-3719/14/19/010](https://doi.org/10.1088/0022-3719/14/19/010)
+3. ✅ **'Luttinger liquid theory' of one-dimensional quantum fluids**. Haldane, F. Duncan M., 1981. _Journal of Physics C_. `research · paper · origin`. [DOI 10.1088/0022-3719/14/19/010](https://doi.org/10.1088/0022-3719/14/19/010)
    Shows that interacting electrons in one dimension do not form a Fermi liquid but a 'Luttinger liquid' where spin and charge travel separately.
 4. **Condensed Matter Field Theory**. Altland, Alexander; Simons, Ben D., 2006. _Cambridge University Press (2nd ed. 2010)_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9781108494601) · ISBN [9781108494601](https://openlibrary.org/isbn/9781108494601)
    The standard course in quantum field theory methods for many-electron systems: path integrals, broken symmetry, renormalization and topology.
 5. **Basic Notions of Condensed Matter Physics**. Anderson, Philip W., 1984. _Benjamin/Cummings_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780805302202) · ISBN [9780805302202](https://openlibrary.org/isbn/9780805302202)
    Anderson's deep, idiosyncratic book on the big organizing ideas: broken symmetry, adiabatic continuity and the renormalization group, with reprints of key papers.
-6. **Lecture 4: Fermi liquid theory**. Sachdev, Subir, 2021. _YouTube (Subir Sachdev)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=PhuAthTPGrc)
+6. **A Different Universe: Reinventing Physics from the Bottom Down**. Laughlin, Robert B., 2005. _Basic Books_. `popular · popular-book · learning`. [link](https://openlibrary.org/isbn/9780465038282) · ISBN [9780465038282](https://openlibrary.org/isbn/9780465038282)
+   A Nobel laureate argues for a non-specialist audience that the most important laws of nature emerge from collective organization, not from the smallest parts.
+7. **#18 Quasiparticles, Fermi liquid, Momentum distribution**. Tremblay, André-Marie, 2021. _YouTube (André-Marie Tremblay)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=H0A488TWXUU)
+   Course lecture on quasiparticles and Fermi-liquid theory.
+8. **More and Different: Notes from a Thoughtful Curmudgeon**. Anderson, Philip W., 2011. _World Scientific_. `popular · popular-book · learning`. [link](https://openlibrary.org/isbn/9789814350143) · ISBN [9789814350143](https://openlibrary.org/isbn/9789814350143)
+   Essays by P. W. Anderson on emergence, localization, spin liquids (RVB) and condensed-matter history.
+9. **Lecture 4: Fermi liquid theory**. Sachdev, Subir, 2021. _YouTube (Subir Sachdev)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=PhuAthTPGrc)
    Graduate lecture on Landau Fermi-liquid theory: why interacting electrons still behave like dressed particles.
 
 <details><summary>Also worth a look (COULD)</summary>

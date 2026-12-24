@@ -39,12 +39,14 @@ Found in 1975, they explained real puzzles of the strong force (via the anomaly)
 
 ## SHOULD read/watch
 
-1. **Symmetry Breaking through Bell-Jackiw Anomalies**. 't Hooft, Gerard, 1976. _Physical Review Letters_. `research · paper · milestone`. [DOI 10.1103/physrevlett.37.8](https://doi.org/10.1103/physrevlett.37.8)
+1. ✅ **Symmetry Breaking through Bell-Jackiw Anomalies**. 't Hooft, Gerard, 1976. _Physical Review Letters_. `research · paper · milestone`. [DOI 10.1103/physrevlett.37.8](https://doi.org/10.1103/physrevlett.37.8)
    Showed that tunnelling effects in gauge theories (instantons) combined with anomalies solve the puzzle of the heavy eta-prime meson and can violate baryon number, while raising the strong CP problem.
 2. ✅ **An application of gauge theory to four-dimensional topology**. Donaldson, Simon K., 1983. _Journal of Differential Geometry 18_. `research · paper · origin`. [DOI 10.4310/jdg/1214437665](https://doi.org/10.4310/jdg/1214437665)
    Donaldson used the equations of particle physics (Yang-Mills instantons) as a probe of 4-dimensional shapes and proved that many 4-manifolds that exist topologically can carry no smooth structure. Together with Freedman's work this implies that ordinary 4-dimensional space has 'exotic' smooth versions; Fields Medal 1986.
-3. **Seiberg-Witten Prepotential From Instanton Counting**. Nekrasov, Nikita, 2003. _Advances in Theoretical and Mathematical Physics_. `research · paper · milestone`. [link](https://arxiv.org/abs/hep-th/0206161) · [arXiv:hep-th/0206161](https://arxiv.org/abs/hep-th/0206161)
+3. ✅ **Seiberg-Witten Prepotential From Instanton Counting**. Nekrasov, Nikita, 2003. _Advances in Theoretical and Mathematical Physics_. `research · paper · milestone`. [link](https://arxiv.org/abs/hep-th/0206161) · [arXiv:hep-th/0206161](https://arxiv.org/abs/hep-th/0206161)
    Derives the Seiberg-Witten answer directly by counting instantons, a technique that spread through mathematics and physics.
+4. ✅ **Lectures on Gauge Theory**. Tong, David, 2018. _University of Cambridge, DAMTP_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/gaugetheory.html)
+   Graduate notes on the non-perturbative side of gauge theory: theta angle and axions, instantons, monopoles and duality, confinement, lattice gauge theory, anomalies and large-N.
 
 ---
 

@@ -37,9 +37,9 @@ It multiplied the known size of the universe enormously and turned galaxies into
 
 ## SHOULD read/watch
 
-1. **On the construction of the heavens**. Herschel, William, 1785. _Philosophical Transactions of the Royal Society of London_. `intro · historical-text · origin`. [DOI 10.1098/rstl.1785.0012](https://doi.org/10.1098/rstl.1785.0012)
+1. ✅ **On the construction of the heavens**. Herschel, William, 1785. _Philosophical Transactions of the Royal Society of London_. `intro · historical-text · origin`. [DOI 10.1098/rstl.1785.0012](https://doi.org/10.1098/rstl.1785.0012)
    Herschel counted stars in hundreds of directions to make the first map of the shape of our Milky Way as a flattened disk of stars, beginning the science of galactic structure.
-2. **The Scale of the Universe (Part I by Shapley; Part II by Curtis)**. Shapley, Harlow; Curtis, Heber D., 1921. _Bulletin of the National Research Council 2, 171-217_. `intro · paper · milestone`. [link](https://apod.nasa.gov/debate/1920/cs_nrc.html)
+2. ✅ **The Scale of the Universe (Part I by Shapley; Part II by Curtis)**. Shapley, Harlow; Curtis, Heber D., 1921. _Bulletin of the National Research Council 2, 171-217_. `intro · paper · milestone`. [link](https://apod.nasa.gov/debate/1920/cs_nrc.html)
    Written versions of the 1920 "Great Debate": Shapley argued for a huge Milky Way containing everything; Curtis argued spiral nebulae are other galaxies. Each was partly right.
 3. **The Realm of the Nebulae**. Hubble, Edwin, 1936. _Yale University Press_. `intro · book · milestone`
    Hubble's own semi-popular summary of galaxy classification and the expanding universe.

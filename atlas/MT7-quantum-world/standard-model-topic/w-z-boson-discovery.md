@@ -38,11 +38,11 @@ Finding the bosons with exactly the predicted masses confirmed electroweak unifi
 
 ## SHOULD read/watch
 
-1. **Observation of single isolated electrons of high transverse momentum in events with missing transverse energy at the CERN p collider**. Banner, M., 1983. _Physics Letters B_. `research · experiment · milestone`. [link](https://doi.org/10.1016/0370-2693%2883%2991605-2) · [DOI 10.1016/0370-2693(83)91605-2](https://doi.org/10.1016/0370-2693%2883%2991605-2)
+1. ✅ **Observation of single isolated electrons of high transverse momentum in events with missing transverse energy at the CERN p collider**. Banner, M., 1983. _Physics Letters B_. `research · experiment · milestone`. [link](https://doi.org/10.1016/0370-2693%2883%2991605-2) · [DOI 10.1016/0370-2693(83)91605-2](https://doi.org/10.1016/0370-2693%2883%2991605-2)
    The UA2 collaboration's independent observation of the W boson.
-2. **Precision electroweak measurements on the Z resonance**. ALEPH Collaboration; DELPHI Collaboration; L3 Collaboration et al., 2006. _Physics Reports_. `research · survey · milestone`. [DOI 10.1016/j.physrep.2005.12.006](https://doi.org/10.1016/j.physrep.2005.12.006)
+2. ✅ **Precision electroweak measurements on the Z resonance**. ALEPH Collaboration; DELPHI Collaboration; L3 Collaboration et al., 2006. _Physics Reports_. `research · survey · milestone`. [DOI 10.1016/j.physrep.2005.12.006](https://doi.org/10.1016/j.physrep.2005.12.006)
    The final combined analysis of millions of Z bosons made at LEP and SLC: it tests the Standard Model to a part in a thousand and shows there are exactly three light neutrino types.
-3. **Modern Particle Physics**. Thomson, Mark, 2013. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://www.cambridge.org/core/books/modern-particle-physics/CDFEBC9AE513DA60AA12DE015181A948) · ISBN [9781107034266](https://openlibrary.org/isbn/9781107034266)
+3. ✅ **Modern Particle Physics**. Thomson, Mark, 2013. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://www.cambridge.org/core/books/modern-particle-physics/CDFEBC9AE513DA60AA12DE015181A948) · ISBN [9781107034266](https://openlibrary.org/isbn/9781107034266)
    An up-to-date undergraduate textbook connecting the Standard Model's theory to the actual experiments (LEP, LHC, neutrino oscillations), by a leading experimentalist.
 
 ---

@@ -41,17 +41,17 @@ Cook (1971) and Levin (1973) found the first NP-complete problem, and Karp (1972
 
 ## SHOULD read/watch
 
-1. **Universal sequential search problems**. Levin, Leonid A., 1973. _Problemy Peredachi Informatsii_. `research · paper · origin`. [link](https://www.mathnet.ru/eng/ppi914)
+1. ✅ **Universal sequential search problems**. Levin, Leonid A., 1973. _Problemy Peredachi Informatsii_. `research · paper · origin`. [link](https://www.mathnet.ru/eng/ppi914)
    Levin's independent discovery, in the Soviet Union, of NP-completeness for search problems, which is why the result is called the Cook-Levin theorem.
-2. **The Complexity of Computing the Permanent**. Valiant, Leslie G., 1979. _Theoretical Computer Science_. `research · paper · origin`. [link](https://doi.org/10.1016/0304-3975%2879%2990044-6) · [DOI 10.1016/0304-3975(79)90044-6](https://doi.org/10.1016/0304-3975%2879%2990044-6)
+2. ✅ **The Complexity of Computing the Permanent**. Valiant, Leslie G., 1979. _Theoretical Computer Science_. `research · paper · origin`. [link](https://doi.org/10.1016/0304-3975%2879%2990044-6) · [DOI 10.1016/0304-3975(79)90044-6](https://doi.org/10.1016/0304-3975%2879%2990044-6)
    Introduces the class #P of counting problems and shows that computing the permanent of a matrix is #P-complete, even though the near-identical determinant is easy. Counting can be much harder than deciding.
 3. **Introduction to the Theory of Computation**. Sipser, Michael, 1996. _PWS Publishing; later Cengage_. `undergrad · textbook · textbook`. [link](https://archive.org/details/introductiontoth00sips) · ISBN [9780534947286](https://openlibrary.org/isbn/9780534947286)
    The most widely used undergraduate text on automata, Turing machines, decidability and complexity, famous for clear proof ideas before each proof.
 4. **Introduction to Algorithms (3rd ed.; 4th ed. 2022)**. Cormen, Thomas H.; Leiserson, Charles E.; Rivest, Ronald L. et al., 2009. _MIT Press_. `undergrad · textbook · textbook`
    "CLRS", the most widely used algorithms textbook: sorting, graphs, flows, dynamic programming and NP-completeness (first edition 1990).
-5. **Algorithms Illuminated (4-book series and video lectures)**. Roughgarden, Tim, 2017. _Soundlikeyourself Publishing_. `intro · book · learning`. [link](https://www.algorithmsilluminated.org/)
+5. ✅ **Algorithms Illuminated (4-book series and video lectures)**. Roughgarden, Tim, 2017. _Soundlikeyourself Publishing_. `intro · book · learning`. [link](https://www.algorithmsilluminated.org/)
    A short, conversational series (from Roughgarden's Stanford/Coursera course) covering algorithm basics to NP-hardness, good for self-study.
-6. **Theory of Computation (MIT 18.404J, video lectures by Michael Sipser)**. Sipser, Michael, 2020. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/)
+6. ✅ **Theory of Computation (MIT 18.404J, video lectures by Michael Sipser)**. Sipser, Michael, 2020. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/)
    Sipser's own full lecture course on computability and complexity, free with videos.
 
 ---

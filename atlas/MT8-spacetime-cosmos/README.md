@@ -6,7 +6,7 @@
 
 Einstein showed that space and time form one fabric, spacetime, and that gravity is the bending of that fabric by mass and energy. This meta-theme covers special and general relativity, black holes and gravitational waves, the physics of stars and galaxies, and cosmology: the expanding universe, the Big Bang, the cosmic microwave background, dark matter and dark energy. It ends at the frontier, where physicists try to join gravity and quantum theory through string theory and other approaches.
 
-12 topics · 116 concepts · 215 MUST works · 300 SHOULD works
+12 topics · 117 concepts · 217 MUST works · 341 SHOULD works
 
 ## How its topics connect
 
@@ -23,7 +23,7 @@ flowchart TD
   t_string_theory_topic["String theory and holography<br/>16 concepts"]
   t_quantum_gravity_approaches["Approaches to quantum gravity<br/>9 concepts"]
   t_astronomy_to_astrophysics["From astronomy to astrophysics<br/>7 concepts"]
-  t_stars_and_compact_objects["Stars, white dwarfs and neutron stars<br/>8 concepts"]
+  t_stars_and_compact_objects["Stars, white dwarfs and neutron stars<br/>9 concepts"]
   t_galaxies_and_dark_matter["Galaxies and dark matter<br/>10 concepts"]
   t_cosmology_topic["Cosmology<br/>18 concepts"]
   t_general_relativity_topic -->|10| t_quantum_gravity_approaches
@@ -83,10 +83,10 @@ flowchart TD
   style x_MT1_number_structure_proof fill:#f6f6f6,stroke:#1f77b4,stroke-dasharray:4 3
   x_MT7_quantum_world -.->|20| t_string_theory_topic
   x_MT5_motion_fields_forces -.->|12| t_special_relativity_topic
+  x_MT7_quantum_world -.->|11| t_stars_and_compact_objects
   x_MT7_quantum_world -.->|10| t_cosmology_topic
   t_special_relativity_topic -.->|10| x_MT7_quantum_world
   x_MT5_motion_fields_forces -.->|9| t_general_relativity_topic
-  x_MT7_quantum_world -.->|9| t_stars_and_compact_objects
   x_MT1_number_structure_proof -.->|7| t_string_theory_topic
   x_MT7_quantum_world -.->|7| t_quantum_gravity_approaches
   x_MT2_space_shape -.->|6| t_string_theory_topic
@@ -138,7 +138,7 @@ flowchart TD
 | [String theory and holography](string-theory-topic/README.md) | The proposal that particles are tiny vibrating strings, with extra dimensions and dualities, and the holographic principle (AdS/CFT), which says some theories of gravity are equivalent to theories without gravity on a boundary. | 16 | 31 |
 | [Approaches to quantum gravity](quantum-gravity-approaches/README.md) | Attempts to combine general relativity and quantum theory, including loop quantum gravity and other routes, and the critiques and open questions that keep the field lively. | 9 | 18 |
 | [From astronomy to astrophysics](astronomy-to-astrophysics/README.md) | How astronomy moved from mapping the sky to understanding it physically: telescopes, spectra of stars, distances to stars and galaxies, and the classification of stars. | 7 | 13 |
-| [Stars, white dwarfs and neutron stars](stars-and-compact-objects/README.md) | How stars shine, how they make the chemical elements, and what they leave behind when they die: white dwarfs, neutron stars and pulsars. | 8 | 13 |
+| [Stars, white dwarfs and neutron stars](stars-and-compact-objects/README.md) | How stars shine, how they make the chemical elements, and what they leave behind when they die: white dwarfs, neutron stars and pulsars. | 9 | 15 |
 | [Galaxies and dark matter](galaxies-and-dark-matter/README.md) | Galaxies spin too fast for their visible matter: the evidence for invisible dark matter, and what galaxies tell us about the structure of the universe. | 10 | 21 |
 | [Cosmology](cosmology-topic/README.md) | The history of the universe as a whole: expansion, the Big Bang, the cosmic microwave background, inflation, dark energy and the open tensions in the standard cosmological model. | 18 | 30 |
 
@@ -146,7 +146,7 @@ flowchart TD
 
 | Other meta-theme | Links from there into here | Links from here to there |
 |---|---|---|
-| [The quantum world](../MT7-quantum-world/README.md) | 65 | 24 |
+| [The quantum world](../MT7-quantum-world/README.md) | 67 | 24 |
 | [Motion, fields and forces (classical physics)](../MT5-motion-fields-forces/README.md) | 37 | 6 |
 | [Space and shape](../MT2-space-shape/README.md) | 21 | 6 |
 | [The big picture: unifications, open problems and method](../MT9-big-picture/README.md) | 21 | 4 |

@@ -113,7 +113,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 7 | ✅ [Notiz über die Spectrallinien des Wasserstoffs](https://doi.org/10.1002/andp.18852610506) — Balmer | 1885 | research | paper | [The hydrogen spectrum and the Rydberg formula](hydrogen-spectrum.md) |
 | 8 | ✅ [Cathode Rays](https://doi.org/10.1080/14786449708621070) — Thomson | 1897 | research | paper | [Discovery of the electron](electron-discovery.md) |
 | 9 | ✅ [The Effect of Magnetisation on the Nature of Light Emitted by a Substance](https://doi.org/10.1038/055347a0) — Zeeman | 1897 | research | paper | [Zeeman effect](zeeman-effect.md) |
-| 10 | [On a diffuse reflection of the α-particles](https://doi.org/10.1098/rspa.1909.0054) — Geiger and Marsden | 1909 | research | paper | [The nuclear atom (Rutherford scattering)](nuclear-atom.md) |
+| 10 | ✅ [On a diffuse reflection of the α-particles](https://doi.org/10.1098/rspa.1909.0054) — Geiger and Marsden | 1909 | research | paper | [The nuclear atom (Rutherford scattering)](nuclear-atom.md) |
 | 11 | ✅ [The scattering of alpha and beta particles by matter and the structure of the atom](https://doi.org/10.1080/14786440508637080) — Rutherford | 1911 | research | paper | [The nuclear atom (Rutherford scattering)](nuclear-atom.md) |
 | 12 | ✅ [On the Elementary Electrical Charge and the Avogadro Constant](https://doi.org/10.1103/PhysRev.2.109) — Millikan | 1913 | research | experiment | [Discovery of the electron](electron-discovery.md) |
 | 13 | ✅ [On the constitution of atoms and molecules (Part I)](https://doi.org/10.1080/14786441308634955) — Bohr | 1913 | research | paper | [The hydrogen spectrum and the Rydberg formula](hydrogen-spectrum.md), [The quantum atom (atomic structure)](atomic-structure.md) |
@@ -122,7 +122,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 16 | ✅ [Ersetzung der Hypothese vom unmechanischen Zwang durch eine Forderung bezüglich des inneren Verhaltens jedes einzelnen Elektrons](https://doi.org/10.1007/BF01558878) — Uhlenbeck and Goudsmit | 1925 | research | paper | [Electron spin](electron-spin.md) |
 | 17 | ✅ [Über den Zusammenhang des Abschlusses der Elektronengruppen im Atom mit der Komplexstruktur der Spektren](https://doi.org/10.1007/BF02980631) — Pauli | 1925 | research | paper | [Pauli exclusion principle and the shell structure of atoms](pauli-exclusion-periodic-table.md) |
 | 18 | ✅ [Zur Quantentheorie der Molekeln](https://doi.org/10.1002/andp.19273892002) — Born and Oppenheimer | 1927 | research | paper | [The quantum chemical bond and molecules](chemical-bond-molecules.md) |
-| 19 | [The Wave Mechanics of an Atom with a Non-Coulomb Central Field. Part I. Theory and Methods](https://doi.org/10.1017/S0305004100011919) — Hartree | 1928 | research | paper | [Many-electron atoms and the self-consistent field](many-electron-atoms.md) |
+| 19 | ✅ [The Wave Mechanics of an Atom with a Non-Coulomb Central Field. Part I. Theory and Methods](https://doi.org/10.1017/S0305004100011919) — Hartree | 1928 | research | paper | [Many-electron atoms and the self-consistent field](many-electron-atoms.md) |
 | 20 | ✅ [The quantum theory of the electron](https://doi.org/10.1098/rspa.1928.0023) — Dirac | 1928 | research | paper | [Fine structure and spin-orbit coupling](fine-structure-and-spin-orbit.md) |
 | 21 | ✅ [Fine Structure of the Hydrogen Atom by a Microwave Method](https://doi.org/10.1103/PhysRev.72.241) — Lamb and Retherford | 1947 | research | experiment | [Lamb shift](lamb-shift.md) |
 | 22 | ✅ [The Electromagnetic Shift of Energy Levels](https://doi.org/10.1103/PhysRev.72.339) — Bethe | 1947 | research | paper | [Lamb shift](lamb-shift.md) |
@@ -138,7 +138,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | [Zeeman effect](zeeman-effect.md) | discovery | 1897 | ★★☆☆☆ | settled | 2 | 2 |
 | [The nuclear atom (Rutherford scattering)](nuclear-atom.md) | discovery | 1911 | ★☆☆☆☆ | settled | 2 | 5 |
 | [Atomic number and Moseley's law](atomic-number.md) | law | 1913 | ★★☆☆☆ | settled | 1 | 2 |
-| [The quantum atom (atomic structure)](atomic-structure.md) | theory | 1913 | ★★☆☆☆ | settled | 3 | 15 |
+| [The quantum atom (atomic structure)](atomic-structure.md) | theory | 1913 | ★★☆☆☆ | settled | 3 | 16 |
 | [Stern-Gerlach experiment](stern-gerlach-experiment.md) | experiment | 1922 | ★★☆☆☆ | settled | 1 | 2 |
 | [Electron spin](electron-spin.md) | discovery | 1925 | ★★☆☆☆ | settled | 3 | 2 |
 | [Pauli exclusion principle and the shell structure of atoms](pauli-exclusion-periodic-table.md) | law | 1925 | ★★☆☆☆ | settled | 2 | 2 |

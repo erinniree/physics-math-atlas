@@ -39,7 +39,7 @@ _Nothing listed yet._
 
 1. **Fundamentals in Nuclear Physics: From Nuclear Structure to Cosmology**. Basdevant, Jean-Louis; Rich, James; Spiro, Michel, 2005. _Springer_. `undergrad · textbook · textbook`
    A modern nuclear physics text with strong links to astrophysics and cosmology.
-2. **22.01 Introduction to Nuclear Engineering and Ionizing Radiation (Fall 2016)**. Short, Michael, 2016. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/22-01-introduction-to-nuclear-engineering-and-ionizing-radiation-fall-2016/)
+2. ✅ **22.01 Introduction to Nuclear Engineering and Ionizing Radiation (Fall 2016)**. Short, Michael, 2016. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/22-01-introduction-to-nuclear-engineering-and-ionizing-radiation-fall-2016/)
    An approachable, fully video-recorded first course on nuclear physics, radiation, reactors and fusion; a good entry point for non-specialists.
 
 ---

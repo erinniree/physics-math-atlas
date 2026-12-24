@@ -59,21 +59,21 @@ Every theorem of calculus that says 'there exists a point where...' secretly dep
    A classic tour of mathematical ideas for the educated layperson; its chapters on limits, the number continuum, maxima and minima (soap films) and calculus are an ideal entry to analysis.
 6. **Calculus**. Spivak, Michael, 1967. _W. A. Benjamin (later Publish or Perish)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0159.34302) · ISBN [9780521683852](https://openlibrary.org/isbn/9780521683852)
    The classic proof-based first course in calculus: it builds everything from the properties of numbers, so the reader learns both how to compute and why the theorems are true. The traditional bridge from school calculus to real analysis.
-7. **18.100A Real Analysis (Fall 2020)**. Rodriguez, Casey, 2020. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/)
+7. ✅ **18.100A Real Analysis (Fall 2020)**. Rodriguez, Casey, 2020. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/)
    Full video course on the rigorous foundations of calculus: real numbers, sequences, continuity, derivatives and integrals proved from scratch. This is where students learn to write proofs and see why calculus actually works.
 8. **Analysis I**. Tao, Terence, 2006. _Hindustan Book Agency; later Springer_. `undergrad · textbook · textbook`. [link](https://archive.org/details/analysisi03edtaot) · ISBN [9789380250649](https://openlibrary.org/isbn/9789380250649)
    Tao builds the numbers and calculus from scratch, from the natural numbers upward, as a training in rigorous thinking.
-9. **Mathologer (YouTube channel)**. Polster, Burkard, 2015. _YouTube_. `popular · video · learning`. [link](https://www.youtube.com/@Mathologer)
+9. ✅ **Mathologer (YouTube channel)**. Polster, Burkard, 2015. _YouTube_. `popular · video · learning`. [link](https://www.youtube.com/@Mathologer)
    Mathematician Burkard Polster's videos on beautiful proofs, infinite series and number theory, pitched above the usual popular level.
 10. **Mathematics: A Very Short Introduction**. Gowers, Timothy, 2002. _Oxford University Press_. `popular · popular-book · learning`. [link](https://academic.oup.com/book/473/chapter/135248948) · ISBN [9780192853615](https://openlibrary.org/isbn/9780192853615)
    Fields medallist Tim Gowers explains in 150 pages what mathematicians actually do: abstraction, proof, infinity and dimension.
-11. **e: The Story of a Number**. Maor, Eli, 1994. _Princeton University Press_. `popular · popular-book · learning`. [link](https://archive.org/details/estoryofnumber0000maor) · ISBN [9780691033907](https://openlibrary.org/isbn/9780691033907)
+11. ✅ **e: The Story of a Number**. Maor, Eli, 1994. _Princeton University Press_. `popular · popular-book · learning`. [link](https://archive.org/details/estoryofnumber0000maor) · ISBN [9780691033907](https://openlibrary.org/isbn/9780691033907)
    How Napier's logarithms, compound interest and the area under a hyperbola led to the number e; a gentle bridge from pre-1700 calculation to calculus.
 12. **The Exact Sciences in Antiquity**. Neugebauer, Otto, 1951. _Princeton University Press / Brown University Press (Dover reprint 1969)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL10469316W) · ISBN [9780486223322](https://openlibrary.org/isbn/9780486223322)
    Short classic by the founder of the history of ancient exact science, showing how Babylonian arithmetic and astronomy fed into Greek science.
-13. **MacTutor History of Mathematics: The real numbers: Pythagoras to Stevin**. O'Connor, John J.; Robertson, Edmund F., 2005. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/Real_numbers_1/)
+13. ✅ **MacTutor History of Mathematics: The real numbers: Pythagoras to Stevin**. O'Connor, John J.; Robertson, Edmund F., 2005. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/Real_numbers_1/)
    How the idea of number grew from Pythagorean whole-number ratios through incommensurables and Eudoxus to Stevin's view that all magnitudes are numbers.
-14. **Number: The Language of Science**. Dantzig, Tobias, 1930. _Macmillan (4th ed. 1954)_. `popular · popular-book · learning`. [link](https://archive.org/details/bwb_T2-CRY-192)
+14. ✅ **Number: The Language of Science**. Dantzig, Tobias, 1930. _Macmillan (4th ed. 1954)_. `popular · popular-book · learning`. [link](https://archive.org/details/bwb_T2-CRY-192)
    A classic popular history of how the number concept grew from counting to place value, zero, irrational and real numbers; praised by Einstein.
 
 ---

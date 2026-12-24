@@ -45,28 +45,28 @@ Founded by Poincare's Analysis Situs (1895) and made rigorous through the 20th c
 
 ## MUST read/watch
 
-1. **Algebraic Topology**. Hatcher, Allen, 2002. _Cambridge University Press (free online edition)_. `grad · textbook · textbook`. [link](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+1. ✅ **Algebraic Topology**. Hatcher, Allen, 2002. _Cambridge University Press (free online edition)_. `grad · textbook · textbook`. [link](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
    The standard modern textbook of algebraic topology, geometric and picture-rich, covering fundamental group, covering spaces, homology, cohomology and homotopy theory. Legally free online from the author's site, it is where most students first learn the subject.
 2. 🔒 **Analysis situs**. Poincare, Henri, 1895. _Journal de l'Ecole Polytechnique (2) 1, 1-123_. `grad · historical-text · origin`. [link](https://gallica.bnf.fr/ark:/12148/bpt6k4337198/f7.image)
    The founding paper of algebraic topology: Poincare introduced the fundamental group, Betti numbers (early homology) and the duality named after him, to tell higher-dimensional shapes apart with algebra. Its five supplements culminated in 1904 with the question that became the Poincare conjecture.
 
 ## SHOULD read/watch
 
-1. **Foundations of Algebraic Topology**. Eilenberg, Samuel; Steenrod, Norman, 1952. _Princeton Mathematical Series 15, Princeton University Press_. `grad · book · milestone`. [link](https://zbmath.org/3074646)
+1. 🔒 **Foundations of Algebraic Topology**. Eilenberg, Samuel; Steenrod, Norman, 1952. _Princeton Mathematical Series 15, Princeton University Press_. `grad · book · milestone`. [link](https://zbmath.org/3074646)
    Put homology on an axiomatic footing: any theory obeying a short list of axioms gives the same answers on nice spaces. It unified competing homology theories and popularised the language of categories and functors.
 2. 🔒 **Differential Forms in Algebraic Topology**. Bott, Raoul; Tu, Loring W., 1982. _Springer, Graduate Texts in Mathematics 82_. `grad · textbook · textbook`. [link](https://zbmath.org/3782042)
    Teaches algebraic topology through calculus: de Rham cohomology, Poincare duality, spectral sequences and characteristic classes, all built from differential forms. Loved by physicists and geometers as the friendliest route to the topology they actually use.
-3. **Papers on Topology: Analysis Situs and Its Five Supplements (trans. John Stillwell)**. Poincare, Henri; Stillwell, John, 2010. _American Mathematical Society, History of Mathematics 37_. `grad · book · learning`. [link](https://zbmath.org/5796329) · ISBN [9780821852347](https://openlibrary.org/isbn/9780821852347)
+3. 🔒 **Papers on Topology: Analysis Situs and Its Five Supplements (trans. John Stillwell)**. Poincare, Henri; Stillwell, John, 2010. _American Mathematical Society, History of Mathematics 37_. `grad · book · learning`. [link](https://zbmath.org/5796329) · ISBN [9780821852347](https://openlibrary.org/isbn/9780821852347)
    English translation of Poincare's founding topology papers, including the 1904 fifth supplement that poses the Poincare conjecture, with Stillwell's commentary. The way to read the origin of algebraic topology in the original.
-4. **Topology and Geometry (lecture course, AIMS South Africa)**. Tokieda, Tadashi, 2014. _AIMS South Africa; TIB AV-Portal and YouTube_. `intro · video · learning`. [link](https://av.tib.eu/series/549)
+4. 🔗 **Topology and Geometry (lecture course, AIMS South Africa)**. Tokieda, Tadashi, 2014. _AIMS South Africa; TIB AV-Portal and YouTube_. `intro · video · learning`. [link](https://av.tib.eu/series/549)
    A playful, picture-driven lecture course that teaches the most useful ideas of topology and geometry with almost no machinery and many physical demonstrations. Ideal for a non-specialist who wants intuition first.
-5. **The Princeton Companion to Mathematics**. Gowers, Timothy; Barrow-Green, June; Leader, Imre, 2008. _Princeton University Press_. `undergrad · encyclopedia · survey`. [link](https://zbmath.org/5356592) · [DOI 10.1515/9781400830398](https://doi.org/10.1515/9781400830398) · ISBN [9780691118802](https://openlibrary.org/isbn/9780691118802)
+5. ✅ **The Princeton Companion to Mathematics**. Gowers, Timothy; Barrow-Green, June; Leader, Imre, 2008. _Princeton University Press_. `undergrad · encyclopedia · survey`. [link](https://zbmath.org/5356592) · [DOI 10.1515/9781400830398](https://doi.org/10.1515/9781400830398) · ISBN [9780691118802](https://openlibrary.org/isbn/9780691118802)
    A one-volume encyclopedia of modern mathematics by leading mathematicians, with clear articles on geometry, topology, manifolds, knots, Ricci flow and their history. The best single map of the whole subject for a serious amateur.
 6. ✅ **Quelques proprietes globales des varietes differentiables**. Thom, Rene, 1954. _Commentarii Mathematici Helvetici 28_. `research · paper · origin`. [DOI 10.1007/bf02566923](https://doi.org/10.1007/bf02566923)
    Thom founded cobordism theory, classifying manifolds up to 'being the boundary of something' and computing the answer with characteristic classes and homotopy theory. A cornerstone of differential topology; Fields Medal 1958.
 7. ✅ **Homologie singuliere des espaces fibres**. Serre, Jean-Pierre, 1951. _Annals of Mathematics 54_. `research · paper · milestone`. [DOI 10.2307/1969485](https://doi.org/10.2307/1969485)
    Serre's thesis used spectral sequences to compute topology of fibre spaces and showed homotopy groups of spheres are mostly finite. It turned the computation of homotopy groups into a systematic science; cited in his 1954 Fields Medal.
-8. **Geometry, Topology and Physics (2nd edition)**. Nakahara, Mikio, 2003. _Institute of Physics Publishing (1st ed. Adam Hilger 1990)_. `grad · textbook · textbook`. [link](https://zbmath.org/2018408) · ISBN [9780750306065](https://openlibrary.org/isbn/9780750306065)
+8. 🔒 **Geometry, Topology and Physics (2nd edition)**. Nakahara, Mikio, 2003. _Institute of Physics Publishing (1st ed. Adam Hilger 1990)_. `grad · textbook · textbook`. [link](https://zbmath.org/2018408) · ISBN [9780750306065](https://openlibrary.org/isbn/9780750306065)
    The standard physicist's textbook of modern geometry and topology: homotopy, homology, manifolds, bundles, connections, characteristic classes and index theorems, with gauge theory, monopoles and anomalies as examples.
 9. ✅ **Infinitesimal computations in topology**. Sullivan, Dennis, 1977. _Publications Mathématiques de l'IHÉS_. `research · paper · origin`. [DOI 10.1007/bf02684341](https://doi.org/10.1007/bf02684341)
    Rational homotopy theory: a computable algebraic model of shape using differential forms.
@@ -75,7 +75,7 @@ Founded by Poincare's Analysis Situs (1895) and made rigorous through the 20th c
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **nLab**. nLab community, 2008. _ncatlab.org_. `research · encyclopedia · survey`. [link](https://ncatlab.org/nlab/show/HomePage)
+- 🔗 **nLab**. nLab community, 2008. _ncatlab.org_. `research · encyclopedia · survey`. [link](https://ncatlab.org/nlab/show/HomePage)
 
 </details>
 

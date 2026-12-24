@@ -34,24 +34,28 @@ Neutrino masses are the first confirmed physics beyond the original Standard Mod
 
 1. ✅ **μ→eγ at a rate of one out of 109 muon decays?**. Minkowski, Peter, 1977. _Physics Letters B_. `research · paper · origin`. [link](https://doi.org/10.1016/0370-2693%2877%2990435-X) · [DOI 10.1016/0370-2693(77)90435-x](https://doi.org/10.1016/0370-2693%2877%2990435-x)
    First version of the seesaw mechanism: very heavy right-handed neutrinos would naturally make the ordinary neutrinos extremely light.
-2. **Evidence for Oscillation of Atmospheric Neutrinos**. Fukuda, Y., 1998. _Physical Review Letters_. `research · experiment · milestone`. [DOI 10.1103/physrevlett.81.1562](https://doi.org/10.1103/physrevlett.81.1562)
+2. ✅ **Evidence for Oscillation of Atmospheric Neutrinos**. Fukuda, Y., 1998. _Physical Review Letters_. `research · experiment · milestone`. [DOI 10.1103/physrevlett.81.1562](https://doi.org/10.1103/physrevlett.81.1562)
    Super-Kamiokande found that muon neutrinos made in the atmosphere disappear depending on how far they travel: neutrinos oscillate between types, so they have mass, the first clear crack in the original Standard Model.
-3. **Fundamentals of Neutrino Physics and Astrophysics**. Giunti, Carlo; Kim, Chung Wook, 2007. _Oxford University Press_. `grad · textbook · textbook`. [DOI 10.1093/acprof:oso/9780198508717.001.0001](https://doi.org/10.1093/acprof:oso/9780198508717.001.0001) · ISBN [9780198508717](https://openlibrary.org/isbn/9780198508717)
+3. ✅ **Fundamentals of Neutrino Physics and Astrophysics**. Giunti, Carlo; Kim, Chung Wook, 2007. _Oxford University Press_. `grad · textbook · textbook`. [DOI 10.1093/acprof:oso/9780198508717.001.0001](https://doi.org/10.1093/acprof:oso/9780198508717.001.0001) · ISBN [9780198508717](https://openlibrary.org/isbn/9780198508717)
    The standard graduate textbook on neutrino physics: masses, mixing, oscillations and their astrophysical roles.
 
 ## SHOULD read/watch
 
-1. **Neutrino Mass and Spontaneous Parity Nonconservation**. Mohapatra, Rabindra N.; Senjanović, Goran, 1980. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.44.912](https://doi.org/10.1103/physrevlett.44.912)
+1. ✅ **Neutrino Mass and Spontaneous Parity Nonconservation**. Mohapatra, Rabindra N.; Senjanović, Goran, 1980. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.44.912](https://doi.org/10.1103/physrevlett.44.912)
    Embedded the seesaw in left-right symmetric models linking neutrino masses to the violation of parity.
-2. **Direct neutrino-mass measurement with sub-electronvolt sensitivity**. Aker, M., 2022. _Nature Physics_. `research · experiment · milestone`. [DOI 10.1038/s41567-021-01463-1](https://doi.org/10.1038/s41567-021-01463-1)
+2. ✅ **Direct neutrino-mass measurement with sub-electronvolt sensitivity**. Aker, M., 2022. _Nature Physics_. `research · experiment · milestone`. [DOI 10.1038/s41567-021-01463-1](https://doi.org/10.1038/s41567-021-01463-1)
    KATRIN weighed the neutrino directly from tritium beta decay, showing its mass is below about 0.8 electron-volts, a million times lighter than the electron.
-3. **Review of Particle Physics**. Navas, S., 2024. _Physical Review D_. `research · encyclopedia · survey`. [DOI 10.1103/physrevd.110.030001](https://doi.org/10.1103/physrevd.110.030001)
+3. ✅ **Review of Particle Physics**. Navas, S., 2024. _Physical Review D_. `research · encyclopedia · survey`. [DOI 10.1103/physrevd.110.030001](https://doi.org/10.1103/physrevd.110.030001)
    The Particle Data Group's Review of Particle Physics (2024 edition), the 'bible' of the field: every measured particle property plus authoritative short reviews of the Standard Model, neutrinos, the Higgs, dark matter, axions and searches for new physics. Updated every two years.
 4. **Why Do Neutrinos Have Mass? A Small Question with Huge Consequences**. SciShow, 2020. _YouTube (SciShow)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=pIq654AMHEw)
    Popular explanation of neutrino oscillation, why it implies mass, and seesaw-type ideas for why the mass is so small.
 5. **Sterile neutrinos and seesaws**. Fermilab, 2017. _YouTube (Fermilab)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=bgg32f6wl4o)
    Don Lincoln explains sterile neutrinos and the seesaw mechanism for tiny neutrino masses.
-6. **The Standard Model and Beyond**. Langacker, Paul, 2009. _CRC Press_. `grad · textbook · textbook`. [DOI 10.1201/b12328](https://doi.org/10.1201/b12328)
+6. **Neutrino**. Close, Frank, 2010. _Oxford University Press_. `popular · popular-book · learning`
+   Short popular history of the neutrino, centred on Davis's solar-neutrino deficit and its resolution by oscillations.
+7. **The Nobel Prize in Physics 2015 - Popular information (neutrino oscillations)**. Royal Swedish Academy of Sciences, 2015. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2015/popular-information/)
+   Explains how Super-Kamiokande and SNO showed neutrinos change flavour, solving the solar neutrino deficit and proving neutrinos have mass.
+8. ✅ **The Standard Model and Beyond**. Langacker, Paul, 2009. _CRC Press_. `grad · textbook · textbook`. [DOI 10.1201/b12328](https://doi.org/10.1201/b12328)
    A thorough graduate text on the Standard Model and its main extensions (grand unification, neutrino masses, supersymmetry); second edition 2017.
 
 ---

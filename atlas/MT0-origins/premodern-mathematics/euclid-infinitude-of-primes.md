@@ -33,16 +33,16 @@ It is the oldest major theorem of number theory and a standard example of an ele
 
 1. ✅ **The Thirteen Books of Euclid's Elements (tr. T. L. Heath)**. Euclid; Heath, Thomas Little, 300 BCE. _Dover (reprint of Cambridge University Press 1908/1926)_. `undergrad · historical-text · origin`. [link](https://archive.org/details/bub_gb_UhgPAAAAIAAJ) · ISBN [9780486600888](https://openlibrary.org/isbn/9780486600888)
    The most influential mathematics book ever written: starting from a handful of definitions and five postulates, it proves 465 propositions of plane and solid geometry and number theory. It set the template of definition, axiom, theorem and proof that all later mathematics follows.
-2. **MacTutor History of Mathematics: Prime numbers**. O'Connor, John J.; Robertson, Edmund F., 2018. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/Prime_numbers/)
+2. ✅ **MacTutor History of Mathematics: Prime numbers**. O'Connor, John J.; Robertson, Edmund F., 2018. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/Prime_numbers/)
    History of primes from Euclid's proof of their infinitude and Eratosthenes' sieve to Fermat and beyond.
 
 ## SHOULD read/watch
 
-1. **Journey Through Genius: The Great Theorems of Mathematics**. Dunham, William, 1990. _Wiley_. `popular · popular-book · learning`. [link](https://archive.org/details/journeythroughge0000dunh)
+1. ✅ **Journey Through Genius: The Great Theorems of Mathematics**. Dunham, William, 1990. _Wiley_. `popular · popular-book · learning`. [link](https://archive.org/details/journeythroughge0000dunh)
    Walks through a dozen great theorems in their original form, half of them pre-1700 (Hippocrates, Euclid, Archimedes, Heron, Cardano): the best gentle introduction to reading historical proofs.
-2. **MacTutor History of Mathematics: Perfect numbers**. O'Connor, John J.; Robertson, Edmund F., 2020. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/Perfect_numbers/)
+2. ✅ **MacTutor History of Mathematics: Perfect numbers**. O'Connor, John J.; Robertson, Edmund F., 2020. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/Perfect_numbers/)
    From Euclid's construction of even perfect numbers through Nicomachus and Thabit ibn Qurra to Fermat and Mersenne.
-3. **MacTutor History of Mathematics: Eratosthenes of Cyrene**. O'Connor, John J.; Robertson, Edmund F., 1999. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Eratosthenes/)
+3. ✅ **MacTutor History of Mathematics: Eratosthenes of Cyrene**. O'Connor, John J.; Robertson, Edmund F., 1999. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Eratosthenes/)
    Eratosthenes, who measured the circumference of the Earth from shadow angles and devised the prime-number sieve.
 
 ---

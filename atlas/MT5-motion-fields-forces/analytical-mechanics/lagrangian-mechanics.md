@@ -45,7 +45,7 @@ It made complicated systems (double pendulums, spinning tops, planets) solvable 
    Turns mechanics into pure analysis: from the principle of virtual work Lagrange derives his equations of motion in any coordinates, famously boasting that the book contains no figures, only algebraic operations.
 2. **Classical Mechanics**. Taylor, John R., 2005. _University Science Books_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL8010160W) · ISBN [9781891389221](https://openlibrary.org/isbn/9781891389221)
    The most widely used modern undergraduate text: a friendly path from Newton's laws through Lagrange and Hamilton to chaos and continuum mechanics, with many worked examples.
-3. **Lectures on Classical Dynamics**. Tong, David, 2005. _University of Cambridge, DAMTP (updated 2015); expanded as book 'Classical Mechanics' (David Tong Lectures Vol. 1)_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/dynamics.htm)
+3. ✅ **Lectures on Classical Dynamics**. Tong, David, 2005. _University of Cambridge, DAMTP (updated 2015); expanded as book 'Classical Mechanics' (David Tong Lectures Vol. 1)_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/dynamics.htm)
    Free, clear 130-page Cambridge notes covering Newton, Lagrange, rigid bodies and Hamilton, ending with Liouville's theorem, action-angle variables and a taste of chaos; the best free modern route into analytical mechanics.
 
 ## SHOULD read/watch
@@ -54,24 +54,24 @@ It made complicated systems (double pendulums, spinning tops, planets) solvable 
    The standard graduate textbook of analytical mechanics for seventy years: Lagrange's and Hamilton's reformulations, rigid bodies, small oscillations, canonical transformations and Hamilton-Jacobi theory, written as a bridge to quantum mechanics.
 2. **Mechanics (Course of Theoretical Physics, Vol. 1)**. Landau, Lev D.; Lifshitz, Evgeny M., 1960. _Pergamon Press_. `grad · textbook · textbook`. [link](https://archive.org/details/mechanicsland)
    A famously compact derivation of all of classical mechanics from the principle of least action and the symmetries of space and time. Volume 1 of the Landau-Lifshitz course, the 20th century's most influential physics textbook series.
-3. **The Theoretical Minimum: What You Need to Know to Start Doing Physics**. Susskind, Leonard; Hrabovsky, George, 2013. _Basic Books_. `intro · textbook · learning`. [link](https://theoreticalminimum.com/)
+3. 🔗 **The Theoretical Minimum: What You Need to Know to Start Doing Physics**. Susskind, Leonard; Hrabovsky, George, 2013. _Basic Books_. `intro · textbook · learning`. [link](https://theoreticalminimum.com/)
    The gentlest real introduction to analytical mechanics, written for a curious adult: what a state is, the principle of least action, symmetry and conservation, Hamilton's equations and phase space, with just enough calculus.
-4. **The Theoretical Minimum: Classical Mechanics (Stanford Continuing Studies, Fall 2011)**. Susskind, Leonard, 2011. _Stanford University (YouTube / podcast)_. `intro · video · learning`. [link](https://podcasts.apple.com/us/podcast/modern-physics-classical-mechanics-fall-2011/id489919246)
+4. ✅ **The Theoretical Minimum: Classical Mechanics (Stanford Continuing Studies, Fall 2011)**. Susskind, Leonard, 2011. _Stanford University (YouTube / podcast)_. `intro · video · learning`. [link](https://podcasts.apple.com/us/podcast/modern-physics-classical-mechanics-fall-2011/id489919246)
    Ten evening lectures for adults with rusty mathematics, building from vectors to the Lagrangian, Hamiltonian, Poisson brackets and Liouville's theorem; the companion to the book.
-5. **8.09 Classical Mechanics III (Fall 2014)**. Stewart, Iain, 2014. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-09-classical-mechanics-iii-fall-2014)
+5. ✅ **8.09 Classical Mechanics III (Fall 2014)**. Stewart, Iain, 2014. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-09-classical-mechanics-iii-fall-2014)
    MIT's advanced undergraduate mechanics course with recorded lectures and notes: Lagrangian and Hamiltonian mechanics, symmetries and conservation laws, perturbation theory and an introduction to fluids and chaos, using Goldstein.
 6. **The Variational Principles of Mechanics**. Lanczos, Cornelius, 1949. _University of Toronto Press; Dover reprint_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL2020255W) · ISBN [9780486650678](https://openlibrary.org/isbn/9780486650678)
    A beautifully written, philosophical account of why mechanics can be built from variational (least action) principles, tracing the ideas from d'Alembert to Hamilton and Jacobi; cheap in Dover.
 7. **Special Relativity and Classical Field Theory: The Theoretical Minimum**. Susskind, Leonard; Friedman, Art, 2017. _Basic Books_. `intro · textbook · learning`. ISBN [9780241293324](https://openlibrary.org/isbn/9780241293324)
    For motivated non-specialists: derives Maxwell's equations from relativity and an action principle, with gauge invariance, at a gentle mathematical level.
-8. **The Biggest Ideas in the Universe (video series)**. Carroll, Sean M., 2020. _YouTube (Sean Carroll)_. `intro · video · learning`. [link](https://www.youtube.com/@seancarroll)
+8. 🔗 **The Biggest Ideas in the Universe (video series)**. Carroll, Sean M., 2020. _YouTube (Sean Carroll)_. `intro · video · learning`. [link](https://www.youtube.com/@seancarroll)
    Sean Carroll's lecture series explaining the core equations of physics to non-specialists, with real maths; later the basis of his book series.
 9. **The Biggest Ideas in the Universe: Space, Time, and Motion**. Carroll, Sean, 2022. _Dutton_. `intro · popular-book · learning`
    First volume of Carroll's series that teaches the real equations of physics to non-specialists, from conservation laws to Einstein's equation.
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **Physics with Elliot (YouTube channel)**. Physics with Elliot, 2020. _YouTube_. `intro · video · learning`. [link](https://www.youtube.com/@PhysicswithElliot)
+- 🔗 **Physics with Elliot (YouTube channel)**. Physics with Elliot, 2020. _YouTube_. `intro · video · learning`. [link](https://www.youtube.com/@PhysicswithElliot)
 - **Structure and Interpretation of Classical Mechanics**. Sussman, Gerald Jay; Wisdom, Jack, 2001. _MIT Press (free online)_. `grad · textbook · learning`. [link](https://openlibrary.org/works/OL16797774W) · ISBN [9780262194556](https://openlibrary.org/isbn/9780262194556)
 
 </details>

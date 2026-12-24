@@ -46,10 +46,10 @@ _Also linked, but not yet in the atlas:_ `optimization`
    The maximum principle of optimal control: how to steer a system (a rocket, an economy) to minimise cost, extending the calculus of variations.
 4. **Dynamic Programming**. Bellman, Richard, 1957. _Princeton University Press_. `research · book · origin`
    Bellman's principle of optimality: solve a multi-stage decision problem by working backwards, the root of optimal control algorithms and of reinforcement learning.
-5. **Controlling chaos**. Ott, Edward; Grebogi, Celso; Yorke, James A., 1990. _Physical Review Letters 64_. `research · paper · milestone`. [DOI 10.1103/physrevlett.64.1196](https://doi.org/10.1103/physrevlett.64.1196)
+5. ✅ **Controlling chaos**. Ott, Edward; Grebogi, Celso; Yorke, James A., 1990. _Physical Review Letters 64_. `research · paper · milestone`. [DOI 10.1103/physrevlett.64.1196](https://doi.org/10.1103/physrevlett.64.1196)
    The OGY method: tiny well-timed nudges can stabilise one of the many unstable periodic orbits inside a chaotic attractor, turning chaos's sensitivity into an advantage.
 6. **Data-Driven Science and Engineering: Machine Learning, Dynamical Systems, and Control**. Brunton, Steven L.; Kutz, J. Nathan, 2019. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/9781108380690](https://doi.org/10.1017/9781108380690)
-   A modern textbook joining SVD, Fourier and wavelet methods, machine learning, dynamical systems and control, with a companion YouTube lecture series.
+   A textbook with free lecture videos on SVD, randomized linear algebra, compressed sensing, dynamic mode decomposition and SINDy, the toolbox for learning dynamics from data.
 
 ---
 

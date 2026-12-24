@@ -97,12 +97,12 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 4 | Statistical Inference (2nd edition) — Casella and Berger | 2002 | undergrad | textbook | [Significance and hypothesis testing](hypothesis-testing.md), [Maximum likelihood and Fisher information](maximum-likelihood.md), [Statistical inference](statistical-inference.md) |
 | 5 | All of Statistics: A Concise Course in Statistical Inference — Wasserman | 2004 | undergrad | textbook | [Statistical inference](statistical-inference.md) |
 | 6 | Statistical Rethinking: A Bayesian Course with Examples in R and Stan (2nd edition) — McElreath | 2020 | undergrad | textbook | [Bayesian inference and its revival](bayesian-inference.md) |
-| 7 | [Probability Theory: The Logic of Science](https://doi.org/10.1017/CBO9780511790423) — Jaynes | 2003 | grad | textbook | [Bayesian inference and its revival](bayesian-inference.md) |
-| 8 | [Causality: Models, Reasoning, and Inference (2nd edition)](https://bayes.cs.ucla.edu/BOOK-2K/index.html) — Pearl | 2009 | grad | textbook | [Causal inference](causal-inference.md) |
-| 9 | [The Elements of Statistical Learning (2nd edition)](https://web.stanford.edu/~hastie/ElemStatLearn/) — Hastie et al. | 2009 | grad | textbook | [Correlation and regression](correlation-regression.md), [High-dimensional statistics and statistical learning](high-dimensional-statistics.md) |
-| 10 | [Bayesian Data Analysis (3rd edition)](https://sites.stat.columbia.edu/gelman/book/) — Gelman et al. | 2013 | grad | textbook | [Bayesian inference and its revival](bayesian-inference.md) |
-| 11 | [Computer Age Statistical Inference: Algorithms, Evidence, and Data Science](https://www.cambridge.org/core/books/computer-age-statistical-inference/E32C1911ED937D75CE159BBD21684D37) — Efron and Hastie | 2016 | grad | textbook | [Bootstrap resampling](bootstrap.md) |
-| 12 | [Causal Inference: What If](https://miguelhernan.org/whatifbook) — Hernán and Robins | 2020 | grad | textbook | [Causal inference](causal-inference.md) |
+| 7 | ✅ [Probability Theory: The Logic of Science](https://doi.org/10.1017/CBO9780511790423) — Jaynes | 2003 | grad | textbook | [Bayesian inference and its revival](bayesian-inference.md) |
+| 8 | 🔗 [Causality: Models, Reasoning, and Inference (2nd edition)](https://bayes.cs.ucla.edu/BOOK-2K/index.html) — Pearl | 2009 | grad | textbook | [Causal inference](causal-inference.md) |
+| 9 | ✅ [The Elements of Statistical Learning (2nd edition)](https://web.stanford.edu/~hastie/ElemStatLearn/) — Hastie et al. | 2009 | grad | textbook | [Correlation and regression](correlation-regression.md), [High-dimensional statistics and statistical learning](high-dimensional-statistics.md) |
+| 10 | ✅ [Bayesian Data Analysis (3rd edition)](https://sites.stat.columbia.edu/gelman/book/) — Gelman et al. | 2013 | grad | textbook | [Bayesian inference and its revival](bayesian-inference.md) |
+| 11 | ✅ [Computer Age Statistical Inference: Algorithms, Evidence, and Data Science](https://www.cambridge.org/core/books/computer-age-statistical-inference/E32C1911ED937D75CE159BBD21684D37) — Efron and Hastie | 2016 | grad | textbook | [Bootstrap resampling](bootstrap.md) |
+| 12 | ✅ [Causal Inference: What If](https://miguelhernan.org/whatifbook) — Hernán and Robins | 2020 | grad | textbook | [Causal inference](causal-inference.md) |
 | 13 | ✅ [An essay towards solving a problem in the doctrine of chances](https://doi.org/10.1098/rstl.1763.0053) — Bayes | 1763 | research | historical-text | [Bayesian inference and its revival](bayesian-inference.md) |
 | 14 | 🔗 [Theoria motus corporum coelestium in sectionibus conicis solem ambientium](https://www.deutsche-digitale-bibliothek.de/item/E7SLYTM4YCZMDOJWNL3BGN23Y34JGYXJ) — Gauss | 1809 | research | historical-text | [Method of least squares](least-squares.md) |
 | 15 | ✅ [Regression Towards Mediocrity in Hereditary Stature](https://doi.org/10.2307/2841583) — Galton | 1886 | research | paper | [Correlation and regression](correlation-regression.md) |
@@ -114,15 +114,15 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 21 | ✅ [Estimating causal effects of treatments in randomized and nonrandomized studies](https://doi.org/10.1037/h0037350) — Rubin | 1974 | research | paper | [Causal inference](causal-inference.md) |
 | 22 | ✅ [Bootstrap Methods: Another Look at the Jackknife](https://doi.org/10.1214/aos/1176344552) — Efron | 1979 | research | paper | [Bootstrap resampling](bootstrap.md) |
 | 23 | ✅ [Causal Diagrams for Empirical Research](https://doi.org/10.1093/biomet/82.4.669) — Pearl | 1995 | research | paper | [Causal inference](causal-inference.md) |
-| 24 | [Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing](https://doi.org/10.1111/j.2517-6161.1995.tb02031.x) — Benjamini and Hochberg | 1995 | research | paper | [High-dimensional statistics and statistical learning](high-dimensional-statistics.md) |
-| 25 | [Regression Shrinkage and Selection Via the Lasso](https://doi.org/10.1111/j.2517-6161.1996.tb02080.x) — Tibshirani | 1996 | research | paper | [High-dimensional statistics and statistical learning](high-dimensional-statistics.md) |
+| 24 | ✅ [Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing](https://doi.org/10.1111/j.2517-6161.1995.tb02031.x) — Benjamini and Hochberg | 1995 | research | paper | [High-dimensional statistics and statistical learning](high-dimensional-statistics.md) |
+| 25 | ✅ [Regression Shrinkage and Selection Via the Lasso](https://doi.org/10.1111/j.2517-6161.1996.tb02080.x) — Tibshirani | 1996 | research | paper | [High-dimensional statistics and statistical learning](high-dimensional-statistics.md) |
 
 ## Concepts
 
 | Concept | Kind | Since | Difficulty | Status | MUST | SHOULD |
 |---|---|---|---|---|---|---|
 | [Bayesian inference and its revival](bayesian-inference.md) | framework | 1774 | ★★★☆☆ | active-research | 4 | 10 |
-| [Method of least squares](least-squares.md) | technique | 1805 | ★★☆☆☆ | settled | 3 | 2 |
+| [Method of least squares](least-squares.md) | technique | 1805 | ★★☆☆☆ | settled | 3 | 6 |
 | [Correlation and regression](correlation-regression.md) | technique | 1886 | ★★☆☆☆ | settled | 3 | 3 |
 | [Significance and hypothesis testing](hypothesis-testing.md) | framework | 1900 | ★★★☆☆ | active-research | 5 | 7 |
 | [Maximum likelihood and Fisher information](maximum-likelihood.md) | technique | 1922 | ★★★☆☆ | settled | 2 | 3 |
@@ -130,6 +130,6 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | [Confidence intervals](confidence-intervals.md) | technique | 1937 | ★★★☆☆ | settled | 2 | 2 |
 | [Causal inference](causal-inference.md) | framework | 1974 | ★★★☆☆ | active-research | 4 | 5 |
 | [Bootstrap resampling](bootstrap.md) | technique | 1979 | ★★★☆☆ | settled | 2 | 2 |
-| [High-dimensional statistics and statistical learning](high-dimensional-statistics.md) | framework | 1996 | ★★★★☆ | active-research | 3 | 2 |
+| [High-dimensional statistics and statistical learning](high-dimensional-statistics.md) | framework | 1996 | ★★★★☆ | active-research | 3 | 3 |
 
 **Badges.** ✅ verified: an outside database (Crossref, OpenAlex, arXiv, Open Library, YouTube) or the page itself confirmed the title · 🔗 reachable: the link opens but the title was not machine-confirmed · 🔒 the site refuses automated checks, open it yourself · ⚠️ unverified: treat as a lead, not a citation · no badge: not checked yet (or the check services did not answer; rerun `tools/verify.py --retry-failed`).

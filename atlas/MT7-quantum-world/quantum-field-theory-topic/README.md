@@ -94,14 +94,14 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 |---|---|---|---|---|---|
 | 1 | ✅ [QED: The Strange Theory of Light and Matter](https://books.google.com/books/about/QED.html?id=Uv-uxB0sRKEC) — Feynman | 1985 | popular | popular-book | [Quantum field theory](quantum-field-theory.md), [Feynman diagrams and the path integral](feynman-diagrams.md), [Quantum electrodynamics](quantum-electrodynamics.md) |
 | 2 | [The Infinity Puzzle: Quantum Field Theory and the Hunt for an Orderly Universe](https://archive.org/details/infinitypuzzlequ0000clos) — Close | 2011 | popular | popular-book | [Antimatter and the positron](antimatter.md) |
-| 3 | [Introduction to Elementary Particles (2nd revised edition)](https://www.wiley-vch.de/en/areas-interest/natural-sciences/introduction-to-elementary-particles-978-3-527-40601-2) — Griffiths | 2008 | undergrad | textbook | [Dirac equation](dirac-equation.md) |
-| 4 | [Quantum Field Theory for the Gifted Amateur](https://tomlancaster.webspace.durham.ac.uk/?p=13) — Lancaster and Blundell | 2014 | undergrad | textbook | [Quantum field theory](quantum-field-theory.md) |
-| 5 | [Effective Field Theory](https://doi.org/10.1146/annurev.ns.43.120193.001233) — Georgi | 1993 | grad | survey | [Effective field theory](effective-field-theory.md) |
+| 3 | ✅ [Introduction to Elementary Particles (2nd revised edition)](https://www.wiley-vch.de/en/areas-interest/natural-sciences/introduction-to-elementary-particles-978-3-527-40601-2) — Griffiths | 2008 | undergrad | textbook | [Dirac equation](dirac-equation.md) |
+| 4 | ✅ [Quantum Field Theory for the Gifted Amateur](https://tomlancaster.webspace.durham.ac.uk/?p=13) — Lancaster and Blundell | 2014 | undergrad | textbook | [Quantum field theory](quantum-field-theory.md) |
+| 5 | ✅ [Effective Field Theory](https://doi.org/10.1146/annurev.ns.43.120193.001233) — Georgi | 1993 | grad | survey | [Effective field theory](effective-field-theory.md) |
 | 6 | [An Introduction to Quantum Field Theory](https://openlibrary.org/isbn/9780201503975) — Peskin and Schroeder | 1995 | grad | textbook | [Quantum field theory](quantum-field-theory.md), [Renormalisation](renormalization.md), [Quantum electrodynamics](quantum-electrodynamics.md) |
 | 7 | [The Quantum Theory of Fields, Volume 1: Foundations](https://openlibrary.org/isbn/9780521550017) — Weinberg | 1995 | grad | textbook | [Spin-statistics and CPT theorems](spin-statistics-cpt.md) |
-| 8 | [Quantum Field Theory (University of Cambridge Part III lecture notes)](https://www.damtp.cam.ac.uk/user/tong/qft.html) — Tong | 2006 | grad | lecture-notes | [Quantum field theory](quantum-field-theory.md) |
-| 9 | [Quantum Field Theory and the Standard Model](https://www.cambridge.org/us/9781107034730) — Schwartz | 2014 | grad | textbook | [Effective field theory](effective-field-theory.md) |
-| 10 | [Scattering Amplitudes in Gauge Theory and Gravity](https://doi.org/10.1017/cbo9781107706620) — Elvang and Huang | 2015 | grad | textbook | [Modern scattering amplitudes](scattering-amplitudes.md) |
+| 8 | ✅ [Quantum Field Theory (University of Cambridge Part III lecture notes)](https://www.damtp.cam.ac.uk/user/tong/qft.html) — Tong | 2006 | grad | lecture-notes | [Quantum field theory](quantum-field-theory.md) |
+| 9 | 🔒 [Quantum Field Theory and the Standard Model](https://www.cambridge.org/us/9781107034730) — Schwartz | 2014 | grad | textbook | [Effective field theory](effective-field-theory.md) |
+| 10 | ✅ [Scattering Amplitudes in Gauge Theory and Gravity](https://doi.org/10.1017/cbo9781107706620) — Elvang and Huang | 2015 | grad | textbook | [Modern scattering amplitudes](scattering-amplitudes.md) |
 | 11 | ✅ [The quantum theory of the emission and absorption of radiation](https://doi.org/10.1098/rspa.1927.0039) — Dirac | 1927 | research | paper | [Quantum field theory](quantum-field-theory.md) |
 | 12 | ✅ [The quantum theory of the electron](https://doi.org/10.1098/rspa.1928.0023) — Dirac | 1928 | research | paper | [Dirac equation](dirac-equation.md) |
 | 13 | ✅ [Quantised singularities in the electromagnetic field,](https://doi.org/10.1098/rspa.1931.0130) — Dirac | 1931 | research | paper | [Antimatter and the positron](antimatter.md) |
@@ -113,13 +113,13 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 19 | ✅ [Space-Time Approach to Non-Relativistic Quantum Mechanics](https://doi.org/10.1103/RevModPhys.20.367) — Feynman | 1948 | research | paper | [Feynman diagrams and the path integral](feynman-diagrams.md) |
 | 20 | ✅ [Space-Time Approach to Quantum Electrodynamics](https://doi.org/10.1103/PhysRev.76.769) — Feynman | 1949 | research | paper | [Feynman diagrams and the path integral](feynman-diagrams.md), [Quantum electrodynamics](quantum-electrodynamics.md) |
 | 21 | ✅ [The Radiation Theories of Tomonaga, Schwinger, and Feynman](https://doi.org/10.1103/PhysRev.75.486) — Dyson | 1949 | research | paper | [Feynman diagrams and the path integral](feynman-diagrams.md), [Quantum electrodynamics](quantum-electrodynamics.md) |
-| 22 | [The S Matrix in Quantum Electrodynamics](https://doi.org/10.1103/PhysRev.75.1736) — Dyson | 1949 | research | paper | [Renormalisation](renormalization.md) |
+| 22 | ✅ [The S Matrix in Quantum Electrodynamics](https://doi.org/10.1103/PhysRev.75.1736) — Dyson | 1949 | research | paper | [Renormalisation](renormalization.md) |
 | 23 | ✅ [A PCAC puzzle: π0→γγ in the σ-model](https://doi.org/10.1007/BF02823296) — Bell and Jackiw | 1969 | research | paper | [Quantum anomalies](anomalies.md) |
 | 24 | ✅ [Axial-Vector Vertex in Spinor Electrodynamics](https://doi.org/10.1103/PhysRev.177.2426) — Adler | 1969 | research | paper | [Quantum anomalies](anomalies.md) |
 | 25 | ✅ [The renormalization group and the ε expansion](https://doi.org/10.1016/0370-1573%2874%2990023-4) — Wilson and Kogut | 1974 | research | survey | [Renormalisation](renormalization.md) |
 | 26 | ✅ [Phenomenological Lagrangians](https://doi.org/10.1016/0378-4371%2879%2990223-1) — Weinberg | 1979 | research | paper | [Effective field theory](effective-field-theory.md) |
-| 27 | [Amplitude for n -Gluon Scattering](https://doi.org/10.1103/PhysRevLett.56.2459) — Parke and Taylor | 1986 | research | paper | [Modern scattering amplitudes](scattering-amplitudes.md) |
-| 28 | [Direct Proof of the Tree-Level Scattering Amplitude Recursion Relation in Yang-Mills Theory](https://doi.org/10.1103/PhysRevLett.94.181602) — Britto et al. | 2005 | research | paper | [Modern scattering amplitudes](scattering-amplitudes.md) |
+| 27 | ✅ [Amplitude for n -Gluon Scattering](https://doi.org/10.1103/PhysRevLett.56.2459) — Parke and Taylor | 1986 | research | paper | [Modern scattering amplitudes](scattering-amplitudes.md) |
+| 28 | ✅ [Direct Proof of the Tree-Level Scattering Amplitude Recursion Relation in Yang-Mills Theory](https://doi.org/10.1103/PhysRevLett.94.181602) — Britto et al. | 2005 | research | paper | [Modern scattering amplitudes](scattering-amplitudes.md) |
 
 ## Concepts
 
@@ -128,12 +128,12 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | [Quantum field theory](quantum-field-theory.md) | framework | 1927 | ★★★★☆ | settled | 5 | 31 |
 | [Dirac equation](dirac-equation.md) | law | 1928 | ★★★★☆ | settled | 2 | 7 |
 | [Antimatter and the positron](antimatter.md) | discovery | 1931 | ★★☆☆☆ | settled | 3 | 6 |
-| [Spin-statistics and CPT theorems](spin-statistics-cpt.md) | theorem | 1940 | ★★★★☆ | settled | 2 | 1 |
+| [Spin-statistics and CPT theorems](spin-statistics-cpt.md) | theorem | 1940 | ★★★★☆ | settled | 2 | 4 |
 | [Renormalisation](renormalization.md) | technique | 1947 | ★★★★☆ | settled | 4 | 14 |
 | [Feynman diagrams and the path integral](feynman-diagrams.md) | technique | 1949 | ★★★☆☆ | settled | 4 | 9 |
 | [Quantum electrodynamics](quantum-electrodynamics.md) | theory | 1949 | ★★★★☆ | settled | 6 | 14 |
-| [Quantum anomalies](anomalies.md) | discovery | 1969 | ★★★★★ | settled | 3 | 6 |
+| [Quantum anomalies](anomalies.md) | discovery | 1969 | ★★★★★ | settled | 3 | 7 |
 | [Effective field theory](effective-field-theory.md) | framework | 1979 | ★★★★☆ | settled | 3 | 7 |
-| [Modern scattering amplitudes](scattering-amplitudes.md) | technique | 1986 | ★★★★★ | active-research | 3 | 2 |
+| [Modern scattering amplitudes](scattering-amplitudes.md) | technique | 1986 | ★★★★★ | active-research | 3 | 3 |
 
 **Badges.** ✅ verified: an outside database (Crossref, OpenAlex, arXiv, Open Library, YouTube) or the page itself confirmed the title · 🔗 reachable: the link opens but the title was not machine-confirmed · 🔒 the site refuses automated checks, open it yourself · ⚠️ unverified: treat as a lead, not a citation · no badge: not checked yet (or the check services did not answer; rerun `tools/verify.py --retry-failed`).

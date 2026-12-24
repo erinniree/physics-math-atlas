@@ -42,13 +42,15 @@ CFT is the common language of critical points in phase transitions, the vibratin
 
 1. **Quantum geometry of bosonic strings**. Polyakov, Alexander, 1981. _Physics Letters B_. `research · paper · milestone`. [link](https://doi.org/10.1016/0370-2693%2881%2990743-7) · [DOI 10.1016/0370-2693(81)90743-7](https://doi.org/10.1016/0370-2693%2881%2990743-7)
    Reformulates string theory as a sum over all two-dimensional surfaces, explaining why the bosonic string needs 26 dimensions and making two-dimensional conformal field theory central.
-2. **Lectures on String Theory**. Tong, David, 2009. _University of Cambridge (DAMTP) / arXiv_. `grad · lecture-notes · learning`. [link](https://arxiv.org/abs/0908.0333) · [arXiv:0908.0333](https://arxiv.org/abs/0908.0333)
+2. ✅ **Lectures on String Theory**. Tong, David, 2009. _University of Cambridge (DAMTP) / arXiv_. `grad · lecture-notes · learning`. [link](https://arxiv.org/abs/0908.0333) · [arXiv:0908.0333](https://arxiv.org/abs/0908.0333)
    Free, clear lecture notes on the bosonic string, conformal field theory and D-branes; the most popular first graduate introduction.
-3. **The Conformal Bootstrap: Theory, Numerical Techniques, and Applications**. Poland, David; Rychkov, Slava; Vichi, Alessandro, 2019. _Reviews of Modern Physics_. `research · survey · survey`. [link](https://arxiv.org/abs/1805.04405) · [DOI 10.1103/revmodphys.91.015002](https://doi.org/10.1103/revmodphys.91.015002) · [arXiv:1805.04405](https://arxiv.org/abs/1805.04405)
+3. ✅ **The Conformal Bootstrap: Theory, Numerical Techniques, and Applications**. Poland, David; Rychkov, Slava; Vichi, Alessandro, 2019. _Reviews of Modern Physics_. `research · survey · survey`. [link](https://arxiv.org/abs/1805.04405) · [DOI 10.1103/revmodphys.91.015002](https://doi.org/10.1103/revmodphys.91.015002) · [arXiv:1805.04405](https://arxiv.org/abs/1805.04405)
    Review of the conformal bootstrap, which computes critical exponents of real systems (like the 3D Ising model) from symmetry and consistency alone.
-4. **String Theory (Volume 1: An Introduction to the Bosonic String; Volume 2: Superstring Theory and Beyond)**. Polchinski, Joseph, 1998. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL1811028W) · ISBN [9780521672276](https://openlibrary.org/isbn/9780521672276)
+4. ✅ **Lectures on Statistical Field Theory**. Tong, David, 2017. _University of Cambridge, DAMTP (Part III course)_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/sft.html)
+   Graduate-entry notes on phase transitions: Ising and Landau-Ginzburg, critical exponents, scaling, Kadanoff's coarse-graining and Wilson's renormalization group, Mermin-Wagner and a first look at conformal symmetry.
+5. **String Theory (Volume 1: An Introduction to the Bosonic String; Volume 2: Superstring Theory and Beyond)**. Polchinski, Joseph, 1998. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL1811028W) · ISBN [9780521672276](https://openlibrary.org/isbn/9780521672276)
    The standard graduate textbook of string theory, written by the discoverer of D-branes; it covers both the 1980s foundations and the 1990s dualities.
-5. **Subsidiary Conditions and Ghosts in Dual-Resonance Models**. Virasoro, M. A., 1970. _Physical Review D_. `research · paper · origin`. [DOI 10.1103/physrevd.1.2933](https://doi.org/10.1103/physrevd.1.2933)
+6. ✅ **Subsidiary Conditions and Ghosts in Dual-Resonance Models**. Virasoro, M. A., 1970. _Physical Review D_. `research · paper · origin`. [DOI 10.1103/physrevd.1.2933](https://doi.org/10.1103/physrevd.1.2933)
    The Virasoro algebra, the symmetry of strings and of all 2D conformal field theories (Dirac 2020).
 
 ---

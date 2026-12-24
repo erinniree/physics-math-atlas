@@ -44,21 +44,25 @@ They are natural laboratories for matter at nuclear density and extreme gravity.
 
 1. ✅ **Discovery of a pulsar in a binary system**. Hulse, R. A.; Taylor, J. H., 1975. _The Astrophysical Journal Letters_. `undergrad · paper · milestone`. [DOI 10.1086/181708](https://doi.org/10.1086/181708)
    Discovery of a pulsar orbiting another neutron star; its slowly shrinking orbit later gave the first evidence for gravitational waves (Nobel Prize 1993).
-2. **GW170817: Observation of Gravitational Waves from a Binary Neutron Star Inspiral**. Abbott, B. P.; LIGO Scientific Collaboration and Virgo Collaboration, 2017. _Physical Review Letters 119, 161101_. `research · paper · milestone`. [DOI 10.1103/physrevlett.119.161101](https://doi.org/10.1103/physrevlett.119.161101) · [arXiv:1710.05832](https://arxiv.org/abs/1710.05832)
+2. ✅ **GW170817: Observation of Gravitational Waves from a Binary Neutron Star Inspiral**. Abbott, B. P.; LIGO Scientific Collaboration and Virgo Collaboration, 2017. _Physical Review Letters 119, 161101_. `research · paper · milestone`. [DOI 10.1103/physrevlett.119.161101](https://doi.org/10.1103/physrevlett.119.161101) · [arXiv:1710.05832](https://arxiv.org/abs/1710.05832)
    First detection of two neutron stars merging, seen in gravitational waves and then by telescopes across the spectrum: proved gravitational waves travel at light speed and that such mergers forge gold and other heavy elements.
-3. **Neutron Stars: The Most Extreme Objects in the Universe**. PBS Space Time, 2021. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=1Ou1MckZHTA)
+3. ✅ **ASTR 160: Frontiers and Controversies in Astrophysics**. Bailyn, Charles, 2007. _Open Yale Courses_. `intro · course · learning`. [link](https://oyc.yale.edu/astronomy/astr-160)
+   Free 24-lecture video course for non-specialists on three fast-moving frontiers: exoplanets, black holes and dark energy, with later update lectures.
+4. **Neutron Stars: The Most Extreme Objects in the Universe**. PBS Space Time, 2021. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=1Ou1MckZHTA)
    What neutron stars are, how degeneracy pressure holds them up, and how they show up as pulsars.
-4. **Pulsars and Neutron Stars**. ScienceClic English, 2021. _YouTube (ScienceClic English)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=oLoLey75i2k)
+5. **Pulsars and Neutron Stars**. ScienceClic English, 2021. _YouTube (ScienceClic English)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=oLoLey75i2k)
    Animated explanation of how a spinning magnetised neutron star becomes a cosmic lighthouse.
-5. **Multi-messenger Observations of a Binary Neutron Star Merger**. Abbott, B. P.; LIGO, Virgo and partner collaborations, 2017. _Astrophysical Journal Letters 848, L12_. `research · paper · milestone`. [DOI 10.3847/2041-8213/aa91c9](https://doi.org/10.3847/2041-8213/aa91c9) · [arXiv:1710.05833](https://arxiv.org/abs/1710.05833)
+6. **Black Holes and Time Warps: Einstein's Outrageous Legacy**. Thorne, Kip S., 1994. _W. W. Norton_. `popular · popular-book · learning`. [link](https://archive.org/details/blackholestimewa0000thor_l6u6) · ISBN [9780330331623](https://openlibrary.org/isbn/9780330331623)
+   Kip Thorne's story of black-hole physics: Chandrasekhar's limit, neutron stars, spinning Kerr holes, no-hair and Hawking radiation, told through the people involved.
+7. ✅ **Multi-messenger Observations of a Binary Neutron Star Merger**. Abbott, B. P.; LIGO, Virgo and partner collaborations, 2017. _Astrophysical Journal Letters 848, L12_. `research · paper · milestone`. [DOI 10.3847/2041-8213/aa91c9](https://doi.org/10.3847/2041-8213/aa91c9) · [arXiv:1710.05833](https://arxiv.org/abs/1710.05833)
    The same merger seen by about 70 observatories in gamma rays, light and radio: a "kilonova" making heavy elements by the r-process, founding multi-messenger astronomy.
-6. ✅ **Observation of a Rapidly Pulsating Radio Source**. Hewish, A.; Bell, S. J.; Pilkington, J. D. H. et al., 1968. _Nature_. `intro · paper · origin`. [DOI 10.1038/217709a0](https://doi.org/10.1038/217709a0)
+8. ✅ **Observation of a Rapidly Pulsating Radio Source**. Hewish, A.; Bell, S. J.; Pilkington, J. D. H. et al., 1968. _Nature_. `intro · paper · origin`. [DOI 10.1038/217709a0](https://doi.org/10.1038/217709a0)
    Announcement of the first pulsar, found by graduate student Jocelyn Bell: a radio source ticking every 1.3 seconds. Pulsars proved that neutron stars exist. Hewish shared the 1974 Nobel; Bell's exclusion is a well-known controversy.
-7. **Cosmic Rays from Super-Novae**. Baade, W.; Zwicky, F., 1934. _Proceedings of the National Academy of Sciences_. `undergrad · paper · origin`. [DOI 10.1073/pnas.20.5.259](https://doi.org/10.1073/pnas.20.5.259)
+9. ✅ **Cosmic Rays from Super-Novae**. Baade, W.; Zwicky, F., 1934. _Proceedings of the National Academy of Sciences_. `undergrad · paper · origin`. [DOI 10.1073/pnas.20.5.259](https://doi.org/10.1073/pnas.20.5.259)
    Companion paper containing the famous suggestion that a supernova marks the transition of an ordinary star into a "neutron star" and that supernovae produce cosmic rays.
-8. ✅ **Rotating Neutron Stars as the Origin of the Pulsating Radio Sources**. Gold, T., 1968. _Nature_. `undergrad · paper · origin`. [DOI 10.1038/218731a0](https://doi.org/10.1038/218731a0)
+10. ✅ **Rotating Neutron Stars as the Origin of the Pulsating Radio Sources**. Gold, T., 1968. _Nature_. `undergrad · paper · origin`. [DOI 10.1038/218731a0](https://doi.org/10.1038/218731a0)
    Gold explained pulsars as rapidly spinning, magnetised neutron stars, predicting their slow spin-down, soon confirmed.
-9. **An X-ray pulsar with a superstrong magnetic field in the soft γ-ray repeater SGR 1806-20**. Kouveliotou, C., 1998. _Nature_. `grad · paper · experiment`. [DOI 10.1038/30410](https://doi.org/10.1038/30410)
+11. **An X-ray pulsar with a superstrong magnetic field in the soft γ-ray repeater SGR 1806-20**. Kouveliotou, C., 1998. _Nature_. `grad · paper · experiment`. [DOI 10.1038/30410](https://doi.org/10.1038/30410)
    Proof of magnetars, neutron stars with the strongest magnetic fields in the universe (Shaw 2021).
 
 ---

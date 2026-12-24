@@ -35,10 +35,10 @@ It is one of the oldest algorithms still in daily use, inside computer arithmeti
 
 ## SHOULD read/watch
 
-1. **The Mathematics of Plato's Academy: A New Reconstruction**. Fowler, David H., 1987. _Oxford University Press (2nd ed. 1999)_. `research · book · critique`. [link](https://archive.org/details/mathematicsofpla0000fowl_h9l3)
+1. ✅ **The Mathematics of Plato's Academy: A New Reconstruction**. Fowler, David H., 1987. _Oxford University Press (2nd ed. 1999)_. `research · book · critique`. [link](https://archive.org/details/mathematicsofpla0000fowl_h9l3)
    Argues that early Greek ratio theory was based on anthyphairesis (a continued-fraction-like process) and questions the story of a crisis caused by irrationals.
 2. ✅ **Mathematics and Its History**. Stillwell, John, 1989. _Springer, Undergraduate Texts in Mathematics (2nd ed. 2002, 3rd ed. 2010)_. `undergrad · book · learning`. [link](https://zbmath.org/1683527) · [DOI 10.1007/978-1-4419-6053-5](https://doi.org/10.1007/978-1-4419-6053-5) · ISBN [9780387953366](https://openlibrary.org/isbn/9780387953366)
-   Textbook that teaches real mathematics through its history, starting from Pythagorean triples, Greek geometry and Diophantus and moving to modern topics; ideal for a learner who wants to do the maths, not only read about it.
+   A history told through the mathematics itself: Greek exhaustion and Eudoxus, Pell's equation in Greece and India, cubic equations, the birth of calculus from tangent and area problems, elliptic and abelian integrals, and the later push for rigour.
 
 ---
 

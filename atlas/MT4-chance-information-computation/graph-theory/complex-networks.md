@@ -8,7 +8,7 @@ _Also known as:_ network science, small-world network, preferential attachment, 
 |---|---|---|---|---|
 | theory | active-research | ★★☆☆☆ | 1998 | Milgram, Stanley; Watts, Duncan; Strogatz, Steven; Barabási, Albert-László; Albert, Réka |
 
-**Origin work:** [Collective dynamics of small-world networks](https://doi.org/10.1038/30918) (Watts and Strogatz, 1998)
+**Origin work:** ✅ [Collective dynamics of small-world networks](https://doi.org/10.1038/30918) (Watts and Strogatz, 1998)
 
 ## What it is
 
@@ -29,18 +29,18 @@ The Watts-Strogatz (1998) and Barabási-Albert (1999) papers carried graph theor
 
 ## MUST read/watch
 
-1. **Collective dynamics of small-world networks**. Watts, Duncan J.; Strogatz, Steven H., 1998. _Nature_. `research · paper · origin`. [DOI 10.1038/30918](https://doi.org/10.1038/30918)
+1. ✅ **Collective dynamics of small-world networks**. Watts, Duncan J.; Strogatz, Steven H., 1998. _Nature_. `research · paper · origin`. [DOI 10.1038/30918](https://doi.org/10.1038/30918)
    Shows that adding a few random shortcuts to a regular network makes everyone only a few steps apart ("six degrees of separation"). It launched network science across physics, biology and sociology.
-2. **Emergence of Scaling in Random Networks**. Barabási, Albert-László; Albert, Réka, 1999. _Science_. `research · paper · origin`. [DOI 10.1126/science.286.5439.509](https://doi.org/10.1126/science.286.5439.509)
+2. ✅ **Emergence of Scaling in Random Networks**. Barabási, Albert-László; Albert, Réka, 1999. _Science_. `research · paper · origin`. [DOI 10.1126/science.286.5439.509](https://doi.org/10.1126/science.286.5439.509)
    Explains why the web and many real networks have a few huge hubs: new nodes prefer to link to already popular ones ("rich get richer"). Founding paper of scale-free networks.
 3. **Networks (2nd ed.)**. Newman, Mark, 2018. _Oxford University Press_. `undergrad · textbook · textbook`
    The standard textbook of network science, from measurement of real networks to random-graph models and epidemics (first edition 2010).
 
 ## SHOULD read/watch
 
-1. **Network Science**. Barabasi, Albert-Laszlo, 2016. _Cambridge University Press; free online at barabasi.com/networksciencebook_. `undergrad · textbook · textbook`. [link](http://barabasi.com/networksciencebook) · ISBN [9781107076266](https://openlibrary.org/isbn/9781107076266)
+1. ✅ **Network Science**. Barabasi, Albert-Laszlo, 2016. _Cambridge University Press; free online at barabasi.com/networksciencebook_. `undergrad · textbook · textbook`. [link](http://barabasi.com/networksciencebook) · ISBN [9781107076266](https://openlibrary.org/isbn/9781107076266)
    Free, richly illustrated introduction to network science: random graphs, small worlds, scale-free networks, robustness and spreading.
-2. **Scale-free networks are rare**. Broido, Anna D.; Clauset, Aaron, 2019. _Nature Communications_. `research · paper · critique`. [DOI 10.1038/s41467-019-08746-5](https://doi.org/10.1038/s41467-019-08746-5)
+2. ✅ **Scale-free networks are rare**. Broido, Anna D.; Clauset, Aaron, 2019. _Nature Communications_. `research · paper · critique`. [DOI 10.1038/s41467-019-08746-5](https://doi.org/10.1038/s41467-019-08746-5)
    A statistical study of nearly 1,000 real networks finding that strongly scale-free structure is uncommon, challenging a central claim of network science.
 
 ---

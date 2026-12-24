@@ -39,13 +39,13 @@ It takes the bare mathematics of quantum theory literally and needs no special m
 
 ## SHOULD read/watch
 
-1. **Quantum mechanics and reality**. DeWitt, Bryce S., 1970. _Physics Today 23(9), 30-35_. `undergrad · paper · milestone`. [DOI 10.1063/1.3022331](https://doi.org/10.1063/1.3022331)
+1. ✅ **Quantum mechanics and reality**. DeWitt, Bryce S., 1970. _Physics Today 23(9), 30-35_. `undergrad · paper · milestone`. [DOI 10.1063/1.3022331](https://doi.org/10.1063/1.3022331)
    The Physics Today article that popularised Everett's idea under the name 'many worlds'.
 2. **The Many-Worlds Interpretation of Quantum Mechanics**. DeWitt, Bryce S.; Graham, Neill, 1973. _Princeton University Press_. `research · book · origin`
    Collects Everett's long thesis 'The Theory of the Universal Wave Function' with papers by Wheeler, DeWitt and others.
 3. **The Emergent Multiverse: Quantum Theory according to the Everett Interpretation**. Wallace, David, 2012. _Oxford University Press_. `grad · book · survey`. [link](https://zbmath.org/?q=an:1272.81003) · ISBN [9780199546961](https://openlibrary.org/isbn/9780199546961)
    The most thorough modern defence of many worlds, using decoherence to define the branches and decision theory to explain why the Born-rule probabilities apply.
-4. **Many-Worlds Interpretation of Quantum Mechanics**. Vaidman, Lev, 2026. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/qm-manyworlds/)
+4. ✅ **Many-Worlds Interpretation of Quantum Mechanics**. Vaidman, Lev, 2026. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/qm-manyworlds/)
    Balanced survey of the many-worlds view, its motivation and the problem of probability.
 5. **Philosophy of Physics: Quantum Theory**. Maudlin, Tim, 2019. _Princeton University Press_. `intro · book · learning`
    A crisp guide for non-specialists to what quantum theory says about reality, comparing pilot waves, collapse and many worlds.

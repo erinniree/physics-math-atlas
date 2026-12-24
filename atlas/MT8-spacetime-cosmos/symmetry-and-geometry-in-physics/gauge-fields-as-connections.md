@@ -44,12 +44,12 @@ Weyl (1929) and Yang-Mills (1954) built gauge theories from physics; Wu and Yang
    Wu and Yang showed that gauge fields such as electromagnetism are precisely connections on fibre bundles, and that the magnetic monopole needs a twisted bundle. Its 'dictionary' between physicists' and mathematicians' terms opened the modern geometry-physics dialogue.
 2. ✅ **Conservation of Isotopic Spin and Isotopic Gauge Invariance**. Yang, Chen Ning; Mills, Robert L., 1954. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.96.191](https://doi.org/10.1103/physrev.96.191)
    Yang and Mills generalised the symmetry behind electromagnetism to symmetries whose operations do not commute, giving force-carrying fields that interact with each other. Ignored at first because the carriers seemed massless, it became the template for all forces in the Standard Model.
-3. **Geometry, Topology and Physics (2nd edition)**. Nakahara, Mikio, 2003. _Institute of Physics Publishing (1st ed. Adam Hilger 1990)_. `grad · textbook · textbook`. [link](https://zbmath.org/2018408) · ISBN [9780750306065](https://openlibrary.org/isbn/9780750306065)
+3. 🔒 **Geometry, Topology and Physics (2nd edition)**. Nakahara, Mikio, 2003. _Institute of Physics Publishing (1st ed. Adam Hilger 1990)_. `grad · textbook · textbook`. [link](https://zbmath.org/2018408) · ISBN [9780750306065](https://openlibrary.org/isbn/9780750306065)
    The standard physicist's textbook of modern geometry and topology: homotopy, homology, manifolds, bundles, connections, characteristic classes and index theorems, with gauge theory, monopoles and anomalies as examples.
 
 ## SHOULD read/watch
 
-1. **Elektron und Gravitation I**. Weyl, Hermann, 1929. _Zeitschrift für Physik_. `research · paper · origin`. [DOI 10.1007/bf01339504](https://doi.org/10.1007/bf01339504)
+1. ✅ **Elektron und Gravitation I**. Weyl, Hermann, 1929. _Zeitschrift für Physik_. `research · paper · origin`. [DOI 10.1007/bf01339504](https://doi.org/10.1007/bf01339504)
    Weyl recasts his earlier 'gauge' idea as a change of the quantum phase, showing that demanding this local phase freedom forces the existence of the electromagnetic field: the birth of modern gauge theory.
 2. **Gauge Fields, Knots and Gravity**. Baez, John; Muniain, Javier, 1994. _World Scientific_. `undergrad · textbook · learning`. [link](https://archive.org/details/gaugefieldsknots0000baez) · ISBN [9789810217297](https://openlibrary.org/isbn/9789810217297)
    A friendly introduction to the geometry of gauge fields, knot invariants and the loop approach to gravity, aimed at strong undergraduates.

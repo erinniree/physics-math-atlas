@@ -42,19 +42,19 @@ From Euclid and Ptolemy through Ibn al-Haytham's experimental Book of Optics (c.
 
 1. **Theories of Vision from al-Kindi to Kepler**. Lindberg, David C., 1976. _University of Chicago Press_. `grad · book · survey`. [link](https://openlibrary.org/works/OL3260732W) · ISBN [9780226482354](https://openlibrary.org/isbn/9780226482354)
    How medieval Islamic and European scholars, above all Ibn al-Haytham, built the theory of vision that Kepler completed.
-2. **Ad Vitellionem Paralipomena, quibus Astronomiae Pars Optica Traditur**. Kepler, Johannes, 1604. _Claude de Marne and heirs of Jean Aubry, Frankfurt_. `research · historical-text · origin`. [link](https://archive.org/details/advitellionempar00kepl)
+2. ✅ **Ad Vitellionem Paralipomena, quibus Astronomiae Pars Optica Traditur**. Kepler, Johannes, 1604. _Claude de Marne and heirs of Jean Aubry, Frankfurt_. `research · historical-text · origin`. [link](https://archive.org/details/advitellionempar00kepl)
    Kepler explains how the eye forms an inverted image on the retina, gives the inverse-square law for light intensity and the theory of the pinhole camera, founding modern optics of vision.
 3. 🔗 **La Géométrie (appendix to Discours de la méthode; English tr. D. E. Smith and M. L. Latham 1925)**. Descartes, René; Smith, David Eugene; Latham, Marcia L., 1637. _Ian Maire, Leiden 1637; Open Court 1925 / Dover 1954_. `undergrad · historical-text · origin`. [link](https://archive.org/details/discoursdelamet00desca) · ISBN [9780875481685](https://openlibrary.org/isbn/9780875481685)
    Descartes showed how to translate geometric curves into algebraic equations and back, using letters for known and unknown lengths in nearly modern notation; this marriage of algebra and geometry is the stage on which calculus and physics were later built.
 4. **A History of Optics from Greek Antiquity to the Nineteenth Century**. Darrigol, Olivier, 2012. _Oxford University Press_. `grad · book · survey`. [link](https://openlibrary.org/works/OL16617531W)
    Comprehensive history of optics from Euclid and Ibn al-Haytham to Fresnel and Maxwell.
-5. **The House of Wisdom: How Arabic Science Saved Ancient Knowledge and Gave Us the Renaissance (UK title: Pathfinders)**. Al-Khalili, Jim, 2011. _Penguin Press_. `popular · popular-book · learning`. [link](https://archive.org/details/houseofwisdomhow0000alkh)
+5. ✅ **The House of Wisdom: How Arabic Science Saved Ancient Knowledge and Gave Us the Renaissance (UK title: Pathfinders)**. Al-Khalili, Jim, 2011. _Penguin Press_. `popular · popular-book · learning`. [link](https://archive.org/details/houseofwisdomhow0000alkh)
    A physicist's readable account of the golden age of science in the Islamic world, from the Baghdad House of Wisdom to al-Biruni, Ibn al-Haytham and the Maragha astronomers.
 6. ✅ **Opticks: or, A Treatise of the Reflexions, Refractions, Inflexions and Colours of Light**. Newton, Isaac, 1704. _Sam. Smith and Benj. Walford, London_. `intro · historical-text · origin`. [link](https://archive.org/details/optickstreatise00newta)
    Newton's experiments showing white light is a mixture of colours separated by a prism, plus Newton's rings and the famous 'Queries' speculating on light as particles; dominated optics for a century.
 7. **Theories of Light from Descartes to Newton**. Sabra, A. I., 1967. _Oldbourne / Cambridge University Press_. `grad · book · survey`. [link](https://openlibrary.org/works/OL3457364W)
    Classic history of seventeenth-century theories of light: Descartes, Fermat, Huygens, Hooke and Newton.
-8. **2.71 Optics**. Barbastathis, George, 2009. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/2-71-optics-spring-2009/)
+8. ✅ **2.71 Optics**. Barbastathis, George, 2009. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/2-71-optics-spring-2009/)
    MIT optics course from geometric optics to Fourier optics, imaging and holography.
 9. **Catching the Light: The Entwined History of Light and Mind**. Zajonc, Arthur, 1993. _Bantam_. `popular · popular-book · learning`
    Popular cultural and scientific history of ideas about light, from ancient vision theories to quantum optics.

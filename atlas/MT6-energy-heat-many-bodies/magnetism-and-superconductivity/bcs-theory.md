@@ -46,15 +46,15 @@ BCS (1957, Nobel 1972) solved one of physics' longest-standing puzzles and showe
 
 ## SHOULD read/watch
 
-1. **Quasi-Particles and Gauge Invariance in the Theory of Superconductivity**. Nambu, Yoichiro, 1960. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.117.648](https://doi.org/10.1103/physrev.117.648)
+1. ✅ **Quasi-Particles and Gauge Invariance in the Theory of Superconductivity**. Nambu, Yoichiro, 1960. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.117.648](https://doi.org/10.1103/physrev.117.648)
    Analysed how superconductivity hides the symmetry of electromagnetism, the key analogy that carried symmetry breaking from solids into particle physics.
-2. **Energy Gap in Superconductors Measured by Electron Tunneling**. Giaever, Ivar, 1960. _Physical Review Letters_. `research · paper · experiment`. [DOI 10.1103/physrevlett.5.147](https://doi.org/10.1103/physrevlett.5.147)
+2. ✅ **Energy Gap in Superconductors Measured by Electron Tunneling**. Giaever, Ivar, 1960. _Physical Review Letters_. `research · paper · experiment`. [DOI 10.1103/physrevlett.5.147](https://doi.org/10.1103/physrevlett.5.147)
    Measures the BCS energy gap directly by letting electrons tunnel into a superconductor (Nobel 1973).
 3. **Superconductivity, Superfluids and Condensates**. Annett, James F., 2004. _Oxford University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780198507567) · ISBN [9780198507567](https://openlibrary.org/isbn/9780198507567)
    An approachable undergraduate-level book unifying superfluid helium, Bose-Einstein condensates and superconductors.
-4. **Conventional superconductivity at 203 kelvin at high pressures in the sulfur hydride system**. Drozdov, A. P.; Eremets, M. I.; Troyan, I. A. et al., 2015. _Nature_. `research · paper · milestone`. [DOI 10.1038/nature14964](https://doi.org/10.1038/nature14964)
+4. ✅ **Conventional superconductivity at 203 kelvin at high pressures in the sulfur hydride system**. Drozdov, A. P.; Eremets, M. I.; Troyan, I. A. et al., 2015. _Nature_. `research · paper · milestone`. [DOI 10.1038/nature14964](https://doi.org/10.1038/nature14964)
    Under huge pressure, hydrogen sulfide superconducts at 203 K, a record for a BCS-type superconductor, starting the hydride rush toward room temperature.
-5. **The Nobel Prize in Physics 1972 (Bardeen, Cooper, Schrieffer)**. Nobel Committee for Physics, 1972. _NobelPrize.org_. `popular · encyclopedia · learning`. [link](https://www.nobelprize.org/prizes/physics/1972/summary/)
+5. ✅ **The Nobel Prize in Physics 1972 (Bardeen, Cooper, Schrieffer)**. Nobel Committee for Physics, 1972. _NobelPrize.org_. `popular · encyclopedia · learning`. [link](https://www.nobelprize.org/prizes/physics/1972/summary/)
    Prize page and Nobel lectures for the BCS theory of superconductivity.
 
 ---

@@ -43,15 +43,15 @@ Diffie and Hellman (1976) and Rivest, Shamir and Adleman (1977) solved the ancie
 
 ## SHOULD read/watch
 
-1. **Probabilistic encryption**. Goldwasser, Shafi; Micali, Silvio, 1984. _Journal of Computer and System Sciences_. `research · paper · origin`. [link](https://doi.org/10.1016/0022-0000%2884%2990070-9) · [DOI 10.1016/0022-0000(84)90070-9](https://doi.org/10.1016/0022-0000%2884%2990070-9)
+1. ✅ **Probabilistic encryption**. Goldwasser, Shafi; Micali, Silvio, 1984. _Journal of Computer and System Sciences_. `research · paper · origin`. [link](https://doi.org/10.1016/0022-0000%2884%2990070-9) · [DOI 10.1016/0022-0000(84)90070-9](https://doi.org/10.1016/0022-0000%2884%2990070-9)
    Gives the first precise definition of what it means for encryption to be secure ("semantic security") and achieves it with randomness. It made cryptography a rigorous science; Turing Award 2012.
-2. **Elliptic Curve Cryptosystems**. Koblitz, Neal, 1987. _Mathematics of Computation_. `undergrad · paper · origin`. [DOI 10.1090/s0025-5718-1987-0866109-5](https://doi.org/10.1090/s0025-5718-1987-0866109-5)
+2. ✅ **Elliptic Curve Cryptosystems**. Koblitz, Neal, 1987. _Mathematics of Computation_. `undergrad · paper · origin`. [DOI 10.1090/s0025-5718-1987-0866109-5](https://doi.org/10.1090/s0025-5718-1987-0866109-5)
    Proposes (independently of Victor Miller) building cryptography on the group of points of an elliptic curve over a finite field; elliptic-curve cryptography now secures most web traffic.
 3. **The Code Book**. Singh, Simon, 1999. _Fourth Estate / Doubleday_. `popular · popular-book · learning`
    Popular history of secret codes culminating in the invention of public-key cryptography and RSA, with clear explanations of the number theory used.
 4. **Foundations of Cryptography (2 vols)**. Goldreich, Oded, 2001. _Cambridge University Press_. `research · textbook · textbook`
    The definitive theoretical treatment of pseudorandomness, zero knowledge and secure protocols.
-5. **Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms on a Quantum Computer**. Shor, Peter W., 1997. _SIAM Journal on Computing_. `research · paper · origin`. [DOI 10.1137/s0097539795293172](https://doi.org/10.1137/s0097539795293172) · [arXiv:quant-ph/9508027](https://arxiv.org/abs/quant-ph/9508027)
+5. ✅ **Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms on a Quantum Computer**. Shor, Peter W., 1997. _SIAM Journal on Computing_. `research · paper · origin`. [DOI 10.1137/s0097539795293172](https://doi.org/10.1137/s0097539795293172) · [arXiv:quant-ph/9508027](https://arxiv.org/abs/quant-ph/9508027)
    Shows a quantum computer could factor large numbers quickly, which would break RSA encryption. It turned quantum computing from a curiosity into a major field (conference version 1994; Nevanlinna Prize 1998).
 
 ---

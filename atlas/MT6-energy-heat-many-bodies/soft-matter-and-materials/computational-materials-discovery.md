@@ -8,7 +8,7 @@ _Also known as:_ materials genome, high-throughput DFT, machine learning for mat
 |---|---|---|---|---|
 | technique | active-research | ★★★☆☆ | 2013 | Ceder, Gerbrand; Persson, Kristin; Jain, Anubhav |
 
-**Origin work:** [Commentary: The Materials Project: A materials genome approach to accelerating materials innovation](https://doi.org/10.1063/1.4812323) (Jain et al., 2013)
+**Origin work:** ✅ [Commentary: The Materials Project: A materials genome approach to accelerating materials innovation](https://doi.org/10.1063/1.4812323) (Jain et al., 2013)
 
 ## What it is
 
@@ -31,9 +31,9 @@ _Also linked, but not yet in the atlas:_ `optimization`
 
 ## MUST read/watch
 
-1. **Commentary: The Materials Project: A materials genome approach to accelerating materials innovation**. Jain, Anubhav; Ong, Shyue Ping; Hautier, Geoffroy, 2013. _APL Materials_. `research · paper · milestone`. [DOI 10.1063/1.4812323](https://doi.org/10.1063/1.4812323)
+1. ✅ **Commentary: The Materials Project: A materials genome approach to accelerating materials innovation**. Jain, Anubhav; Ong, Shyue Ping; Hautier, Geoffroy, 2013. _APL Materials_. `research · paper · milestone`. [DOI 10.1063/1.4812323](https://doi.org/10.1063/1.4812323)
    Describes an open database of DFT calculations for tens of thousands of compounds, turning materials discovery into large-scale computation.
-2. **Scaling deep learning for materials discovery**. Merchant, Amil; Batzner, Simon; Schoenholz, Samuel S., 2023. _Nature_. `research · paper · milestone`. [DOI 10.1038/s41586-023-06735-9](https://doi.org/10.1038/s41586-023-06735-9)
+2. ✅ **Scaling deep learning for materials discovery**. Merchant, Amil; Batzner, Simon; Schoenholz, Samuel S., 2023. _Nature_. `research · paper · milestone`. [DOI 10.1038/s41586-023-06735-9](https://doi.org/10.1038/s41586-023-06735-9)
    Google DeepMind's GNoME uses graph neural networks plus DFT to predict millions of candidate stable crystals; critics later questioned how many are truly new and useful.
 3. **Electronic Structure: Basic Theory and Practical Methods**. Martin, Richard M., 2004. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780521782852) · ISBN [9780521782852](https://openlibrary.org/isbn/9780521782852)
    The standard reference on how band structures and DFT calculations are actually done.

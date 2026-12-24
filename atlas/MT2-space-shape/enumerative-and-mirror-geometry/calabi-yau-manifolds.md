@@ -34,14 +34,14 @@ String theory needs six extra dimensions shaped as a Calabi-Yau space, which mad
 
 1. ✅ **On the Ricci curvature of a compact Kahler manifold and the complex Monge-Ampere equation, I**. Yau, Shing-Tung, 1978. _Communications on Pure and Applied Mathematics 31_. `research · paper · milestone`. [DOI 10.1002/cpa.3160310304](https://doi.org/10.1002/cpa.3160310304)
    Yau proved the Calabi conjecture, showing certain complex spaces carry metrics with zero Ricci curvature (Calabi-Yau manifolds). These became the hidden extra dimensions of string theory; Fields Medal 1982.
-2. **The Shape of Inner Space: String Theory and the Geometry of the Universe's Hidden Dimensions**. Yau, Shing-Tung; Nadis, Steve, 2010. _Basic Books_. `popular · popular-book · learning`. [link](https://www.publishersweekly.com/9780465020232) · ISBN [9780465020232](https://openlibrary.org/isbn/9780465020232)
+2. ✅ **The Shape of Inner Space: String Theory and the Geometry of the Universe's Hidden Dimensions**. Yau, Shing-Tung; Nadis, Steve, 2010. _Basic Books_. `popular · popular-book · learning`. [link](https://www.publishersweekly.com/9780465020232) · ISBN [9780465020232](https://openlibrary.org/isbn/9780465020232)
    Yau tells, for general readers, the story of Calabi-Yau spaces, mirror symmetry and why string theorists care about algebraic geometry.
 
 ## SHOULD read/watch
 
 1. ✅ **A pair of Calabi-Yau manifolds as an exactly soluble superconformal theory**. Candelas, Philip; de la Ossa, Xenia; Green, Paul et al., 1991. _Nuclear Physics B_. `research · paper · origin`. [link](https://doi.org/10.1016/0550-3213%2891%2990292-6) · [DOI 10.1016/0550-3213(91)90292-6](https://doi.org/10.1016/0550-3213%2891%2990292-6)
    Uses mirror symmetry, a physics duality between pairs of Calabi-Yau shapes, to predict how many curves of each degree lie on a famous five-dimensional shape (the quintic). The predictions astonished mathematicians and launched mirror symmetry as a field of mathematics.
-2. **Mirror Symmetry (Clay Mathematics Monographs 1)**. Hori, Kentaro; Katz, Sheldon; Klemm, Albrecht et al., 2003. _American Mathematical Society and Clay Mathematics Institute_. `research · textbook · textbook`. [link](https://www.claymath.org/resource/mirror-symmetry/) · ISBN [9780821829554](https://openlibrary.org/isbn/9780821829554)
+2. ✅ **Mirror Symmetry (Clay Mathematics Monographs 1)**. Hori, Kentaro; Katz, Sheldon; Klemm, Albrecht et al., 2003. _American Mathematical Society and Clay Mathematics Institute_. `research · textbook · textbook`. [link](https://www.claymath.org/resource/mirror-symmetry/) · ISBN [9780821829554](https://openlibrary.org/isbn/9780821829554)
    Written jointly by physicists and mathematicians, it explains mirror symmetry from both sides: sigma models and dualities as well as curve counting and Gromov-Witten theory. Freely available from the Clay Institute.
 
 ---

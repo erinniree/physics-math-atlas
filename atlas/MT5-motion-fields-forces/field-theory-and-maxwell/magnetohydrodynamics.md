@@ -42,7 +42,7 @@ Alfvén's 1942 theory joined Maxwell's equations with fluid dynamics and explain
    Graduate textbook on MHD for laboratory and astrophysical plasmas.
 2. **Introduction to Plasma Physics and Controlled Fusion (3rd ed.)**. Chen, Francis F., 2016. _Springer_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL5600643W)
    The classic friendly first textbook on plasmas: particle motion, waves, MHD and fusion confinement.
-3. **The Nobel Prize in Physics 1970 (Alfvén; Néel)**. Nobel Prize Outreach, 1970. _NobelPrize.org_. `popular · encyclopedia · learning`. [link](https://www.nobelprize.org/prizes/physics/1970/summary/)
+3. ✅ **The Nobel Prize in Physics 1970 (Alfvén; Néel)**. Nobel Prize Outreach, 1970. _NobelPrize.org_. `popular · encyclopedia · learning`. [link](https://www.nobelprize.org/prizes/physics/1970/summary/)
    Prize page for Alfvén's magnetohydrodynamics.
 
 <details><summary>Also worth a look (COULD)</summary>

@@ -34,19 +34,23 @@ It is one of the sharpest unexplained fine-tunings in the Standard Model. The ax
    Proposed a new symmetry that automatically removes the strong force's unobserved matter-antimatter asymmetry (the strong CP problem).
 2. ✅ **A New Light Boson?**. Weinberg, Steven, 1978. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.40.223](https://doi.org/10.1103/physrevlett.40.223)
    Showed that the Peccei-Quinn idea implies a new light particle, the axion, now a leading dark-matter candidate.
-3. **Review of Particle Physics**. Navas, S., 2024. _Physical Review D_. `research · encyclopedia · survey`. [DOI 10.1103/physrevd.110.030001](https://doi.org/10.1103/physrevd.110.030001)
+3. ✅ **Review of Particle Physics**. Navas, S., 2024. _Physical Review D_. `research · encyclopedia · survey`. [DOI 10.1103/physrevd.110.030001](https://doi.org/10.1103/physrevd.110.030001)
    The Particle Data Group's Review of Particle Physics (2024 edition), the 'bible' of the field: every measured particle property plus authoritative short reviews of the Standard Model, neutrinos, the Higgs, dark matter, axions and searches for new physics. Updated every two years.
 
 ## SHOULD read/watch
 
-1. **Problem of Strong P and T Invariance in the Presence of Instantons**. Wilczek, Frank, 1978. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.40.279](https://doi.org/10.1103/physrevlett.40.279)
+1. ✅ **Problem of Strong P and T Invariance in the Presence of Instantons**. Wilczek, Frank, 1978. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.40.279](https://doi.org/10.1103/physrevlett.40.279)
    Independently predicted the axion and gave it its name (after a laundry detergent).
-2. **Symmetry Breaking through Bell-Jackiw Anomalies**. 't Hooft, Gerard, 1976. _Physical Review Letters_. `research · paper · milestone`. [DOI 10.1103/physrevlett.37.8](https://doi.org/10.1103/physrevlett.37.8)
+2. ✅ **Symmetry Breaking through Bell-Jackiw Anomalies**. 't Hooft, Gerard, 1976. _Physical Review Letters_. `research · paper · milestone`. [DOI 10.1103/physrevlett.37.8](https://doi.org/10.1103/physrevlett.37.8)
    Showed that tunnelling effects in gauge theories (instantons) combined with anomalies solve the puzzle of the heavy eta-prime meson and can violate baryon number, while raising the strong CP problem.
-3. **Measurement of the Permanent Electric Dipole Moment of the Neutron**. Abel, C., 2020. _Physical Review Letters_. `research · experiment · milestone`. [DOI 10.1103/physrevlett.124.081803](https://doi.org/10.1103/physrevlett.124.081803)
+3. ✅ **Measurement of the Permanent Electric Dipole Moment of the Neutron**. Abel, C., 2020. _Physical Review Letters_. `research · experiment · milestone`. [DOI 10.1103/physrevlett.124.081803](https://doi.org/10.1103/physrevlett.124.081803)
    The most precise search for an electric dipole moment of the neutron found none, showing the strong force's CP-violating angle is smaller than about one part in ten billion.
 4. **Strong CP Problem & Axions | Quantum Field Theory**. Pretty Much Physics, 2022. _YouTube (Pretty Much Physics)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=LRR4-txaFsE)
    Short explainer of why the strong force should violate CP but does not, and how the Peccei-Quinn axion would fix it.
+5. ✅ **Lectures on Gauge Theory**. Tong, David, 2018. _University of Cambridge, DAMTP_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/gaugetheory.html)
+   Graduate notes on the non-perturbative side of gauge theory: theta angle and axions, instantons, monopoles and duality, confinement, lattice gauge theory, anomalies and large-N.
+6. **Are Axions Dark Matter?**. PBS Space Time, 2020. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=e7yXqF32Yvw)
+   How the axion invented to fix the strong CP problem became a leading dark matter candidate.
 
 ---
 

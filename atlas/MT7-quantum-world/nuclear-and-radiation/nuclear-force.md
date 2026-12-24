@@ -37,9 +37,9 @@ Yukawa's idea (Nobel 1949) set the template "forces are carried by particles". T
 
 ## SHOULD read/watch
 
-1. **Nuclear forces from chiral lagrangians**. Weinberg, Steven, 1990. _Physics Letters B_. `research · paper · origin`. [link](https://doi.org/10.1016/0370-2693%2890%2990938-3) · [DOI 10.1016/0370-2693(90)90938-3](https://doi.org/10.1016/0370-2693%2890%2990938-3)
+1. ✅ **Nuclear forces from chiral lagrangians**. Weinberg, Steven, 1990. _Physics Letters B_. `research · paper · origin`. [link](https://doi.org/10.1016/0370-2693%2890%2990938-3) · [DOI 10.1016/0370-2693(90)90938-3](https://doi.org/10.1016/0370-2693%2890%2990938-3)
    Proposes building the nuclear force from the low-energy symmetry of quarks and gluons, founding chiral effective field theory of nuclei.
-2. **Modern theory of nuclear forces**. Epelbaum, Evgeny; Hammer, Hans-Werner; Meißner, Ulf-G., 2009. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.81.1773](https://doi.org/10.1103/revmodphys.81.1773)
+2. ✅ **Modern theory of nuclear forces**. Epelbaum, Evgeny; Hammer, Hans-Werner; Meißner, Ulf-G., 2009. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.81.1773](https://doi.org/10.1103/revmodphys.81.1773)
    Review of chiral effective field theory, which derives nuclear forces systematically from the symmetries of the strong interaction (QCD).
 3. **Theoretical Nuclear Physics**. Blatt, John M.; Weisskopf, Victor F., 1952. _Wiley_. `grad · textbook · textbook`
    The classic post-war theory text that trained a generation of nuclear physicists.

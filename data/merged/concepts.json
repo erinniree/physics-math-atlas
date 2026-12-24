@@ -73,7 +73,11 @@
    "mactutor-perfect-numbers"
   ],
   "should": [
-   "rashed1994development"
+   "rashed1994development",
+   "katz2009history",
+   "numberphile2011amicable",
+   "joseph1991crest",
+   "berggren1986episodes"
   ],
   "could": [],
   "prereqs": [
@@ -346,7 +350,10 @@
   ],
   "should": [
    "plofker2009mathematics",
-   "mactutor-zero"
+   "mactutor-zero",
+   "katz2009history",
+   "joseph1991crest",
+   "kaplan1999nothing"
   ],
   "could": [],
   "prereqs": [
@@ -393,6 +400,10 @@
   "should": [
    "mactutor-qinjiushao",
    "martzloff1997history",
+   "katz2009history",
+   "stillwell1989mathematics",
+   "stein2008elementary",
+   "joseph1991crest",
    "shen1999nine",
    "needham1959science",
    "mactutor-chinese-overview"
@@ -443,7 +454,10 @@
   "should": [
    "pingala-200bc-chandahsutra",
    "bhaskara-1150-lilavati",
-   "mactutor-pascal"
+   "mactutor-pascal",
+   "katz2009history",
+   "numberphile2017pascal",
+   "devlin2008unfinished"
   ],
   "could": [
    "zhu-1303-jade"
@@ -597,6 +611,10 @@
   "should": [
    "rashed1994development",
    "mactutor-real-numbers",
+   "katz2009history",
+   "joseph1991crest",
+   "martzloff1997history",
+   "berggren1986episodes",
    "mactutor-arabic-mathematics"
   ],
   "could": [],
@@ -772,6 +790,9 @@
    "mactutor-real-numbers",
    "heath1921history-2",
    "fowler1987mathematics",
+   "katz2009history",
+   "edwards1979historical",
+   "stillwell1989mathematics",
    "mactutor-thabit",
    "sep-eudoxus"
   ],
@@ -817,7 +838,10 @@
   "should": [
    "mactutor-fermat",
    "mactutor-rise-calculus",
-   "boyer1949history"
+   "boyer1949history",
+   "katz2009history",
+   "edwards1979historical",
+   "stillwell1989mathematics"
   ],
   "could": [],
   "prereqs": [
@@ -912,7 +936,9 @@
   ],
   "should": [
    "mactutor-arabic-numerals",
-   "struik1969source"
+   "struik1969source",
+   "katz2009history",
+   "devlin2011man"
   ],
   "could": [],
   "prereqs": [
@@ -1058,7 +1084,9 @@
   ],
   "should": [
    "mactutor-qinjiushao",
-   "needham1959science"
+   "needham1959science",
+   "katz2009history",
+   "joseph1991crest"
   ],
   "could": [
    "zhu-1303-jade"
@@ -1105,6 +1133,8 @@
   "should": [
    "burgess1860surya",
    "mactutor-aryabhata",
+   "katz2009history",
+   "joseph1991crest",
    "biruni-1030-india"
   ],
   "could": [
@@ -1311,6 +1341,11 @@
    "rashed1994development",
    "mactutor-quadratic",
    "mactutor-arabic-mathematics",
+   "katz2009history",
+   "maa2016khayyam",
+   "stillwell1989mathematics",
+   "joseph1991crest",
+   "berggren1986episodes",
    "rashed1996encyclopedia"
   ],
   "could": [],
@@ -1356,7 +1391,10 @@
   ],
   "should": [
    "mactutor-aryabhata",
-   "colebrooke1817algebra"
+   "colebrooke1817algebra",
+   "katz2009history",
+   "stein2008elementary",
+   "joseph1991crest"
   ],
   "could": [],
   "prereqs": [
@@ -1550,6 +1588,12 @@
    "mactutor-rise-calculus",
    "wallis-1656-arithmetica",
    "katz1995ideas",
+   "katz2009history",
+   "edwards1979historical",
+   "netz2007archimedes",
+   "khanacademy2020cavalieri",
+   "stillwell1989mathematics",
+   "dijksterhuis1987archimedes",
    "mactutor-wallis"
   ],
   "could": [],
@@ -1653,6 +1697,8 @@
    "sep-pascal",
    "mahoney1973mathematical",
    "mactutor-cardan",
+   "katz2009history",
+   "devlin2008unfinished",
    "mactutor-huygens",
    "struik1969source"
   ],
@@ -1700,6 +1746,9 @@
   "should": [
    "mactutor-bhaskaraii",
    "plofker2009mathematics",
+   "katz2009history",
+   "stillwell1989mathematics",
+   "joseph1991crest",
    "mactutor-brahmagupta",
    "brahmagupta-628-brahmasphutasiddhanta"
   ],
@@ -1753,9 +1802,10 @@
    "seife2000zero",
    "mactutor-indian-numerals",
    "joseph1991crest",
+   "katz2009history",
+   "kaplan1999nothing",
    "alkhalili2011house",
    "boyer1968history",
-   "katz2009history",
    "mactutor-indian-mathematics",
    "robson2008mathematics",
    "mactutor-aryabhata",
@@ -1774,8 +1824,7 @@
    "mactutor-arabic-numerals"
   ],
   "could": [
-   "ibnezra-1150-mispar",
-   "kaplan1999nothing"
+   "ibnezra-1150-mispar"
   ],
   "prereqs": [
    "babylonian-sexagesimal"
@@ -1917,7 +1966,10 @@
   ],
   "should": [
    "mactutor-egyptian-papyri",
-   "vanderwaerden1954science"
+   "vanderwaerden1954science",
+   "katz2009history",
+   "numberphile2023egyptian",
+   "joseph1991crest"
   ],
   "could": [],
   "prereqs": [
@@ -1958,7 +2010,12 @@
    "mactutor-archimedes"
   ],
   "should": [
-   "heath1921history-2"
+   "heath1921history-2",
+   "katz2009history",
+   "netz2007archimedes",
+   "thomas2022psammites",
+   "aaronson1999bigger",
+   "dijksterhuis1987archimedes"
   ],
   "could": [],
   "prereqs": [
@@ -2050,7 +2107,10 @@
   ],
   "should": [
    "mactutor-barrow",
-   "kline1972mathematical"
+   "kline1972mathematical",
+   "katz2009history",
+   "edwards1979historical",
+   "stillwell1989mathematics"
   ],
   "could": [],
   "prereqs": [
@@ -2189,7 +2249,11 @@
   ],
   "should": [
    "mactutor-pi",
-   "boyer1949history"
+   "boyer1949history",
+   "katz2009history",
+   "edwards1979historical",
+   "3blue1brown2018wallis",
+   "stillwell1989mathematics"
   ],
   "could": [],
   "prereqs": [
@@ -2230,7 +2294,10 @@
    "freeth2006decoding"
   ],
   "should": [
-   "mactutor-greek-astronomy"
+   "mactutor-greek-astronomy",
+   "evans1998history",
+   "marchant2009decoding",
+   "teded2026antikythera"
   ],
   "could": [],
   "prereqs": [
@@ -2271,7 +2338,11 @@
    "mactutor-archimedes"
   ],
   "should": [
-   "heath1921history-2"
+   "heath1921history-2",
+   "netz2007archimedes",
+   "lindberg1992beginnings",
+   "openstax2016archimedes",
+   "dijksterhuis1987archimedes"
   ],
   "could": [],
   "prereqs": [
@@ -2314,6 +2385,8 @@
   "should": [
    "lindberg1992beginnings",
    "kline1972mathematical",
+   "professordave2023aristotelian",
+   "kneale1962development",
    "sep-aristotle-logic"
   ],
   "could": [],
@@ -2357,6 +2430,9 @@
   "should": [
    "mactutor-albiruni",
    "heath1913aristarchus",
+   "lindberg1992beginnings",
+   "evans1998history",
+   "sagan2009eratosthenes",
    "biruni-1000-chronology"
   ],
   "could": [],
@@ -2402,6 +2478,8 @@
   "should": [
    "bacon1267opus",
    "grant1996foundations",
+   "grant1977physical",
+   "hannam2009god",
    "newton1704opticks"
   ],
   "could": [],
@@ -2444,7 +2522,10 @@
   ],
   "should": [
    "sep-galileo",
-   "heytesbury-1335-regulae"
+   "heytesbury-1335-regulae",
+   "cohen1985birth",
+   "alkhalili2019galileo",
+   "openstax2016projectile"
   ],
   "could": [],
   "prereqs": [
@@ -2490,6 +2571,9 @@
    "sep-galileo",
    "westfall1971construction",
    "mactutor-galileo",
+   "cohen1985birth",
+   "alkhalili2019galileo",
+   "openstax2016projectile",
    "huygens1673horologium"
   ],
   "could": [],
@@ -2541,6 +2625,10 @@
    "heath1913aristarchus",
    "neugebauer1951exact",
    "mactutor-hipparchus",
+   "lindberg1992beginnings",
+   "cohen1985birth",
+   "evans1998history",
+   "marchant2009decoding",
    "mactutor-eudoxus",
    "freeth2006decoding",
    "neugebauer1975history",
@@ -2649,7 +2737,8 @@
   ],
   "should": [
    "mactutor-huygens",
-   "newton1704opticks"
+   "newton1704opticks",
+   "openstax2016huygens"
   ],
   "could": [],
   "prereqs": [
@@ -2746,7 +2835,10 @@
    "sep-buridan",
    "sep-philoponus",
    "sep-arabic-natural",
-   "grant1996foundations"
+   "grant1996foundations",
+   "grant1977physical",
+   "hannam2009god",
+   "cohen1985birth"
   ],
   "could": [
    "butterfield1949origins"
@@ -2792,7 +2884,10 @@
   ],
   "should": [
    "clagett1959science",
-   "mactutor-stevin"
+   "mactutor-stevin",
+   "netz2007archimedes",
+   "openstax2016equilibrium",
+   "dijksterhuis1987archimedes"
   ],
   "could": [],
   "prereqs": [
@@ -2888,6 +2983,8 @@
    "sep-oresme",
    "boyer1949history",
    "lindberg1992beginnings",
+   "grant1977physical",
+   "hannam2009god",
    "heytesbury-1335-regulae",
    "grant1996foundations"
   ],
@@ -2937,6 +3034,10 @@
    "heytesbury-1335-regulae",
    "oresme-1360-configurationibus",
    "boyer1949history",
+   "lindberg1992beginnings",
+   "grant1977physical",
+   "hannam2009god",
+   "cohen1985birth",
    "mactutor-bradwardine"
   ],
   "could": [],
@@ -2981,6 +3082,8 @@
   "should": [
    "lindberg1992beginnings",
    "grant1994planets",
+   "grant1977physical",
+   "hannam2009god",
    "mactutor-oresme"
   ],
   "could": [],
@@ -3022,7 +3125,9 @@
   ],
   "should": [
    "drake1978galileo",
-   "apollonius-200bc-conics"
+   "apollonius-200bc-conics",
+   "cohen1985birth",
+   "openstax2016projectile"
   ],
   "could": [],
   "prereqs": [
@@ -3260,6 +3365,8 @@
   "should": [
    "mactutor-infinity",
    "boyer1949history",
+   "teded2013zeno",
+   "numberphile2013zeno",
    "sep-zeno"
   ],
   "could": [],
@@ -3303,7 +3410,12 @@
    "dedekind1901essays"
   ],
   "should": [
-   "ewald1996from"
+   "ewald1996from",
+   "edwards1979historical",
+   "stillwell1989mathematics",
+   "bressoud1994radical",
+   "bressoud2008radical",
+   "grabiner1981origins"
   ],
   "could": [],
   "prereqs": [
@@ -3350,6 +3462,7 @@
    "courant1941what",
    "bourbaki1939elements",
    "ewald1996from",
+   "weinberg2015explain",
    "aristotle-350bc-physics",
    "nagel1958godel",
    "lakatos1976proofs",
@@ -3357,7 +3470,6 @@
    "joyce1996euclid",
    "gowers2002mathematics",
    "davis1981mathematical",
-   "weinberg2015explain",
    "sep2007philosophy",
    "stewart1975concepts",
    "kline1980mathematics",
@@ -3413,9 +3525,20 @@
    "gonthier2008formal",
    "hales2017formal",
    "bbchallenge2025determination",
-   "gonthier2008four"
+   "gonthier2008four",
+   "quanta2026aimillennium",
+   "quanta2024fifth",
+   "pierce2024software",
+   "quanta2015computers",
+   "quanta2013computers",
+   "quanta2021lean",
+   "wilson2002four",
+   "buzzard2020natural"
   ],
-  "could": [],
+  "could": [
+   "vandoorn2024carleson",
+   "quanta2026fourcolor"
+  ],
   "prereqs": [
    "proof"
   ],
@@ -3752,7 +3875,9 @@
   ],
   "should": [
    "solovay1970model",
-   "sep2008axiom"
+   "sep2008axiom",
+   "vsauce2015banach",
+   "quanta2021banach"
   ],
   "could": [],
   "prereqs": [
@@ -3854,6 +3979,12 @@
    "aspero2021martins",
    "cohen1966set",
    "godel1940consistency",
+   "aleph02023unsolvable",
+   "upandatom2025continuum",
+   "vsauce2016count",
+   "quanta2013settle",
+   "chow2007beginner",
+   "rucker1982infinity",
    "kunen2011set",
    "cantor1878beitrag"
   ],
@@ -3906,6 +4037,9 @@
    "jech2003set",
    "solovay1970model",
    "hamkins2012settheoretic",
+   "aleph02023unsolvable",
+   "quanta2013settle",
+   "chow2007beginner",
    "sep2014set"
   ],
   "could": [],
@@ -3956,6 +4090,10 @@
    "martin1989proof",
    "aspero2021martins",
    "jech2003set",
+   "numberphile2strong",
+   "vsauce2016count",
+   "quanta2013settle",
+   "rucker1982infinity",
    "sep2013continuum"
   ],
   "could": [],
@@ -4797,7 +4935,9 @@
    "tarski1944semantic"
   ],
   "should": [
-   "sep-tarski-truth"
+   "sep-tarski-truth",
+   "smith2020godel",
+   "smith2013introduction"
   ],
   "could": [],
   "prereqs": [
@@ -4838,7 +4978,13 @@
    "rado1962noncomputable",
    "bbchallenge2025determination"
   ],
-  "should": [],
+  "should": [
+   "aaronson1999bigger",
+   "computerphile2014busy",
+   "quanta2025busyvideo",
+   "quanta2024fifth",
+   "aaronson2020busy"
+  ],
   "could": [],
   "prereqs": [
    "turing-machine",
@@ -5146,7 +5292,8 @@
    "awodey2009homotopy",
    "hofmann1998groupoid",
    "cohen2018cubical",
-   "lurie2009higher"
+   "lurie2009higher",
+   "quanta2015computers"
   ],
   "could": [],
   "prereqs": [
@@ -5191,7 +5338,12 @@
   "should": [
    "pierce2002types",
    "turing1937computability",
-   "curry1958combinatory"
+   "curry1958combinatory",
+   "computerphile2017lambda",
+   "eyesomorphic2024lambda",
+   "rojas2015tutorial",
+   "pierce2024software",
+   "nederpelt2014type"
   ],
   "could": [],
   "prereqs": [
@@ -5287,7 +5439,11 @@
    "coquand1988calculus",
    "pierce2002types",
    "whitehead1910principia",
-   "hott2013homotopy"
+   "hott2013homotopy",
+   "pierce2024software",
+   "quanta2015computers",
+   "nederpelt2014type",
+   "buzzard2020natural"
   ],
   "could": [
    "sep1996principia"
@@ -5394,11 +5550,11 @@
    "aluffi2009algebra",
    "lurie2017higher",
    "jacobson1974basic",
+   "vakil2025rising",
    "lurie2009higher",
    "lawvere1964elementary",
    "marquis2019category",
    "gowers2008princeton",
-   "vakil2025rising",
    "baez2000learn"
   ],
   "could": [
@@ -5457,7 +5613,10 @@
   ],
   "should": [
    "lawvere1963functorial",
-   "sep1996category"
+   "sep1996category",
+   "leinster2012rethinking",
+   "lawvere1997conceptual",
+   "goldblatt1984topoi"
   ],
   "could": [],
   "prereqs": [
@@ -5503,9 +5662,14 @@
   "should": [
    "johnstone2002sketches",
    "lawvere1969adjointness",
-   "sep1996category"
+   "sep1996category",
+   "rosiak2022sheaf",
+   "lawvere1997conceptual",
+   "goldblatt1984topoi"
   ],
-  "could": [],
+  "could": [
+   "joyal2015crash"
+  ],
   "prereqs": [
    "category-theory",
    "adjoint-functors",
@@ -5863,6 +6027,7 @@
   "should": [
    "dusautoy2003music",
    "granville2019number",
+   "devlin2002millennium",
    "courant1941what",
    "euler1737variae",
    "3blue1brown2019prime",
@@ -5887,8 +6052,7 @@
    "hardy1940apology",
    "mactutor1994history",
    "claymath2000millennium",
-   "imu1936fields",
-   "devlin2002millennium"
+   "imu1936fields"
   ],
   "could": [
    "standupmaths2011channel",
@@ -6100,6 +6264,11 @@
    "polymath2014variants",
    "hardy1923some",
    "granville2015primes",
+   "numberphile2017twin",
+   "numberphile2013gaps",
+   "quanta2013zhang",
+   "ribenboim2004new",
+   "cojocaru2006introduction",
    "brun1919serie"
   ],
   "could": [],
@@ -6248,6 +6417,9 @@
    "hardy1923some",
    "chen1973representation",
    "goldbach1742letter",
+   "numberphile2017goldbach",
+   "ribenboim2004new",
+   "nathanson1996additive",
    "vaughan1997hardy"
   ],
   "could": [],
@@ -6294,7 +6466,10 @@
   ],
   "should": [
    "szemeredi1975sets",
-   "furstenberg1977ergodic"
+   "furstenberg1977ergodic",
+   "tao2008structure",
+   "zhao2015greentao",
+   "mitocw2019graph"
   ],
   "could": [],
   "prereqs": [
@@ -6340,7 +6515,8 @@
   ],
   "should": [
    "hardy1918asymptotic",
-   "vinogradov1937representation"
+   "vinogradov1937representation",
+   "nathanson1996additive"
   ],
   "could": [],
   "prereqs": [
@@ -6617,6 +6793,10 @@
    "goldston2009primes",
    "iwaniec2004analytic",
    "maynard2019primes",
+   "quanta2013zhang",
+   "ribenboim2004new",
+   "nathanson1996additive",
+   "cojocaru2006introduction",
    "chen1973representation",
    "davenport1980multiplicative",
    "granville2015primes"
@@ -6832,7 +7012,9 @@
   "should": [
    "kummer1847theorie",
    "mazur1984class",
-   "mihailescu2004primary"
+   "mihailescu2004primary",
+   "edwards1977fermat",
+   "mathvisualized2021regular"
   ],
   "could": [],
   "prereqs": [
@@ -7024,9 +7206,13 @@
    "scholze2018why"
   ],
   "should": [
-   "granville2002it"
+   "granville2002it",
+   "numberphile2012abc",
+   "quanta2018titans"
   ],
-  "could": [],
+  "could": [
+   "standupmaths2021abc"
+  ],
   "prereqs": [
    "diophantine-equations",
    "prime-numbers"
@@ -7579,7 +7765,9 @@
    "mordell1922rational"
   ],
   "should": [
-   "silverman2009arithmetic"
+   "silverman2009arithmetic",
+   "tomrocks2024mordell",
+   "caraiani2026diophantine"
   ],
   "could": [],
   "prereqs": [
@@ -7626,9 +7814,13 @@
   ],
   "should": [
    "fargues2021geometrization",
-   "scholze2015torsion"
+   "scholze2015torsion",
+   "quanta2021lean",
+   "quanta2016oracle"
   ],
-  "could": [],
+  "could": [
+   "scholze2017perfectoid"
+  ],
   "prereqs": [
    "p-adic-numbers",
    "algebraic-geometry"
@@ -7729,9 +7921,9 @@
    "livio2005equation",
    "stewart2007symmetry",
    "carter2009visual",
+   "stillwell1989mathematics",
    "lagrange1770reflexions",
    "kleiner2007history",
-   "stillwell1989mathematics",
    "pinter1982book",
    "derbyshire2006unknown",
    "mitocw2011algebra2",
@@ -7942,7 +8134,9 @@
    "zelmanov1991solution",
    "burnside1897theory"
   ],
-  "should": [],
+  "should": [
+   "visualmath2021burnside"
+  ],
   "could": [],
   "prereqs": [
    "group-theory"
@@ -8053,10 +8247,10 @@
    "kleiner2007history",
    "schreier1927untergruppen",
    "burnside1897theory",
+   "ronan2006symmetry",
+   "stillwell1989mathematics",
    "feit1963solvability",
    "stewart1973galois",
-   "stillwell1989mathematics",
-   "ronan2006symmetry",
    "dusautoy2008finding",
    "livio2005equation",
    "mitocw2010algebra",
@@ -8476,7 +8670,9 @@
   ],
   "should": [
    "vanderwaerden1930moderne",
-   "eisenbud1995commutative"
+   "eisenbud1995commutative",
+   "borcherds2020noetherian",
+   "reid1995undergraduate"
   ],
   "could": [],
   "prereqs": [
@@ -8865,7 +9061,11 @@
    "horn1985matrix",
    "perron1907theorie"
   ],
-  "should": [],
+  "should": [
+   "visualmath2021perron",
+   "maccluer2000many",
+   "meyer2000matrix"
+  ],
   "could": [],
   "prereqs": [
    "eigenvalues-and-eigenvectors"
@@ -9009,7 +9209,12 @@
   ],
   "should": [
    "lang2002algebra",
-   "kleiner2007history"
+   "kleiner2007history",
+   "eigenchris2017tensors",
+   "sudgylacmoe2020swift",
+   "eigenchris2023clifford",
+   "doran2003geometric",
+   "woit2017quantum"
   ],
   "could": [],
   "prereqs": [
@@ -9153,7 +9358,10 @@
   "should": [
    "borcherds1992monstrous",
    "gannon2006moonshine",
-   "kac1990infinite"
+   "visualmath2023kacmoody",
+   "kac1990infinite",
+   "ronan2006symmetry",
+   "borcherds2020moonshine"
   ],
   "could": [],
   "prereqs": [
@@ -9365,11 +9573,14 @@
   ],
   "should": [
    "hopf1941topologie",
+   "majid2002quantum",
    "drinfeld1986quantum",
    "kassel1995quantum",
    "kashiwara1991crystal"
   ],
-  "could": [],
+  "could": [
+   "etingof2020quantum"
+  ],
   "prereqs": [
    "lie-groups-lie-algebras",
    "representation-theory"
@@ -9485,7 +9696,10 @@
   ],
   "should": [
    "frenkel1984natural",
-   "gannon2006moonshine"
+   "gannon2006moonshine",
+   "penn2020vertex",
+   "ronan2006symmetry",
+   "borcherds2020moonshine"
   ],
   "could": [],
   "prereqs": [
@@ -9580,7 +9794,8 @@
   "should": [
    "weyl1928gruppentheorie",
    "sternberg1994group",
-   "schwartz2014quantum"
+   "schwartz2014quantum",
+   "woit2017quantum"
   ],
   "could": [],
   "prereqs": [
@@ -9629,7 +9844,8 @@
    "weibel1994introduction"
   ],
   "should": [
-   "gelfand2003methods"
+   "gelfand2003methods",
+   "thomas2000derived"
   ],
   "could": [],
   "prereqs": [
@@ -9678,7 +9894,8 @@
   ],
   "should": [
    "borel1958theoreme",
-   "weibel2013kbook"
+   "weibel2013kbook",
+   "mathlife2023ktheory"
   ],
   "could": [],
   "prereqs": [
@@ -9725,7 +9942,8 @@
   ],
   "should": [
    "verdier1967categories",
-   "lurie2017higher"
+   "lurie2017higher",
+   "thomas2000derived"
   ],
   "could": [],
   "prereqs": [
@@ -9950,15 +10168,15 @@
    "todhunter1862elements",
    "dunham1990journey",
    "katz2009history",
-   "courant1941what",
    "stillwell1989mathematics",
+   "weinberg2015explain",
+   "courant1941what",
    "abbott1884flatland",
    "greenberg1974euclidean",
    "kline1972mathematical",
    "mathologer2015channel",
    "stewart2012seventeen",
    "boyer1968history",
-   "weinberg2015explain",
    "mactutor1994history",
    "stewart2008taming",
    "neugebauer1951exact"
@@ -10112,7 +10330,8 @@
   ],
   "should": [
    "cohn2017sphere",
-   "hales2017formal"
+   "hales2017formal",
+   "quanta2013computers"
   ],
   "could": [],
   "prereqs": [
@@ -10266,8 +10485,8 @@
    "bonola1912noneuclidean",
    "gray2007worlds",
    "weeks2002shape",
-   "stillwell1989mathematics",
    "oshea2007poincare",
+   "stillwell1989mathematics",
    "thurston1997three",
    "klein1893comparative",
    "coxeter1961introduction",
@@ -10383,7 +10602,9 @@
   "should": [
    "hirzebruch1956neue",
    "eguchi1980gravitation",
-   "witten1982supersymmetry"
+   "witten1982supersymmetry",
+   "freed2021atiyah",
+   "quanta2016atiyah"
   ],
   "could": [],
   "prereqs": [
@@ -10445,6 +10666,8 @@
    "hirzebruch1956neue",
    "eguchi1980gravitation",
    "thom1954quelques",
+   "hatcher2002algebraic",
+   "freed2021atiyah",
    "nakahara2003geometry",
    "steenrod1951topology",
    "novikov1965topological"
@@ -10498,6 +10721,7 @@
    "pressley2010elementary",
    "spivak1975comprehensive",
    "crane2025discrete",
+   "tong2019general",
    "chern1944simple",
    "yau1978ricci",
    "atiyah1963index",
@@ -10513,7 +10737,6 @@
    "carroll1997lecture",
    "susskind2023general",
    "hughes2020mit",
-   "tong2019general",
    "frankel1997geometry",
    "schuller2015geometric",
    "schuller2015gravity",
@@ -10799,7 +11022,8 @@
   ],
   "should": [
    "smale1961generalized",
-   "bott1959stable"
+   "bott1959stable",
+   "adams2020morse"
   ],
   "could": [],
   "prereqs": [
@@ -11145,7 +11369,8 @@
   "should": [
    "hopf1931abbildungen",
    "hurewicz1935hoherdimensionale",
-   "hill2016nonexistence"
+   "hill2016nonexistence",
+   "sweeney2025sphere"
   ],
   "could": [],
   "prereqs": [
@@ -11192,7 +11417,10 @@
   ],
   "should": [
    "atiyah1968index",
-   "milnor1963morse"
+   "milnor1963morse",
+   "weibel2013kbook",
+   "mathlife2023ktheory",
+   "hatcher2002algebraic"
   ],
   "could": [],
   "prereqs": [
@@ -11249,13 +11477,14 @@
    "gowers2008princeton",
    "abbott1884flatland",
    "hilbert1932geometry",
+   "oshea2007poincare",
+   "hatcher2002algebraic",
+   "devlin2002millennium",
+   "stillwell1989mathematics",
    "lakatos1976proofs",
    "courant1941what",
-   "stillwell1989mathematics",
-   "oshea2007poincare",
    "leys2008dimensions",
    "atiyah1963index",
-   "hatcher2002algebraic",
    "brouwer1911abbildung",
    "tokieda2014topology",
    "gessen2009perfect",
@@ -11267,8 +11496,7 @@
    "eom2002encyclopedia",
    "claymath2000millennium",
    "imu1936fields",
-   "stewart1975concepts",
-   "devlin2002millennium"
+   "stewart1975concepts"
   ],
   "could": [
    "mitocw2004topology",
@@ -11329,7 +11557,10 @@
    "gompf1999four",
    "piccirillo2020conway",
    "kirby1995problems",
-   "manolescu2016pin"
+   "manolescu2016pin",
+   "oshea2007poincare",
+   "numberphile2022fourth",
+   "quanta2021freedman"
   ],
   "could": [],
   "prereqs": [
@@ -11743,7 +11974,9 @@
   "should": [
    "perelman2003ricci",
    "morgan2007ricci",
-   "kleiner2008notes"
+   "kleiner2008notes",
+   "aleph02020poincare",
+   "oshea2007poincare"
   ],
   "could": [],
   "prereqs": [
@@ -11794,7 +12027,9 @@
    "nakahara2003geometry",
    "atiyah1990geometry",
    "witten1982supersymmetry",
-   "deligne1999quantum"
+   "deligne1999quantum",
+   "quanta2016atiyah",
+   "svanes2024tqft"
   ],
   "could": [],
   "prereqs": [
@@ -11846,7 +12081,9 @@
   ],
   "should": [
    "riemann1857theorie",
-   "weil1948courbes"
+   "weil1948courbes",
+   "kirwan1992complex",
+   "stillwell1989mathematics"
   ],
   "could": [],
   "prereqs": [
@@ -11888,12 +12125,12 @@
   ],
   "must": [
    "fulton1969algebraic",
-   "kirwan1992complex"
+   "kirwan1992complex-2"
   ],
   "should": [
    "riemann1857theorie",
    "brieskorn1986plane",
-   "reid1988undergraduate",
+   "reid1988undergraduate-2",
    "mitocw2015algebraic",
    "gathmann2021algebraic",
    "shafarevich2013basic",
@@ -11940,7 +12177,7 @@
   ],
   "must": [
    "hartshorne1977algebraic",
-   "reid1988undergraduate",
+   "reid1988undergraduate-2",
    "cox2015ideals"
   ],
   "should": [
@@ -11949,6 +12186,7 @@
    "dieudonne1985history",
    "kollar2008algebraic",
    "gathmann2021algebraic",
+   "voisin2002hodge",
    "singh1997fermat",
    "deligne1974conjecture",
    "weil1949numbers",
@@ -11958,7 +12196,6 @@
    "kodaira1954kahler",
    "hironaka1964resolution",
    "mumford1965geometric",
-   "voisin2002hodge",
    "grothendieck1960elements-2",
    "huh2012milnor",
    "quanta2018channel",
@@ -12014,12 +12251,16 @@
    "Kodaira, Kunihiko"
   ],
   "must": [
-   "beauville1996complex",
+   "beauville1996complex-2",
    "hartshorne1977algebraic"
   ],
   "should": [
    "griffiths1978principles",
-   "enriques1949superficie"
+   "enriques1949superficie",
+   "borcherds2020algebraic",
+   "reid1988undergraduate",
+   "cascini2021minimal",
+   "beauville1996complex"
   ],
   "could": [
    "castelnuovo1896sulle",
@@ -12064,14 +12305,14 @@
   ],
   "must": [
    "shafarevich2013basic",
-   "reid1988undergraduate"
+   "reid1988undergraduate-2"
   ],
   "should": [
    "harris1992algebraic",
    "cox2015ideals",
    "gathmann2021algebraic",
    "mitocw2015algebraic",
-   "borcherds2020algebraic",
+   "borcherds2020algebraic-2",
    "kollar2008algebraic",
    "mumford1988red"
   ],
@@ -12157,7 +12398,7 @@
   ],
   "must": [
    "cayley1849triple",
-   "reid1988undergraduate"
+   "reid1988undergraduate-2"
   ],
   "should": [
    "dolgachev2012classical",
@@ -12205,7 +12446,7 @@
   "should": [
    "hilbert1890theorie",
    "eisenbud1995commutative",
-   "reid1988undergraduate",
+   "reid1988undergraduate-2",
    "artin1991algebra",
    "gathmann2021algebraic"
   ],
@@ -12298,13 +12539,16 @@
    "Noether, Max"
   ],
   "must": [
-   "beauville1996complex",
+   "beauville1996complex-2",
    "enriques1949superficie"
   ],
   "should": [
    "castelnuovo1896sulle",
    "brill1874ueber",
-   "dieudonne1985history"
+   "dieudonne1985history",
+   "reid1988undergraduate",
+   "quanta2018birkar",
+   "beauville1996complex"
   ],
   "could": [],
   "prereqs": [
@@ -12357,6 +12601,9 @@
   "should": [
    "kollar1987structure",
    "birkar2021singularities",
+   "quanta2018birkar",
+   "cascini2021minimal",
+   "beauville1996complex",
    "kollar2008algebraic",
    "birkar2019antipluricanonical"
   ],
@@ -12403,7 +12650,9 @@
   ],
   "should": [
    "zariski1944compactness",
-   "hauser2003hironaka"
+   "hauser2003hironaka",
+   "borcherds2020algebraic",
+   "hironaka2022resolution"
   ],
   "could": [],
   "prereqs": [
@@ -12487,7 +12736,7 @@
   ],
   "must": [
    "riemann1857theorie",
-   "kirwan1992complex"
+   "kirwan1992complex-2"
   ],
   "should": [
    "griffiths1978principles",
@@ -12541,7 +12790,11 @@
   ],
   "should": [
    "dieudonne1985history",
-   "shafarevich2013basic"
+   "shafarevich2013basic",
+   "reid1995undergraduate",
+   "borcherds2020algebraic",
+   "aleph02023algebraic",
+   "reid1988undergraduate"
   ],
   "could": [],
   "prereqs": [
@@ -12590,7 +12843,8 @@
   ],
   "should": [
    "huybrechts2006fourier",
-   "gaitsgory2024proof-2"
+   "gaitsgory2024proof-2",
+   "toen2014derived"
   ],
   "could": [],
   "prereqs": [
@@ -12639,6 +12893,8 @@
   "should": [
    "grothendieck1958cohomology",
    "milne2015riemann",
+   "borcherds2020schemes",
+   "milne2013etale",
    "deligne1974conjecture",
    "deligne1980conjecture",
    "stacks2025project"
@@ -12687,6 +12943,8 @@
   "should": [
    "chow1949compact",
    "griffiths1978principles",
+   "borcherds2020schemes",
+   "vakil2025rising",
    "mitocw2015algebraic"
   ],
   "could": [],
@@ -12734,7 +12992,9 @@
    "borel1958theoreme"
   ],
   "should": [
-   "fulton1984intersection"
+   "fulton1984intersection",
+   "vakil2025rising",
+   "huybrechts2005complex"
   ],
   "could": [],
   "prereqs": [
@@ -12891,7 +13151,7 @@
    "jackson2004comme",
    "mitocw2015algebraic",
    "gathmann2021algebraic",
-   "borcherds2020algebraic",
+   "borcherds2020algebraic-2",
    "grothendieck1958cohomology",
    "grothendieck1960elements-2"
   ],
@@ -12946,7 +13206,9 @@
   ],
   "should": [
    "vakil2025rising",
-   "borcherds2020algebraic"
+   "borcherds2020schemes",
+   "rosiak2022sheaf",
+   "borcherds2020algebraic-2"
   ],
   "could": [],
   "prereqs": [
@@ -12995,6 +13257,9 @@
   "should": [
    "hartshorne1977algebraic",
    "serre1955faisceaux",
+   "borcherds2020schemes",
+   "aleph02023algebraic",
+   "rosiak2022sheaf",
    "maclane1992sheaves"
   ],
   "could": [],
@@ -13041,7 +13306,11 @@
    "stacks2025project"
   ],
   "should": [
-   "harris1998moduli"
+   "harris1998moduli",
+   "aleph02023algebraic",
+   "vakil2025rising",
+   "toen2014derived",
+   "dupuy2015stacks"
   ],
   "could": [],
   "prereqs": [
@@ -13146,7 +13415,8 @@
   ],
   "should": [
    "harris1998moduli",
-   "hilbert1893vollen"
+   "hilbert1893vollen",
+   "shoemaker2022git"
   ],
   "could": [],
   "prereqs": [
@@ -13192,7 +13462,10 @@
   ],
   "should": [
    "lefschetz1924analysis",
-   "cattani1995locus"
+   "cattani1995locus",
+   "clay2000hodge",
+   "devlin2002millennium",
+   "visualmath2024hodge"
   ],
   "could": [],
   "prereqs": [
@@ -13242,6 +13515,9 @@
    "lefschetz1924analysis",
    "huybrechts2005complex",
    "deligne1971theorie",
+   "clay2000hodge",
+   "devlin2002millennium",
+   "bakker2025hodge",
    "kodaira1954kahler"
   ],
   "could": [],
@@ -13289,7 +13565,9 @@
    "adiprasito2018hodge"
   ],
   "should": [
-   "voisin2002hodge"
+   "voisin2002hodge",
+   "quanta2017huh",
+   "baker2017hodge"
   ],
   "could": [],
   "prereqs": [
@@ -13330,7 +13608,9 @@
    "griffiths1978principles"
   ],
   "should": [
-   "kodaira1954kahler"
+   "kodaira1954kahler",
+   "bakker2025hodge",
+   "voisin2002hodge"
   ],
   "could": [],
   "prereqs": [
@@ -13381,7 +13661,12 @@
    "mumford1965geometric",
    "witten1991two",
    "kontsevich1992intersection",
-   "mirzakhani2007simple"
+   "mirzakhani2007simple",
+   "farb2011primer",
+   "dupuy2015stacks",
+   "shoemaker2022git",
+   "katz2006enumerative",
+   "kirwan1992complex"
   ],
   "could": [],
   "prereqs": [
@@ -13429,7 +13714,8 @@
   ],
   "should": [
    "voisin2002hodge",
-   "cattani1995locus"
+   "cattani1995locus",
+   "bakker2025hodge"
   ],
   "could": [],
   "prereqs": [
@@ -13520,7 +13806,7 @@
    "schubert1879kalkul"
   ],
   "should": [
-   "katz2006enumerative",
+   "katz2006enumerative-2",
    "kleiman1976problem",
    "fulton1984intersection",
    "kontsevich1995enumeration"
@@ -13578,7 +13864,7 @@
    "kontsevich1992intersection",
    "cox1999mirror",
    "givental1996equivariant",
-   "katz2006enumerative"
+   "katz2006enumerative-2"
   ],
   "could": [],
   "prereqs": [
@@ -13627,6 +13913,9 @@
   "should": [
    "huybrechts2006fourier",
    "seidel2008fukaya",
+   "thomas2000derived",
+   "katz2006enumerative",
+   "quanta2017quantum",
    "cartier2001mad"
   ],
   "could": [],
@@ -13686,7 +13975,7 @@
    "yau2010shape",
    "kontsevich1995homological",
    "strominger1996mirror",
-   "katz2006enumerative"
+   "katz2006enumerative-2"
   ],
   "could": [],
   "prereqs": [
@@ -13739,7 +14028,9 @@
   ],
   "should": [
    "kleiman1976problem",
-   "fulton1984intersection"
+   "fulton1984intersection",
+   "katz2006enumerative",
+   "kleiman1972schubert"
   ],
   "could": [],
   "prereqs": [
@@ -13785,7 +14076,8 @@
    "strominger1996mirror"
   ],
   "should": [
-   "hori2003mirror"
+   "hori2003mirror",
+   "katz2006enumerative"
   ],
   "could": [],
   "prereqs": [
@@ -13839,6 +14131,7 @@
    "boyer1949history",
    "courant1941what",
    "gowers2008princeton",
+   "katz2009history",
    "archimedes1912method",
    "berkeley1734analyst",
    "dunham2005calculus",
@@ -13860,7 +14153,6 @@
    "stewart2012seventeen",
    "mitocw2010calculussc",
    "boyer1968history",
-   "katz2009history",
    "maor1994e",
    "mactutor1994history",
    "openstax2016calculus",
@@ -14083,11 +14375,11 @@
    "mactutor-rise-calculus",
    "heath1921history-2",
    "mactutor-archimedes",
+   "netz2007archimedes",
    "mactutor-infinity",
    "mactutor-eudoxus",
    "wildberger2011mathhistory",
-   "archimedes-1912method",
-   "netz2007archimedes"
+   "archimedes-1912method"
   ],
   "could": [],
   "prereqs": [
@@ -14751,7 +15043,7 @@
   ],
   "must": [
    "lebesgue1902integrale",
-   "stein2005real",
+   "stein2005real-2",
    "bressoud2008radical"
   ],
   "should": [
@@ -14802,13 +15094,16 @@
    "Fischer, Ernst"
   ],
   "must": [
-   "stein2005real",
+   "stein2005real-2",
    "riesz1907systemes"
   ],
   "should": [
    "folland1999real",
    "lieb1997analysis",
-   "rudin1966real"
+   "rudin1966real",
+   "mitocw2022lp",
+   "stein2005real",
+   "bressoud2008radical"
   ],
   "could": [],
   "prereqs": [
@@ -14852,7 +15147,7 @@
   ],
   "must": [
    "lebesgue1902integrale",
-   "stein2005real",
+   "stein2005real-2",
    "tao2011introduction"
   ],
   "should": [
@@ -14912,9 +15207,13 @@
    "hunt1968convergence",
    "lacey2000proof",
    "grafakos2008classical",
-   "kolmogorov1923serie"
+   "kolmogorov1923serie",
+   "stein2005real",
+   "korner1988fourier"
   ],
-  "could": [],
+  "could": [
+   "vandoorn2024carleson"
+  ],
   "prereqs": [
    "fourier-analysis",
    "lebesgue-integral",
@@ -14959,6 +15258,9 @@
   ],
   "should": [
    "foucart2013mathematical",
+   "brunton2019data",
+   "brunton2020compressed",
+   "tao2008structure",
    "mallat1998wavelet"
   ],
   "could": [],
@@ -15014,10 +15316,10 @@
    "dirichlet1829convergence",
    "grafakos2008classical",
    "gowers2008princeton",
+   "bressoud1994radical",
    "kolmogorov1923serie",
    "riemann1854trigonometrische",
    "cantor1872ausdehnung",
-   "bressoud1994radical",
    "carleson1966convergence",
    "daubechies1988orthonormal",
    "hubbard1998world",
@@ -15088,7 +15390,9 @@
   "should": [
    "stein1993harmonic",
    "fefferman1972hp",
-   "grafakos2008classical"
+   "grafakos2008classical",
+   "stein2005real",
+   "duoandikoetxea2001fourier"
   ],
   "could": [],
   "prereqs": [
@@ -15291,7 +15595,8 @@
   ],
   "should": [
    "riemann1851grundlagen",
-   "hilbert1900mathematische"
+   "hilbert1900mathematische",
+   "strauss1992partial"
   ],
   "could": [],
   "prereqs": [
@@ -15341,6 +15646,10 @@
    "hormander1983analysis",
    "rudin1973functional",
    "lieb1997analysis",
+   "korner1988fourier",
+   "strichartz2003guide",
+   "brightside2020distributions",
+   "strauss1992partial",
    "schwartz1950theorie-2"
   ],
   "could": [],
@@ -15447,8 +15756,8 @@
    "stein2011functional",
    "reed1972methods",
    "gowers2008princeton",
-   "stein2005real",
    "evans1998partial",
+   "stein2005real-2",
    "schwartz1950theorie-2",
    "gelfand1943imbedding",
    "eom2002encyclopedia"
@@ -15551,7 +15860,7 @@
    "kreyszig1978introductory"
   ],
   "should": [
-   "stein2005real",
+   "stein2005real-2",
    "reed1972methods",
    "lax2002functional",
    "riesz1907systemes",
@@ -15606,7 +15915,8 @@
   ],
   "should": [
    "hilbert1912grundzuge",
-   "lax2002functional"
+   "lax2002functional",
+   "porter1990integral"
   ],
   "could": [],
   "prereqs": [
@@ -15706,7 +16016,9 @@
   ],
   "should": [
    "lewy1957example",
-   "schwartz1950theorie"
+   "schwartz1950theorie",
+   "strichartz2003guide",
+   "grigis1994microlocal"
   ],
   "could": [],
   "prereqs": [
@@ -15766,7 +16078,12 @@
    "caffarelli1982partial",
    "tao2016finite",
    "evans1998partial",
-   "buckmaster2019nonuniqueness"
+   "buckmaster2019nonuniqueness",
+   "devlin2002millennium",
+   "quanta2026aimillennium",
+   "quanta2018hardest",
+   "vcubingx2020navier",
+   "clay2000navier"
   ],
   "could": [],
   "prereqs": [
@@ -15881,6 +16198,8 @@
    "fourier1822theorie",
    "hormander1983analysis",
    "gowers2008princeton",
+   "devlin2002millennium",
+   "tong2024fluid",
    "kline1972mathematical",
    "dalembert1747recherches",
    "stein2003fourier",
@@ -15888,7 +16207,6 @@
    "higham2015princeton",
    "mitocw2008computational",
    "landau1959fluid",
-   "tong2024fluid",
    "jackson1999classical",
    "boas2006mathematical",
    "schwartz1950theorie-2",
@@ -15899,7 +16217,6 @@
    "sanderson2019differential",
    "claymath2000millennium",
    "imu1936fields",
-   "devlin2002millennium",
    "riley1997mathematical"
   ],
   "could": [
@@ -15959,6 +16276,8 @@
    "sobolev1938theorem",
    "gilbarg1977elliptic",
    "lieb1997analysis",
+   "strichartz2003guide",
+   "compass2024sobolev",
    "leray1934mouvement",
    "stein1970singular",
    "stein2011functional"
@@ -16298,9 +16617,9 @@
    "katok1995introduction",
    "guckenheimer1983nonlinear",
    "ghys2013chaos",
+   "smale1998mathematical",
    "poincare1890probleme",
    "higham2015princeton",
-   "smale1998mathematical",
    "strogatz2014nonlinear",
    "gleick1987chaos",
    "arnold1978mathematical",
@@ -16911,7 +17230,10 @@
    "einsiedler2011ergodic"
   ],
   "should": [
-   "green2008primes"
+   "green2008primes",
+   "furstenberg1981recurrence",
+   "tao2008structure",
+   "mitocw2019graph"
   ],
   "could": [],
   "prereqs": [
@@ -16960,7 +17282,10 @@
   "should": [
    "einsiedler2011ergodic",
    "sinai1970dynamical",
-   "katok1995introduction"
+   "katok1995introduction",
+   "brin2002introduction",
+   "silva2008invitation",
+   "furstenberg1981recurrence"
   ],
   "could": [],
   "prereqs": [
@@ -17013,7 +17338,10 @@
   "should": [
    "lindenstrauss2006invariant",
    "eskin2018invariant",
-   "avila2009ten"
+   "avila2009ten",
+   "brin2002introduction",
+   "morris2003ratner",
+   "margulis2020kolmogorov"
   ],
   "could": [],
   "prereqs": [
@@ -17064,7 +17392,8 @@
    "anosov1967geodesic",
    "bowen1975equilibrium",
    "sinai1970dynamical",
-   "andronov1937systemes"
+   "andronov1937systemes",
+   "brin2002introduction"
   ],
   "could": [],
   "prereqs": [
@@ -17113,6 +17442,8 @@
   "should": [
    "ornstein1970bernoulli",
    "katok1995introduction",
+   "brin2002introduction",
+   "margulis2020kolmogorov",
    "kolmogorov1959entropy"
   ],
   "could": [],
@@ -17159,7 +17490,10 @@
    "donoho2006compressed"
   ],
   "should": [
-   "halko2011finding"
+   "halko2011finding",
+   "brunton2019data",
+   "brunton2020compressed",
+   "halko2009finding"
   ],
   "could": [],
   "prereqs": [
@@ -17319,7 +17653,11 @@
    "obrien1951study",
    "lax1960systems",
    "vonneumann1950method",
-   "leveque2002finite"
+   "leveque2002finite",
+   "strauss1992partial",
+   "iserles2009first",
+   "aerocfd2018cfl",
+   "lynch2006emergence"
   ],
   "could": [],
   "prereqs": [
@@ -17524,7 +17862,9 @@
   ],
   "should": [
    "wisdom1991symplectic",
-   "sussman1992chaotic"
+   "sussman1992chaotic",
+   "iserles2009first",
+   "braintruffle2025orbital"
   ],
   "could": [],
   "prereqs": [
@@ -17775,7 +18115,10 @@
    "kutta1901beitrag",
    "butcher1996history",
    "dahlquist1956convergence",
-   "curtiss1952integration"
+   "curtiss1952integration",
+   "brunton2022rungekutta",
+   "iserles2009first",
+   "hairer2006geometric"
   ],
   "could": [],
   "prereqs": [
@@ -17981,7 +18324,8 @@
    "brunton2016discovering",
    "schmid2010dynamic",
    "raissi2019physics",
-   "chen2018neural"
+   "chen2018neural",
+   "brunton2021sindy"
   ],
   "could": [],
   "prereqs": [
@@ -18123,7 +18467,7 @@
   ],
   "must": [
    "hodgkin1952quantitative",
-   "murray2002mathematical"
+   "murray2002mathematical-2"
   ],
   "should": [
    "fitzhugh1961impulses",
@@ -18212,7 +18556,7 @@
   ],
   "must": [
    "volterra1926fluctuations",
-   "murray2002mathematical"
+   "murray2002mathematical-2"
   ],
   "should": [
    "lotka1925elements",
@@ -18363,7 +18707,11 @@
   ],
   "should": [
    "lorenz1963deterministic",
-   "kalman1960new"
+   "kalman1960new",
+   "lynch2006emergence",
+   "blum2019weather",
+   "eumetsat2016forecasts",
+   "edwards2010vast"
   ],
   "could": [],
   "prereqs": [
@@ -18407,10 +18755,14 @@
   ],
   "must": [
    "kermack1927contribution",
-   "murray2002mathematical"
+   "murray2002mathematical-2"
   ],
   "should": [
-   "anderson1991infectious"
+   "anderson1991infectious",
+   "3blue1brown2020epidemic",
+   "quanta2021r0",
+   "kucharski2020rules",
+   "murray2002mathematical"
   ],
   "could": [],
   "prereqs": [
@@ -18451,13 +18803,15 @@
   ],
   "must": [
    "turing1952chemical",
-   "murray2002mathematical"
+   "murray2002mathematical-2"
   ],
   "should": [
    "castets1990experimental",
    "kondo1995reaction",
    "zaikin1970concentration",
-   "fisher1937wave"
+   "fisher1937wave",
+   "murray2002mathematical",
+   "maini2012turing"
   ],
   "could": [],
   "prereqs": [
@@ -18969,7 +19323,10 @@
   ],
   "should": [
    "donsker1975asymptotic",
-   "cover1991elements"
+   "cover2006elements",
+   "quanta2014bell",
+   "touchette2008large",
+   "roy2026gentle"
   ],
   "could": [],
   "prereqs": [
@@ -19071,12 +19428,13 @@
    "williams1991probability",
    "shafer2006sources",
    "doob1953stochastic",
+   "katz2009history",
+   "mackay2003information",
+   "cover2006elements",
    "gowers2008princeton",
    "jaynes2003probability",
-   "cover1991elements",
    "donsker1975asymptotic",
    "blitzstein2019introduction",
-   "mackay2003information",
    "erdos1960evolution",
    "talagrand1995concentration",
    "mitocw2010mathematics",
@@ -19084,7 +19442,6 @@
    "sanderson2015topics",
    "khan2008academy",
    "strogatz2012joy",
-   "katz2009history",
    "eom2002encyclopedia",
    "mitocw2010probabilistic",
    "mitocw2022probability",
@@ -19149,7 +19506,10 @@
    "baik1999distribution",
    "mehta2004random",
    "tao2012topics",
-   "kardar1986dynamic"
+   "kardar1986dynamic",
+   "quanta2014bell",
+   "livan2017introduction",
+   "hbaristas2022random"
   ],
   "could": [],
   "prereqs": [
@@ -19270,7 +19630,11 @@
    "manabe1967thermal",
    "hasselmann1976stochastic"
   ],
-  "should": [],
+  "should": [
+   "bazett2025climate",
+   "manabe2020beyond",
+   "edwards2010vast"
+  ],
   "could": [],
   "prereqs": [
    "thermodynamics-laws",
@@ -19316,7 +19680,10 @@
   "should": [
    "kac1949distributions",
    "black1973pricing",
-   "williams1991probability"
+   "williams1991probability",
+   "evans2013sde",
+   "mitocw2015sde",
+   "ming2026ito"
   ],
   "could": [],
   "prereqs": [
@@ -19376,7 +19743,8 @@
    "robert2004monte",
    "levin2017markov",
    "kirkpatrick1983optimization",
-   "mackay2003information"
+   "mackay2003information",
+   "sisl2025mcmc"
   ],
   "could": [],
   "prereqs": [
@@ -19593,6 +19961,9 @@
   ],
   "should": [
    "imu2006werner",
+   "quanta2016randomness",
+   "lawler2013sle",
+   "kemppainen2017schramm",
    "lawler2001values"
   ],
   "could": [],
@@ -19647,7 +20018,9 @@
    "hairer2014theory",
    "kardar1986dynamic",
    "black1973pricing",
-   "karatzas1991brownian"
+   "karatzas1991brownian",
+   "evans2013sde",
+   "mitocw2015sde"
   ],
   "could": [],
   "prereqs": [
@@ -20017,7 +20390,8 @@
   ],
   "should": [
    "breiman2001statistical",
-   "efron2016computer"
+   "efron2016computer",
+   "islr2021introduction"
   ],
   "could": [],
   "prereqs": [
@@ -20126,7 +20500,11 @@
   ],
   "should": [
    "laplace1812theorie",
-   "hastie2009elements"
+   "hastie2009elements",
+   "meyer2000matrix",
+   "islr2021introduction",
+   "mitocw2009leastsquares",
+   "boyd2004convex"
   ],
   "could": [],
   "prereqs": [
@@ -20231,6 +20609,7 @@
    "tukey1962future",
    "breiman2001statistical",
    "fisher1925statistical",
+   "mackay2003information",
    "donoho2006compressed",
    "jaynes2003probability",
    "gauss1809theoria",
@@ -20238,7 +20617,6 @@
    "spiegelhalter2019art",
    "student1908probable",
    "blitzstein2019introduction",
-   "mackay2003information",
    "mitocw2022probability"
   ],
   "could": [
@@ -20286,12 +20664,14 @@
   ],
   "must": [
    "shannon1948mathematical",
-   "cover1991elements",
+   "cover2006elements",
    "mackay2003information"
   ],
   "should": [
    "shannon1949communication",
-   "arikan2009channel"
+   "arikan2009channel",
+   "artofproblem2018ldpc",
+   "simonoz2024noisy"
   ],
   "could": [],
   "prereqs": [
@@ -20333,7 +20713,7 @@
   ],
   "must": [
    "shannon1948mathematical",
-   "cover1991elements",
+   "cover2006elements",
    "mackay2003information"
   ],
   "should": [
@@ -20389,11 +20769,12 @@
   ],
   "must": [
    "kullback1951information",
-   "cover1991elements"
+   "cover2006elements"
   ],
   "should": [
    "mackay2003information",
-   "dembo1998large"
+   "dembo1998large",
+   "liusie2021kl"
   ],
   "could": [],
   "prereqs": [
@@ -20445,7 +20826,7 @@
    "solomonoff1964formal",
    "chaitin1966length",
    "martinlof1966definition",
-   "cover1991elements",
+   "cover2006elements",
    "gleick2011information"
   ],
   "could": [],
@@ -20493,7 +20874,7 @@
    "sethna2006entropy"
   ],
   "should": [
-   "cover1991elements",
+   "cover2006elements",
    "mackay2003information",
    "kardar2007particles"
   ],
@@ -20542,7 +20923,7 @@
   ],
   "must": [
    "shannon1948mathematical",
-   "cover1991elements"
+   "cover2006elements"
   ],
   "should": [
    "hartley1928transmission",
@@ -20596,12 +20977,13 @@
   ],
   "must": [
    "shannon1948mathematical",
-   "cover1991elements"
+   "cover2006elements"
   ],
   "should": [
    "huffman1952method",
    "ziv1977universal",
-   "mackay2003information"
+   "mackay2003information",
+   "tomscott2017huffman"
   ],
   "could": [],
   "prereqs": [
@@ -20651,6 +21033,10 @@
    "gowers2001new",
    "kelley2023strong",
    "ellenberg2017large",
+   "gowers2020capset",
+   "tao2008structure",
+   "mitocw2019graph",
+   "mitocw2020regularity",
    "szemeredi1975sets"
   ],
   "could": [],
@@ -20751,7 +21137,9 @@
    "guth2016polynomial"
   ],
   "should": [
-   "croot2017progression"
+   "croot2017progression",
+   "gowers2020capset",
+   "mitocw2019graph"
   ],
   "could": [],
   "prereqs": [
@@ -21121,7 +21509,11 @@
   "should": [
    "furstenberg1977ergodic",
    "gowers2001new",
-   "kelley2023strong"
+   "kelley2023strong",
+   "tao2008structure",
+   "zhao2015greentao",
+   "mitocw2019graph",
+   "mitocw2020regularity"
   ],
   "could": [],
   "prereqs": [
@@ -21221,7 +21613,11 @@
   "should": [
    "lubotzky1988ramanujan",
    "dinur2007pcp",
-   "wigderson2019mathematics"
+   "wigderson2019mathematics",
+   "arora2009computational",
+   "dinur2019pcp",
+   "odonnell2020expander",
+   "alon1992probabilistic"
   ],
   "could": [],
   "prereqs": [
@@ -21319,7 +21715,8 @@
    "diestel2017graph"
   ],
   "should": [
-   "lovasz2006graph"
+   "lovasz2006graph",
+   "visualmath2021robertson"
   ],
   "could": [],
   "prereqs": [
@@ -21542,7 +21939,10 @@
   "should": [
    "kahn2007thresholds",
    "alweiss2021improved",
-   "bollobas2001random"
+   "bollobas2001random",
+   "quanta2022kahnkalai",
+   "alon1992probabilistic",
+   "diestel2017graph"
   ],
   "could": [],
   "prereqs": [
@@ -21699,7 +22099,11 @@
   "should": [
    "hastad2001some",
    "vazirani2001approximation",
-   "kirkpatrick1983optimization"
+   "kirkpatrick1983optimization",
+   "wigderson2019mathematics",
+   "arora2009computational",
+   "dinur2019pcp",
+   "mitocw2016approximation"
   ],
   "could": [],
   "prereqs": [
@@ -21757,6 +22161,7 @@
    "babai2016graph",
    "sep2015complexity",
    "moore2011nature",
+   "devlin2002millennium",
    "shor1997polynomial",
    "hackerdashery2014pvsnp",
    "nielsen2000quantum",
@@ -21769,7 +22174,6 @@
    "quanta2018channel",
    "preskill1998quantum",
    "claymath2000millennium",
-   "devlin2002millennium",
    "cook2000pvsnp"
   ],
   "could": [],
@@ -21823,7 +22227,10 @@
    "shamir1992ip",
    "ji2020mip",
    "goldreich2001foundations",
-   "babai1985trading"
+   "babai1985trading",
+   "wigderson2019mathematics",
+   "quanta2022secret",
+   "wired2022zero"
   ],
   "could": [],
   "prereqs": [
@@ -21991,7 +22398,9 @@
   "should": [
    "arora1998probabilistic",
    "dinur2007pcp",
-   "hastad2001some"
+   "hastad2001some",
+   "wigderson2019mathematics",
+   "dinur2019pcp"
   ],
   "could": [],
   "prereqs": [
@@ -22103,7 +22512,9 @@
    "rabin1980probabilistic",
    "miller1976riemann",
    "wigderson2019mathematics",
-   "arora2009computational"
+   "arora2009computational",
+   "odonnell2020expander",
+   "alon1992probabilistic"
   ],
   "could": [],
   "prereqs": [
@@ -22148,7 +22559,8 @@
    "huang2019induced"
   ],
   "should": [
-   "aaronson2016p"
+   "aaronson2016p",
+   "quanta2019sensitivity"
   ],
   "could": [],
   "prereqs": [
@@ -22212,7 +22624,7 @@
    "3blue1brown2020hamming",
    "gallager1962low",
    "arikan2009channel",
-   "cover1991elements",
+   "cover2006elements",
    "vanlint1992course"
   ],
   "could": [],
@@ -22381,6 +22793,7 @@
    "arikan2009channel",
    "shannon1948mathematical",
    "richardson2008modern",
+   "artofproblem2018ldpc",
    "guruswami2023essential"
   ],
   "could": [],
@@ -22480,7 +22893,9 @@
   "should": [
    "karmarkar1984new",
    "lovasz1979shannon",
-   "williamson2011design"
+   "williamson2011design",
+   "boyd2024ee364a",
+   "visuallyexplained2021kkt"
   ],
   "could": [],
   "prereqs": [
@@ -22529,7 +22944,9 @@
   ],
   "should": [
    "khachiyan1979polynomial",
-   "chen2022maximum"
+   "chen2022maximum",
+   "boyd2024ee364a",
+   "visuallyexplained2021kkt"
   ],
   "could": [],
   "prereqs": [
@@ -22629,7 +23046,9 @@
   ],
   "should": [
    "osborne1994course",
-   "dantzig1963linear"
+   "dantzig1963linear",
+   "boyd2004convex",
+   "wandida2016minimax"
   ],
   "could": [],
   "prereqs": [
@@ -22823,6 +23242,8 @@
    "westfall1971construction",
    "kuhn1957copernican",
    "mactutor-aristotle",
+   "wisebox2021aristotle",
+   "weinberg2015explain",
    "grant1996foundations",
    "sep-arabic-natural",
    "sep-philoponus",
@@ -22882,9 +23303,9 @@
    "landau1960mechanics",
    "bernoulli1738hydrodynamica",
    "noether1918invariante",
+   "susskind2013theoretical",
    "lewin1999physics",
    "mitocw2016classical",
-   "susskind2013theoretical",
    "neuenschwander2011emmy",
    "goodstein1985mechanical",
    "joule1850mechanical",
@@ -23119,22 +23540,22 @@
    "goodstein1985mechanical",
    "smith2007newton",
    "euler1736solutio",
+   "kuhn1962structure",
+   "weinberg2015explain",
+   "susskind2013theoretical",
    "strogatz2019infinite",
    "westfall1971construction",
-   "susskind2013theoretical",
    "landau1976course",
    "mitocw2016classical-2",
    "veritasium2010channel",
    "feynman1965character",
    "khan2008academy",
    "carroll2022biggest",
-   "weinberg2015explain",
    "tong2013dynamics",
    "openstax2016university",
    "yale2008fundamentals",
    "rigetti2020physics",
    "feynman1994six",
-   "kuhn1962structure",
    "susskind2011theoreticalminimum",
    "tong2005teaching",
    "halliday1960physics",
@@ -23360,9 +23781,12 @@
   ],
   "should": [
    "dalembert1743traite",
-   "lagrange1788mecanique"
+   "lagrange1788mecanique",
+   "ross2020dalembert"
   ],
-  "could": [],
+  "could": [
+   "feynman1963energy"
+  ],
   "prereqs": [
    "newtonian-mechanics"
   ],
@@ -23850,6 +24274,10 @@
    "abraham1978foundations",
    "sussman2001structure",
    "frankel1997geometry",
+   "tong2005classical",
+   "savransky2022symplectic",
+   "lanczos1949variational",
+   "susskind2013theoretical",
    "gromov1985pseudo",
    "taubes2007seiberg",
    "eliashberg1989classification"
@@ -23911,9 +24339,12 @@
   "should": [
    "poincare1892methodes-2",
    "leverrier1846recherches",
-   "goldstein1950classical"
+   "goldstein1950classical",
+   "tremaine2014stability",
+   "ihp2013poincare"
   ],
   "could": [
+   "giorgilli2017perturbation",
    "poisson1809memoire"
   ],
   "prereqs": [
@@ -23963,7 +24394,9 @@
   "should": [
    "laskar2009existence",
    "sussman2001structure",
-   "murray1999solar"
+   "murray1999solar",
+   "tremaine2014stability",
+   "ihp2013poincare"
   ],
   "could": [],
   "prereqs": [
@@ -24316,7 +24749,11 @@
   ],
   "should": [
    "cauchy1827exercices",
-   "love1892treatise"
+   "love1892treatise",
+   "tong2024fluid",
+   "feynman1964tensors",
+   "storey2014stress",
+   "gordon1978structures"
   ],
   "could": [],
   "prereqs": [
@@ -24371,6 +24808,8 @@
    "galilei-1638-discorsi",
    "stokes1845theories",
    "gurtin1981introduction",
+   "feynman1964elasticity",
+   "gordon1978structures",
    "cauchy1827exercices"
   ],
   "could": [],
@@ -24475,6 +24914,7 @@
    "euler1757principes",
    "lamb1879hydrodynamics",
    "darrigol2005worlds",
+   "tong2012kinetic",
    "leray1934mouvement",
    "caffarelli1982partial",
    "newton1687principia",
@@ -24484,7 +24924,6 @@
    "prandtl1904fluessigkeitsbewegung",
    "mitocw2014classical",
    "feynman1964lectures",
-   "tong2012kinetic",
    "merle2022implosion",
    "fefferman2000navierstokes"
   ],
@@ -25373,10 +25812,13 @@
    "hall1879new",
    "zeeman1897effect",
    "darrigol2000electrodynamics",
+   "tong2015electromagnetism",
+   "feynman1964emmass",
    "abraham1902prinzipien",
    "lorentz1904electromagnetic"
   ],
   "could": [
+   "nobel1902lorentz",
    "larmor1900aether"
   ],
   "prereqs": [
@@ -25428,12 +25870,15 @@
    "lorentz1904electromagnetic",
    "larmor1900aether",
    "einstein1905electrodynamics",
+   "feynman1963relativity",
    "deepbean2023michelson",
    "scishowspace2016failed",
    "hunt1991maxwellians",
    "lorentz1909theory"
   ],
-  "could": [],
+  "could": [
+   "nobel1907luminiferous"
+  ],
   "prereqs": [
    "electromagnetic-waves",
    "wave-optics"
@@ -25717,9 +26162,9 @@
    "purcell2013electricity",
    "susskind2017special",
    "panofsky1962classical",
+   "tong2015electromagnetism",
    "darrigol2000electrodynamics",
-   "lorentz1904electromagnetic",
-   "tong2015electromagnetism"
+   "lorentz1904electromagnetic"
   ],
   "could": [],
   "prereqs": [
@@ -26063,7 +26508,8 @@
   "should": [
    "veselago1968electrodynamics",
    "smith2000composite",
-   "schurig2006metamaterial"
+   "schurig2006metamaterial",
+   "hossenfelder2022metamaterials"
   ],
   "could": [],
   "prereqs": [
@@ -26221,7 +26667,8 @@
   ],
   "should": [
    "hanbury1956correlation",
-   "born1999principles"
+   "born1999principles",
+   "nobel2005coherence"
   ],
   "could": [],
   "prereqs": [
@@ -26411,7 +26858,9 @@
   "should": [
    "mie1908beitrage",
    "ebbesen1998extraordinary",
-   "novotny2012principles"
+   "novotny2012principles",
+   "large2021plasmons",
+   "coffey2017plasmons"
   ],
   "could": [],
   "prereqs": [
@@ -26623,6 +27072,7 @@
    "wang2009observation",
    "lu2014topological",
    "berry1984quantal",
+   "chong2021topphotonics",
    "joannopoulos2008photonic"
   ],
   "could": [],
@@ -26804,7 +27254,10 @@
    "fermilab2018cerenkov",
    "cherenkov1934visible"
   ],
-  "could": [],
+  "could": [
+   "nobel1958cherenkov",
+   "feynman1963waves"
+  ],
   "prereqs": [
    "radiation-from-accelerated-charges",
    "dispersion-and-kramers-kronig"
@@ -26954,11 +27407,11 @@
    "forbes2014faraday",
    "threeblue1brown2023optics",
    "hertz1887ultraviolet",
+   "tong2015electromagnetism",
    "jackson1999classical",
    "landau1951classical",
    "hecht2017optics",
    "whittaker1910history",
-   "tong2015electromagnetism",
    "mitocw2016vibrations",
    "mitocw2007physics",
    "lewin2002electricity",
@@ -27023,9 +27476,13 @@
    "raman1928new",
    "born1999principles",
    "bohren1983absorption",
+   "tong2015electromagnetism",
+   "feynman1963scattering",
    "rayleigh1877theory-2"
   ],
-  "could": [],
+  "could": [
+   "nobel1930light"
+  ],
   "prereqs": [
    "electromagnetic-waves",
    "radiation-from-accelerated-charges"
@@ -27468,13 +27925,14 @@
    "bekenstein1973black",
    "susskind2013statistical",
    "pbsspacetime2018misunderstood",
+   "cover2006elements",
+   "tong2012statistical",
+   "tong2012kinetic",
+   "rovelli2018order",
    "jaynes2003probability",
-   "cover1991elements",
    "gleick2011information",
    "jaynes1957information",
    "landauer1961irreversibility",
-   "tong2012statistical",
-   "tong2012kinetic",
    "mitocw2013statistical",
    "schroeder2000introduction",
    "blundell2009concepts",
@@ -27494,7 +27952,6 @@
   ],
   "could": [
    "cercignani1998ludwig",
-   "rovelli2018order",
    "crease2008great"
   ],
   "prereqs": [
@@ -28586,8 +29043,8 @@
    "huang1987statistical",
    "landau1958statistical",
    "mitocw2013statistical",
-   "einstein1905bewegung",
    "tong2012kinetic",
+   "einstein1905bewegung",
    "susskind2013statistical",
    "schroeder2000introduction",
    "hopfield1982neural",
@@ -28654,6 +29111,7 @@
   "should": [
    "cardy1996scaling",
    "goldenfeld1992lectures",
+   "nobel1982block",
    "brokensymmetries2023renorm",
    "ashton2012rg"
   ],
@@ -28752,6 +29210,9 @@
   "should": [
    "einstein1910opaleszenz",
    "guggenheim1945principle",
+   "nobel1982block",
+   "tong2012statistical",
+   "tong2017statistical",
    "thoughtbucket2026magnets",
    "brokensymmetries2023renorm",
    "ashton2012rg"
@@ -28796,7 +29257,9 @@
    "debenedetti2001supercooled"
   ],
   "should": [
-   "mezard1987spin"
+   "mezard1987spin",
+   "parisi2023starlings",
+   "nobel2021glass"
   ],
   "could": [],
   "prereqs": [
@@ -28841,7 +29304,8 @@
   "should": [
    "rumelhart1986learning",
    "kirsanov2024memory",
-   "layerwise2022hopfield"
+   "layerwise2022hopfield",
+   "nobel2024hopfield"
   ],
   "could": [],
   "prereqs": [
@@ -28887,11 +29351,14 @@
    "brush1967history",
    "baxter1982exactly",
    "smirnov2010conformal",
+   "tong2012statistical",
    "thoughtbucket2026magnets",
    "ashton2012rg",
+   "nobel2024hopfield",
    "onsager1944crystal"
   ],
   "could": [
+   "horizonless2026onsager",
    "prettymuchphysics2018ising"
   ],
   "prereqs": [
@@ -28941,6 +29408,7 @@
    "kadanoff2009more",
    "tong2017statistical",
    "chaikin1995principles",
+   "tong2012statistical",
    "iisc2024landau",
    "mitocw2014statistical"
   ],
@@ -28988,7 +29456,9 @@
    "kardar2007fields"
   ],
   "should": [
-   "chaikin1995principles"
+   "chaikin1995principles",
+   "tong2017statistical",
+   "nobel2016topological"
   ],
   "could": [],
   "prereqs": [
@@ -29034,7 +29504,9 @@
    "brush1967history",
    "tong2017statistical"
   ],
-  "could": [],
+  "could": [
+   "horizonless2026onsager"
+  ],
   "prereqs": [
    "ising-model"
   ],
@@ -29300,6 +29772,8 @@
    "stanley1999scaling",
    "fisher1972scaling",
    "cardy1996scaling",
+   "nobel1982block",
+   "tong2017statistical",
    "brokensymmetries2023renorm"
   ],
   "could": [],
@@ -29490,6 +29964,7 @@
   ],
   "should": [
    "toner1995longrange",
+   "parisi2023starlings",
    "marchetti2018flocking"
   ],
   "could": [],
@@ -29651,6 +30126,7 @@
    "chaikin1995principles",
    "tong2012kinetic",
    "johnson1928thermal",
+   "feynman1963brownian",
    "lmu2025langevin",
    "complexityexplorer2019fdt"
   ],
@@ -29753,6 +30229,7 @@
   "should": [
    "kardar2007fields",
    "hairer2013solving",
+   "sasamoto2015kpz",
    "corwin2016kpz"
   ],
   "could": [],
@@ -29847,6 +30324,7 @@
   ],
   "should": [
    "tong2012kinetic",
+   "feynman1963brownian",
    "lmu2025langevin",
    "complexityexplorer2019fdt"
   ],
@@ -30132,7 +30610,8 @@
    "barato2015thermodynamic",
    "rossnagel2016singleatom",
    "sekimoto1998langevin",
-   "jarzynski2021scalingdown"
+   "jarzynski2021scalingdown",
+   "nobel2021glass"
   ],
   "could": [],
   "prereqs": [
@@ -30177,6 +30656,8 @@
   "should": [
    "abrahams1979scaling",
    "altland2010condensed",
+   "nobel1977anderson",
+   "anderson2011more",
    "riddell2021anderson"
   ],
   "could": [],
@@ -30335,7 +30816,8 @@
    "amano1986metalorganic"
   ],
   "should": [
-   "veritasium2024blueled"
+   "veritasium2024blueled",
+   "nobel2014blue"
   ],
   "could": [],
   "prereqs": [
@@ -30528,7 +31010,9 @@
    "baibich1988giant",
    "binasch1989enhanced"
   ],
-  "should": [],
+  "should": [
+   "nobel2007giant"
+  ],
   "could": [],
   "prereqs": [
    "spin",
@@ -30628,6 +31112,8 @@
    "lee2006doping",
    "fradkin2013field",
    "cao2018correlated",
+   "nobel1977anderson",
+   "bloch2022lattices",
    "spaldin2020motthubbard"
   ],
   "could": [
@@ -30684,6 +31170,9 @@
    "haldane1981luttinger",
    "altland2010condensed",
    "anderson1984basic",
+   "laughlin2005different",
+   "tremblay2021quasiparticles",
+   "anderson2011more",
    "sachdev2021fermiliquid"
   ],
   "could": [
@@ -31243,7 +31732,8 @@
    "devoret1985measurements"
   ],
   "should": [
-   "josephson1962possible"
+   "josephson1962possible",
+   "nobel2025macroscopic"
   ],
   "could": [],
   "prereqs": [
@@ -31521,6 +32011,8 @@
    "thouless1983quantization",
    "zhang2005experimental",
    "simon1983holonomy",
+   "tong2017solid",
+   "topocondmat2015topology",
    "mitocw2019berry",
    "thouless1982quantized"
   ],
@@ -31797,6 +32289,7 @@
    "aghaee2025interferometric",
    "topocondmat2015topology",
    "simon2023topological",
+   "tong2016lectures",
    "qutech2018majorana",
    "weizmann2022majorana"
   ],
@@ -32009,7 +32502,9 @@
    "anderson1987resonating",
    "kitaev2006anyons",
    "wen2004quantum",
-   "fradkin2013field"
+   "fradkin2013field",
+   "balents2020spinliquids",
+   "anderson2011more"
   ],
   "could": [],
   "prereqs": [
@@ -32072,8 +32567,10 @@
    "chang2013experimental",
    "bernevig2013topological",
    "topocondmat2015topology",
+   "tong2016lectures",
    "tedfanzhang2017topological",
    "fuhrer2017topological",
+   "nobel2016topological",
    "girvin2019modern",
    "haldane2017nobel"
   ],
@@ -32133,8 +32630,12 @@
    "wen2004quantum",
    "simon2023topological",
    "tong2016lectures",
+   "nobel1998fqhe",
+   "topocondmat2015topology",
+   "laughlin2005different",
    "tedfanzhang2017topological",
-   "oxford2025anyons"
+   "oxford2025anyons",
+   "nobel2016topological"
   ],
   "could": [
    "preskill2013topological"
@@ -32195,12 +32696,12 @@
    "haldane1983nonlinear",
    "asboth2016short",
    "thouless1983quantization",
+   "tong2016lectures",
    "tong2018gauge",
    "haldane2008possible",
    "berry1984quantal",
    "kosterlitz1973ordering",
    "kitaev2003faulttolerant",
-   "tong2016lectures",
    "klitzing1980new",
    "tsui1982twodimensional",
    "laughlin1983anomalous",
@@ -32354,6 +32855,7 @@
   "should": [
    "lv2015experimental",
    "girvin2019modern",
+   "topocondmat2015topology",
    "vishvanath2015weyl",
    "weizmann2022weyl"
   ],
@@ -32598,7 +33100,9 @@
   ],
   "should": [
    "chaikin1995principles",
+   "steinhardt2019impossible",
    "shechtman2011nobel",
+   "nobel2011chemquasicrystals",
    "avila2009ten"
   ],
   "could": [],
@@ -32809,9 +33313,13 @@
    "millikan1916direct",
    "einstein1917quantentheorie",
    "pais1979einstein",
-   "nobel1921einstein"
+   "nobel1921einstein",
+   "perimeter2023photoelectric",
+   "physicsexplained2026photons"
   ],
-  "could": [],
+  "could": [
+   "nobel1921photoelectric"
+  ],
   "prereqs": [
    "planck-quantum-hypothesis",
    "electromagnetic-waves"
@@ -32916,11 +33424,11 @@
    "griffiths2018introduction",
    "feynman1965lectures3",
    "mitocw2013quantumii",
+   "tong2017solid",
    "shankar1980principles",
    "cohentannoudji1977quantum",
    "landau1958quantum",
-   "zwiebach2022mastering",
-   "tong2017solid"
+   "zwiebach2022mastering"
   ],
   "could": [],
   "prereqs": [
@@ -33144,6 +33652,10 @@
    "schlosshauer2007decoherence",
    "wilde2017quantum",
    "gorini1976completely",
+   "carroll2019something",
+   "qutech2021density",
+   "qiskit2024density",
+   "susskind2014quantum",
    "pbsspacetime2021entanglemententropy"
   ],
   "could": [],
@@ -33379,6 +33891,7 @@
    "mitocw2016quantum",
    "susskind2012theoretical",
    "nobel1932heisenberg",
+   "kuhn1962structure",
    "vonneumann1932mathematische",
    "feynman1985qed",
    "planck1901gesetz",
@@ -33415,7 +33928,6 @@
    "rigetti2020physics",
    "nobel1901physics",
    "feynman1994six",
-   "kuhn1962structure",
    "feynman1965lectures",
    "susskind2011theoreticalminimum",
    "tong2005teaching",
@@ -33658,13 +34170,13 @@
    "mitocw2013quantum",
    "sep2016uncertainty",
    "kennard1927quantenmechanik",
+   "tong2017solid",
    "jammer1966conceptual",
    "sakurai2020modern",
    "shankar1980principles",
    "cohentannoudji1977quantum",
    "landau1958quantum",
    "zwiebach2022mastering",
-   "tong2017solid",
    "feynman1965lectures"
   ],
   "could": [
@@ -34061,9 +34573,13 @@
   "should": [
    "gleason1957measures",
    "sep2022kochen",
-   "peres1993quantum"
+   "peres1993quantum",
+   "tong2017solid",
+   "cqt2015contextuality"
   ],
-  "could": [],
+  "could": [
+   "nobel2022entanglement"
+  ],
   "prereqs": [
    "quantum-hilbert-space-formalism",
    "mathematical-logic"
@@ -34282,12 +34798,12 @@
    "gilder2008age",
    "hong1987measurement",
    "minutephysics2017bell",
+   "carroll2019something",
    "preskill1998ph219",
    "mitocw2013quantumii",
    "susskind2012theoretical",
    "becker2018real",
    "kumar2008quantum",
-   "carroll2019something",
    "schrodinger1935gegenwartige",
    "bell1964einstein",
    "freedman1972experimental",
@@ -34365,13 +34881,13 @@
    "sep2022issues",
    "griffiths1984consistent",
    "elitzur1993quantum",
+   "carroll2019something",
    "nielsen2000quantum",
    "jammer1966conceptual",
    "gerlach1922experimentelle",
    "peres1993quantum",
    "becker2018real",
    "kumar2008quantum",
-   "carroll2019something",
    "brune1996observing",
    "born1926stossvorgange",
    "penrose1989emperor",
@@ -34540,10 +35056,15 @@
    "bluvstein2024logical",
    "kitaev2003faulttolerant",
    "monroe1995demonstration",
+   "nobel2012qubits",
+   "lukin2019rydberg",
    "girvin2019qec",
-   "googleqai2023qec"
+   "googleqai2023qec",
+   "nobel2025macroscopic"
   ],
-  "could": [],
+  "could": [
+   "quera2025neutralatom"
+  ],
   "prereqs": [
    "quantum-tunneling",
    "spin",
@@ -34794,8 +35315,8 @@
    "nobel2022aspect",
    "ball2018beyond",
    "watrous2023understanding",
-   "shor1997polynomial",
    "susskind2008black",
+   "shor1997polynomial",
    "bennett2014quantum",
    "bouwmeester1997experimental",
    "peres1993quantum",
@@ -35021,6 +35542,7 @@
    "bertlmann1996anomalies",
    "coleman1985aspects",
    "nakahara2003geometry",
+   "tong2018gauge",
    "green1984anomaly"
   ],
   "could": [],
@@ -35302,13 +35824,13 @@
    "schweber1994qed",
    "feynman1966development",
    "tong2006quantum",
+   "tong2007quantum",
    "glauber1963quantum",
    "pais1986inward",
    "dirac1927quantum",
    "aoyama2020anomalous",
    "mitocw8323",
-   "feynman1979douglas",
-   "tong2007quantum"
+   "feynman1979douglas"
   ],
   "could": [
    "gleick1992genius",
@@ -35368,12 +35890,13 @@
    "srednicki2007quantum",
    "coleman2018lectures",
    "feynman1948spacetime",
+   "tong2007quantum",
+   "wilczek2008lightness",
    "witten1989quantum",
    "pais1986inward",
    "tong2007qftvideos",
    "hoddeson1997rise",
    "close2011infinity",
-   "wilczek2008lightness",
    "carroll2012particle",
    "oerter2006theory",
    "mitocw8323",
@@ -35388,7 +35911,6 @@
    "coleman2011lectures",
    "rigetti2020physics",
    "susskind2011theoreticalminimum",
-   "tong2007quantum",
    "tong2005teaching",
    "perimeter2009psi",
    "baez2000learn",
@@ -35532,7 +36054,8 @@
   ],
   "should": [
    "arkanihamed2014amplituhedron",
-   "schwartz2014quantum"
+   "schwartz2014quantum",
+   "wolchover2013jewel"
   ],
   "could": [],
   "prereqs": [
@@ -35577,7 +36100,10 @@
    "weinberg1995quantum"
   ],
   "should": [
-   "streater1964pct"
+   "streater1964pct",
+   "tong2007quantum",
+   "feynman1965identical",
+   "nobel2008third"
   ],
   "could": [],
   "prereqs": [
@@ -35844,11 +36370,12 @@
    "weinberg1996quantum",
    "cheng1984gauge",
    "close2011infinity",
+   "devlin2002millennium",
+   "tong2018gauge",
    "wu1975concept",
    "donaldson1983application",
    "nakahara2003geometry",
    "aharonov1959significance",
-   "tong2018gauge",
    "baez1994gauge",
    "peskin1995introduction",
    "hoddeson1997rise",
@@ -35864,7 +36391,6 @@
    "uhlenbeck1982removable",
    "carroll2024quanta",
    "claymath2000millennium",
-   "devlin2002millennium",
    "gross1996role",
    "jaffe2000yangmills"
   ],
@@ -35930,12 +36456,12 @@
    "close2011infinity",
    "schwartz2014quantum",
    "wilczek2008lightness",
+   "lederman1993god",
    "susskindstandardmodel",
    "weinberg1967model"
   ],
   "could": [
-   "fermilab2012channel",
-   "lederman1993god"
+   "fermilab2012channel"
   ],
   "prereqs": [
    "spontaneous-symmetry-breaking",
@@ -35984,7 +36510,9 @@
    "creutz1980monte",
    "creutz1983quarks",
    "borsanyi2021leading",
-   "muontheory2025anomalous"
+   "muontheory2025anomalous",
+   "tong2018gauge",
+   "wilczek2008lightness"
   ],
   "could": [],
   "prereqs": [
@@ -36311,6 +36839,8 @@
    "streater1964pct",
    "haag1992local",
    "wilson1974confinement",
+   "tong2018gauge",
+   "wilczek2008lightness",
    "carlson2006millennium"
   ],
   "could": [],
@@ -36781,8 +37311,8 @@
    "mcdonald2016sudbury",
    "giunti2007fundamentals",
    "thomson2013modern",
-   "griffiths2008introduction",
-   "close2010neutrino"
+   "close2010neutrino",
+   "griffiths2008introduction"
   ],
   "could": [],
   "prereqs": [
@@ -36890,13 +37420,14 @@
    "weinberg1992dreams",
    "close2011infinity",
    "halzen1984quarks",
-   "georgi1982lie",
    "tong2018gauge",
+   "wilczek2008lightness",
+   "lederman1993god",
+   "georgi1982lie",
    "pais1986inward",
    "peskin1995introduction",
    "langacker2009standard",
    "hooft1980gauge",
-   "wilczek2008lightness",
    "carroll2012particle",
    "hossenfelder2018lost",
    "randall2005warped",
@@ -36917,8 +37448,7 @@
   "could": [
    "burgess2006standard",
    "donoghue1992dynamics",
-   "fermilab2012channel",
-   "lederman1993god"
+   "fermilab2012channel"
   ],
   "prereqs": [
    "quantum-field-theory",
@@ -36974,7 +37504,9 @@
    "herb1977observation",
    "abachi1995observation",
    "kodama2001observation",
-   "aleph2006precision"
+   "aleph2006precision",
+   "lederman1993god",
+   "nobel2008third"
   ],
   "could": [],
   "prereqs": [
@@ -37125,10 +37657,10 @@
    "weinberg1992dreams",
    "langacker2009standard",
    "abe2017search",
+   "wilczek2008lightness",
    "salam1980gauge",
    "zee1986fearful",
-   "sakharov1967violation",
-   "wilczek2008lightness"
+   "sakharov1967violation"
   ],
   "could": [],
   "prereqs": [
@@ -37299,6 +37831,8 @@
    "navas2024review",
    "scishow2020neutrinomass",
    "fermilab2017seesaw",
+   "close2010neutrino",
+   "nobel2015neutrino",
    "langacker2009standard"
   ],
   "could": [],
@@ -37351,7 +37885,10 @@
   ],
   "should": [
    "jungman1996supersymmetric",
-   "aalbers2023first"
+   "aalbers2023first",
+   "pbsspacetime2020axions",
+   "arvinash2020candidates",
+   "freese2014cocktail"
   ],
   "could": [],
   "prereqs": [
@@ -37453,7 +37990,9 @@
    "wilczek1978problem",
    "hooft1976symmetry",
    "abel2020measurement",
-   "prettymuchphysics2022strongcp"
+   "prettymuchphysics2022strongcp",
+   "tong2018gauge",
+   "pbsspacetime2020axions"
   ],
   "could": [],
   "prereqs": [
@@ -37613,6 +38152,8 @@
    "pais1986inward",
    "herzberg1944atomic",
    "mitocw2014atomic",
+   "tong2017solid",
+   "lederman1993god",
    "zeeman1897effect",
    "thomson1897cathode",
    "rontgen1896new",
@@ -37620,7 +38161,6 @@
    "pauli1925zusammenhang",
    "griffiths2018introduction",
    "landau1958quantum",
-   "tong2017solid",
    "rhodes1986making",
    "mitocw2018quantumiii",
    "feynman1994six"
@@ -37629,7 +38169,6 @@
    "barkla1911spectra",
    "stark1914beobachtungen",
    "siegbahn1925spectroscopy",
-   "lederman1993god",
    "nave1998hyperphysics",
    "gamow1947one"
   ],
@@ -38321,7 +38860,7 @@
   "should": [
    "corkum1993plasma",
    "krausz2009attosecond",
-   "nobel2023attosecond-2"
+   "nobel2023high"
   ],
   "could": [],
   "prereqs": [
@@ -38416,7 +38955,10 @@
   "must": [
    "strickland1985compression-2"
   ],
-  "should": [],
+  "should": [
+   "nobel2018chirped",
+   "nobel2023high"
+  ],
   "could": [],
   "prereqs": [
    "lasers"
@@ -38457,7 +38999,8 @@
    "corkum1993plasma"
   ],
   "should": [
-   "paul2001observation"
+   "paul2001observation",
+   "nobel2023high"
   ],
   "could": [],
   "prereqs": [
@@ -38634,7 +39177,7 @@
   "should": [
    "chu1998manipulation",
    "metcalf1999laser",
-   "nobel2018tools",
+   "nobel2018chirped",
    "chu1985three",
    "barredo2016atom",
    "mitocw2013atomic"
@@ -38695,8 +39238,8 @@
    "slusher1985observation",
    "saleh2019fundamentals",
    "mitocw2013atomic",
-   "cohentannoudji1992atom",
-   "nobel2005comb"
+   "nobel2005coherence",
+   "cohentannoudji1992atom"
   ],
   "could": [],
   "prereqs": [
@@ -38792,7 +39335,7 @@
   ],
   "should": [
    "siegman1986lasers",
-   "nobel2018tools"
+   "nobel2018chirped"
   ],
   "could": [],
   "prereqs": [
@@ -38962,6 +39505,7 @@
    "zwierlein2005vortices",
    "giorgini2008theory",
    "pethick2008bose",
+   "mitocw2014becbcs",
    "pitaevskii2016bose"
   ],
   "could": [],
@@ -39008,9 +39552,12 @@
   ],
   "should": [
    "regal2004observation",
-   "pethick2008bose"
+   "pethick2008bose",
+   "mitocw2014becbcs"
   ],
-  "could": [],
+  "could": [
+   "jamison2024feshbach"
+  ],
   "prereqs": [
    "bose-einstein-condensate"
   ],
@@ -39230,7 +39777,7 @@
    "hall2006nobel",
    "hansch2006nobel",
    "diddams2001optical",
-   "nobel2005comb",
+   "nobel2005coherence",
    "takamoto2005optical"
   ],
   "could": [],
@@ -39283,7 +39830,9 @@
   "should": [
    "grimm2000optical",
    "bernien2017probing",
-   "pethick2008bose"
+   "pethick2008bose",
+   "bloch2022lattices",
+   "lukin2019rydberg"
   ],
   "could": [],
   "prereqs": [
@@ -39386,9 +39935,13 @@
   ],
   "should": [
    "barredo2016atom",
-   "haroche2006exploring"
+   "haroche2006exploring",
+   "nobel2012qubits",
+   "lukin2019rydberg"
   ],
-  "could": [],
+  "could": [
+   "quera2025neutralatom"
+  ],
   "prereqs": [
    "hydrogen-spectrum",
    "optical-tweezers",
@@ -39551,47 +40104,6 @@
   "difficulty": 4,
   "sources": [
    "p09-atomic-nuclear"
-  ],
-  "aliases": [],
-  "anchor": false,
-  "must_promoted": false
- },
- {
-  "id": "high-energy-neutrino-astronomy",
-  "name": "High-energy neutrino astronomy",
-  "aka": [
-   "IceCube neutrinos",
-   "astrophysical neutrinos"
-  ],
-  "topic": "nuclear-and-radiation",
-  "meta_theme": "MT7-quantum-world",
-  "filed_from": "prize-winning-ideas",
-  "kind": "discovery",
-  "definition": "Detection of very energetic neutrinos coming from outside the solar system, using a cubic kilometre of Antarctic ice as a detector. Neutrinos travel straight from violent sources because almost nothing stops them.",
-  "big_picture": "IceCube found cosmic high-energy neutrinos in 2013 and traced one to a blazar in 2017, adding a new messenger alongside light and gravitational waves. It won the 2026 Nobel Prize.",
-  "origin_year": 2013,
-  "origin": "icecube2013evidence",
-  "people": [
-   "Halzen, Francis"
-  ],
-  "must": [
-   "icecube2013evidence",
-   "icecube2018multimessenger"
-  ],
-  "should": [
-   "hirata1987observation",
-   "fermilab2018cerenkov"
-  ],
-  "could": [],
-  "prereqs": [
-   "nuclear-physics",
-   "standard-model"
-  ],
-  "leads_to": [],
-  "status": "active-research",
-  "difficulty": 3,
-  "sources": [
-   "s1-prizes"
   ],
   "aliases": [],
   "anchor": false,
@@ -40173,6 +40685,7 @@
   ],
   "should": [
    "burbidge1957synthesis",
+   "chown1999furnace",
    "ajith2021gw170817",
    "sciencechannel2020kilonova"
   ],
@@ -40685,13 +41198,15 @@
    "rindler2006relativity",
    "tegmark2006mit",
    "isaacson2007einstein",
+   "kuhn1962structure",
+   "tong2015electromagnetism",
+   "greene1999elegant",
    "wigner1939unitary",
    "feynman1963lectures",
    "griffiths2017introduction",
    "landau1951classical",
    "whittaker1910history",
    "lorentz1904electromagnetic",
-   "tong2015electromagnetism",
    "michelson1887relative",
    "schutz2009first",
    "pbs2016spacetime",
@@ -40699,7 +41214,6 @@
    "einstein1905tragheit",
    "dirac1928quantum",
    "zwiebach2004first",
-   "greene1999elegant",
    "pbs2015space",
    "stewart2012seventeen",
    "greene2004fabric",
@@ -40710,7 +41224,6 @@
    "sep1995stanford",
    "openstax2016university",
    "yale2008fundamentals",
-   "kuhn1962structure",
    "susskind2011theoreticalminimum",
    "purcell1965electricity"
   ],
@@ -40872,7 +41385,8 @@
    "zee2013einstein",
    "tong2019general",
    "corry1997belated",
-   "poisson2004relativist"
+   "poisson2004relativist",
+   "ferreira2014perfect"
   ],
   "could": [
    "janssen2022einstein"
@@ -41052,6 +41566,9 @@
    "einstein1922meaning",
    "janssen2022einstein",
    "reall2021general",
+   "mitocw2013early",
+   "rovelli2018order",
+   "greene1999elegant",
    "schuller2014geometric",
    "needham2021visual",
    "baez1994gauge",
@@ -41065,10 +41582,8 @@
    "hulse1975discovery",
    "randall2005warped",
    "penrose2004road",
-   "greene1999elegant",
    "rovelli2017reality",
    "weinberg2008cosmology",
-   "mitocw2013early",
    "pbs2015space",
    "veritasium2010channel",
    "schuller2015gravity",
@@ -41091,7 +41606,6 @@
    "einstein1938gravitational",
    "physicsexplained2019channel",
    "scienceclic2018channel",
-   "rovelli2018order",
    "mlodinow2001euclid",
    "wsf2008channel",
    "worldscienceu2014",
@@ -41152,7 +41666,10 @@
   "should": [
    "gourgoulhon2007formalism",
    "christodoulou1993global",
-   "poisson2004relativist"
+   "poisson2004relativist",
+   "pretorius2017nrmethods",
+   "rutgers2023wdw",
+   "baumgarte2021nrscratch"
   ],
   "could": [
    "reall2021general"
@@ -41203,6 +41720,7 @@
   "should": [
    "pais1982subtle",
    "lense1918einfluss",
+   "barbour1999endoftime",
    "sixtysymbols2017mach"
   ],
   "could": [],
@@ -41248,7 +41766,8 @@
   ],
   "should": [
    "witten1981new",
-   "arnowitt2008republication"
+   "arnowitt2008republication",
+   "schoen2018positivemass"
   ],
   "could": [],
   "prereqs": [
@@ -41367,9 +41886,12 @@
   ],
   "should": [
    "dafermos2021nonlinear",
-   "chandrasekhar1983mathematical"
+   "chandrasekhar1983mathematical",
+   "klainerman2023kerr"
   ],
-  "could": [],
+  "could": [
+   "giorgi2026kerrnewman"
+  ],
   "prereqs": [
    "gr-initial-value-problem",
    "kerr-solution",
@@ -41418,6 +41940,9 @@
    "abbott2025gw250114",
    "wald1984general",
    "reall2024black",
+   "tong2019general",
+   "thorne1994black",
+   "susskind2008black",
    "pbsspacetime2018survives",
    "pbsspacetime2018entropy",
    "pbsspacetime2018information",
@@ -41486,23 +42011,23 @@
    "pbs2016spacetime",
    "hawking1988brief",
    "townsend1997black",
+   "tong2019general",
+   "bailyn2007frontiers",
+   "ferreira2014perfect",
    "levin2016black",
+   "susskind2008black",
    "eht2019first",
    "wald1984general",
    "carroll1997lecture",
    "hartle2003gravity",
-   "ferreira2014perfect",
    "susskind2023general",
    "susskind2012general",
    "hughes2020mit",
-   "tong2019general",
    "kerr1963gravitational",
    "penrose1965gravitational",
    "blandford1977electromagnetic",
    "hawking1974black",
-   "susskind2008black",
    "abbott2016observation",
-   "bailyn2007frontiers",
    "chandrasekhar1931maximum",
    "ghez1998high",
    "pbs2015space"
@@ -41564,8 +42089,8 @@
    "townsend1997black",
    "pbs2016spacetime",
    "hawking1988brief",
-   "carroll2004spacetime",
-   "susskind2008black"
+   "susskind2008black",
+   "carroll2004spacetime"
   ],
   "could": [
    "hawking1996nature"
@@ -41619,7 +42144,12 @@
    "blandford1977electromagnetic",
    "chandrasekhar1983mathematical",
    "reall2024black",
-   "pbsspacetime2020spin"
+   "pbsspacetime2020spin",
+   "tong2019general",
+   "klainerman2023kerr",
+   "thorne1994black",
+   "melia2009kerr",
+   "ferreira2014perfect"
   ],
   "could": [],
   "prereqs": [
@@ -41672,7 +42202,9 @@
    "newman1965metric",
    "vishveshwara1970scattering",
    "abbott2025gw250114",
-   "pbsspacetime2018survives"
+   "thorne1994black",
+   "pbsspacetime2018survives",
+   "nobel2020galactic"
   ],
   "could": [],
   "prereqs": [
@@ -41831,7 +42363,10 @@
    "will2014confrontation",
    "poisson2014gravity",
    "einstein1938gravitational",
+   "nobel2017ligo",
+   "ferreira2014perfect",
    "petrov2017binarypulsars",
+   "nobel1993binary",
    "maggiore2008gravitational"
   ],
   "could": [
@@ -41932,6 +42467,7 @@
   "should": [
    "blandford1977electromagnetic",
    "nobel2020physics",
+   "falcke2021darkness",
    "veritasium2022vlbi",
    "bouman2017picture"
   ],
@@ -41981,7 +42517,8 @@
    "gravity2018detection",
    "eht2022first",
    "veritasium2022vlbi",
-   "eso2018s2orbits"
+   "eso2018s2orbits",
+   "nobel2020galactic"
   ],
   "could": [],
   "prereqs": [
@@ -42082,6 +42619,8 @@
   "should": [
    "amaroseoane2017lisa",
    "sathyaprakash2009physics",
+   "nobel2017ligo",
+   "levin2016black",
    "miles2023gwb"
   ],
   "could": [
@@ -42144,16 +42683,16 @@
    "sathyaprakash2009physics",
    "collins2004gravity",
    "levin2016black",
+   "tong2019general",
+   "thorne1994black",
+   "ferreira2014perfect",
    "landau1951classical",
    "buonanno1999effective",
    "pretorius2005evolution",
    "misner1973gravitation",
    "hartle2003gravity",
    "poisson2014gravity",
-   "thorne1994black",
-   "ferreira2014perfect",
    "hughes2020mit",
-   "tong2019general",
    "pbs2016spacetime",
    "hulse1975discovery",
    "taylor1982new",
@@ -42316,6 +42855,10 @@
    "gourgoulhon2007formalism",
    "alcubierre2008introduction",
    "buonanno1999effective",
+   "nobel2017ligo",
+   "pretorius2017nrmethods",
+   "ferreira2014perfect",
+   "baumgarte2021nrscratch",
    "pfeiffer2021nr"
   ],
   "could": [],
@@ -42462,6 +43005,7 @@
    "polyakov1981quantum",
    "tong2009lectures",
    "poland2019conformal",
+   "tong2017statistical",
    "polchinski1998string",
    "virasoro1970subsidiary"
   ],
@@ -42515,6 +43059,7 @@
    "baxter1972partition",
    "beisert2012review",
    "faddeev1996how",
+   "franchini2018bethe",
    "arnold1978mathematical",
    "lax1968integrals",
    "hitchin1987self"
@@ -42719,7 +43264,9 @@
   ],
   "should": [
    "kapustin2007electric",
-   "witten1995string"
+   "witten1995string",
+   "tong2018gauge",
+   "witten2017seibergwitten"
   ],
   "could": [],
   "prereqs": [
@@ -42871,7 +43418,8 @@
   "should": [
    "hooft1976symmetry",
    "donaldson1983application",
-   "nekrasov2003seiberg"
+   "nekrasov2003seiberg",
+   "tong2018gauge"
   ],
   "could": [],
   "prereqs": [
@@ -42966,7 +43514,8 @@
    "wu1975concept",
    "montonen1977magnetic",
    "milton2006theoretical",
-   "tong2018gauge"
+   "tong2018gauge",
+   "tong2015electromagnetism"
   ],
   "could": [],
   "prereqs": [
@@ -43019,7 +43568,8 @@
   "should": [
    "seiberg1994monopoles",
    "donaldson1983application",
-   "nekrasov2003seiberg"
+   "nekrasov2003seiberg",
+   "witten2017seibergwitten"
   ],
   "could": [],
   "prereqs": [
@@ -43251,7 +43801,10 @@
   ],
   "should": [
    "vanraamsdonk2010building",
-   "harlow2016jerusalem"
+   "harlow2016jerusalem",
+   "susskind2008black",
+   "carroll2019something",
+   "vanraamsdonk2016spacetime"
   ],
   "could": [
    "susskind2026ererpr",
@@ -43301,7 +43854,9 @@
    "green1987superstring"
   ],
   "should": [
-   "gross1985heterotic"
+   "gross1985heterotic",
+   "schwarz2025aspen",
+   "greene1999elegant"
   ],
   "could": [],
   "prereqs": [
@@ -43402,8 +43957,8 @@
    "mitocw2014string",
    "beisert2012review",
    "maldacena2016remarks",
-   "bekenstein1973black",
    "susskind2008black",
+   "bekenstein1973black",
    "ryu2006holographic",
    "susskind1995world",
    "kovtun2005viscosity"
@@ -43456,6 +44011,7 @@
   ],
   "should": [
    "aharony2000large",
+   "tong2018gauge",
    "maldacena1997large"
   ],
   "could": [],
@@ -43554,6 +44110,8 @@
   "should": [
    "vanraamsdonk2010building",
    "harlow2016jerusalem",
+   "vanraamsdonk2016spacetime",
+   "vanraamsdonk2020bits",
    "pbsspacetime2021entanglemententropy"
   ],
   "could": [],
@@ -43825,7 +44383,9 @@
   "should": [
    "arkanihamed2007string",
    "ooguri2007geometry",
-   "obied2018de"
+   "obied2018de",
+   "montero2025swampland",
+   "greene1999elegant"
   ],
   "could": [],
   "prereqs": [
@@ -43868,7 +44428,9 @@
    "reuter1998nonperturbative"
   ],
   "should": [
-   "kiefer2004quantum"
+   "kiefer2004quantum",
+   "held2023asymptotic",
+   "skydivephil2024fractal"
   ],
   "could": [],
   "prereqs": [
@@ -43910,7 +44472,9 @@
    "ambjorn2004emergence"
   ],
   "should": [
-   "kiefer2004quantum"
+   "kiefer2004quantum",
+   "quanta2023digitalquest",
+   "loll2021cdt"
   ],
   "could": [],
   "prereqs": [
@@ -43954,7 +44518,9 @@
    "surya2019causal"
   ],
   "should": [
-   "kiefer2004quantum"
+   "kiefer2004quantum",
+   "dowker2024causalsets",
+   "surya2021causalsets"
   ],
   "could": [],
   "prereqs": [
@@ -43998,7 +44564,10 @@
   ],
   "should": [
    "verlinde2011origin",
-   "vanraamsdonk2010building"
+   "vanraamsdonk2010building",
+   "pbsspacetime2024entropic",
+   "verlinde2025entropic",
+   "carroll2019something"
   ],
   "could": [],
   "prereqs": [
@@ -44102,7 +44671,9 @@
    "kiefer2004quantum"
   ],
   "should": [
-   "goroff1986ultraviolet"
+   "goroff1986ultraviolet",
+   "held2023asymptotic",
+   "physicsexplained2025qg"
   ],
   "could": [],
   "prereqs": [
@@ -44207,21 +44778,21 @@
    "dewitt1967quantum",
    "penrose2004road",
    "rovelli2017reality",
+   "rovelli2018order",
+   "greene1999elegant",
+   "susskind2008black",
+   "carroll2019something",
    "baez1994gauge",
    "hawking1988brief",
    "hawking1974black",
-   "susskind2008black",
-   "carroll2019something",
    "hossenfelder2018lost",
    "maldacena1997large",
-   "greene1999elegant",
    "smolin2006trouble",
    "tong2009lectures",
    "quanta2018channel",
    "rovelli2014seven"
   ],
   "could": [
-   "rovelli2018order",
    "baez1993week"
   ],
   "prereqs": [
@@ -44272,7 +44843,11 @@
   ],
   "should": [
    "hartle1983wave",
-   "rovelli2004quantum"
+   "rovelli2004quantum",
+   "loll2017wdw",
+   "rutgers2023wdw",
+   "barbour1999endoftime",
+   "rovelli2018order"
   ],
   "could": [],
   "prereqs": [
@@ -44418,9 +44993,13 @@
    "kuhn1957copernican"
   ],
   "should": [
-   "hoskin1999cambridge"
+   "hoskin1999cambridge",
+   "schalek2020epicycles",
+   "weinberg2015explain"
   ],
-  "could": [],
+  "could": [
+   "lessonsfromspace2022ptolemy"
+  ],
   "prereqs": [
    "euclidean-geometry"
   ],
@@ -44648,9 +45227,14 @@
   ],
   "should": [
    "chandrasekhar1939introduction",
-   "physicsexplained2021chandrasekhar"
+   "tong2012statistical",
+   "thorne1994black",
+   "physicsexplained2021chandrasekhar",
+   "miller2005empire"
   ],
-  "could": [],
+  "could": [
+   "nobel1983chandrasekhar"
+  ],
   "prereqs": [
    "white-dwarfs",
    "special-relativity"
@@ -44664,6 +45248,48 @@
   "difficulty": 3,
   "sources": [
    "p10-astrophysics-cosmology"
+  ],
+  "aliases": [],
+  "anchor": false,
+  "must_promoted": false
+ },
+ {
+  "id": "high-energy-neutrino-astronomy",
+  "name": "High-energy neutrino astronomy",
+  "aka": [
+   "IceCube neutrinos",
+   "astrophysical neutrinos"
+  ],
+  "topic": "stars-and-compact-objects",
+  "meta_theme": "MT8-spacetime-cosmos",
+  "filed_from": "prize-winning-ideas",
+  "kind": "discovery",
+  "definition": "Detection of very energetic neutrinos coming from outside the solar system, using a cubic kilometre of Antarctic ice as a detector. Neutrinos travel straight from violent sources because almost nothing stops them.",
+  "big_picture": "IceCube found cosmic high-energy neutrinos in 2013 and traced one to a blazar in 2017, adding a new messenger alongside light and gravitational waves. It won the 2026 Nobel Prize.",
+  "origin_year": 2013,
+  "origin": "icecube2013evidence",
+  "people": [
+   "Halzen, Francis"
+  ],
+  "must": [
+   "icecube2013evidence",
+   "icecube2018multimessenger"
+  ],
+  "should": [
+   "hirata1987observation",
+   "fermilab2018cerenkov",
+   "nobel2002solar"
+  ],
+  "could": [],
+  "prereqs": [
+   "nuclear-physics",
+   "standard-model"
+  ],
+  "leads_to": [],
+  "status": "active-research",
+  "difficulty": 3,
+  "sources": [
+   "s1-prizes"
   ],
   "aliases": [],
   "anchor": false,
@@ -44697,8 +45323,10 @@
   "should": [
    "hulse1975discovery",
    "abbott2017gw170817",
+   "bailyn2007frontiers",
    "pbsspacetime2021neutronstars",
    "scienceclic2021pulsars",
+   "thorne1994black",
    "abbott2017multimessenger",
    "hewish1968observation",
    "baade1934cosmic",
@@ -44754,9 +45382,11 @@
    "wolszczan1992planetary",
    "pbsspacetime2021neutronstars",
    "scienceclic2021pulsars",
+   "nobel1993binary",
    "shapiro1983black"
   ],
   "could": [
+   "nobel1974pulsars",
    "apsdgrav2023pta"
   ],
   "prereqs": [
@@ -44800,6 +45430,9 @@
   ],
   "should": [
    "hirata1987observation",
+   "close2010neutrino",
+   "nobel2015neutrino",
+   "nobel2002solar",
    "ahmad2002direct"
   ],
   "could": [],
@@ -44845,9 +45478,12 @@
   "should": [
    "clayton1983principles",
    "physicsexplained2021chandrasekhar",
+   "chown1999furnace",
    "eddington1926internal"
   ],
-  "could": [],
+  "could": [
+   "nobel1967stellar"
+  ],
   "prereqs": [
    "nuclear-physics",
    "special-relativity",
@@ -44894,8 +45530,8 @@
    "chandrasekhar1939introduction",
    "schwarzschild1958structure",
    "carroll2017introduction",
-   "bethe1939energy",
    "bailyn2007frontiers",
+   "bethe1939energy",
    "chandrasekhar1931maximum",
    "eddington1920internal",
    "salpeter1955luminosity"
@@ -45046,6 +45682,10 @@
    "press1974formation",
    "navarro1996structure",
    "springel2005simulations",
+   "nobel2019cosmology",
+   "tong2019cosmology",
+   "bailyn2007frontiers",
+   "freese2014cocktail",
    "peebles1993principles",
    "york2000sloan"
   ],
@@ -45104,6 +45744,7 @@
    "clowe2006direct",
    "bertone2005particle",
    "panek2011four",
+   "tong2019cosmology",
    "binney2008galactic",
    "schneider2015extragalactic",
    "ryden2017introduction",
@@ -45113,8 +45754,7 @@
    "milgrom1983modification",
    "zwicky2009republication",
    "bond1984cosmic",
-   "pbs2015space",
-   "tong2019cosmology-2"
+   "pbs2015space"
   ],
   "could": [
    "fermilab2012channel"
@@ -45162,6 +45802,8 @@
   "should": [
    "binney2008galactic",
    "ostriker1973numerical",
+   "bailyn2007frontiers",
+   "freese2014cocktail",
    "arvinash2020mond",
    "scishowspace2017rubin",
    "bertone2018history"
@@ -45298,7 +45940,8 @@
    "binney2008galactic"
   ],
   "should": [
-   "peebles1993principles"
+   "peebles1993principles",
+   "tong2019cosmology"
   ],
   "could": [],
   "prereqs": [
@@ -45578,6 +46221,7 @@
    "peebles1970primeval",
    "desi2025desi",
    "york2000sloan",
+   "tong2019cosmology",
    "pbsspacetime2019sound",
    "eisenstein2016cosmicsound",
    "sunyaev1970small"
@@ -45631,6 +46275,9 @@
    "singh2004big",
    "peebles1993principles",
    "ryden2017introduction",
+   "tong2019cosmology",
+   "mitocw2013early",
+   "bailyn2007frontiers",
    "carroll2010eternity",
    "carroll2004spacetime",
    "carroll1997lecture",
@@ -45638,8 +46285,6 @@
    "hawking1988brief",
    "penzias1965measurement",
    "weinberg2008cosmology",
-   "mitocw2013early",
-   "bailyn2007frontiers",
    "dicke1965cosmic",
    "guth1981inflationary",
    "mather1990preliminary",
@@ -45647,8 +46292,7 @@
    "pbs2015space",
    "greene2004fabric",
    "kragh1999quantum",
-   "susskind2011theoreticalminimum",
-   "tong2019cosmology-2"
+   "susskind2011theoreticalminimum"
   ],
   "could": [
    "sixtysymbols2009channel",
@@ -45706,7 +46350,7 @@
    "gamow1946expanding",
    "wagoner1967synthesis",
    "kolb1990early",
-   "tong2019cosmology"
+   "tong2019cosmology-2"
   ],
   "could": [],
   "prereqs": [
@@ -45763,6 +46407,10 @@
    "spergel2003first",
    "bennett2003first",
    "dodelson2020modern",
+   "nobel2019cosmology",
+   "nobel2006cmb",
+   "tong2019cosmology",
+   "mitocw2013early",
    "pbsspacetime2019sound",
    "sphericalcow2023peaks",
    "baumann2022cosmology",
@@ -45878,7 +46526,7 @@
    "alpher1948evolution",
    "singh2004big",
    "peebles1993principles",
-   "tong2019cosmology",
+   "tong2019cosmology-2",
    "weinberg1977first",
    "smoot1992structure",
    "spergel2003first",
@@ -45974,15 +46622,15 @@
    "perlmutter1999measurements",
    "planck2020results",
    "panek2011four",
-   "ryden2017introduction",
+   "tong2019cosmology",
    "mitocw2013early",
    "bailyn2007frontiers",
+   "ryden2017introduction",
    "odowd2015pbs",
    "eisenstein2005detection",
    "desi2025desi",
    "efstathiou1990cosmological",
-   "pbs2015space",
-   "tong2019cosmology-2"
+   "pbs2015space"
   ],
   "could": [],
   "prereqs": [
@@ -46076,9 +46724,9 @@
    "lemaitre1931homogeneous",
    "weinberg1977first",
    "bartusiak2009day",
+   "mitocw2013early",
    "hubble1929relation",
-   "tong2019cosmology",
-   "mitocw2013early"
+   "tong2019cosmology-2"
   ],
   "could": [],
   "prereqs": [
@@ -46126,7 +46774,7 @@
    "weinberg2008cosmology",
    "dodelson2020modern",
    "hogg1999distance",
-   "tong2019cosmology",
+   "tong2019cosmology-2",
    "weinberg1972gravitation"
   ],
   "could": [],
@@ -46375,6 +47023,10 @@
    "bardeen1983spontaneous",
    "mukhanov2005physical",
    "baumann2022cosmology",
+   "nobel2019cosmology",
+   "nobel2006cmb",
+   "tong2019cosmology",
+   "mitocw2013early",
    "sphericalcow2023peaks",
    "weinberg2008cosmology"
   ],
@@ -46465,6 +47117,7 @@
   ],
   "should": [
    "deng2025hilbert",
+   "hani2025sixth",
    "vonneumann1932mathematische",
    "kolmogorov1933grundbegriffe",
    "deng2024long"
@@ -46513,7 +47166,12 @@
    "zhang2014bounded"
   ],
   "should": [
-   "maynard2015small"
+   "maynard2015small",
+   "numberphile2017twin",
+   "quanta2013zhang",
+   "numberphile2017goldbach",
+   "ribenboim2004new",
+   "cojocaru2006introduction"
   ],
   "could": [],
   "prereqs": [
@@ -46777,6 +47435,8 @@
   ],
   "should": [
    "deng2025hilbert",
+   "baeyer1998warmth",
+   "feynman1963kinetic",
    "perrin1913atomes"
   ],
   "could": [],
@@ -47456,11 +48116,11 @@
    "penrose2004road",
    "wilczek2015beautiful",
    "stillwell1989mathematics",
+   "greene1999elegant",
    "gowers2008princeton",
    "kline1972mathematical",
    "newton1687principia",
    "zee1986fearful",
-   "greene1999elegant",
    "feynman1965character",
    "feynman1964messenger",
    "weil2005letter",
@@ -47662,8 +48322,8 @@
    "higham2015princeton",
    "sep2007philosophy",
    "nlab",
-   "courant1941what",
    "stillwell1989mathematics",
+   "courant1941what",
    "kline1972mathematical",
    "domainofscience2017map",
    "hooft2002theoretical"
@@ -47760,6 +48420,10 @@
    "lakatos1970criticism",
    "feyerabend1975against",
    "sep-kuhn",
+   "thenandnow2020kuhn",
+   "godfreysmith2003theory",
+   "ladyman2002understanding",
+   "chalmers2013what",
    "weinberg2015explain"
   ],
   "could": [],
@@ -47859,9 +48523,14 @@
   "should": [
    "atiyah1994responses",
    "hales2017formal",
-   "mathlib2020lean"
+   "mathlib2020lean",
+   "quanta2021freedman",
+   "sanderson2026thurston",
+   "quanta2018titans"
   ],
-  "could": [],
+  "could": [
+   "mathlife2021thurston"
+  ],
   "prereqs": [
    "proof",
    "proofs-and-refutations"
@@ -48007,6 +48676,10 @@
   "should": [
    "vanfraassen1980scientific",
    "sep-structural-realism",
+   "godfreysmith2003theory",
+   "ladyman2002understanding",
+   "southampton2020realism",
+   "chalmers2013what",
    "sep-scientific-realism",
    "duhem1906aim"
   ],

@@ -36,7 +36,7 @@ Maxwell's theory predicted the speed of electromagnetic waves from electrical me
 
 ## SHOULD read/watch
 
-1. **A letter ... giving an account of a new discovered motion of the fix'd stars (aberration of light)**. Bradley, James, 1728. _Philosophical Transactions of the Royal Society of London_. `intro · historical-text · milestone`. [DOI 10.1098/rstl.1727.0064](https://doi.org/10.1098/rstl.1727.0064)
+1. ✅ **A letter ... giving an account of a new discovered motion of the fix'd stars (aberration of light)**. Bradley, James, 1728. _Philosophical Transactions of the Royal Society of London_. `intro · historical-text · milestone`. [DOI 10.1098/rstl.1727.0064](https://doi.org/10.1098/rstl.1727.0064)
    While trying to measure star distances, Bradley discovered the aberration of starlight: the first direct proof that the Earth moves around the Sun, and a measurement of the speed of light.
 2. ✅ **On the Relative Motion of the Earth and the Luminiferous Ether**. Michelson, Albert A.; Morley, Edward W., 1887. _American Journal of Science_. `research · experiment · milestone`. [DOI 10.2475/ajs.s3-34.203.333](https://doi.org/10.2475/ajs.s3-34.203.333)
    The most famous null result in physics: an interferometer precise enough to feel the Earth's motion through the ether found none, setting the stage for Lorentz contraction and Einstein's relativity.

@@ -45,7 +45,7 @@ Riemann defined it in 1854 to settle which functions have Fourier series, giving
    A historically motivated introduction to measure and the Lebesgue integral, following the problems from Riemann to Lebesgue that forced the new theory.
 3. **Understanding Analysis (2nd ed.)**. Abbott, Stephen, 2015. _Springer (Undergraduate Texts in Mathematics)_. `undergrad · textbook · textbook`. [DOI 10.1007/978-1-4939-2712-8](https://doi.org/10.1007/978-1-4939-2712-8) · ISBN [9780387215068](https://openlibrary.org/isbn/9780387215068)
    The friendliest rigorous introduction to real analysis: each chapter opens with a puzzle (such as rearranged series or nowhere-differentiable functions) that motivates the definitions.
-4. **18.100A Real Analysis (Fall 2020)**. Rodriguez, Casey, 2020. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/)
+4. ✅ **18.100A Real Analysis (Fall 2020)**. Rodriguez, Casey, 2020. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/)
    Full video course on the rigorous foundations of calculus: real numbers, sequences, continuity, derivatives and integrals proved from scratch. This is where students learn to write proofs and see why calculus actually works.
 
 ---

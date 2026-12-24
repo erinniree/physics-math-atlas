@@ -45,12 +45,14 @@ It was the first time topology (how a field can twist around a sphere) explained
 
 1. ✅ **Concept of nonintegrable phase factors and global formulation of gauge fields**. Wu, Tai Tsun; Yang, Chen Ning, 1975. _Physical Review D 12_. `research · paper · milestone`. [DOI 10.1103/physrevd.12.3845](https://doi.org/10.1103/physrevd.12.3845)
    Wu and Yang showed that gauge fields such as electromagnetism are precisely connections on fibre bundles, and that the magnetic monopole needs a twisted bundle. Its 'dictionary' between physicists' and mathematicians' terms opened the modern geometry-physics dialogue.
-2. **Magnetic monopoles as gauge particles?**. Montonen, Claus; Olive, David, 1977. _Physics Letters B_. `research · paper · origin`. [link](https://doi.org/10.1016/0370-2693%2877%2990076-4) · [DOI 10.1016/0370-2693(77)90076-4](https://doi.org/10.1016/0370-2693%2877%2990076-4)
+2. ✅ **Magnetic monopoles as gauge particles?**. Montonen, Claus; Olive, David, 1977. _Physics Letters B_. `research · paper · origin`. [link](https://doi.org/10.1016/0370-2693%2877%2990076-4) · [DOI 10.1016/0370-2693(77)90076-4](https://doi.org/10.1016/0370-2693%2877%2990076-4)
    Conjectures that some gauge theories have an exact duality swapping electric charges and magnetic monopoles, and weak with strong coupling.
-3. **Theoretical and Experimental Status of Magnetic Monopoles**. Milton, Kimball A., 2006. _Reports on Progress in Physics_. `research · survey · survey`. [DOI 10.1088/0034-4885/69/6/r02](https://doi.org/10.1088/0034-4885/69/6/r02)
+3. ✅ **Theoretical and Experimental Status of Magnetic Monopoles**. Milton, Kimball A., 2006. _Reports on Progress in Physics_. `research · survey · survey`. [DOI 10.1088/0034-4885/69/6/r02](https://doi.org/10.1088/0034-4885/69/6/r02)
    Review of monopole theory (Dirac, 't Hooft-Polyakov) and of all the searches that have failed to find one.
-4. **Lectures on Gauge Theory**. Tong, David, 2018. _University of Cambridge, DAMTP_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/gaugetheory.html)
-   Graduate notes starting from electromagnetism's gauge structure, Dirac monopoles and topology, then Yang-Mills theory.
+4. ✅ **Lectures on Gauge Theory**. Tong, David, 2018. _University of Cambridge, DAMTP_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/gaugetheory.html)
+   Graduate notes on the non-perturbative side of gauge theory: theta angle and axions, instantons, monopoles and duality, confinement, lattice gauge theory, anomalies and large-N.
+5. ✅ **Lectures on Electromagnetism**. Tong, David, 2015. _University of Cambridge, DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/em.html)
+   Undergraduate notes from Maxwell's equations to the Lorentz force, radiation and Rayleigh scattering (why the sky is blue), with a note on monopoles.
 
 ---
 

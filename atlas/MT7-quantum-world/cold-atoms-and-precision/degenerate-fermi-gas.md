@@ -8,7 +8,7 @@ _Also known as:_ degenerate Fermi gas, fermionic superfluid, BEC-BCS crossover
 |---|---|---|---|---|
 | discovery | active-research | ★★★★☆ | 1999 | Jin, Deborah; Ketterle, Wolfgang; Grimm, Rudolf |
 
-**Origin work:** [Onset of Fermi Degeneracy in a Trapped Atomic Gas](https://doi.org/10.1126/science.285.5434.1703) (DeMarco and Jin, 1999)
+**Origin work:** ✅ [Onset of Fermi Degeneracy in a Trapped Atomic Gas](https://doi.org/10.1126/science.285.5434.1703) (DeMarco and Jin, 1999)
 
 ## What it is
 
@@ -31,22 +31,24 @@ Ultracold fermions (Jin 1999, 2004; Ketterle 2005) gave a clean, tunable model o
 
 ## MUST read/watch
 
-1. **Onset of Fermi Degeneracy in a Trapped Atomic Gas**. DeMarco, Brian; Jin, Deborah S., 1999. _Science_. `research · paper · origin`. [DOI 10.1126/science.285.5434.1703](https://doi.org/10.1126/science.285.5434.1703)
+1. ✅ **Onset of Fermi Degeneracy in a Trapped Atomic Gas**. DeMarco, Brian; Jin, Deborah S., 1999. _Science_. `research · paper · origin`. [DOI 10.1126/science.285.5434.1703](https://doi.org/10.1126/science.285.5434.1703)
    First ultracold gas of fermions (atoms that refuse to share a state), showing the Pauli exclusion principle at work in a gas.
-2. **Many-body physics with ultracold gases**. Bloch, Immanuel; Dalibard, Jean; Zwerger, Wilhelm, 2008. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.80.885](https://doi.org/10.1103/revmodphys.80.885)
+2. ✅ **Many-body physics with ultracold gases**. Bloch, Immanuel; Dalibard, Jean; Zwerger, Wilhelm, 2008. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.80.885](https://doi.org/10.1103/revmodphys.80.885)
    The standard review of how ultracold atoms are used to study strongly interacting quantum matter: lattices, Feshbach resonances, superfluids and Mott insulators.
 
 ## SHOULD read/watch
 
-1. **Observation of Resonance Condensation of Fermionic Atom Pairs**. Regal, Cindy A.; Greiner, Markus; Jin, Deborah S., 2004. _Physical Review Letters_. `research · paper · milestone`. [DOI 10.1103/physrevlett.92.040403](https://doi.org/10.1103/physrevlett.92.040403)
+1. ✅ **Observation of Resonance Condensation of Fermionic Atom Pairs**. Regal, Cindy A.; Greiner, Markus; Jin, Deborah S., 2004. _Physical Review Letters_. `research · paper · milestone`. [DOI 10.1103/physrevlett.92.040403](https://doi.org/10.1103/physrevlett.92.040403)
    Fermionic atoms pair up and condense, connecting cold atoms to superconductivity.
-2. **Vortices and superfluidity in a strongly interacting Fermi gas**. Zwierlein, Martin W.; Abo-Shaeer, J. R.; Schirotzek, A. et al., 2005. _Nature_. `research · paper · milestone`. [DOI 10.1038/nature03858](https://doi.org/10.1038/nature03858)
+2. ✅ **Vortices and superfluidity in a strongly interacting Fermi gas**. Zwierlein, Martin W.; Abo-Shaeer, J. R.; Schirotzek, A. et al., 2005. _Nature_. `research · paper · milestone`. [DOI 10.1038/nature03858](https://doi.org/10.1038/nature03858)
    A lattice of quantised whirlpools in a rotating Fermi gas: direct proof of fermion superfluidity.
-3. **Theory of ultracold atomic Fermi gases**. Giorgini, Stefano; Pitaevskii, Lev P.; Stringari, Sandro, 2008. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.80.1215](https://doi.org/10.1103/revmodphys.80.1215)
+3. ✅ **Theory of ultracold atomic Fermi gases**. Giorgini, Stefano; Pitaevskii, Lev P.; Stringari, Sandro, 2008. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.80.1215](https://doi.org/10.1103/revmodphys.80.1215)
    Theory review of ultracold fermions and the crossover between BEC and BCS superfluidity.
 4. **Bose-Einstein Condensation in Dilute Gases (2nd edition)**. Pethick, C. J.; Smith, H., 2008. _Cambridge University Press_. `grad · textbook · textbook`
    The standard graduate text on ultracold atomic gases, from trapping and cooling to superfluidity and Fermi gases.
-5. **Bose-Einstein Condensation and Superfluidity**. Pitaevskii, Lev; Stringari, Sandro, 2016. _Oxford University Press_. `grad · textbook · textbook`
+5. **20. Fermi gases, BEC-BCS crossover**. Ketterle, Wolfgang, 2014. _YouTube (MIT OpenCourseWare)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=O_zjGYvP4Ps)
+   Wolfgang Ketterle's MIT 8.422 lecture on ultracold Fermi gases, Feshbach-tuned interactions and the crossover from molecular BEC to BCS pairing.
+6. **Bose-Einstein Condensation and Superfluidity**. Pitaevskii, Lev; Stringari, Sandro, 2016. _Oxford University Press_. `grad · textbook · textbook`
    The theorist's companion to Pethick-Smith, with deep treatment of superfluidity in Bose and Fermi gases.
 
 ---

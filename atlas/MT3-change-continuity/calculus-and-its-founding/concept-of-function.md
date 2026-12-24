@@ -8,7 +8,7 @@ _Also known as:_ function, Dirichlet function
 |---|---|---|---|---|
 | framework | settled | ★★☆☆☆ | 1748 | Euler, Leonhard; Dirichlet, Peter Gustav Lejeune |
 
-**Origin work:** ✅ [Introductio in analysin infinitorum](https://openlibrary.org/works/OL8059251W) (Euler, 1748)
+**Origin work:** [Introductio in analysin infinitorum](https://openlibrary.org/works/OL8059251W) (Euler, 1748)
 
 ## What it is
 
@@ -32,7 +32,7 @@ Euler's 1748 Introductio made functions, rather than curves, the subject of anal
 
 ## MUST read/watch
 
-1. ✅ **Introductio in analysin infinitorum**. Euler, Leonhard, 1748. _Marcum-Michaelem Bousquet, Lausanne (English: Introduction to Analysis of the Infinite, trans. J. Blanton, Springer 1988)_. `undergrad · historical-text · origin`. [link](https://openlibrary.org/works/OL8059251W) · ISBN [9780387971322](https://openlibrary.org/isbn/9780387971322)
+1. **Introductio in analysin infinitorum**. Euler, Leonhard, 1748. _Marcum-Michaelem Bousquet, Lausanne (English: Introduction to Analysis of the Infinite, trans. J. Blanton, Springer 1988)_. `undergrad · historical-text · origin`. [link](https://openlibrary.org/works/OL8059251W) · ISBN [9780387971322](https://openlibrary.org/isbn/9780387971322)
    Euler made the function, not the curve, the central object of analysis, and developed exponentials, logarithms and trigonometric functions through infinite series and products, including the formula linking the exponential with sine and cosine. Often called the most influential textbook since Euclid.
 2. ✅ **Mathematical Thought from Ancient to Modern Times**. Kline, Morris, 1972. _Oxford University Press_. `intro · book · survey`. [link](https://openlibrary.org/works/OL1947921W) · ISBN [9780195061352](https://openlibrary.org/isbn/9780195061352)
    A comprehensive one-author history of mathematics with long chapters on the calculus, series, differential equations, complex functions and the rigorization of analysis.
@@ -44,7 +44,7 @@ Euler's 1748 Introductio made functions, rather than curves, the subject of anal
 2. ✅ **Théorie analytique de la chaleur**. Fourier, Joseph, 1822. _Firmin Didot, Paris_. `undergrad · historical-text · origin`. [link](https://archive.org/details/thorieanalytiqu00fourgoog)
    Fourier derives the heat equation and solves it by writing any temperature profile as a sum of sines and cosines. The claim that 'arbitrary' functions have such expansions forced mathematicians to ask what a function, a limit and an integral really are, and launched Fourier analysis.
 3. **A Radical Approach to Real Analysis**. Bressoud, David M., 1994. _Mathematical Association of America_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL14861748W) · ISBN [9780883857014](https://openlibrary.org/isbn/9780883857014)
-   Starts from the crisis Fourier series created in 1807 and develops real analysis as the answer to it; the best book for seeing why analysis looks the way it does.
+   Teaches real analysis through the crises that forced it, Fourier series that broke the old calculus, and shows how Cauchy, Dirichlet, Riemann and Weierstrass rebuilt calculus on precise statements about numbers.
 
 ---
 

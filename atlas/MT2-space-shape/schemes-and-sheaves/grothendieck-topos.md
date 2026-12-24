@@ -38,16 +38,16 @@ Introduced to define étale cohomology, toposes turned out to be universes of th
 
 ## SHOULD read/watch
 
-1. **Higher Topos Theory (Annals of Mathematics Studies 170)**. Lurie, Jacob, 2009. _Princeton University Press_. `research · book · origin`. [link](https://math.mit.edu/~lurie/papers/higher.pdf) · [DOI 10.1515/9781400830558](https://doi.org/10.1515/9781400830558) · [arXiv:math/0608040](https://arxiv.org/abs/math/0608040) · ISBN [9780691140490](https://openlibrary.org/isbn/9780691140490)
+1. ✅ **Higher Topos Theory (Annals of Mathematics Studies 170)**. Lurie, Jacob, 2009. _Princeton University Press_. `research · book · origin`. [link](https://math.mit.edu/~lurie/papers/higher.pdf) · [DOI 10.1515/9781400830558](https://doi.org/10.1515/9781400830558) · [arXiv:math/0608040](https://arxiv.org/abs/math/0608040) · ISBN [9780691140490](https://openlibrary.org/isbn/9780691140490)
    Lurie's foundations of infinity-categories, now a working language of homotopy theory and algebraic geometry (Breakthrough 2015).
 2. **Comme Appelé du Néant — As If Summoned from the Void: The Life of Alexandre Grothendieck (Parts I and II)**. Jackson, Allyn, 2004. _Notices of the American Mathematical Society 51 (9) and (10)_. `popular · popular-book · learning`. [link](https://www.williamstein.org/sga/circle/allyn1.pdf)
    A readable two-part biography of Grothendieck: his stateless childhood, the IHÉS years that produced EGA and SGA, and his withdrawal from mathematics. The best human introduction to why schemes changed everything.
-3. **A mad day's work: from Grothendieck to Connes and Kontsevich. The evolution of concepts of space and symmetry**. Cartier, Pierre, 2001. _Bulletin of the American Mathematical Society 38, 389-408_. `grad · survey · survey`. [link](https://www.ams.org/journals/bull/2001-38-04/S0273-0979-01-00913-2) · [DOI 10.1090/s0273-0979-01-00913-2](https://doi.org/10.1090/s0273-0979-01-00913-2)
+3. ✅ **A mad day's work: from Grothendieck to Connes and Kontsevich. The evolution of concepts of space and symmetry**. Cartier, Pierre, 2001. _Bulletin of the American Mathematical Society 38, 389-408_. `grad · survey · survey`. [link](https://www.ams.org/journals/bull/2001-38-04/S0273-0979-01-00913-2) · [DOI 10.1090/s0273-0979-01-00913-2](https://doi.org/10.1090/s0273-0979-01-00913-2)
    A personal, historical essay on how Grothendieck's ideas of space (schemes, toposes, motives) evolved and connected to noncommutative geometry and Kontsevich's physics-inspired mathematics.
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **Récoltes et semailles: réflexions et témoignage sur un passé de mathématicien**. Grothendieck, Alexander, 2022. _Gallimard (collection Tel); written 1983-86, circulated privately_. `popular · historical-text · critique`. [link](https://www.ihes.fr/en/publication-recoltes-et-semailles-grothendieck/) · ISBN [9782072889752](https://openlibrary.org/isbn/9782072889752)
+- 🔗 **Récoltes et semailles: réflexions et témoignage sur un passé de mathématicien**. Grothendieck, Alexander, 2022. _Gallimard (collection Tel); written 1983-86, circulated privately_. `popular · historical-text · critique`. [link](https://www.ihes.fr/en/publication-recoltes-et-semailles-grothendieck/) · ISBN [9782072889752](https://openlibrary.org/isbn/9782072889752)
 
 </details>
 

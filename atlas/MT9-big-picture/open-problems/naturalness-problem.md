@@ -35,16 +35,16 @@ Naturalness guided physics for 40 years: it predicted supersymmetry or other new
 
 1. ✅ **The cosmological constant problem**. Weinberg, Steven, 1989. _Reviews of Modern Physics 61_. `research · survey · survey`. [DOI 10.1103/revmodphys.61.1](https://doi.org/10.1103/revmodphys.61.1)
    The classic statement of the worst mismatch in physics: quantum theory predicts a vacuum energy vastly larger than observed; Weinberg also floated the anthropic bound that later matched the discovered dark energy.
-2. **Naturally Speaking: The Naturalness Criterion and Physics at the LHC**. Giudice, Gian Francesco, 2008. _arXiv (in Perspectives on LHC Physics, World Scientific)_. `grad · survey · survey`. [link](https://arxiv.org/abs/0801.2562) · [arXiv:0801.2562](https://arxiv.org/abs/0801.2562)
+2. ✅ **Naturally Speaking: The Naturalness Criterion and Physics at the LHC**. Giudice, Gian Francesco, 2008. _arXiv (in Perspectives on LHC Physics, World Scientific)_. `grad · survey · survey`. [link](https://arxiv.org/abs/0801.2562) · [arXiv:0801.2562](https://arxiv.org/abs/0801.2562)
    An accessible review of the naturalness principle, its history ('t Hooft, Wilson, Susskind) and why it predicted new particles at the Large Hadron Collider.
 
 ## SHOULD read/watch
 
 1. ✅ **Dynamics of spontaneous symmetry breaking in the Weinberg-Salam theory**. Susskind, Leonard, 1979. _Physical Review D_. `research · paper · origin`. [DOI 10.1103/physrevd.20.2619](https://doi.org/10.1103/physrevd.20.2619)
    Pointed out that a fundamental scalar like the Higgs is unstable against quantum corrections that want to push its mass up to the highest energy scale (the hierarchy or naturalness problem) and proposed 'technicolor' as a way out.
-2. **The Dawn of the Post-Naturalness Era**. Giudice, Gian Francesco, 2017. _arXiv_. `grad · paper · critique`. [link](https://arxiv.org/abs/1710.07663) · [arXiv:1710.07663](https://arxiv.org/abs/1710.07663)
+2. ✅ **The Dawn of the Post-Naturalness Era**. Giudice, Gian Francesco, 2017. _arXiv_. `grad · paper · critique`. [link](https://arxiv.org/abs/1710.07663) · [arXiv:1710.07663](https://arxiv.org/abs/1710.07663)
    After the LHC found the Higgs but no other new particles, the CERN theory head argues naturalness may have failed as a guide, marking a turning point in how physicists choose problems.
-3. **Living in the Multiverse**. Weinberg, Steven, 2005. _arXiv (in Universe or Multiverse?, CUP 2007)_. `grad · paper · critique`. [link](https://arxiv.org/abs/hep-th/0511037) · [arXiv:hep-th/0511037](https://arxiv.org/abs/hep-th/0511037)
+3. ✅ **Living in the Multiverse**. Weinberg, Steven, 2005. _arXiv (in Universe or Multiverse?, CUP 2007)_. `grad · paper · critique`. [link](https://arxiv.org/abs/hep-th/0511037) · [arXiv:hep-th/0511037](https://arxiv.org/abs/hep-th/0511037)
    Weinberg weighs the anthropic multiverse as an explanation of fine-tuned constants, a turning point in the debate on what a final theory can explain.
 4. **Lost in Math: How Beauty Leads Physics Astray**. Hossenfelder, Sabine, 2018. _Basic Books_. `popular · popular-book · critique`. [link](https://www.hachettebookgroup.com/titles/sabine-hossenfelder/lost-in-math/9780465094264/) · ISBN [9780465094257](https://openlibrary.org/isbn/9780465094257)
    A critique arguing that particle theorists over-relied on beauty and naturalness (as in supersymmetry), which the LHC's null results have failed to support.

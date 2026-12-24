@@ -42,19 +42,19 @@ Hall (1935), König and Egerváry, then Ford-Fulkerson (1956), Kuhn (1955) and E
 
 ## SHOULD read/watch
 
-1. **On Representatives of Subsets**. Hall, Philip, 1935. _Journal of the London Mathematical Society_. `research · paper · origin`. [DOI 10.1112/jlms/s1-10.37.26](https://doi.org/10.1112/jlms/s1-10.37.26)
+1. ✅ **On Representatives of Subsets**. Hall, Philip, 1935. _Journal of the London Mathematical Society_. `research · paper · origin`. [DOI 10.1112/jlms/s1-10.37.26](https://doi.org/10.1112/jlms/s1-10.37.26)
    Hall's marriage theorem: everyone can be matched with an acceptable partner exactly when every group of k people jointly likes at least k partners. A basic tool across combinatorics.
-2. **The Hungarian method for the assignment problem**. Kuhn, Harold W., 1955. _Naval Research Logistics Quarterly_. `research · paper · origin`. [DOI 10.1002/nav.3800020109](https://doi.org/10.1002/nav.3800020109)
+2. ✅ **The Hungarian method for the assignment problem**. Kuhn, Harold W., 1955. _Naval Research Logistics Quarterly_. `research · paper · origin`. [DOI 10.1002/nav.3800020109](https://doi.org/10.1002/nav.3800020109)
    An efficient method to pair workers with jobs at least total cost, built on earlier work of Hungarian mathematicians König and Egerváry. An early example of a polynomial-time combinatorial algorithm.
-3. **Maximum matching and a polyhedron with 0,1-vertices**. Edmonds, Jack, 1965. _Journal of Research of the National Bureau of Standards B_. `research · paper · origin`. [DOI 10.6028/jres.069b.013](https://doi.org/10.6028/jres.069b.013)
+3. ✅ **Maximum matching and a polyhedron with 0,1-vertices**. Edmonds, Jack, 1965. _Journal of Research of the National Bureau of Standards B_. `research · paper · origin`. [DOI 10.6028/jres.069b.013](https://doi.org/10.6028/jres.069b.013)
    Describes the matching problem as a linear program over a polytope, founding polyhedral combinatorics.
-4. **Maximum Flow and Minimum-Cost Flow in Almost-Linear Time**. Chen, Li; Kyng, Rasmus; Liu, Yang P. et al., 2022. _IEEE FOCS 2022_. `research · paper · milestone`. [DOI 10.1109/focs54457.2022.00064](https://doi.org/10.1109/focs54457.2022.00064) · [arXiv:2203.00671](https://arxiv.org/abs/2203.00671)
+4. ✅ **Maximum Flow and Minimum-Cost Flow in Almost-Linear Time**. Chen, Li; Kyng, Rasmus; Liu, Yang P. et al., 2022. _IEEE FOCS 2022_. `research · paper · milestone`. [DOI 10.1109/focs54457.2022.00064](https://doi.org/10.1109/focs54457.2022.00064) · [arXiv:2203.00671](https://arxiv.org/abs/2203.00671)
    Solves the max-flow problem in essentially the time it takes to read the network, a goal pursued since 1956, by combining interior-point optimisation with new graph data structures. FOCS 2022 best paper.
 5. **Introduction to Algorithms (3rd ed.; 4th ed. 2022)**. Cormen, Thomas H.; Leiserson, Charles E.; Rivest, Ronald L. et al., 2009. _MIT Press_. `undergrad · textbook · textbook`
    "CLRS", the most widely used algorithms textbook: sorting, graphs, flows, dynamic programming and NP-completeness (first edition 1990).
 6. **Graph Theory**. Bondy, J. A.; Murty, U. S. R., 2008. _Springer (Graduate Texts in Mathematics 244)_. `undergrad · textbook · textbook`
    A rich, well-illustrated text on graphs and their applications; its 1976 predecessor Graph Theory with Applications taught a generation.
-7. **Algorithm Design**. Kleinberg, Jon; Tardos, Éva, 2005. _Pearson Addison-Wesley_. `undergrad · textbook · textbook`. [link](https://www.pearson.com/en-us/subject-catalog/p/algorithm-design/P200000003259)
+7. ✅ **Algorithm Design**. Kleinberg, Jon; Tardos, Éva, 2005. _Pearson Addison-Wesley_. `undergrad · textbook · textbook`. [link](https://www.pearson.com/en-us/subject-catalog/p/algorithm-design/P200000003259)
    An algorithms text that teaches design by stories of real problems, opening with the Gale-Shapley stable matching algorithm.
 
 ---

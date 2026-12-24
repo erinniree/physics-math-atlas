@@ -33,22 +33,22 @@ It suggests the Riemann zeros might be the energy levels of an unknown quantum s
 
 1. 🔗 **The pair correlation of zeros of the zeta function**. Montgomery, Hugh L., 1973. _Analytic Number Theory, Proc. Sympos. Pure Math. 24 (AMS)_. `research · paper · origin`. [link](https://public.websites.umich.edu/~hlm/paircor1.pdf)
    Shows, assuming RH, that zeta zeros repel each other in the way random-matrix eigenvalues do; Dyson's recognition of the formula opened the bridge to quantum physics.
-2. **On the Distribution of Spacings Between Zeros of the Zeta Function**. Odlyzko, Andrew M., 1987. _Mathematics of Computation_. `research · paper · milestone`. [DOI 10.1090/s0025-5718-1987-0866115-0](https://doi.org/10.1090/s0025-5718-1987-0866115-0)
+2. ✅ **On the Distribution of Spacings Between Zeros of the Zeta Function**. Odlyzko, Andrew M., 1987. _Mathematics of Computation_. `research · paper · milestone`. [DOI 10.1090/s0025-5718-1987-0866115-0](https://doi.org/10.1090/s0025-5718-1987-0866115-0)
    Massive computer calculations showing the spacings between zeta zeros match, to striking accuracy, the energy-level spacings of random matrices from quantum physics.
-3. **Zeroes of zeta functions and symmetry**. Katz, Nicholas M.; Sarnak, Peter, 1999. _Bulletin of the American Mathematical Society_. `grad · survey · survey`. [DOI 10.1090/s0273-0979-99-00766-1](https://doi.org/10.1090/s0273-0979-99-00766-1)
+3. ✅ **Zeroes of zeta functions and symmetry**. Katz, Nicholas M.; Sarnak, Peter, 1999. _Bulletin of the American Mathematical Society_. `grad · survey · survey`. [DOI 10.1090/s0273-0979-99-00766-1](https://doi.org/10.1090/s0273-0979-99-00766-1)
    Survey of the evidence that zeros of whole families of L-functions behave like eigenvalues of random matrices, explained through the function-field analogue where it can be proved.
 
 ## SHOULD read/watch
 
-1. **The Riemann Zeros and Eigenvalue Asymptotics**. Berry, Michael; Keating, Jonathan P., 1999. _SIAM Review_. `research · paper · survey`. [DOI 10.1137/s0036144598347497](https://doi.org/10.1137/s0036144598347497)
+1. ✅ **The Riemann Zeros and Eigenvalue Asymptotics**. Berry, Michael; Keating, Jonathan P., 1999. _SIAM Review_. `research · paper · survey`. [DOI 10.1137/s0036144598347497](https://doi.org/10.1137/s0036144598347497)
    Physicists' view of the Hilbert-Polya idea that the zeta zeros may be the energy levels of some quantum chaotic system, with a candidate Hamiltonian xp; a key bridge between number theory and physics.
-2. **Pair correlation of zeros of the zeta function**. Gallagher, P. X., 1985. _Journal für die reine und angewandte Mathematik_. `research · paper · milestone`. [DOI 10.1515/crll.1985.362.72](https://doi.org/10.1515/crll.1985.362.72)
+2. ✅ **Pair correlation of zeros of the zeta function**. Gallagher, P. X., 1985. _Journal für die reine und angewandte Mathematik_. `research · paper · milestone`. [DOI 10.1515/crll.1985.362.72](https://doi.org/10.1515/crll.1985.362.72)
    Develops consequences of Montgomery's pair-correlation conjecture for gaps between primes.
 3. **Prime Obsession: Bernhard Riemann and the Greatest Unsolved Problem in Mathematics**. Derbyshire, John, 2003. _Joseph Henry Press_. `popular · popular-book · learning`. [link](https://archive.org/details/primeobsessionbe00derb_0) · ISBN [9780309085496](https://openlibrary.org/isbn/9780309085496)
    Alternates chapters of gentle mathematics with history to take a general reader all the way to what the Riemann hypothesis says and why random matrices appear.
 4. **The Music of the Primes**. du Sautoy, Marcus, 2003. _Fourth Estate / HarperCollins_. `popular · popular-book · learning`. [link](https://archive.org/details/musicofprimes00marc) · ISBN [9780060935580](https://openlibrary.org/isbn/9780060935580)
    Narrative history of the Riemann hypothesis and the people who chased it, from Gauss to quantum chaos and cryptography.
-5. **The Riemann Hypothesis**. Conrey, J. Brian, 2003. _Notices of the American Mathematical Society_. `undergrad · survey · survey`. [link](https://www.ams.org/notices/200303/fea-conrey-web.pdf)
+5. 🔒 **The Riemann Hypothesis**. Conrey, J. Brian, 2003. _Notices of the American Mathematical Society_. `undergrad · survey · survey`. [link](https://www.ams.org/notices/200303/fea-conrey-web.pdf)
    Widely read survey of the evidence for RH, its generalisations and the random-matrix connection, by the then director of the American Institute of Mathematics.
 
 ---

@@ -34,18 +34,18 @@ First shown experimentally in 1997, teleportation showed that entanglement is a 
 
 1. ✅ **Teleporting an unknown quantum state via dual classical and Einstein-Podolsky-Rosen channels**. Bennett, Charles H.; Brassard, Gilles; Crépeau, Claude et al., 1993. _Physical Review Letters 70(13), 1895-1899_. `research · paper · origin`. [DOI 10.1103/physrevlett.70.1895](https://doi.org/10.1103/physrevlett.70.1895)
    Shows how a shared entangled pair plus two ordinary bits of communication can transfer an unknown quantum state from one place to another, destroying the original. Teleportation became a basic building block of quantum networks and computers.
-2. **Experimental quantum teleportation**. Bouwmeester, Dik; Pan, Jian-Wei; Mattle, Klaus et al., 1997. _Nature_. `grad · paper · experiment`. [DOI 10.1038/37539](https://doi.org/10.1038/37539) · [arXiv:1901.11004](https://arxiv.org/abs/1901.11004)
+2. ✅ **Experimental quantum teleportation**. Bouwmeester, Dik; Pan, Jian-Wei; Mattle, Klaus et al., 1997. _Nature_. `grad · paper · experiment`. [DOI 10.1038/37539](https://doi.org/10.1038/37539) · [arXiv:1901.11004](https://arxiv.org/abs/1901.11004)
    First demonstration of teleporting the polarisation state of a photon, by Zeilinger's group in Innsbruck (cited for the 2022 Nobel Prize).
-3. **Quantum Computation and Quantum Information (10th Anniversary Edition)**. Nielsen, Michael A.; Chuang, Isaac L., 2010. _Cambridge University Press (1st ed. 2000)_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511976667](https://doi.org/10.1017/cbo9780511976667) · ISBN [9780511976667](https://openlibrary.org/isbn/9780511976667)
+3. ✅ **Quantum Computation and Quantum Information (10th Anniversary Edition)**. Nielsen, Michael A.; Chuang, Isaac L., 2010. _Cambridge University Press (1st ed. 2000)_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511976667](https://doi.org/10.1017/cbo9780511976667) · ISBN [9780511976667](https://openlibrary.org/isbn/9780511976667)
    'Mike and Ike', the standard textbook of the field: qubits, circuits, algorithms, noise, error correction and quantum information theory, all from scratch.
 
 ## SHOULD read/watch
 
-1. **Experimental Realization of Teleporting an Unknown Pure Quantum State via Dual Classical and Einstein-Podolsky-Rosen Channels**. Boschi, D.; Branca, S.; De Martini, F. et al., 1998. _Physical Review Letters 80(6), 1121-1125_. `research · paper · experiment`. [DOI 10.1103/physrevlett.80.1121](https://doi.org/10.1103/physrevlett.80.1121)
+1. ✅ **Experimental Realization of Teleporting an Unknown Pure Quantum State via Dual Classical and Einstein-Podolsky-Rosen Channels**. Boschi, D.; Branca, S.; De Martini, F. et al., 1998. _Physical Review Letters 80(6), 1121-1125_. `research · paper · experiment`. [DOI 10.1103/physrevlett.80.1121](https://doi.org/10.1103/physrevlett.80.1121)
    Rome teleportation experiment, nearly simultaneous with Innsbruck's.
-2. **Ground-to-satellite quantum teleportation**. Ren, Ji-Gang; et al., 2017. _Nature 549, 70-73_. `research · paper · experiment`. [DOI 10.1038/nature23655](https://doi.org/10.1038/nature23655) · [arXiv:1707.00934](https://arxiv.org/abs/1707.00934)
+2. ✅ **Ground-to-satellite quantum teleportation**. Ren, Ji-Gang; et al., 2017. _Nature 549, 70-73_. `research · paper · experiment`. [DOI 10.1038/nature23655](https://doi.org/10.1038/nature23655) · [arXiv:1707.00934](https://arxiv.org/abs/1707.00934)
    Teleportation of photon states from Tibet to the Micius satellite, over distances up to about 1400 km.
-3. **Communication via one- and two-particle operators on Einstein-Podolsky-Rosen states**. Bennett, Charles H.; Wiesner, Stephen J., 1992. _Physical Review Letters 69(20), 2881-2884_. `research · paper · origin`. [DOI 10.1103/physrevlett.69.2881](https://doi.org/10.1103/physrevlett.69.2881)
+3. ✅ **Communication via one- and two-particle operators on Einstein-Podolsky-Rosen states**. Bennett, Charles H.; Wiesner, Stephen J., 1992. _Physical Review Letters 69(20), 2881-2884_. `research · paper · origin`. [DOI 10.1103/physrevlett.69.2881](https://doi.org/10.1103/physrevlett.69.2881)
    Superdense coding: with shared entanglement, sending one qubit can carry two classical bits, the mirror image of teleportation.
 4. **Quantum Computing for Everyone**. Bernhardt, Chris, 2019. _MIT Press_. `intro · popular-book · learning`
    Gentle introduction using only high-school mathematics: qubits, entanglement, Bell, teleportation, Shor and Grover.

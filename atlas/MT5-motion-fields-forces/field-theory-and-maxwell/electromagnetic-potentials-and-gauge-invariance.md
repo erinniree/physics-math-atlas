@@ -31,7 +31,7 @@ At first a mathematical convenience, gauge invariance turned out to be the deep 
 
 ## MUST read/watch
 
-1. **Historical Roots of Gauge Invariance**. Jackson, J. D.; Okun, L. B., 2001. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.73.663](https://doi.org/10.1103/revmodphys.73.663)
+1. ✅ **Historical Roots of Gauge Invariance**. Jackson, J. D.; Okun, L. B., 2001. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.73.663](https://doi.org/10.1103/revmodphys.73.663)
    Readable history of how gauge freedom of the potentials, from Lorenz and Maxwell to Weyl, Fock and London, became the gauge principle of modern physics.
 2. **Classical Electrodynamics (3rd ed.)**. Jackson, John David, 1999. _Wiley_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL2743722W) · ISBN [9780471309321](https://openlibrary.org/isbn/9780471309321)
    The standard graduate textbook ('Jackson') since 1962: rigorous treatment of boundary-value problems, radiation, scattering, relativity and self-force. Demanding but definitive.

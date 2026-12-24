@@ -47,24 +47,24 @@ _Also linked, but not yet in the atlas:_ `optimization`
    The reference collection on replica-symmetry breaking with reprints of the key papers and applications to optimisation and neural networks.
 4. **Magnetism in Condensed Matter**. Blundell, Stephen, 2001. _Oxford University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780198505921) · ISBN [9780198505921](https://openlibrary.org/isbn/9780198505921)
    The standard accessible textbook on magnetism, from atoms to exchange, order, domains and spin glasses.
-5. **The Parisi formula**. Talagrand, Michel, 2006. _Annals of Mathematics 163, 221_. `research · paper · milestone`. [DOI 10.4007/annals.2006.163.221](https://doi.org/10.4007/annals.2006.163.221)
+5. ✅ **The Parisi formula**. Talagrand, Michel, 2006. _Annals of Mathematics 163, 221_. `research · paper · milestone`. [DOI 10.4007/annals.2006.163.221](https://doi.org/10.4007/annals.2006.163.221)
    Rigorous proof, building on Guerra, that Parisi's replica-symmetry-breaking formula for the Sherrington-Kirkpatrick spin glass is correct; part of Talagrand's 2024 Abel Prize.
 
 ## SHOULD read/watch
 
-1. **Solvable Model of a Spin-Glass**. Sherrington, David; Kirkpatrick, Scott, 1975. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.35.1792](https://doi.org/10.1103/physrevlett.35.1792)
+1. ✅ **Solvable Model of a Spin-Glass**. Sherrington, David; Kirkpatrick, Scott, 1975. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.35.1792](https://doi.org/10.1103/physrevlett.35.1792)
    The SK model, a mean-field spin glass where every spin talks to every other; its solution proved unexpectedly hard.
 2. ✅ **Neural networks and physical systems with emergent collective computational abilities**. Hopfield, J. J., 1982. _PNAS 79, 2554_. `research · paper · origin`. [DOI 10.1073/pnas.79.8.2554](https://doi.org/10.1073/pnas.79.8.2554)
    A memory network built like a spin system, whose stored memories are low-energy states; a bridge from statistical physics to neural networks, cited for the 2024 Nobel Prize.
-3. **Analytic and Algorithmic Solution of Random Satisfiability Problems**. Mezard, M.; Parisi, G.; Zecchina, R., 2002. _Science 297, 812_. `research · paper · milestone`. [DOI 10.1126/science.1073287](https://doi.org/10.1126/science.1073287)
+3. ✅ **Analytic and Algorithmic Solution of Random Satisfiability Problems**. Mezard, M.; Parisi, G.; Zecchina, R., 2002. _Science 297, 812_. `research · paper · milestone`. [DOI 10.1126/science.1073287](https://doi.org/10.1126/science.1073287)
    Spin-glass methods export to computer science: they predict where hard random logic puzzles become unsolvable and give a fast algorithm (survey propagation).
 4. **Information, Physics, and Computation**. Mezard, Marc; Montanari, Andrea, 2009. _Oxford University Press_. `grad · textbook · textbook`
    Graduate text joining spin-glass physics, coding theory and computer science.
-5. **Optimization by Simulated Annealing**. Kirkpatrick, Scott; Gelatt, C. D.; Vecchi, Mario P., 1983. _Science_. `research · paper · origin`. [DOI 10.1126/science.220.4598.671](https://doi.org/10.1126/science.220.4598.671)
+5. ✅ **Optimization by Simulated Annealing**. Kirkpatrick, Scott; Gelatt, C. D.; Vecchi, Mario P., 1983. _Science_. `research · paper · origin`. [DOI 10.1126/science.220.4598.671](https://doi.org/10.1126/science.220.4598.671)
    Borrows the physics of slowly cooling metal to search huge combinatorial spaces such as chip layouts and travelling-salesman tours. A bridge between statistical mechanics and optimisation.
-6. **The Nobel Prize in Physics 2021: press release (Parisi, Manabe, Hasselmann)**. Royal Swedish Academy of Sciences, 2021. _nobelprize.org_. `popular · encyclopedia · learning`. [link](https://www.nobelprize.org/prizes/physics/2021/press-release/)
+6. ✅ **The Nobel Prize in Physics 2021: press release (Parisi, Manabe, Hasselmann)**. Royal Swedish Academy of Sciences, 2021. _nobelprize.org_. `popular · encyclopedia · learning`. [link](https://www.nobelprize.org/prizes/physics/2021/press-release/)
    Official plain-language account of the 2021 prize "for the discovery of the interplay of disorder and fluctuations in physical systems from atomic to planetary scales", explaining spin glasses and complex systems.
-7. **Random-energy model: An exactly solvable model of disordered systems**. Derrida, Bernard, 1981. _Physical Review B_. `research · paper · origin`. [DOI 10.1103/physrevb.24.2613](https://doi.org/10.1103/physrevb.24.2613)
+7. ✅ **Random-energy model: An exactly solvable model of disordered systems**. Derrida, Bernard, 1981. _Physical Review B_. `research · paper · origin`. [DOI 10.1103/physrevb.24.2613](https://doi.org/10.1103/physrevb.24.2613)
    The simplest solvable spin-glass model (Dirac 2026).
 
 ---

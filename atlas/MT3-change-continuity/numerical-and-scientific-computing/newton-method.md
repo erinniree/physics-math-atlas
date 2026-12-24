@@ -31,7 +31,7 @@ _Also linked, but not yet in the atlas:_ `optimization`
 
 ## MUST read/watch
 
-1. **Historical Development of the Newton-Raphson Method**. Ypma, Tjalling J., 1995. _SIAM Review 37(4)_. `undergrad · survey · survey`. [DOI 10.1137/1037125](https://doi.org/10.1137/1037125)
+1. ✅ **Historical Development of the Newton-Raphson Method**. Ypma, Tjalling J., 1995. _SIAM Review 37(4)_. `undergrad · survey · survey`. [DOI 10.1137/1037125](https://doi.org/10.1137/1037125)
    Traces how Newton's 1669 technique for polynomial roots, Raphson's 1690 version and Simpson's 1740 generalisation became today's Newton's method.
 2. **Newton's fractal (which Newton knew nothing about)**. Sanderson, Grant (3Blue1Brown), 2021. _YouTube_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=-RdOwhmqP5s)
    Shows how Newton's root-finding method works and why, on complex numbers, the regions of starting points that lead to each root form a fractal.

@@ -6,7 +6,7 @@
 
 This is the part of mathematics that asks what numbers are, which patterns they hide, and what a proof really is. It runs from whole numbers and primes, through equations and the abstract structures (groups, rings, fields, vector spaces) that capture symmetry, to the foundations: logic, sets, infinity, and the surprising discovery that some true statements can never be proved. It is the bedrock that the rest of mathematics, and much of physics, stands on.
 
-15 topics · 125 concepts · 236 MUST works · 302 SHOULD works
+15 topics · 125 concepts · 236 MUST works · 368 SHOULD works
 
 ## How its topics connect
 

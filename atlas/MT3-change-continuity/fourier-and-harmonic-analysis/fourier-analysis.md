@@ -73,23 +73,23 @@ _Also linked, but not yet in the atlas:_ `complex-numbers`
 ## SHOULD read/watch
 
 1. **Fourier Analysis**. Körner, T. W., 1988. _Cambridge University Press_. `undergrad · textbook · learning`. [link](https://openlibrary.org/works/OL25683645W) · ISBN [9781009230056](https://openlibrary.org/isbn/9781009230056)
-   Over a hundred short, witty chapters on Fourier analysis and its history and uses, from convergence questions to the transatlantic cable and Monte Carlo; ideal browsing for a reader who wants the big picture.
+   A famously readable collection of short chapters on Fourier series and their uses, including the long story of pointwise convergence that ended with Carleson's 1966 theorem and an introduction to distributions.
 2. **An Introduction to Harmonic Analysis**. Katznelson, Yitzhak, 1968. _Wiley (3rd ed. Cambridge University Press 2004)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL6037233W) · ISBN [9780521543590](https://openlibrary.org/isbn/9780521543590)
    A compact classic on Fourier series and integrals on the circle and line, including convergence, divergence and the structure of Fourier coefficients.
 3. **Sur la convergence des séries trigonométriques qui servent à représenter une fonction arbitraire entre des limites données**. Dirichlet, Peter Gustav Lejeune, 1829. _Journal für die reine und angewandte Mathematik 4, 157-169_. `grad · paper · origin`
    The first rigorous proof that Fourier series converge for a broad class of functions; along the way Dirichlet gave the modern 'any rule' definition of a function and his famous nowhere-continuous example.
 4. **Classical Fourier Analysis (2nd ed.)**. Grafakos, Loukas, 2008. _Springer (Graduate Texts in Mathematics 249)_. `research · textbook · textbook`. [link](https://openlibrary.org/works/OL7945288W) · ISBN [9780387094311](https://openlibrary.org/isbn/9780387094311)
    Comprehensive modern graduate text on real-variable harmonic analysis, including singular integrals, Littlewood-Paley theory and a full proof of Carleson's theorem.
-5. **The Princeton Companion to Mathematics**. Gowers, Timothy; Barrow-Green, June; Leader, Imre, 2008. _Princeton University Press_. `undergrad · encyclopedia · survey`. [link](https://zbmath.org/5356592) · [DOI 10.1515/9781400830398](https://doi.org/10.1515/9781400830398) · ISBN [9780691118802](https://openlibrary.org/isbn/9780691118802)
+5. ✅ **The Princeton Companion to Mathematics**. Gowers, Timothy; Barrow-Green, June; Leader, Imre, 2008. _Princeton University Press_. `undergrad · encyclopedia · survey`. [link](https://zbmath.org/5356592) · [DOI 10.1515/9781400830398](https://doi.org/10.1515/9781400830398) · ISBN [9780691118802](https://openlibrary.org/isbn/9780691118802)
    A one-volume encyclopedia of modern mathematics by leading mathematicians, with clear articles on geometry, topology, manifolds, knots, Ricci flow and their history. The best single map of the whole subject for a serious amateur.
-6. **Une série de Fourier-Lebesgue divergente presque partout**. Kolmogorov, Andrey N., 1923. _Fundamenta Mathematicae 4, 324-328_. `research · paper · critique`. [link](https://zbmath.org/?q=an%3A49.0205.02)
+6. **A Radical Approach to Real Analysis**. Bressoud, David M., 1994. _Mathematical Association of America_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL14861748W) · ISBN [9780883857014](https://openlibrary.org/isbn/9780883857014)
+   Teaches real analysis through the crises that forced it, Fourier series that broke the old calculus, and shows how Cauchy, Dirichlet, Riemann and Weierstrass rebuilt calculus on precise statements about numbers.
+7. **Une série de Fourier-Lebesgue divergente presque partout**. Kolmogorov, Andrey N., 1923. _Fundamenta Mathematicae 4, 324-328_. `research · paper · critique`. [link](https://zbmath.org/?q=an%3A49.0205.02)
    A 19-year-old Kolmogorov builds an integrable function whose Fourier series diverges almost everywhere (later everywhere), showing that Carleson's theorem cannot extend to all integrable functions.
-7. **Über die Darstellbarkeit einer Function durch eine trigonometrische Reihe (Habilitationsschrift)**. Riemann, Bernhard, 1854. _Abhandlungen der Königlichen Gesellschaft der Wissenschaften zu Göttingen 13 (published 1867)_. `grad · paper · origin`. [link](https://www.maths.tcd.ie/pub/HistMath/People/Riemann/Papers.html)
+8. **Über die Darstellbarkeit einer Function durch eine trigonometrische Reihe (Habilitationsschrift)**. Riemann, Bernhard, 1854. _Abhandlungen der Königlichen Gesellschaft der Wissenschaften zu Göttingen 13 (published 1867)_. `grad · paper · origin`. [link](https://www.maths.tcd.ie/pub/HistMath/People/Riemann/Papers.html)
    To decide which functions have Fourier series, Riemann first had to say exactly what an integral is: he defines the Riemann integral by sums over finer and finer partitions. This is the integral taught in every calculus course.
-8. **Über die Ausdehnung eines Satzes aus der Theorie der trigonometrischen Reihen**. Cantor, Georg, 1872. _Mathematische Annalen 5, 123-132_. `grad · paper · origin`
+9. **Über die Ausdehnung eines Satzes aus der Theorie der trigonometrischen Reihen**. Cantor, Georg, 1872. _Mathematische Annalen 5, 123-132_. `grad · paper · origin`
    While studying where Fourier series may fail, Cantor built the real numbers from convergent (Cauchy) sequences of rationals and began studying sets of points; this work on trigonometric series is the seed of set theory.
-9. **A Radical Approach to Real Analysis**. Bressoud, David M., 1994. _Mathematical Association of America_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL14861748W) · ISBN [9780883857014](https://openlibrary.org/isbn/9780883857014)
-   Starts from the crisis Fourier series created in 1807 and develops real analysis as the answer to it; the best book for seeing why analysis looks the way it does.
 10. ✅ **On convergence and growth of partial sums of Fourier series**. Carleson, Lennart, 1966. _Acta Mathematica 116, 135-157_. `research · paper · origin`. [DOI 10.1007/bf02392815](https://doi.org/10.1007/bf02392815)
    Proves Lusin's conjecture: the Fourier series of any square-integrable function converges almost everywhere. A landmark that settled a 150-year-old question and was cited in Carleson's 2006 Abel Prize.
 11. ✅ **Orthonormal bases of compactly supported wavelets**. Daubechies, Ingrid, 1988. _Communications on Pure and Applied Mathematics 41(7), 909-996_. `research · paper · origin`. [DOI 10.1002/cpa.3160410705](https://doi.org/10.1002/cpa.3160410705)
@@ -98,25 +98,25 @@ _Also linked, but not yet in the atlas:_ `complex-numbers`
    A science writer's clear account of how wavelets emerged from geophysics, quantum physics and pure harmonic analysis, with a gentle explanation of Fourier analysis first.
 13. **Mathematical Methods in the Physical Sciences**. Boas, Mary, 1966. _Wiley (3rd ed. 2006)_. `intro · textbook · textbook`. [link](https://archive.org/details/mathematicalmeth00boas) · ISBN [9780471044093](https://openlibrary.org/isbn/9780471044093)
    The standard one-volume toolkit of mathematics for physics students: series, matrices, vector calculus, Fourier methods and differential equations.
-14. **The multiplier problem for the ball**. Fefferman, Charles, 1971. _Annals of Mathematics_. `research · paper · origin`. [DOI 10.2307/1970864](https://doi.org/10.2307/1970864)
+14. ✅ **The multiplier problem for the ball**. Fefferman, Charles, 1971. _Annals of Mathematics_. `research · paper · origin`. [DOI 10.2307/1970864](https://doi.org/10.2307/1970864)
    Fefferman used Kakeya-set constructions to show the ball multiplier is unbounded, a surprise in Fourier analysis.
 15. ✅ **Wavelets and Operators**. Meyer, Yves, 1992. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511662294.012](https://doi.org/10.1017/cbo9780511662294.012)
    Meyer's theory of wavelets, which break signals into localised wiggles, behind JPEG2000 and the LIGO data analysis.
-16. **Differential Equations (video series)**. Sanderson, Grant, 2019. _3Blue1Brown (YouTube)_. `intro · video · learning`. [link](https://www.youtube.com/playlist?list=PLZHQObOWTQDNPOjrT6KVlfJuKtYTftqH6)
+16. ✅ **Differential Equations (video series)**. Sanderson, Grant, 2019. _3Blue1Brown (YouTube)_. `intro · video · learning`. [link](https://www.youtube.com/playlist?list=PLZHQObOWTQDNPOjrT6KVlfJuKtYTftqH6)
    Visual series on differential equations: phase space, the heat equation and Fourier series, and why exponentials of matrices matter.
-17. **3Blue1Brown: all lesson topics (website index)**. Sanderson, Grant, 2015. _3blue1brown.com_. `intro · video · learning`. [link](https://www.3blue1brown.com/topics)
+17. ✅ **3Blue1Brown: all lesson topics (website index)**. Sanderson, Grant, 2015. _3blue1brown.com_. `intro · video · learning`. [link](https://www.3blue1brown.com/topics)
    Index of all 3Blue1Brown lessons grouped by topic, including standalone classics on the Fourier transform, the Riemann zeta function, group theory and quantum mechanics.
-18. **Steve Brunton (YouTube channel: data-driven science, control, Fourier and differential equations)**. Brunton, Steven L., 2012. _University of Washington (YouTube)_. `undergrad · video · learning`. [link](https://www.youtube.com/@Eigensteve)
+18. 🔗 **Steve Brunton (YouTube channel: data-driven science, control, Fourier and differential equations)**. Brunton, Steven L., 2012. _University of Washington (YouTube)_. `undergrad · video · learning`. [link](https://www.youtube.com/@Eigensteve)
    Clear lecture series on the singular value decomposition, Fourier transforms, differential equations, control and machine learning for science.
-19. **8.03SC Physics III: Vibrations and Waves (Fall 2016)**. Lee, Yen-Jie, 2016. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/)
+19. ✅ **8.03SC Physics III: Vibrations and Waves (Fall 2016)**. Lee, Yen-Jie, 2016. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/)
    Oscillators, coupled oscillations, waves, interference and diffraction. Waves are the common language of sound, light and quantum mechanics, and this course teaches it.
-20. **18.03 Differential Equations (Spring 2010)**. Mattuck, Arthur; Miller, Haynes, 2010. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/)
+20. ✅ **18.03 Differential Equations (Spring 2010)**. Mattuck, Arthur; Miller, Haynes, 2010. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/)
    How to solve the equations that say how things change: oscillators, growth and decay, Laplace and Fourier methods. Almost every law of physics is written as a differential equation, so this course turns laws into predictions.
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **BetterExplained**. Azad, Kalid, 2007. _betterexplained.com_. `popular · lecture-notes · learning`. [link](https://betterexplained.com/)
-- **What's new (Terence Tao's research blog)**. Tao, Terence, 2007. _WordPress_. `research · lecture-notes · learning`. [link](https://terrytao.wordpress.com/)
+- 🔗 **BetterExplained**. Azad, Kalid, 2007. _betterexplained.com_. `popular · lecture-notes · learning`. [link](https://betterexplained.com/)
+- ✅ **What's new (Terence Tao's research blog)**. Tao, Terence, 2007. _WordPress_. `research · lecture-notes · learning`. [link](https://terrytao.wordpress.com/)
 
 </details>
 

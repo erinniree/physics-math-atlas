@@ -8,7 +8,7 @@ _Also known as:_ six degrees of separation, Watts-Strogatz model
 |---|---|---|---|---|
 | discovery | settled | ★★☆☆☆ | 1998 | Watts, Duncan J.; Strogatz, Steven H. |
 
-**Origin work:** [Collective dynamics of small-world networks](https://doi.org/10.1038/30918) (Watts and Strogatz, 1998)
+**Origin work:** ✅ [Collective dynamics of small-world networks](https://doi.org/10.1038/30918) (Watts and Strogatz, 1998)
 
 ## What it is
 
@@ -28,16 +28,16 @@ Watts and Strogatz (1998) explained the "six degrees" phenomenon and found it in
 
 ## MUST read/watch
 
-1. **Collective dynamics of small-world networks**. Watts, Duncan J.; Strogatz, Steven H., 1998. _Nature_. `research · paper · origin`. [DOI 10.1038/30918](https://doi.org/10.1038/30918)
+1. ✅ **Collective dynamics of small-world networks**. Watts, Duncan J.; Strogatz, Steven H., 1998. _Nature_. `research · paper · origin`. [DOI 10.1038/30918](https://doi.org/10.1038/30918)
    Shows that adding a few random shortcuts to a regular network makes everyone only a few steps apart ("six degrees of separation"). It launched network science across physics, biology and sociology.
-2. **Network Science**. Barabasi, Albert-Laszlo, 2016. _Cambridge University Press; free online at barabasi.com/networksciencebook_. `undergrad · textbook · textbook`. [link](http://barabasi.com/networksciencebook) · ISBN [9781107076266](https://openlibrary.org/isbn/9781107076266)
+2. ✅ **Network Science**. Barabasi, Albert-Laszlo, 2016. _Cambridge University Press; free online at barabasi.com/networksciencebook_. `undergrad · textbook · textbook`. [link](http://barabasi.com/networksciencebook) · ISBN [9781107076266](https://openlibrary.org/isbn/9781107076266)
    Free, richly illustrated introduction to network science: random graphs, small worlds, scale-free networks, robustness and spreading.
 
 ## SHOULD read/watch
 
-1. **The Structure and Function of Complex Networks**. Newman, M. E. J., 2003. _SIAM Review 45, 167_. `grad · survey · survey`. [DOI 10.1137/s003614450342480](https://doi.org/10.1137/s003614450342480)
+1. ✅ **The Structure and Function of Complex Networks**. Newman, M. E. J., 2003. _SIAM Review 45, 167_. `grad · survey · survey`. [DOI 10.1137/s003614450342480](https://doi.org/10.1137/s003614450342480)
    Widely used review of network measures, models and processes on networks.
-2. **Statistical mechanics of complex networks**. Albert, Reka; Barabasi, Albert-Laszlo, 2002. _Reviews of Modern Physics 74, 47_. `grad · survey · survey`. [DOI 10.1103/revmodphys.74.47](https://doi.org/10.1103/revmodphys.74.47)
+2. ✅ **Statistical mechanics of complex networks**. Albert, Reka; Barabasi, Albert-Laszlo, 2002. _Reviews of Modern Physics 74, 47_. `grad · survey · survey`. [DOI 10.1103/revmodphys.74.47](https://doi.org/10.1103/revmodphys.74.47)
    The founding review of network science from a statistical-physics viewpoint.
 3. **Networks: An Introduction**. Newman, M. E. J., 2010. _Oxford University Press_. `grad · textbook · textbook`
    Standard graduate textbook of network science: measures, models, and processes such as percolation and epidemics on networks.

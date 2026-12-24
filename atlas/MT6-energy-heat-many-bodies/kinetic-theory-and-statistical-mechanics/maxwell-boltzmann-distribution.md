@@ -38,7 +38,7 @@ Maxwell's 1860 result was the first law of physics stated as a probability distr
 
 ## SHOULD read/watch
 
-1. **On the dynamical theory of gases**. Maxwell, James Clerk, 1867. _Philosophical Transactions of the Royal Society 157, 49_. `research · paper · milestone`. [DOI 10.1098/rstl.1867.0004](https://doi.org/10.1098/rstl.1867.0004)
+1. ✅ **On the dynamical theory of gases**. Maxwell, James Clerk, 1867. _Philosophical Transactions of the Royal Society 157, 49_. `research · paper · milestone`. [DOI 10.1098/rstl.1867.0004](https://doi.org/10.1098/rstl.1867.0004)
    Maxwell's improved derivation of the velocity distribution from collisions and the transport equations, the direct model for Boltzmann's work.
 2. **Weitere Studien uber das Warmegleichgewicht unter Gasmolekulen**. Boltzmann, Ludwig, 1872. _Sitzungsberichte der Kaiserlichen Akademie der Wissenschaften Wien 66, 275-370; English in Brush, Kinetic Theory vol. 2_. `research · paper · origin`
    Introduces the Boltzmann transport equation and the H-theorem: collisions drive any gas toward the Maxwell distribution while a quantity H only decreases, a mechanical picture of the second law.

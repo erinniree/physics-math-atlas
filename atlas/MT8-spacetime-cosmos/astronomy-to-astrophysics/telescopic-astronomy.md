@@ -33,7 +33,7 @@ These observations showed the heavens are made of imperfect, Earth-like bodies a
 
 1. ✅ **Sidereus Nuncius (The Sidereal Messenger)**. Galilei, Galileo; Van Helden, Albert (translator), 1610. _Venice (Baglioni); English translation University of Chicago Press 1989_. `intro · historical-text · origin`. [link](https://www.gutenberg.org/ebooks/46036) · ISBN [9780226279022](https://openlibrary.org/isbn/9780226279022)
    Galileo's short report of what his telescope showed: mountains on the Moon, countless new stars and four moons circling Jupiter. It made the heavens look like a physical world and gave strong evidence against the Earth as the only centre of motion.
-2. **Stanford Encyclopedia of Philosophy: Galileo Galilei**. Miller, David Marshall, 2005. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/galileo/)
+2. ✅ **Stanford Encyclopedia of Philosophy: Galileo Galilei**. Miller, David Marshall, 2005. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/galileo/)
    Galileo's physics, astronomy, method and the Church controversy.
 
 ## SHOULD read/watch
@@ -42,13 +42,13 @@ These observations showed the heavens are made of imperfect, Earth-like bodies a
    Contains the famous 'ship' thought experiment: inside a smoothly moving ship below deck, no experiment can tell you are moving. This is the first statement of the principle of relativity that Einstein later extended to light.
 2. **The Cambridge Concise History of Astronomy**. Hoskin, Michael (editor), 1999. _Cambridge University Press_. `intro · book · survey`
    Authoritative short history of astronomy from prehistory to the 20th century.
-3. **MacTutor History of Mathematics: Galileo Galilei**. O'Connor, John J.; Robertson, Edmund F., 2002. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Galileo/)
+3. ✅ **MacTutor History of Mathematics: Galileo Galilei**. O'Connor, John J.; Robertson, Edmund F., 2002. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Galileo/)
    Galileo's mechanics, telescope and trial.
-4. **Galileo at Work: His Scientific Biography**. Drake, Stillman, 1978. _University of Chicago Press (Dover 1995)_. `undergrad · book · survey`. [link](https://archive.org/details/galileoatwork00stil)
+4. ✅ **Galileo at Work: His Scientific Biography**. Drake, Stillman, 1978. _University of Chicago Press (Dover 1995)_. `undergrad · book · survey`. [link](https://archive.org/details/galileoatwork00stil)
    The leading Galileo scholar reconstructs, from Galileo's working notes, how he actually discovered the law of fall and the parabolic path of projectiles.
-5. **Galileo's Daughter: A Historical Memoir of Science, Faith, and Love**. Sobel, Dava, 1999. _Walker_. `popular · popular-book · learning`. [link](https://archive.org/details/galileosdaughter00sobe)
+5. ✅ **Galileo's Daughter: A Historical Memoir of Science, Faith, and Love**. Sobel, Dava, 1999. _Walker_. `popular · popular-book · learning`. [link](https://archive.org/details/galileosdaughter00sobe)
    Galileo's life and trial told through his daughter's letters; an accessible way into the Copernican controversy.
-6. **Discoveries and Opinions of Galileo**. Drake, Stillman; Galilei, Galileo, 1957. _Doubleday Anchor_. `popular · book · learning`. [link](https://archive.org/details/discoveriesopini0000stil)
+6. ✅ **Discoveries and Opinions of Galileo**. Drake, Stillman; Galilei, Galileo, 1957. _Doubleday Anchor_. `popular · book · learning`. [link](https://archive.org/details/discoveriesopini0000stil)
    Translations of The Starry Messenger, the Letter to the Grand Duchess Christina on science and scripture, and The Assayer, with Drake's introductions: the standard reader for Galileo's own voice.
 
 ---

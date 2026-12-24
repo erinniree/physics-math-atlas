@@ -8,7 +8,7 @@ _Also known as:_ MBL, discrete time crystal, non-equilibrium phases, eigenstate 
 |---|---|---|---|---|
 | theory | active-research | ★★★★★ | 2006 | Basko, Denis; Aleiner, Igor; Altshuler, Boris; Wilczek, Frank |
 
-**Origin work:** [Metal-insulator transition in a weakly interacting many-electron system with localized single-particle states](https://doi.org/10.1016/j.aop.2005.11.014) (Basko et al., 2006)
+**Origin work:** ✅ [Metal-insulator transition in a weakly interacting many-electron system with localized single-particle states](https://doi.org/10.1016/j.aop.2005.11.014) (Basko et al., 2006)
 
 ## What it is
 
@@ -30,18 +30,18 @@ These ideas (2006 onward) question when statistical mechanics applies to quantum
 
 ## MUST read/watch
 
-1. **Metal-insulator transition in a weakly interacting many-electron system with localized single-particle states**. Basko, D. M.; Aleiner, I. L.; Altshuler, B. L., 2006. _Annals of Physics 321, 1126_. `research · paper · origin`. [DOI 10.1016/j.aop.2005.11.014](https://doi.org/10.1016/j.aop.2005.11.014)
+1. ✅ **Metal-insulator transition in a weakly interacting many-electron system with localized single-particle states**. Basko, D. M.; Aleiner, I. L.; Altshuler, B. L., 2006. _Annals of Physics 321, 1126_. `research · paper · origin`. [DOI 10.1016/j.aop.2005.11.014](https://doi.org/10.1016/j.aop.2005.11.014)
    Argues that interacting quantum systems with strong disorder can fail to thermalize at all (many-body localization), a key exception to eigenstate thermalization.
-2. **Colloquium: Many-body localization, thermalization, and entanglement**. Abanin, Dmitry A.; Altman, Ehud; Bloch, Immanuel et al., 2019. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.91.021001](https://doi.org/10.1103/revmodphys.91.021001)
+2. ✅ **Colloquium: Many-body localization, thermalization, and entanglement**. Abanin, Dmitry A.; Altman, Ehud; Bloch, Immanuel et al., 2019. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.91.021001](https://doi.org/10.1103/revmodphys.91.021001)
    Standard review of many-body localization and how quantum systems do or do not thermalize.
 
 ## SHOULD read/watch
 
-1. **Quantum Time Crystals**. Wilczek, Frank, 2012. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.109.160401](https://doi.org/10.1103/physrevlett.109.160401)
+1. ✅ **Quantum Time Crystals**. Wilczek, Frank, 2012. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.109.160401](https://doi.org/10.1103/physrevlett.109.160401)
    Asks whether matter can spontaneously break time-translation symmetry, repeating in time as crystals repeat in space; the original equilibrium version was later ruled out, but driven versions exist.
-2. **Observation of a discrete time crystal**. Zhang, J.; Hess, P. W.; Kyprianidis, A. et al., 2017. _Nature_. `research · paper · milestone`. [DOI 10.1038/nature21413](https://doi.org/10.1038/nature21413)
+2. ✅ **Observation of a discrete time crystal**. Zhang, J.; Hess, P. W.; Kyprianidis, A. et al., 2017. _Nature_. `research · paper · milestone`. [DOI 10.1038/nature21413](https://doi.org/10.1038/nature21413)
    Trapped-ion chain under periodic kicks responds at twice the drive period, a discrete time crystal.
-3. **Observation of discrete time-crystalline order in a disordered dipolar many-body system**. Choi, Soonwon; Choi, Joonhee; Landig, Renate et al., 2017. _Nature_. `research · paper · milestone`. [DOI 10.1038/nature21426](https://doi.org/10.1038/nature21426)
+3. ✅ **Observation of discrete time-crystalline order in a disordered dipolar many-body system**. Choi, Soonwon; Choi, Joonhee; Landig, Renate et al., 2017. _Nature_. `research · paper · milestone`. [DOI 10.1038/nature21426](https://doi.org/10.1038/nature21426)
    Independent time-crystal observation in diamond defect spins.
 4. **Time Crystals!**. PBS Space Time, 2017. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=5l1KxgHH2Ek)
    Explains Wilczek's time-crystal idea and the 2016-17 driven experiments that realised discrete time crystals.

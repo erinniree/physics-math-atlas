@@ -38,7 +38,7 @@ From Gilbert's amber to Gray's conduction experiments and Franklin's lightning k
 
 ## SHOULD read/watch
 
-1. **A Letter Containing Several Experiments Concerning Electricity**. Gray, Stephen, 1731. _Philosophical Transactions of the Royal Society of London_. `research · historical-text · origin`. [DOI 10.1098/rstl.1731.0005](https://doi.org/10.1098/rstl.1731.0005)
+1. ✅ **A Letter Containing Several Experiments Concerning Electricity**. Gray, Stephen, 1731. _Philosophical Transactions of the Royal Society of London_. `research · historical-text · origin`. [DOI 10.1098/rstl.1731.0005](https://doi.org/10.1098/rstl.1731.0005)
    Gray shows electricity can be conducted along threads over long distances, separating conductors from insulators.
 2. 🔗 **Experimental Researches in Electricity (collected, 3 vols.)**. Faraday, Michael, 1839. _Richard and John Edward Taylor, London_. `intro · historical-text · origin`. [link](https://archive.org/details/in.ernet.dli.2015.500031)
    Faraday's collected laboratory series (1831-1855): induction, electrochemistry, dielectrics, diamagnetism and the lines-of-force picture, written almost without mathematics.

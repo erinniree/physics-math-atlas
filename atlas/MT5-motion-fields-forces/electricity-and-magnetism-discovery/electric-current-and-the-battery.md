@@ -36,7 +36,7 @@ Galvani's twitching frog legs and Volta's reply gave physicists steady currents 
 
 ## SHOULD read/watch
 
-1. **De viribus electricitatis in motu musculari commentarius**. Galvani, Luigi, 1791. _Bologna_. `intro · historical-text · origin`. [link](https://archive.org/details/AloysiiGalvaniD00Galv)
+1. ✅ **De viribus electricitatis in motu musculari commentarius**. Galvani, Luigi, 1791. _Bologna_. `intro · historical-text · origin`. [link](https://archive.org/details/AloysiiGalvaniD00Galv)
    Galvani's frog-leg experiments suggesting 'animal electricity'; Volta's rival explanation led to the battery.
 2. **A History of the Theories of Aether and Electricity**. Whittaker, Edmund T., 1910. _Longmans, Green (enlarged 2 vols. 1951-1953)_. `grad · book · survey`. [link](https://openlibrary.org/works/OL1317804W)
    The classic, detailed history of electricity, magnetism and optics from Descartes to the electron and relativity; still the standard reference (its later volume's treatment of Einstein is famously controversial).

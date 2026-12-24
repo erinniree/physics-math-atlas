@@ -41,22 +41,22 @@ Hamming (1950), Golay (1949) and Reed-Solomon (1960) answered Shannon's 1948 pro
    Introduces Reed-Solomon codes, built from polynomials over finite fields, that can repair bursts of errors. They protect CDs, DVDs, QR codes and deep-space signals.
 3. **The Theory of Error-Correcting Codes**. MacWilliams, F. Jessie; Sloane, Neil J. A., 1977. _North-Holland_. `grad · textbook · textbook`
    The classic encyclopaedic reference of algebraic coding theory.
-4. **Information Theory, Inference, and Learning Algorithms**. MacKay, David J. C., 2003. _Cambridge University Press (free online)_. `grad · textbook · textbook`. [link](http://www.inference.phy.cam.ac.uk/mackay/itila/) · ISBN [9780521642989](https://openlibrary.org/isbn/9780521642989)
-   A lively, free textbook that teaches information theory, coding and Bayesian inference together, showing they are one subject; with MacKay's recorded Cambridge lectures.
+4. ✅ **Information Theory, Inference, and Learning Algorithms**. MacKay, David J. C., 2003. _Cambridge University Press (free online)_. `grad · textbook · textbook`. [link](http://www.inference.phy.cam.ac.uk/mackay/itila/) · ISBN [9780521642989](https://openlibrary.org/isbn/9780521642989)
+   A free, beautifully written textbook covering Shannon's source and channel coding theorems, relative entropy, LDPC and turbo codes, and Monte Carlo methods including MCMC.
 
 ## SHOULD read/watch
 
-1. **Notes on digital coding**. Golay, Marcel J. E., 1949. _Proceedings of the IRE (Correspondence)_. `research · paper · origin`. [DOI 10.1109/jrproc.1949.233620](https://doi.org/10.1109/jrproc.1949.233620)
+1. ⚠️ **Notes on digital coding**. Golay, Marcel J. E., 1949. _Proceedings of the IRE (Correspondence)_. `research · paper · origin`. [DOI 10.1109/jrproc.1949.233620](https://doi.org/10.1109/jrproc.1949.233620)
    A half-page note introducing the perfect Golay codes, later used on the Voyager probes and tied to remarkable symmetric structures (the Leech lattice, sporadic groups).
 2. ✅ **A Mathematical Theory of Communication**. Shannon, Claude E., 1948. _Bell System Technical Journal_. `undergrad · paper · origin`. [DOI 10.1002/j.1538-7305.1948.tb01338.x](https://doi.org/10.1002/j.1538-7305.1948.tb01338.x)
    Founded information theory: it defines information as reduction of uncertainty, measures it in bits (entropy), and proves that data can be compressed down to its entropy and sent reliably over a noisy channel at any rate below its capacity. Almost all of digital communication rests on it.
-3. **Essential Coding Theory**. Guruswami, Venkatesan; Rudra, Atri; Sudan, Madhu, 2023. _free online book (University at Buffalo)_. `grad · textbook · textbook`. [link](https://cse.buffalo.edu/faculty/atri/courses/coding-theory/book/)
+3. ✅ **Essential Coding Theory**. Guruswami, Venkatesan; Rudra, Atri; Sudan, Madhu, 2023. _free online book (University at Buffalo)_. `grad · textbook · textbook`. [link](https://cse.buffalo.edu/faculty/atri/courses/coding-theory/book/)
    A free modern coding theory text written from the computer-science side, including list decoding and codes in complexity.
-4. **But what are Hamming codes? The origin of error correction**. 3Blue1Brown (Sanderson, Grant), 2020. _YouTube_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=X8jsijhllIA)
+4. ✅ **But what are Hamming codes? The origin of error correction**. 3Blue1Brown (Sanderson, Grant), 2020. _YouTube_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=X8jsijhllIA)
    A clear animated explanation of how Hamming codes locate and fix a flipped bit, with the history behind them.
-5. **Low-density parity-check codes**. Gallager, Robert G., 1962. _IRE Transactions on Information Theory_. `research · paper · origin`. [DOI 10.1109/tit.1962.1057683](https://doi.org/10.1109/tit.1962.1057683)
+5. ✅ **Low-density parity-check codes**. Gallager, Robert G., 1962. _IRE Transactions on Information Theory_. `research · paper · origin`. [DOI 10.1109/tit.1962.1057683](https://doi.org/10.1109/tit.1962.1057683)
    Introduces LDPC codes, defined by sparse networks of parity checks and decoded by passing messages. Forgotten for 30 years, they were rediscovered and now come close to Shannon's limit in Wi-Fi and 5G.
-6. **Channel Polarization: A Method for Constructing Capacity-Achieving Codes for Symmetric Binary-Input Memoryless Channels**. Arıkan, Erdal, 2009. _IEEE Transactions on Information Theory_. `research · paper · milestone`. [DOI 10.1109/tit.2009.2021379](https://doi.org/10.1109/tit.2009.2021379)
+6. ✅ **Channel Polarization: A Method for Constructing Capacity-Achieving Codes for Symmetric Binary-Input Memoryless Channels**. Arıkan, Erdal, 2009. _IEEE Transactions on Information Theory_. `research · paper · milestone`. [DOI 10.1109/tit.2009.2021379](https://doi.org/10.1109/tit.2009.2021379)
    Polar codes: the first explicit codes provably reaching Shannon capacity with efficient decoding; adopted in the 5G standard (Shannon Award 2018).
 7. **Elements of Information Theory**. Cover, Thomas M.; Thomas, Joy A., 1991. _Wiley_. `grad · textbook · textbook`. [link](https://archive.org/details/elementsofinform0000cove) · ISBN [9780471062592](https://openlibrary.org/isbn/9780471062592)
    The standard textbook of information theory: entropy, data compression, channel capacity, rate-distortion, network information theory and links to statistics and gambling.

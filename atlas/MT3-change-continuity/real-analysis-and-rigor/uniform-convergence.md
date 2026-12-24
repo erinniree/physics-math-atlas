@@ -32,7 +32,7 @@ Cauchy wrongly claimed in 1821 that any convergent series of continuous function
 1. **Principles of Mathematical Analysis (3rd ed.)**. Rudin, Walter, 1976. _McGraw-Hill (1st ed. 1953)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0052.05301) · ISBN [9780070542358](https://openlibrary.org/isbn/9780070542358)
    'Baby Rudin', the terse, elegant standard of undergraduate real analysis worldwide: real numbers, metric spaces, continuity, series, the Riemann-Stieltjes integral and uniform convergence.
 2. **A Radical Approach to Real Analysis**. Bressoud, David M., 1994. _Mathematical Association of America_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL14861748W) · ISBN [9780883857014](https://openlibrary.org/isbn/9780883857014)
-   Starts from the crisis Fourier series created in 1807 and develops real analysis as the answer to it; the best book for seeing why analysis looks the way it does.
+   Teaches real analysis through the crises that forced it, Fourier series that broke the old calculus, and shows how Cauchy, Dirichlet, Riemann and Weierstrass rebuilt calculus on precise statements about numbers.
 
 ## SHOULD read/watch
 
@@ -42,7 +42,7 @@ Cauchy wrongly claimed in 1821 that any convergent series of continuous function
    Builds the number systems from scratch (natural numbers, integers, rationals, reals) and then develops analysis carefully; ideal for a reader who wants to see every foundation laid.
 3. **Analysis by Its History**. Hairer, Ernst; Wanner, Gerhard, 1996. _Springer (Undergraduate Texts in Mathematics)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL3744331W) · ISBN [9780387770314](https://openlibrary.org/isbn/9780387770314)
    Teaches real analysis in historical order, with original figures and problems from Newton, Euler and Cauchy, so the reader sees why each rigorous definition was needed.
-4. **18.100A Real Analysis (Fall 2020)**. Rodriguez, Casey, 2020. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/)
+4. ✅ **18.100A Real Analysis (Fall 2020)**. Rodriguez, Casey, 2020. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/)
    Full video course on the rigorous foundations of calculus: real numbers, sequences, continuity, derivatives and integrals proved from scratch. This is where students learn to write proofs and see why calculus actually works.
 
 ---

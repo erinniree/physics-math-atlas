@@ -39,7 +39,7 @@ After Lagrange showed that permuting roots is the key, Ruffini (1799) and Abel (
 
 ## SHOULD read/watch
 
-1. **Teoria generale delle equazioni, in cui si dimostra impossibile la soluzione algebraica delle equazioni generali di grado superiore al quarto**. Ruffini, Paolo, 1799. _Bologna: S. Tommaso d'Aquino_. `research · historical-text · origin`. [link](https://archive.org/details/teoriageneraled00ruffgoog)
+1. ✅ **Teoria generale delle equazioni, in cui si dimostra impossibile la soluzione algebraica delle equazioni generali di grado superiore al quarto**. Ruffini, Paolo, 1799. _Bologna: S. Tommaso d'Aquino_. `research · historical-text · origin`. [link](https://archive.org/details/teoriageneraled00ruffgoog)
    The first (incomplete) proof that the general quintic cannot be solved by radicals; with Abel's later fix the result is called the Abel-Ruffini theorem.
 2. **Mémoire sur les équations algébriques, où l'on démontre l'impossibilité de la résolution de l'équation générale du cinquième degré**. Abel, Niels Henrik, 1824. _Christiania: Grøndahl (self-published pamphlet)_. `research · historical-text · origin`
    Abel's six-page self-published pamphlet with the first essentially complete proof that the quintic is unsolvable by radicals; superseded by his 1826 Crelle paper.

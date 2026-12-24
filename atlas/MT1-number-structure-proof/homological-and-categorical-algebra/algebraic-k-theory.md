@@ -8,7 +8,7 @@ _Also known as:_ algebraic K-theory, topological K-theory, Grothendieck group
 |---|---|---|---|---|
 | theory | active-research | ★★★★★ | 1957 | Grothendieck, Alexander; Atiyah, Michael F.; Hirzebruch, Friedrich; Quillen, Daniel |
 
-**Origin work:** [Le théorème de Riemann-Roch](https://doi.org/10.24033/bsmf.1500) (Borel and Serre, 1958)
+**Origin work:** ✅ [Le théorème de Riemann-Roch](https://doi.org/10.24033/bsmf.1500) (Borel and Serre, 1958)
 
 ## What it is
 
@@ -41,10 +41,12 @@ Grothendieck introduced K(X) for his Riemann-Roch theorem (1957), Atiyah and Hir
 
 ## SHOULD read/watch
 
-1. **Le théorème de Riemann-Roch**. Borel, Armand; Serre, Jean-Pierre, 1958. _Bulletin de la Société Mathématique de France 86_. `research · paper · origin`. [DOI 10.24033/bsmf.1500](https://doi.org/10.24033/bsmf.1500)
+1. ✅ **Le théorème de Riemann-Roch**. Borel, Armand; Serre, Jean-Pierre, 1958. _Bulletin de la Société Mathématique de France 86_. `research · paper · origin`. [DOI 10.24033/bsmf.1500](https://doi.org/10.24033/bsmf.1500)
    The first published account of Grothendieck's sweeping generalisation of Riemann-Roch to maps between varieties, introducing K-theory along the way.
-2. **The K-book: An Introduction to Algebraic K-theory**. Weibel, Charles A., 2013. _American Mathematical Society (Graduate Studies in Mathematics 145); chapters free on author's site_. `grad · textbook · textbook`. [link](https://sites.math.rutgers.edu/~weibel/Kbook.html)
-   The modern graduate textbook on algebraic K-theory, from K0 of rings up to Quillen's higher K-theory and its links to number theory.
+2. ✅ **The K-book: An Introduction to Algebraic K-theory**. Weibel, Charles A., 2013. _American Mathematical Society (free author version)_. `grad · textbook · textbook`. [link](https://sites.math.rutgers.edu/~weibel/Kbook.html)
+   The standard modern textbook on algebraic K-theory, starting from projective modules and vector bundles and building to higher K-groups; the author makes it freely available.
+3. **What’s so cool about K-theory?**. Math-life balance, 2023. _YouTube_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=swAVTQQS5MA)
+   A motivational overview of what K-theory measures and why it shows up in topology, algebra and number theory.
 
 ---
 

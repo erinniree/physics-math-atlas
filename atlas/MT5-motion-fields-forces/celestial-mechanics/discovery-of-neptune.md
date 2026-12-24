@@ -31,7 +31,7 @@ It was the most dramatic confirmation of Newton's gravity: a planet found with p
 
 1. 🔗 **Recherches sur les mouvements d'Uranus (and subsequent notes on the position of the new planet)**. Le Verrier, Urbain, 1846. _Comptes rendus de l'Académie des sciences 22-23 (June-October 1846)_. `undergrad · paper · origin`. [link](https://academie-sciences.fr/pdf/dossiers/ama/images/CR_LeVerrier_P38.pdf)
    From small unexplained wobbles in Uranus's orbit, Le Verrier calculated where an unseen planet must be; Galle found Neptune within one degree of the prediction on 23 September 1846, the greatest triumph of Newtonian mechanics.
-2. **From Le Verrier's first works to the discovery of Neptune**. Laskar, Jacques, 2017. _Comptes Rendus Physique 18_. `undergrad · paper · survey`. [link](https://comptes-rendus.academie-sciences.fr/physique/item/10.1016/j.crhy.2017.10.011.pdf) · [DOI 10.1016/j.crhy.2017.10.011](https://doi.org/10.1016/j.crhy.2017.10.011)
+2. ⚠️ **From Le Verrier's first works to the discovery of Neptune**. Laskar, Jacques, 2017. _Comptes Rendus Physique 18_. `undergrad · paper · survey`. [link](https://comptes-rendus.academie-sciences.fr/physique/item/10.1016/j.crhy.2017.10.011.pdf) · [DOI 10.1016/j.crhy.2017.10.011](https://doi.org/10.1016/j.crhy.2017.10.011)
    A modern history by the leading expert on solar-system chaos, explaining Le Verrier's perturbation calculations and how they led to Neptune.
 
 ## SHOULD read/watch

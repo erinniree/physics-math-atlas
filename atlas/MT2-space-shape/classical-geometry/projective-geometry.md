@@ -33,16 +33,16 @@ Born from Renaissance perspective drawing (Desargues) and made systematic by Pon
 
 1. ✅ **Traite des proprietes projectives des figures**. Poncelet, Jean-Victor, 1822. _Bachelier, Paris_. `undergrad · historical-text · origin`. [link](https://fr.wikisource.org/wiki/Auteur:Jean-Victor_Poncelet)
    Conceived while Poncelet was a prisoner of war in Russia, this treatise founded projective geometry as a subject: properties of figures preserved by projection, points at infinity, and the principle of continuity and duality.
-2. **Introduction to Geometry**. Coxeter, H. S. M., 1961. _John Wiley and Sons (2nd ed. 1969)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/3155900)
+2. 🔒 **Introduction to Geometry**. Coxeter, H. S. M., 1961. _John Wiley and Sons (2nd ed. 1969)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/3155900)
    A wide-ranging tour of classical geometry (triangles, symmetry groups, tilings, polyhedra, projective, affine and hyperbolic geometry) by the 20th century's great classical geometer. A rich source of beautiful geometry beyond school.
 
 ## SHOULD read/watch
 
 1. ✅ **Mathematics and Its History**. Stillwell, John, 1989. _Springer, Undergraduate Texts in Mathematics (2nd ed. 2002, 3rd ed. 2010)_. `undergrad · book · learning`. [link](https://zbmath.org/1683527) · [DOI 10.1007/978-1-4419-6053-5](https://doi.org/10.1007/978-1-4419-6053-5) · ISBN [9780387953366](https://openlibrary.org/isbn/9780387953366)
-   Textbook that teaches real mathematics through its history, starting from Pythagorean triples, Greek geometry and Diophantus and moving to modern topics; ideal for a learner who wants to do the maths, not only read about it.
+   A history told through the mathematics itself: Greek exhaustion and Eudoxus, Pell's equation in Greece and India, cubic equations, the birth of calculus from tangent and area problems, elliptic and abelian integrals, and the later push for rigour.
 2. ✅ **A comparative review of recent researches in geometry (Erlangen Programme, English translation of the 1872 Vergleichende Betrachtungen)**. Klein, Felix, 1893. _Bulletin of the New York Mathematical Society 2(10)_. `undergrad · historical-text · origin`. [DOI 10.1090/s0002-9904-1893-00147-x](https://doi.org/10.1090/s0002-9904-1893-00147-x) · [arXiv:0807.3161](https://arxiv.org/abs/0807.3161)
    Klein proposed that a geometry is defined by its group of symmetries: Euclidean geometry studies what rigid motions preserve, projective geometry what projections preserve, and so on. This organised the zoo of 19th-century geometries into one family and made symmetry groups the central idea of geometry and later of physics.
-3. **Worlds Out of Nothing: A Course in the History of Geometry in the 19th Century**. Gray, Jeremy, 2007. _Springer Undergraduate Mathematics Series (2nd ed. 2011)_. `undergrad · book · survey`. [DOI 10.1007/978-1-84628-633-9](https://doi.org/10.1007/978-1-84628-633-9) · ISBN [9781846286322](https://openlibrary.org/isbn/9781846286322)
+3. ✅ **Worlds Out of Nothing: A Course in the History of Geometry in the 19th Century**. Gray, Jeremy, 2007. _Springer Undergraduate Mathematics Series (2nd ed. 2011)_. `undergrad · book · survey`. [DOI 10.1007/978-1-84628-633-9](https://doi.org/10.1007/978-1-84628-633-9) · ISBN [9781846286322](https://openlibrary.org/isbn/9781846286322)
    A historian's course on how projective and non-Euclidean geometry, Riemann's ideas and Klein's programme transformed geometry in the 1800s, with translated source extracts.
 
 ---

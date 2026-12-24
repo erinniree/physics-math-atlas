@@ -35,7 +35,7 @@ Riemann's 1857 idea turned algebraic functions into geometry and topology, intro
 
 1. 🔒 **Theorie der Abel'schen Functionen**. Riemann, Bernhard, 1857. _Journal für die reine und angewandte Mathematik 54, 115-155_. `research · historical-text · origin`. [link](https://eudml.org/doc/147699)
    Riemann treats algebraic functions as living on surfaces (Riemann surfaces), introduces the genus as the key invariant and proves the inequality half of Riemann-Roch. It is the birth of the geometric view of algebraic curves.
-2. 🔗 **Complex Algebraic Curves (LMS Student Texts 23)**. Kirwan, Frances, 1992. _Cambridge University Press_. `undergrad · textbook · learning`. [link](https://www.cambridge.org/core/books/complex-algebraic-curves/1DA895ACD18127789DC05F212A8330E7) · ISBN [9780521423533](https://openlibrary.org/isbn/9780521423533)
+2. **Complex Algebraic Curves (LMS Student Texts 23)**. Kirwan, Frances, 1992. _Cambridge University Press_. `undergrad · textbook · learning`. [link](https://www.cambridge.org/core/books/complex-algebraic-curves/1DA895ACD18127789DC05F212A8330E7) · ISBN [9780521423533](https://openlibrary.org/isbn/9780521423533)
    An undergraduate introduction showing how a complex curve is a surface with holes, with the degree-genus formula and Riemann-Roch.
 
 ## SHOULD read/watch
@@ -44,7 +44,7 @@ Riemann's 1857 idea turned algebraic functions into geometry and topology, intro
    The complex-analytic approach to algebraic geometry: Kähler manifolds, Hodge theory, Riemann surfaces and Jacobians, algebraic surfaces, residues. The standard reference for the transcendental side of the subject.
 2. **Riemann Surfaces**. Donaldson, Simon, 2011. _Oxford University Press (Oxford Graduate Texts in Mathematics 22)_. `grad · textbook · textbook`
    A Fields medallist's concise modern course on Riemann surfaces, emphasising analysis and the uniformisation theorem.
-3. **Simple geodesics and Weil-Petersson volumes of moduli spaces of bordered Riemann surfaces**. Mirzakhani, Maryam, 2007. _Inventiones Mathematicae_. `research · paper · origin`. [DOI 10.1007/s00222-006-0013-2](https://doi.org/10.1007/s00222-006-0013-2)
+3. ✅ **Simple geodesics and Weil-Petersson volumes of moduli spaces of bordered Riemann surfaces**. Mirzakhani, Maryam, 2007. _Inventiones Mathematicae_. `research · paper · origin`. [DOI 10.1007/s00222-006-0013-2](https://doi.org/10.1007/s00222-006-0013-2)
    Computes volumes of moduli spaces by a recursion and gives a new proof of Witten's conjecture; cited for Mirzakhani's 2014 Fields Medal.
 4. ✅ **Zur Theorie der Überlagerungsflächen**. Ahlfors, Lars, 1935. _Acta Mathematica_. `research · paper · origin`. [DOI 10.1007/bf02420945](https://doi.org/10.1007/bf02420945)
    Ahlfors gave a geometric theory of covering surfaces that explained Nevanlinna's theory of how often complex functions take each value; cited for the first Fields Medal.

@@ -6,7 +6,7 @@
 
 This top layer steps back from single ideas. It collects the great unifications (when two things that looked different turned out to be one), the famous lists of open problems that steered whole eras (Hilbert's 23 problems, the Clay Millennium Prizes), and the debates about method and meaning: why mathematics describes nature so well, what makes a good proof or a good theory, and how science changes. Read it to see the whole map at once.
 
-3 topics · 31 concepts · 59 MUST works · 96 SHOULD works
+3 topics · 31 concepts · 59 MUST works · 112 SHOULD works
 
 ## How its topics connect
 

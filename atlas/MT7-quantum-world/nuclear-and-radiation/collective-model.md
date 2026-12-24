@@ -8,7 +8,7 @@ _Also known as:_ deformed nuclei, nuclear rotation and vibration, Bohr-Mottelson
 |---|---|---|---|---|
 | theory | settled | ★★★★☆ | 1950 | Rainwater, James; Bohr, Aage; Mottelson, Ben |
 
-**Origin work:** [Nuclear Energy Level Argument for a Spheroidal Nuclear Model](https://doi.org/10.1103/PhysRev.79.432) (Rainwater, 1950)
+**Origin work:** ✅ [Nuclear Energy Level Argument for a Spheroidal Nuclear Model](https://doi.org/10.1103/PhysRev.79.432) (Rainwater, 1950)
 
 ## What it is
 
@@ -29,7 +29,7 @@ Rainwater, Aage Bohr and Mottelson (Nobel 1975) reconciled the liquid-drop and s
 
 ## MUST read/watch
 
-1. **Nuclear Energy Level Argument for a Spheroidal Nuclear Model**. Rainwater, James, 1950. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.79.432](https://doi.org/10.1103/physrev.79.432)
+1. ✅ **Nuclear Energy Level Argument for a Spheroidal Nuclear Model**. Rainwater, James, 1950. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.79.432](https://doi.org/10.1103/physrev.79.432)
    Argues that many nuclei are not spherical but squashed or stretched, uniting the shell and liquid-drop pictures.
 2. **Nuclear Structure (Vol. I: Single-Particle Motion, 1969; Vol. II: Nuclear Deformations, 1975)**. Bohr, Aage; Mottelson, Ben R., 1969. _W. A. Benjamin_. `research · textbook · textbook`
    The monumental treatise by the founders of the collective model, uniting single-particle and collective motion in nuclei.

@@ -8,7 +8,7 @@ _Also known as:_ Vicsek model, self-propelled particles
 |---|---|---|---|---|
 | theory | active-research | ★★★★☆ | 1995 | Vicsek, Tamas; Toner, John; Tu, Yuhai; Ramaswamy, Sriram; Marchetti, M. Cristina |
 
-**Origin work:** [Novel Type of Phase Transition in a System of Self-Driven Particles](https://doi.org/10.1103/PhysRevLett.75.1226) (Vicsek et al., 1995)
+**Origin work:** ✅ [Novel Type of Phase Transition in a System of Self-Driven Particles](https://doi.org/10.1103/PhysRevLett.75.1226) (Vicsek et al., 1995)
 
 ## What it is
 
@@ -33,16 +33,18 @@ _Nothing listed yet._
 
 ## MUST read/watch
 
-1. **Novel Type of Phase Transition in a System of Self-Driven Particles**. Vicsek, Tamas; Czirok, Andras; Ben-Jacob, Eshel et al., 1995. _Physical Review Letters 75, 1226_. `research · paper · origin`. [DOI 10.1103/physrevlett.75.1226](https://doi.org/10.1103/physrevlett.75.1226)
+1. ✅ **Novel Type of Phase Transition in a System of Self-Driven Particles**. Vicsek, Tamas; Czirok, Andras; Ben-Jacob, Eshel et al., 1995. _Physical Review Letters 75, 1226_. `research · paper · origin`. [DOI 10.1103/physrevlett.75.1226](https://doi.org/10.1103/physrevlett.75.1226)
    Simple model of self-propelled particles that align with neighbours; at low noise they flock, an ordering transition in a system far from equilibrium.
-2. **Hydrodynamics of soft active matter**. Marchetti, M. C.; Joanny, J. F.; Ramaswamy, S. et al., 2013. _Reviews of Modern Physics 85, 1143_. `research · survey · survey`. [DOI 10.1103/revmodphys.85.1143](https://doi.org/10.1103/revmodphys.85.1143)
+2. ✅ **Hydrodynamics of soft active matter**. Marchetti, M. C.; Joanny, J. F.; Ramaswamy, S. et al., 2013. _Reviews of Modern Physics 85, 1143_. `research · survey · survey`. [DOI 10.1103/revmodphys.85.1143](https://doi.org/10.1103/revmodphys.85.1143)
    Standard review of active matter: bacteria, cells and flocks treated as fluids whose parts burn energy to move.
 
 ## SHOULD read/watch
 
-1. **Long-Range Order in a Two-Dimensional Dynamical XY Model: How Birds Fly Together**. Toner, John; Tu, Yuhai, 1995. _Physical Review Letters 75, 4326_. `research · paper · origin`. [DOI 10.1103/physrevlett.75.4326](https://doi.org/10.1103/physrevlett.75.4326)
+1. ✅ **Long-Range Order in a Two-Dimensional Dynamical XY Model: How Birds Fly Together**. Toner, John; Tu, Yuhai, 1995. _Physical Review Letters 75, 4326_. `research · paper · origin`. [DOI 10.1103/physrevlett.75.4326](https://doi.org/10.1103/physrevlett.75.4326)
    Hydrodynamic theory of flocks explaining why moving birds can align over long distances in two dimensions, something forbidden for equilibrium magnets by the Mermin-Wagner theorem.
-2. **The Physics of Flocking - KITP Public Lecture by Cristina Marchetti**. Marchetti, Cristina, 2018. _YouTube (Kavli Institute for Theoretical Physics)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=TKj-9yFuyeA)
+2. **In a Flight of Starlings: The Wonders of Complex Systems**. Parisi, Giorgio, 2023. _Penguin Press_. `popular · popular-book · learning`
+   The 2021 Nobel laureate's short memoir-cum-explainer on starling flocks, spin glasses and disordered systems.
+3. **The Physics of Flocking - KITP Public Lecture by Cristina Marchetti**. Marchetti, Cristina, 2018. _YouTube (Kavli Institute for Theoretical Physics)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=TKj-9yFuyeA)
    Public lecture on active matter: how birds, bacteria and self-propelled particles form flocks and new phases.
 
 ---

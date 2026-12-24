@@ -37,7 +37,7 @@ The scheme predicted the omega-minus particle (found 1964) and led to the quark 
 
 ## SHOULD read/watch
 
-1. **Derivation of strong interactions from a gauge invariance**. Ne'eman, Yuval, 1961. _Nuclear Physics_. `research · paper · origin`. [link](https://doi.org/10.1016/0029-5582%2861%2990134-1) · [DOI 10.1016/0029-5582(61)90134-1](https://doi.org/10.1016/0029-5582%2861%2990134-1)
+1. ✅ **Derivation of strong interactions from a gauge invariance**. Ne'eman, Yuval, 1961. _Nuclear Physics_. `research · paper · origin`. [link](https://doi.org/10.1016/0029-5582%2861%2990134-1) · [DOI 10.1016/0029-5582(61)90134-1](https://doi.org/10.1016/0029-5582%2861%2990134-1)
    Independently of Gell-Mann, organised the hadrons using the symmetry group SU(3), the 'eightfold way'.
 2. **Group Theory in a Nutshell for Physicists**. Zee, A., 2016. _Princeton University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL17929814W) · ISBN [9780691162690](https://openlibrary.org/isbn/9780691162690)
    A lively, intuitive physics-first tour of finite and Lie groups and their representations, ending with the Standard Model and grand unification.

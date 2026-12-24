@@ -32,14 +32,14 @@ Conditioning is how probability handles information; it is the engine of Bayes' 
 
 ## MUST read/watch
 
-1. **Introduction to Probability (2nd edition)**. Blitzstein, Joseph K.; Hwang, Jessica, 2019. _Chapman and Hall/CRC (free online edition)_. `undergrad · textbook · textbook`. [link](http://probabilitybook.net)
+1. 🔗 **Introduction to Probability (2nd edition)**. Blitzstein, Joseph K.; Hwang, Jessica, 2019. _Chapman and Hall/CRC (free online edition)_. `undergrad · textbook · textbook`. [link](http://probabilitybook.net)
    The textbook for Harvard's popular Stat 110 course, with free lecture videos and a free book; builds strong probabilistic intuition through stories.
-2. **Statistics 110: Probability (Harvard), lecture videos and handouts**. Blitzstein, Joseph K., 2013. _Harvard University / YouTube_. `undergrad · course · learning`. [link](https://stat110.hsites.harvard.edu/)
+2. ✅ **Statistics 110: Probability (Harvard), lecture videos and handouts**. Blitzstein, Joseph K., 2013. _Harvard University / YouTube_. `undergrad · course · learning`. [link](https://stat110.hsites.harvard.edu/)
    A famous free course of 34 recorded lectures covering counting, conditioning, random variables, the main distributions, limit theorems and Markov chains, with strong stories and problem-solving.
 
 ## SHOULD read/watch
 
-1. **MIT 6.041SC Probabilistic Systems Analysis and Applied Probability (OCW Scholar)**. Tsitsiklis, John N., 2013. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/)
+1. ✅ **MIT 6.041SC Probabilistic Systems Analysis and Applied Probability (OCW Scholar)**. Tsitsiklis, John N., 2013. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/)
    Complete free MIT course with lectures by Tsitsiklis plus worked recitation videos; follows Bertsekas and Tsitsiklis's Introduction to Probability.
 2. **An Introduction to Probability Theory and Its Applications, Vol. 1 (3rd ed. 1968) and Vol. 2 (1966)**. Feller, William, 1950. _Wiley_. `undergrad · textbook · textbook`. ISBN [9780471257080](https://openlibrary.org/isbn/9780471257080)
    The classic that made probability a mainstream mathematical subject after the war: volume 1 does discrete probability, random walks and Markov chains with unmatched intuition; volume 2 the continuous theory.

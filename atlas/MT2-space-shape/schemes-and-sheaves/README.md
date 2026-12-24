@@ -93,39 +93,39 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 1 | ✅ [A Classical Introduction to Modern Number Theory](https://doi.org/10.1007/978-1-4757-2103-4) — Ireland and Rosen | 1990 | undergrad | textbook | [Weil conjectures](weil-conjectures.md) |
 | 2 | ⚠️ [Algebraic Geometry (Graduate Texts in Mathematics 52)](https://link.springer.com/978-0-387-90244-9) — Hartshorne | 1977 | grad | textbook | [Sheaf cohomology and coherent sheaves](sheaf-cohomology.md), [Schemes](schemes.md) |
 | 3 | ✅ [Sheaves in Geometry and Logic: A First Introduction to Topos Theory](https://doi.org/10.1007/978-1-4612-0927-0) — Mac Lane and Moerdijk | 1992 | grad | textbook | [Grothendieck topos](grothendieck-topos.md) |
-| 4 | [The Riemann Hypothesis over Finite Fields: From Weil to the Present Day](https://arxiv.org/abs/1509.00797) — Milne | 2015 | grad | survey | [Weil conjectures](weil-conjectures.md), [Motives and the standard conjectures](motives.md) |
-| 5 | [The Rising Sea: Foundations of Algebraic Geometry](https://press.princeton.edu/books/hardcover/9780691268668/the-rising-sea) — Vakil | 2025 | grad | textbook | [Sheaves](sheaves.md), [Schemes](schemes.md) |
+| 4 | ✅ [The Riemann Hypothesis over Finite Fields: From Weil to the Present Day](https://arxiv.org/abs/1509.00797) — Milne | 2015 | grad | survey | [Weil conjectures](weil-conjectures.md), [Motives and the standard conjectures](motives.md) |
+| 5 | 🔒 [The Rising Sea: Foundations of Algebraic Geometry](https://press.princeton.edu/books/hardcover/9780691268668/the-rising-sea) — Vakil | 2025 | grad | textbook | [Sheaves](sheaves.md), [Schemes](schemes.md) |
 | 6 | L'anneau d'homologie d'une représentation — Leray | 1946 | research | paper | [Sheaves](sheaves.md) |
 | 7 | ✅ [Numbers of solutions of equations in finite fields](https://projecteuclid.org/download/pdf_1/euclid.bams/1183513798) — Weil | 1949 | research | paper | [Weil conjectures](weil-conjectures.md) |
 | 8 | ✅ [Faisceaux algébriques cohérents](https://doi.org/10.2307/1969915) — Serre | 1955 | research | paper | [Sheaf cohomology and coherent sheaves](sheaf-cohomology.md) |
 | 9 | ✅ [Géométrie algébrique et géométrie analytique](https://www.numdam.org/articles/10.5802/aif.59/) — Serre | 1956 | research | paper | [GAGA (algebraic = analytic for projective varieties)](gaga.md) |
-| 10 | [Neue topologische Methoden in der algebraischen Geometrie (Topological Methods in Algebraic Geometry)](https://zbmath.org/3117161) — Hirzebruch | 1956 | research | book | [Hirzebruch-Riemann-Roch and Grothendieck-Riemann-Roch](grothendieck-riemann-roch.md) |
+| 10 | 🔒 [Neue topologische Methoden in der algebraischen Geometrie (Topological Methods in Algebraic Geometry)](https://zbmath.org/3117161) — Hirzebruch | 1956 | research | book | [Hirzebruch-Riemann-Roch and Grothendieck-Riemann-Roch](grothendieck-riemann-roch.md) |
 | 11 | ✅ [Sur quelques points d'algèbre homologique](https://www.jstage.jst.go.jp/article/tmj1949/9/2/9_2_119/_article) — Grothendieck | 1957 | research | paper | [Sheaf cohomology and coherent sheaves](sheaf-cohomology.md) |
-| 12 | [Le théorème de Riemann-Roch](https://doi.org/10.24033/bsmf.1500) — Borel and Serre | 1958 | research | paper | [Hirzebruch-Riemann-Roch and Grothendieck-Riemann-Roch](grothendieck-riemann-roch.md) |
+| 12 | ✅ [Le théorème de Riemann-Roch](https://doi.org/10.24033/bsmf.1500) — Borel and Serre | 1958 | research | paper | [Hirzebruch-Riemann-Roch and Grothendieck-Riemann-Roch](grothendieck-riemann-roch.md) |
 | 13 | ✅ [Éléments de géométrie algébrique I: Le langage des schémas (EGA I)](https://www.numdam.org/item/PMIHES_1960__4__5_0) — Grothendieck and Dieudonné | 1960 | research | historical-text | [Schemes](schemes.md) |
 | 14 | ✅ [Algebraic cycles and the Weil conjectures](https://ncatlab.org/nlab/show/standard+conjectures) — Kleiman | 1968 | research | paper | [Motives and the standard conjectures](motives.md) |
 | 15 | ✅ [The irreducibility of the space of curves of given genus](https://numdam.org/articles/10.1007/BF02684599/) — Deligne and Mumford | 1969 | research | paper | [Algebraic stacks](stacks.md) |
 | 16 | ✅ [Théorie des topos et cohomologie étale des schémas (SGA 4), Lecture Notes in Mathematics 269, 270, 305](https://link.springer.com/doi/10.1007/BFb0081551) — Artin et al. | 1972 | research | book | [Grothendieck topos](grothendieck-topos.md), [Étale cohomology](etale-cohomology.md) |
 | 17 | ✅ [La conjecture de Weil: I](https://www.numdam.org/item/PMIHES_1974__43__273_0/) — Deligne | 1974 | research | paper | [Weil conjectures](weil-conjectures.md) |
 | 18 | 🔒 [Étale Cohomology (Princeton Mathematical Series 33)](https://press.princeton.edu/node/8827) — Milne | 1980 | research | textbook | [Étale cohomology](etale-cohomology.md) |
-| 19 | [The Stacks Project](https://stacks.math.columbia.edu) — de Jong and al. | 2005 | research | lecture-notes | [Algebraic stacks](stacks.md) |
-| 20 | [Homotopical Algebraic Geometry II: Geometric Stacks and Applications (Memoirs of the AMS 902)](https://arxiv.org/abs/math/0404373) — Toën and Vezzosi | 2008 | research | book | [Derived and higher algebraic geometry](derived-algebraic-geometry.md) |
-| 21 | [Higher Topos Theory (Annals of Mathematics Studies 170)](https://math.mit.edu/~lurie/papers/higher.pdf) — Lurie | 2009 | research | book | [Derived and higher algebraic geometry](derived-algebraic-geometry.md) |
+| 19 | ✅ [The Stacks Project](https://stacks.math.columbia.edu) — de Jong and al. | 2005 | research | lecture-notes | [Algebraic stacks](stacks.md) |
+| 20 | ✅ [Homotopical Algebraic Geometry II: Geometric Stacks and Applications (Memoirs of the AMS 902)](https://arxiv.org/abs/math/0404373) — Toën and Vezzosi | 2008 | research | book | [Derived and higher algebraic geometry](derived-algebraic-geometry.md) |
+| 21 | ✅ [Higher Topos Theory (Annals of Mathematics Studies 170)](https://math.mit.edu/~lurie/papers/higher.pdf) — Lurie | 2009 | research | book | [Derived and higher algebraic geometry](derived-algebraic-geometry.md) |
 
 ## Concepts
 
 | Concept | Kind | Since | Difficulty | Status | MUST | SHOULD |
 |---|---|---|---|---|---|---|
-| [Sheaves](sheaves.md) | structure | 1946 | ★★★★☆ | settled | 2 | 3 |
+| [Sheaves](sheaves.md) | structure | 1946 | ★★★★☆ | settled | 2 | 6 |
 | [Weil conjectures](weil-conjectures.md) | theorem | 1949 | ★★★★★ | settled | 4 | 5 |
-| [Sheaf cohomology and coherent sheaves](sheaf-cohomology.md) | technique | 1955 | ★★★★☆ | settled | 3 | 2 |
-| [GAGA (algebraic = analytic for projective varieties)](gaga.md) | theorem | 1956 | ★★★★☆ | settled | 1 | 3 |
-| [Hirzebruch-Riemann-Roch and Grothendieck-Riemann-Roch](grothendieck-riemann-roch.md) | theorem | 1956 | ★★★★★ | settled | 2 | 1 |
+| [Sheaf cohomology and coherent sheaves](sheaf-cohomology.md) | technique | 1955 | ★★★★☆ | settled | 3 | 4 |
+| [GAGA (algebraic = analytic for projective varieties)](gaga.md) | theorem | 1956 | ★★★★☆ | settled | 1 | 5 |
+| [Hirzebruch-Riemann-Roch and Grothendieck-Riemann-Roch](grothendieck-riemann-roch.md) | theorem | 1956 | ★★★★★ | settled | 2 | 3 |
 | [Schemes](schemes.md) | framework | 1960 | ★★★★☆ | settled | 3 | 10 |
 | [Grothendieck topos](grothendieck-topos.md) | structure | 1964 | ★★★★★ | settled | 2 | 3 |
 | [Motives and the standard conjectures](motives.md) | framework | 1964 | ★★★★★ | open-problem | 2 | 4 |
-| [Étale cohomology](etale-cohomology.md) | technique | 1964 | ★★★★★ | settled | 2 | 5 |
-| [Algebraic stacks](stacks.md) | structure | 1969 | ★★★★★ | active-research | 2 | 1 |
-| [Derived and higher algebraic geometry](derived-algebraic-geometry.md) | framework | 2004 | ★★★★★ | active-research | 2 | 2 |
+| [Étale cohomology](etale-cohomology.md) | technique | 1964 | ★★★★★ | settled | 2 | 7 |
+| [Algebraic stacks](stacks.md) | structure | 1969 | ★★★★★ | active-research | 2 | 5 |
+| [Derived and higher algebraic geometry](derived-algebraic-geometry.md) | framework | 2004 | ★★★★★ | active-research | 2 | 3 |
 
 **Badges.** ✅ verified: an outside database (Crossref, OpenAlex, arXiv, Open Library, YouTube) or the page itself confirmed the title · 🔗 reachable: the link opens but the title was not machine-confirmed · 🔒 the site refuses automated checks, open it yourself · ⚠️ unverified: treat as a lead, not a citation · no badge: not checked yet (or the check services did not answer; rerun `tools/verify.py --retry-failed`).

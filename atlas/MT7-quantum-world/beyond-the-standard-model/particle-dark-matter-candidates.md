@@ -8,7 +8,7 @@ _Also known as:_ WIMPs, axion dark matter, sterile neutrinos
 |---|---|---|---|---|
 | problem | open-problem | ★★★★☆ | 1996 | Jungman, Gerard; Kamionkowski, Marc; Griest, Kim; Bertone, Gianfranco; Hooper, Dan; Silk, Joseph |
 
-**Origin work:** [Supersymmetric dark matter](https://doi.org/10.1016/0370-1573%2895%2900058-5) (Jungman et al., 1996)
+**Origin work:** ✅ [Supersymmetric dark matter](https://doi.org/10.1016/0370-1573%2895%2900058-5) (Jungman et al., 1996)
 
 ## What it is
 
@@ -32,19 +32,25 @@ Dark matter is the clearest observational evidence that the Standard Model is in
 
 ## MUST read/watch
 
-1. **Particle dark matter: evidence, candidates and constraints**. Bertone, Gianfranco; Hooper, Dan; Silk, Joseph, 2004. _Physics Reports_. `grad · survey · survey`. [DOI 10.1016/j.physrep.2004.08.031](https://doi.org/10.1016/j.physrep.2004.08.031)
+1. ✅ **Particle dark matter: evidence, candidates and constraints**. Bertone, Gianfranco; Hooper, Dan; Silk, Joseph, 2004. _Physics Reports_. `grad · survey · survey`. [DOI 10.1016/j.physrep.2004.08.031](https://doi.org/10.1016/j.physrep.2004.08.031)
    Standard review of the evidence for dark matter and the particle candidates (WIMPs, axions, sterile neutrinos and more) with the ways to search for them.
-2. **Review of Particle Physics**. Navas, S., 2024. _Physical Review D_. `research · encyclopedia · survey`. [DOI 10.1103/physrevd.110.030001](https://doi.org/10.1103/physrevd.110.030001)
+2. ✅ **Review of Particle Physics**. Navas, S., 2024. _Physical Review D_. `research · encyclopedia · survey`. [DOI 10.1103/physrevd.110.030001](https://doi.org/10.1103/physrevd.110.030001)
    The Particle Data Group's Review of Particle Physics (2024 edition), the 'bible' of the field: every measured particle property plus authoritative short reviews of the Standard Model, neutrinos, the Higgs, dark matter, axions and searches for new physics. Updated every two years.
 3. ✅ **A New Light Boson?**. Weinberg, Steven, 1978. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.40.223](https://doi.org/10.1103/physrevlett.40.223)
    Showed that the Peccei-Quinn idea implies a new light particle, the axion, now a leading dark-matter candidate.
 
 ## SHOULD read/watch
 
-1. **Supersymmetric dark matter**. Jungman, Gerard; Kamionkowski, Marc; Griest, Kim, 1996. _Physics Reports_. `grad · survey · survey`. [link](https://doi.org/10.1016/0370-1573%2895%2900058-5) · [DOI 10.1016/0370-1573(95)00058-5](https://doi.org/10.1016/0370-1573%2895%2900058-5)
+1. ✅ **Supersymmetric dark matter**. Jungman, Gerard; Kamionkowski, Marc; Griest, Kim, 1996. _Physics Reports_. `grad · survey · survey`. [link](https://doi.org/10.1016/0370-1573%2895%2900058-5) · [DOI 10.1016/0370-1573(95)00058-5](https://doi.org/10.1016/0370-1573%2895%2900058-5)
    Classic review of the lightest supersymmetric particle as a weakly interacting massive particle (WIMP) dark-matter candidate and how to detect it.
-2. **First Dark Matter Search Results from the LUX-ZEPLIN (LZ) Experiment**. Aalbers, J., 2023. _Physical Review Letters_. `research · experiment · critique`. [DOI 10.1103/physrevlett.131.041002](https://doi.org/10.1103/physrevlett.131.041002)
+2. ✅ **First Dark Matter Search Results from the LUX-ZEPLIN (LZ) Experiment**. Aalbers, J., 2023. _Physical Review Letters_. `research · experiment · critique`. [DOI 10.1103/physrevlett.131.041002](https://doi.org/10.1103/physrevlett.131.041002)
    LUX-ZEPLIN, a multi-tonne liquid-xenon detector, saw no WIMP signal and excluded a large part of the favoured parameter space, part of a long series of null results.
+3. **Are Axions Dark Matter?**. PBS Space Time, 2020. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=e7yXqF32Yvw)
+   How the axion invented to fix the strong CP problem became a leading dark matter candidate.
+4. **Strongest Candidates for the Dark Matter "PARTICLE"**. Arvin Ash, 2020. _YouTube (Arvin Ash)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=915Vky7r_gk)
+   Popular survey of WIMPs, axions, sterile neutrinos and other dark matter particle candidates.
+5. **The Cosmic Cocktail: Three Parts Dark Matter**. Freese, Katherine, 2014. _Princeton University Press_. `popular · popular-book · learning`
+   A dark matter researcher's accessible account of the evidence and the hunt for WIMPs, axions and other candidates.
 
 ---
 

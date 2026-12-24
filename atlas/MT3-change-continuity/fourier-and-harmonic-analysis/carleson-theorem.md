@@ -43,6 +43,16 @@ It settled the oldest question in Fourier analysis, asked since Fourier's time, 
    Comprehensive modern graduate text on real-variable harmonic analysis, including singular integrals, Littlewood-Paley theory and a full proof of Carleson's theorem.
 4. **Une série de Fourier-Lebesgue divergente presque partout**. Kolmogorov, Andrey N., 1923. _Fundamenta Mathematicae 4, 324-328_. `research · paper · critique`. [link](https://zbmath.org/?q=an%3A49.0205.02)
    A 19-year-old Kolmogorov builds an integrable function whose Fourier series diverges almost everywhere (later everywhere), showing that Carleson's theorem cannot extend to all integrable functions.
+5. **Real Analysis: Measure Theory, Integration, and Hilbert Spaces**. Stein, Elias M.; Shakarchi, Rami, 2005. _Princeton University Press (Princeton Lectures in Analysis III)_. `undergrad · textbook · textbook`
+   The standard readable course on Lebesgue integration, L1 and L2 spaces with Riesz-Fischer, and the differentiation and Hilbert-transform ideas that lead to singular integrals.
+6. **Fourier Analysis**. Körner, T. W., 1988. _Cambridge University Press_. `undergrad · textbook · learning`. [link](https://openlibrary.org/works/OL25683645W) · ISBN [9781009230056](https://openlibrary.org/isbn/9781009230056)
+   A famously readable collection of short chapters on Fourier series and their uses, including the long story of pointwise convergence that ended with Carleson's 1966 theorem and an introduction to distributions.
+
+<details><summary>Also worth a look (COULD)</summary>
+
+- **Floris van Doorn: Towards a formalized proof of Carleson's theorem**. van Doorn, Floris, 2024. _Hausdorff Center for Mathematics (YouTube)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=PNaOSAPtvv0)
+
+</details>
 
 ---
 

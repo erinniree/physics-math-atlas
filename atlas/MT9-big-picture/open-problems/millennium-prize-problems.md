@@ -8,7 +8,7 @@ _Also known as:_ Clay problems, Millennium problems
 |---|---|---|---|---|
 | problem | open-problem | ★★★☆☆ | 2000 | Clay Mathematics Institute; Jaffe, Arthur; Wiles, Andrew; Connes, Alain |
 
-**Origin work:** [The Millennium Prize Problems](https://www.claymath.org/millennium-problems/) (Institute, 2000)
+**Origin work:** ✅ [The Millennium Prize Problems](https://www.claymath.org/millennium-problems/) (Institute, 2000)
 
 ## What it is
 
@@ -36,34 +36,34 @@ A centenary echo of Hilbert's list that maps today's deepest gaps: two problems 
 
 ## MUST read/watch
 
-1. **The Millennium Prize Problems**. Clay Mathematics Institute, 2000. _Clay Mathematics Institute_. `popular · problem-list · survey`. [link](https://www.claymath.org/millennium-problems/)
+1. ✅ **The Millennium Prize Problems**. Clay Mathematics Institute, 2000. _Clay Mathematics Institute_. `popular · problem-list · survey`. [link](https://www.claymath.org/millennium-problems/)
    Seven great open problems with a million-dollar prize each (Riemann, P vs NP, Navier-Stokes, Yang-Mills, Hodge, Birch-Swinnerton-Dyer, Poincare, the last solved by Perelman); a map of the frontier.
-2. **The Millennium Prize Problems**. Carlson, James; Jaffe, Arthur; Wiles, Andrew, 2006. _American Mathematical Society / Clay Mathematics Institute_. `grad · book · survey`. [link](https://www.claymath.org/library/monographs/MPPc.pdf)
+2. 🔗 **The Millennium Prize Problems**. Carlson, James; Jaffe, Arthur; Wiles, Andrew, 2006. _American Mathematical Society / Clay Mathematics Institute_. `grad · book · survey`. [link](https://www.claymath.org/library/monographs/MPPc.pdf)
    Official descriptions of the seven $1 million Clay problems (Riemann, P vs NP, Navier-Stokes, Yang-Mills, Hodge, Birch-Swinnerton-Dyer, Poincaré, the last solved by Perelman).
-3. **The Riemann Hypothesis (official Clay Millennium Problem description)**. Bombieri, Enrico, 2000. _Clay Mathematics Institute; in The Millennium Prize Problems (2006)_. `grad · survey · survey`. [link](https://www.claymath.org/millennium/riemann-hypothesis/)
+3. 🔗 **The Riemann Hypothesis (official Clay Millennium Problem description)**. Bombieri, Enrico, 2000. _Clay Mathematics Institute; in The Millennium Prize Problems (2006)_. `grad · survey · survey`. [link](https://www.claymath.org/millennium/riemann-hypothesis/)
    The official statement of the Riemann hypothesis, the most famous open problem in mathematics, explaining how the zeros of one function control how prime numbers are spread out.
 
 ## SHOULD read/watch
 
-1. **The P versus NP Problem (official problem description)**. Cook, Stephen, 2000. _Clay Mathematics Institute_. `grad · problem-list · survey`. [link](https://www.claymath.org/wp-content/uploads/2022/06/pvsnp.pdf)
+1. 🔗 **The P versus NP Problem (official problem description)**. Cook, Stephen, 2000. _Clay Mathematics Institute_. `grad · problem-list · survey`. [link](https://www.claymath.org/wp-content/uploads/2022/06/pvsnp.pdf)
    The official description of whether every problem whose solution can be checked quickly can also be solved quickly, the central question of computer science.
-2. **Existence and Smoothness of the Navier-Stokes Equation (official problem description)**. Fefferman, Charles L., 2000. _Clay Mathematics Institute_. `grad · problem-list · survey`. [link](https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf)
+2. 🔗 **Existence and Smoothness of the Navier-Stokes Equation (official problem description)**. Fefferman, Charles L., 2000. _Clay Mathematics Institute_. `grad · problem-list · survey`. [link](https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf)
    States the open question of whether the equations of fluid flow always have smooth solutions in three dimensions or can blow up, linked to the mystery of turbulence.
-3. **Quantum Yang-Mills Theory (official problem description)**. Jaffe, Arthur; Witten, Edward, 2000. _Clay Mathematics Institute_. `research · problem-list · survey`. [link](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf)
+3. 🔗 **Quantum Yang-Mills Theory (official problem description)**. Jaffe, Arthur; Witten, Edward, 2000. _Clay Mathematics Institute_. `research · problem-list · survey`. [link](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf)
    Asks for a mathematically rigorous quantum gauge theory with a "mass gap", which would explain why the strong force confines quarks; the main bridge problem between quantum field theory and rigorous mathematics.
-4. **The Hodge Conjecture (official problem description)**. Deligne, Pierre, 2000. _Clay Mathematics Institute_. `research · problem-list · survey`. [link](https://www.claymath.org/wp-content/uploads/2022/06/hodge.pdf)
+4. 🔗 **The Hodge Conjecture (official problem description)**. Deligne, Pierre, 2000. _Clay Mathematics Institute_. `research · problem-list · survey`. [link](https://www.claymath.org/wp-content/uploads/2022/06/hodge.pdf)
    States the conjecture that certain topological features of algebraic shapes always come from genuine geometric pieces defined by equations.
-5. **The Birch and Swinnerton-Dyer Conjecture (official Clay Millennium Problem description)**. Wiles, Andrew, 2000. _Clay Mathematics Institute_. `grad · survey · survey`. [link](https://www.claymath.org/wp-content/uploads/2022/05/birchswin.pdf)
+5. 🔗 **The Birch and Swinnerton-Dyer Conjecture (official Clay Millennium Problem description)**. Wiles, Andrew, 2000. _Clay Mathematics Institute_. `grad · survey · survey`. [link](https://www.claymath.org/wp-content/uploads/2022/05/birchswin.pdf)
    Describes the conjecture linking the number of rational solutions of an elliptic curve equation to the behaviour of an associated function, a central problem of number theory.
-6. **The Poincare Conjecture (official problem description)**. Milnor, John, 2000. _Clay Mathematics Institute_. `grad · problem-list · survey`. [link](https://www.claymath.org/wp-content/uploads/2022/06/poincare.pdf)
+6. 🔗 **The Poincare Conjecture (official problem description)**. Milnor, John, 2000. _Clay Mathematics Institute_. `grad · problem-list · survey`. [link](https://www.claymath.org/wp-content/uploads/2022/06/poincare.pdf)
    Milnor's official account of the Poincare conjecture and its history, written before Perelman's proof.
 7. **The Millennium Problems: The Seven Greatest Unsolved Mathematical Puzzles of Our Time**. Devlin, Keith, 2002. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/millenniumproble0000devl_y0h3) · ISBN [9780465017294](https://openlibrary.org/isbn/9780465017294)
-   A clear popular explanation of all seven Clay problems and the mathematics behind them.
-8. **Prize for Resolution of the Poincare Conjecture Awarded to Dr. Grigoriy Perelman (press release)**. Clay Mathematics Institute, 2010. _Clay Mathematics Institute_. `popular · problem-list · milestone`. [link](https://www.claymath.org/wp-content/uploads/2022/06/Poincare-press-release.pdf)
+   Plain-language chapters on each Clay Millennium problem, including the Navier-Stokes existence problem and the Hodge conjecture, explaining what they ask and why they matter.
+8. 🔗 **Prize for Resolution of the Poincare Conjecture Awarded to Dr. Grigoriy Perelman (press release)**. Clay Mathematics Institute, 2010. _Clay Mathematics Institute_. `popular · problem-list · milestone`. [link](https://www.claymath.org/wp-content/uploads/2022/06/Poincare-press-release.pdf)
    The 18 March 2010 announcement awarding the first Millennium Prize to Perelman, who later declined it.
 9. ✅ **The complexity of theorem-proving procedures**. Cook, Stephen A., 1971. _Proceedings of the 3rd ACM Symposium on Theory of Computing (STOC)_. `research · paper · origin`. [DOI 10.1145/800157.805047](https://doi.org/10.1145/800157.805047)
    Shows that checking whether a logical formula can be made true (SAT) is as hard as every problem whose solutions are easy to check: the first NP-complete problem. It framed the P versus NP question and won Cook the 1982 Turing Award.
-10. **Quanta Magazine**. Simons Foundation, 2012. _quantamagazine.org_. `popular · encyclopedia · learning`. [link](https://www.quantamagazine.org/)
+10. ✅ **Quanta Magazine**. Simons Foundation, 2012. _quantamagazine.org_. `popular · encyclopedia · learning`. [link](https://www.quantamagazine.org/)
    Award-winning free magazine covering new results in mathematics and physics for non-experts; the best way to follow progress on open problems as it happens.
 
 ---

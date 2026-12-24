@@ -45,11 +45,11 @@ The Euler product is the bridge between multiplication (primes) and analysis (sm
 
 1. **The Theory of the Riemann Zeta-Function**. Titchmarsh, E. C., 1986. _Oxford University Press (2nd ed., revised by D. R. Heath-Brown; 1st ed. 1951)_. `research · textbook · textbook`
    The classic research monograph on the zeta function: zeros, growth, mean values, and results equivalent to RH.
-2. **But what is the Riemann hypothesis? Visualizing the zeta function**. Sanderson, Grant, 2016. _3Blue1Brown (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=sD0NjbwqlYw)
+2. ✅ **But what is the Riemann hypothesis? Visualizing the zeta function**. Sanderson, Grant, 2016. _3Blue1Brown (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=sD0NjbwqlYw)
    Animated explanation of how the zeta function is extended to complex numbers (analytic continuation) and what the Riemann hypothesis says, with no prerequisites beyond high-school maths.
 3. **Prime Obsession: Bernhard Riemann and the Greatest Unsolved Problem in Mathematics**. Derbyshire, John, 2003. _Joseph Henry Press_. `popular · popular-book · learning`. [link](https://archive.org/details/primeobsessionbe00derb_0) · ISBN [9780309085496](https://openlibrary.org/isbn/9780309085496)
    Alternates chapters of gentle mathematics with history to take a general reader all the way to what the Riemann hypothesis says and why random matrices appear.
-4. **Prime Numbers and the Riemann Hypothesis**. Mazur, Barry; Stein, William, 2016. _Cambridge University Press_. `intro · popular-book · learning`. [DOI 10.1017/cbo9781316182277](https://doi.org/10.1017/cbo9781316182277)
+4. ✅ **Prime Numbers and the Riemann Hypothesis**. Mazur, Barry; Stein, William, 2016. _Cambridge University Press_. `intro · popular-book · learning`. [DOI 10.1017/cbo9781316182277](https://doi.org/10.1017/cbo9781316182277)
    Two leading number theorists explain the Riemann hypothesis with pictures and minimal formulas, building from counting primes to the spectrum of zeta zeros; aimed at curious non-specialists.
 5. ✅ **Sur la distribution des zéros de la fonction zeta(s) et ses conséquences arithmétiques**. Hadamard, Jacques, 1896. _Bulletin de la Société mathématique de France_. `research · paper · origin`. [DOI 10.24033/bsmf.545](https://doi.org/10.24033/bsmf.545)
    One of the two independent 1896 proofs of the prime number theorem (the other by de la Vallée Poussin), done by showing the zeta function has no zeros on the line Re(s)=1: Riemann's programme made rigorous.
@@ -57,9 +57,9 @@ The Euler product is the bridge between multiplication (primes) and analysis (sm
    The classic graduate route through Dirichlet L-functions, the prime number theorem in progressions, and the large sieve, with historical notes on who proved what.
 7. ✅ **Introduction to Analytic Number Theory**. Apostol, Tom M., 1976. _Springer, Undergraduate Texts in Mathematics_. `undergrad · textbook · textbook`. [DOI 10.1007/978-1-4757-5579-4](https://doi.org/10.1007/978-1-4757-5579-4)
    The standard first course in analytic number theory: arithmetic functions, Dirichlet's theorem and a complete proof of the prime number theorem, accessible after calculus.
-8. **Analytic Number Theory**. Iwaniec, Henryk; Kowalski, Emmanuel, 2004. _American Mathematical Society, Colloquium Publications 53_. `research · textbook · textbook`. [DOI 10.1090/coll/053](https://doi.org/10.1090/coll/053)
+8. ✅ **Analytic Number Theory**. Iwaniec, Henryk; Kowalski, Emmanuel, 2004. _American Mathematical Society, Colloquium Publications 53_. `research · textbook · textbook`. [DOI 10.1090/coll/053](https://doi.org/10.1090/coll/053)
    The encyclopedic modern graduate reference for analytic number theory: L-functions, sieves, exponential sums, automorphic forms.
-9. **Multiplicative Number Theory I: Classical Theory**. Montgomery, Hugh L.; Vaughan, Robert C., 2006. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511618314](https://doi.org/10.1017/cbo9780511618314)
+9. ✅ **Multiplicative Number Theory I: Classical Theory**. Montgomery, Hugh L.; Vaughan, Robert C., 2006. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511618314](https://doi.org/10.1017/cbo9780511618314)
    Modern, carefully written graduate text on classical prime distribution and the zeta function, with many exercises.
 
 ---

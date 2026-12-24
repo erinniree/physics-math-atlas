@@ -37,16 +37,26 @@ Scattering explains the colours of the natural world, is used to measure particl
 
 ## SHOULD read/watch
 
-1. **Beiträge zur Optik trüber Medien, speziell kolloidaler Metallösungen**. Mie, Gustav, 1908. _Annalen der Physik_. `research · paper · origin`. [DOI 10.1002/andp.19083300302](https://doi.org/10.1002/andp.19083300302)
+1. ✅ **Beiträge zur Optik trüber Medien, speziell kolloidaler Metallösungen**. Mie, Gustav, 1908. _Annalen der Physik_. `research · paper · origin`. [DOI 10.1002/andp.19083300302](https://doi.org/10.1002/andp.19083300302)
    Exact solution for light scattered by a sphere of any size, explaining the colours of gold colloids, clouds and aerosols; the general theory behind which Rayleigh scattering is the small-particle limit.
-2. **A New Type of Secondary Radiation**. Raman, C. V.; Krishnan, K. S., 1928. _Nature_. `research · paper · origin`. [DOI 10.1038/121501c0](https://doi.org/10.1038/121501c0)
+2. ✅ **A New Type of Secondary Radiation**. Raman, C. V.; Krishnan, K. S., 1928. _Nature_. `research · paper · origin`. [DOI 10.1038/121501c0](https://doi.org/10.1038/121501c0)
    Light scattered by molecules comes out with slightly shifted colours that reveal molecular vibrations. Raman spectroscopy became a standard way to fingerprint molecules.
 3. **Principles of Optics (7th ed.)**. Born, Max; Wolf, Emil, 1999. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL717864W)
    The classic comprehensive reference on optics derived from Maxwell's equations: interference, diffraction, coherence, crystal optics and imaging.
 4. **Absorption and Scattering of Light by Small Particles**. Bohren, Craig F.; Huffman, Donald R., 1983. _Wiley_. `grad · textbook · textbook`
    The standard text on Rayleigh and Mie scattering by particles.
-5. **The Theory of Sound**. Strutt, John William (Lord Rayleigh), 1877. _Macmillan, London_. `research · book · milestone`. [link](https://archive.org/details/theorysound06raylgoog)
+5. ✅ **Lectures on Electromagnetism**. Tong, David, 2015. _University of Cambridge, DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/em.html)
+   Undergraduate notes from Maxwell's equations to the Lorentz force, radiation and Rayleigh scattering (why the sky is blue), with a note on monopoles.
+6. **Feynman Lectures Vol. I, Ch. 32: Radiation Damping. Light Scattering**. Feynman, Richard P.; Leighton, Robert B.; Sands, Matthew, 1963. _The Feynman Lectures on Physics (Caltech online edition)_. `undergrad · textbook · textbook`. [link](https://www.feynmanlectures.caltech.edu/I_32.html)
+   Why the sky is blue: Rayleigh scattering of light by atoms, explained from oscillating charges.
+7. ✅ **The Theory of Sound**. Strutt, John William (Lord Rayleigh), 1877. _Macmillan, London_. `research · book · milestone`. [link](https://archive.org/details/theorysound06raylgoog)
    Rayleigh's classic treatise on vibrations and waves, the general mathematics of oscillation, resonance and wave propagation shared by sound and light.
+
+<details><summary>Also worth a look (COULD)</summary>
+
+- **Sir Venkata Raman - Facts**. Royal Swedish Academy of Sciences, 1930. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1930/raman/facts/)
+
+</details>
 
 ---
 

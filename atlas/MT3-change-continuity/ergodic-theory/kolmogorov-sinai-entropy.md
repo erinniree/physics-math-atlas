@@ -39,11 +39,15 @@ It was the first invariant able to tell apart systems that looked identical to e
 
 ## SHOULD read/watch
 
-1. **Bernoulli shifts with the same entropy are isomorphic**. Ornstein, Donald S., 1970. _Advances in Mathematics 4_. `research · paper · milestone`. [link](https://doi.org/10.1016/0001-8708%2870%2990029-0) · [DOI 10.1016/0001-8708(70)90029-0](https://doi.org/10.1016/0001-8708%2870%2990029-0)
+1. ✅ **Bernoulli shifts with the same entropy are isomorphic**. Ornstein, Donald S., 1970. _Advances in Mathematics 4_. `research · paper · milestone`. [link](https://doi.org/10.1016/0001-8708%2870%2990029-0) · [DOI 10.1016/0001-8708(70)90029-0](https://doi.org/10.1016/0001-8708%2870%2990029-0)
    Ornstein showed that for the most random systems (Bernoulli shifts) entropy is the complete invariant: two such systems are the same exactly when their entropies agree.
-2. **Introduction to the Modern Theory of Dynamical Systems**. Katok, Anatole; Hasselblatt, Boris, 1995. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511809187](https://doi.org/10.1017/cbo9780511809187)
+2. ✅ **Introduction to the Modern Theory of Dynamical Systems**. Katok, Anatole; Hasselblatt, Boris, 1995. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511809187](https://doi.org/10.1017/cbo9780511809187)
    The comprehensive graduate reference on modern dynamics: hyperbolicity, entropy, ergodic theory, Hamiltonian systems and low-dimensional dynamics.
-3. **Entropy per unit time as a metric invariant of automorphisms**. Kolmogorov, A. N., 1959. _Doklady Akademii Nauk SSSR_. `research · paper · origin`
+3. **Introduction to Dynamical Systems**. Brin, Michael; Stuck, Garrett, 2002. _Cambridge University Press_. `undergrad · textbook · textbook`
+   A clear advanced-undergraduate text covering hyperbolic dynamics and structural stability, Birkhoff and von Neumann ergodic theorems, Kolmogorov-Sinai entropy and examples from geodesic and homogeneous flows.
+4. **Gregory Margulis: Kolmogorov-Sinai entropy and homogeneous dynamics**. Margulis, Gregory, 2020. _The Abel Prize (YouTube)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=cuYO5NQieRA)
+   An Abel laureate's lecture connecting Kolmogorov-Sinai entropy, which measures how fast a system generates new information, with rigidity in homogeneous dynamics.
+5. **Entropy per unit time as a metric invariant of automorphisms**. Kolmogorov, A. N., 1959. _Doklady Akademii Nauk SSSR_. `research · paper · origin`
    Kolmogorov-Sinai entropy measures how chaotic a dynamical system is; Sinai made it a usable invariant.
 
 ---

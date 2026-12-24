@@ -32,12 +32,12 @@ Proved by about a hundred mathematicians in tens of thousands of journal pages (
 
 ## MUST read/watch
 
-1. **A brief history of the classification of the finite simple groups**. Solomon, Ronald, 2001. _Bulletin of the American Mathematical Society 38_. `undergrad · survey · survey`. [DOI 10.1090/s0273-0979-01-00909-0](https://doi.org/10.1090/s0273-0979-01-00909-0)
+1. ✅ **A brief history of the classification of the finite simple groups**. Solomon, Ronald, 2001. _Bulletin of the American Mathematical Society 38_. `undergrad · survey · survey`. [DOI 10.1090/s0273-0979-01-00909-0](https://doi.org/10.1090/s0273-0979-01-00909-0)
    A readable history of the biggest collaborative proof in mathematics: tens of thousands of pages showing every finite simple group is cyclic, alternating, of Lie type, or one of 26 sporadic groups.
 2. ✅ **Solvability of groups of odd order**. Feit, Walter; Thompson, John G., 1963. _Pacific Journal of Mathematics 13_. `research · paper · milestone`. [DOI 10.2140/pjm.1963.13.775](https://doi.org/10.2140/pjm.1963.13.775)
    A 255-page proof that every finite group of odd order can be built from cyclic pieces, so every non-abelian simple group has even order. It launched the classification of finite simple groups and helped win Thompson the 1970 Fields Medal.
 3. **Symmetry and the Monster: One of the Greatest Quests of Mathematics**. Ronan, Mark, 2006. _Oxford University Press_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL4646546W) · ISBN [9780191517662](https://openlibrary.org/isbn/9780191517662)
-   A non-technical story of the classification of finite simple groups and the discovery of the Monster and moonshine.
+   A popular history of the classification of finite simple groups culminating in the Monster and the moonshine conjectures, which Borcherds proved using vertex algebras and generalized Kac-Moody algebras.
 
 ## SHOULD read/watch
 
@@ -45,22 +45,22 @@ Proved by about a hundred mathematicians in tens of thousands of journal pages (
    The leader of the classification project's own overview of the strategy and the list of all finite simple groups.
 2. **ATLAS of Finite Groups**. Conway, J. H.; Curtis, R. T.; Norton, S. P. et al., 1985. _Oxford University Press_. `research · dataset · survey`. [link](https://openlibrary.org/works/OL1914183W) · ISBN [9780198531999](https://openlibrary.org/isbn/9780198531999)
    The famous large-format atlas of the sporadic and other simple groups with their subgroups and character tables; the reference everyone uses to look up a finite simple group.
-3. **Sur certains groupes simples**. Chevalley, Claude, 1955. _Tohoku Mathematical Journal 7_. `research · paper · origin`. [DOI 10.2748/tmj/1178245104](https://doi.org/10.2748/tmj/1178245104)
+3. ✅ **Sur certains groupes simples**. Chevalley, Claude, 1955. _Tohoku Mathematical Journal 7_. `research · paper · origin`. [DOI 10.2748/tmj/1178245104](https://doi.org/10.2748/tmj/1178245104)
    Chevalley built finite analogues of Lie groups over finite fields in one uniform way, producing most of the known finite simple groups. It linked Lie theory and finite group theory.
 4. **The Classification of Quasithin Groups (2 vols.)**. Aschbacher, Michael; Smith, Stephen D., 2004. _American Mathematical Society (Mathematical Surveys and Monographs 111-112)_. `research · textbook · milestone`. [link](https://openlibrary.org/works/OL502588W) · ISBN [9780821834107](https://openlibrary.org/isbn/9780821834107)
    Filled the last major gap in the classification proof; with it the theorem is regarded as complete (Aschbacher won the 2012 Wolf Prize).
-5. **A new finite simple group with abelian Sylow 2-subgroups and its characterization**. Janko, Zvonimir, 1966. _Journal of Algebra 3_. `research · paper · milestone`. [link](https://doi.org/10.1016/0021-8693%2866%2990010-X) · [DOI 10.1016/0021-8693(66)90010-x](https://doi.org/10.1016/0021-8693%2866%2990010-x)
+5. ✅ **A new finite simple group with abelian Sylow 2-subgroups and its characterization**. Janko, Zvonimir, 1966. _Journal of Algebra 3_. `research · paper · milestone`. [link](https://doi.org/10.1016/0021-8693%2866%2990010-X) · [DOI 10.1016/0021-8693(66)90010-x](https://doi.org/10.1016/0021-8693%2866%2990010-x)
    Discovery of J1, the first new sporadic simple group in a century after Mathieu's, which triggered the hunt that found the remaining sporadic groups.
-6. **Group theory, abstraction, and the 196,883-dimensional monster**. Sanderson, Grant, 2020. _3Blue1Brown (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=mH0oCDa74tE)
+6. ✅ **Group theory, abstraction, and the 196,883-dimensional monster**. Sanderson, Grant, 2020. _3Blue1Brown (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=mH0oCDa74tE)
    A visual explanation of what a group is, why groups capture symmetry, and how the classification of finite simple groups leads to the Monster.
-7. **On Groups of Order p^α q^β**. Burnside, William, 1904. _Proceedings of the London Mathematical Society (2) 1_. `research · paper · milestone`. [DOI 10.1112/plms/s2-1.1.388](https://doi.org/10.1112/plms/s2-1.1.388)
+7. ✅ **On Groups of Order p^α q^β**. Burnside, William, 1904. _Proceedings of the London Mathematical Society (2) 1_. `research · paper · milestone`. [DOI 10.1112/plms/s2-1.1.388](https://doi.org/10.1112/plms/s2-1.1.388)
    Using the new character theory, Burnside proved that a group whose order has only two prime factors is solvable, an early triumph showing representations can answer pure questions about groups.
-8. **The maximal subgroups of the Monster**. Dietrich, Heiko; Lee, Melissa; Popiel, Tomasz, 2023. _arXiv (math.GR)_. `research · paper · milestone`. [link](https://arxiv.org/abs/2304.14646) · [arXiv:2304.14646](https://arxiv.org/abs/2304.14646)
+8. ✅ **The maximal subgroups of the Monster**. Dietrich, Heiko; Lee, Melissa; Popiel, Tomasz, 2023. _arXiv (math.GR)_. `research · paper · milestone`. [link](https://arxiv.org/abs/2304.14646) · [arXiv:2304.14646](https://arxiv.org/abs/2304.14646)
    Completed the decades-long project of listing every maximal subgroup of the Monster, finding two new ones; a 2020s computational milestone in finite group theory.
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **GAP: Groups, Algorithms, Programming**. The GAP Group, 1986. _gap-system.org_. `grad · software · learning`. [link](https://www.gap-system.org/)
+- ✅ **GAP: Groups, Algorithms, Programming**. The GAP Group, 1986. _gap-system.org_. `grad · software · learning`. [link](https://www.gap-system.org/)
 
 </details>
 

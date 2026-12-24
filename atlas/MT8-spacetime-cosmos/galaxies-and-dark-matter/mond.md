@@ -33,9 +33,9 @@ MOND is the best-known critique of dark matter and keeps the debate honest, but 
 
 ## SHOULD read/watch
 
-1. **A Direct Empirical Proof of the Existence of Dark Matter**. Clowe, D.; et al., 2006. _The Astrophysical Journal Letters_. `undergrad · paper · milestone`. [DOI 10.1086/508162](https://doi.org/10.1086/508162)
+1. ✅ **A Direct Empirical Proof of the Existence of Dark Matter**. Clowe, D.; et al., 2006. _The Astrophysical Journal Letters_. `undergrad · paper · milestone`. [DOI 10.1086/508162](https://doi.org/10.1086/508162)
    In the colliding "Bullet Cluster", lensing shows most of the mass sitting apart from the hot gas that holds most ordinary matter: strong evidence for dark matter over modified gravity.
-2. **History of dark matter**. Bertone, G.; Hooper, D., 2018. _Reviews of Modern Physics_. `undergrad · survey · survey`. [DOI 10.1103/revmodphys.90.045002](https://doi.org/10.1103/revmodphys.90.045002)
+2. ✅ **History of dark matter**. Bertone, G.; Hooper, D., 2018. _Reviews of Modern Physics_. `undergrad · survey · survey`. [DOI 10.1103/revmodphys.90.045002](https://doi.org/10.1103/revmodphys.90.045002)
    Readable history of the dark matter idea from 19th-century "dark bodies" through Zwicky, Rubin and the particle searches: the best map of how the evidence accumulated.
 3. **Why Dark Matter may NOT exist at all! The Case for MOND.**. Arvin Ash, 2020. _YouTube (Arvin Ash)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=zZYHPSONxqI)
    Popular explanation of Milgrom's modified Newtonian dynamics and the rotation-curve evidence it was built to explain.

@@ -36,8 +36,8 @@ Jordan (1870) and Hölder (1889) showed that simple groups are the 'prime number
 ## SHOULD read/watch
 
 1. **Symmetry and the Monster: One of the Greatest Quests of Mathematics**. Ronan, Mark, 2006. _Oxford University Press_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL4646546W) · ISBN [9780191517662](https://openlibrary.org/isbn/9780191517662)
-   A non-technical story of the classification of finite simple groups and the discovery of the Monster and moonshine.
-2. **A brief history of the classification of the finite simple groups**. Solomon, Ronald, 2001. _Bulletin of the American Mathematical Society 38_. `undergrad · survey · survey`. [DOI 10.1090/s0273-0979-01-00909-0](https://doi.org/10.1090/s0273-0979-01-00909-0)
+   A popular history of the classification of finite simple groups culminating in the Monster and the moonshine conjectures, which Borcherds proved using vertex algebras and generalized Kac-Moody algebras.
+2. ✅ **A brief history of the classification of the finite simple groups**. Solomon, Ronald, 2001. _Bulletin of the American Mathematical Society 38_. `undergrad · survey · survey`. [DOI 10.1090/s0273-0979-01-00909-0](https://doi.org/10.1090/s0273-0979-01-00909-0)
    A readable history of the biggest collaborative proof in mathematics: tens of thousands of pages showing every finite simple group is cyclic, alternating, of Lie type, or one of 26 sporadic groups.
 
 ---

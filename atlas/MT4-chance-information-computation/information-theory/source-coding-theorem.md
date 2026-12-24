@@ -37,12 +37,14 @@ This sets the fundamental limit for every compressed file, image and video. Its 
 
 ## SHOULD read/watch
 
-1. **A Method for the Construction of Minimum-Redundancy Codes**. Huffman, David A., 1952. _Proceedings of the IRE_. `undergrad · paper · milestone`. [DOI 10.1109/jrproc.1952.273898](https://doi.org/10.1109/jrproc.1952.273898)
+1. ✅ **A Method for the Construction of Minimum-Redundancy Codes**. Huffman, David A., 1952. _Proceedings of the IRE_. `undergrad · paper · milestone`. [DOI 10.1109/jrproc.1952.273898](https://doi.org/10.1109/jrproc.1952.273898)
    Gives a simple optimal way to build a prefix code from symbol frequencies (Huffman coding); still used inside ZIP, JPEG and MP3.
-2. **A universal algorithm for sequential data compression**. Ziv, Jacob; Lempel, Abraham, 1977. _IEEE Transactions on Information Theory_. `research · paper · milestone`. [DOI 10.1109/tit.1977.1055714](https://doi.org/10.1109/tit.1977.1055714)
+2. ✅ **A universal algorithm for sequential data compression**. Ziv, Jacob; Lempel, Abraham, 1977. _IEEE Transactions on Information Theory_. `research · paper · milestone`. [DOI 10.1109/tit.1977.1055714](https://doi.org/10.1109/tit.1977.1055714)
    The LZ77 algorithm compresses data without knowing its statistics in advance; ancestor of ZIP, gzip and PNG.
-3. **Information Theory, Inference, and Learning Algorithms**. MacKay, David J. C., 2003. _Cambridge University Press (free online)_. `grad · textbook · textbook`. [link](http://www.inference.phy.cam.ac.uk/mackay/itila/) · ISBN [9780521642989](https://openlibrary.org/isbn/9780521642989)
-   A lively, free textbook that teaches information theory, coding and Bayesian inference together, showing they are one subject; with MacKay's recorded Cambridge lectures.
+3. ✅ **Information Theory, Inference, and Learning Algorithms**. MacKay, David J. C., 2003. _Cambridge University Press (free online)_. `grad · textbook · textbook`. [link](http://www.inference.phy.cam.ac.uk/mackay/itila/) · ISBN [9780521642989](https://openlibrary.org/isbn/9780521642989)
+   A free, beautifully written textbook covering Shannon's source and channel coding theorems, relative entropy, LDPC and turbo codes, and Monte Carlo methods including MCMC.
+4. **How Computers Compress Text: Huffman Coding and Huffman Trees**. Tom Scott, 2017. _Tom Scott (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=JsTptu56GM8)
+   A popular explanation of Huffman coding, giving frequent letters short codes, the practical side of Shannon's limit on lossless compression.
 
 ---
 

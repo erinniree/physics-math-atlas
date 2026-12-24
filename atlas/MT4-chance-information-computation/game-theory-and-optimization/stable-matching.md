@@ -31,12 +31,12 @@ Published in 1962 as a short Monthly article, it became the basis of real system
 
 1. ✅ **College Admissions and the Stability of Marriage**. Gale, David; Shapley, Lloyd S., 1962. _American Mathematical Monthly_. `undergrad · paper · origin`. [DOI 10.2307/2312726](https://doi.org/10.2307/2312726)
    Shows a simple proposal procedure always finds a stable pairing in which no two people prefer each other to their partners. Basis of school-choice and doctor-matching systems; Shapley Nobel Memorial Prize 2012.
-2. **Algorithm Design**. Kleinberg, Jon; Tardos, Éva, 2005. _Pearson Addison-Wesley_. `undergrad · textbook · textbook`. [link](https://www.pearson.com/en-us/subject-catalog/p/algorithm-design/P200000003259)
+2. ✅ **Algorithm Design**. Kleinberg, Jon; Tardos, Éva, 2005. _Pearson Addison-Wesley_. `undergrad · textbook · textbook`. [link](https://www.pearson.com/en-us/subject-catalog/p/algorithm-design/P200000003259)
    An algorithms text that teaches design by stories of real problems, opening with the Gale-Shapley stable matching algorithm.
 
 ## SHOULD read/watch
 
-1. **The Prize in Economic Sciences 2012 (Roth and Shapley, stable allocations and market design)**. Nobel Prize Outreach, 2012. _NobelPrize.org_. `popular · encyclopedia · learning`. [link](https://www.nobelprize.org/prizes/economic-sciences/2012/summary/)
+1. ✅ **The Prize in Economic Sciences 2012 (Roth and Shapley, stable allocations and market design)**. Nobel Prize Outreach, 2012. _NobelPrize.org_. `popular · encyclopedia · learning`. [link](https://www.nobelprize.org/prizes/economic-sciences/2012/summary/)
    The Nobel citation and popular summary explaining how the Gale-Shapley algorithm became practical market design for schools, doctors and kidney exchange.
 
 ---

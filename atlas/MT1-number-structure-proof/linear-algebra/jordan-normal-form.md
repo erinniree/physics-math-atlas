@@ -32,7 +32,7 @@ Jordan (1870) gave the complete classification of linear maps up to change of co
 
 1. ✅ **Traité des substitutions et des équations algébriques**. Jordan, Camille, 1870. _Paris: Gauthier-Villars_. `research · historical-text · origin`. [link](https://archive.org/details/traitdessubsti00jorduoft)
    The first book on group theory: it made Galois's ideas understandable, introduced composition series (Jordan-Hölder) and the Jordan normal form of matrices, and inspired Lie and Klein.
-2. **Linear Algebra Done Right**. Axler, Sheldon, 1996. _Springer (Undergraduate Texts in Mathematics; 4th ed. 2024 open access)_. `undergrad · textbook · textbook`. [link](https://linear.axler.net/) · ISBN [9783319110806](https://openlibrary.org/isbn/9783319110806)
+2. ✅ **Linear Algebra Done Right**. Axler, Sheldon, 1996. _Springer (Undergraduate Texts in Mathematics; 4th ed. 2024 open access)_. `undergrad · textbook · textbook`. [link](https://linear.axler.net/) · ISBN [9783319110806](https://openlibrary.org/isbn/9783319110806)
    A second course in linear algebra centred on linear maps rather than matrices, proving the spectral theorem cleanly with determinants postponed to the end. The newest edition is free online.
 
 ## SHOULD read/watch

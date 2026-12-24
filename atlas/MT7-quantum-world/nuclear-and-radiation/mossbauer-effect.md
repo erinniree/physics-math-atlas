@@ -8,7 +8,7 @@ _Also known as:_ recoilless gamma emission, Mössbauer spectroscopy
 |---|---|---|---|---|
 | discovery | settled | ★★★☆☆ | 1958 | Mössbauer, Rudolf |
 
-**Origin work:** [Kernresonanzfluoreszenz von Gammastrahlung in Ir191](https://doi.org/10.1007/BF01344210) (Mössbauer, 1958)
+**Origin work:** ✅ [Kernresonanzfluoreszenz von Gammastrahlung in Ir191](https://doi.org/10.1007/BF01344210) (Mössbauer, 1958)
 
 ## What it is
 
@@ -29,7 +29,7 @@ The effect (Nobel 1961) became a probe of chemistry and magnetism in solids and 
 
 ## MUST read/watch
 
-1. **Kernresonanzfluoreszenz von Gammastrahlung in Ir191**. Mössbauer, Rudolf L., 1958. _Zeitschrift für Physik_. `research · paper · origin`. [DOI 10.1007/bf01344210](https://doi.org/10.1007/bf01344210)
+1. ✅ **Kernresonanzfluoreszenz von Gammastrahlung in Ir191**. Mössbauer, Rudolf L., 1958. _Zeitschrift für Physik_. `research · paper · origin`. [DOI 10.1007/bf01344210](https://doi.org/10.1007/bf01344210)
    Nuclei locked in a crystal can emit and absorb gamma rays without recoil, giving the sharpest resonance known. It allowed the 1960 Pound-Rebka measurement of gravity's effect on light.
 2. **Introductory Nuclear Physics**. Krane, Kenneth S., 1987. _Wiley_. `undergrad · textbook · textbook`
    The standard undergraduate nuclear physics textbook: nuclear sizes and masses, decays, models, reactions, fission, fusion and applications.

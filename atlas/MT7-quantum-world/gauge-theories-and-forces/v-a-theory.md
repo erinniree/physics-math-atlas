@@ -40,7 +40,7 @@ V minus A turned the new fact of parity violation into a precise universal law a
 
 1. **Quarks and Leptons: An Introductory Course in Modern Particle Physics**. Halzen, Francis; Martin, Alan D., 1984. _Wiley_. `undergrad · textbook · textbook`. ISBN [9780471887416](https://openlibrary.org/isbn/9780471887416)
    The classic 1980s course on the newly established Standard Model, especially strong on the parton model and deep inelastic scattering.
-2. **Introduction to Elementary Particles (2nd revised edition)**. Griffiths, David, 2008. _Wiley-VCH_. `undergrad · textbook · textbook`. [link](https://www.wiley-vch.de/en/areas-interest/natural-sciences/introduction-to-elementary-particles-978-3-527-40601-2) · ISBN [9783527406012](https://openlibrary.org/isbn/9783527406012)
+2. ✅ **Introduction to Elementary Particles (2nd revised edition)**. Griffiths, David, 2008. _Wiley-VCH_. `undergrad · textbook · textbook`. [link](https://www.wiley-vch.de/en/areas-interest/natural-sciences/introduction-to-elementary-particles-978-3-527-40601-2) · ISBN [9783527406012](https://openlibrary.org/isbn/9783527406012)
    The standard undergraduate introduction to particle physics, opening with a famous historical chapter on how the particle zoo was discovered and tamed, then teaching Feynman diagrams, QED, QCD and the weak force.
 
 ---

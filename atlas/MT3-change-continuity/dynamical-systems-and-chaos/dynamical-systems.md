@@ -55,19 +55,19 @@ Founded by Poincaré when he realised most equations of motion cannot be solved 
 
 1. **Differential Equations, Dynamical Systems, and Linear Algebra**. Hirsch, Morris W.; Smale, Stephen, 1974. _Academic Press (3rd ed. with Devaney, 2013)_. `undergrad · textbook · textbook`
    The text that taught a generation the modern dynamical-systems view of ODEs: linear systems, stability, Lyapunov functions and the qualitative picture, later extended to chaos.
-2. **Introduction to the Modern Theory of Dynamical Systems**. Katok, Anatole; Hasselblatt, Boris, 1995. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511809187](https://doi.org/10.1017/cbo9780511809187)
+2. ✅ **Introduction to the Modern Theory of Dynamical Systems**. Katok, Anatole; Hasselblatt, Boris, 1995. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511809187](https://doi.org/10.1017/cbo9780511809187)
    The comprehensive graduate reference on modern dynamics: hyperbolicity, entropy, ergodic theory, Hamiltonian systems and low-dimensional dynamics.
 3. **Nonlinear Oscillations, Dynamical Systems, and Bifurcations of Vector Fields**. Guckenheimer, John; Holmes, Philip, 1983. _Springer (Applied Mathematical Sciences 42)_. `grad · textbook · textbook`
    The graduate classic that brought Smale-school geometric dynamics to engineers and physicists: centre manifolds, normal forms, bifurcations, horseshoes and the Lorenz system.
-4. **Chaos: A Mathematical Adventure**. Ghys, Étienne; Leys, Jos; Alvarez, Aurélien, 2013. _chaos-math.org (free film, 9 chapters)_. `popular · video · learning`. [link](https://www.chaos-math.org/en.html)
+4. ✅ **Chaos: A Mathematical Adventure**. Ghys, Étienne; Leys, Jos; Alvarez, Aurélien, 2013. _chaos-math.org (free film, 9 chapters)_. `popular · video · learning`. [link](https://www.chaos-math.org/en.html)
    A free animated film by a leading dynamicist walking from Newton through Poincaré, Smale and Lorenz to statistical views of chaos; beautiful and accurate.
-5. 🔒 **Sur le problème des trois corps et les équations de la dynamique**. Poincaré, Henri, 1890. _Acta Mathematica 13, 1-270_. `research · paper · origin`. [link](https://zbmath.org/?q=an:22.0907.01)
-   Poincaré's prize memoir on the three-body problem: in correcting an error he found that orbits near certain points tangle in an infinitely complicated way (homoclinic tangles), the first glimpse of chaos, and he invented the geometric, qualitative way of studying differential equations.
-6. **The Princeton Companion to Applied Mathematics**. Higham, Nicholas J.; Dennis, Mark R., 2015. _Princeton University Press_. `undergrad · encyclopedia · survey`. [DOI 10.1515/9781400874477](https://doi.org/10.1515/9781400874477) · ISBN [9780691150390](https://openlibrary.org/isbn/9780691150390)
-   A one-volume encyclopedia of applied mathematics: core ideas, equations, algorithms and applications from biology to finance, written by leading experts for a broad audience.
-7. **Mathematical problems for the next century**. Smale, Steve, 1998. _The Mathematical Intelligencer 20(2)_. `undergrad · paper · origin`. [DOI 10.1007/bf03025291](https://doi.org/10.1007/bf03025291)
+5. ✅ **Mathematical problems for the next century**. Smale, Steve, 1998. _The Mathematical Intelligencer 20(2)_. `undergrad · paper · origin`. [DOI 10.1007/bf03025291](https://doi.org/10.1007/bf03025291)
    At Arnold's invitation Smale proposed 18 problems for the 21st century in the spirit of Hilbert, including the Riemann hypothesis, the Poincare conjecture, P versus NP and limits of intelligence; problem 14 (the Lorenz attractor) was solved by Tucker in 2002.
-8. **Nonlinear Dynamics and Chaos (Cornell MAE 5790 lecture series)**. Strogatz, Steven H., 2014. _YouTube (Cornell University)_. `undergrad · video · learning`. [link](https://www.youtube.com/playlist?list=PLbN57C5Zdl6j_qJA-pARJnKsmROzPnO9V)
+6. 🔒 **Sur le problème des trois corps et les équations de la dynamique**. Poincaré, Henri, 1890. _Acta Mathematica 13, 1-270_. `research · paper · origin`. [link](https://zbmath.org/?q=an:22.0907.01)
+   Poincaré's prize memoir on the three-body problem: in correcting an error he found that orbits near certain points tangle in an infinitely complicated way (homoclinic tangles), the first glimpse of chaos, and he invented the geometric, qualitative way of studying differential equations.
+7. ✅ **The Princeton Companion to Applied Mathematics**. Higham, Nicholas J.; Dennis, Mark R., 2015. _Princeton University Press_. `undergrad · encyclopedia · survey`. [DOI 10.1515/9781400874477](https://doi.org/10.1515/9781400874477) · ISBN [9780691150390](https://openlibrary.org/isbn/9780691150390)
+   A one-volume encyclopedia of applied mathematics: core ideas, equations, algorithms and applications from biology to finance, written by leading experts for a broad audience.
+8. ✅ **Nonlinear Dynamics and Chaos (Cornell MAE 5790 lecture series)**. Strogatz, Steven H., 2014. _YouTube (Cornell University)_. `undergrad · video · learning`. [link](https://www.youtube.com/playlist?list=PLbN57C5Zdl6j_qJA-pARJnKsmROzPnO9V)
    Strogatz's own recorded Cornell course following his textbook; a clear, friendly route through phase portraits, bifurcations, limit cycles and chaos.
 9. **Chaos: Making a New Science**. Gleick, James, 1987. _Viking_. `popular · popular-book · learning`. [link](https://archive.org/details/ChaosMakingaNewScienceGleick1988)
    The bestseller that introduced the public to chaos: Lorenz's butterfly, strange attractors, turbulence and the end of the clockwork picture of Newtonian determinism.
@@ -81,7 +81,7 @@ Founded by Poincaré when he realised most equations of motion cannot be solved 
    A popular book on how fireflies, neurons, pendulum clocks and power grids fall into step, and the mathematics behind it.
 14. **Entropy per unit time as a metric invariant of automorphisms**. Kolmogorov, A. N., 1959. _Doklady Akademii Nauk SSSR_. `research · paper · origin`
    Kolmogorov-Sinai entropy measures how chaotic a dynamical system is; Sinai made it a usable invariant.
-15. **Steve Brunton (YouTube channel: data-driven science, control, Fourier and differential equations)**. Brunton, Steven L., 2012. _University of Washington (YouTube)_. `undergrad · video · learning`. [link](https://www.youtube.com/@Eigensteve)
+15. 🔗 **Steve Brunton (YouTube channel: data-driven science, control, Fourier and differential equations)**. Brunton, Steven L., 2012. _University of Washington (YouTube)_. `undergrad · video · learning`. [link](https://www.youtube.com/@Eigensteve)
    Clear lecture series on the singular value decomposition, Fourier transforms, differential equations, control and machine learning for science.
 
 ---

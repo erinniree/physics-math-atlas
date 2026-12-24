@@ -8,7 +8,7 @@ _Also known as:_ Achilles and the tortoise, dichotomy paradox, arrow paradox
 |---|---|---|---|---|
 | problem | settled | ★☆☆☆☆ | 450 BCE | Zeno of Elea |
 
-**Origin work:** [Physics (in The Complete Works of Aristotle, Revised Oxford Translation, ed. J. Barnes)](https://openlibrary.org/works/OL17572307W) (Aristotle and Barnes, 350 BCE)
+**Origin work:** ✅ [Physics (in The Complete Works of Aristotle, Revised Oxford Translation, ed. J. Barnes)](https://openlibrary.org/works/OL17572307W) (Aristotle and Barnes, 350 BCE)
 
 ## What it is
 
@@ -30,18 +30,22 @@ _Nothing listed: a starting point._
 
 ## MUST read/watch
 
-1. **Physics (in The Complete Works of Aristotle, Revised Oxford Translation, ed. J. Barnes)**. Aristotle; Barnes, Jonathan, 350 BCE. _Princeton University Press, 1984_. `undergrad · historical-text · origin`. [link](https://openlibrary.org/works/OL17572307W) · ISBN [9780691016511](https://openlibrary.org/isbn/9780691016511)
+1. ✅ **Physics (in The Complete Works of Aristotle, Revised Oxford Translation, ed. J. Barnes)**. Aristotle; Barnes, Jonathan, 350 BCE. _Princeton University Press, 1984_. `undergrad · historical-text · origin`. [link](https://openlibrary.org/works/OL17572307W) · ISBN [9780691016511](https://openlibrary.org/isbn/9780691016511)
    The first systematic theory of nature and motion: natural motions toward natural places, violent motions needing a mover, and no void; it dominated thought for almost 2000 years and was the theory Galileo and Newton overturned.
-2. **MacTutor History of Mathematics: Zeno of Elea**. O'Connor, John J.; Robertson, Edmund F., 1999. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Zeno_of_Elea/)
+2. ✅ **MacTutor History of Mathematics: Zeno of Elea**. O'Connor, John J.; Robertson, Edmund F., 1999. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Zeno_of_Elea/)
    Zeno's paradoxes of motion (Achilles and the tortoise, the arrow, the dichotomy) and how later mathematics answered them.
 
 ## SHOULD read/watch
 
-1. **MacTutor History of Mathematics: Infinity**. O'Connor, John J.; Robertson, Edmund F., 2002. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/Infinity/)
+1. ✅ **MacTutor History of Mathematics: Infinity**. O'Connor, John J.; Robertson, Edmund F., 2002. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/Infinity/)
    History of the concept of infinity from Zeno, Aristotle's potential infinity and Archimedes to the modern theory.
-2. **The History of the Calculus and Its Conceptual Development**. Boyer, Carl B., 1949. _Hafner (Dover reprint 1959)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL33724247W)
+2. ✅ **The History of the Calculus and Its Conceptual Development**. Boyer, Carl B., 1949. _Hafner (Dover reprint 1959)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL33724247W)
    The standard intellectual history of calculus, tracing how the ideas of limit, derivative and integral developed from the Greeks to Weierstrass.
-3. **Stanford Encyclopedia of Philosophy: Zeno's Paradoxes**. Huggett, Nick, 2002. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/paradox-zeno/)
+3. **What is Zeno's Dichotomy Paradox? - Colm Kelleher**. Kelleher, Colm, 2013. _TED-Ed (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=EfqVnj-sgcc)
+   An animated explanation of Zeno's dichotomy paradox and how the modern idea of a convergent infinite series answers it.
+4. **Zeno's Paradox - Numberphile**. Numberphile, 2013. _Numberphile (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=u7Z9UnWOJNY)
+   A mathematician discusses Achilles and the tortoise, what an infinite sum is, and whether limits really dissolve the paradox.
+5. ✅ **Stanford Encyclopedia of Philosophy: Zeno's Paradoxes**. Huggett, Nick, 2002. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/paradox-zeno/)
    Careful modern analysis of each of Zeno's paradoxes and of how calculus, measure theory and physics respond to them.
 
 ---

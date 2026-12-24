@@ -37,7 +37,7 @@ Dedekind and Peano showed that all of arithmetic follows from a handful of rules
 
 ## SHOULD read/watch
 
-1. **Natural Number Game**. Buzzard, Kevin; Pedramfar, Mohammad, 2020. _Imperial College London / Lean community (browser game)_. `intro · course · learning`. [link](https://adam.math.hhu.de/#/g/leanprover-community/NNG4)
+1. 🔗 **Natural Number Game**. Buzzard, Kevin; Pedramfar, Mohammad, 2020. _Imperial College London / Lean community (browser game)_. `intro · course · learning`. [link](https://adam.math.hhu.de/#/g/leanprover-community/NNG4)
    A browser game in which you prove facts about whole numbers, starting from Peano’s axioms, in the Lean proof assistant. The most popular first contact with formal proof.
 2. **A Mathematical Introduction to Logic**. Enderton, Herbert B., 1972. _Academic Press_. `undergrad · textbook · textbook`. [link](https://archive.org/details/mathematicalintr00ende) · ISBN [9780122384509](https://openlibrary.org/isbn/9780122384509)
    The classic undergraduate logic text: propositional and first-order logic, completeness, compactness, and an introduction to incompleteness.

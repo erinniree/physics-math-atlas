@@ -39,17 +39,17 @@ Predicted by Dirac in 1931 and found by Anderson in 1932-33, antimatter was the 
 
 ## SHOULD read/watch
 
-1. **A theory of electrons and protons**. Dirac, Paul A. M., 1930. _Proceedings of the Royal Society A_. `research · paper · milestone`. [DOI 10.1098/rspa.1930.0013](https://doi.org/10.1098/rspa.1930.0013)
+1. ✅ **A theory of electrons and protons**. Dirac, Paul A. M., 1930. _Proceedings of the Royal Society A_. `research · paper · milestone`. [DOI 10.1098/rspa.1930.0013](https://doi.org/10.1098/rspa.1930.0013)
    Dirac proposed that all negative-energy electron states are filled (the 'Dirac sea') and that a hole in this sea behaves like a positively charged particle, which he first tried to identify with the proton.
-2. **The Theory of Positrons**. Feynman, Richard P., 1949. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.76.749](https://doi.org/10.1103/physrev.76.749)
+2. ✅ **The Theory of Positrons**. Feynman, Richard P., 1949. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.76.749](https://doi.org/10.1103/physrev.76.749)
    Feynman described positrons as electrons moving backward in time and introduced the propagator picture that underlies his diagrams.
-3. **Introduction to Elementary Particles (2nd revised edition)**. Griffiths, David, 2008. _Wiley-VCH_. `undergrad · textbook · textbook`. [link](https://www.wiley-vch.de/en/areas-interest/natural-sciences/introduction-to-elementary-particles-978-3-527-40601-2) · ISBN [9783527406012](https://openlibrary.org/isbn/9783527406012)
+3. ✅ **Introduction to Elementary Particles (2nd revised edition)**. Griffiths, David, 2008. _Wiley-VCH_. `undergrad · textbook · textbook`. [link](https://www.wiley-vch.de/en/areas-interest/natural-sciences/introduction-to-elementary-particles-978-3-527-40601-2) · ISBN [9783527406012](https://openlibrary.org/isbn/9783527406012)
    The standard undergraduate introduction to particle physics, opening with a famous historical chapter on how the particle zoo was discovered and tamed, then teaching Feynman diagrams, QED, QCD and the weak force.
 4. ✅ **The quantum theory of the electron**. Dirac, Paul A. M., 1928. _Proceedings of the Royal Society A_. `research · paper · origin`. [DOI 10.1098/rspa.1928.0023](https://doi.org/10.1098/rspa.1928.0023)
    Dirac found a wave equation for the electron that obeys special relativity; electron spin and its magnetic moment fall out automatically. Its puzzling negative-energy solutions forced physicists toward antimatter and, eventually, field theory.
-5. **Some Photographs of the Tracks of Penetrating Radiation**. Blackett, P. M. S.; Occhialini, G. P. S., 1933. _Proceedings of the Royal Society A_. `undergrad · paper · experiment`. [DOI 10.1098/rspa.1933.0048](https://doi.org/10.1098/rspa.1933.0048)
+5. ✅ **Some Photographs of the Tracks of Penetrating Radiation**. Blackett, P. M. S.; Occhialini, G. P. S., 1933. _Proceedings of the Royal Society A_. `undergrad · paper · experiment`. [DOI 10.1098/rspa.1933.0048](https://doi.org/10.1098/rspa.1933.0048)
    A counter-triggered cloud chamber caught electron-positron pairs created from energy, confirming antimatter and E = mc squared at work.
-6. **Observation of Antiprotons**. Chamberlain, Owen; Segrè, Emilio; Wiegand, Clyde et al., 1955. _Physical Review_. `undergrad · paper · experiment`. [DOI 10.1103/physrev.100.947](https://doi.org/10.1103/physrev.100.947)
+6. ✅ **Observation of Antiprotons**. Chamberlain, Owen; Segrè, Emilio; Wiegand, Clyde et al., 1955. _Physical Review_. `undergrad · paper · experiment`. [DOI 10.1103/physrev.100.947](https://doi.org/10.1103/physrev.100.947)
    The antiproton was found at Berkeley's Bevatron, showing every particle has an antiparticle.
 
 ---

@@ -8,7 +8,7 @@ _Also known as:_ Hahn-Banach theorem, open mapping theorem, uniform boundedness 
 |---|---|---|---|---|
 | structure | settled | ★★★★☆ | 1932 | Banach, Stefan; Hahn, Hans; Steinhaus, Hugo |
 
-**Origin work:** [Théorie des opérations linéaires](https://zbmath.org/?q=an%3A58.0420.01) (Banach, 1932)
+**Origin work:** 🔒 [Théorie des opérations linéaires](https://zbmath.org/?q=an%3A58.0420.01) (Banach, 1932)
 
 ## What it is
 
@@ -33,7 +33,7 @@ _Also linked, but not yet in the atlas:_ `optimization`
 
 ## MUST read/watch
 
-1. **Théorie des opérations linéaires**. Banach, Stefan, 1932. _Monografie Matematyczne 1, Warsaw (English: Theory of Linear Operations, North-Holland 1987)_. `research · book · origin`. [link](https://zbmath.org/?q=an%3A58.0420.01) · ISBN [9780486469836](https://openlibrary.org/isbn/9780486469836)
+1. 🔒 **Théorie des opérations linéaires**. Banach, Stefan, 1932. _Monografie Matematyczne 1, Warsaw (English: Theory of Linear Operations, North-Holland 1987)_. `research · book · origin`. [link](https://zbmath.org/?q=an%3A58.0420.01) · ISBN [9780486469836](https://openlibrary.org/isbn/9780486469836)
    The founding monograph of functional analysis: complete normed spaces (Banach spaces) and the general theorems (Hahn-Banach, open mapping, uniform boundedness) that apply to all of them.
 2. **Functional Analysis, Sobolev Spaces and Partial Differential Equations**. Brezis, Haim, 2011. _Springer (Universitext); French original 1983_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A1220.46002) · ISBN [9780387709130](https://openlibrary.org/isbn/9780387709130)
    The model graduate course linking abstract functional analysis to PDE: Hahn-Banach, weak topologies, Lp, Sobolev spaces and the variational solution of elliptic and evolution equations.

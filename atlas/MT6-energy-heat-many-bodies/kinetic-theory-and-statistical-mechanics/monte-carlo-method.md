@@ -52,18 +52,18 @@ _Also linked, but not yet in the atlas:_ `optimization`
 
 ## SHOULD read/watch
 
-1. **Nonuniversal critical dynamics in Monte Carlo simulations**. Swendsen, Robert H.; Wang, Jian-Sheng, 1987. _Physical Review Letters 58, 86_. `research · paper · milestone`. [DOI 10.1103/physrevlett.58.86](https://doi.org/10.1103/physrevlett.58.86)
+1. ✅ **Nonuniversal critical dynamics in Monte Carlo simulations**. Swendsen, Robert H.; Wang, Jian-Sheng, 1987. _Physical Review Letters 58, 86_. `research · paper · milestone`. [DOI 10.1103/physrevlett.58.86](https://doi.org/10.1103/physrevlett.58.86)
    Cluster algorithm that flips whole clusters of spins at once, beating the critical slowing-down that cripples simple Monte Carlo near transitions.
-2. **Optimization by Simulated Annealing**. Kirkpatrick, Scott; Gelatt, C. D.; Vecchi, Mario P., 1983. _Science_. `research · paper · origin`. [DOI 10.1126/science.220.4598.671](https://doi.org/10.1126/science.220.4598.671)
+2. ✅ **Optimization by Simulated Annealing**. Kirkpatrick, Scott; Gelatt, C. D.; Vecchi, Mario P., 1983. _Science_. `research · paper · origin`. [DOI 10.1126/science.220.4598.671](https://doi.org/10.1126/science.220.4598.671)
    Borrows the physics of slowly cooling metal to search huge combinatorial spaces such as chip layouts and travelling-salesman tours. A bridge between statistical mechanics and optimisation.
-3. **Phase Transition for a Hard Sphere System**. Alder, B. J.; Wainwright, T. E., 1957. _Journal of Chemical Physics 27, 1208_. `research · paper · origin`. [DOI 10.1063/1.1743957](https://doi.org/10.1063/1.1743957)
+3. ✅ **Phase Transition for a Hard Sphere System**. Alder, B. J.; Wainwright, T. E., 1957. _Journal of Chemical Physics 27, 1208_. `research · paper · origin`. [DOI 10.1063/1.1743957](https://doi.org/10.1063/1.1743957)
    Molecular-dynamics simulation shows even hard billiard-ball spheres freeze into a crystal, an early triumph of computer experiments.
-4. **Scaling Theory for Finite-Size Effects in the Critical Region**. Fisher, Michael E.; Barber, Michael N., 1972. _Physical Review Letters 28, 1516_. `research · paper · origin`. [DOI 10.1103/physrevlett.28.1516](https://doi.org/10.1103/physrevlett.28.1516)
+4. ✅ **Scaling Theory for Finite-Size Effects in the Critical Region**. Fisher, Michael E.; Barber, Michael N., 1972. _Physical Review Letters 28, 1516_. `research · paper · origin`. [DOI 10.1103/physrevlett.28.1516](https://doi.org/10.1103/physrevlett.28.1516)
    Finite-size scaling: how a phase transition in a finite sample is smeared, and how to extract infinite-system exponents from it; the key to reading computer simulations.
-5. **Guest Editors' Introduction: The Top 10 Algorithms**. Dongarra, Jack; Sullivan, Francis, 2000. _Computing in Science & Engineering 2(1)_. `intro · survey · survey`. [DOI 10.1109/mcise.2000.814652](https://doi.org/10.1109/mcise.2000.814652)
+5. ✅ **Guest Editors' Introduction: The Top 10 Algorithms**. Dongarra, Jack; Sullivan, Francis, 2000. _Computing in Science & Engineering 2(1)_. `intro · survey · survey`. [DOI 10.1109/mcise.2000.814652](https://doi.org/10.1109/mcise.2000.814652)
    The famous list of the ten algorithms with the greatest influence on 20th-century science and engineering: Monte Carlo, simplex, Krylov methods, matrix decompositions, Fortran, QR, quicksort, FFT, integer relations and fast multipole.
-6. **Information Theory, Inference, and Learning Algorithms**. MacKay, David J. C., 2003. _Cambridge University Press (free online)_. `grad · textbook · textbook`. [link](http://www.inference.phy.cam.ac.uk/mackay/itila/) · ISBN [9780521642989](https://openlibrary.org/isbn/9780521642989)
-   A lively, free textbook that teaches information theory, coding and Bayesian inference together, showing they are one subject; with MacKay's recorded Cambridge lectures.
+6. ✅ **Information Theory, Inference, and Learning Algorithms**. MacKay, David J. C., 2003. _Cambridge University Press (free online)_. `grad · textbook · textbook`. [link](http://www.inference.phy.cam.ac.uk/mackay/itila/) · ISBN [9780521642989](https://openlibrary.org/isbn/9780521642989)
+   A free, beautifully written textbook covering Shannon's source and channel coding theorems, relative entropy, LDPC and turbo codes, and Monte Carlo methods including MCMC.
 7. **How Do Magnets Work? An Introduction to the Ising Model**. ThoughtBucket, 2026. _YouTube (ThoughtBucket)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=BHHoTagq03A)
    Introductory video on the Ising model of magnetism and its phase transition (content inferred from title).
 8. **The algorithm that (eventually) revolutionized statistics - #SoMEpi**. Very Normal, 2024. _YouTube (Very Normal)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=Jr1GdNI3Vfo)

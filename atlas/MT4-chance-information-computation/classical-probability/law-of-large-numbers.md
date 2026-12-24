@@ -38,9 +38,9 @@ It is the bridge between probability and the real world: it explains why frequen
 
 1. **Ars Conjectandi (The Art of Conjecturing)**. Bernoulli, Jacob, 1713. _Thurneysen, Basel (posthumous); English tr. E. D. Sylla, Johns Hopkins UP 2006_. `undergrad · historical-text · origin`. ISBN [9780801882357](https://openlibrary.org/isbn/9780801882357)
    Bernoulli proves the first law of large numbers ('golden theorem'): with enough trials, the observed frequency is almost certainly close to the true chance. It is the first bridge from probability to learning about the world from data.
-2. **Introduction to Probability (2nd edition)**. Blitzstein, Joseph K.; Hwang, Jessica, 2019. _Chapman and Hall/CRC (free online edition)_. `undergrad · textbook · textbook`. [link](http://probabilitybook.net)
+2. 🔗 **Introduction to Probability (2nd edition)**. Blitzstein, Joseph K.; Hwang, Jessica, 2019. _Chapman and Hall/CRC (free online edition)_. `undergrad · textbook · textbook`. [link](http://probabilitybook.net)
    The textbook for Harvard's popular Stat 110 course, with free lecture videos and a free book; builds strong probabilistic intuition through stories.
-3. **Probability: Theory and Examples (5th edition)**. Durrett, Rick, 2019. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://sites.math.duke.edu/~rtd/PTE/pte.html) · ISBN [9781108473682](https://openlibrary.org/isbn/9781108473682)
+3. ✅ **Probability: Theory and Examples (5th edition)**. Durrett, Rick, 2019. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://sites.math.duke.edu/~rtd/PTE/pte.html) · ISBN [9781108473682](https://openlibrary.org/isbn/9781108473682)
    The standard graduate probability text: measure-theoretic foundations, laws of large numbers, central limit theorems, random walks, martingales, Markov chains and Brownian motion, with many examples. The author's page hosts a PDF.
 
 ## SHOULD read/watch

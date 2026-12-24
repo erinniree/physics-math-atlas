@@ -32,13 +32,17 @@ Weinberg proposed it in 1979; Reuter's 1998 renormalization-group method gave th
 
 1. **Ultraviolet divergences in quantum theories of gravitation**. Weinberg, Steven, 1979. _In: General Relativity: An Einstein Centenary Survey (Hawking & Israel, eds.), Cambridge University Press_. `research · paper · origin`
    Proposes asymptotic safety: quantum gravity might approach a fixed point at very high energy, making it predictive despite non-renormalizability.
-2. **Nonperturbative Evolution Equation for Quantum Gravity**. Reuter, Martin, 1998. _Physical Review D_. `research · paper · origin`. [link](https://arxiv.org/abs/hep-th/9605030) · [DOI 10.1103/physrevd.57.971](https://doi.org/10.1103/physrevd.57.971) · [arXiv:hep-th/9605030](https://arxiv.org/abs/hep-th/9605030)
+2. ✅ **Nonperturbative Evolution Equation for Quantum Gravity**. Reuter, Martin, 1998. _Physical Review D_. `research · paper · origin`. [link](https://arxiv.org/abs/hep-th/9605030) · [DOI 10.1103/physrevd.57.971](https://doi.org/10.1103/physrevd.57.971) · [arXiv:hep-th/9605030](https://arxiv.org/abs/hep-th/9605030)
    Provides the tool (a functional renormalization group equation) that gave the first evidence for Weinberg's asymptotic safety idea: gravity may be well-behaved at high energy after all.
 
 ## SHOULD read/watch
 
 1. **Quantum Gravity**. Kiefer, Claus, 2004. _Oxford University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL13630043W) · ISBN [9780199212521](https://openlibrary.org/isbn/9780199212521)
    A balanced survey textbook of all approaches to quantum gravity, strong on quantum cosmology and the problem of time.
+2. **Asymptotically Safe Gravity! with Aaron Held**. Held, Aaron, 2023. _YouTube (International Society for Quantum Gravity)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=iybnJPJm1A4)
+   Introductory talk on Weinberg's idea that gravity could be a well-defined quantum field theory at a high-energy fixed point despite being non-renormalizable.
+3. **A fractal universe? Asymptotically safe quantum gravity**. Phil Halper (Skydivephil), 2024. _YouTube (Phil Halper (Skydivephil))_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=uPuoC6BNoJo)
+   Popular documentary-style video with researchers on asymptotic safety.
 
 ---
 

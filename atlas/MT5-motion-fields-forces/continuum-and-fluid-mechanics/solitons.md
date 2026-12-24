@@ -42,7 +42,7 @@ Solitons revealed that some nonlinear equations are exactly solvable (integrable
    Russell's report of the 'great wave of translation' he followed on horseback along the Union Canal in 1834 and of his tank experiments: the discovery of the solitary wave.
 2. ✅ **Solitons: An Introduction**. Drazin, P. G.; Johnson, R. S., 1989. _Cambridge University Press_. `undergrad · textbook · textbook`. [DOI 10.1017/cbo9781139172059](https://doi.org/10.1017/cbo9781139172059)
    The standard introductory text on solitons: the KdV equation, inverse scattering and why some nonlinear waves behave like particles.
-3. **Integrals of nonlinear equations of evolution and solitary waves**. Lax, Peter D., 1968. _Communications on Pure and Applied Mathematics 21_. `research · paper · milestone`. [DOI 10.1002/cpa.3160210503](https://doi.org/10.1002/cpa.3160210503)
+3. ✅ **Integrals of nonlinear equations of evolution and solitary waves**. Lax, Peter D., 1968. _Communications on Pure and Applied Mathematics 21_. `research · paper · milestone`. [DOI 10.1002/cpa.3160210503](https://doi.org/10.1002/cpa.3160210503)
    Lax recast the inverse scattering method in terms of a 'Lax pair' of operators, the algebraic structure that identifies and explains integrable equations; cited for Lax's 2005 Abel Prize.
 
 ---

@@ -43,29 +43,29 @@ It is the first rigorous handling of the infinitely small: Archimedes used it to
    Archimedes' letter to Eratosthenes (c. 250 BC, rediscovered in a palimpsest in 1906) shows how he found areas and volumes by slicing figures into infinitely thin pieces and 'weighing' them, then proved the results rigorously by exhaustion. It is the deepest ancient anticipation of integral calculus.
 3. ✅ **The Thirteen Books of Euclid's Elements (tr. T. L. Heath)**. Euclid; Heath, Thomas Little, 300 BCE. _Dover (reprint of Cambridge University Press 1908/1926)_. `undergrad · historical-text · origin`. [link](https://archive.org/details/bub_gb_UhgPAAAAIAAJ) · ISBN [9780486600888](https://openlibrary.org/isbn/9780486600888)
    The most influential mathematics book ever written: starting from a handful of definitions and five postulates, it proves 465 propositions of plane and solid geometry and number theory. It set the template of definition, axiom, theorem and proof that all later mathematics follows.
-4. **The History of the Calculus and Its Conceptual Development**. Boyer, Carl B., 1949. _Hafner (Dover reprint 1959)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL33724247W)
+4. ✅ **The History of the Calculus and Its Conceptual Development**. Boyer, Carl B., 1949. _Hafner (Dover reprint 1959)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL33724247W)
    The standard intellectual history of calculus, tracing how the ideas of limit, derivative and integral developed from the Greeks to Weierstrass.
 
 ## SHOULD read/watch
 
 1. **Infinite Powers: How Calculus Reveals the Secrets of the Universe**. Strogatz, Steven, 2019. _Houghton Mifflin Harcourt_. `popular · popular-book · learning`. ISBN [9781328879981](https://openlibrary.org/isbn/9781328879981)
    A lively popular history of calculus from Archimedes to modern applications such as GPS and epidemics, built around the 'infinity principle' of slicing hard problems into infinitely many easy pieces.
-2. **MacTutor History of Mathematics: The rise of calculus**. O'Connor, John J.; Robertson, Edmund F., 1996. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/The_rise_of_calculus/)
+2. ✅ **MacTutor History of Mathematics: The rise of calculus**. O'Connor, John J.; Robertson, Edmund F., 1996. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/The_rise_of_calculus/)
    Short history of the ideas that led to calculus, from Archimedes to Cavalieri, Fermat, Wallis, Barrow, Newton and Leibniz.
 3. **A History of Greek Mathematics (2 vols)**. Heath, Thomas Little, 1921. _Clarendon Press, Oxford (Dover reprint 1981)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL1099251W) · ISBN [9780486240732](https://openlibrary.org/isbn/9780486240732)
    The classic two-volume survey of Greek mathematics from Thales to the late commentators, still the standard English reference for who proved what and how.
-4. **MacTutor History of Mathematics: Archimedes of Syracuse**. O'Connor, John J.; Robertson, Edmund F., 1999. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Archimedes/)
+4. ✅ **MacTutor History of Mathematics: Archimedes of Syracuse**. O'Connor, John J.; Robertson, Edmund F., 1999. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Archimedes/)
    Archimedes' life and the content of all his surviving works.
-5. **MacTutor History of Mathematics: Infinity**. O'Connor, John J.; Robertson, Edmund F., 2002. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/Infinity/)
+5. **The Archimedes Codex**. Netz, Reviel; Noel, William, 2007. _Weidenfeld & Nicolson / Da Capo_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL1886645W) · ISBN [9780297645474](https://openlibrary.org/isbn/9780297645474)
+   How a reused prayer-book revealed Archimedes' lost Method, in which he weighs slices of solids on an imaginary lever, an early use of indivisibles and infinity; also explains the floating-bodies and lever work.
+6. ✅ **MacTutor History of Mathematics: Infinity**. O'Connor, John J.; Robertson, Edmund F., 2002. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/Infinity/)
    History of the concept of infinity from Zeno, Aristotle's potential infinity and Archimedes to the modern theory.
-6. **MacTutor History of Mathematics: Eudoxus of Cnidus**. O'Connor, John J.; Robertson, Edmund F., 1999. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Eudoxus/)
+7. ✅ **MacTutor History of Mathematics: Eudoxus of Cnidus**. O'Connor, John J.; Robertson, Edmund F., 1999. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Eudoxus/)
    Eudoxus, author of the theory of proportions in Euclid Book V, the method of exhaustion and the first mathematical model of the heavens.
-7. **MathHistory: A course in the History of Mathematics (YouTube lecture series)**. Wildberger, N. J., 2011. _UNSW / YouTube_. `undergrad · video · learning`. [link](https://www.youtube.com/playlist?list=PL55C7C83781CF4316)
+8. ⚠️ **MathHistory: A course in the History of Mathematics (YouTube lecture series)**. Wildberger, N. J., 2011. _UNSW / YouTube_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=dW8Cy6WrO94)
    About 40 university lectures that follow Stillwell's Mathematics and Its History, working through the actual mathematics of Pythagoras, Greek infinity, Asian number theory, cubic equations, analytic geometry and mechanics; idiosyncratic views in places.
-8. ✅ **The Method of Archimedes, recently discovered by Heiberg (tr. T. L. Heath)**. Archimedes; Heath, Thomas Little, 1912. _Cambridge University Press_. `undergrad · historical-text · origin`. [link](https://archive.org/details/methodofarchimed00arch)
+9. ✅ **The Method of Archimedes, recently discovered by Heiberg (tr. T. L. Heath)**. Archimedes; Heath, Thomas Little, 1912. _Cambridge University Press_. `undergrad · historical-text · origin`. [link](https://archive.org/details/methodofarchimed00arch)
    Archimedes' letter to Eratosthenes, rediscovered in a palimpsest in 1906, revealing how he found results by imagining figures sliced into thin strips and balanced on a lever: a heuristic close to integral calculus, later checked by rigorous exhaustion proofs.
-9. **The Archimedes Codex**. Netz, Reviel; Noel, William, 2007. _Weidenfeld & Nicolson / Da Capo_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL1886645W) · ISBN [9780297645474](https://openlibrary.org/isbn/9780297645474)
-   Story of the recovery and imaging of the Archimedes palimpsest, and what it revealed about Archimedes' use of infinity and combinatorics; an accessible way into the mind of the greatest ancient mathematician.
 
 ---
 

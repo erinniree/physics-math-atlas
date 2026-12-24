@@ -74,18 +74,18 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 5 | ✅ [De revolutionibus orbium coelestium libri VI (On the Revolutions of the Heavenly Spheres)](https://archive.org/details/nicolaicopernici00cope_1) — Copernicus | 1543 | undergrad | historical-text | [Copernican heliocentrism](heliocentric-model.md) |
 | 6 | ✅ [Stellar Atmospheres: A Contribution to the Observational Study of High Temperature in the Reversing Layers of Stars](https://www.gutenberg.org/ebooks/73996) — Payne | 1925 | undergrad | book | [Stellar spectroscopy and spectral classification](stellar-spectroscopy.md) |
 | 7 | ✅ [A Jupiter-mass companion to a solar-type star](https://doi.org/10.1038/378355a0) — Mayor and Queloz | 1995 | undergrad | paper | [Exoplanets](exoplanets.md) |
-| 8 | [Ptolemy's Almagest (translated and annotated by G. J. Toomer)](https://press.princeton.edu/isbn/9780691002606) — Ptolemy and Toomer | 1998 | undergrad | historical-text | [Ptolemy's geocentric model](geocentric-model.md) |
-| 9 | [Final Results from the Hubble Space Telescope Key Project to Measure the Hubble Constant](https://doi.org/10.1086/320638) — Freedman and al. | 2001 | undergrad | paper | [Cosmic distance ladder](cosmic-distance-ladder.md) |
-| 10 | [Stanford Encyclopedia of Philosophy: Galileo Galilei](https://plato.stanford.edu/entries/galileo/) — Miller | 2005 | undergrad | encyclopedia | [Galileo's telescopic discoveries](telescopic-astronomy.md) |
-| 11 | [Kepler Planet-Detection Mission: Introduction and First Results](https://doi.org/10.1126/science.1185402) — Borucki and al. | 2010 | undergrad | paper | [Exoplanets](exoplanets.md) |
-| 12 | [An Introduction to Modern Astrophysics (2nd edition)](https://www.cambridge.org/9781108422161) — Carroll and Ostlie | 2017 | undergrad | textbook | [Hertzsprung-Russell diagram](hertzsprung-russell-diagram.md) |
-| 13 | [Stellar Structure and Evolution (2nd edition)](https://link.springer.com/978-3-642-30255-8) — Kippenhahn et al. | 2012 | grad | textbook | [Hertzsprung-Russell diagram](hertzsprung-russell-diagram.md) |
+| 8 | 🔒 [Ptolemy's Almagest (translated and annotated by G. J. Toomer)](https://press.princeton.edu/isbn/9780691002606) — Ptolemy and Toomer | 1998 | undergrad | historical-text | [Ptolemy's geocentric model](geocentric-model.md) |
+| 9 | ✅ [Final Results from the Hubble Space Telescope Key Project to Measure the Hubble Constant](https://doi.org/10.1086/320638) — Freedman and al. | 2001 | undergrad | paper | [Cosmic distance ladder](cosmic-distance-ladder.md) |
+| 10 | ✅ [Stanford Encyclopedia of Philosophy: Galileo Galilei](https://plato.stanford.edu/entries/galileo/) — Miller | 2005 | undergrad | encyclopedia | [Galileo's telescopic discoveries](telescopic-astronomy.md) |
+| 11 | ✅ [Kepler Planet-Detection Mission: Introduction and First Results](https://doi.org/10.1126/science.1185402) — Borucki and al. | 2010 | undergrad | paper | [Exoplanets](exoplanets.md) |
+| 12 | 🔒 [An Introduction to Modern Astrophysics (2nd edition)](https://www.cambridge.org/9781108422161) — Carroll and Ostlie | 2017 | undergrad | textbook | [Hertzsprung-Russell diagram](hertzsprung-russell-diagram.md) |
+| 13 | ⚠️ [Stellar Structure and Evolution (2nd edition)](https://link.springer.com/978-3-642-30255-8) — Kippenhahn et al. | 2012 | grad | textbook | [Hertzsprung-Russell diagram](hertzsprung-russell-diagram.md) |
 
 ## Concepts
 
 | Concept | Kind | Since | Difficulty | Status | MUST | SHOULD |
 |---|---|---|---|---|---|---|
-| [Ptolemy's geocentric model](geocentric-model.md) | theory | 150 | ★☆☆☆☆ | settled | 2 | 1 |
+| [Ptolemy's geocentric model](geocentric-model.md) | theory | 150 | ★☆☆☆☆ | settled | 2 | 3 |
 | [Copernican heliocentrism](heliocentric-model.md) | theory | 1543 | ★☆☆☆☆ | settled | 2 | 3 |
 | [Galileo's telescopic discoveries](telescopic-astronomy.md) | discovery | 1610 | ★☆☆☆☆ | settled | 2 | 6 |
 | [Hertzsprung-Russell diagram](hertzsprung-russell-diagram.md) | structure | 1911 | ★★☆☆☆ | settled | 2 | 1 |

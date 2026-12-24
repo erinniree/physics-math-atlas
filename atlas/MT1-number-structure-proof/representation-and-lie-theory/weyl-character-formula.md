@@ -43,7 +43,7 @@ Weyl's 1925-26 work completed the representation theory of compact Lie groups, c
    Weyl's synthesis of invariant theory and the representation theory of the general linear, orthogonal and symplectic groups; dense but a landmark.
 3. **Introduction to Lie Algebras and Representation Theory**. Humphreys, James E., 1972. _Springer (Graduate Texts in Mathematics 9)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL1729641W) · ISBN [9780387900520](https://openlibrary.org/isbn/9780387900520)
    The standard concise graduate treatment of semisimple Lie algebras: root systems, Dynkin diagrams, the Killing-Cartan classification and highest-weight representations.
-4. **Emergence of the Theory of Lie Groups: An Essay in the History of Mathematics 1869-1926**. Hawkins, Thomas, 2000. _Springer (Sources and Studies in the History of Mathematics and Physical Sciences)_. `research · survey · survey`. [link](https://link.springer.com/book/9780387989631) · ISBN [9780387989631](https://openlibrary.org/isbn/9780387989631)
+4. ⚠️ **Emergence of the Theory of Lie Groups: An Essay in the History of Mathematics 1869-1926**. Hawkins, Thomas, 2000. _Springer (Sources and Studies in the History of Mathematics and Physical Sciences)_. `research · survey · survey`. [link](https://link.springer.com/book/9780387989631) · ISBN [9780387989631](https://openlibrary.org/isbn/9780387989631)
    The definitive history of how Lie, Killing, Cartan and Weyl created Lie theory and its representations.
 
 ---

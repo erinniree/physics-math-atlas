@@ -8,7 +8,7 @@ _Also known as:_ Maragha school, non-Ptolemaic models
 |---|---|---|---|---|
 | technique | active-research | ★★☆☆☆ | 1247 | Nasir al-Din al-Tusi; Ibn al-Shatir |
 
-**Origin work:** [Islamic Science and the Making of the European Renaissance](https://mitpressbookstore.mit.edu/book/9780262516150) (Saliba, 2007)
+**Origin work:** 🔒 [Islamic Science and the Making of the European Renaissance](https://mitpressbookstore.mit.edu/book/9780262516150) (Saliba, 2007)
 
 ## What it is
 
@@ -28,16 +28,16 @@ It solved a long-standing conflict between Ptolemy's accurate models and the phy
 
 ## MUST read/watch
 
-1. **Islamic Science and the Making of the European Renaissance**. Saliba, George, 2007. _MIT Press_. `undergrad · book · survey`. [link](https://mitpressbookstore.mit.edu/book/9780262516150) · ISBN [9780262195577](https://openlibrary.org/isbn/9780262195577)
+1. 🔒 **Islamic Science and the Making of the European Renaissance**. Saliba, George, 2007. _MIT Press_. `undergrad · book · survey`. [link](https://mitpressbookstore.mit.edu/book/9780262516150) · ISBN [9780262195577](https://openlibrary.org/isbn/9780262195577)
    Shows how astronomers of the Maragha school (al-Tusi, Ibn al-Shatir) built non-Ptolemaic models with devices like the Tusi couple that reappear in Copernicus, and argues for their transmission to Renaissance Europe.
-2. **MacTutor History of Mathematics: Nasir al-Din al-Tusi**. O'Connor, John J.; Robertson, Edmund F., 1999. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Al-Tusi_Nasir/)
+2. ✅ **MacTutor History of Mathematics: Nasir al-Din al-Tusi**. O'Connor, John J.; Robertson, Edmund F., 1999. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Al-Tusi_Nasir/)
    Al-Tusi, founder of the Maragha observatory, who made trigonometry an independent subject and invented the Tusi couple.
 
 ## SHOULD read/watch
 
 1. **Encyclopedia of the History of Arabic Science (3 vols)**. Rashed, Roshdi; Morelon, Régis, 1996. _Routledge_. `undergrad · encyclopedia · survey`. [link](https://openlibrary.org/works/OL16947103W) · ISBN [9780415124126](https://openlibrary.org/isbn/9780415124126)
    Chapters by leading specialists on astronomy, mathematics, optics and other sciences in the Islamic world, the reference work for this period.
-2. **The House of Wisdom: How Arabic Science Saved Ancient Knowledge and Gave Us the Renaissance (UK title: Pathfinders)**. Al-Khalili, Jim, 2011. _Penguin Press_. `popular · popular-book · learning`. [link](https://archive.org/details/houseofwisdomhow0000alkh)
+2. ✅ **The House of Wisdom: How Arabic Science Saved Ancient Knowledge and Gave Us the Renaissance (UK title: Pathfinders)**. Al-Khalili, Jim, 2011. _Penguin Press_. `popular · popular-book · learning`. [link](https://archive.org/details/houseofwisdomhow0000alkh)
    A physicist's readable account of the golden age of science in the Islamic world, from the Baghdad House of Wisdom to al-Biruni, Ibn al-Haytham and the Maragha astronomers.
 
 ---

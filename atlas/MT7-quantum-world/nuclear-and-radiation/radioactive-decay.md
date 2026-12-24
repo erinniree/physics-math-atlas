@@ -39,7 +39,7 @@ Rutherford and Soddy's transmutation idea overturned the permanence of elements 
 
 ## SHOULD read/watch
 
-1. **Artificial Production of a New Kind of Radio-Element**. Joliot, Frédéric; Curie, Irène, 1934. _Nature_. `research · paper · milestone`. [DOI 10.1038/133201a0](https://doi.org/10.1038/133201a0)
+1. ✅ **Artificial Production of a New Kind of Radio-Element**. Joliot, Frédéric; Curie, Irène, 1934. _Nature_. `research · paper · milestone`. [DOI 10.1038/133201a0](https://doi.org/10.1038/133201a0)
    Bombarding light elements with alpha particles creates new radioactive isotopes that do not exist in nature. Artificial radioactivity later gave medicine and industry their radioisotopes.
 2. **Radio-activity**. Rutherford, Ernest, 1904. _Cambridge University Press_. `research · historical-text · survey`
    The first textbook of radioactivity, setting out alpha, beta and gamma rays and the transmutation theory.
@@ -49,9 +49,9 @@ Rutherford and Soddy's transmutation idea overturned the permanence of elements 
    A physicist-historian's detailed history of subatomic physics from radioactivity to the gauge theories of the 1980s.
 5. **From X-rays to Quarks: Modern Physicists and Their Discoveries**. Segrè, Emilio, 1980. _W. H. Freeman_. `popular · popular-book · learning`
    A participant's history of twentieth-century atomic and nuclear physics.
-6. **22.02 Introduction to Applied Nuclear Physics (Spring 2012)**. MIT Department of Nuclear Science and Engineering, 2012. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/22-02-introduction-to-applied-nuclear-physics-spring-2012/)
+6. ✅ **22.02 Introduction to Applied Nuclear Physics (Spring 2012)**. MIT Department of Nuclear Science and Engineering, 2012. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/22-02-introduction-to-applied-nuclear-physics-spring-2012/)
    Free undergraduate course on nuclear structure, decays and reactions using quantum mechanics.
-7. **22.01 Introduction to Nuclear Engineering and Ionizing Radiation (Fall 2016)**. Short, Michael, 2016. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/22-01-introduction-to-nuclear-engineering-and-ionizing-radiation-fall-2016/)
+7. ✅ **22.01 Introduction to Nuclear Engineering and Ionizing Radiation (Fall 2016)**. Short, Michael, 2016. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/22-01-introduction-to-nuclear-engineering-and-ionizing-radiation-fall-2016/)
    An approachable, fully video-recorded first course on nuclear physics, radiation, reactors and fusion; a good entry point for non-specialists.
 
 ---

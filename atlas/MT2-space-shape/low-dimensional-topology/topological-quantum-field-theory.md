@@ -51,14 +51,18 @@ TQFTs became the main channel through which physics produced new mathematics (kn
 
 1. ✅ **Monopoles and four-manifolds**. Witten, Edward, 1994. _Mathematical Research Letters 1_. `research · paper · origin`. [link](https://arxiv.org/abs/hep-th/9411102) · [DOI 10.4310/mrl.1994.v1.n6.a13](https://doi.org/10.4310/mrl.1994.v1.n6.a13) · [arXiv:hep-th/9411102](https://arxiv.org/abs/hep-th/9411102)
    Inspired by the Seiberg-Witten breakthrough in physics, Witten introduced much simpler equations (Seiberg-Witten equations) that reproduce and extend Donaldson's results on 4-manifolds. Within months many long-standing problems in 4-dimensional topology fell.
-2. **Geometry, Topology and Physics (2nd edition)**. Nakahara, Mikio, 2003. _Institute of Physics Publishing (1st ed. Adam Hilger 1990)_. `grad · textbook · textbook`. [link](https://zbmath.org/2018408) · ISBN [9780750306065](https://openlibrary.org/isbn/9780750306065)
+2. 🔒 **Geometry, Topology and Physics (2nd edition)**. Nakahara, Mikio, 2003. _Institute of Physics Publishing (1st ed. Adam Hilger 1990)_. `grad · textbook · textbook`. [link](https://zbmath.org/2018408) · ISBN [9780750306065](https://openlibrary.org/isbn/9780750306065)
    The standard physicist's textbook of modern geometry and topology: homotopy, homology, manifolds, bundles, connections, characteristic classes and index theorems, with gauge theory, monopoles and anomalies as examples.
 3. **The Geometry and Physics of Knots**. Atiyah, Michael, 1990. _Cambridge University Press_. `grad · book · learning`. [link](https://archive.org/details/geometryphysicso0000atiy) · ISBN [9780521395212](https://openlibrary.org/isbn/9780521395212)
    Atiyah's short lectures explaining Jones polynomials, Witten's Chern-Simons theory and TQFT axioms to mathematicians.
-4. **Supersymmetry and Morse theory**. Witten, Edward, 1982. _Journal of Differential Geometry_. `research · paper · milestone`. [DOI 10.4310/jdg/1214437492](https://doi.org/10.4310/jdg/1214437492)
+4. ✅ **Supersymmetry and Morse theory**. Witten, Edward, 1982. _Journal of Differential Geometry_. `research · paper · milestone`. [DOI 10.4310/jdg/1214437492](https://doi.org/10.4310/jdg/1214437492)
    Shows that simple supersymmetric quantum mechanics reproduces deep results of topology (Morse theory), the first of Witten's many physics proofs of mathematics; cited for his Fields Medal.
 5. **Quantum Fields and Strings: A Course for Mathematicians (2 volumes)**. Deligne, Pierre; Etingof, Pavel; Freed, Daniel et al., 1999. _American Mathematical Society / IAS_. `research · textbook · textbook`. [link](https://www.math.ias.edu/qft) · ISBN [9780821820148](https://openlibrary.org/isbn/9780821820148)
    Lectures from the IAS year in which physicists taught quantum field theory and strings to mathematicians.
+6. **Michael Atiyah's Imaginative State of Mind**. Siobhan Roberts, 2016. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/michael-atiyahs-mathematical-dreams-20160303/)
+   An interview with Michael Atiyah on the index theorem, K-theory and the bridge between geometry and physics that led to topological quantum field theory.
+7. **Introduction to Topological Quantum Field Theories - Eirik Svanes**. Svanes, Eirik, 2024. _Physics Latam (YouTube)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=vn_4dzcyDrE)
+   An introductory lecture on topological quantum field theories, Atiyah's axioms and examples such as Chern-Simons theory.
 
 ---
 

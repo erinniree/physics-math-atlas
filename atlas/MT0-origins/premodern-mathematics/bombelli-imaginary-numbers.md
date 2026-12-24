@@ -34,14 +34,14 @@ _Also linked, but not yet in the atlas:_ `complex-numbers`
 
 1. ✅ **L'Algebra parte maggiore dell'arimetica**. Bombelli, Rafael, 1572. _Giovanni Rossi, Bologna_. `undergrad · historical-text · origin`. [link](https://archive.org/details/sucho-id-l-algebra-parte-maggiore-dellarimetica)
    Bombelli faced cubics whose real roots Cardano's formula expresses through square roots of negatives, and wrote the first rules for computing with such "impossible" numbers, showing they cancel to give the real answer: the birth certificate of complex numbers.
-2. **MacTutor History of Mathematics: Rafael Bombelli**. O'Connor, John J.; Robertson, Edmund F., 2000. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Bombelli/)
+2. ✅ **MacTutor History of Mathematics: Rafael Bombelli**. O'Connor, John J.; Robertson, Edmund F., 2000. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Bombelli/)
    Bombelli, who first wrote down rules for calculating with square roots of negative numbers.
-3. **An Imaginary Tale: The Story of the Square Root of Minus One**. Nahin, Paul J., 1998. _Princeton University Press_. `popular · popular-book · learning`. [link](https://archive.org/details/imaginarytalesto0000nahi) · ISBN [9780691027951](https://openlibrary.org/isbn/9780691027951)
+3. ✅ **An Imaginary Tale: The Story of the Square Root of Minus One**. Nahin, Paul J., 1998. _Princeton University Press_. `popular · popular-book · learning`. [link](https://archive.org/details/imaginarytalesto0000nahi) · ISBN [9780691027951](https://openlibrary.org/isbn/9780691027951)
    Story of imaginary numbers from Cardano's and Bombelli's cubic puzzles to Euler and modern physics, at the level of a good undergraduate.
 
 ## SHOULD read/watch
 
-1. **Ars Magna, or The Rules of Algebra**. Cardano, Gerolamo, 1545. _Nuremberg: Petreius (English tr. T. R. Witmer, MIT Press 1968; Dover 1993)_. `popular · historical-text · origin`. [link](https://openlibrary.org/works/OL784254W) · ISBN [9780486678115](https://openlibrary.org/isbn/9780486678115)
+1. ✅ **Ars Magna, or The Rules of Algebra**. Cardano, Gerolamo, 1545. _Nuremberg: Petreius (English tr. T. R. Witmer, MIT Press 1968; Dover 1993)_. `popular · historical-text · origin`. [link](https://openlibrary.org/works/OL784254W) · ISBN [9780486678115](https://openlibrary.org/isbn/9780486678115)
    Cardano published the general solutions of cubic equations (from del Ferro and Tartaglia) and quartic equations (from his student Ferrari); the first big advance on ancient algebra, and the place where square roots of negative numbers first forced their way in.
 2. **Unknown Quantity: A Real and Imaginary History of Algebra**. Derbyshire, John, 2006. _Joseph Henry Press_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL2939204W) · ISBN [9780309096577](https://openlibrary.org/isbn/9780309096577)
    A popular history of algebra from Babylon to Grothendieck, with short maths primers for non-specialists; the best single popular overview of this whole sub-domain.

@@ -30,7 +30,7 @@ It lets mathematicians prove that problems are absolutely unsolvable, since all 
 
 ## MUST read/watch
 
-1. **The Church-Turing Thesis**. Stanford Encyclopedia of Philosophy, 1997. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/church-turing/)
+1. ✅ **The Church-Turing Thesis**. Stanford Encyclopedia of Philosophy, 1997. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/church-turing/)
    What the thesis says, what it does not say, and the evidence for it.
 2. ✅ **On Computable Numbers, with an Application to the Entscheidungsproblem**. Turing, Alan M., 1936. _Proceedings of the London Mathematical Society s2-42_. `research · paper · origin`. [DOI 10.1112/plms/s2-42.1.230](https://doi.org/10.1112/plms/s2-42.1.230)
    Turing describes an imaginary machine that captures everything a human calculator can do, a universal machine that can simulate any other, and proves no machine can decide every mathematical question. It founded computer science.
@@ -39,9 +39,9 @@ It lets mathematicians prove that problems are absolutely unsolvable, since all 
 
 1. ✅ **An Unsolvable Problem of Elementary Number Theory**. Church, Alonzo, 1936. _American Journal of Mathematics 58_. `research · paper · origin`. [DOI 10.2307/2371045](https://doi.org/10.2307/2371045)
    Church proposes that "effectively calculable" means definable in his lambda calculus, and shows that some problems have no such solution. It is one half of the founding of computability theory (Church’s thesis).
-2. **Computability and λ-definability**. Turing, Alan M., 1937. _Journal of Symbolic Logic 2_. `research · paper · origin`. [DOI 10.2307/2268280](https://doi.org/10.2307/2268280)
+2. ✅ **Computability and λ-definability**. Turing, Alan M., 1937. _Journal of Symbolic Logic 2_. `research · paper · origin`. [DOI 10.2307/2268280](https://doi.org/10.2307/2268280)
    Turing proves that his machines and Church’s lambda calculus compute exactly the same functions, strong evidence that both capture the intuitive notion of computation.
-3. **General Recursive Functions of Natural Numbers**. Kleene, Stephen C., 1936. _Mathematische Annalen 112_. `research · paper · origin`. [DOI 10.1007/bf01565439](https://doi.org/10.1007/bf01565439)
+3. ✅ **General Recursive Functions of Natural Numbers**. Kleene, Stephen C., 1936. _Mathematische Annalen 112_. `research · paper · origin`. [DOI 10.1007/bf01565439](https://doi.org/10.1007/bf01565439)
    Kleene develops the general recursive functions, a third equivalent definition of computability alongside Church’s and Turing’s, including the normal form theorem.
 4. **Introduction to Metamathematics**. Kleene, Stephen C., 1952. _North-Holland / Van Nostrand_. `grad · textbook · textbook`
    The classic mid-century synthesis of recursion theory and metamathematics that trained a generation of logicians.

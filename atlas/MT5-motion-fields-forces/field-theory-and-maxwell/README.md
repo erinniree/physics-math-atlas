@@ -106,7 +106,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 9 | [A History of the Theories of Aether and Electricity](https://openlibrary.org/works/OL1317804W) — Whittaker | 1910 | grad | book | [The luminiferous ether and the Michelson-Morley experiment](luminiferous-ether-and-michelson-morley.md) |
 | 10 | [The Classical Theory of Fields (Course of Theoretical Physics vol. 2, 4th ed.)](https://openlibrary.org/works/OL15017288W) — Landau and Lifshitz | 1975 | grad | textbook | [Relativistic (covariant) electrodynamics](relativistic-electrodynamics.md) |
 | 11 | [Classical Electrodynamics (3rd ed.)](https://openlibrary.org/works/OL2743722W) — Jackson | 1999 | grad | textbook | [Maxwell's equations](maxwell-equations.md), [Electromagnetic potentials and gauge invariance](electromagnetic-potentials-and-gauge-invariance.md), [Lorentz force and electron theory of matter](lorentz-electron-theory.md) |
-| 12 | [Historical Roots of Gauge Invariance](https://doi.org/10.1103/RevModPhys.73.663) — Jackson and Okun | 2001 | grad | survey | [Electromagnetic potentials and gauge invariance](electromagnetic-potentials-and-gauge-invariance.md), [Electromagnetism as a gauge theory](electromagnetism-as-gauge-theory.md) |
+| 12 | ✅ [Historical Roots of Gauge Invariance](https://doi.org/10.1103/RevModPhys.73.663) — Jackson and Okun | 2001 | grad | survey | [Electromagnetic potentials and gauge invariance](electromagnetic-potentials-and-gauge-invariance.md), [Electromagnetism as a gauge theory](electromagnetism-as-gauge-theory.md) |
 | 13 | ✅ [On Physical Lines of Force (Parts I-IV)](https://doi.org/10.1080/14786446108643033) — Maxwell | 1861 | research | paper | [Displacement current](displacement-current.md) |
 | 14 | ✅ [A Dynamical Theory of the Electromagnetic Field](https://doi.org/10.1098/rstl.1865.0008) — Maxwell | 1865 | research | paper | [Maxwell's equations](maxwell-equations.md) |
 | 15 | ✅ [On the Transfer of Energy in the Electromagnetic Field](https://doi.org/10.1098/rstl.1884.0016) — Poynting | 1884 | research | paper | [Poynting's theorem: energy and momentum in the field](poynting-theorem.md) |
@@ -114,7 +114,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 17 | 🔗 [Electromagnetic Theory (3 vols.)](https://archive.org/details/electromagnetict01heavrich) — Heaviside | 1893 | research | historical-text | [Vector form of Maxwell's equations (the Maxwellians)](vector-calculus-and-the-maxwellians.md) |
 | 18 | ✅ [The Theory of Electrons and its Applications to the Phenomena of Light and Radiant Heat](https://archive.org/details/theoryofelectron00loreuoft) — Lorentz | 1909 | research | book | [Lorentz force and electron theory of matter](lorentz-electron-theory.md) |
 | 19 | ✅ [Oscillations in Ionized Gases](https://doi.org/10.1073/pnas.14.8.627) — Langmuir | 1928 | research | paper | [Plasma physics](plasma-physics.md) |
-| 20 | [Elektron und Gravitation I](https://doi.org/10.1007/BF01339504) — Weyl | 1929 | research | paper | [Electromagnetism as a gauge theory](electromagnetism-as-gauge-theory.md) |
+| 20 | ✅ [Elektron und Gravitation I](https://doi.org/10.1007/BF01339504) — Weyl | 1929 | research | paper | [Electromagnetism as a gauge theory](electromagnetism-as-gauge-theory.md) |
 | 21 | ✅ [Existence of Electromagnetic-Hydrodynamic Waves](https://doi.org/10.1038/150405d0) — Alfvén | 1942 | research | paper | [Magnetohydrodynamics (MHD)](magnetohydrodynamics.md) |
 | 22 | ✅ [Conservation of Isotopic Spin and Isotopic Gauge Invariance](https://doi.org/10.1103/PhysRev.96.191) — Yang and Mills | 1954 | research | paper | [Electromagnetism as a gauge theory](electromagnetism-as-gauge-theory.md) |
 
@@ -128,8 +128,8 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | [Electromagnetic potentials and gauge invariance](electromagnetic-potentials-and-gauge-invariance.md) | structure | 1873 | ★★★☆☆ | settled | 2 | 4 |
 | [Poynting's theorem: energy and momentum in the field](poynting-theorem.md) | theorem | 1884 | ★★★☆☆ | settled | 2 | 3 |
 | [Vector form of Maxwell's equations (the Maxwellians)](vector-calculus-and-the-maxwellians.md) | technique | 1885 | ★★★☆☆ | settled | 2 | 4 |
-| [The luminiferous ether and the Michelson-Morley experiment](luminiferous-ether-and-michelson-morley.md) | experiment | 1887 | ★★☆☆☆ | settled | 2 | 8 |
-| [Lorentz force and electron theory of matter](lorentz-electron-theory.md) | theory | 1892 | ★★★☆☆ | settled | 2 | 6 |
+| [The luminiferous ether and the Michelson-Morley experiment](luminiferous-ether-and-michelson-morley.md) | experiment | 1887 | ★★☆☆☆ | settled | 2 | 9 |
+| [Lorentz force and electron theory of matter](lorentz-electron-theory.md) | theory | 1892 | ★★★☆☆ | settled | 2 | 8 |
 | [Relativistic (covariant) electrodynamics](relativistic-electrodynamics.md) | theory | 1905 | ★★★☆☆ | settled | 2 | 9 |
 | [Plasma physics](plasma-physics.md) | theory | 1928 | ★★★☆☆ | active-research | 2 | 4 |
 | [Electromagnetism as a gauge theory](electromagnetism-as-gauge-theory.md) | framework | 1929 | ★★★★☆ | settled | 3 | 6 |

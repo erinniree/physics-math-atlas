@@ -61,7 +61,7 @@ The maser (1954) and laser (1960) turned a 1917 thought experiment into the most
 
 ## SHOULD read/watch
 
-1. **Population Inversion and Continuous Optical Maser Oscillation in a Gas Discharge Containing a He-Ne Mixture**. Javan, Ali; Bennett, William R.; Herriott, Donald R., 1961. _Physical Review Letters_. `research · paper · milestone`. [DOI 10.1103/physrevlett.6.106](https://doi.org/10.1103/physrevlett.6.106)
+1. ✅ **Population Inversion and Continuous Optical Maser Oscillation in a Gas Discharge Containing a He-Ne Mixture**. Javan, Ali; Bennett, William R.; Herriott, Donald R., 1961. _Physical Review Letters_. `research · paper · milestone`. [DOI 10.1103/physrevlett.6.106](https://doi.org/10.1103/physrevlett.6.106)
    The first gas laser and the first continuous one, the helium-neon laser.
 2. **Principles of Lasers (5th edition)**. Svelto, Orazio, 2010. _Springer_. `undergrad · textbook · textbook`
    A clear, widely used introduction to laser physics, more approachable than Siegman.
@@ -83,16 +83,16 @@ The maser (1954) and laser (1960) turned a 1917 thought experiment into the most
    Chirped pulse amplification: stretch a short laser pulse, amplify it safely, then squeeze it back. It made table-top lasers of enormous peak power possible and is used in eye surgery.
 11. **Nonlinear Optics**. Bloembergen, Nicolaas, 1965. _W. A. Benjamin_. `grad · book · textbook`
    The founding text of nonlinear optics, where intense laser light changes colour and interacts with itself.
-12. **A proposed class of hetero-junction injection lasers**. Kroemer, H., 1963. _Proceedings of the IEEE_. `grad · paper · origin`. [DOI 10.1109/proc.1963.2706](https://doi.org/10.1109/proc.1963.2706)
+12. ✅ **A proposed class of hetero-junction injection lasers**. Kroemer, H., 1963. _Proceedings of the IEEE_. `grad · paper · origin`. [DOI 10.1109/proc.1963.2706](https://doi.org/10.1109/proc.1963.2706)
    Layering different semiconductors traps electrons and light together, the idea behind laser diodes in fibre optics and DVD players.
 13. ✅ **Molecular Microwave Oscillator and New Hyperfine Structure in the Microwave Spectrum of NH3**. Gordon, J. P.; Zeiger, H. J.; Townes, C. H., 1954. _Physical Review_. `grad · paper · origin`. [DOI 10.1103/physrev.95.282](https://doi.org/10.1103/physrev.95.282)
    The first maser, amplifying microwaves by stimulated emission from ammonia molecules, the direct precursor of the laser.
-14. **All Nobel Prizes in Physics**. Nobel Prize Outreach, 1901. _nobelprize.org_. `popular · dataset · survey`. [link](https://www.nobelprize.org/prizes/lists/all-nobel-prizes-in-physics/)
+14. ✅ **All Nobel Prizes in Physics**. Nobel Prize Outreach, 1901. _nobelprize.org_. `popular · dataset · survey`. [link](https://www.nobelprize.org/prizes/lists/all-nobel-prizes-in-physics/)
    The list of every physics Nobel with official citations and accessible background essays: a timeline of the discoveries the field regards as decisive.
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **Laser Beams and Resonators**. Kogelnik, H.; Li, T., 1966. _Applied Optics_. `grad · survey · survey`. [DOI 10.1364/ao.5.001550](https://doi.org/10.1364/ao.5.001550)
+- ✅ **Laser Beams and Resonators**. Kogelnik, H.; Li, T., 1966. _Applied Optics_. `grad · survey · survey`. [DOI 10.1364/ao.5.001550](https://doi.org/10.1364/ao.5.001550)
 
 </details>
 

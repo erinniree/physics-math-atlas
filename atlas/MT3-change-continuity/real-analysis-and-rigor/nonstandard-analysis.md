@@ -42,7 +42,7 @@ It vindicated Leibniz's intuitive infinitesimals 300 years later by showing they
 
 1. ✅ **Nova methodus pro maximis et minimis, itemque tangentibus, quae nec fractas nec irrationales quantitates moratur, et singulare pro illis calculi genus**. Leibniz, Gottfried Wilhelm, 1684. _Acta Eruditorum (October 1684), pp. 467-473_. `undergrad · paper · origin`. [link](https://en.wikipedia.org/wiki/Nova_Methodus_pro_Maximis_et_Minimis)
    The first published account of differential calculus: Leibniz introduces the notation dx and dy and the rules for differentiating sums, products and quotients, and uses them to find tangents, maxima and minima. His notation is the one everyone still uses.
-2. **Model Theory: An Introduction**. Marker, David, 2002. _Springer (GTM 217)_. `grad · textbook · textbook`. [DOI 10.1007/b98860](https://doi.org/10.1007/b98860)
+2. ✅ **Model Theory: An Introduction**. Marker, David, 2002. _Springer (GTM 217)_. `grad · textbook · textbook`. [DOI 10.1007/b98860](https://doi.org/10.1007/b98860)
    The standard graduate introduction to modern model theory, from compactness to stability and applications to algebra.
 
 ---

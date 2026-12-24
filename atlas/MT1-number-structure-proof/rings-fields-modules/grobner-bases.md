@@ -8,7 +8,7 @@ _Also known as:_ Gröbner bases and computational algebraic geometry, Buchberger
 |---|---|---|---|---|
 | technique | settled | ★★★☆☆ | 1965 | Buchberger, Bruno |
 
-**Origin work:** [Bruno Buchberger's PhD thesis 1965: An algorithm for finding the basis elements of the residue class ring of a zero dimensional polynomial ideal (English translation)](https://doi.org/10.1016/j.jsc.2005.09.007) (Buchberger, 2006)
+**Origin work:** ✅ [Bruno Buchberger's PhD thesis 1965: An algorithm for finding the basis elements of the residue class ring of a zero dimensional polynomial ideal (English translation)](https://doi.org/10.1016/j.jsc.2005.09.007) (Buchberger, 2006)
 
 ## What it is
 
@@ -33,9 +33,9 @@ Buchberger's 1965 algorithm turned Hilbert's and Noether's abstract ideal theory
 
 ## MUST read/watch
 
-1. **Ideals, Varieties, and Algorithms: An Introduction to Computational Algebraic Geometry and Commutative Algebra (4th edition)**. Cox, David A.; Little, John; O'Shea, Donal, 2015. _Springer, Undergraduate Texts in Mathematics (1st ed 1992)_. `undergrad · textbook · textbook`. [link](https://link.springer.com/10.1007/978-3-319-16721-3) · [DOI 10.1007/978-3-319-16721-3](https://doi.org/10.1007/978-3-319-16721-3) · ISBN [9783319167206](https://openlibrary.org/isbn/9783319167206)
+1. ✅ **Ideals, Varieties, and Algorithms: An Introduction to Computational Algebraic Geometry and Commutative Algebra (4th edition)**. Cox, David A.; Little, John; O'Shea, Donal, 2015. _Springer, Undergraduate Texts in Mathematics (1st ed 1992)_. `undergrad · textbook · textbook`. [link](https://link.springer.com/10.1007/978-3-319-16721-3) · [DOI 10.1007/978-3-319-16721-3](https://doi.org/10.1007/978-3-319-16721-3) · ISBN [9783319167206](https://openlibrary.org/isbn/9783319167206)
    The most accessible entry point: polynomial equations, Gröbner bases and computer algebra, building up to the dictionary between ideals and varieties. Suits anyone with linear algebra.
-2. **Bruno Buchberger's PhD thesis 1965: An algorithm for finding the basis elements of the residue class ring of a zero dimensional polynomial ideal (English translation)**. Buchberger, Bruno, 2006. _Journal of Symbolic Computation 41_. `research · paper · origin`. [DOI 10.1016/j.jsc.2005.09.007](https://doi.org/10.1016/j.jsc.2005.09.007)
+2. ✅ **Bruno Buchberger's PhD thesis 1965: An algorithm for finding the basis elements of the residue class ring of a zero dimensional polynomial ideal (English translation)**. Buchberger, Bruno, 2006. _Journal of Symbolic Computation 41_. `research · paper · origin`. [DOI 10.1016/j.jsc.2005.09.007](https://doi.org/10.1016/j.jsc.2005.09.007)
    Translation of the 1965 thesis that introduced Gröbner bases and the algorithm to compute them, turning ideal theory into something computers can do; the basis of computer-algebra systems.
 
 ## SHOULD read/watch

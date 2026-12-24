@@ -8,7 +8,7 @@ _Also known as:_ syllogism, term logic
 |---|---|---|---|---|
 | theory | settled | ★☆☆☆☆ | 350 BCE | Aristotle |
 
-**Origin work:** [Physics (in The Complete Works of Aristotle, Revised Oxford Translation, ed. J. Barnes)](https://openlibrary.org/works/OL17572307W) (Aristotle and Barnes, 350 BCE)
+**Origin work:** ✅ [Physics (in The Complete Works of Aristotle, Revised Oxford Translation, ed. J. Barnes)](https://openlibrary.org/works/OL17572307W) (Aristotle and Barnes, 350 BCE)
 
 ## What it is
 
@@ -29,18 +29,22 @@ It was the first formal logic and remained the core of logic teaching until the 
 
 ## MUST read/watch
 
-1. **Physics (in The Complete Works of Aristotle, Revised Oxford Translation, ed. J. Barnes)**. Aristotle; Barnes, Jonathan, 350 BCE. _Princeton University Press, 1984_. `undergrad · historical-text · origin`. [link](https://openlibrary.org/works/OL17572307W) · ISBN [9780691016511](https://openlibrary.org/isbn/9780691016511)
+1. ✅ **Physics (in The Complete Works of Aristotle, Revised Oxford Translation, ed. J. Barnes)**. Aristotle; Barnes, Jonathan, 350 BCE. _Princeton University Press, 1984_. `undergrad · historical-text · origin`. [link](https://openlibrary.org/works/OL17572307W) · ISBN [9780691016511](https://openlibrary.org/isbn/9780691016511)
    The first systematic theory of nature and motion: natural motions toward natural places, violent motions needing a mover, and no void; it dominated thought for almost 2000 years and was the theory Galileo and Newton overturned.
-2. **MacTutor History of Mathematics: Aristotle**. O'Connor, John J.; Robertson, Edmund F., 1999. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Aristotle/)
+2. ✅ **MacTutor History of Mathematics: Aristotle**. O'Connor, John J.; Robertson, Edmund F., 1999. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Aristotle/)
    Aristotle's logic and his views on mathematics, infinity and motion.
 
 ## SHOULD read/watch
 
 1. **The Beginnings of Western Science (2nd ed. 2007)**. Lindberg, David C., 1992. _University of Chicago Press_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL3260733W) · ISBN [9780226482316](https://openlibrary.org/isbn/9780226482316)
-   The standard textbook history of science from the Greeks through Islam to the late Middle Ages, explaining how ancient natural philosophy was kept, criticised and handed on to early modern Europe.
+   The standard introductory history of science from the Greeks to 1450: Aristotle's natural philosophy and logic, Greek geometric astronomy, Islamic science, and the medieval Oxford and Paris work on motion, impetus and the possible rotation of the Earth.
 2. ✅ **Mathematical Thought from Ancient to Modern Times**. Kline, Morris, 1972. _Oxford University Press_. `intro · book · survey`. [link](https://openlibrary.org/works/OL1947921W) · ISBN [9780195061352](https://openlibrary.org/isbn/9780195061352)
    A comprehensive one-author history of mathematics with long chapters on the calculus, series, differential equations, complex functions and the rigorization of analysis.
-3. **Stanford Encyclopedia of Philosophy: Aristotle's Logic**. Smith, Robin, 2000. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/aristotle-logic/)
+3. **Aristotelian Logic**. Farina, Dave, 2023. _Professor Dave Explains (YouTube)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=xVrSO9ThZRY)
+   An introduction to Aristotle's categorical propositions and syllogisms, the first formal system of valid reasoning.
+4. **The Development of Logic**. Kneale, William; Kneale, Martha, 1962. _Clarendon Press, Oxford_. `undergrad · textbook · textbook`
+   The classic history of logic from Aristotle's syllogistic and Stoic logic through the medievals to Frege, explaining each system and why it was replaced.
+5. ✅ **Stanford Encyclopedia of Philosophy: Aristotle's Logic**. Smith, Robin, 2000. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/aristotle-logic/)
    Clear account of the syllogistic, its proof system and its place in Aristotle's theory of demonstrative science.
 
 ---

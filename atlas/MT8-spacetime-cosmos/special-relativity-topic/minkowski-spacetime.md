@@ -39,15 +39,15 @@ Minkowski turned special relativity into geometry, with light cones marking what
 
 ## SHOULD read/watch
 
-1. **Sur la dynamique de l'électron**. Poincaré, Henri, 1906. _Rendiconti del Circolo Matematico di Palermo 21, 129-176_. `research · paper · origin`. [DOI 10.1007/bf03013466](https://doi.org/10.1007/bf03013466)
+1. ✅ **Sur la dynamique de l'électron**. Poincaré, Henri, 1906. _Rendiconti del Circolo Matematico di Palermo 21, 129-176_. `research · paper · origin`. [DOI 10.1007/bf03013466](https://doi.org/10.1007/bf03013466)
    Poincaré showed the Lorentz transformations form a mathematical group and noticed that time can be treated like a fourth, imaginary coordinate, anticipating Minkowski's spacetime.
 2. **Spacetime and Geometry: An Introduction to General Relativity**. Carroll, Sean M., 2004. _Addison-Wesley (reissued Cambridge University Press 2019)_. `grad · textbook · textbook`. ISBN [9780805387322](https://openlibrary.org/isbn/9780805387322)
    The most popular modern graduate introduction: clear, friendly and complete, from manifolds to black holes, gravitational waves and cosmology.
-3. **Lectures on the Geometric Anatomy of Theoretical Physics**. Schuller, Frederic P., 2014. _Friedrich-Alexander University Erlangen-Nuremberg (YouTube, 28 lectures, 2013/2014)_. `grad · video · learning`. [link](https://www.classcentral.com/course/youtube-lectures-on-geometrical-anatomy-of-theoretical-physics-53127)
+3. 🔒 **Lectures on the Geometric Anatomy of Theoretical Physics**. Schuller, Frederic P., 2014. _Friedrich-Alexander University Erlangen-Nuremberg (YouTube, 28 lectures, 2013/2014)_. `grad · video · learning`. [link](https://www.classcentral.com/course/youtube-lectures-on-geometrical-anatomy-of-theoretical-physics-53127)
    A celebrated recorded lecture course building, from logic and sets up, topology, manifolds, tensors, Lie groups, bundles and connections, aimed at physicists. Exceptionally clear and complete, often recommended as the best video route to modern geometry.
 4. **Special Relativity and Classical Field Theory: The Theoretical Minimum**. Susskind, Leonard; Friedman, Art, 2017. _Basic Books_. `intro · textbook · learning`. ISBN [9780241293324](https://openlibrary.org/isbn/9780241293324)
    For motivated non-specialists: derives Maxwell's equations from relativity and an action principle, with gauge invariance, at a gentle mathematical level.
-5. **Lecture Notes on General Relativity**. Carroll, Sean M., 1997. _arXiv_. `grad · lecture-notes · learning`. [link](https://arxiv.org/abs/gr-qc/9712019) · [arXiv:gr-qc/9712019](https://arxiv.org/abs/gr-qc/9712019)
+5. ✅ **Lecture Notes on General Relativity**. Carroll, Sean M., 1997. _arXiv_. `grad · lecture-notes · learning`. [link](https://arxiv.org/abs/gr-qc/9712019) · [arXiv:gr-qc/9712019](https://arxiv.org/abs/gr-qc/9712019)
    Carroll's free graduate notes on general relativity, later expanded into Spacetime and Geometry; one of the most-used free GR resources.
 
 ---

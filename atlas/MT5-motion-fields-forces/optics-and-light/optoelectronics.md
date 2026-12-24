@@ -8,7 +8,7 @@ _Also known as:_ blue LED, CCD, photodetectors, solid-state lighting
 |---|---|---|---|---|
 | technique | settled | ★★★☆☆ | 1970 | Boyle, Willard; Smith, George; Akasaki, Isamu; Amano, Hiroshi; Nakamura, Shuji |
 
-**Origin work:** [Charge Coupled Semiconductor Devices](https://doi.org/10.1002/j.1538-7305.1970.tb01790.x) (Boyle and Smith, 1970)
+**Origin work:** ✅ [Charge Coupled Semiconductor Devices](https://doi.org/10.1002/j.1538-7305.1970.tb01790.x) (Boyle and Smith, 1970)
 
 ## What it is
 
@@ -30,21 +30,21 @@ The CCD (Boyle and Smith 1969-1970, Nobel 2009) gave digital cameras and modern 
 
 ## MUST read/watch
 
-1. **Charge Coupled Semiconductor Devices**. Boyle, W. S.; Smith, G. E., 1970. _Bell System Technical Journal_. `research · paper · origin`. [DOI 10.1002/j.1538-7305.1970.tb01790.x](https://doi.org/10.1002/j.1538-7305.1970.tb01790.x)
+1. ✅ **Charge Coupled Semiconductor Devices**. Boyle, W. S.; Smith, G. E., 1970. _Bell System Technical Journal_. `research · paper · origin`. [DOI 10.1002/j.1538-7305.1970.tb01790.x](https://doi.org/10.1002/j.1538-7305.1970.tb01790.x)
    Invention of the CCD, the light-sensing chip behind digital cameras and telescopes. Nobel Prize 2009, shared with Kao.
 2. **Fundamentals of Photonics (3rd ed.)**. Saleh, Bahaa E. A.; Teich, Malvin Carl, 2019. _Wiley_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL14943409W)
    The standard broad textbook of modern photonics: beams, fibres, lasers, semiconductors, nonlinear and quantum optics.
 
 ## SHOULD read/watch
 
-1. **Metalorganic Vapor Phase Epitaxial Growth of a High Quality GaN Film Using an AlN Buffer Layer**. Amano, H.; Sawaki, N.; Akasaki, I. et al., 1986. _Applied Physics Letters_. `research · paper · milestone`. [DOI 10.1063/1.96549](https://doi.org/10.1063/1.96549)
+1. ✅ **Metalorganic Vapor Phase Epitaxial Growth of a High Quality GaN Film Using an AlN Buffer Layer**. Amano, H.; Sawaki, N.; Akasaki, I. et al., 1986. _Applied Physics Letters_. `research · paper · milestone`. [DOI 10.1063/1.96549](https://doi.org/10.1063/1.96549)
    Growth of high-quality gallium nitride crystals, the material breakthrough behind blue LEDs. Nobel Prize 2014.
 2. ✅ **Candela-class high-brightness InGaN/AlGaN double-heterostructure blue-light-emitting diodes**. Nakamura, Shuji; Mukai, Takashi; Senoh, Masayuki, 1994. _Applied Physics Letters_. `grad · paper · origin`. [DOI 10.1063/1.111832](https://doi.org/10.1063/1.111832)
    Bright, efficient blue LEDs, which with phosphors made white LED lighting possible and cut electricity use worldwide.
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **The Nobel Prize in Physics 2009 (Kao; Boyle and Smith)**. Nobel Prize Outreach, 2009. _NobelPrize.org_. `popular · encyclopedia · learning`. [link](https://www.nobelprize.org/prizes/physics/2009/summary/)
+- ✅ **The Nobel Prize in Physics 2009 (Kao; Boyle and Smith)**. Nobel Prize Outreach, 2009. _NobelPrize.org_. `popular · encyclopedia · learning`. [link](https://www.nobelprize.org/prizes/physics/2009/summary/)
 
 </details>
 

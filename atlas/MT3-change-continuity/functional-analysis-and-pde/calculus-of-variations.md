@@ -8,7 +8,7 @@ _Also known as:_ Euler-Lagrange equation, brachistochrone, variational principle
 |---|---|---|---|---|
 | framework | settled | ★★★☆☆ | 1744 | Bernoulli, Johann; Euler, Leonhard; Lagrange, Joseph-Louis; Weierstrass, Karl; Hilbert, David |
 
-**Origin work:** [Methodus inveniendi lineas curvas maximi minimive proprietate gaudentes](https://scholarlycommons.pacific.edu/euler-works/65/) (Euler, 1744)
+**Origin work:** ✅ [Methodus inveniendi lineas curvas maximi minimive proprietate gaudentes](https://scholarlycommons.pacific.edu/euler-works/65/) (Euler, 1744)
 
 ## What it is
 
@@ -43,7 +43,7 @@ _Also linked, but not yet in the atlas:_ `optimization`
 
 ## MUST read/watch
 
-1. **Methodus inveniendi lineas curvas maximi minimive proprietate gaudentes**. Euler, Leonhard, 1744. _Marc-Michel Bousquet, Lausanne and Geneva (Eneström E65)_. `grad · historical-text · origin`. [link](https://scholarlycommons.pacific.edu/euler-works/65/)
+1. ✅ **Methodus inveniendi lineas curvas maximi minimive proprietate gaudentes**. Euler, Leonhard, 1744. _Marc-Michel Bousquet, Lausanne and Geneva (Eneström E65)_. `grad · historical-text · origin`. [link](https://scholarlycommons.pacific.edu/euler-works/65/)
    The founding book of the calculus of variations; its second appendix shows that the path of a body under central forces makes an integral of velocity along the path stationary, the first mathematically correct least-action principle.
 2. **Calculus of Variations**. Gelfand, I. M.; Fomin, S. V., 1963. _Prentice-Hall (trans. R. A. Silverman; Dover reprint 2000)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0127.05402) · ISBN [9780486135014](https://openlibrary.org/isbn/9780486135014)
    The concise classic introduction to the calculus of variations: the Euler-Lagrange equation, constraints, Hamilton-Jacobi theory, Noether's theorem and the direct method.
@@ -52,7 +52,7 @@ _Also linked, but not yet in the atlas:_ `optimization`
 
 1. **Mathematische Probleme (Vortrag, gehalten auf dem internationalen Mathematiker-Congress zu Paris 1900)**. Hilbert, David, 1900. _Nachrichten von der Königlichen Gesellschaft der Wissenschaften zu Göttingen, 253-297_. `grad · paper · milestone`. [link](https://zbmath.org/?q=an%3A31.0068.03)
    Hilbert's famous list of 23 problems; numbers 19, 20 and 23 (regularity of variational problems, boundary-value problems, calculus of variations) set the agenda for 20th-century PDE.
-2. **Methoden der mathematischen Physik (English: Methods of Mathematical Physics, 2 vols.)**. Courant, Richard; Hilbert, David, 1924. _Springer, Berlin (vol. II 1937; English Interscience 1953-1962)_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0156.23201)
+2. 🔒 **Methoden der mathematischen Physik (English: Methods of Mathematical Physics, 2 vols.)**. Courant, Richard; Hilbert, David, 1924. _Springer, Berlin (vol. II 1937; English Interscience 1953-1962)_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0156.23201)
    'Courant-Hilbert', the great synthesis of Göttingen analysis for physics: eigenvalue problems, integral equations, the calculus of variations and the theory of PDE. It provided the mathematics just as quantum mechanics arrived.
 3. **Partial Differential Equations**. Evans, Lawrence C., 1998. _American Mathematical Society (Graduate Studies in Mathematics 19; 2nd ed. 2010)_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0902.35002) · ISBN [9780821807729](https://openlibrary.org/isbn/9780821807729)
    The standard graduate PDE text: explicit formulas for the classic equations, then Sobolev spaces, weak solutions and regularity, nonlinear methods and the calculus of variations.

@@ -40,7 +40,7 @@ Electromagnetism was the first relativistic theory, and its compact four-dimensi
 
 ## SHOULD read/watch
 
-1. **Sur la dynamique de l'électron**. Poincaré, Henri, 1906. _Rendiconti del Circolo Matematico di Palermo 21, 129-176_. `research · paper · origin`. [DOI 10.1007/bf03013466](https://doi.org/10.1007/bf03013466)
+1. ✅ **Sur la dynamique de l'électron**. Poincaré, Henri, 1906. _Rendiconti del Circolo Matematico di Palermo 21, 129-176_. `research · paper · origin`. [DOI 10.1007/bf03013466](https://doi.org/10.1007/bf03013466)
    Poincaré showed the Lorentz transformations form a mathematical group and noticed that time can be treated like a fourth, imaginary coordinate, anticipating Minkowski's spacetime.
 2. **Die Grundgleichungen für die elektromagnetischen Vorgänge in bewegten Körpern**. Minkowski, Hermann, 1908. _Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen_. `research · paper · origin`
    Minkowski writes electrodynamics in four-dimensional spacetime with the field as a single six-component object, the form used today.
@@ -52,12 +52,12 @@ Electromagnetism was the first relativistic theory, and its compact four-dimensi
    For motivated non-specialists: derives Maxwell's equations from relativity and an action principle, with gauge invariance, at a gentle mathematical level.
 6. **Classical Electricity and Magnetism (2nd ed.)**. Panofsky, Wolfgang K. H.; Phillips, Melba, 1962. _Addison-Wesley_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL12573762W)
    A long-standard advanced undergraduate/graduate text, strong on relativity and radiation.
-7. **Electrodynamics from Ampère to Einstein**. Darrigol, Olivier, 2000. _Oxford University Press_. `grad · book · survey`. [link](https://openlibrary.org/works/OL2901847W) · ISBN [9780198505938](https://openlibrary.org/isbn/9780198505938)
+7. ✅ **Lectures on Electromagnetism**. Tong, David, 2015. _University of Cambridge, DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/em.html)
+   Undergraduate notes from Maxwell's equations to the Lorentz force, radiation and Rayleigh scattering (why the sky is blue), with a note on monopoles.
+8. **Electrodynamics from Ampère to Einstein**. Darrigol, Olivier, 2000. _Oxford University Press_. `grad · book · survey`. [link](https://openlibrary.org/works/OL2901847W) · ISBN [9780198505938](https://openlibrary.org/isbn/9780198505938)
    The best modern history of how electrodynamics was built, from Ampère and Faraday through Maxwell, Hertz and Lorentz to Einstein.
-8. ✅ **Electromagnetic phenomena in a system moving with any velocity smaller than that of light**. Lorentz, Hendrik A., 1904. _Proceedings of the Royal Netherlands Academy of Arts and Sciences 6, 809-831_. `grad · paper · origin`. [link](https://www.dwc.knaw.nl/DL/publications/PU00014148.pdf)
+9. ✅ **Electromagnetic phenomena in a system moving with any velocity smaller than that of light**. Lorentz, Hendrik A., 1904. _Proceedings of the Royal Netherlands Academy of Arts and Sciences 6, 809-831_. `grad · paper · origin`. [link](https://www.dwc.knaw.nl/DL/publications/PU00014148.pdf)
    Lorentz gives the transformations (now named after him) that keep Maxwell's equations nearly unchanged in moving frames, explaining all ether-drift null results within the ether theory.
-9. **Lectures on Electromagnetism**. Tong, David, 2015. _University of Cambridge, DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/em.html)
-   Free, beautifully clear Cambridge lecture notes covering electrostatics to radiation and relativistic electrodynamics.
 
 ---
 

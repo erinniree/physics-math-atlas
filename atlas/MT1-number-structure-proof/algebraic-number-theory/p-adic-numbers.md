@@ -35,20 +35,20 @@ p-adic numbers let you study an equation one prime at a time, with tools of calc
 
 1. **Über eine neue Begründung der Theorie der algebraischen Zahlen**. Hensel, Kurt, 1897. _Jahresbericht der Deutschen Mathematiker-Vereinigung 6_. `research · paper · origin`
    Introduces p-adic numbers by analogy with power series of functions, giving number theory a 'calculus at each prime'.
-2. **p-adic Numbers: An Introduction**. Gouvêa, Fernando Q., 1997. _Springer, Universitext (2nd ed.)_. `undergrad · textbook · textbook`. [DOI 10.1007/978-3-642-59058-0](https://doi.org/10.1007/978-3-642-59058-0)
+2. ✅ **p-adic Numbers: An Introduction**. Gouvêa, Fernando Q., 1997. _Springer, Universitext (2nd ed.)_. `undergrad · textbook · textbook`. [DOI 10.1007/978-3-642-59058-0](https://doi.org/10.1007/978-3-642-59058-0)
    The friendliest introduction to p-adic numbers, with motivation from the local-global principle and lots of exercises.
 3. ✅ **A Course in Arithmetic**. Serre, Jean-Pierre, 1973. _Springer, Graduate Texts in Mathematics 7_. `grad · textbook · textbook`. [DOI 10.1007/978-1-4684-9884-4](https://doi.org/10.1007/978-1-4684-9884-4)
    A famously elegant short book: p-adic numbers, the Hasse-Minkowski theorem on quadratic forms, Dirichlet's theorem, and modular forms in under 120 pages.
 
 ## SHOULD read/watch
 
-1. **p-adic Numbers, p-adic Analysis, and Zeta-Functions**. Koblitz, Neal, 1984. _Springer, Graduate Texts in Mathematics 58 (2nd ed.)_. `grad · textbook · textbook`. [DOI 10.1007/978-1-4612-1112-9](https://doi.org/10.1007/978-1-4612-1112-9)
+1. ✅ **p-adic Numbers, p-adic Analysis, and Zeta-Functions**. Koblitz, Neal, 1984. _Springer, Graduate Texts in Mathematics 58 (2nd ed.)_. `grad · textbook · textbook`. [DOI 10.1007/978-1-4612-1112-9](https://doi.org/10.1007/978-1-4612-1112-9)
    Constructs p-adic numbers and develops p-adic analysis up to p-adic zeta functions and Dwork's proof of rationality of zeta functions of varieties.
-2. **18.785 Number Theory I (Fall 2021)**. Sutherland, Andrew, 2021. _MIT OpenCourseWare_. `grad · course · learning`. [link](https://ocw.mit.edu/courses/18-785-number-theory-i-fall-2021/)
+2. ✅ **18.785 Number Theory I (Fall 2021)**. Sutherland, Andrew, 2021. _MIT OpenCourseWare_. `grad · course · learning`. [link](https://ocw.mit.edu/courses/18-785-number-theory-i-fall-2021/)
    Free MIT graduate course with full lecture notes on algebraic number theory, local fields and an introduction to class field theory.
-3. **Algebraic Number Theory (course notes)**. Milne, James S., 2020. _jmilne.org_. `grad · lecture-notes · learning`. [link](https://www.jmilne.org/math/CourseNotes/ant.html)
+3. ✅ **Algebraic Number Theory (course notes)**. Milne, James S., 2020. _jmilne.org_. `grad · lecture-notes · learning`. [link](https://www.jmilne.org/math/CourseNotes/ant.html)
    Free, widely used graduate notes on number fields, ideals, class groups, units and local fields.
-4. **Algebraic Number Theory**. Neukirch, Jürgen, 1999. _Springer, Grundlehren der mathematischen Wissenschaften 322_. `grad · textbook · textbook`. [DOI 10.1007/978-3-662-03983-0](https://doi.org/10.1007/978-3-662-03983-0)
+4. ✅ **Algebraic Number Theory**. Neukirch, Jürgen, 1999. _Springer, Grundlehren der mathematischen Wissenschaften 322_. `grad · textbook · textbook`. [DOI 10.1007/978-3-662-03983-0](https://doi.org/10.1007/978-3-662-03983-0)
    The standard comprehensive graduate text: number fields, valuations, class field theory and zeta functions, with a geometric viewpoint.
 
 ---

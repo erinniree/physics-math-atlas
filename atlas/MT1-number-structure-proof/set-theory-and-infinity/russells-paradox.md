@@ -33,7 +33,7 @@ It broke Frege’s logicist system and started the foundational crisis of the ea
 
 ## MUST read/watch
 
-1. **Russell’s Paradox**. Stanford Encyclopedia of Philosophy, 1995. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/russell-paradox/)
+1. ✅ **Russell’s Paradox**. Stanford Encyclopedia of Philosophy, 1995. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/russell-paradox/)
    The paradox of the set of all sets that are not members of themselves, and the main responses.
 2. ✅ **Mathematical Logic as Based on the Theory of Types**. Russell, Bertrand, 1908. _American Journal of Mathematics 30_. `research · paper · origin`. [link](https://archive.org/download/jstor-2369948/2369948.pdf) · [DOI 10.2307/2369948](https://doi.org/10.2307/2369948)
    Russell’s cure for his own paradox: sort objects into a hierarchy of types so that no set can talk about itself. This is the ancestor of every modern type theory, including those inside today’s proof assistants.

@@ -36,16 +36,16 @@ Counting particles this way explains lasers, superfluids and Bose-Einstein conde
 
 1. ✅ **Plancks Gesetz und Lichtquantenhypothese**. Bose, Satyendra Nath, 1924. _Zeitschrift für Physik_. `research · paper · origin`. [DOI 10.1007/bf01327326](https://doi.org/10.1007/bf01327326)
    Derives Planck's law by counting light quanta as indistinguishable particles. Einstein extended the counting to atoms and predicted that a cold gas would collapse into one state: the Bose-Einstein condensate.
-2. **On the theory of quantum mechanics**. Dirac, P. A. M., 1926. _Proceedings of the Royal Society A 112, 661-677_. `research · paper · origin`. [DOI 10.1098/rspa.1926.0133](https://doi.org/10.1098/rspa.1926.0133)
+2. ✅ **On the theory of quantum mechanics**. Dirac, P. A. M., 1926. _Proceedings of the Royal Society A 112, 661-677_. `research · paper · origin`. [DOI 10.1098/rspa.1926.0133](https://doi.org/10.1098/rspa.1926.0133)
    Shows that wave functions of identical particles must be either symmetric or antisymmetric, giving Bose-Einstein and Fermi-Dirac statistics (found independently by Fermi), and develops time-dependent perturbation theory.
 
 ## SHOULD read/watch
 
 1. ✅ **The Connection Between Spin and Statistics**. Pauli, Wolfgang, 1940. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.58.716](https://doi.org/10.1103/physrev.58.716)
    Pauli proved that in a relativistic field theory, particles with whole-number spin must be bosons and those with half-number spin must be fermions, explaining why matter obeys the exclusion principle.
-2. **Measurement of subpicosecond time intervals between two photons by interference**. Hong, C. K.; Ou, Z. Y.; Mandel, L., 1987. _Physical Review Letters 59(18), 2044-2046_. `research · paper · experiment`. [DOI 10.1103/physrevlett.59.2044](https://doi.org/10.1103/physrevlett.59.2044)
+2. ✅ **Measurement of subpicosecond time intervals between two photons by interference**. Hong, C. K.; Ou, Z. Y.; Mandel, L., 1987. _Physical Review Letters 59(18), 2044-2046_. `research · paper · experiment`. [DOI 10.1103/physrevlett.59.2044](https://doi.org/10.1103/physrevlett.59.2044)
    The Hong-Ou-Mandel effect: two identical photons meeting at a beam splitter always leave together, a purely quantum two-particle interference now basic to photonic quantum technology.
-3. **Introduction to Quantum Mechanics (3rd ed.)**. Griffiths, David J.; Schroeter, Darrell F., 2018. _Cambridge University Press_. `undergrad · textbook · textbook`. [DOI 10.1017/9781316995433](https://doi.org/10.1017/9781316995433) · ISBN [9780131118928](https://openlibrary.org/isbn/9780131118928)
+3. ✅ **Introduction to Quantum Mechanics (3rd ed.)**. Griffiths, David J.; Schroeter, Darrell F., 2018. _Cambridge University Press_. `undergrad · textbook · textbook`. [DOI 10.1017/9781316995433](https://doi.org/10.1017/9781316995433) · ISBN [9780131118928](https://openlibrary.org/isbn/9780131118928)
    The most widely used first course in quantum mechanics: clear, friendly, problem-driven, from the Schrödinger equation through spin, identical particles and approximation methods, ending with a short afterword on Bell and interpretation.
 4. **Quantentheorie des einatomigen idealen Gases. Zweite Abhandlung**. Einstein, Albert, 1925. _Sitzungsberichte der Preussischen Akademie der Wissenschaften_. `research · paper · origin`
    Applies Bose's counting to atoms and predicts that below a critical temperature a finite fraction gathers in the lowest state, the condensate realised in 1995.

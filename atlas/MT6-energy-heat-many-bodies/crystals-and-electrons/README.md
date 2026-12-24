@@ -99,7 +99,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 4 | [Solid State Physics](https://openlibrary.org/isbn/9780030839931) — Ashcroft and Mermin | 1976 | grad | textbook | [Free-electron model of metals (Drude and Sommerfeld)](free-electron-model.md), [Band theory of solids](band-theory.md), [Bloch's theorem](bloch-theorem.md) |
 | 5 | ✅ [Giant Magnetoresistance of (001)Fe/(001)Cr Magnetic Superlattices](https://doi.org/10.1103/PhysRevLett.61.2472) — Baibich et al. | 1988 | grad | paper | [Giant magnetoresistance](giant-magnetoresistance.md) |
 | 6 | ✅ [Candela-class high-brightness InGaN/AlGaN double-heterostructure blue-light-emitting diodes](https://doi.org/10.1063/1.111832) — Nakamura et al. | 1994 | grad | paper | [Efficient blue light-emitting diode](blue-led.md) |
-| 7 | [Metal-insulator transitions](https://doi.org/10.1103/RevModPhys.70.1039) — Imada et al. | 1998 | grad | survey | [Mott insulators and the Hubbard model](mott-insulator.md) |
+| 7 | ✅ [Metal-insulator transitions](https://doi.org/10.1103/RevModPhys.70.1039) — Imada et al. | 1998 | grad | survey | [Mott insulators and the Hubbard model](mott-insulator.md) |
 | 8 | [Electronic Structure: Basic Theory and Practical Methods](https://openlibrary.org/isbn/9780521782852) — Martin | 2004 | grad | textbook | [Density functional theory (DFT)](density-functional-theory.md) |
 | 9 | [Introduction to Many-Body Physics](https://openlibrary.org/isbn/9781139020916) — Coleman | 2015 | grad | textbook | [Quasiparticles and Landau Fermi-liquid theory](quasiparticles-fermi-liquid.md) |
 | 10 | [Modern Condensed Matter Physics](https://openlibrary.org/isbn/9781107137394) — Girvin and Yang | 2019 | grad | textbook | [Anderson localization](anderson-localization.md) |
@@ -110,7 +110,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 15 | ✅ [The reflection of X-rays by crystals](https://doi.org/10.1098/rspa.1913.0040) — Bragg and Bragg | 1913 | research | paper | [Crystal lattices and X-ray diffraction](crystal-lattices-x-ray-diffraction.md) |
 | 16 | ✅ [Zur Elektronentheorie der Metalle auf Grund der Fermischen Statistik](https://doi.org/10.1007/BF01391052) — Sommerfeld | 1928 | research | paper | [Free-electron model of metals (Drude and Sommerfeld)](free-electron-model.md) |
 | 17 | ✅ [Über die Quantenmechanik der Elektronen in Kristallgittern](https://doi.org/10.1007/BF01339455) — Bloch | 1929 | research | paper | [Band theory of solids](band-theory.md), [Bloch's theorem](bloch-theorem.md) |
-| 18 | [The theory of electronic semi-conductors](https://doi.org/10.1098/rspa.1931.0162) — Wilson | 1931 | research | paper | [Band theory of solids](band-theory.md) |
+| 18 | ✅ [The theory of electronic semi-conductors](https://doi.org/10.1098/rspa.1931.0162) — Wilson | 1931 | research | paper | [Band theory of solids](band-theory.md) |
 | 19 | ✅ [Theory of the Superfluidity of Helium II](https://doi.org/10.1103/PhysRev.60.356) — Landau | 1941 | research | paper | [Quasiparticles and Landau Fermi-liquid theory](quasiparticles-fermi-liquid.md) |
 | 20 | ✅ [The Transistor, A Semi-Conductor Triode](https://doi.org/10.1103/PhysRev.74.230) — Bardeen and Brattain | 1948 | research | paper | [Semiconductors, p-n junctions and the transistor](semiconductors-and-transistor.md) |
 | 21 | ✅ [The Basis of the Electron Theory of Metals, with Special Reference to the Transition Metals](https://doi.org/10.1088/0370-1298/62/7/303) — Mott | 1949 | research | paper | [Mott insulators and the Hubbard model](mott-insulator.md) |
@@ -121,9 +121,9 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 26 | ✅ [Inhomogeneous Electron Gas](https://doi.org/10.1103/PhysRev.136.B864) — Hohenberg and Kohn | 1964 | research | paper | [Density functional theory (DFT)](density-functional-theory.md) |
 | 27 | ✅ [Self-Consistent Equations Including Exchange and Correlation Effects](https://doi.org/10.1103/PhysRev.140.A1133) — Kohn and Sham | 1965 | research | paper | [Density functional theory (DFT)](density-functional-theory.md) |
 | 28 | ✅ [Surface Studies by Scanning Tunneling Microscopy](https://doi.org/10.1103/PhysRevLett.49.57) — Binnig et al. | 1982 | research | paper | [Scanning tunnelling and atomic force microscopy](scanning-probe-microscopy.md) |
-| 29 | [Atomic Force Microscope](https://doi.org/10.1103/PhysRevLett.56.930) — Binnig et al. | 1986 | research | paper | [Scanning tunnelling and atomic force microscopy](scanning-probe-microscopy.md) |
-| 30 | [Metalorganic Vapor Phase Epitaxial Growth of a High Quality GaN Film Using an AlN Buffer Layer](https://doi.org/10.1063/1.96549) — Amano et al. | 1986 | research | paper | [Efficient blue light-emitting diode](blue-led.md) |
-| 31 | [Enhanced magnetoresistance in layered magnetic structures with antiferromagnetic interlayer exchange](https://doi.org/10.1103/PhysRevB.39.4828) — Binasch et al. | 1989 | research | paper | [Giant magnetoresistance](giant-magnetoresistance.md) |
+| 29 | ✅ [Atomic Force Microscope](https://doi.org/10.1103/PhysRevLett.56.930) — Binnig et al. | 1986 | research | paper | [Scanning tunnelling and atomic force microscopy](scanning-probe-microscopy.md) |
+| 30 | ✅ [Metalorganic Vapor Phase Epitaxial Growth of a High Quality GaN Film Using an AlN Buffer Layer](https://doi.org/10.1063/1.96549) — Amano et al. | 1986 | research | paper | [Efficient blue light-emitting diode](blue-led.md) |
+| 31 | ✅ [Enhanced magnetoresistance in layered magnetic structures with antiferromagnetic interlayer exchange](https://doi.org/10.1103/PhysRevB.39.4828) — Binasch et al. | 1989 | research | paper | [Giant magnetoresistance](giant-magnetoresistance.md) |
 
 ## Concepts
 
@@ -135,12 +135,12 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | [Band theory of solids](band-theory.md) | theory | 1928 | ★★★☆☆ | settled | 4 | 10 |
 | [Bloch's theorem](bloch-theorem.md) | theorem | 1928 | ★★★☆☆ | settled | 2 | 3 |
 | [Semiconductors, p-n junctions and the transistor](semiconductors-and-transistor.md) | discovery | 1947 | ★★☆☆☆ | settled | 4 | 7 |
-| [Mott insulators and the Hubbard model](mott-insulator.md) | theory | 1949 | ★★★★☆ | open-problem | 3 | 5 |
-| [Quasiparticles and Landau Fermi-liquid theory](quasiparticles-fermi-liquid.md) | theory | 1956 | ★★★★☆ | active-research | 3 | 6 |
-| [Anderson localization](anderson-localization.md) | theory | 1958 | ★★★★☆ | settled | 2 | 3 |
+| [Mott insulators and the Hubbard model](mott-insulator.md) | theory | 1949 | ★★★★☆ | open-problem | 3 | 7 |
+| [Quasiparticles and Landau Fermi-liquid theory](quasiparticles-fermi-liquid.md) | theory | 1956 | ★★★★☆ | active-research | 3 | 9 |
+| [Anderson localization](anderson-localization.md) | theory | 1958 | ★★★★☆ | settled | 2 | 5 |
 | [Density functional theory (DFT)](density-functional-theory.md) | technique | 1964 | ★★★★☆ | active-research | 3 | 5 |
 | [Scanning tunnelling and atomic force microscopy](scanning-probe-microscopy.md) | technique | 1982 | ★★☆☆☆ | settled | 2 | 1 |
-| [Giant magnetoresistance](giant-magnetoresistance.md) | discovery | 1988 | ★★★☆☆ | settled | 2 | 0 |
-| [Efficient blue light-emitting diode](blue-led.md) | discovery | 1994 | ★★☆☆☆ | settled | 2 | 1 |
+| [Giant magnetoresistance](giant-magnetoresistance.md) | discovery | 1988 | ★★★☆☆ | settled | 2 | 1 |
+| [Efficient blue light-emitting diode](blue-led.md) | discovery | 1994 | ★★☆☆☆ | settled | 2 | 2 |
 
 **Badges.** ✅ verified: an outside database (Crossref, OpenAlex, arXiv, Open Library, YouTube) or the page itself confirmed the title · 🔗 reachable: the link opens but the title was not machine-confirmed · 🔒 the site refuses automated checks, open it yourself · ⚠️ unverified: treat as a lead, not a citation · no badge: not checked yet (or the check services did not answer; rerun `tools/verify.py --retry-failed`).

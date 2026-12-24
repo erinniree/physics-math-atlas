@@ -73,17 +73,17 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 6 | ✅ [On convergence and growth of partial sums of Fourier series](https://doi.org/10.1007/BF02392815) — Carleson | 1966 | research | paper | [Carleson's theorem (almost-everywhere convergence of Fourier series)](carleson-theorem.md) |
 | 7 | [Singular Integrals and Differentiability Properties of Functions](https://openlibrary.org/works/OL2273043W) — Stein | 1970 | research | textbook | [Singular integrals and Calderón-Zygmund theory](singular-integrals.md) |
 | 8 | ✅ [Orthonormal bases of compactly supported wavelets](https://doi.org/10.1002/cpa.3160410705) — Daubechies | 1988 | research | paper | [Wavelets](wavelets.md) |
-| 9 | [Compressed sensing](https://doi.org/10.1109/TIT.2006.871582) — Donoho | 2006 | research | paper | [Compressed sensing](compressed-sensing.md) |
-| 10 | [Robust uncertainty principles: exact signal reconstruction from highly incomplete frequency information](https://arxiv.org/abs/math/0409186) — Candès et al. | 2006 | research | paper | [Compressed sensing](compressed-sensing.md) |
+| 9 | ✅ [Compressed sensing](https://doi.org/10.1109/TIT.2006.871582) — Donoho | 2006 | research | paper | [Compressed sensing](compressed-sensing.md) |
+| 10 | ✅ [Robust uncertainty principles: exact signal reconstruction from highly incomplete frequency information](https://arxiv.org/abs/math/0409186) — Candès et al. | 2006 | research | paper | [Compressed sensing](compressed-sensing.md) |
 
 ## Concepts
 
 | Concept | Kind | Since | Difficulty | Status | MUST | SHOULD |
 |---|---|---|---|---|---|---|
 | [Fourier analysis (series and transform)](fourier-analysis.md) | framework | 1822 | ★★★☆☆ | settled | 3 | 20 |
-| [Singular integrals and Calderón-Zygmund theory](singular-integrals.md) | theory | 1952 | ★★★★★ | settled | 2 | 3 |
-| [Carleson's theorem (almost-everywhere convergence of Fourier series)](carleson-theorem.md) | theorem | 1966 | ★★★★★ | settled | 1 | 4 |
+| [Singular integrals and Calderón-Zygmund theory](singular-integrals.md) | theory | 1952 | ★★★★★ | settled | 2 | 5 |
+| [Carleson's theorem (almost-everywhere convergence of Fourier series)](carleson-theorem.md) | theorem | 1966 | ★★★★★ | settled | 1 | 6 |
 | [Wavelets](wavelets.md) | technique | 1988 | ★★★★☆ | settled | 2 | 3 |
-| [Compressed sensing](compressed-sensing.md) | technique | 2006 | ★★★★☆ | active-research | 2 | 2 |
+| [Compressed sensing](compressed-sensing.md) | technique | 2006 | ★★★★☆ | active-research | 2 | 5 |
 
 **Badges.** ✅ verified: an outside database (Crossref, OpenAlex, arXiv, Open Library, YouTube) or the page itself confirmed the title · 🔗 reachable: the link opens but the title was not machine-confirmed · 🔒 the site refuses automated checks, open it yourself · ⚠️ unverified: treat as a lead, not a citation · no badge: not checked yet (or the check services did not answer; rerun `tools/verify.py --retry-failed`).

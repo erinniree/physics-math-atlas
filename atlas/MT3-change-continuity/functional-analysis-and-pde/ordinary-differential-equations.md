@@ -61,17 +61,17 @@ ODEs were born with calculus: Newton, Leibniz, the Bernoullis and Euler solved t
    Euler's systematic treatment of differential calculus, with a famous chapter on summing series; with his integral-calculus volumes (1768-70) it fixed the shape of calculus for a century.
 4. **Nonlinear Dynamics and Chaos**. Strogatz, Steven H., 1994. _Addison-Wesley / Westview_. `undergrad · textbook · textbook`. ISBN [9780201543445](https://openlibrary.org/isbn/9780201543445)
    The best first textbook on the subject: geometric, picture-driven and full of real applications, from fixed points and bifurcations to the Lorenz equations, the logistic map and fractals, needing only calculus.
-5. **Differential Equations (video series)**. Sanderson, Grant, 2019. _3Blue1Brown (YouTube)_. `intro · video · learning`. [link](https://www.youtube.com/playlist?list=PLZHQObOWTQDNPOjrT6KVlfJuKtYTftqH6)
+5. ✅ **Differential Equations (video series)**. Sanderson, Grant, 2019. _3Blue1Brown (YouTube)_. `intro · video · learning`. [link](https://www.youtube.com/playlist?list=PLZHQObOWTQDNPOjrT6KVlfJuKtYTftqH6)
    Visual series on differential equations: phase space, the heat equation and Fourier series, and why exponentials of matrices matter.
-6. **Steve Brunton (YouTube channel: data-driven science, control, Fourier and differential equations)**. Brunton, Steven L., 2012. _University of Washington (YouTube)_. `undergrad · video · learning`. [link](https://www.youtube.com/@Eigensteve)
+6. 🔗 **Steve Brunton (YouTube channel: data-driven science, control, Fourier and differential equations)**. Brunton, Steven L., 2012. _University of Washington (YouTube)_. `undergrad · video · learning`. [link](https://www.youtube.com/@Eigensteve)
    Clear lecture series on the singular value decomposition, Fourier transforms, differential equations, control and machine learning for science.
-7. **18.03 Differential Equations (Spring 2010)**. Mattuck, Arthur; Miller, Haynes, 2010. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/)
+7. ✅ **18.03 Differential Equations (Spring 2010)**. Mattuck, Arthur; Miller, Haynes, 2010. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/)
    How to solve the equations that say how things change: oscillators, growth and decay, Laplace and Fourier methods. Almost every law of physics is written as a differential equation, so this course turns laws into predictions.
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **Paul's Online Math Notes**. Dawkins, Paul, 2003. _Lamar University_. `intro · lecture-notes · learning`. [link](https://tutorial.math.lamar.edu/)
-- **Professor Leonard (YouTube channel: full calculus and differential equations lectures)**. Leonard, Professor, 2015. _YouTube_. `intro · video · learning`. [link](https://www.youtube.com/@ProfessorLeonard)
+- ✅ **Paul's Online Math Notes**. Dawkins, Paul, 2003. _Lamar University_. `intro · lecture-notes · learning`. [link](https://tutorial.math.lamar.edu/)
+- 🔗 **Professor Leonard (YouTube channel: full calculus and differential equations lectures)**. Leonard, Professor, 2015. _YouTube_. `intro · video · learning`. [link](https://www.youtube.com/@ProfessorLeonard)
 
 </details>
 

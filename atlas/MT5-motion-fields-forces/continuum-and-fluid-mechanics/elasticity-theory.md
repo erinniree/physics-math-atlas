@@ -44,7 +44,11 @@ Elasticity underpins structural engineering (bridges, buildings, buckling), seis
    Stokes's careful derivation of the equations of motion of a viscous (sticky) fluid from the idea that friction depends on how fast neighbouring layers slide; together with Navier's earlier work these are the Navier-Stokes equations that govern almost all everyday flows.
 4. **An Introduction to Continuum Mechanics**. Gurtin, Morton E., 1981. _Academic Press (Mathematics in Science and Engineering 158)_. `grad · textbook · textbook`
    A clean, rigorous introduction to the modern theory of continua: kinematics, stress, balance laws and constitutive laws for fluids and elastic solids.
-5. **De la pression ou tension dans un corps solide (and Recherches sur l'équilibre et le mouvement intérieur des corps solides ou fluides, 1823)**. Cauchy, Augustin-Louis, 1827. _Exercices de mathématiques 2 (1827); summary in Bulletin de la Société philomathique 1823_. `grad · paper · origin`
+5. **Feynman Lectures Vol. II, Ch. 38: Elasticity**. Feynman, Richard P.; Leighton, Robert B.; Sands, Matthew, 1964. _The Feynman Lectures on Physics (Caltech online edition)_. `undergrad · textbook · textbook`. [link](https://www.feynmanlectures.caltech.edu/II_38.html)
+   Feynman's introduction to Hooke's law in solids, bending beams and the elastic constants.
+6. **Structures: Or Why Things Don't Fall Down**. Gordon, J. E., 1978. _Penguin_. `popular · popular-book · learning`
+   Classic witty popular book on stress, strain, Hooke's law and elasticity in bridges, bones and ships.
+7. **De la pression ou tension dans un corps solide (and Recherches sur l'équilibre et le mouvement intérieur des corps solides ou fluides, 1823)**. Cauchy, Augustin-Louis, 1827. _Exercices de mathématiques 2 (1827); summary in Bulletin de la Société philomathique 1823_. `grad · paper · origin`
    Cauchy's theory of stress: at each point of a material the internal forces are described by a symmetric table of numbers, the stress tensor; the foundation of all continuum mechanics.
 
 ---

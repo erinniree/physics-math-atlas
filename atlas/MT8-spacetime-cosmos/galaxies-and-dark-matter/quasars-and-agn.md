@@ -36,7 +36,7 @@ Quasars showed that black holes are real players in the universe and that galaxi
 
 ## SHOULD read/watch
 
-1. **Unified Models for Active Galactic Nuclei and Quasars**. Antonucci, R., 1993. _Annual Review of Astronomy and Astrophysics_. `research · survey · survey`. [DOI 10.1146/annurev.aa.31.090193.002353](https://doi.org/10.1146/annurev.aa.31.090193.002353)
+1. ✅ **Unified Models for Active Galactic Nuclei and Quasars**. Antonucci, R., 1993. _Annual Review of Astronomy and Astrophysics_. `research · survey · survey`. [DOI 10.1146/annurev.aa.31.090193.002353](https://doi.org/10.1146/annurev.aa.31.090193.002353)
    Review establishing the unified model: different kinds of active galaxies are the same black-hole engine seen from different angles.
 2. **Extragalactic Astronomy and Cosmology: An Introduction (2nd edition)**. Schneider, Peter, 2015. _Springer_. `undergrad · textbook · textbook`
    Clear introductory text on galaxies, active galaxies, clusters, lensing and cosmology.

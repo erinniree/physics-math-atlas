@@ -30,13 +30,13 @@ It is the crowning example of exact measurement of curved shapes in antiquity an
 
 1. **The Works of Archimedes**. Archimedes; Heath, Thomas L. (ed. and trans.), 1897. _Cambridge University Press_. `undergrad · historical-text · origin`. [link](https://openlibrary.org/works/OL5681640W) · ISBN [9780521661614](https://openlibrary.org/isbn/9780521661614)
    English translation of Archimedes' surviving treatises, including On the Sphere and Cylinder, Measurement of a Circle, The Sand Reckoner, On Floating Bodies and On the Equilibrium of Planes. It shows the high point of ancient mathematics: areas and volumes found by limiting arguments and the first mathematical physics of levers and floating.
-2. **MacTutor History of Mathematics: Archimedes of Syracuse**. O'Connor, John J.; Robertson, Edmund F., 1999. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Archimedes/)
+2. ✅ **MacTutor History of Mathematics: Archimedes of Syracuse**. O'Connor, John J.; Robertson, Edmund F., 1999. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Archimedes/)
    Archimedes' life and the content of all his surviving works.
 
 ## SHOULD read/watch
 
 1. **The Archimedes Codex**. Netz, Reviel; Noel, William, 2007. _Weidenfeld & Nicolson / Da Capo_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL1886645W) · ISBN [9780297645474](https://openlibrary.org/isbn/9780297645474)
-   Story of the recovery and imaging of the Archimedes palimpsest, and what it revealed about Archimedes' use of infinity and combinatorics; an accessible way into the mind of the greatest ancient mathematician.
+   How a reused prayer-book revealed Archimedes' lost Method, in which he weighs slices of solids on an imaginary lever, an early use of indivisibles and infinity; also explains the floating-bodies and lever work.
 2. **A History of Greek Mathematics (2 vols)**. Heath, Thomas Little, 1921. _Clarendon Press, Oxford (Dover reprint 1981)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL1099251W) · ISBN [9780486240732](https://openlibrary.org/isbn/9780486240732)
    The classic two-volume survey of Greek mathematics from Thales to the late commentators, still the standard English reference for who proved what and how.
 

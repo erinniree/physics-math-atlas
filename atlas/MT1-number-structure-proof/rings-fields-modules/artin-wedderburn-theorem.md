@@ -33,7 +33,7 @@ Wedderburn (1908) and Artin (1927) brought order to the zoo of 'hypercomplex num
 
 1. ✅ **On Hypercomplex Numbers**. Wedderburn, J. H. M., 1908. _Proceedings of the London Mathematical Society (2) 6_. `research · paper · origin`. [DOI 10.1112/plms/s2-6.1.77](https://doi.org/10.1112/plms/s2-6.1.77)
    Wedderburn showed that 'semisimple' algebras are built from matrix algebras over division algebras, the structure theorem later extended by Artin.
-2. **Algebra (revised third edition)**. Lang, Serge, 2002. _Springer (Graduate Texts in Mathematics 211)_. `grad · textbook · textbook`. [DOI 10.1007/978-1-4613-0041-0](https://doi.org/10.1007/978-1-4613-0041-0)
+2. ✅ **Algebra (revised third edition)**. Lang, Serge, 2002. _Springer (Graduate Texts in Mathematics 211)_. `grad · textbook · textbook`. [DOI 10.1007/978-1-4613-0041-0](https://doi.org/10.1007/978-1-4613-0041-0)
    The encyclopedic graduate reference for algebra (first edition 1965): groups, rings, modules, fields, Galois theory, representations and homological algebra, written in the Bourbaki-era abstract style.
 
 ## SHOULD read/watch

@@ -8,7 +8,7 @@ _Also known as:_ stochastic differential equation of motion, Fokker-Planck equat
 |---|---|---|---|---|
 | technique | settled | ★★★☆☆ | 1908 | Langevin, Paul |
 
-**Origin work:** [Paul Langevin's 1908 paper "On the Theory of Brownian Motion"](https://doi.org/10.1119/1.18725) (Lemons and Gythiel, 1997)
+**Origin work:** ✅ [Paul Langevin's 1908 paper "On the Theory of Brownian Motion"](https://doi.org/10.1119/1.18725) (Lemons and Gythiel, 1997)
 
 ## What it is
 
@@ -31,18 +31,20 @@ Langevin's 1908 note was the first stochastic differential equation in physics; 
 
 ## MUST read/watch
 
-1. **Paul Langevin's 1908 paper "On the Theory of Brownian Motion"**. Lemons, Don S.; Gythiel, Anthony, 1997. _American Journal of Physics 65, 1079_. `undergrad · paper · origin`. [DOI 10.1119/1.18725](https://doi.org/10.1119/1.18725)
+1. ✅ **Paul Langevin's 1908 paper "On the Theory of Brownian Motion"**. Lemons, Don S.; Gythiel, Anthony, 1997. _American Journal of Physics 65, 1079_. `undergrad · paper · origin`. [DOI 10.1119/1.18725](https://doi.org/10.1119/1.18725)
    English translation of Langevin's 1908 note, which writes Newton's law with friction plus a random force: the first stochastic differential equation in physics.
 2. **Stochastic Processes in Physics and Chemistry**. van Kampen, N. G., 1981. _North-Holland_. `grad · textbook · textbook`
    Classic text on random processes in physics: master equations, Fokker-Planck and Langevin equations.
 
 ## SHOULD read/watch
 
-1. **Lectures on Kinetic Theory**. Tong, David, 2012. _University of Cambridge, DAMTP_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/kinetic.html)
-   Free notes on non-equilibrium physics: Brownian motion and the Langevin and Fokker-Planck equations, the Boltzmann equation and the H-theorem, and hydrodynamics.
-2. **17. Langevin Equation, Brownian Particle, Fluctuation-Dissipation Theorem**. PhysicsOfLifeLMU, 2025. _YouTube (PhysicsOfLifeLMU)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=jonJHFcYTso)
+1. ✅ **Lectures on Kinetic Theory**. Tong, David, 2012. _University of Cambridge, DAMTP_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/kinetic.html)
+   Notes on how macroscopic irreversible behaviour emerges: Brownian motion and the Langevin and Fokker-Planck equations, the Boltzmann equation and H-theorem, and the derivation of fluid equations.
+2. **Feynman Lectures Vol. I, Ch. 41: The Brownian Movement**. Feynman, Richard P.; Leighton, Robert B.; Sands, Matthew, 1963. _The Feynman Lectures on Physics (Caltech online edition)_. `undergrad · textbook · textbook`. [link](https://www.feynmanlectures.caltech.edu/I_41.html)
+   Brownian motion, random walks and the Johnson-Nyquist link between noise and resistance, an early form of fluctuation-dissipation.
+3. **17. Langevin Equation, Brownian Particle, Fluctuation-Dissipation Theorem**. PhysicsOfLifeLMU, 2025. _YouTube (PhysicsOfLifeLMU)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=jonJHFcYTso)
    University lecture deriving the Langevin equation for a Brownian particle and the link between friction and noise.
-3. **Random Walks Tutorial: Fluctuation Dissipation Relationships**. Complexity Explorer, 2019. _YouTube (Complexity Explorer)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=gwoM-Hw8ztk)
+4. **Random Walks Tutorial: Fluctuation Dissipation Relationships**. Complexity Explorer, 2019. _YouTube (Complexity Explorer)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=gwoM-Hw8ztk)
    Short Santa Fe Institute tutorial on why random kicks and friction are tied together.
 
 ---

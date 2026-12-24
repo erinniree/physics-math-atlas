@@ -8,7 +8,7 @@ _Also known as:_ amplitudes program, twistor string
 |---|---|---|---|---|
 | technique | active-research | ★★★★★ | 2003 | Witten, Edward; Arkani-Hamed, Nima; Trnka, Jaroslav; Penrose, Roger |
 
-**Origin work:** [Perturbative Gauge Theory As A String Theory In Twistor Space](https://arxiv.org/abs/hep-th/0312171) (Witten, 2004)
+**Origin work:** ✅ [Perturbative Gauge Theory As A String Theory In Twistor Space](https://arxiv.org/abs/hep-th/0312171) (Witten, 2004)
 
 ## What it is
 
@@ -29,9 +29,9 @@ Starting from Witten's 2003 twistor string, it revealed hidden simplicity in gau
 
 ## MUST read/watch
 
-1. **Perturbative Gauge Theory As A String Theory In Twistor Space**. Witten, Edward, 2004. _Communications in Mathematical Physics_. `research · paper · milestone`. [link](https://arxiv.org/abs/hep-th/0312171) · [DOI 10.1007/s00220-004-1187-3](https://doi.org/10.1007/s00220-004-1187-3) · [arXiv:hep-th/0312171](https://arxiv.org/abs/hep-th/0312171)
+1. ✅ **Perturbative Gauge Theory As A String Theory In Twistor Space**. Witten, Edward, 2004. _Communications in Mathematical Physics_. `research · paper · milestone`. [link](https://arxiv.org/abs/hep-th/0312171) · [DOI 10.1007/s00220-004-1187-3](https://doi.org/10.1007/s00220-004-1187-3) · [arXiv:hep-th/0312171](https://arxiv.org/abs/hep-th/0312171)
    Revives Penrose's twistors to explain the surprising simplicity of gluon scattering, launching the modern amplitudes program.
-2. **The Amplituhedron**. Arkani-Hamed, Nima; Trnka, Jaroslav, 2014. _Journal of High Energy Physics_. `research · paper · milestone`. [link](https://arxiv.org/abs/1312.2007) · [DOI 10.1007/jhep10(2014)030](https://doi.org/10.1007/jhep10%282014%29030) · [arXiv:1312.2007](https://arxiv.org/abs/1312.2007)
+2. ✅ **The Amplituhedron**. Arkani-Hamed, Nima; Trnka, Jaroslav, 2014. _Journal of High Energy Physics_. `research · paper · milestone`. [link](https://arxiv.org/abs/1312.2007) · [DOI 10.1007/jhep10(2014)030](https://doi.org/10.1007/jhep10%282014%29030) · [arXiv:1312.2007](https://arxiv.org/abs/1312.2007)
    Shows that particle scattering probabilities in a special theory equal the volume of a geometric object, without using space and time directly: a hint that spacetime may be emergent.
 
 ## SHOULD read/watch

@@ -8,7 +8,7 @@ _Also known as:_ Integer partitions and the Hardy-Ramanujan formula, partition f
 |---|---|---|---|---|
 | theorem | settled | ★★★☆☆ | 1748 | Euler, Leonhard; Hardy, G. H.; Ramanujan, Srinivasa; Rademacher, Hans |
 
-**Origin work:** ✅ [Introductio in analysin infinitorum](https://openlibrary.org/works/OL8059251W) (Euler, 1748)
+**Origin work:** [Introductio in analysin infinitorum](https://openlibrary.org/works/OL8059251W) (Euler, 1748)
 
 ## What it is
 
@@ -39,13 +39,13 @@ Euler discovered surprising identities about partitions with generating function
 
 ## SHOULD read/watch
 
-1. ✅ **Introductio in analysin infinitorum**. Euler, Leonhard, 1748. _Marcum-Michaelem Bousquet, Lausanne (English: Introduction to Analysis of the Infinite, trans. J. Blanton, Springer 1988)_. `undergrad · historical-text · origin`. [link](https://openlibrary.org/works/OL8059251W) · ISBN [9780387971322](https://openlibrary.org/isbn/9780387971322)
+1. **Introductio in analysin infinitorum**. Euler, Leonhard, 1748. _Marcum-Michaelem Bousquet, Lausanne (English: Introduction to Analysis of the Infinite, trans. J. Blanton, Springer 1988)_. `undergrad · historical-text · origin`. [link](https://openlibrary.org/works/OL8059251W) · ISBN [9780387971322](https://openlibrary.org/isbn/9780387971322)
    Euler made the function, not the curve, the central object of analysis, and developed exponentials, logarithms and trigonometric functions through infinite series and products, including the formula linking the exponential with sine and cosine. Often called the most influential textbook since Euclid.
 2. **The Man Who Knew Infinity: A Life of the Genius Ramanujan**. Kanigel, Robert, 1991. _Charles Scribner's Sons_. `popular · popular-book · learning`
    Biography of Ramanujan and his collaboration with Hardy, conveying partitions, modular forms and the culture of Cambridge mathematics.
-3. **The On-Line Encyclopedia of Integer Sequences (OEIS)**. Sloane, Neil J. A., 1964. _OEIS Foundation_. `intro · dataset · learning`. [link](https://oeis.org/)
+3. ✅ **The On-Line Encyclopedia of Integer Sequences (OEIS)**. Sloane, Neil J. A., 1964. _OEIS Foundation_. `intro · dataset · learning`. [link](https://oeis.org/)
    A database of over 370,000 integer sequences: type in the first few counts of any combinatorial problem to find what is known about it. An everyday research tool for combinatorics (started by Sloane as a card file in 1964).
-4. **An Introduction to the Theory of Numbers**. Hardy, G. H.; Wright, E. M., 2008. _Oxford University Press (6th ed., revised by D. R. Heath-Brown and J. H. Silverman; 1st ed. 1938)_. `undergrad · textbook · textbook`. [link](https://india.oup.com/product/an-introduction-to-the-theory-of-numbers-sixth-edition-9780199219865) · ISBN [9780199219865](https://openlibrary.org/isbn/9780199219865)
+4. ✅ **An Introduction to the Theory of Numbers**. Hardy, G. H.; Wright, E. M., 2008. _Oxford University Press (6th ed., revised by D. R. Heath-Brown and J. H. Silverman; 1st ed. 1938)_. `undergrad · textbook · textbook`. [link](https://india.oup.com/product/an-introduction-to-the-theory-of-numbers-sixth-edition-9780199219865) · ISBN [9780199219865](https://openlibrary.org/isbn/9780199219865)
    The classic tour of elementary and analytic number theory since 1938: primes, congruences, continued fractions, partitions, transcendence; the 6th edition adds elliptic curves.
 5. **On certain arithmetical functions**. Ramanujan, Srinivasa, 1916. _Transactions of the Cambridge Philosophical Society_. `research · paper · origin`
    Introduces the tau function and conjectures its multiplicativity and size bound (the Ramanujan conjecture), foreshadowing Hecke theory and Deligne's work.

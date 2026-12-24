@@ -43,6 +43,13 @@ It gives the blue glow of nuclear reactors and is the working principle of huge 
 3. **Visible luminescence of pure liquids under the influence of gamma-radiation**. Cherenkov, P. A., 1934. _Doklady Akademii Nauk SSSR_. `undergrad · paper · experiment`
    Charged particles faster than light in a medium emit a blue glow, a sort of optical sonic boom; Frank and Tamm explained it and it became a key detector principle.
 
+<details><summary>Also worth a look (COULD)</summary>
+
+- **The Nobel Prize in Physics 1958 (Cherenkov, Frank, Tamm)**. Royal Swedish Academy of Sciences, 1958. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1958/summary/)
+- **Feynman Lectures Vol. I, Ch. 51: Waves**. Feynman, Richard P.; Leighton, Robert B.; Sands, Matthew, 1963. _The Feynman Lectures on Physics (Caltech online edition)_. `undergrad · textbook · textbook`. [link](https://www.feynmanlectures.caltech.edu/I_51.html)
+
+</details>
+
 ---
 
 _Filed by: p02-electromagnetism-optics._

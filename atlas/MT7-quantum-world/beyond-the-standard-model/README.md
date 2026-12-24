@@ -89,11 +89,11 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 2 | [Lost in Math: How Beauty Leads Physics Astray](https://www.hachettebookgroup.com/titles/sabine-hossenfelder/lost-in-math/9780465094264/) — Hossenfelder | 2018 | popular | popular-book | [Hierarchy problem and naturalness](hierarchy-problem.md) |
 | 3 | ✅ [Grand unified theories and proton decay](https://doi.org/10.1016/0370-1573%2881%2990059-4) — Langacker | 1981 | grad | survey | [Grand unification](grand-unification.md) |
 | 4 | [Supersymmetry and Supergravity](https://archive.org/details/supersymmetrysup0000wess) — Wess and Bagger | 1983 | grad | textbook | [Supersymmetry](supersymmetry.md) |
-| 5 | [A Supersymmetry Primer](https://arxiv.org/abs/hep-ph/9709356) — Martin | 1997 | grad | lecture-notes | [Supersymmetry](supersymmetry.md) |
-| 6 | [Particle dark matter: evidence, candidates and constraints](https://doi.org/10.1016/j.physrep.2004.08.031) — Bertone et al. | 2004 | grad | survey | [Particle dark matter candidates](particle-dark-matter-candidates.md) |
-| 7 | [Fundamentals of Neutrino Physics and Astrophysics](https://doi.org/10.1093/acprof:oso/9780198508717.001.0001) — Giunti and Kim | 2007 | grad | textbook | [Neutrino masses and the seesaw mechanism](neutrino-mass-seesaw.md) |
-| 8 | [Quantum Field Theory and the Standard Model](https://www.cambridge.org/us/9781107034730) — Schwartz | 2014 | grad | textbook | [Hierarchy problem and naturalness](hierarchy-problem.md) |
-| 9 | [Measurement of the Positive Muon Anomalous Magnetic Moment to 0.46 ppm](https://doi.org/10.1103/PhysRevLett.126.141801) — Collaboration | 2021 | grad | paper | [The muon g-2 saga](muon-g-2-anomaly.md) |
+| 5 | ✅ [A Supersymmetry Primer](https://arxiv.org/abs/hep-ph/9709356) — Martin | 1997 | grad | lecture-notes | [Supersymmetry](supersymmetry.md) |
+| 6 | ✅ [Particle dark matter: evidence, candidates and constraints](https://doi.org/10.1016/j.physrep.2004.08.031) — Bertone et al. | 2004 | grad | survey | [Particle dark matter candidates](particle-dark-matter-candidates.md) |
+| 7 | ✅ [Fundamentals of Neutrino Physics and Astrophysics](https://doi.org/10.1093/acprof:oso/9780198508717.001.0001) — Giunti and Kim | 2007 | grad | textbook | [Neutrino masses and the seesaw mechanism](neutrino-mass-seesaw.md) |
+| 8 | 🔒 [Quantum Field Theory and the Standard Model](https://www.cambridge.org/us/9781107034730) — Schwartz | 2014 | grad | textbook | [Hierarchy problem and naturalness](hierarchy-problem.md) |
+| 9 | ✅ [Measurement of the Positive Muon Anomalous Magnetic Moment to 0.46 ppm](https://doi.org/10.1103/PhysRevLett.126.141801) — Collaboration | 2021 | grad | paper | [The muon g-2 saga](muon-g-2-anomaly.md) |
 | 10 | ✅ [Hierarchy of Interactions in Unified Gauge Theories](https://doi.org/10.1103/physrevlett.33.451) — Georgi et al. | 1974 | research | paper | [Grand unification](grand-unification.md) |
 | 11 | ✅ [Supergauge transformations in four dimensions](https://doi.org/10.1016/0550-3213%2874%2990355-1) — Wess and Zumino | 1974 | research | paper | [Supersymmetry](supersymmetry.md) |
 | 12 | ✅ [Unity of All Elementary-Particle Forces](https://doi.org/10.1103/PhysRevLett.32.438) — Georgi and Glashow | 1974 | research | paper | [Grand unification](grand-unification.md) |
@@ -102,16 +102,16 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 15 | ✅ [A New Light Boson?](https://doi.org/10.1103/PhysRevLett.40.223) — Weinberg | 1978 | research | paper | [Strong CP problem and axions](strong-cp-problem-axions.md), [Particle dark matter candidates](particle-dark-matter-candidates.md) |
 | 16 | ✅ [Dynamics of spontaneous symmetry breaking in the Weinberg-Salam theory](https://doi.org/10.1103/PhysRevD.20.2619) — Susskind | 1979 | research | paper | [Hierarchy problem and naturalness](hierarchy-problem.md) |
 | 17 | ✅ [Softly broken supersymmetry and SU(5)](https://doi.org/10.1016/0550-3213%2881%2990522-8) — Dimopoulos and Georgi | 1981 | research | paper | [Supersymmetry](supersymmetry.md) |
-| 18 | [Evidence for Oscillation of Atmospheric Neutrinos](https://doi.org/10.1103/PhysRevLett.81.1562) — Fukuda | 1998 | research | experiment | [Neutrino masses and the seesaw mechanism](neutrino-mass-seesaw.md) |
-| 19 | [The hierarchy problem and new dimensions at a millimeter](https://doi.org/10.1016/S0370-2693%2898%2900466-3) — Arkani-Hamed et al. | 1998 | research | paper | [Extra dimensions in particle physics](extra-dimensions-bsm.md) |
-| 20 | [Large Mass Hierarchy from a Small Extra Dimension](https://doi.org/10.1103/PhysRevLett.83.3370) — Randall and Sundrum | 1999 | research | paper | [Extra dimensions in particle physics](extra-dimensions-bsm.md) |
-| 21 | [Dimension-six terms in the Standard Model Lagrangian](https://doi.org/10.1007/JHEP10%282010%29085) — Grzadkowski et al. | 2010 | research | paper | [Tests and tensions of the Standard Model](standard-model-tensions.md) |
-| 22 | [The anomalous magnetic moment of the muon in the Standard Model](https://doi.org/10.1016/j.physrep.2020.07.006) — Aoyama | 2020 | research | survey | [The muon g-2 saga](muon-g-2-anomaly.md) |
-| 23 | [Leading hadronic contribution to the muon magnetic moment from lattice QCD](https://doi.org/10.1038/s41586-021-03418-1) — Borsanyi | 2021 | research | paper | [The muon g-2 saga](muon-g-2-anomaly.md) |
-| 24 | [High-precision measurement of the W boson mass with the CDF II detector](https://doi.org/10.1126/science.abk1781) — Aaltonen | 2022 | research | experiment | [Tests and tensions of the Standard Model](standard-model-tensions.md) |
-| 25 | [Review of Particle Physics](https://doi.org/10.1103/PhysRevD.110.030001) — Navas | 2024 | research | encyclopedia | [Strong CP problem and axions](strong-cp-problem-axions.md), [Particle dark matter candidates](particle-dark-matter-candidates.md), [Tests and tensions of the Standard Model](standard-model-tensions.md) |
-| 26 | [Measurement of the Positive Muon Anomalous Magnetic Moment to 127 ppb](https://muon-g-2.fnal.gov/result2025.pdf) — Collaboration | 2025 | research | experiment | [The muon g-2 saga](muon-g-2-anomaly.md) |
-| 27 | [The anomalous magnetic moment of the muon in the Standard Model: an update](https://arxiv.org/abs/2505.21476) — Initiative | 2025 | research | survey | [The muon g-2 saga](muon-g-2-anomaly.md) |
+| 18 | ✅ [Evidence for Oscillation of Atmospheric Neutrinos](https://doi.org/10.1103/PhysRevLett.81.1562) — Fukuda | 1998 | research | experiment | [Neutrino masses and the seesaw mechanism](neutrino-mass-seesaw.md) |
+| 19 | ✅ [The hierarchy problem and new dimensions at a millimeter](https://doi.org/10.1016/S0370-2693%2898%2900466-3) — Arkani-Hamed et al. | 1998 | research | paper | [Extra dimensions in particle physics](extra-dimensions-bsm.md) |
+| 20 | ✅ [Large Mass Hierarchy from a Small Extra Dimension](https://doi.org/10.1103/PhysRevLett.83.3370) — Randall and Sundrum | 1999 | research | paper | [Extra dimensions in particle physics](extra-dimensions-bsm.md) |
+| 21 | ✅ [Dimension-six terms in the Standard Model Lagrangian](https://doi.org/10.1007/JHEP10%282010%29085) — Grzadkowski et al. | 2010 | research | paper | [Tests and tensions of the Standard Model](standard-model-tensions.md) |
+| 22 | ✅ [The anomalous magnetic moment of the muon in the Standard Model](https://doi.org/10.1016/j.physrep.2020.07.006) — Aoyama | 2020 | research | survey | [The muon g-2 saga](muon-g-2-anomaly.md) |
+| 23 | ✅ [Leading hadronic contribution to the muon magnetic moment from lattice QCD](https://doi.org/10.1038/s41586-021-03418-1) — Borsanyi | 2021 | research | paper | [The muon g-2 saga](muon-g-2-anomaly.md) |
+| 24 | ✅ [High-precision measurement of the W boson mass with the CDF II detector](https://doi.org/10.1126/science.abk1781) — Aaltonen | 2022 | research | experiment | [Tests and tensions of the Standard Model](standard-model-tensions.md) |
+| 25 | ✅ [Review of Particle Physics](https://doi.org/10.1103/PhysRevD.110.030001) — Navas | 2024 | research | encyclopedia | [Strong CP problem and axions](strong-cp-problem-axions.md), [Particle dark matter candidates](particle-dark-matter-candidates.md), [Tests and tensions of the Standard Model](standard-model-tensions.md) |
+| 26 | 🔒 [Measurement of the Positive Muon Anomalous Magnetic Moment to 127 ppb](https://muon-g-2.fnal.gov/result2025.pdf) — Collaboration | 2025 | research | experiment | [The muon g-2 saga](muon-g-2-anomaly.md) |
+| 27 | ✅ [The anomalous magnetic moment of the muon in the Standard Model: an update](https://arxiv.org/abs/2505.21476) — Initiative | 2025 | research | survey | [The muon g-2 saga](muon-g-2-anomaly.md) |
 
 ## Concepts
 
@@ -119,10 +119,10 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 |---|---|---|---|---|---|---|
 | [Grand unification](grand-unification.md) | theory | 1974 | ★★★★☆ | active-research | 3 | 9 |
 | [Supersymmetry](supersymmetry.md) | theory | 1974 | ★★★★★ | active-research | 4 | 8 |
-| [Neutrino masses and the seesaw mechanism](neutrino-mass-seesaw.md) | theory | 1977 | ★★★★☆ | active-research | 3 | 6 |
-| [Strong CP problem and axions](strong-cp-problem-axions.md) | problem | 1977 | ★★★★★ | open-problem | 3 | 4 |
+| [Neutrino masses and the seesaw mechanism](neutrino-mass-seesaw.md) | theory | 1977 | ★★★★☆ | active-research | 3 | 8 |
+| [Strong CP problem and axions](strong-cp-problem-axions.md) | problem | 1977 | ★★★★★ | open-problem | 3 | 6 |
 | [Hierarchy problem and naturalness](hierarchy-problem.md) | problem | 1979 | ★★★★☆ | open-problem | 3 | 6 |
-| [Particle dark matter candidates](particle-dark-matter-candidates.md) | problem | 1996 | ★★★★☆ | open-problem | 3 | 2 |
+| [Particle dark matter candidates](particle-dark-matter-candidates.md) | problem | 1996 | ★★★★☆ | open-problem | 3 | 5 |
 | [Extra dimensions in particle physics](extra-dimensions-bsm.md) | theory | 1998 | ★★★★☆ | active-research | 3 | 1 |
 | [The muon g-2 saga](muon-g-2-anomaly.md) | problem | 2006 | ★★★★☆ | active-research | 5 | 4 |
 | [Tests and tensions of the Standard Model](standard-model-tensions.md) | problem | 2010 | ★★★★☆ | active-research | 3 | 5 |

@@ -39,15 +39,15 @@ It was the first attempt to derive the second law from mechanics, and its object
 
 1. **Uber den Zustand des Warmegleichgewichtes eines Systems von Korpern mit Rucksicht auf die Schwerkraft**. Loschmidt, Josef, 1876. _Sitzungsberichte der Kaiserlichen Akademie der Wissenschaften Wien 73, 128_. `research · paper · critique`
    The reversibility objection: reverse every molecule's velocity and the gas retraces its path, so mechanics alone cannot force entropy up. Prompted Boltzmann's 1877 probabilistic answer.
-2. **Ueber einen Satz der Dynamik und die mechanische Warmetheorie**. Zermelo, Ernst, 1896. _Annalen der Physik 293, 485_. `research · paper · critique`. [DOI 10.1002/andp.18962930314](https://doi.org/10.1002/andp.18962930314)
+2. ✅ **Ueber einen Satz der Dynamik und die mechanische Warmetheorie**. Zermelo, Ernst, 1896. _Annalen der Physik 293, 485_. `research · paper · critique`. [DOI 10.1002/andp.18962930314](https://doi.org/10.1002/andp.18962930314)
    The recurrence objection: by Poincare's theorem a closed mechanical system eventually returns near its start, so entropy cannot increase forever; forced Boltzmann to make the second law statistical.
-3. **Boltzmann's Entropy and Time's Arrow**. Lebowitz, Joel L., 1993. _Physics Today 46(9), 32_. `undergrad · survey · survey`. [DOI 10.1063/1.881363](https://doi.org/10.1063/1.881363)
+3. ✅ **Boltzmann's Entropy and Time's Arrow**. Lebowitz, Joel L., 1993. _Physics Today 46(9), 32_. `undergrad · survey · survey`. [DOI 10.1063/1.881363](https://doi.org/10.1063/1.881363)
    Clear essay on why macroscopic irreversibility follows from reversible laws plus a low-entropy start, answering Loschmidt's and Zermelo's objections.
 4. **The Kind of Motion We Call Heat: A History of the Kinetic Theory of Gases in the 19th Century**. Brush, Stephen G., 1976. _North-Holland_. `undergrad · book · survey`
    The standard history of kinetic theory and statistical mechanics from Bernoulli to Boltzmann.
-5. **Lectures on Kinetic Theory**. Tong, David, 2012. _University of Cambridge, DAMTP_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/kinetic.html)
-   Free notes on non-equilibrium physics: Brownian motion and the Langevin and Fokker-Planck equations, the Boltzmann equation and the H-theorem, and hydrodynamics.
-6. **8.333 Statistical Mechanics I: Statistical Mechanics of Particles (Fall 2013)**. Kardar, Mehran, 2013. _MIT OpenCourseWare_. `grad · course · learning`. [link](https://ocw.mit.edu/courses/8-333-statistical-mechanics-i-statistical-mechanics-of-particles-fall-2013/)
+5. ✅ **Lectures on Kinetic Theory**. Tong, David, 2012. _University of Cambridge, DAMTP_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/kinetic.html)
+   Notes on how macroscopic irreversible behaviour emerges: Brownian motion and the Langevin and Fokker-Planck equations, the Boltzmann equation and H-theorem, and the derivation of fluid equations.
+6. ✅ **8.333 Statistical Mechanics I: Statistical Mechanics of Particles (Fall 2013)**. Kardar, Mehran, 2013. _MIT OpenCourseWare_. `grad · course · learning`. [link](https://ocw.mit.edu/courses/8-333-statistical-mechanics-i-statistical-mechanics-of-particles-fall-2013/)
    Full MIT graduate course with video lectures, notes, problem sets and exams: thermodynamics, probability, kinetic theory, classical and quantum statistical mechanics.
 7. **Statistical Mechanics**. Huang, Kerson, 1963. _Wiley (2nd ed. 1987)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL1855408W) · ISBN [9780471859130](https://openlibrary.org/isbn/9780471859130)
    Classic graduate text with strong treatment of kinetic theory, the Boltzmann equation and quantum statistical mechanics.

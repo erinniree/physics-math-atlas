@@ -45,7 +45,7 @@ This was the first great unification: it ended the ancient split between imperfe
    A Nobel physicist's history of science from the Greeks to Newton, arguing that modern science was the discovery of how to learn about the world through mathematical laws tested by experiment.
 2. ✅ **The Character of Physical Law**. Feynman, Richard P., 1965. _MIT Press (from the 1964 Cornell Messenger Lectures)_. `popular · popular-book · learning`. [DOI 10.7551/mitpress/11068.001.0001](https://doi.org/10.7551/mitpress/11068.001.0001) · ISBN [9780262060165](https://openlibrary.org/isbn/9780262060165)
    Feynman's seven lectures on what physical laws have in common: gravitation as the model law, the role of mathematics, conservation, symmetry, the arrow of time and quantum behaviour.
-3. **Newton's Principia: The Mathematical Principles of Natural Philosophy (Motte translation, archive.org scan)**. Newton, Isaac, 1846. _archive.org (Motte translation, American edition)_. `undergrad · historical-text · learning`. [link](https://archive.org/details/newtonspmathema00newtrich)
+3. ✅ **Newton's Principia: The Mathematical Principles of Natural Philosophy (Motte translation, archive.org scan)**. Newton, Isaac, 1846. _archive.org (Motte translation, American edition)_. `undergrad · historical-text · learning`. [link](https://archive.org/details/newtonspmathema00newtrich)
    Free scan of the classic English translation of the Principia, where the laws of motion and universal gravitation are set out.
 
 ---

@@ -128,7 +128,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 7 | [String Theory (Volume 1: An Introduction to the Bosonic String; Volume 2: Superstring Theory and Beyond)](https://openlibrary.org/works/OL1811028W) — Polchinski | 1998 | grad | textbook | [String theory](string-theory.md) |
 | 8 | [String Theory and M-Theory: A Modern Introduction](https://openlibrary.org/works/OL16955668W) — Becker et al. | 2007 | grad | textbook | [String dualities and M-theory (second superstring revolution)](m-theory-and-dualities.md) |
 | 9 | [Gauge/Gravity Duality: Foundations and Applications](https://openlibrary.org/works/OL21090070W) — Ammon and Erdmenger | 2015 | grad | textbook | [AdS/CFT correspondence](holography-ads-cft.md) |
-| 10 | [The Swampland: Introduction and Review](https://arxiv.org/abs/1903.06239) — Palti | 2019 | grad | survey | [The swampland programme](swampland.md) |
+| 10 | ✅ [The Swampland: Introduction and Review](https://arxiv.org/abs/1903.06239) — Palti | 2019 | grad | survey | [The swampland programme](swampland.md) |
 | 11 | ✅ [Construction of a crossing-symmetric, Regge-behaved amplitude for linearly rising trajectories](https://doi.org/10.1007/BF02824451) — Veneziano | 1968 | research | paper | [Veneziano amplitude and the dual resonance model](dual-resonance-model.md) |
 | 12 | ✅ [Black Holes and Entropy](https://doi.org/10.1103/PhysRevD.7.2333) — Bekenstein | 1973 | research | paper | [Black hole entropy from string microstates](black-hole-microstates.md) |
 | 13 | ✅ [A planar diagram theory for strong interactions](https://doi.org/10.1016/0550-3213%2874%2990154-0) — 't Hooft | 1974 | research | paper | ['t Hooft large-N expansion](large-n-expansion.md) |
@@ -137,28 +137,28 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 16 | ✅ [Vacuum configurations for superstrings](https://doi.org/10.1016/0550-3213%2885%2990602-9) — Candelas et al. | 1985 | research | paper | [Calabi-Yau compactification](calabi-yau-compactification.md) |
 | 17 | ✅ [Dimensional Reduction in Quantum Gravity](https://arxiv.org/abs/gr-qc/9310026) — 't Hooft | 1993 | research | paper | [Holographic principle](holographic-principle.md) |
 | 18 | ✅ [Dirichlet-Branes and Ramond-Ramond Charges](https://arxiv.org/abs/hep-th/9510017) — Polchinski | 1995 | research | paper | [D-branes](d-branes.md) |
-| 19 | [String Theory Dynamics In Various Dimensions](https://arxiv.org/abs/hep-th/9503124) — Witten | 1995 | research | paper | [String dualities and M-theory (second superstring revolution)](m-theory-and-dualities.md) |
-| 20 | [The World as a Hologram](https://arxiv.org/abs/hep-th/9409089) — Susskind | 1995 | research | paper | [Holographic principle](holographic-principle.md) |
-| 21 | [Microscopic Origin of the Bekenstein-Hawking Entropy](https://arxiv.org/abs/hep-th/9601029) — Strominger and Vafa | 1996 | research | paper | [Black hole entropy from string microstates](black-hole-microstates.md) |
-| 22 | [The Large N Limit of Superconformal Field Theories and Supergravity](https://arxiv.org/abs/hep-th/9711200) — Maldacena | 1997 | research | paper | [AdS/CFT correspondence](holography-ads-cft.md) |
-| 23 | [Anti de Sitter space and holography](https://doi.org/10.4310/ATMP.1998.v2.n2.a2) — Witten | 1998 | research | paper | [AdS/CFT correspondence](holography-ads-cft.md) |
-| 24 | [Gauge Theory Correlators from Non-Critical String Theory](https://arxiv.org/abs/hep-th/9802109) — Gubser et al. | 1998 | research | paper | [AdS/CFT correspondence](holography-ads-cft.md) |
-| 25 | [Quantization of Four-form Fluxes and Dynamical Neutralization of the Cosmological Constant](https://arxiv.org/abs/hep-th/0004134) — Bousso and Polchinski | 2000 | research | paper | [The string landscape](string-landscape.md) |
-| 26 | [De Sitter Vacua in String Theory](https://arxiv.org/abs/hep-th/0301240) — Kachru et al. | 2003 | research | paper | [The string landscape](string-landscape.md) |
-| 27 | [Perturbative Gauge Theory As A String Theory In Twistor Space](https://arxiv.org/abs/hep-th/0312171) — Witten | 2004 | research | paper | [Modern scattering amplitudes and the amplituhedron](scattering-amplitudes-geometry.md) |
-| 28 | [The String Landscape and the Swampland](https://arxiv.org/abs/hep-th/0509212) — Vafa | 2005 | research | paper | [The swampland programme](swampland.md) |
-| 29 | [Holographic Derivation of Entanglement Entropy from AdS/CFT](https://arxiv.org/abs/hep-th/0603001) — Ryu and Takayanagi | 2006 | research | paper | [Ryu-Takayanagi formula (entanglement = geometry)](ryu-takayanagi.md) |
-| 30 | [Cool horizons for entangled black holes](https://arxiv.org/abs/1306.0533) — Maldacena and Susskind | 2013 | research | paper | [ER=EPR](er-epr.md) |
-| 31 | [The Amplituhedron](https://arxiv.org/abs/1312.2007) — Arkani-Hamed and Trnka | 2014 | research | paper | [Modern scattering amplitudes and the amplituhedron](scattering-amplitudes-geometry.md) |
+| 19 | ✅ [String Theory Dynamics In Various Dimensions](https://arxiv.org/abs/hep-th/9503124) — Witten | 1995 | research | paper | [String dualities and M-theory (second superstring revolution)](m-theory-and-dualities.md) |
+| 20 | ✅ [The World as a Hologram](https://arxiv.org/abs/hep-th/9409089) — Susskind | 1995 | research | paper | [Holographic principle](holographic-principle.md) |
+| 21 | ✅ [Microscopic Origin of the Bekenstein-Hawking Entropy](https://arxiv.org/abs/hep-th/9601029) — Strominger and Vafa | 1996 | research | paper | [Black hole entropy from string microstates](black-hole-microstates.md) |
+| 22 | ✅ [The Large N Limit of Superconformal Field Theories and Supergravity](https://arxiv.org/abs/hep-th/9711200) — Maldacena | 1997 | research | paper | [AdS/CFT correspondence](holography-ads-cft.md) |
+| 23 | ✅ [Anti de Sitter space and holography](https://doi.org/10.4310/ATMP.1998.v2.n2.a2) — Witten | 1998 | research | paper | [AdS/CFT correspondence](holography-ads-cft.md) |
+| 24 | ✅ [Gauge Theory Correlators from Non-Critical String Theory](https://arxiv.org/abs/hep-th/9802109) — Gubser et al. | 1998 | research | paper | [AdS/CFT correspondence](holography-ads-cft.md) |
+| 25 | ✅ [Quantization of Four-form Fluxes and Dynamical Neutralization of the Cosmological Constant](https://arxiv.org/abs/hep-th/0004134) — Bousso and Polchinski | 2000 | research | paper | [The string landscape](string-landscape.md) |
+| 26 | ✅ [De Sitter Vacua in String Theory](https://arxiv.org/abs/hep-th/0301240) — Kachru et al. | 2003 | research | paper | [The string landscape](string-landscape.md) |
+| 27 | ✅ [Perturbative Gauge Theory As A String Theory In Twistor Space](https://arxiv.org/abs/hep-th/0312171) — Witten | 2004 | research | paper | [Modern scattering amplitudes and the amplituhedron](scattering-amplitudes-geometry.md) |
+| 28 | ✅ [The String Landscape and the Swampland](https://arxiv.org/abs/hep-th/0509212) — Vafa | 2005 | research | paper | [The swampland programme](swampland.md) |
+| 29 | ✅ [Holographic Derivation of Entanglement Entropy from AdS/CFT](https://arxiv.org/abs/hep-th/0603001) — Ryu and Takayanagi | 2006 | research | paper | [Ryu-Takayanagi formula (entanglement = geometry)](ryu-takayanagi.md) |
+| 30 | ✅ [Cool horizons for entangled black holes](https://arxiv.org/abs/1306.0533) — Maldacena and Susskind | 2013 | research | paper | [ER=EPR](er-epr.md) |
+| 31 | ✅ [The Amplituhedron](https://arxiv.org/abs/1312.2007) — Arkani-Hamed and Trnka | 2014 | research | paper | [Modern scattering amplitudes and the amplituhedron](scattering-amplitudes-geometry.md) |
 
 ## Concepts
 
 | Concept | Kind | Since | Difficulty | Status | MUST | SHOULD |
 |---|---|---|---|---|---|---|
 | [Veneziano amplitude and the dual resonance model](dual-resonance-model.md) | discovery | 1968 | ★★★★☆ | settled | 1 | 2 |
-| ['t Hooft large-N expansion](large-n-expansion.md) | technique | 1974 | ★★★★★ | settled | 2 | 2 |
+| ['t Hooft large-N expansion](large-n-expansion.md) | technique | 1974 | ★★★★★ | settled | 2 | 3 |
 | [String theory](string-theory.md) | theory | 1974 | ★★★★★ | active-research | 4 | 24 |
-| [Green-Schwarz anomaly cancellation (first superstring revolution)](green-schwarz-anomaly-cancellation.md) | discovery | 1984 | ★★★★★ | settled | 2 | 1 |
+| [Green-Schwarz anomaly cancellation (first superstring revolution)](green-schwarz-anomaly-cancellation.md) | discovery | 1984 | ★★★★★ | settled | 2 | 3 |
 | [Calabi-Yau compactification](calabi-yau-compactification.md) | technique | 1985 | ★★★★★ | active-research | 2 | 3 |
 | [Holographic principle](holographic-principle.md) | framework | 1993 | ★★★★☆ | active-research | 2 | 4 |
 | [D-branes](d-branes.md) | structure | 1995 | ★★★★★ | settled | 2 | 3 |
@@ -167,9 +167,9 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | [AdS/CFT correspondence](holography-ads-cft.md) | theory | 1997 | ★★★★★ | active-research | 4 | 9 |
 | [Modern scattering amplitudes and the amplituhedron](scattering-amplitudes-geometry.md) | technique | 2003 | ★★★★★ | active-research | 2 | 1 |
 | [The string landscape](string-landscape.md) | problem | 2003 | ★★★★★ | open-problem | 2 | 3 |
-| [The swampland programme](swampland.md) | framework | 2005 | ★★★★★ | active-research | 2 | 3 |
+| [The swampland programme](swampland.md) | framework | 2005 | ★★★★★ | active-research | 2 | 5 |
 | [Critiques of string theory](string-theory-critiques.md) | problem | 2006 | ★★☆☆☆ | active-research | 2 | 2 |
-| [Ryu-Takayanagi formula (entanglement = geometry)](ryu-takayanagi.md) | law | 2006 | ★★★★★ | active-research | 1 | 3 |
-| [ER=EPR](er-epr.md) | framework | 2013 | ★★★★★ | open-problem | 1 | 2 |
+| [Ryu-Takayanagi formula (entanglement = geometry)](ryu-takayanagi.md) | law | 2006 | ★★★★★ | active-research | 1 | 5 |
+| [ER=EPR](er-epr.md) | framework | 2013 | ★★★★★ | open-problem | 1 | 5 |
 
 **Badges.** ✅ verified: an outside database (Crossref, OpenAlex, arXiv, Open Library, YouTube) or the page itself confirmed the title · 🔗 reachable: the link opens but the title was not machine-confirmed · 🔒 the site refuses automated checks, open it yourself · ⚠️ unverified: treat as a lead, not a citation · no badge: not checked yet (or the check services did not answer; rerun `tools/verify.py --retry-failed`).

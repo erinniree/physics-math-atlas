@@ -8,7 +8,7 @@ _Also known as:_ QBism, quantum Bayesianism, relational quantum mechanics, psi-e
 |---|---|---|---|---|
 | framework | active-research | ★★★★☆ | 1996 | Fuchs, Christopher; Mermin, N. David; Schack, Ruediger; Rovelli, Carlo; Pusey, Matthew; Barrett, Jonathan; Rudolph, Terry |
 
-**Origin work:** [Relational quantum mechanics](https://doi.org/10.1007/BF02302261) (Rovelli, 1996)
+**Origin work:** ✅ [Relational quantum mechanics](https://doi.org/10.1007/BF02302261) (Rovelli, 1996)
 
 ## What it is
 
@@ -30,16 +30,16 @@ These views, heirs to parts of the Copenhagen tradition and strengthened by quan
 
 ## MUST read/watch
 
-1. **An introduction to QBism with an application to the locality of quantum mechanics**. Fuchs, Christopher A.; Mermin, N. David; Schack, Ruediger, 2014. _American Journal of Physics 82(8), 749-754_. `undergrad · paper · origin`. [DOI 10.1119/1.4874855](https://doi.org/10.1119/1.4874855) · [arXiv:1311.5253](https://arxiv.org/abs/1311.5253)
+1. ✅ **An introduction to QBism with an application to the locality of quantum mechanics**. Fuchs, Christopher A.; Mermin, N. David; Schack, Ruediger, 2014. _American Journal of Physics 82(8), 749-754_. `undergrad · paper · origin`. [DOI 10.1119/1.4874855](https://doi.org/10.1119/1.4874855) · [arXiv:1311.5253](https://arxiv.org/abs/1311.5253)
    Short introduction to QBism (quantum Bayesianism), which treats the quantum state as an agent's personal degrees of belief about future experiences, so that 'collapse' is just updating beliefs.
-2. **Relational quantum mechanics**. Rovelli, Carlo, 1996. _International Journal of Theoretical Physics 35(8), 1637-1678_. `research · paper · origin`. [DOI 10.1007/bf02302261](https://doi.org/10.1007/bf02302261)
+2. ✅ **Relational quantum mechanics**. Rovelli, Carlo, 1996. _International Journal of Theoretical Physics 35(8), 1637-1678_. `research · paper · origin`. [DOI 10.1007/bf02302261](https://doi.org/10.1007/bf02302261)
    Proposes that quantum states and properties exist only relative to other systems, not absolutely, removing the special role of observers.
-3. **On the reality of the quantum state**. Pusey, Matthew F.; Barrett, Jonathan; Rudolph, Terry, 2012. _Nature Physics 8, 475-478_. `research · paper · milestone`. [DOI 10.1038/nphys2309](https://doi.org/10.1038/nphys2309) · [arXiv:1111.3328](https://arxiv.org/abs/1111.3328)
+3. ✅ **On the reality of the quantum state**. Pusey, Matthew F.; Barrett, Jonathan; Rudolph, Terry, 2012. _Nature Physics 8, 475-478_. `research · paper · milestone`. [DOI 10.1038/nphys2309](https://doi.org/10.1038/nphys2309) · [arXiv:1111.3328](https://arxiv.org/abs/1111.3328)
    The PBR theorem: under mild assumptions the wave function cannot be merely a description of our knowledge of some deeper real state; it must be physically real. A major result constraining 'epistemic' views.
 
 ## SHOULD read/watch
 
-1. **Quantum theory cannot consistently describe the use of itself**. Frauchiger, Daniela; Renner, Renato, 2018. _Nature Communications 9, 3711_. `research · paper · critique`. [DOI 10.1038/s41467-018-05739-8](https://doi.org/10.1038/s41467-018-05739-8) · [arXiv:1604.07422](https://arxiv.org/abs/1604.07422)
+1. ✅ **Quantum theory cannot consistently describe the use of itself**. Frauchiger, Daniela; Renner, Renato, 2018. _Nature Communications 9, 3711_. `research · paper · critique`. [DOI 10.1038/s41467-018-05739-8](https://doi.org/10.1038/s41467-018-05739-8) · [arXiv:1604.07422](https://arxiv.org/abs/1604.07422)
    A modern extension of Wigner's friend paradox: agents who use quantum theory to reason about each other reach contradictory conclusions, forcing every interpretation to give up some intuitive assumption.
 2. **Beyond Weird**. Ball, Philip, 2018. _Bodley Head / University of Chicago Press_. `popular · popular-book · learning`
    Science writer's clear account of what quantum mechanics really says, emphasising information and contextuality over popular myths.

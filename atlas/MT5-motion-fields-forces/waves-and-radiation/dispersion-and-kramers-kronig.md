@@ -8,7 +8,7 @@ _Also known as:_ refractive index, Lorentz oscillator model, causality relations
 |---|---|---|---|---|
 | theorem | settled | ★★★★☆ | 1926 | Lorentz, Hendrik; Kronig, Ralph; Kramers, Hendrik |
 
-**Origin work:** [On the Theory of Dispersion of X-Rays](https://doi.org/10.1364/JOSA.12.000547) (Kronig, 1926)
+**Origin work:** ✅ [On the Theory of Dispersion of X-Rays](https://doi.org/10.1364/JOSA.12.000547) (Kronig, 1926)
 
 ## What it is
 
@@ -35,7 +35,7 @@ Dispersion explains rainbows, prisms and the spreading of pulses in fibres; the 
 
 1. **Classical Electrodynamics (3rd ed.)**. Jackson, John David, 1999. _Wiley_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL2743722W) · ISBN [9780471309321](https://openlibrary.org/isbn/9780471309321)
    The standard graduate textbook ('Jackson') since 1962: rigorous treatment of boundary-value problems, radiation, scattering, relativity and self-force. Demanding but definitive.
-2. **On the Theory of Dispersion of X-Rays**. Kronig, R. de L., 1926. _Journal of the Optical Society of America_. `research · paper · origin`. [DOI 10.1364/josa.12.000547](https://doi.org/10.1364/josa.12.000547)
+2. ✅ **On the Theory of Dispersion of X-Rays**. Kronig, R. de L., 1926. _Journal of the Optical Society of America_. `research · paper · origin`. [DOI 10.1364/josa.12.000547](https://doi.org/10.1364/josa.12.000547)
    Origin (with Kramers 1927) of the Kramers-Kronig relations: because effects cannot come before causes, how a material bends light is fixed by how it absorbs light at all colours.
 
 ## SHOULD read/watch
@@ -48,7 +48,7 @@ Dispersion explains rainbows, prisms and the spreading of pulses in fibres; the 
    The classic comprehensive reference on optics derived from Maxwell's equations: interference, diffraction, coherence, crystal optics and imaging.
 4. **Electrodynamics of Continuous Media (Course of Theoretical Physics vol. 8)**. Landau, Lev D.; Lifshitz, Evgeny M.; Pitaevskii, Lev P., 1984. _Pergamon_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL29386466W) · ISBN [9780080570600](https://openlibrary.org/isbn/9780080570600)
    Fields in matter: dielectrics, magnets, conductors, dispersion, MHD and crystal optics at advanced level.
-5. **But why would light 'slow down'? (Optics puzzles 3)**. Sanderson, Grant, 2023. _3Blue1Brown (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=KTzGBJPuJwM)
+5. ✅ **But why would light 'slow down'? (Optics puzzles 3)**. Sanderson, Grant, 2023. _3Blue1Brown (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=KTzGBJPuJwM)
    Animated explanation, based on Feynman's lecture, of how wiggling charges in glass make light seem to slow down and why the amount depends on colour; part of a series on optics puzzles.
 
 ---

@@ -8,7 +8,7 @@ _Also known as:_ Widom scaling, finite-size scaling
 |---|---|---|---|---|
 | theory | settled | ★★★★☆ | 1965 | Widom, Benjamin; Kadanoff, Leo P.; Fisher, Michael E. |
 
-**Origin work:** [Equation of State in the Neighborhood of the Critical Point](https://doi.org/10.1063/1.1696618) (Widom, 1965)
+**Origin work:** ✅ [Equation of State in the Neighborhood of the Critical Point](https://doi.org/10.1063/1.1696618) (Widom, 1965)
 
 ## What it is
 
@@ -30,7 +30,7 @@ Widom (1965) and Kadanoff (1966) explained why there are only two independent ex
 
 ## MUST read/watch
 
-1. **Equation of State in the Neighborhood of the Critical Point**. Widom, B., 1965. _Journal of Chemical Physics 43, 3898_. `research · paper · origin`. [DOI 10.1063/1.1696618](https://doi.org/10.1063/1.1696618)
+1. ✅ **Equation of State in the Neighborhood of the Critical Point**. Widom, B., 1965. _Journal of Chemical Physics 43, 3898_. `research · paper · origin`. [DOI 10.1063/1.1696618](https://doi.org/10.1063/1.1696618)
    Proposes that near a critical point the equation of state is a homogeneous function, so the many critical exponents are linked by simple relations (scaling laws).
 2. ✅ **Scaling laws for Ising models near Tc**. Kadanoff, Leo P., 1966. _Physics Physique Fizika 2, 263_. `research · paper · origin`. [DOI 10.1103/physicsphysiquefizika.2.263](https://doi.org/10.1103/physicsphysiquefizika.2.263)
    The block-spin idea: group neighbouring spins into blocks and notice that near the critical point the blocked system looks like the original one; this explains scaling laws and sets up the renormalization group.
@@ -39,13 +39,17 @@ Widom (1965) and Kadanoff (1966) explained why there are only two independent ex
 
 ## SHOULD read/watch
 
-1. **Scaling, universality, and renormalization: Three pillars of modern critical phenomena**. Stanley, H. Eugene, 1999. _Reviews of Modern Physics 71, S358_. `undergrad · survey · survey`. [DOI 10.1103/revmodphys.71.s358](https://doi.org/10.1103/revmodphys.71.s358)
+1. ✅ **Scaling, universality, and renormalization: Three pillars of modern critical phenomena**. Stanley, H. Eugene, 1999. _Reviews of Modern Physics 71, S358_. `undergrad · survey · survey`. [DOI 10.1103/revmodphys.71.s358](https://doi.org/10.1103/revmodphys.71.s358)
    Short, readable centennial review explaining the three big ideas of critical phenomena and how they fit together.
-2. **Scaling Theory for Finite-Size Effects in the Critical Region**. Fisher, Michael E.; Barber, Michael N., 1972. _Physical Review Letters 28, 1516_. `research · paper · origin`. [DOI 10.1103/physrevlett.28.1516](https://doi.org/10.1103/physrevlett.28.1516)
+2. ✅ **Scaling Theory for Finite-Size Effects in the Critical Region**. Fisher, Michael E.; Barber, Michael N., 1972. _Physical Review Letters 28, 1516_. `research · paper · origin`. [DOI 10.1103/physrevlett.28.1516](https://doi.org/10.1103/physrevlett.28.1516)
    Finite-size scaling: how a phase transition in a finite sample is smeared, and how to extract infinite-system exponents from it; the key to reading computer simulations.
 3. **Scaling and Renormalization in Statistical Physics**. Cardy, John, 1996. _Cambridge University Press_. `grad · textbook · textbook`
    Compact, elegant graduate introduction to the renormalization group in real space, with conformal invariance and percolation.
-4. **Renormalization: Why Bigger is Simpler**. Broken Symmetries, 2023. _YouTube (Broken Symmetries)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=9vFbyHNz-8g)
+4. **Press release: The 1982 Nobel Prize in Physics (Wilson)**. Royal Swedish Academy of Sciences, 1982. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1982/press-release/)
+   Announces Kenneth Wilson's prize for the theory of critical phenomena in phase transitions, building on Kadanoff's block-spin scaling.
+5. ✅ **Lectures on Statistical Field Theory**. Tong, David, 2017. _University of Cambridge, DAMTP (Part III course)_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/sft.html)
+   Graduate-entry notes on phase transitions: Ising and Landau-Ginzburg, critical exponents, scaling, Kadanoff's coarse-graining and Wilson's renormalization group, Mermin-Wagner and a first look at conformal symmetry.
+6. **Renormalization: Why Bigger is Simpler**. Broken Symmetries, 2023. _YouTube (Broken Symmetries)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=9vFbyHNz-8g)
    Visual explanation of coarse-graining (Kadanoff block spins) and why critical systems look the same at every scale.
 
 ---

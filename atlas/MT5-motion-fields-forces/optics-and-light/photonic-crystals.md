@@ -33,12 +33,12 @@ Proposed by Yablonovitch and John in 1987 by analogy with electrons in semicondu
 
 1. ✅ **Inhibited Spontaneous Emission in Solid-State Physics and Electronics**. Yablonovitch, Eli, 1987. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.58.2059](https://doi.org/10.1103/physrevlett.58.2059)
    Proposes photonic crystals: periodic materials with a 'band gap' where light of certain colours cannot travel, the optical analogue of semiconductors.
-2. **Photonic Crystals: Molding the Flow of Light (2nd ed.)**. Joannopoulos, John D.; Johnson, Steven G.; Winn, Joshua N. et al., 2008. _Princeton University Press (free online)_. `grad · textbook · textbook`. [link](http://ab-initio.mit.edu/book/)
+2. 🔗 **Photonic Crystals: Molding the Flow of Light (2nd ed.)**. Joannopoulos, John D.; Johnson, Steven G.; Winn, Joshua N. et al., 2008. _Princeton University Press (free online)_. `grad · textbook · textbook`. [link](http://ab-initio.mit.edu/book/)
    The standard, freely available introduction to photonic crystals and band gaps for light.
 
 ## SHOULD read/watch
 
-1. **Strong Localization of Photons in Certain Disordered Dielectric Superlattices**. John, Sajeev, 1987. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.58.2486](https://doi.org/10.1103/physrevlett.58.2486)
+1. ✅ **Strong Localization of Photons in Certain Disordered Dielectric Superlattices**. John, Sajeev, 1987. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.58.2486](https://doi.org/10.1103/physrevlett.58.2486)
    Independent co-founding paper of photonic crystals, showing how structured materials can trap and localise light.
 2. **Fundamentals of Photonics (3rd ed.)**. Saleh, Bahaa E. A.; Teich, Malvin Carl, 2019. _Wiley_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL14943409W)
    The standard broad textbook of modern photonics: beams, fibres, lasers, semiconductors, nonlinear and quantum optics.

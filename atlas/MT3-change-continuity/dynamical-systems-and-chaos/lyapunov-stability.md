@@ -8,7 +8,7 @@ _Also known as:_ Lyapunov's direct method, stability of motion
 |---|---|---|---|---|
 | theory | settled | ★★★☆☆ | 1892 | Lyapunov, Aleksandr M. |
 
-**Origin work:** [The general problem of the stability of motion](https://doi.org/10.1080/00207179208934253) (Lyapunov, 1892)
+**Origin work:** ✅ [The general problem of the stability of motion](https://doi.org/10.1080/00207179208934253) (Lyapunov, 1892)
 
 ## What it is
 
@@ -30,7 +30,7 @@ Lyapunov's 1892 thesis became the backbone of engineering control theory, roboti
 
 ## MUST read/watch
 
-1. **The general problem of the stability of motion**. Lyapunov, Aleksandr M., 1892. _Kharkov Mathematical Society (English translation: International Journal of Control 55(3), 1992)_. `research · historical-text · origin`. [DOI 10.1080/00207179208934253](https://doi.org/10.1080/00207179208934253)
+1. ✅ **The general problem of the stability of motion**. Lyapunov, Aleksandr M., 1892. _Kharkov Mathematical Society (English translation: International Journal of Control 55(3), 1992)_. `research · historical-text · origin`. [DOI 10.1080/00207179208934253](https://doi.org/10.1080/00207179208934253)
    Lyapunov's 1892 thesis (English translation 1992) gave the precise definition of stability of a motion and the 'Lyapunov function' method: prove a system settles down by finding an energy-like quantity that always decreases, without solving the equations.
 2. **Nonlinear Dynamics and Chaos**. Strogatz, Steven H., 1994. _Addison-Wesley / Westview_. `undergrad · textbook · textbook`. ISBN [9780201543445](https://openlibrary.org/isbn/9780201543445)
    The best first textbook on the subject: geometric, picture-driven and full of real applications, from fixed points and bifurcations to the Lorenz equations, the logistic map and fractals, needing only calculus.

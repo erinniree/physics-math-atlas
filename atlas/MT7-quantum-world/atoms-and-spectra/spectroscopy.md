@@ -43,7 +43,7 @@ Spectral lines were the main clue to atomic structure: their regular patterns de
 
 1. **Bestimmung des Brechungs- und Farbenzerstreuungs-Vermögens verschiedener Glasarten**. Fraunhofer, Joseph von, 1817. _Denkschriften der Königlichen Akademie der Wissenschaften zu München 5_. `research · historical-text · origin`
    While testing glass, Fraunhofer maps hundreds of dark lines in sunlight. Kirchhoff and Bunsen later explained them as elements in the Sun absorbing their own colours.
-2. **A New Type of Secondary Radiation**. Raman, C. V.; Krishnan, K. S., 1928. _Nature_. `research · paper · origin`. [DOI 10.1038/121501c0](https://doi.org/10.1038/121501c0)
+2. ✅ **A New Type of Secondary Radiation**. Raman, C. V.; Krishnan, K. S., 1928. _Nature_. `research · paper · origin`. [DOI 10.1038/121501c0](https://doi.org/10.1038/121501c0)
    Light scattered by molecules comes out with slightly shifted colours that reveal molecular vibrations. Raman spectroscopy became a standard way to fingerprint molecules.
 3. **Atomic Spectra and Atomic Structure**. Herzberg, Gerhard, 1944. _Dover_. `undergrad · textbook · textbook`
    The short classic introduction to reading atomic spectra, by the later Nobel laureate in molecular spectroscopy.

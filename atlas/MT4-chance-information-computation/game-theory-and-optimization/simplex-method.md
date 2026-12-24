@@ -31,7 +31,7 @@ Invented by Dantzig in 1947 and listed among the top ten algorithms of the 20th 
 
 1. **Linear Programming and Extensions**. Dantzig, George B., 1963. _Princeton University Press_. `grad · textbook · origin`
    Dantzig's own comprehensive account of linear programming and the simplex method, with its history.
-2. **Smoothed analysis of algorithms: Why the simplex algorithm usually takes polynomial time**. Spielman, Daniel A.; Teng, Shang-Hua, 2004. _Journal of the ACM_. `research · paper · milestone`. [DOI 10.1145/990308.990310](https://doi.org/10.1145/990308.990310)
+2. ✅ **Smoothed analysis of algorithms: Why the simplex algorithm usually takes polynomial time**. Spielman, Daniel A.; Teng, Shang-Hua, 2004. _Journal of the ACM_. `research · paper · milestone`. [DOI 10.1145/990308.990310](https://doi.org/10.1145/990308.990310)
    Explains why the simplex method is fast in practice despite bad worst cases: tiny random perturbations of any input make it efficient. Gödel Prize 2008.
 
 ## SHOULD read/watch

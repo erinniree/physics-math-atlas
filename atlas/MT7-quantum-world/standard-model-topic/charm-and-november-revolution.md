@@ -42,9 +42,9 @@ The sudden discovery convinced most physicists that quarks were real and the gau
 
 1. **The Second Creation: Makers of the Revolution in Twentieth-Century Physics**. Crease, Robert P.; Mann, Charles C., 1986. _Macmillan_. `popular · popular-book · learning`
    A lively, interview-based narrative history of particle physics from the 1930s to the Standard Model.
-2. **Introduction to Elementary Particles (2nd revised edition)**. Griffiths, David, 2008. _Wiley-VCH_. `undergrad · textbook · textbook`. [link](https://www.wiley-vch.de/en/areas-interest/natural-sciences/introduction-to-elementary-particles-978-3-527-40601-2) · ISBN [9783527406012](https://openlibrary.org/isbn/9783527406012)
+2. ✅ **Introduction to Elementary Particles (2nd revised edition)**. Griffiths, David, 2008. _Wiley-VCH_. `undergrad · textbook · textbook`. [link](https://www.wiley-vch.de/en/areas-interest/natural-sciences/introduction-to-elementary-particles-978-3-527-40601-2) · ISBN [9783527406012](https://openlibrary.org/isbn/9783527406012)
    The standard undergraduate introduction to particle physics, opening with a famous historical chapter on how the particle zoo was discovered and tamed, then teaching Feynman diagrams, QED, QCD and the weak force.
-3. **Towards a unified theory: Threads in a tapestry**. Glashow, Sheldon L., 1980. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.52.539](https://doi.org/10.1103/revmodphys.52.539)
+3. ✅ **Towards a unified theory: Threads in a tapestry**. Glashow, Sheldon L., 1980. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.52.539](https://doi.org/10.1103/revmodphys.52.539)
    Glashow's Nobel lecture tracing the 'threads' of electroweak unification, charm and grand unification.
 
 ---

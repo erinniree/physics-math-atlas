@@ -50,7 +50,7 @@ Rutherford's nuclear atom should have collapsed in a split second according to c
 
 1. ✅ **The scattering of alpha and beta particles by matter and the structure of the atom**. Rutherford, Ernest, 1911. _Philosophical Magazine_. `research · paper · origin`. [DOI 10.1080/14786440508637080](https://doi.org/10.1080/14786440508637080)
    Explains why a few alpha particles bounce straight back from gold foil: almost all of an atom's mass and positive charge sits in a tiny central nucleus. It replaced the "plum pudding" picture and set up every later atomic model.
-2. **Zur Quantentheorie der Spektrallinien**. Sommerfeld, Arnold, 1916. _Annalen der Physik 356(17), 1-94_. `research · paper · milestone`. [DOI 10.1002/andp.19163561702](https://doi.org/10.1002/andp.19163561702)
+2. ✅ **Zur Quantentheorie der Spektrallinien**. Sommerfeld, Arnold, 1916. _Annalen der Physik 356(17), 1-94_. `research · paper · milestone`. [DOI 10.1002/andp.19163561702](https://doi.org/10.1002/andp.19163561702)
    Generalises Bohr's orbits to ellipses with relativistic corrections, explaining the fine structure of hydrogen lines; the high point of the old quantum theory and the origin of the fine-structure constant.
 3. **The Conceptual Development of Quantum Mechanics**. Jammer, Max, 1966. _McGraw-Hill_. `grad · survey · survey`. [link](https://archive.org/details/isbn_070322791)
    Classic history of how quantum mechanics was built, from Planck to the Copenhagen interpretation.

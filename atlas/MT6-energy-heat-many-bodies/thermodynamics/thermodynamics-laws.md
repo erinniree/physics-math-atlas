@@ -53,13 +53,13 @@ They are the most general laws in physics: they hold for steam engines, stars, l
    The friendliest undergraduate textbook: starts by counting microstates of simple systems, builds entropy and temperature from them, then covers engines, free energy and quantum gases.
 2. **Thermodynamics**. Fermi, Enrico, 1937. _Prentice-Hall; Dover reprint 1956_. `undergrad · textbook · textbook`
    Short, crisp lectures on classical thermodynamics by Fermi; still one of the clearest compact treatments of the laws and the Carnot argument.
-3. **Lectures on Statistical Physics**. Tong, David, 2012. _University of Cambridge, DAMTP (Part II course)_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/statphys.html)
-   Free, clear 190-page notes: ensembles, classical and quantum gases, classical thermodynamics and an introduction to phase transitions. Probably the best free first course.
-4. **The Feynman Lectures on Physics, Vol. I, ch. 39-46 (kinetic theory, statistical mechanics, Brownian motion, laws of thermodynamics, ratchet and pawl)**. Feynman, Richard P.; Leighton, Robert B.; Sands, Matthew, 1963. _Addison-Wesley; free online at Caltech_. `intro · lecture-notes · learning`. [link](https://www.feynmanlectures.caltech.edu/I_44.html)
+3. ✅ **Lectures on Statistical Physics**. Tong, David, 2012. _University of Cambridge, DAMTP (Part II course)_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/statphys.html)
+   Cambridge undergraduate notes: ensembles, quantum gases (with white-dwarf degeneracy pressure), the Ising model, critical points and Landau theory, written with unusual clarity.
+4. 🔒 **The Feynman Lectures on Physics, Vol. I, ch. 39-46 (kinetic theory, statistical mechanics, Brownian motion, laws of thermodynamics, ratchet and pawl)**. Feynman, Richard P.; Leighton, Robert B.; Sands, Matthew, 1963. _Addison-Wesley; free online at Caltech_. `intro · lecture-notes · learning`. [link](https://www.feynmanlectures.caltech.edu/I_44.html)
    Feynman's free lectures on heat: kinetic theory, the Boltzmann law, Brownian motion, the laws of thermodynamics, and the famous ratchet-and-pawl chapter on why you cannot extract work from equilibrium noise.
 5. 🔒 **The Feynman Lectures on Physics, Vol. I: Mainly Mechanics, Radiation, and Heat**. Feynman, Richard P.; Leighton, Robert B.; Sands, Matthew, 1963. _Addison-Wesley; free online edition at Caltech_. `intro · textbook · learning`. [link](https://www.feynmanlectures.caltech.edu/I_toc.html) · ISBN [9780805390490](https://openlibrary.org/isbn/9780805390490)
    Feynman's legendary first-year Caltech lectures, free online; volume I explains motion, energy, gravitation and oscillation with unmatched physical intuition, and volume II chapter 19 is a classic talk on the principle of least action.
-6. **8.333 Statistical Mechanics I: Statistical Mechanics of Particles (Fall 2013)**. Kardar, Mehran, 2013. _MIT OpenCourseWare_. `grad · course · learning`. [link](https://ocw.mit.edu/courses/8-333-statistical-mechanics-i-statistical-mechanics-of-particles-fall-2013/)
+6. ✅ **8.333 Statistical Mechanics I: Statistical Mechanics of Particles (Fall 2013)**. Kardar, Mehran, 2013. _MIT OpenCourseWare_. `grad · course · learning`. [link](https://ocw.mit.edu/courses/8-333-statistical-mechanics-i-statistical-mechanics-of-particles-fall-2013/)
    Full MIT graduate course with video lectures, notes, problem sets and exams: thermodynamics, probability, kinetic theory, classical and quantum statistical mechanics.
 7. **Concepts in Thermal Physics**. Blundell, Stephen J.; Blundell, Katherine M., 2009. _Oxford University Press (2nd ed.)_. `undergrad · textbook · textbook`
    Modern undergraduate text with short chapters, history boxes and applications from stars to information theory.
@@ -67,11 +67,11 @@ They are the most general laws in physics: they hold for steam engines, stars, l
    Long-standard undergraduate text building thermodynamics from probability and the counting of microscopic states, with transport theory.
 9. **From Eternity to Here: The Quest for the Ultimate Theory of Time**. Carroll, Sean, 2010. _Dutton_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL5752308W) · ISBN [9780452296541](https://openlibrary.org/isbn/9780452296541)
    Popular book on why time has a direction: Boltzmann's entropy, the low-entropy Big Bang, and the open cosmological puzzle behind the second law.
-10. **8.044 Statistical Physics I (Spring 2013)**. Greytak, Thomas, 2013. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-044-statistical-physics-i-spring-2013/)
+10. ✅ **8.044 Statistical Physics I (Spring 2013)**. Greytak, Thomas, 2013. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-044-statistical-physics-i-spring-2013/)
    MIT's undergraduate course on heat, entropy and the probabilistic view of matter.
-11. **University Physics, Volumes 1-3**. Ling, Samuel J.; Sanny, Jeff; Moebs, William, 2016. _OpenStax, Rice University_. `intro · textbook · textbook`. [link](https://openstax.org/details/books/university-physics-volume-1)
+11. 🔗 **University Physics, Volumes 1-3**. Ling, Samuel J.; Sanny, Jeff; Moebs, William, 2016. _OpenStax, Rice University_. `intro · textbook · textbook`. [link](https://openstax.org/details/books/university-physics-volume-1)
    A free, peer-reviewed calculus-based introductory physics textbook in three volumes.
-12. **PHYS 200: Fundamentals of Physics I**. Shankar, Ramamurti, 2006. _Open Yale Courses_. `intro · course · learning`. [link](https://oyc.yale.edu/physics/phys-200)
+12. ✅ **PHYS 200: Fundamentals of Physics I**. Shankar, Ramamurti, 2006. _Open Yale Courses_. `intro · course · learning`. [link](https://oyc.yale.edu/physics/phys-200)
    Ramamurti Shankar's warm, complete video course on mechanics, relativity and thermodynamics for beginners.
 13. **Statistical Physics, Part 1 (Course of Theoretical Physics, Vol. 5)**. Landau, Lev D.; Lifshitz, Evgeny M., 1958. _Pergamon Press_. `grad · textbook · textbook`. ISBN [9780080503509](https://openlibrary.org/isbn/9780080503509)
    Statistical mechanics and thermodynamics including Landau's own theory of phase transitions, a cornerstone reference.
@@ -80,7 +80,7 @@ They are the most general laws in physics: they hold for steam engines, stars, l
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **HyperPhysics**. Nave, Carl R., 1998. _Georgia State University_. `intro · encyclopedia · learning`. [link](http://hyperphysics.phy-astr.gsu.edu/hbase/hframe.html)
+- 🔗 **HyperPhysics**. Nave, Carl R., 1998. _Georgia State University_. `intro · encyclopedia · learning`. [link](http://hyperphysics.phy-astr.gsu.edu/hbase/hframe.html)
 
 </details>
 

@@ -40,6 +40,10 @@ Hans Lewy's 1957 example of a simple-looking linear equation with no solutions a
    A three-page shock: a simple linear PDE with smooth (even polynomial) coefficients that has no solution at all for most right-hand sides, showing that general existence theorems fail and launching solvability theory.
 2. **Théorie des distributions (2 vols., 1950-1951)**. Schwartz, Laurent, 1950. _Hermann, Paris (Actualités scientifiques et industrielles)_. `research · book · origin`
    Schwartz's systematic theory of generalized functions, making the Dirac delta and derivatives of non-smooth functions rigorous and extending the Fourier transform to them; it earned him the 1950 Fields Medal.
+3. **A Guide to Distribution Theory and Fourier Transforms**. Strichartz, Robert S., 2003. _World Scientific (reprint of 1994 CRC ed.)_. `undergrad · textbook · textbook`
+   A friendly undergraduate guide to generalized functions like the Dirac delta, their Fourier transforms and uses in solving PDEs, with a first look at Sobolev spaces and singularities.
+4. **Microlocal Analysis for Differential Operators: An Introduction**. Grigis, Alain; Sjöstrand, Johannes, 1994. _Cambridge University Press (LMS Lecture Note Series 196)_. `grad · textbook · textbook`
+   A short introduction to pseudodifferential operators, wave front sets and the study of where and in which directions solutions of PDEs are singular.
 
 ---
 

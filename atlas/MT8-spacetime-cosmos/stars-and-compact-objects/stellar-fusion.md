@@ -33,7 +33,7 @@ It solved the old puzzle of how the Sun can shine for billions of years, which c
 
 1. ✅ **Energy Production in Stars**. Bethe, Hans Albrecht, 1939. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.55.434](https://doi.org/10.1103/physrev.55.434)
    Works out which nuclear reactions power the Sun and stars: the proton-proton chain and the carbon-nitrogen-oxygen cycle, both fusing hydrogen into helium. It answered the old question of why stars shine for billions of years.
-2. **The Internal Constitution of the Stars**. Eddington, A. S., 1920. _Nature_. `intro · paper · origin`. [DOI 10.1038/106014a0](https://doi.org/10.1038/106014a0)
+2. ✅ **The Internal Constitution of the Stars**. Eddington, A. S., 1920. _Nature_. `intro · paper · origin`. [DOI 10.1038/106014a0](https://doi.org/10.1038/106014a0)
    Eddington's 1920 address arguing that stars are powered by turning hydrogen into helium, the first clear statement of stellar fusion.
 
 ## SHOULD read/watch
@@ -42,8 +42,16 @@ It solved the old puzzle of how the Sun can shine for billions of years, which c
    Classic textbook on the nuclear reactions in stars and how they build the elements.
 2. **What is the Chandrasekhar limit for White Dwarf Stars?**. Physics Explained, 2021. _YouTube (Physics Explained)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=oxYbShKkw-4)
    Long, step-by-step derivation of the maximum white-dwarf mass from electron degeneracy pressure and relativity, at first-year maths level.
-3. **The Internal Constitution of the Stars**. Eddington, Arthur S., 1926. _Cambridge University Press_. `grad · book · origin`
+3. **The Magic Furnace: The Search for the Origins of Atoms**. Chown, Marcus, 1999. _Jonathan Cape / Oxford University Press_. `popular · popular-book · learning`
+   Popular history of how stars were found to burn by nuclear fusion and to forge the elements.
+4. **The Internal Constitution of the Stars**. Eddington, Arthur S., 1926. _Cambridge University Press_. `grad · book · origin`
    The founding textbook of stellar physics: it treats a star as a ball of gas balanced between gravity and the pressure of gas and radiation, and derives the link between a star's mass and brightness.
+
+<details><summary>Also worth a look (COULD)</summary>
+
+- **Hans Bethe - Facts**. Royal Swedish Academy of Sciences, 1967. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1967/bethe/facts/)
+
+</details>
 
 ---
 

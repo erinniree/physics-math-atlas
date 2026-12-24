@@ -33,7 +33,7 @@ Anosov, Smale, Sinai, Ruelle and Bowen built a complete theory of these 'ideal' 
 
 1. ✅ **Differentiable dynamical systems**. Smale, Stephen, 1967. _Bulletin of the American Mathematical Society 73(6)_. `research · paper · origin`. [DOI 10.1090/s0002-9904-1967-11798-1](https://doi.org/10.1090/s0002-9904-1967-11798-1)
    Smale's landmark survey that set the agenda of modern dynamical systems: the horseshoe map as the geometric mechanism of chaos, hyperbolic sets, Axiom A systems and the program of classifying 'typical' dynamics.
-2. **Introduction to the Modern Theory of Dynamical Systems**. Katok, Anatole; Hasselblatt, Boris, 1995. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511809187](https://doi.org/10.1017/cbo9780511809187)
+2. ✅ **Introduction to the Modern Theory of Dynamical Systems**. Katok, Anatole; Hasselblatt, Boris, 1995. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511809187](https://doi.org/10.1017/cbo9780511809187)
    The comprehensive graduate reference on modern dynamics: hyperbolicity, entropy, ergodic theory, Hamiltonian systems and low-dimensional dynamics.
 
 ## SHOULD read/watch
@@ -46,6 +46,8 @@ Anosov, Smale, Sinai, Ruelle and Bowen built a complete theory of these 'ideal' 
    Sinai proved that a billiard with convex scatterers (a model of gas molecules bouncing) is ergodic and mixing, the first rigorous step toward Boltzmann's ergodic hypothesis for a physical system.
 4. **Systèmes grossiers**. Andronov, Aleksandr A.; Pontryagin, Lev S., 1937. _Doklady Akademii Nauk SSSR 14_. `research · paper · origin`
    Introduced 'rough' (structurally stable) systems whose qualitative behaviour survives small changes, the concept behind both bifurcation theory and Smale's program.
+5. **Introduction to Dynamical Systems**. Brin, Michael; Stuck, Garrett, 2002. _Cambridge University Press_. `undergrad · textbook · textbook`
+   A clear advanced-undergraduate text covering hyperbolic dynamics and structural stability, Birkhoff and von Neumann ergodic theorems, Kolmogorov-Sinai entropy and examples from geodesic and homogeneous flows.
 
 ---
 

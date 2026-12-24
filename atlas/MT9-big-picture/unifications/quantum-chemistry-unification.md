@@ -39,7 +39,7 @@ It joined chemistry to physics, explaining the periodic table and the chemical b
 
 ## SHOULD read/watch
 
-1. **Quantum mechanics of many-electron systems**. Dirac, Paul A. M., 1929. _Proceedings of the Royal Society of London A 123_. `grad · paper · milestone`. [DOI 10.1098/rspa.1929.0094](https://doi.org/10.1098/rspa.1929.0094)
+1. ✅ **Quantum mechanics of many-electron systems**. Dirac, Paul A. M., 1929. _Proceedings of the Royal Society of London A 123_. `grad · paper · milestone`. [DOI 10.1098/rspa.1929.0094](https://doi.org/10.1098/rspa.1929.0094)
    Contains Dirac's famous claim that the laws needed for all of chemistry are now completely known and the difficulty is only that the equations are too complicated to solve: the classic statement of reductionism and its practical limits.
 2. ✅ **Inhomogeneous Electron Gas**. Hohenberg, Pierre C.; Kohn, Walter, 1964. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.136.b864](https://doi.org/10.1103/physrev.136.b864)
    Proves that the ground-state energy of any group of electrons is fixed by their density alone, a three-dimensional function rather than a hugely complex wavefunction. This is the theorem behind density functional theory (Nobel Chemistry 1998).

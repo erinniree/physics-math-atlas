@@ -39,11 +39,11 @@ Likelihood is the common language of frequentist and Bayesian statistics and of 
 
 ## SHOULD read/watch
 
-1. **Maximum Likelihood from Incomplete Data Via the EM Algorithm**. Dempster, Arthur P.; Laird, Nan M.; Rubin, Donald B., 1977. _Journal of the Royal Statistical Society B_. `research · paper · milestone`. [DOI 10.1111/j.2517-6161.1977.tb01600.x](https://doi.org/10.1111/j.2517-6161.1977.tb01600.x)
+1. ✅ **Maximum Likelihood from Incomplete Data Via the EM Algorithm**. Dempster, Arthur P.; Laird, Nan M.; Rubin, Donald B., 1977. _Journal of the Royal Statistical Society B_. `research · paper · milestone`. [DOI 10.1111/j.2517-6161.1977.tb01600.x](https://doi.org/10.1111/j.2517-6161.1977.tb01600.x)
    Unifies the expectation-maximisation (EM) algorithm for fitting models with missing or hidden data; a workhorse of statistics and machine learning.
 2. **All of Statistics: A Concise Course in Statistical Inference**. Wasserman, Larry, 2004. _Springer_. `undergrad · textbook · textbook`
    A fast-paced tour of all of modern statistics (including bootstrap, Bayesian methods, causal inference and machine-learning ideas) for people with some maths background.
-3. **Computer Age Statistical Inference: Algorithms, Evidence, and Data Science**. Efron, Bradley; Hastie, Trevor, 2016. _Cambridge University Press_. `grad · textbook · survey`. [link](https://www.cambridge.org/core/books/computer-age-statistical-inference/E32C1911ED937D75CE159BBD21684D37)
+3. ✅ **Computer Age Statistical Inference: Algorithms, Evidence, and Data Science**. Efron, Bradley; Hastie, Trevor, 2016. _Cambridge University Press_. `grad · textbook · survey`. [link](https://www.cambridge.org/core/books/computer-age-statistical-inference/E32C1911ED937D75CE159BBD21684D37)
    A history-minded tour of how statistics evolved from Fisher and Neyman through the bootstrap, empirical Bayes and false discovery rates to machine learning; explains the big ideas behind each era.
 
 ---

@@ -37,15 +37,15 @@ Nash's 1950 papers extended von Neumann's zero-sum theory to any number of playe
 
 ## SHOULD read/watch
 
-1. **Non-Cooperative Games**. Nash, John F., 1951. _Annals of Mathematics_. `research · paper · origin`. [DOI 10.2307/1969529](https://doi.org/10.2307/1969529)
+1. ✅ **Non-Cooperative Games**. Nash, John F., 1951. _Annals of Mathematics_. `research · paper · origin`. [DOI 10.2307/1969529](https://doi.org/10.2307/1969529)
    The full version of Nash's thesis, proving equilibrium existence with Brouwer's fixed-point theorem and separating non-cooperative from cooperative game theory.
 2. **A Beautiful Mind**. Nasar, Sylvia, 1998. _Simon and Schuster_. `popular · popular-book · learning`
    Biography of John Nash: his equilibrium idea, illness and recovery and the Nobel Prize.
-3. **The Complexity of Computing a Nash Equilibrium**. Daskalakis, Constantinos; Goldberg, Paul W.; Papadimitriou, Christos H., 2009. _SIAM Journal on Computing_. `research · paper · milestone`. [DOI 10.1137/070699652](https://doi.org/10.1137/070699652)
+3. ✅ **The Complexity of Computing a Nash Equilibrium**. Daskalakis, Constantinos; Goldberg, Paul W.; Papadimitriou, Christos H., 2009. _SIAM Journal on Computing_. `research · paper · milestone`. [DOI 10.1137/070699652](https://doi.org/10.1137/070699652)
    Shows that finding a Nash equilibrium is PPAD-complete, so probably no fast algorithm exists: if computers cannot find equilibria, markets may not either. Kalai Prize 2008.
 4. **Theory of Games and Economic Behavior**. von Neumann, John; Morgenstern, Oskar, 1944. _Princeton University Press_. `research · book · origin`
    The book that created game theory as a field and applied it to economics, including expected-utility theory.
-5. **Algorithmic Game Theory**. Nisan, Noam; Roughgarden, Tim; Tardos, Éva et al., 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://www.cs.cmu.edu/~sandholm/cs15-892F13/algorithmic-game-theory.pdf)
+5. 🔗 **Algorithmic Game Theory**. Nisan, Noam; Roughgarden, Tim; Tardos, Éva et al., 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://www.cs.cmu.edu/~sandholm/cs15-892F13/algorithmic-game-theory.pdf)
    The founding textbook of algorithmic game theory: equilibria computation, mechanism design, price of anarchy.
 
 ---

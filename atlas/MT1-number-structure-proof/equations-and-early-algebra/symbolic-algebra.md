@@ -42,7 +42,7 @@ Viète (1591) and then Descartes turned algebra from recipes into a language whe
    A popular history of algebra from Babylon to Grothendieck, with short maths primers for non-specialists; the best single popular overview of this whole sub-domain.
 3. 🔗 **La Géométrie (appendix to Discours de la méthode; English tr. D. E. Smith and M. L. Latham 1925)**. Descartes, René; Smith, David Eugene; Latham, Marcia L., 1637. _Ian Maire, Leiden 1637; Open Court 1925 / Dover 1954_. `undergrad · historical-text · origin`. [link](https://archive.org/details/discoursdelamet00desca) · ISBN [9780875481685](https://openlibrary.org/isbn/9780875481685)
    Descartes showed how to translate geometric curves into algebraic equations and back, using letters for known and unknown lengths in nearly modern notation; this marriage of algebra and geometry is the stage on which calculus and physics were later built.
-4. **MacTutor History of Mathematics: Francois Viete**. O'Connor, John J.; Robertson, Edmund F., 2000. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Viete/)
+4. ✅ **MacTutor History of Mathematics: Francois Viete**. O'Connor, John J.; Robertson, Edmund F., 2000. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Viete/)
    Viète, who used letters for both unknowns and known quantities and so created symbolic algebra.
 
 ## SHOULD read/watch
@@ -50,12 +50,12 @@ Viète (1591) and then Descartes turned algebra from recipes into a language whe
 1. 🔗 **Diophantus of Alexandria: A Study in the History of Greek Algebra (with translation of the Arithmetica)**. Diophantus of Alexandria; Heath, Thomas Little, 250. _Cambridge University Press, 2nd ed. 1910_. `undergrad · historical-text · origin`. [link](https://archive.org/details/diophantusofalex00heatiala)
    The first work to use abbreviations for unknowns and powers while solving equations in whole and fractional numbers; it inspired Fermat and gave its name to 'Diophantine' equations. Boundary with number theory.
 2. ✅ **Mathematics and Its History**. Stillwell, John, 1989. _Springer, Undergraduate Texts in Mathematics (2nd ed. 2002, 3rd ed. 2010)_. `undergrad · book · learning`. [link](https://zbmath.org/1683527) · [DOI 10.1007/978-1-4419-6053-5](https://doi.org/10.1007/978-1-4419-6053-5) · ISBN [9780387953366](https://openlibrary.org/isbn/9780387953366)
-   Textbook that teaches real mathematics through its history, starting from Pythagorean triples, Greek geometry and Diophantus and moving to modern topics; ideal for a learner who wants to do the maths, not only read about it.
+   A history told through the mathematics itself: Greek exhaustion and Eudoxus, Pell's equation in Greece and India, cubic equations, the birth of calculus from tangent and area problems, elliptic and abelian integrals, and the later push for rigour.
 3. **A History of Mathematics: An Introduction (3rd ed.)**. Katz, Victor J., 2009. _Addison-Wesley / Pearson_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL1835829W) · ISBN [9780321387004](https://openlibrary.org/isbn/9780321387004)
-   The standard university textbook on the history of mathematics, covering all civilisations with real mathematics in it; the best single route from Babylon to the eve of calculus.
+   The standard university history of mathematics, unusually strong on Egypt, China, India and the Islamic world; it works through the actual methods (Egyptian fractions, kuttaka, chakravala, Khayyam's cubics, Fermat's tangents) so the reader can redo them.
 4. ✅ **Mathematical Thought from Ancient to Modern Times**. Kline, Morris, 1972. _Oxford University Press_. `intro · book · survey`. [link](https://openlibrary.org/works/OL1947921W) · ISBN [9780195061352](https://openlibrary.org/isbn/9780195061352)
    A comprehensive one-author history of mathematics with long chapters on the calculus, series, differential equations, complex functions and the rigorization of analysis.
-5. **MacTutor History of Mathematics: Diophantus of Alexandria**. O'Connor, John J.; Robertson, Edmund F., 1999. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Diophantus/)
+5. ✅ **MacTutor History of Mathematics: Diophantus of Alexandria**. O'Connor, John J.; Robertson, Edmund F., 1999. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Diophantus/)
    Diophantus and the Arithmetica.
 
 ---

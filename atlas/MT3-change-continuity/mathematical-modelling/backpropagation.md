@@ -34,7 +34,7 @@ _Also linked, but not yet in the atlas:_ `optimization`
 
 1. ✅ **Learning representations by back-propagating errors**. Rumelhart, David E.; Hinton, Geoffrey E.; Williams, Ronald J., 1986. _Nature 323_. `research · paper · origin`. [DOI 10.1038/323533a0](https://doi.org/10.1038/323533a0)
    Showed that computing gradients by the chain rule backwards through a layered network lets it learn useful internal features; the training method of modern deep learning (Hinton: Turing Award 2018, Nobel Physics 2024).
-2. **Neural Networks (video series)**. Sanderson, Grant, 2017. _3Blue1Brown (YouTube)_. `intro · video · learning`. [link](https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi)
+2. ✅ **Neural Networks (video series)**. Sanderson, Grant, 2017. _3Blue1Brown (YouTube)_. `intro · video · learning`. [link](https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi)
    How neural networks learn by gradient descent and backpropagation, and how transformers work, using calculus and linear algebra.
 
 ## SHOULD read/watch

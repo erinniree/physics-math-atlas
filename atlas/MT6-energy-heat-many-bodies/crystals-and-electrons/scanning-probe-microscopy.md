@@ -32,7 +32,7 @@ The STM (1982, Nobel 1986) let people see and even move single atoms, turning su
 
 1. ✅ **Surface Studies by Scanning Tunneling Microscopy**. Binnig, Gerd; Rohrer, Heinrich; Gerber, Ch. et al., 1982. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.49.57](https://doi.org/10.1103/physrevlett.49.57)
    Introduces the scanning tunnelling microscope, which uses quantum tunnelling of electrons from a sharp tip to image individual atoms on a surface (Nobel 1986).
-2. **Atomic Force Microscope**. Binnig, Gerd; Quate, C. F.; Gerber, Ch., 1986. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.56.930](https://doi.org/10.1103/physrevlett.56.930)
+2. ✅ **Atomic Force Microscope**. Binnig, Gerd; Quate, C. F.; Gerber, Ch., 1986. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.56.930](https://doi.org/10.1103/physrevlett.56.930)
    The atomic force microscope feels surfaces with a tiny cantilever, imaging insulators and biological samples at near-atomic resolution.
 
 ## SHOULD read/watch

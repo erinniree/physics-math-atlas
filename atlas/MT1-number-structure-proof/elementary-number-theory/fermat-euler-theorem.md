@@ -30,7 +30,7 @@ It was the first deep structural fact about multiplication modulo a prime, and i
 
 ## MUST read/watch
 
-1. **An Introduction to the Theory of Numbers**. Hardy, G. H.; Wright, E. M., 2008. _Oxford University Press (6th ed., revised by D. R. Heath-Brown and J. H. Silverman; 1st ed. 1938)_. `undergrad · textbook · textbook`. [link](https://india.oup.com/product/an-introduction-to-the-theory-of-numbers-sixth-edition-9780199219865) · ISBN [9780199219865](https://openlibrary.org/isbn/9780199219865)
+1. ✅ **An Introduction to the Theory of Numbers**. Hardy, G. H.; Wright, E. M., 2008. _Oxford University Press (6th ed., revised by D. R. Heath-Brown and J. H. Silverman; 1st ed. 1938)_. `undergrad · textbook · textbook`. [link](https://india.oup.com/product/an-introduction-to-the-theory-of-numbers-sixth-edition-9780199219865) · ISBN [9780199219865](https://openlibrary.org/isbn/9780199219865)
    The classic tour of elementary and analytic number theory since 1938: primes, congruences, continued fractions, partitions, transcendence; the 6th edition adds elliptic curves.
 2. ✅ **A Classical Introduction to Modern Number Theory**. Ireland, Kenneth; Rosen, Michael, 1990. _Springer, Graduate Texts in Mathematics 84 (2nd ed.)_. `undergrad · textbook · textbook`. [DOI 10.1007/978-1-4757-2103-4](https://doi.org/10.1007/978-1-4757-2103-4)
    The standard bridge from elementary number theory (congruences, reciprocity) to modern ideas (Gauss and Jacobi sums, zeta functions of curves over finite fields, elliptic curves); much loved for its historical sense.
@@ -39,7 +39,7 @@ It was the first deep structural fact about multiplication modulo a prime, and i
 
 1. ✅ **Solutio problematis ad geometriam situs pertinentis**. Euler, Leonhard, 1736. _Commentarii academiae scientiarum Petropolitanae (Euler Archive E53)_. `intro · historical-text · origin`. [link](https://scholarlycommons.pacific.edu/euler-works/53/)
    Euler's solution of the Königsberg bridges puzzle: a walk crossing every bridge once exists only if at most two land masses touch an odd number of bridges. Regarded as the first paper of graph theory and an early piece of topology.
-2. **Number Theory: An Approach Through History from Hammurapi to Legendre**. Weil, André, 1984. _Birkhäuser (Modern Birkhäuser Classics reprint 2007, DOI dated 2001 in OpenAlex)_. `undergrad · book · survey`. [DOI 10.1007/978-0-8176-4571-7](https://doi.org/10.1007/978-0-8176-4571-7)
+2. ✅ **Number Theory: An Approach Through History from Hammurapi to Legendre**. Weil, André, 1984. _Birkhäuser (Modern Birkhäuser Classics reprint 2007, DOI dated 2001 in OpenAlex)_. `undergrad · book · survey`. [DOI 10.1007/978-0-8176-4571-7](https://doi.org/10.1007/978-0-8176-4571-7)
    A great mathematician's history of number theory through Fermat, Euler, Lagrange and Legendre, showing how their problems became modern theories.
 
 ---

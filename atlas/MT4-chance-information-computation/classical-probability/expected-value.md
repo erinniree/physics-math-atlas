@@ -38,16 +38,16 @@ Expectation is the single most useful number attached to a random quantity; it u
    The first printed textbook of probability: Huygens turns the Pascal-Fermat ideas into 14 propositions built on the 'value of a chance' (expected value). It was the standard text for half a century.
 2. **Correspondence between Pascal and Fermat on the problem of points**. Pascal, Blaise; Fermat, Pierre de, 1654. _Letters (published in Fermat's Varia Opera 1679 and Pascal's works)_. `intro · historical-text · origin`
    In letters of summer 1654, Pascal and Fermat solve how to split the stakes of an interrupted game fairly: by counting how the game could have continued. This is usually taken as the birth of probability theory and of expected value.
-3. **Introduction to Probability (2nd edition)**. Blitzstein, Joseph K.; Hwang, Jessica, 2019. _Chapman and Hall/CRC (free online edition)_. `undergrad · textbook · textbook`. [link](http://probabilitybook.net)
+3. 🔗 **Introduction to Probability (2nd edition)**. Blitzstein, Joseph K.; Hwang, Jessica, 2019. _Chapman and Hall/CRC (free online edition)_. `undergrad · textbook · textbook`. [link](http://probabilitybook.net)
    The textbook for Harvard's popular Stat 110 course, with free lecture videos and a free book; builds strong probabilistic intuition through stories.
 
 ## SHOULD read/watch
 
 1. **The Unfinished Game: Pascal, Fermat, and the Seventeenth-Century Letter that Made the World Modern**. Devlin, Keith, 2008. _Basic Books_. `popular · popular-book · learning`. ISBN [9780465009107](https://openlibrary.org/isbn/9780465009107)
-   A short popular book that walks through the Pascal-Fermat letter line by line and explains how it made predicting the future with numbers possible.
-2. **MIT 6.041SC Probabilistic Systems Analysis and Applied Probability (OCW Scholar)**. Tsitsiklis, John N., 2013. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/)
+   Walks through the 1654 letters in which Pascal and Fermat solved the problem of dividing the stakes of an unfinished game, showing how counting arguments became the idea of probability and expected value.
+2. ✅ **MIT 6.041SC Probabilistic Systems Analysis and Applied Probability (OCW Scholar)**. Tsitsiklis, John N., 2013. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/)
    Complete free MIT course with lectures by Tsitsiklis plus worked recitation videos; follows Bertsekas and Tsitsiklis's Introduction to Probability.
-3. **Statistics 110: Probability (Harvard), lecture videos and handouts**. Blitzstein, Joseph K., 2013. _Harvard University / YouTube_. `undergrad · course · learning`. [link](https://stat110.hsites.harvard.edu/)
+3. ✅ **Statistics 110: Probability (Harvard), lecture videos and handouts**. Blitzstein, Joseph K., 2013. _Harvard University / YouTube_. `undergrad · course · learning`. [link](https://stat110.hsites.harvard.edu/)
    A famous free course of 34 recorded lectures covering counting, conditioning, random variables, the main distributions, limit theorems and Markov chains, with strong stories and problem-solving.
 
 ---

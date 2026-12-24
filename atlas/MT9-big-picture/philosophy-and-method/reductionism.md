@@ -40,19 +40,19 @@ It drove the hunt for fundamental laws and is defended by Weinberg as the arrow 
 
 1. **The Structure of Science: Problems in the Logic of Scientific Explanation**. Nagel, Ernest, 1961. _Harcourt, Brace and World_. `grad · book · origin`
    Gives the classic model of theory reduction (deriving one theory from another using bridge laws), as with thermodynamics from statistical mechanics.
-2. **Quantum mechanics of many-electron systems**. Dirac, Paul A. M., 1929. _Proceedings of the Royal Society of London A 123_. `grad · paper · milestone`. [DOI 10.1098/rspa.1929.0094](https://doi.org/10.1098/rspa.1929.0094)
+2. ✅ **Quantum mechanics of many-electron systems**. Dirac, Paul A. M., 1929. _Proceedings of the Royal Society of London A 123_. `grad · paper · milestone`. [DOI 10.1098/rspa.1929.0094](https://doi.org/10.1098/rspa.1929.0094)
    Contains Dirac's famous claim that the laws needed for all of chemistry are now completely known and the difficulty is only that the equations are too complicated to solve: the classic statement of reductionism and its practical limits.
-3. **Scientific Reduction**. van Riel, Raphael; Van Gulick, Robert, 2014. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/scientific-reduction/)
+3. ✅ **Scientific Reduction**. van Riel, Raphael; Van Gulick, Robert, 2014. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/scientific-reduction/)
    Survey of the main accounts of reduction (Nagel, new wave, mechanistic) and the debate over whether higher sciences reduce to physics.
 4. **A Different Universe: Reinventing Physics from the Bottom Down**. Laughlin, Robert B., 2005. _Basic Books_. `popular · popular-book · learning`. [link](https://openlibrary.org/isbn/9780465038282) · ISBN [9780465038282](https://openlibrary.org/isbn/9780465038282)
    A Nobel laureate argues for a non-specialist audience that the most important laws of nature emerge from collective organization, not from the smallest parts.
-5. **Intertheory Relations in Physics**. Batterman, Robert, 2016. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/physics-interrelate/)
+5. ✅ **Intertheory Relations in Physics**. Batterman, Robert, 2016. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/physics-interrelate/)
    How physical theories relate across scales (Newton to Einstein, thermodynamics to statistical mechanics), and why limits between theories are often singular.
-6. **The Devil in the Details: Asymptotic Reasoning in Explanation, Reduction, and Emergence**. Batterman, Robert W., 2002. _Oxford University Press_. `grad · book · survey`. [DOI 10.1093/0195146476.001.0001](https://doi.org/10.1093/0195146476.001.0001)
+6. ✅ **The Devil in the Details: Asymptotic Reasoning in Explanation, Reduction, and Emergence**. Batterman, Robert W., 2002. _Oxford University Press_. `grad · book · survey`. [DOI 10.1093/0195146476.001.0001](https://doi.org/10.1093/0195146476.001.0001)
    A philosopher's study of how universality and limits between theories (waves to rays, molecules to fluids) explain things that reduction alone cannot.
 7. **The Big Picture: On the Origins of Life, Meaning, and the Universe Itself**. Carroll, Sean, 2016. _Dutton_. `popular · popular-book · learning`
    Explains how emergent levels (people, life, chemistry) fit with the core theory of physics, using the ideas of effective theories and "poetic naturalism".
-8. **The Theory of Everything**. Laughlin, Robert B.; Pines, David, 2000. _Proceedings of the National Academy of Sciences 97(1)_. `intro · paper · critique`. [DOI 10.1073/pnas.97.1.28](https://doi.org/10.1073/pnas.97.1.28)
+8. ✅ **The Theory of Everything**. Laughlin, Robert B.; Pines, David, 2000. _Proceedings of the National Academy of Sciences 97(1)_. `intro · paper · critique`. [DOI 10.1073/pnas.97.1.28](https://doi.org/10.1073/pnas.97.1.28)
    Two condensed-matter physicists argue that the true theory of everything for everyday matter (the Schrodinger equation) is known yet useless for prediction, and that emergent "protected" behaviour is the real frontier.
 
 <details><summary>Also worth a look (COULD)</summary>

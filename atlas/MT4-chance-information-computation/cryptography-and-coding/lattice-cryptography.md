@@ -8,7 +8,7 @@ _Also known as:_ learning with errors, LWE, fully homomorphic encryption, post-q
 |---|---|---|---|---|
 | technique | active-research | ★★★★☆ | 2005 | Lenstra, Arjen; Lenstra, Hendrik; Lovász, László; Ajtai, Miklós; Regev, Oded; Gentry, Craig |
 
-**Origin work:** [On lattices, learning with errors, random linear codes, and cryptography](https://doi.org/10.1145/1060590.1060603) (Regev, 2005)
+**Origin work:** ✅ [On lattices, learning with errors, random linear codes, and cryptography](https://doi.org/10.1145/1060590.1060603) (Regev, 2005)
 
 ## What it is
 
@@ -30,16 +30,16 @@ _Nothing listed yet._
 
 ## MUST read/watch
 
-1. **On lattices, learning with errors, random linear codes, and cryptography**. Regev, Oded, 2005. _Proceedings of the 37th ACM STOC_. `research · paper · origin`. [DOI 10.1145/1060590.1060603](https://doi.org/10.1145/1060590.1060603)
+1. ✅ **On lattices, learning with errors, random linear codes, and cryptography**. Regev, Oded, 2005. _Proceedings of the 37th ACM STOC_. `research · paper · origin`. [DOI 10.1145/1060590.1060603](https://doi.org/10.1145/1060590.1060603)
    Introduces the Learning With Errors problem, whose hardness rests on lattice problems that seem hard even for quantum computers. It underpins the post-quantum encryption standards NIST adopted in 2024 (Gödel Prize 2018).
-2. **FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard**. National Institute of Standards and Technology, 2024. _NIST_. `grad · survey · milestone`. [DOI 10.6028/nist.fips.203](https://doi.org/10.6028/nist.fips.203)
+2. ✅ **FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard**. National Institute of Standards and Technology, 2024. _NIST_. `grad · survey · milestone`. [DOI 10.6028/nist.fips.203](https://doi.org/10.6028/nist.fips.203)
    The US post-quantum encryption standard (ML-KEM, from the Kyber scheme) built on lattice problems; it marks the start of the world-wide migration away from RSA and elliptic curves.
 
 ## SHOULD read/watch
 
 1. ✅ **Factoring polynomials with rational coefficients**. Lenstra, Arjen K.; Lenstra, Hendrik W.; Lovász, László, 1982. _Mathematische Annalen_. `research · paper · origin`. [DOI 10.1007/bf01457454](https://doi.org/10.1007/bf01457454)
    The LLL algorithm finds short vectors in lattices, breaking several early cryptosystems and later becoming the basic tool of lattice cryptography.
-2. **Fully homomorphic encryption using ideal lattices**. Gentry, Craig, 2009. _Proceedings of the 41st ACM STOC_. `research · paper · milestone`. [DOI 10.1145/1536414.1536440](https://doi.org/10.1145/1536414.1536440)
+2. ✅ **Fully homomorphic encryption using ideal lattices**. Gentry, Craig, 2009. _Proceedings of the 41st ACM STOC_. `research · paper · milestone`. [DOI 10.1145/1536414.1536440](https://doi.org/10.1145/1536414.1536440)
    The first scheme that lets anyone compute on encrypted data without decrypting it, solving a problem open since 1978.
 3. **Introduction to Modern Cryptography**. Katz, Jonathan; Lindell, Yehuda, 2007. _Chapman and Hall/CRC_. `undergrad · textbook · textbook`
    The standard textbook of cryptography as a rigorous science, with precise definitions and proofs of security (3rd ed. 2020 includes post-quantum topics).

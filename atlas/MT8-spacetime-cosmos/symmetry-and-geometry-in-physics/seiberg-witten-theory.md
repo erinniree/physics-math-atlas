@@ -41,12 +41,14 @@ Physically it gave the first exact picture of confinement-like behaviour from mo
 
 ## SHOULD read/watch
 
-1. **Monopoles, Duality and Chiral Symmetry Breaking in N=2 Supersymmetric QCD**. Seiberg, Nathan; Witten, Edward, 1994. _Nuclear Physics B_. `research · paper · milestone`. [link](https://arxiv.org/abs/hep-th/9408099) · [DOI 10.1016/0550-3213(94)90214-3](https://doi.org/10.1016/0550-3213%2894%2990214-3) · [arXiv:hep-th/9408099](https://arxiv.org/abs/hep-th/9408099)
+1. ✅ **Monopoles, Duality and Chiral Symmetry Breaking in N=2 Supersymmetric QCD**. Seiberg, Nathan; Witten, Edward, 1994. _Nuclear Physics B_. `research · paper · milestone`. [link](https://arxiv.org/abs/hep-th/9408099) · [DOI 10.1016/0550-3213(94)90214-3](https://doi.org/10.1016/0550-3213%2894%2990214-3) · [arXiv:hep-th/9408099](https://arxiv.org/abs/hep-th/9408099)
    Extends the Seiberg-Witten solution to theories with quarks.
 2. ✅ **An application of gauge theory to four-dimensional topology**. Donaldson, Simon K., 1983. _Journal of Differential Geometry 18_. `research · paper · origin`. [DOI 10.4310/jdg/1214437665](https://doi.org/10.4310/jdg/1214437665)
    Donaldson used the equations of particle physics (Yang-Mills instantons) as a probe of 4-dimensional shapes and proved that many 4-manifolds that exist topologically can carry no smooth structure. Together with Freedman's work this implies that ordinary 4-dimensional space has 'exotic' smooth versions; Fields Medal 1986.
-3. **Seiberg-Witten Prepotential From Instanton Counting**. Nekrasov, Nikita, 2003. _Advances in Theoretical and Mathematical Physics_. `research · paper · milestone`. [link](https://arxiv.org/abs/hep-th/0206161) · [arXiv:hep-th/0206161](https://arxiv.org/abs/hep-th/0206161)
+3. ✅ **Seiberg-Witten Prepotential From Instanton Counting**. Nekrasov, Nikita, 2003. _Advances in Theoretical and Mathematical Physics_. `research · paper · milestone`. [link](https://arxiv.org/abs/hep-th/0206161) · [arXiv:hep-th/0206161](https://arxiv.org/abs/hep-th/0206161)
    Derives the Seiberg-Witten answer directly by counting instantons, a technique that spread through mathematics and physics.
+4. **Seiberg-Witten Theory, Part 1 - Edward Witten**. Witten, Edward, 2017. _YouTube (Institute for Advanced Study)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=EC1SvnjYWsA)
+   Edward Witten lectures on the 1994 exact solution of N=2 gauge theory via electric-magnetic duality.
 
 ---
 

@@ -45,7 +45,7 @@ Mayer and Jensen's 1949 model (Nobel 1963) showed the dense nucleus has orderly 
    The standard graduate reference on mean-field, pairing and collective theories of nuclei.
 2. **Nuclear Structure (Vol. I: Single-Particle Motion, 1969; Vol. II: Nuclear Deformations, 1975)**. Bohr, Aage; Mottelson, Ben R., 1969. _W. A. Benjamin_. `research · textbook · textbook`
    The monumental treatise by the founders of the collective model, uniting single-particle and collective motion in nuclei.
-3. **22.02 Introduction to Applied Nuclear Physics (Spring 2012)**. MIT Department of Nuclear Science and Engineering, 2012. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/22-02-introduction-to-applied-nuclear-physics-spring-2012/)
+3. ✅ **22.02 Introduction to Applied Nuclear Physics (Spring 2012)**. MIT Department of Nuclear Science and Engineering, 2012. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/22-02-introduction-to-applied-nuclear-physics-spring-2012/)
    Free undergraduate course on nuclear structure, decays and reactions using quantum mechanics.
 
 ---

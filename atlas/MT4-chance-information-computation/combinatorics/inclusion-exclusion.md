@@ -8,7 +8,7 @@ _Also known as:_ sieve principle, Möbius function of a poset
 |---|---|---|---|---|
 | technique | settled | ★★☆☆☆ | 1964 | de Moivre, Abraham; Sylvester, James Joseph; Rota, Gian-Carlo |
 
-**Origin work:** [On the foundations of combinatorial theory I. Theory of Möbius Functions](https://doi.org/10.1007/BF00531932) (Rota, 1964)
+**Origin work:** ✅ [On the foundations of combinatorial theory I. Theory of Möbius Functions](https://doi.org/10.1007/BF00531932) (Rota, 1964)
 
 ## What it is
 
@@ -30,9 +30,9 @@ Inclusion-exclusion solves classic puzzles such as how many ways letters can all
 
 ## MUST read/watch
 
-1. **On the foundations of combinatorial theory I. Theory of Möbius Functions**. Rota, Gian-Carlo, 1964. _Zeitschrift für Wahrscheinlichkeitstheorie_. `research · paper · origin`. [DOI 10.1007/bf00531932](https://doi.org/10.1007/bf00531932)
+1. ✅ **On the foundations of combinatorial theory I. Theory of Möbius Functions**. Rota, Gian-Carlo, 1964. _Zeitschrift für Wahrscheinlichkeitstheorie_. `research · paper · origin`. [DOI 10.1007/bf00531932](https://doi.org/10.1007/bf00531932)
    Unifies many counting tricks, including inclusion-exclusion, through Möbius functions on ordered sets. Often credited with turning combinatorics into a respectable, systematic field (Steele Prize 1988).
-2. **Enumerative Combinatorics, Volume 1 (2nd ed.)**. Stanley, Richard P., 2011. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://math.mit.edu/~rstan/ec/)
+2. 🔗 **Enumerative Combinatorics, Volume 1 (2nd ed.)**. Stanley, Richard P., 2011. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://math.mit.edu/~rstan/ec/)
    The standard graduate reference on counting: generating functions, posets and Möbius inversion, with hundreds of graded exercises (first edition 1986).
 
 ## SHOULD read/watch

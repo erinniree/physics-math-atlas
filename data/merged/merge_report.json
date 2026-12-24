@@ -2,18 +2,6 @@
  "raw_dir": "data/raw",
  "doi_conflicts": [
   {
-   "title": "Compression of Amplified Chirped Optical Pulses",
-   "dois": [
-    "10.1016/0030-4018(85)90120-8",
-    "10.1016/0030-4018(85)90151-8"
-   ],
-   "sources": [
-    "p02-electromagnetism-optics",
-    "p09-atomic-nuclear"
-   ],
-   "resolution": "kept apart; check whether both DOIs are right"
-  },
-  {
    "title": "Nuclear Induction",
    "dois": [
     "10.1103/physrev.69.127",
@@ -24,9 +12,21 @@
     "s1-prizes"
    ],
    "resolution": "kept apart; check whether both DOIs are right"
+  },
+  {
+   "title": "Compression of Amplified Chirped Optical Pulses",
+   "dois": [
+    "10.1016/0030-4018(85)90120-8",
+    "10.1016/0030-4018(85)90151-8"
+   ],
+   "sources": [
+    "p02-electromagnetism-optics",
+    "p09-atomic-nuclear"
+   ],
+   "resolution": "kept apart; check whether both DOIs are right"
   }
  ],
- "resource_duplicates_folded": 901,
+ "resource_duplicates_folded": 992,
  "concept_near_duplicates": [
   {
    "kept": "anomalies",
@@ -85,7 +85,7 @@
  ],
  "unknown_topics": [],
  "dangling_resource_keys": [],
- "links_added_from_resource_concepts": 2304,
+ "links_added_from_resource_concepts": 2950,
  "concepts_with_must_promoted_from_resources": [],
  "prize_concepts_moved": [
   {
@@ -106,7 +106,7 @@
   },
   {
    "concept": "high-energy-neutrino-astronomy",
-   "to": "nuclear-and-radiation"
+   "to": "stars-and-compact-objects"
   },
   {
    "concept": "high-harmonic-generation",
@@ -126,13 +126,17 @@
   }
  ],
  "prize_concepts_left_in_MT9": [],
- "raw_resource_lines": 4271,
- "resources": 3370,
+ "raw_resource_lines": 4659,
+ "resources": 3667,
  "concept_rows": 974,
  "concepts": 916,
  "per_source": {
+  "g1-learning-gaps-math": {
+   "resources": 254,
+   "concepts": 0
+  },
   "g2-learning-gaps-physics": {
-   "resources": 82,
+   "resources": 216,
    "concepts": 0
   },
   "m01-foundations-logic": {
@@ -229,88 +233,88 @@
   }
  },
  "by_priority": {
-  "MUST": 1367,
-  "SHOULD": 1533,
-  "COULD": 470
+  "MUST": 1543,
+  "SHOULD": 1634,
+  "COULD": 490
  },
  "by_type": {
-  "book": 186,
-  "course": 74,
+  "book": 183,
+  "course": 76,
   "critique": 1,
   "dataset": 7,
   "encyclopedia": 185,
   "experiment": 78,
   "historical-text": 212,
-  "lecture-notes": 55,
-  "paper": 1475,
-  "popular-book": 183,
+  "lecture-notes": 60,
+  "paper": 1477,
+  "popular-book": 201,
   "problem-list": 17,
   "software": 7,
-  "survey": 162,
-  "textbook": 563,
-  "video": 165
+  "survey": 225,
+  "textbook": 623,
+  "video": 315
  },
  "by_level": {
-  "grad": 618,
-  "intro": 217,
-  "popular": 399,
-  "research": 1571,
+  "grad": 651,
+  "intro": 249,
+  "popular": 532,
+  "research": 1572,
   "survey": 1,
-  "undergrad": 564
+  "undergrad": 662
  },
  "by_meta_theme": {
   "MT0-origins": {
    "concepts": 69,
    "topics": 2,
-   "resources": 207
+   "resources": 237
   },
   "MT1-number-structure-proof": {
    "concepts": 125,
    "topics": 15,
-   "resources": 568
+   "resources": 640
   },
   "MT2-space-shape": {
    "concepts": 76,
    "topics": 9,
-   "resources": 309
+   "resources": 344
   },
   "MT3-change-continuity": {
    "concepts": 90,
    "topics": 10,
-   "resources": 390
+   "resources": 426
   },
   "MT4-chance-information-computation": {
    "concepts": 80,
    "topics": 10,
-   "resources": 343
+   "resources": 381
   },
   "MT5-motion-fields-forces": {
    "concepts": 84,
    "topics": 8,
-   "resources": 350
+   "resources": 374
   },
   "MT6-energy-heat-many-bodies": {
    "concepts": 105,
    "topics": 8,
-   "resources": 451
+   "resources": 469
   },
   "MT7-quantum-world": {
-   "concepts": 140,
+   "concepts": 139,
    "topics": 12,
-   "resources": 715
+   "resources": 733
   },
   "MT8-spacetime-cosmos": {
-   "concepts": 116,
+   "concepts": 117,
    "topics": 12,
-   "resources": 540
+   "resources": 587
   },
   "MT9-big-picture": {
    "concepts": 31,
    "topics": 3,
-   "resources": 159
+   "resources": 176
   }
  },
- "confirmed_resources": 2852,
+ "confirmed_resources": 3078,
  "dangling_concept_refs": [
   {
    "concept": "bombelli-imaginary-numbers",
@@ -639,13 +643,13 @@
   "radioactivity": 3,
   "cmb-anisotropy": 3,
   "geometric-analysis": 3,
+  "combinatorics": 2,
   "bounded-prime-gaps": 2,
   "finite-simple-groups": 2,
   "differential-topology": 2,
   "donaldson-theory": 2,
   "de-giorgi-nash-moser": 2,
   "conformal-invariance": 2,
-  "combinatorics": 2,
   "quantum-unique-ergodicity": 2,
   "quantum-chaos": 2,
   "photon": 2,

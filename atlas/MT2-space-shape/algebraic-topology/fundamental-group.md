@@ -36,7 +36,7 @@ Introduced by Poincare in 1895, it was the first tool to turn shapes into algebr
 
 ## MUST read/watch
 
-1. **Algebraic Topology**. Hatcher, Allen, 2002. _Cambridge University Press (free online edition)_. `grad · textbook · textbook`. [link](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+1. ✅ **Algebraic Topology**. Hatcher, Allen, 2002. _Cambridge University Press (free online edition)_. `grad · textbook · textbook`. [link](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
    The standard modern textbook of algebraic topology, geometric and picture-rich, covering fundamental group, covering spaces, homology, cohomology and homotopy theory. Legally free online from the author's site, it is where most students first learn the subject.
 2. **Topology (2nd edition)**. Munkres, James R., 2000. _Prentice Hall_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780131816299) · ISBN [9780131816299](https://openlibrary.org/isbn/9780131816299)
    The standard undergraduate course text in point-set topology (open sets, continuity, compactness, connectedness) with an introduction to the fundamental group. Careful and complete; the usual first rigorous encounter with topology.
@@ -45,9 +45,9 @@ Introduced by Poincare in 1895, it was the first tool to turn shapes into algebr
 
 1. 🔒 **Analysis situs**. Poincare, Henri, 1895. _Journal de l'Ecole Polytechnique (2) 1, 1-123_. `grad · historical-text · origin`. [link](https://gallica.bnf.fr/ark:/12148/bpt6k4337198/f7.image)
    The founding paper of algebraic topology: Poincare introduced the fundamental group, Betti numbers (early homology) and the duality named after him, to tell higher-dimensional shapes apart with algebra. Its five supplements culminated in 1904 with the question that became the Poincare conjecture.
-2. **Papers on Topology: Analysis Situs and Its Five Supplements (trans. John Stillwell)**. Poincare, Henri; Stillwell, John, 2010. _American Mathematical Society, History of Mathematics 37_. `grad · book · learning`. [link](https://zbmath.org/5796329) · ISBN [9780821852347](https://openlibrary.org/isbn/9780821852347)
+2. 🔒 **Papers on Topology: Analysis Situs and Its Five Supplements (trans. John Stillwell)**. Poincare, Henri; Stillwell, John, 2010. _American Mathematical Society, History of Mathematics 37_. `grad · book · learning`. [link](https://zbmath.org/5796329) · ISBN [9780821852347](https://openlibrary.org/isbn/9780821852347)
    English translation of Poincare's founding topology papers, including the 1904 fifth supplement that poses the Poincare conjecture, with Stillwell's commentary. The way to read the origin of algebraic topology in the original.
-3. **Introduction to Topological Manifolds (2nd edition)**. Lee, John M., 2011. _Springer, Graduate Texts in Mathematics 202_. `grad · textbook · textbook`. [DOI 10.1007/978-1-4419-7940-7](https://doi.org/10.1007/978-1-4419-7940-7) · ISBN [9781441979391](https://openlibrary.org/isbn/9781441979391)
+3. ✅ **Introduction to Topological Manifolds (2nd edition)**. Lee, John M., 2011. _Springer, Graduate Texts in Mathematics 202_. `grad · textbook · textbook`. [DOI 10.1007/978-1-4419-7940-7](https://doi.org/10.1007/978-1-4419-7940-7) · ISBN [9781441979391](https://openlibrary.org/isbn/9781441979391)
    A gentle bridge from point-set topology to manifolds, classification of surfaces, fundamental group, covering spaces and basic homology. Companion to Lee's smooth manifolds book.
 
 ---

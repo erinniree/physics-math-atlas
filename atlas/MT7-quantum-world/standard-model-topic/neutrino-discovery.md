@@ -34,17 +34,17 @@ Neutrinos interact so weakly that trillions pass through you each second unnotic
    Detected antineutrinos from a nuclear reactor, proving that Pauli's 'undetectable' particle is real 26 years after it was proposed.
 2. ✅ **Versuch einer Theorie der ?-Strahlen. I**. Fermi, Enrico, 1934. _Zeitschrift für Physik_. `research · paper · origin`. [DOI 10.1007/bf01351864](https://doi.org/10.1007/bf01351864)
    Fermi explained radioactive beta decay as a neutron turning into a proton while creating an electron and Pauli's neutrino on the spot, the first theory of the weak force and the first field theory where matter particles are created.
-3. **Fundamentals of Neutrino Physics and Astrophysics**. Giunti, Carlo; Kim, Chung Wook, 2007. _Oxford University Press_. `grad · textbook · textbook`. [DOI 10.1093/acprof:oso/9780198508717.001.0001](https://doi.org/10.1093/acprof:oso/9780198508717.001.0001) · ISBN [9780198508717](https://openlibrary.org/isbn/9780198508717)
+3. ✅ **Fundamentals of Neutrino Physics and Astrophysics**. Giunti, Carlo; Kim, Chung Wook, 2007. _Oxford University Press_. `grad · textbook · textbook`. [DOI 10.1093/acprof:oso/9780198508717.001.0001](https://doi.org/10.1093/acprof:oso/9780198508717.001.0001) · ISBN [9780198508717](https://openlibrary.org/isbn/9780198508717)
    The standard graduate textbook on neutrino physics: masses, mixing, oscillations and their astrophysical roles.
 
 ## SHOULD read/watch
 
 1. ✅ **Observation of High-Energy Neutrino Reactions and the Existence of Two Kinds of Neutrinos**. Danby, G.; Gaillard, J-M.; Goulianos, K. et al., 1962. _Physical Review Letters_. `grad · paper · experiment`. [DOI 10.1103/physrevlett.9.36](https://doi.org/10.1103/physrevlett.9.36)
    Brookhaven's first accelerator neutrino beam showed that the neutrino that goes with the muon is different from the electron's: there are neutrino 'flavours'.
-2. **Observation of tau neutrino interactions**. Kodama, K., 2001. _Physics Letters B_. `research · experiment · milestone`. [link](https://doi.org/10.1016/S0370-2693%2801%2900307-0) · [DOI 10.1016/s0370-2693(01)00307-0](https://doi.org/10.1016/s0370-2693%2801%2900307-0)
+2. ✅ **Observation of tau neutrino interactions**. Kodama, K., 2001. _Physics Letters B_. `research · experiment · milestone`. [link](https://doi.org/10.1016/S0370-2693%2801%2900307-0) · [DOI 10.1016/s0370-2693(01)00307-0](https://doi.org/10.1016/s0370-2693%2801%2900307-0)
    The DONUT experiment observed the tau neutrino directly, the last Standard Model fermion to be seen.
 3. **Neutrino**. Close, Frank, 2010. _Oxford University Press_. `popular · popular-book · learning`
-   A short popular history of the neutrino from Pauli's desperate remedy to oscillations.
+   Short popular history of the neutrino, centred on Davis's solar-neutrino deficit and its resolution by oscillations.
 
 ---
 

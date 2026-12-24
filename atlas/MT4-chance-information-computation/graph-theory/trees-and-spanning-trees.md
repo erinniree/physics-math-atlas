@@ -8,7 +8,7 @@ _Also known as:_ spanning trees, Kirchhoff matrix-tree theorem, Cayley formula
 |---|---|---|---|---|
 | theorem | settled | ★★☆☆☆ | 1847 | Kirchhoff, Gustav; Cayley, Arthur; Prüfer, Heinz |
 
-**Origin work:** [Ueber die Auflösung der Gleichungen, auf welche man bei der Untersuchung der linearen Vertheilung galvanischer Ströme geführt wird](https://doi.org/10.1002/andp.18471481202) (Kirchhoff, 1847)
+**Origin work:** ✅ [Ueber die Auflösung der Gleichungen, auf welche man bei der Untersuchung der linearen Vertheilung galvanischer Ströme geführt wird](https://doi.org/10.1002/andp.18471481202) (Kirchhoff, 1847)
 
 ## What it is
 
@@ -30,18 +30,18 @@ Trees arose from electrical circuits (Kirchhoff, 1847) and from counting chemica
 
 ## MUST read/watch
 
-1. **Ueber die Auflösung der Gleichungen, auf welche man bei der Untersuchung der linearen Vertheilung galvanischer Ströme geführt wird**. Kirchhoff, Gustav, 1847. _Annalen der Physik_. `research · historical-text · origin`. [DOI 10.1002/andp.18471481202](https://doi.org/10.1002/andp.18471481202)
+1. ✅ **Ueber die Auflösung der Gleichungen, auf welche man bei der Untersuchung der linearen Vertheilung galvanischer Ströme geführt wird**. Kirchhoff, Gustav, 1847. _Annalen der Physik_. `research · historical-text · origin`. [DOI 10.1002/andp.18471481202](https://doi.org/10.1002/andp.18471481202)
    While solving electrical circuits, Kirchhoff showed the number of "spanning trees" of a network can be computed from a determinant (the matrix-tree theorem). An early bridge between graphs, linear algebra and physics.
-2. **A theorem on trees**. Cayley, Arthur, 1889. _Quarterly Journal of Pure and Applied Mathematics_. `undergrad · historical-text · origin`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Cayley/)
+2. 🔗 **A theorem on trees**. Cayley, Arthur, 1889. _Quarterly Journal of Pure and Applied Mathematics_. `undergrad · historical-text · origin`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Cayley/)
    States that there are n to the power n minus 2 labelled trees on n points (Cayley's formula), following his 1857 work on counting chemical molecules as trees.
-3. **Proofs from THE BOOK**. Aigner, Martin; Ziegler, Günter M., 1998. _Springer_. `undergrad · book · learning`. [DOI 10.1007/978-3-662-57265-8](https://doi.org/10.1007/978-3-662-57265-8)
+3. ✅ **Proofs from THE BOOK**. Aigner, Martin; Ziegler, Günter M., 1998. _Springer_. `undergrad · book · learning`. [DOI 10.1007/978-3-662-57265-8](https://doi.org/10.1007/978-3-662-57265-8)
    A collection of the most elegant proofs in mathematics, in Erdős's spirit of proofs from "God's book"; heavy on combinatorics and graph theory and accessible to undergraduates.
 
 ## SHOULD read/watch
 
 1. **Graph Theory 1736-1936**. Biggs, Norman L.; Lloyd, E. Keith; Wilson, Robin J., 1976. _Oxford University Press_. `undergrad · book · survey`
    The history of graph theory told through translated original sources, from Euler to König; the source for many origin stories in this map.
-2. **Graph Theory (5th ed.)**. Diestel, Reinhard, 2017. _Springer (Graduate Texts in Mathematics 173; free electronic edition)_. `grad · textbook · textbook`. [link](https://diestel-graph-theory.com/)
+2. ✅ **Graph Theory (5th ed.)**. Diestel, Reinhard, 2017. _Springer (Graduate Texts in Mathematics 173; free electronic edition)_. `grad · textbook · textbook`. [link](https://diestel-graph-theory.com/)
    The standard graduate graph theory text, including the only textbook account of the graph minor theory; a free online edition is available (first edition 1997).
 
 ---

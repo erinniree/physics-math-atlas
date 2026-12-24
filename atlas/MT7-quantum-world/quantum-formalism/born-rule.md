@@ -8,7 +8,7 @@ _Also known as:_ probability interpretation, Born's statistical interpretation
 |---|---|---|---|---|
 | law | settled | ★★★☆☆ | 1926 | Born, Max |
 
-**Origin work:** [Zur Quantenmechanik der Stoßvorgänge](https://doi.org/10.1007/BF01397477) (Born, 1926)
+**Origin work:** ✅ [Zur Quantenmechanik der Stoßvorgänge](https://doi.org/10.1007/BF01397477) (Born, 1926)
 
 ## What it is
 
@@ -32,9 +32,9 @@ It turned quantum mechanics into a theory that predicts probabilities, not certa
 
 ## MUST read/watch
 
-1. **Zur Quantenmechanik der Stoßvorgänge**. Born, Max, 1926. _Zeitschrift für Physik 37, 863-867_. `research · paper · origin`. [DOI 10.1007/bf01397477](https://doi.org/10.1007/bf01397477)
+1. ✅ **Zur Quantenmechanik der Stoßvorgänge**. Born, Max, 1926. _Zeitschrift für Physik 37, 863-867_. `research · paper · origin`. [DOI 10.1007/bf01397477](https://doi.org/10.1007/bf01397477)
    In a paper on collisions Born proposes, in a footnote, that the square of the wave function gives the probability of finding a particle. This turned quantum mechanics into a theory of probabilities (Nobel 1954).
-2. **Introduction to Quantum Mechanics (3rd ed.)**. Griffiths, David J.; Schroeter, Darrell F., 2018. _Cambridge University Press_. `undergrad · textbook · textbook`. [DOI 10.1017/9781316995433](https://doi.org/10.1017/9781316995433) · ISBN [9780131118928](https://openlibrary.org/isbn/9780131118928)
+2. ✅ **Introduction to Quantum Mechanics (3rd ed.)**. Griffiths, David J.; Schroeter, Darrell F., 2018. _Cambridge University Press_. `undergrad · textbook · textbook`. [DOI 10.1017/9781316995433](https://doi.org/10.1017/9781316995433) · ISBN [9780131118928](https://openlibrary.org/isbn/9780131118928)
    The most widely used first course in quantum mechanics: clear, friendly, problem-driven, from the Schrödinger equation through spin, identical particles and approximation methods, ending with a short afterword on Bell and interpretation.
 
 ## SHOULD read/watch
@@ -43,7 +43,7 @@ It turned quantum mechanics into a theory that predicts probabilities, not certa
    Gleason's theorem: in three or more dimensions the only consistent way to assign probabilities to measurement outcomes is the Born rule, a deep justification of quantum probabilities that also implies contextuality.
 2. **The Emergent Multiverse: Quantum Theory according to the Everett Interpretation**. Wallace, David, 2012. _Oxford University Press_. `grad · book · survey`. [link](https://zbmath.org/?q=an:1272.81003) · ISBN [9780199546961](https://openlibrary.org/isbn/9780199546961)
    The most thorough modern defence of many worlds, using decoherence to define the branches and decision theory to explain why the Born-rule probabilities apply.
-3. **Quantum equilibrium and the origin of absolute uncertainty**. Dürr, Detlef; Goldstein, Sheldon; Zanghì, Nino, 1992. _Journal of Statistical Physics 67, 843-907_. `research · paper · milestone`. [DOI 10.1007/bf01049004](https://doi.org/10.1007/bf01049004)
+3. ✅ **Quantum equilibrium and the origin of absolute uncertainty**. Dürr, Detlef; Goldstein, Sheldon; Zanghì, Nino, 1992. _Journal of Statistical Physics 67, 843-907_. `research · paper · milestone`. [DOI 10.1007/bf01049004](https://doi.org/10.1007/bf01049004)
    Shows how the Born rule's probabilities emerge in Bohmian mechanics from a 'quantum equilibrium' of particle positions; the standard modern foundation of the pilot-wave programme.
 4. **The Nobel Prize in Physics 1954 (Born, Bothe)**. Nobel Foundation, 1954. _NobelPrize.org_. `popular · encyclopedia · milestone`. [link](https://www.nobelprize.org/prizes/physics/1954/summary/)
    Born honoured 'for his fundamental research in quantum mechanics, especially for his statistical interpretation of the wavefunction'.

@@ -82,18 +82,18 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
-| 1 | [Euler's Gem: The Polyhedron Formula and the Birth of Topology](https://doi.org/10.1515/9781400838561) — Richeson | 2008 | popular | popular-book | [Euler characteristic and Euler's polyhedron formula](euler-characteristic.md) |
+| 1 | ✅ [Euler's Gem: The Polyhedron Formula and the Birth of Topology](https://doi.org/10.1515/9781400838561) — Richeson | 2008 | popular | popular-book | [Euler characteristic and Euler's polyhedron formula](euler-characteristic.md) |
 | 2 | 🔗 [Elementa doctrinae solidorum (E230)](https://scholarlycommons.pacific.edu/euler-works/230) — Euler | 1758 | intro | historical-text | [Euler characteristic and Euler's polyhedron formula](euler-characteristic.md) |
-| 3 | [The Shape of Space (2nd edition)](https://zbmath.org/1676807) — Weeks | 2002 | intro | popular-book | [Topology](topology.md) |
+| 3 | 🔒 [The Shape of Space (2nd edition)](https://zbmath.org/1676807) — Weeks | 2002 | intro | popular-book | [Topology](topology.md) |
 | 4 | ✅ [Topology from the Differentiable Viewpoint](https://zbmath.org/1950480) — Milnor | 1965 | undergrad | textbook | [Brouwer fixed-point theorem](brouwer-fixed-point-theorem.md) |
 | 5 | [Topology (2nd edition)](https://openlibrary.org/isbn/9780131816299) — Munkres | 2000 | undergrad | textbook | [Topology](topology.md), [Fundamental group](fundamental-group.md) |
 | 6 | 🔒 [Analysis situs](https://gallica.bnf.fr/ark:/12148/bpt6k4337198/f7.image) — Poincare | 1895 | grad | historical-text | [Algebraic topology](algebraic-topology.md) |
 | 7 | [K-Theory](https://openlibrary.org/works/OL4475226W) — Atiyah | 1967 | grad | textbook | [Topological K-theory and Bott periodicity](k-theory-bott-periodicity.md) |
 | 8 | 🔒 [Differential Forms in Algebraic Topology](https://zbmath.org/3782042) — Bott and Tu | 1982 | grad | textbook | [Homology and cohomology](homology-cohomology.md) |
-| 9 | [Algebraic Topology](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html) — Hatcher | 2002 | grad | textbook | [Algebraic topology](algebraic-topology.md), [Fundamental group](fundamental-group.md), [Homology and cohomology](homology-cohomology.md) |
-| 10 | [Uber Abbildung von Mannigfaltigkeiten](https://doi.org/10.1007/BF01456931) — Brouwer | 1911 | research | paper | [Brouwer fixed-point theorem](brouwer-fixed-point-theorem.md) |
+| 9 | ✅ [Algebraic Topology](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html) — Hatcher | 2002 | grad | textbook | [Algebraic topology](algebraic-topology.md), [Fundamental group](fundamental-group.md), [Homology and cohomology](homology-cohomology.md) |
+| 10 | ✅ [Uber Abbildung von Mannigfaltigkeiten](https://doi.org/10.1007/BF01456931) — Brouwer | 1911 | research | paper | [Brouwer fixed-point theorem](brouwer-fixed-point-theorem.md) |
 | 11 | ✅ [Homologie singuliere des espaces fibres](https://doi.org/10.2307/1969485) — Serre | 1951 | research | paper | [Homotopy groups and homotopy groups of spheres](homotopy-groups.md) |
-| 12 | [The Stable Homotopy of the Classical Groups](https://doi.org/10.2307/1970106) — Bott | 1959 | research | paper | [Topological K-theory and Bott periodicity](k-theory-bott-periodicity.md) |
+| 12 | ✅ [The Stable Homotopy of the Classical Groups](https://doi.org/10.2307/1970106) — Bott | 1959 | research | paper | [Topological K-theory and Bott periodicity](k-theory-bott-periodicity.md) |
 
 ## Concepts
 
@@ -105,7 +105,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | [Fundamental group](fundamental-group.md) | structure | 1895 | ★★★☆☆ | settled | 2 | 3 |
 | [Homology and cohomology](homology-cohomology.md) | technique | 1895 | ★★★★☆ | settled | 2 | 6 |
 | [Brouwer fixed-point theorem](brouwer-fixed-point-theorem.md) | theorem | 1911 | ★★★☆☆ | settled | 2 | 2 |
-| [Homotopy groups and homotopy groups of spheres](homotopy-groups.md) | structure | 1935 | ★★★★★ | active-research | 2 | 3 |
-| [Topological K-theory and Bott periodicity](k-theory-bott-periodicity.md) | theorem | 1959 | ★★★★★ | settled | 2 | 2 |
+| [Homotopy groups and homotopy groups of spheres](homotopy-groups.md) | structure | 1935 | ★★★★★ | active-research | 2 | 4 |
+| [Topological K-theory and Bott periodicity](k-theory-bott-periodicity.md) | theorem | 1959 | ★★★★★ | settled | 2 | 5 |
 
 **Badges.** ✅ verified: an outside database (Crossref, OpenAlex, arXiv, Open Library, YouTube) or the page itself confirmed the title · 🔗 reachable: the link opens but the title was not machine-confirmed · 🔒 the site refuses automated checks, open it yourself · ⚠️ unverified: treat as a lead, not a citation · no badge: not checked yet (or the check services did not answer; rerun `tools/verify.py --retry-failed`).

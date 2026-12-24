@@ -8,7 +8,7 @@ _Also known as:_ negative index materials, perfect lens, invisibility cloak
 |---|---|---|---|---|
 | structure | active-research | ★★★★☆ | 2000 | Veselago, Victor; Pendry, John; Smith, David |
 
-**Origin work:** [Negative Refraction Makes a Perfect Lens](https://doi.org/10.1103/PhysRevLett.85.3966) (Pendry, 2000)
+**Origin work:** ✅ [Negative Refraction Makes a Perfect Lens](https://doi.org/10.1103/PhysRevLett.85.3966) (Pendry, 2000)
 
 ## What it is
 
@@ -32,19 +32,21 @@ Veselago's 1968 idea was revived by Pendry and Smith around 2000, launching a la
 
 ## MUST read/watch
 
-1. **Negative Refraction Makes a Perfect Lens**. Pendry, John B., 2000. _Physical Review Letters_. `research · paper · milestone`. [DOI 10.1103/physrevlett.85.3966](https://doi.org/10.1103/physrevlett.85.3966)
+1. ✅ **Negative Refraction Makes a Perfect Lens**. Pendry, John B., 2000. _Physical Review Letters_. `research · paper · milestone`. [DOI 10.1103/physrevlett.85.3966](https://doi.org/10.1103/physrevlett.85.3966)
    Shows that a slab of material with negative refractive index could focus light below the usual diffraction limit, igniting the field of metamaterials.
-2. **Controlling Electromagnetic Fields**. Pendry, John B.; Schurig, David; Smith, David R., 2006. _Science_. `research · paper · origin`. [DOI 10.1126/science.1125907](https://doi.org/10.1126/science.1125907)
+2. ✅ **Controlling Electromagnetic Fields**. Pendry, John B.; Schurig, David; Smith, David R., 2006. _Science_. `research · paper · origin`. [DOI 10.1126/science.1125907](https://doi.org/10.1126/science.1125907)
    Introduces transformation optics: design a material so light follows any chosen path, for example around a hidden region, giving the recipe for an 'invisibility cloak'.
 
 ## SHOULD read/watch
 
-1. **The Electrodynamics of Substances with Simultaneously Negative Values of epsilon and mu**. Veselago, Victor G., 1968. _Soviet Physics Uspekhi_. `research · paper · origin`. [DOI 10.1070/pu1968v010n04abeh003699](https://doi.org/10.1070/pu1968v010n04abeh003699)
+1. ✅ **The Electrodynamics of Substances with Simultaneously Negative Values of epsilon and mu**. Veselago, Victor G., 1968. _Soviet Physics Uspekhi_. `research · paper · origin`. [DOI 10.1070/pu1968v010n04abeh003699](https://doi.org/10.1070/pu1968v010n04abeh003699)
    Theoretical prediction that a material with negative electric and magnetic response would bend light the 'wrong' way (negative refraction); ignored for 30 years until metamaterials made it real.
-2. **Composite Medium with Simultaneously Negative Permeability and Permittivity**. Smith, David R.; Padilla, Willie J.; Vier, D. C. et al., 2000. _Physical Review Letters_. `research · paper · milestone`. [DOI 10.1103/physrevlett.84.4184](https://doi.org/10.1103/physrevlett.84.4184)
+2. ✅ **Composite Medium with Simultaneously Negative Permeability and Permittivity**. Smith, David R.; Padilla, Willie J.; Vier, D. C. et al., 2000. _Physical Review Letters_. `research · paper · milestone`. [DOI 10.1103/physrevlett.84.4184](https://doi.org/10.1103/physrevlett.84.4184)
    First engineered material (tiny wire and ring circuits) that behaves as if both its electric and magnetic responses are negative, at microwave frequencies.
-3. **Metamaterial Electromagnetic Cloak at Microwave Frequencies**. Schurig, David; Mock, J. J.; Justice, B. J. et al., 2006. _Science_. `research · experiment · milestone`. [DOI 10.1126/science.1133628](https://doi.org/10.1126/science.1133628)
+3. ✅ **Metamaterial Electromagnetic Cloak at Microwave Frequencies**. Schurig, David; Mock, J. J.; Justice, B. J. et al., 2006. _Science_. `research · experiment · milestone`. [DOI 10.1126/science.1133628](https://doi.org/10.1126/science.1133628)
    First demonstration of a working (microwave, two-dimensional) cloak built from metamaterials.
+4. **Meta-Materials: Invisibility Cloaks, Superlenses, And Earthquake Protection**. Sabine Hossenfelder, 2022. _YouTube (Sabine Hossenfelder)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=iNugreoNuo0)
+   Popular explanation of engineered materials with negative refraction, superlenses and transformation-optics cloaks.
 
 ---
 

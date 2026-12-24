@@ -36,7 +36,7 @@ This showed that infinity comes in different sizes, an idea once thought absurd.
    Cantor proves that the algebraic numbers can be listed one by one but the real numbers cannot, so there are different sizes of infinity. This short paper is the birth certificate of set theory.
 2. 🔒 **Über eine elementare Frage der Mannigfaltigkeitslehre**. Cantor, Georg, 1891. _Jahresbericht der Deutschen Mathematiker-Vereinigung 1_. `undergrad · paper · origin`. [link](https://eudml.org/doc/144383)
    The diagonal argument: any list of infinite sequences misses one, so the reals are uncountable and every set has more subsets than elements. The same trick powers Russell, Gödel and Turing.
-3. **Math’s Fundamental Flaw**. Veritasium (Muller, Derek), 2021. _YouTube_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=HeQX2HjkcNo)
+3. ✅ **Math’s Fundamental Flaw**. Veritasium (Muller, Derek), 2021. _YouTube_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=HeQX2HjkcNo)
    A 34-minute story of Cantor, Hilbert, Gödel and Turing: how the dream of a complete, consistent, decidable mathematics collapsed, told with excellent visuals.
 
 ## SHOULD read/watch

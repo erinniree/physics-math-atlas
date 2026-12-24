@@ -44,6 +44,12 @@ It is the mathematics of rare events, used in insurance, queueing networks, comm
    Large deviations theory: how likely rare events are, decaying exponentially; a unifying tool in probability and statistical physics.
 2. **Elements of Information Theory**. Cover, Thomas M.; Thomas, Joy A., 1991. _Wiley_. `grad · textbook · textbook`. [link](https://archive.org/details/elementsofinform0000cove) · ISBN [9780471062592](https://openlibrary.org/isbn/9780471062592)
    The standard textbook of information theory: entropy, data compression, channel capacity, rate-distortion, network information theory and links to statistics and gambling.
+3. **At the Far Ends of a New Universal Law**. Natalie Wolchover, 2014. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/beyond-the-bell-curve-a-new-universal-law-20141015/)
+   A popular account of the Tracy-Widom distribution from random matrix theory and why it turns up in many unrelated systems, including the shape of its rare-event tails.
+4. **The large deviation approach to statistical mechanics**. Touchette, Hugo, 2008. _arXiv (Physics Reports 478, 2009)_. `grad · survey · learning`. [link](https://arxiv.org/abs/0804.0327) · [arXiv:0804.0327](https://arxiv.org/abs/0804.0327)
+   A widely read tutorial review of large deviation theory, the mathematics of exponentially rare events, and how it gives entropy and free energy a probabilistic meaning.
+5. **A Gentle Introduction to Large Deviations (Lecture 1) by Parthanil Roy**. Roy, Parthanil, 2026. _International Centre for Theoretical Sciences (YouTube)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=OgUvtgF-DrQ)
+   First of an introductory lecture series on large deviations, starting from coin tossing and Cramér's theorem.
 
 ---
 

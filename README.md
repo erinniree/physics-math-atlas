@@ -10,8 +10,8 @@ and a list of **MUST** and **SHOULD** readings and videos.
 | | |
 |---|---|
 | **Ideas (focal points)** | 916 concepts in 89 topics and 10 meta-themes |
-| **Works** | 3370 papers, books, historical texts, courses, lecture notes and videos (1367 marked MUST) |
-| **Links between ideas** | 2028 "builds on" links |
+| **Works** | 3667 papers, books, historical texts, courses, lecture notes and videos (1543 marked MUST) |
+| **Links between ideas** | 3423 "builds on" and "leads to" links |
 | **Time span** | about 1800 BCE (Babylonian tablets) to December 2026 |
 
 **Where to go:**
@@ -190,8 +190,9 @@ its cache). To add knowledge, add lines to a file in `data/raw/` following
 
 ## Honest limits
 
-- **Verification is partial.** 830 of the 3370 works have an independent verification result so far;
-  the public databases throttled requests during the build. Separately, researchers marked 2852 works as
+- **Verification is partial.** An independent checker matched 2135 of the 3667 works against Crossref, OpenAlex, arXiv,
+  Open Library or YouTube, and found the link working for 143 more. The rest could not be checked yet
+  because the public databases throttled requests during the build. Separately, researchers marked 3078 works as
   *confirmed* (seen in a database or on the publisher's page during research). Run `verify.py` to continue.
 - **Old books are hardest to check.** Many classics have no DOI and many editions; their locator is a
   translation ISBN, archive.org or a library record, or is left empty rather than guessed.

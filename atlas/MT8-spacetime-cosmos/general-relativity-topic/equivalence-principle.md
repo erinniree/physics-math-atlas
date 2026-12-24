@@ -33,7 +33,7 @@ This 1907 insight was the seed of general relativity. It predicted that gravity 
 
 1. **Über das Relativitätsprinzip und die aus demselben gezogenen Folgerungen**. Einstein, Albert, 1907. _Jahrbuch der Radioaktivität und Elektronik 4, 411-462_. `grad · paper · origin`
    A review of special relativity whose final section introduces the equivalence principle (Einstein's 'happiest thought': a falling person feels no gravity) and predicts that gravity slows clocks and bends light.
-2. **The Confrontation between General Relativity and Experiment**. Will, Clifford M., 2014. _Living Reviews in Relativity 17, 4_. `grad · survey · survey`. [DOI 10.12942/lrr-2014-4](https://doi.org/10.12942/lrr-2014-4) · [arXiv:1403.7377](https://arxiv.org/abs/1403.7377)
+2. ✅ **The Confrontation between General Relativity and Experiment**. Will, Clifford M., 2014. _Living Reviews in Relativity 17, 4_. `grad · survey · survey`. [DOI 10.12942/lrr-2014-4](https://doi.org/10.12942/lrr-2014-4) · [arXiv:1403.7377](https://arxiv.org/abs/1403.7377)
    The standard review of every experimental test of GR, organised by the parametrized post-Newtonian (PPN) framework; shows GR has passed every test so far.
 3. **Gravity: An Introduction to Einstein's General Relativity**. Hartle, James B., 2003. _Addison-Wesley_. `undergrad · textbook · textbook`. ISBN [9780805386622](https://openlibrary.org/isbn/9780805386622)
    The 'physics first' undergraduate textbook: starts with what curved spacetime predicts (GPS, orbits, black holes) before the full mathematics.
@@ -42,11 +42,11 @@ This 1907 insight was the seed of general relativity. It predicted that gravity 
 
 1. **Beiträge zum Gesetze der Proportionalität von Trägheit und Gravität**. Eötvös, Roland v.; Pekár, Desiderius; Fekete, Eugen, 1922. _Annalen der Physik 373(9), 11-66_. `research · experiment · milestone`. [DOI 10.1002/andp.19223730903](https://doi.org/10.1002/andp.19223730903)
    The Eötvös torsion-balance experiments (done 1906-1909) showed different materials fall alike to a few parts in a billion, the experimental bedrock of the equivalence principle for decades.
-2. **Über den Einfluß der Schwerkraft auf die Ausbreitung des Lichtes (On the Influence of Gravitation on the Propagation of Light)**. Einstein, Albert, 1911. _Annalen der Physik 340(10), 898-908_. `grad · paper · origin`. [DOI 10.1002/andp.19113401005](https://doi.org/10.1002/andp.19113401005)
+2. ✅ **Über den Einfluß der Schwerkraft auf die Ausbreitung des Lichtes (On the Influence of Gravitation on the Propagation of Light)**. Einstein, Albert, 1911. _Annalen der Physik 340(10), 898-908_. `grad · paper · origin`. [DOI 10.1002/andp.19113401005](https://doi.org/10.1002/andp.19113401005)
    Uses the equivalence principle to predict gravitational redshift and the bending of starlight by the Sun (at half the value full GR later gave), proposing eclipse tests.
-3. **MICROSCOPE Mission: First Results of a Space Test of the Equivalence Principle**. Touboul, Pierre; Métris, Gilles, 2017. _Physical Review Letters 119, 231101_. `undergrad · experiment · milestone`. [DOI 10.1103/physrevlett.119.231101](https://doi.org/10.1103/physrevlett.119.231101)
+3. ✅ **MICROSCOPE Mission: First Results of a Space Test of the Equivalence Principle**. Touboul, Pierre; Métris, Gilles, 2017. _Physical Review Letters 119, 231101_. `undergrad · experiment · milestone`. [DOI 10.1103/physrevlett.119.231101](https://doi.org/10.1103/physrevlett.119.231101)
    A satellite checked that titanium and platinum fall exactly alike to about one part in 10^14, the best test of the equivalence principle at the time.
-4. **MICROSCOPE Mission: Final Results of the Test of the Equivalence Principle**. Touboul, Pierre; Métris, Gilles, 2022. _Physical Review Letters 129, 121102_. `undergrad · experiment · milestone`. [DOI 10.1103/physrevlett.129.121102](https://doi.org/10.1103/physrevlett.129.121102)
+4. ✅ **MICROSCOPE Mission: Final Results of the Test of the Equivalence Principle**. Touboul, Pierre; Métris, Gilles, 2022. _Physical Review Letters 129, 121102_. `undergrad · experiment · milestone`. [DOI 10.1103/physrevlett.129.121102](https://doi.org/10.1103/physrevlett.129.121102)
    Final MICROSCOPE result: no violation of the equivalence principle at about one part in 10^15.
 5. **Progress in Lunar Laser Ranging Tests of Relativistic Gravity**. Williams, James G.; Turyshev, Slava G.; Boggs, Dale H., 2004. _Physical Review Letters 93, 261101_. `research · experiment · milestone`. [DOI 10.1103/physrevlett.93.261101](https://doi.org/10.1103/physrevlett.93.261101)
    Bouncing lasers off mirrors left on the Moon by Apollo tests the equivalence principle for whole planets and constrains changes in gravity's strength.
@@ -62,7 +62,7 @@ This 1907 insight was the seed of general relativity. It predicted that gravity 
    A careful, physically insightful textbook covering all of relativity, by the physicist who coined 'event horizon'.
 11. **General Relativity: The Theoretical Minimum**. Susskind, Leonard; Cabannes, Andre, 2023. _Basic Books_. `intro · textbook · learning`. ISBN [9781541601772](https://openlibrary.org/isbn/9781541601772)
    Book version of Susskind's Stanford lectures: the minimum mathematics needed to really understand GR, aimed at motivated non-specialists.
-12. **General Relativity (Stanford Continuing Studies, The Theoretical Minimum)**. Susskind, Leonard, 2012. _Stanford University / YouTube_. `intro · video · learning`. [link](https://theoreticalminimum.com/node/469)
+12. 🔗 **General Relativity (Stanford Continuing Studies, The Theoretical Minimum)**. Susskind, Leonard, 2012. _Stanford University / YouTube_. `intro · video · learning`. [link](https://theoreticalminimum.com/node/469)
    Ten recorded lectures that build GR from the equivalence principle for an adult evening-class audience.
 13. **Equivalence Principle for Massive Bodies. II. Theory**. Nordtvedt, Kenneth, 1968. _Physical Review 169, 1017-1025_. `research · paper · origin`. [DOI 10.1103/physrev.169.1017](https://doi.org/10.1103/physrev.169.1017)
    Asks whether a body's own gravitational energy falls like ordinary mass (the Nordtvedt effect); in GR it does, which lunar laser ranging confirms. A founding paper of systematic tests of gravity theories.

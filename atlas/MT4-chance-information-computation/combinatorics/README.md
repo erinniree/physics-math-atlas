@@ -85,19 +85,19 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 4 | ✅ [The Theory of Partitions](https://doi.org/10.1017/CBO9780511608650) — Andrews | 1976 | grad | textbook | [Integer partitions](integer-partitions.md) |
 | 5 | Ramsey Theory — Graham et al. | 1980 | grad | textbook | [Ramsey theory](ramsey-theory.md) |
 | 6 | The Probabilistic Method — Alon and Spencer | 1992 | grad | textbook | [Extremal combinatorics](extremal-combinatorics.md), [The probabilistic method](probabilistic-method.md) |
-| 7 | [Additive Combinatorics](https://doi.org/10.1017/CBO9780511755149) — Tao and Vu | 2006 | grad | textbook | [Szemerédi's theorem and the regularity lemma](szemeredi-theorem.md), [Additive combinatorics](additive-combinatorics.md) |
-| 8 | [Analytic Combinatorics](https://algo.inria.fr/flajolet/Publications/book.pdf) — Flajolet and Sedgewick | 2009 | grad | textbook | [Generating functions and analytic combinatorics](generating-functions.md) |
-| 9 | [Enumerative Combinatorics, Volume 1 (2nd ed.)](https://math.mit.edu/~rstan/ec/) — Stanley | 2011 | grad | textbook | [Generating functions and analytic combinatorics](generating-functions.md), [Inclusion-exclusion and Möbius inversion](inclusion-exclusion.md) |
+| 7 | ✅ [Additive Combinatorics](https://doi.org/10.1017/CBO9780511755149) — Tao and Vu | 2006 | grad | textbook | [Szemerédi's theorem and the regularity lemma](szemeredi-theorem.md), [Additive combinatorics](additive-combinatorics.md) |
+| 8 | 🔗 [Analytic Combinatorics](https://algo.inria.fr/flajolet/Publications/book.pdf) — Flajolet and Sedgewick | 2009 | grad | textbook | [Generating functions and analytic combinatorics](generating-functions.md) |
+| 9 | 🔗 [Enumerative Combinatorics, Volume 1 (2nd ed.)](https://math.mit.edu/~rstan/ec/) — Stanley | 2011 | grad | textbook | [Generating functions and analytic combinatorics](generating-functions.md), [Inclusion-exclusion and Möbius inversion](inclusion-exclusion.md) |
 | 10 | Extremal Combinatorics: With Applications in Computer Science (2nd ed.) — Jukna | 2011 | grad | textbook | [Extremal combinatorics](extremal-combinatorics.md) |
 | 11 | Polynomial Methods in Combinatorics — Guth | 2016 | grad | textbook | [The cap set problem and the polynomial method](cap-set-problem.md) |
 | 12 | ✅ [Asymptotic formulae in combinatory analysis](https://doi.org/10.1112/plms/s2-17.1.75) — Hardy and Ramanujan | 1918 | research | paper | [Integer partitions](integer-partitions.md) |
 | 13 | ✅ [On a Problem of Formal Logic](https://doi.org/10.1112/plms/s2-30.1.264) — Ramsey | 1930 | research | paper | [Ramsey theory](ramsey-theory.md) |
 | 14 | ✅ [Some remarks on the theory of graphs](https://doi.org/10.1090/S0002-9904-1947-08785-1) — Erdős | 1947 | research | paper | [The probabilistic method](probabilistic-method.md) |
-| 15 | [On the foundations of combinatorial theory I. Theory of Möbius Functions](https://doi.org/10.1007/BF00531932) — Rota | 1964 | research | paper | [Inclusion-exclusion and Möbius inversion](inclusion-exclusion.md) |
+| 15 | ✅ [On the foundations of combinatorial theory I. Theory of Möbius Functions](https://doi.org/10.1007/BF00531932) — Rota | 1964 | research | paper | [Inclusion-exclusion and Möbius inversion](inclusion-exclusion.md) |
 | 16 | ✅ [On sets of integers containing no k elements in arithmetic progression](https://doi.org/10.4064/aa-27-1-199-245) — Szemerédi | 1975 | research | paper | [Szemerédi's theorem and the regularity lemma](szemeredi-theorem.md) |
-| 17 | [The primes contain arbitrarily long arithmetic progressions](https://doi.org/10.4007/annals.2008.167.481) — Green and Tao | 2008 | research | paper | [Szemerédi's theorem and the regularity lemma](szemeredi-theorem.md), [Additive combinatorics](additive-combinatorics.md) |
-| 18 | [On large subsets of F_q^n with no three-term arithmetic progression](https://doi.org/10.4007/annals.2017.185.1.8) — Ellenberg and Gijswijt | 2017 | research | paper | [The cap set problem and the polynomial method](cap-set-problem.md) |
-| 19 | [An exponential improvement for diagonal Ramsey](https://doi.org/10.48550/arXiv.2303.09521) — Campos et al. | 2023 | research | paper | [Ramsey theory](ramsey-theory.md) |
+| 17 | ✅ [The primes contain arbitrarily long arithmetic progressions](https://doi.org/10.4007/annals.2008.167.481) — Green and Tao | 2008 | research | paper | [Szemerédi's theorem and the regularity lemma](szemeredi-theorem.md), [Additive combinatorics](additive-combinatorics.md) |
+| 18 | ✅ [On large subsets of F_q^n with no three-term arithmetic progression](https://doi.org/10.4007/annals.2017.185.1.8) — Ellenberg and Gijswijt | 2017 | research | paper | [The cap set problem and the polynomial method](cap-set-problem.md) |
+| 19 | ✅ [An exponential improvement for diagonal Ramsey](https://doi.org/10.48550/arXiv.2303.09521) — Campos et al. | 2023 | research | paper | [Ramsey theory](ramsey-theory.md) |
 
 ## Concepts
 
@@ -110,8 +110,8 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | [Ramsey theory](ramsey-theory.md) | theory | 1930 | ★★★☆☆ | active-research | 3 | 6 |
 | [The probabilistic method](probabilistic-method.md) | technique | 1947 | ★★★☆☆ | settled | 2 | 4 |
 | [Inclusion-exclusion and Möbius inversion](inclusion-exclusion.md) | technique | 1964 | ★★☆☆☆ | settled | 2 | 2 |
-| [Szemerédi's theorem and the regularity lemma](szemeredi-theorem.md) | theorem | 1975 | ★★★★☆ | settled | 3 | 3 |
-| [Additive combinatorics](additive-combinatorics.md) | theory | 2001 | ★★★★☆ | active-research | 2 | 4 |
-| [The cap set problem and the polynomial method](cap-set-problem.md) | problem | 2016 | ★★★★☆ | settled | 2 | 1 |
+| [Szemerédi's theorem and the regularity lemma](szemeredi-theorem.md) | theorem | 1975 | ★★★★☆ | settled | 3 | 7 |
+| [Additive combinatorics](additive-combinatorics.md) | theory | 2001 | ★★★★☆ | active-research | 2 | 8 |
+| [The cap set problem and the polynomial method](cap-set-problem.md) | problem | 2016 | ★★★★☆ | settled | 2 | 3 |
 
 **Badges.** ✅ verified: an outside database (Crossref, OpenAlex, arXiv, Open Library, YouTube) or the page itself confirmed the title · 🔗 reachable: the link opens but the title was not machine-confirmed · 🔒 the site refuses automated checks, open it yourself · ⚠️ unverified: treat as a lead, not a citation · no badge: not checked yet (or the check services did not answer; rerun `tools/verify.py --retry-failed`).

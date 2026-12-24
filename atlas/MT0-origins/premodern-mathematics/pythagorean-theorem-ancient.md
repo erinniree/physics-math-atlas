@@ -35,24 +35,24 @@ It is the link between length and area that makes distance measurable, and it is
 
 1. ✅ **The Thirteen Books of Euclid's Elements (tr. T. L. Heath)**. Euclid; Heath, Thomas Little, 300 BCE. _Dover (reprint of Cambridge University Press 1908/1926)_. `undergrad · historical-text · origin`. [link](https://archive.org/details/bub_gb_UhgPAAAAIAAJ) · ISBN [9780486600888](https://openlibrary.org/isbn/9780486600888)
    The most influential mathematics book ever written: starting from a handful of definitions and five postulates, it proves 465 propositions of plane and solid geometry and number theory. It set the template of definition, axiom, theorem and proof that all later mathematics follows.
-2. **MacTutor History of Mathematics: Pythagoras's theorem in Babylonian mathematics**. O'Connor, John J.; Robertson, Edmund F., 2000. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/Babylonian_Pythagoras/)
+2. ✅ **MacTutor History of Mathematics: Pythagoras's theorem in Babylonian mathematics**. O'Connor, John J.; Robertson, Edmund F., 2000. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/Babylonian_Pythagoras/)
    Explains the tablets Plimpton 322 and YBC 7289 (a square root of two correct to about six decimal places) and what they show about Babylonian knowledge of right triangles.
 3. ✅ **Mathematics and Its History**. Stillwell, John, 1989. _Springer, Undergraduate Texts in Mathematics (2nd ed. 2002, 3rd ed. 2010)_. `undergrad · book · learning`. [link](https://zbmath.org/1683527) · [DOI 10.1007/978-1-4419-6053-5](https://doi.org/10.1007/978-1-4419-6053-5) · ISBN [9780387953366](https://openlibrary.org/isbn/9780387953366)
-   Textbook that teaches real mathematics through its history, starting from Pythagorean triples, Greek geometry and Diophantus and moving to modern topics; ideal for a learner who wants to do the maths, not only read about it.
+   A history told through the mathematics itself: Greek exhaustion and Eudoxus, Pell's equation in Greece and India, cubic equations, the birth of calculus from tangent and area problems, elliptic and abelian integrals, and the later push for rigour.
 
 ## SHOULD read/watch
 
-1. **MacTutor History of Mathematics: The Indian Sulbasutras**. O'Connor, John J.; Robertson, Edmund F., 2000. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_sulbasutras/)
+1. ✅ **MacTutor History of Mathematics: The Indian Sulbasutras**. O'Connor, John J.; Robertson, Edmund F., 2000. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_sulbasutras/)
    Explains the geometry of the Vedic altar-building manuals of Baudhayana, Apastamba and Katyayana, including their statement of the Pythagorean theorem and their value for the square root of two.
-2. **MacTutor History of Mathematics: Pythagoras of Samos**. O'Connor, John J.; Robertson, Edmund F., 1999. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Pythagoras/)
+2. ✅ **MacTutor History of Mathematics: Pythagoras of Samos**. O'Connor, John J.; Robertson, Edmund F., 1999. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Pythagoras/)
    Pythagoras and his school: number as the basis of the world, music ratios and the theorem that bears his name.
-3. **Geometry and Algebra in Ancient Civilizations**. van der Waerden, B. L., 1983. _Springer_. `research · book · survey`. [link](https://archive.org/details/geometryalgebrai0000waer)
+3. ✅ **Geometry and Algebra in Ancient Civilizations**. van der Waerden, B. L., 1983. _Springer_. `research · book · survey`. [link](https://archive.org/details/geometryalgebrai0000waer)
    Argues for a common Neolithic source of the Pythagorean theorem and related algebra found in Babylon, India, China and Greece; influential and debated.
-4. **Stanford Encyclopedia of Philosophy: Pythagoreanism**. Huffman, Carl, 2006. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/pythagoreanism/)
+4. ✅ **Stanford Encyclopedia of Philosophy: Pythagoreanism**. Huffman, Carl, 2006. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/pythagoreanism/)
    What is and is not known about Pythagorean number philosophy and mathematics, including the incommensurability story.
-5. **MathHistory: A course in the History of Mathematics (YouTube lecture series)**. Wildberger, N. J., 2011. _UNSW / YouTube_. `undergrad · video · learning`. [link](https://www.youtube.com/playlist?list=PL55C7C83781CF4316)
+5. ⚠️ **MathHistory: A course in the History of Mathematics (YouTube lecture series)**. Wildberger, N. J., 2011. _UNSW / YouTube_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=dW8Cy6WrO94)
    About 40 university lectures that follow Stillwell's Mathematics and Its History, working through the actual mathematics of Pythagoras, Greek infinity, Asian number theory, cubic equations, analytic geometry and mechanics; idiosyncratic views in places.
-6. **On the Sulvasutras**. Thibaut, George, 1875. _Journal of the Asiatic Society of Bengal_. `research · historical-text · origin`. [link](https://archive.org/details/biostor-281230)
+6. 🔗 **On the Sulvasutras**. Thibaut, George, 1875. _Journal of the Asiatic Society of Bengal_. `research · historical-text · origin`. [link](https://archive.org/details/biostor-281230)
    The first Western study and partial translation of the Sulba Sutras, Vedic manuals for building fire altars that state the Pythagorean theorem and a very close value for the square root of two.
 
 ---

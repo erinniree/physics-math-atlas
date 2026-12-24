@@ -8,7 +8,7 @@ _Also known as:_ Abraham-Lorentz force, Abraham-Lorentz-Dirac equation, self-ene
 |---|---|---|---|---|
 | problem | active-research | ★★★★☆ | 1902 | Abraham, Max; Lorentz, Hendrik; Dirac, Paul; Wheeler, John; Feynman, Richard |
 
-**Origin work:** [Prinzipien der Dynamik des Elektrons](https://doi.org/10.1002/andp.19023150105) (Abraham, 1902)
+**Origin work:** ✅ [Prinzipien der Dynamik des Elektrons](https://doi.org/10.1002/andp.19023150105) (Abraham, 1902)
 
 ## What it is
 
@@ -37,9 +37,9 @@ This long-standing inconsistency of classical electrodynamics (Abraham 1903, Lor
 
 ## SHOULD read/watch
 
-1. **Prinzipien der Dynamik des Elektrons**. Abraham, Max, 1902. _Annalen der Physik_. `research · paper · origin`. [DOI 10.1002/andp.19023150105](https://doi.org/10.1002/andp.19023150105)
+1. ✅ **Prinzipien der Dynamik des Elektrons**. Abraham, Max, 1902. _Annalen der Physik_. `research · paper · origin`. [DOI 10.1002/andp.19023150105](https://doi.org/10.1002/andp.19023150105)
    Abraham's model of the electron as a rigid charged sphere whose mass comes from its own field, and its radiation reaction force (Abraham-Lorentz force).
-2. **Interaction with the Absorber as the Mechanism of Radiation**. Wheeler, John A.; Feynman, Richard P., 1945. _Reviews of Modern Physics_. `research · paper · critique`. [DOI 10.1103/revmodphys.17.157](https://doi.org/10.1103/revmodphys.17.157)
+2. ✅ **Interaction with the Absorber as the Mechanism of Radiation**. Wheeler, John A.; Feynman, Richard P., 1945. _Reviews of Modern Physics_. `research · paper · critique`. [DOI 10.1103/revmodphys.17.157](https://doi.org/10.1103/revmodphys.17.157)
    Wheeler-Feynman absorber theory: an attempt to cure the self-force problem of point charges by letting radiation travel both forward and backward in time.
 3. **The Classical Theory of Fields (Course of Theoretical Physics vol. 2, 4th ed.)**. Landau, Lev D.; Lifshitz, Evgeny M., 1975. _Pergamon / Butterworth-Heinemann_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL15017288W) · ISBN [9780750627689](https://openlibrary.org/isbn/9780750627689)
    Relativity, electromagnetic fields and radiation, and general relativity in one tight volume; still a standard reference for field theory and gravitation.

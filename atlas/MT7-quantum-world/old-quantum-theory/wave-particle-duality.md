@@ -45,11 +45,11 @@ De Broglie's matter waves inspired Schrödinger's equation and were confirmed by
 
 ## SHOULD read/watch
 
-1. **Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt**. Einstein, Albert, 1905. _Annalen der Physik 322(6), 132-148_. `research · paper · origin`. [DOI 10.1002/andp.19053220607](https://doi.org/10.1002/andp.19053220607)
+1. ✅ **Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt**. Einstein, Albert, 1905. _Annalen der Physik 322(6), 132-148_. `research · paper · origin`. [DOI 10.1002/andp.19053220607](https://doi.org/10.1002/andp.19053220607)
    Einstein proposes that light itself consists of independent energy quanta (later called photons) and uses this to explain the photoelectric effect. It was the work cited for his 1921 Nobel Prize and the first claim that radiation, not just matter, is quantised.
 2. ✅ **A Quantum Theory of the Scattering of X-rays by Light Elements**. Compton, Arthur H., 1923. _Physical Review 21(5), 483-502_. `research · paper · experiment`. [DOI 10.1103/physrev.21.483](https://doi.org/10.1103/physrev.21.483)
    X-rays bouncing off electrons change wavelength exactly as if they were particles carrying momentum. The Compton effect convinced most physicists that photons are real (Nobel 1927).
-3. **Wave-particle duality of C60 molecules**. Arndt, Markus; Nairz, Olaf; Vos-Andreae, Julian et al., 1999. _Nature 401, 680-682_. `research · paper · experiment`. [DOI 10.1038/44348](https://doi.org/10.1038/44348)
+3. ✅ **Wave-particle duality of C60 molecules**. Arndt, Markus; Nairz, Olaf; Vos-Andreae, Julian et al., 1999. _Nature 401, 680-682_. `research · paper · experiment`. [DOI 10.1038/44348](https://doi.org/10.1038/44348)
    Interference of buckyballs, 60-atom carbon molecules, showing that quantum superposition extends to large objects; a starting point for tests of where the quantum-classical boundary lies.
 4. **The Nobel Prize in Physics 1929 (de Broglie)**. Nobel Foundation, 1929. _NobelPrize.org_. `popular · encyclopedia · milestone`. [link](https://www.nobelprize.org/prizes/physics/1929/summary/)
    De Broglie honoured 'for his discovery of the wave nature of electrons'.
@@ -57,9 +57,9 @@ De Broglie's matter waves inspired Schrödinger's equation and were confirmed by
    The quantum eraser: interference lost by recording which path a particle took can be restored by erasing that record, even later. A vivid test of complementarity.
 6. **Experimental Realization of Wheeler's Delayed-Choice Gedanken Experiment**. Jacques, Vincent; et al., 2007. _Science 315(5814), 966-968_. `research · paper · experiment`. [DOI 10.1126/science.1136303](https://doi.org/10.1126/science.1136303)
    Realises Wheeler's 1978 delayed-choice thought experiment with single photons: whether a photon shows wave or particle behaviour can be decided after it has entered the interferometer, as quantum mechanics predicts.
-7. **8.04 Quantum Physics I (Spring 2013)**. Adams, Allan, 2013. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2013/)
+7. ✅ **8.04 Quantum Physics I (Spring 2013)**. Adams, Allan, 2013. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2013/)
    Allan Adams's lively video course introducing wavefunctions, the Schrodinger equation and the strangeness of quantum measurement. A favourite first full quantum course for self-learners.
-8. **Diffraction of Cathode Rays by a Thin Film**. Thomson, G. P.; Reid, A., 1927. _Nature_. `undergrad · paper · experiment`. [DOI 10.1038/119890a0](https://doi.org/10.1038/119890a0)
+8. ✅ **Diffraction of Cathode Rays by a Thin Film**. Thomson, G. P.; Reid, A., 1927. _Nature_. `undergrad · paper · experiment`. [DOI 10.1038/119890a0](https://doi.org/10.1038/119890a0)
    Independent proof of electron waves using thin metal films; J. J. Thomson showed the electron is a particle, his son showed it is also a wave.
 
 <details><summary>Also worth a look (COULD)</summary>

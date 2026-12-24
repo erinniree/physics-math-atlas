@@ -40,22 +40,22 @@ This is where the mathematics of uncertainty was born: for the first time people
    The first printed textbook of probability: Huygens turns the Pascal-Fermat ideas into 14 propositions built on the 'value of a chance' (expected value). It was the standard text for half a century.
 3. 🔒 **Liber de ludo aleae (The Book on Games of Chance)**. Cardano, Gerolamo, 1663. _Opera omnia (Lyon), written c. 1564; English tr. S. H. Gould in Ore, Cardano: The Gambling Scholar (1953)_. `intro · historical-text · origin`. [link](https://press.princeton.edu/isbn/9780691607085)
    The first known book to reason about chance with numbers: a gambler-physician counts the equally likely outcomes of dice to judge fair bets, foreshadowing the classical definition of probability. Written around 1564, printed only in 1663.
-4. **Introduction to Probability (2nd edition)**. Blitzstein, Joseph K.; Hwang, Jessica, 2019. _Chapman and Hall/CRC (free online edition)_. `undergrad · textbook · textbook`. [link](http://probabilitybook.net)
+4. 🔗 **Introduction to Probability (2nd edition)**. Blitzstein, Joseph K.; Hwang, Jessica, 2019. _Chapman and Hall/CRC (free online edition)_. `undergrad · textbook · textbook`. [link](http://probabilitybook.net)
    The textbook for Harvard's popular Stat 110 course, with free lecture videos and a free book; builds strong probabilistic intuition through stories.
 
 ## SHOULD read/watch
 
 1. **The Unfinished Game: Pascal, Fermat, and the Seventeenth-Century Letter that Made the World Modern**. Devlin, Keith, 2008. _Basic Books_. `popular · popular-book · learning`. ISBN [9780465009107](https://openlibrary.org/isbn/9780465009107)
-   A short popular book that walks through the Pascal-Fermat letter line by line and explains how it made predicting the future with numbers possible.
+   Walks through the 1654 letters in which Pascal and Fermat solved the problem of dividing the stakes of an unfinished game, showing how counting arguments became the idea of probability and expected value.
 2. **The Emergence of Probability**. Hacking, Ian, 1975. _Cambridge University Press_. `intro · book · survey`
    Philosophical history of why probability appeared around 1660 and why it has two faces from the start: chance in the world (frequencies) and degrees of belief.
 3. **An Introduction to Probability Theory and Its Applications, Vol. 1 (3rd ed. 1968) and Vol. 2 (1966)**. Feller, William, 1950. _Wiley_. `undergrad · textbook · textbook`. ISBN [9780471257080](https://openlibrary.org/isbn/9780471257080)
    The classic that made probability a mainstream mathematical subject after the war: volume 1 does discrete probability, random walks and Markov chains with unmatched intuition; volume 2 the continuous theory.
-4. **Cardano: The Gambling Scholar**. Ore, Øystein, 1953. _Princeton University Press_. `popular · book · survey`. [link](https://press.princeton.edu/isbn/9780691607085) · ISBN [9780691607085](https://openlibrary.org/isbn/9780691607085)
+4. 🔒 **Cardano: The Gambling Scholar**. Ore, Øystein, 1953. _Princeton University Press_. `popular · book · survey`. [link](https://press.princeton.edu/isbn/9780691607085) · ISBN [9780691607085](https://openlibrary.org/isbn/9780691607085)
    Biography of Cardano that deciphers his work on gambling and includes the English translation of Liber de ludo aleae.
-5. **Statistics 110: Probability (Harvard), lecture videos and handouts**. Blitzstein, Joseph K., 2013. _Harvard University / YouTube_. `undergrad · course · learning`. [link](https://stat110.hsites.harvard.edu/)
+5. ✅ **Statistics 110: Probability (Harvard), lecture videos and handouts**. Blitzstein, Joseph K., 2013. _Harvard University / YouTube_. `undergrad · course · learning`. [link](https://stat110.hsites.harvard.edu/)
    A famous free course of 34 recorded lectures covering counting, conditioning, random variables, the main distributions, limit theorems and Markov chains, with strong stories and problem-solving.
-6. **MIT 6.041SC Probabilistic Systems Analysis and Applied Probability (OCW Scholar)**. Tsitsiklis, John N., 2013. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/)
+6. ✅ **MIT 6.041SC Probabilistic Systems Analysis and Applied Probability (OCW Scholar)**. Tsitsiklis, John N., 2013. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/)
    Complete free MIT course with lectures by Tsitsiklis plus worked recitation videos; follows Bertsekas and Tsitsiklis's Introduction to Probability.
 7. **Ars Conjectandi (The Art of Conjecturing)**. Bernoulli, Jacob, 1713. _Thurneysen, Basel (posthumous); English tr. E. D. Sylla, Johns Hopkins UP 2006_. `undergrad · historical-text · origin`. ISBN [9780801882357](https://openlibrary.org/isbn/9780801882357)
    Bernoulli proves the first law of large numbers ('golden theorem'): with enough trials, the observed frequency is almost certainly close to the true chance. It is the first bridge from probability to learning about the world from data.

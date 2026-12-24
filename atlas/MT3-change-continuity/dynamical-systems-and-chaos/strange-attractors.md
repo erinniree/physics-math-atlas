@@ -39,25 +39,25 @@ Strange attractors gave chaos a geometric shape and a theory of turbulence (Ruel
 
 ## SHOULD read/watch
 
-1. **A two-dimensional mapping with a strange attractor**. Hénon, Michel, 1976. _Communications in Mathematical Physics 50_. `research · paper · milestone`. [DOI 10.1007/bf01608556](https://doi.org/10.1007/bf01608556)
+1. ✅ **A two-dimensional mapping with a strange attractor**. Hénon, Michel, 1976. _Communications in Mathematical Physics 50_. `research · paper · milestone`. [DOI 10.1007/bf01608556](https://doi.org/10.1007/bf01608556)
    Hénon reduced the Lorenz flow to a simple map of the plane whose attractor has a visible fractal, stretched-and-folded structure; it became the standard laboratory example of a strange attractor.
-2. **A rigorous ODE solver and Smale's 14th problem**. Tucker, Warwick, 2002. _Foundations of Computational Mathematics 2_. `research · paper · milestone`. [DOI 10.1007/s002080010018](https://doi.org/10.1007/s002080010018)
+2. ✅ **A rigorous ODE solver and Smale's 14th problem**. Tucker, Warwick, 2002. _Foundations of Computational Mathematics 2_. `research · paper · milestone`. [DOI 10.1007/s002080010018](https://doi.org/10.1007/s002080010018)
    Tucker used a computer-assisted proof with guaranteed error bounds to show that the Lorenz attractor really exists as a robust strange attractor, solving one of Smale's problems for the 21st century and showing computers can prove theorems about chaos.
-3. **Measuring the strangeness of strange attractors**. Grassberger, Peter; Procaccia, Itamar, 1983. _Physica D 9_. `research · paper · milestone`. [link](https://doi.org/10.1016/0167-2789%2883%2990298-1) · [DOI 10.1016/0167-2789(83)90298-1](https://doi.org/10.1016/0167-2789%2883%2990298-1)
+3. ✅ **Measuring the strangeness of strange attractors**. Grassberger, Peter; Procaccia, Itamar, 1983. _Physica D 9_. `research · paper · milestone`. [link](https://doi.org/10.1016/0167-2789%2883%2990298-1) · [DOI 10.1016/0167-2789(83)90298-1](https://doi.org/10.1016/0167-2789%2883%2990298-1)
    Introduced the correlation dimension, a simple way to estimate the fractal dimension of an attractor from measured data, widely used to look for chaos in experiments.
-4. **Chaos in Dynamical Systems**. Ott, Edward, 1993. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511803260](https://doi.org/10.1017/cbo9780511803260)
+4. ✅ **Chaos in Dynamical Systems**. Ott, Edward, 1993. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511803260](https://doi.org/10.1017/cbo9780511803260)
    The physicist's graduate text on chaos: fractal dimensions of attractors, Lyapunov exponents, transient chaos, Hamiltonian chaos and the control of chaos.
-5. **Mathematical problems for the next century**. Smale, Steve, 1998. _The Mathematical Intelligencer 20(2)_. `undergrad · paper · origin`. [DOI 10.1007/bf03025291](https://doi.org/10.1007/bf03025291)
+5. ✅ **Mathematical problems for the next century**. Smale, Steve, 1998. _The Mathematical Intelligencer 20(2)_. `undergrad · paper · origin`. [DOI 10.1007/bf03025291](https://doi.org/10.1007/bf03025291)
    At Arnold's invitation Smale proposed 18 problems for the 21st century in the spirit of Hilbert, including the Riemann hypothesis, the Poincare conjecture, P versus NP and limits of intelligence; problem 14 (the Lorenz attractor) was solved by Tucker in 2002.
 6. **Chaos: Making a New Science**. Gleick, James, 1987. _Viking_. `popular · popular-book · learning`. [link](https://archive.org/details/ChaosMakingaNewScienceGleick1988)
    The bestseller that introduced the public to chaos: Lorenz's butterfly, strange attractors, turbulence and the end of the clockwork picture of Newtonian determinism.
 7. **Nonlinear Oscillations, Dynamical Systems, and Bifurcations of Vector Fields**. Guckenheimer, John; Holmes, Philip, 1983. _Springer (Applied Mathematical Sciences 42)_. `grad · textbook · textbook`
    The graduate classic that brought Smale-school geometric dynamics to engineers and physicists: centre manifolds, normal forms, bifurcations, horseshoes and the Lorenz system.
-8. **Detecting strange attractors in turbulence**. Takens, Floris, 1981. _Lecture Notes in Mathematics 898 (Springer)_. `research · paper · origin`. [DOI 10.1007/bfb0091924](https://doi.org/10.1007/bfb0091924)
+8. ✅ **Detecting strange attractors in turbulence**. Takens, Floris, 1981. _Lecture Notes in Mathematics 898 (Springer)_. `research · paper · origin`. [DOI 10.1007/bfb0091924](https://doi.org/10.1007/bfb0091924)
    Takens' embedding theorem: from a single measured time series one can reconstruct a faithful copy of the hidden attractor using delayed copies of the signal, the basis of nonlinear time-series analysis.
 9. **Does God Play Dice? The Mathematics of Chaos**. Stewart, Ian, 1989. _Blackwell_. `popular · popular-book · learning`. [link](https://archive.org/details/doesgodplaydicem0000stew) · ISBN [9780631168478](https://openlibrary.org/isbn/9780631168478)
    A mathematician's popular explanation of chaos theory, more about the mathematics than Gleick's book: phase space, attractors, period doubling and what chaos means for prediction.
-10. **Chaos: A Mathematical Adventure**. Ghys, Étienne; Leys, Jos; Alvarez, Aurélien, 2013. _chaos-math.org (free film, 9 chapters)_. `popular · video · learning`. [link](https://www.chaos-math.org/en.html)
+10. ✅ **Chaos: A Mathematical Adventure**. Ghys, Étienne; Leys, Jos; Alvarez, Aurélien, 2013. _chaos-math.org (free film, 9 chapters)_. `popular · video · learning`. [link](https://www.chaos-math.org/en.html)
    A free animated film by a leading dynamicist walking from Newton through Poincaré, Smale and Lorenz to statistical views of chaos; beautiful and accurate.
 
 ---

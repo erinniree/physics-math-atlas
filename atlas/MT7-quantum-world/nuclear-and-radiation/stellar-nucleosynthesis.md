@@ -49,13 +49,13 @@ Bethe (1939), Hoyle (1954) and B2FH (1957) explained the abundance of every elem
 
 ## SHOULD read/watch
 
-1. **On Nuclear Reactions Occurring in Very Hot Stars. I. The Synthesis of Elements from Carbon to Nickel**. Hoyle, Fred, 1954. _Astrophysical Journal Supplement Series_. `research · paper · origin`. [DOI 10.1086/190005](https://doi.org/10.1086/190005)
+1. ✅ **On Nuclear Reactions Occurring in Very Hot Stars. I. The Synthesis of Elements from Carbon to Nickel**. Hoyle, Fred, 1954. _Astrophysical Journal Supplement Series_. `research · paper · origin`. [DOI 10.1086/190005](https://doi.org/10.1086/190005)
    Shows how elements from carbon to iron are built in the hot cores of evolved stars, and points to the carbon energy level (Hoyle state) needed to make carbon.
 2. ✅ **The Origin of Chemical Elements**. Alpher, Ralph A.; Bethe, Hans; Gamow, George, 1948. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.73.803](https://doi.org/10.1103/physrev.73.803)
    The "alpha-beta-gamma" paper proposing that elements were built by neutron capture in a hot early universe. It was right for helium and the lightest nuclei (Big Bang nucleosynthesis) though heavier elements come from stars.
 3. **Fundamentals in Nuclear Physics: From Nuclear Structure to Cosmology**. Basdevant, Jean-Louis; Rich, James; Spiro, Michel, 2005. _Springer_. `undergrad · textbook · textbook`
    A modern nuclear physics text with strong links to astrophysics and cosmology.
-4. **Multi-messenger Observations of a Binary Neutron Star Merger**. Abbott, B. P.; LIGO, Virgo and partner collaborations, 2017. _Astrophysical Journal Letters 848, L12_. `research · paper · milestone`. [DOI 10.3847/2041-8213/aa91c9](https://doi.org/10.3847/2041-8213/aa91c9) · [arXiv:1710.05833](https://arxiv.org/abs/1710.05833)
+4. ✅ **Multi-messenger Observations of a Binary Neutron Star Merger**. Abbott, B. P.; LIGO, Virgo and partner collaborations, 2017. _Astrophysical Journal Letters 848, L12_. `research · paper · milestone`. [DOI 10.3847/2041-8213/aa91c9](https://doi.org/10.3847/2041-8213/aa91c9) · [arXiv:1710.05833](https://arxiv.org/abs/1710.05833)
    The same merger seen by about 70 observatories in gamma rays, light and radio: a "kilonova" making heavy elements by the r-process, founding multi-messenger astronomy.
 5. **Big Bang: The Origin of the Universe**. Singh, Simon, 2004. _Fourth Estate_. `popular · popular-book · learning`. ISBN [9780007162208](https://openlibrary.org/isbn/9780007162208)
    Lively, story-driven history of cosmology from the ancient Greeks to COBE, including the Big Bang versus steady-state battle.

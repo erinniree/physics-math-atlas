@@ -50,11 +50,11 @@ Testing became the gatekeeper of scientific claims in medicine, psychology and p
 
 1. **The Design of Experiments**. Fisher, Ronald A., 1935. _Oliver and Boyd, Edinburgh_. `intro · book · origin`
    Introduces randomised experiments and the null hypothesis through the 'lady tasting tea'; randomisation is what lets an experiment establish cause and effect.
-2. **Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing**. Benjamini, Yoav; Hochberg, Yosef, 1995. _Journal of the Royal Statistical Society B_. `research · paper · milestone`. [DOI 10.1111/j.2517-6161.1995.tb02031.x](https://doi.org/10.1111/j.2517-6161.1995.tb02031.x)
+2. ✅ **Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing**. Benjamini, Yoav; Hochberg, Yosef, 1995. _Journal of the Royal Statistical Society B_. `research · paper · milestone`. [DOI 10.1111/j.2517-6161.1995.tb02031.x](https://doi.org/10.1111/j.2517-6161.1995.tb02031.x)
    Introduces the false discovery rate and a simple procedure to control it when testing thousands of hypotheses at once (genomics, imaging).
-3. **Why Most Published Research Findings Are False**. Ioannidis, John P. A., 2005. _PLoS Medicine_. `intro · paper · critique`. [DOI 10.1371/journal.pmed.0020124](https://doi.org/10.1371/journal.pmed.0020124)
+3. ✅ **Why Most Published Research Findings Are False**. Ioannidis, John P. A., 2005. _PLoS Medicine_. `intro · paper · critique`. [DOI 10.1371/journal.pmed.0020124](https://doi.org/10.1371/journal.pmed.0020124)
    Argues with a simple probability model that low prior odds, small studies and flexible analyses make many 'significant' findings false; a trigger of the replication crisis debate.
-4. **The ASA Statement on p-Values: Context, Process, and Purpose**. Wasserstein, Ronald L.; Lazar, Nicole A., 2016. _The American Statistician_. `intro · paper · critique`. [DOI 10.1080/00031305.2016.1154108](https://doi.org/10.1080/00031305.2016.1154108)
+4. ✅ **The ASA Statement on p-Values: Context, Process, and Purpose**. Wasserstein, Ronald L.; Lazar, Nicole A., 2016. _The American Statistician_. `intro · paper · critique`. [DOI 10.1080/00031305.2016.1154108](https://doi.org/10.1080/00031305.2016.1154108)
    The American Statistical Association's official statement on what p-values do and do not mean, a landmark in the controversy over significance testing.
 5. **Testing Statistical Hypotheses (3rd edition)**. Lehmann, Erich L.; Romano, Joseph P., 2005. _Springer_. `grad · textbook · textbook`
    The definitive graduate treatise on the Neyman-Pearson theory of testing (first ed. 1959).

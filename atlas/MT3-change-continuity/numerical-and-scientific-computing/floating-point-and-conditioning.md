@@ -36,7 +36,7 @@ Turing, von Neumann and Wilkinson's analysis of rounding errors is what makes it
    Turing named the 'condition number' and introduced the LU factorisation view of elimination, explaining when small rounding errors can be hugely amplified.
 2. ✅ **What every computer scientist should know about floating-point arithmetic**. Goldberg, David, 1991. _ACM Computing Surveys 23(1)_. `undergrad · survey · learning`. [DOI 10.1145/103162.103163](https://doi.org/10.1145/103162.103163)
    The classic tutorial on how computers store real numbers, why 0.1 + 0.2 is not exactly 0.3, and how rounding, cancellation and the IEEE standard work.
-3. **Numerical Linear Algebra**. Trefethen, Lloyd N.; Bau, David, 1997. _SIAM_. `undergrad · textbook · textbook`. [DOI 10.1137/1.9780898719574](https://doi.org/10.1137/1.9780898719574) · ISBN [9780898713619](https://openlibrary.org/isbn/9780898713619)
+3. ✅ **Numerical Linear Algebra**. Trefethen, Lloyd N.; Bau, David, 1997. _SIAM_. `undergrad · textbook · textbook`. [DOI 10.1137/1.9780898719574](https://doi.org/10.1137/1.9780898719574) · ISBN [9780898713619](https://openlibrary.org/isbn/9780898713619)
    Forty short, beautifully written lectures that are the best first course in numerical linear algebra: SVD, QR, conditioning, stability, eigenvalues and Krylov methods.
 
 ## SHOULD read/watch
@@ -45,9 +45,9 @@ Turing, von Neumann and Wilkinson's analysis of rounding errors is what makes it
    Often called the first paper of modern numerical analysis: a rigorous study of how rounding errors grow when a computer solves large linear systems, introducing ideas behind the condition number.
 2. **Rounding Errors in Algebraic Processes**. Wilkinson, James H., 1963. _Prentice-Hall / HMSO_. `research · book · origin`
    Wilkinson's backward error analysis: instead of asking how wrong the answer is, show the computed answer is the exact answer to a slightly changed problem. Turing Award 1970.
-3. **Accuracy and Stability of Numerical Algorithms**. Higham, Nicholas J., 2002. _SIAM (2nd ed.)_. `grad · textbook · textbook`. [DOI 10.1137/1.9780898718027](https://doi.org/10.1137/1.9780898718027)
+3. ✅ **Accuracy and Stability of Numerical Algorithms**. Higham, Nicholas J., 2002. _SIAM (2nd ed.)_. `grad · textbook · textbook`. [DOI 10.1137/1.9780898718027](https://doi.org/10.1137/1.9780898718027)
    The definitive reference on rounding error: floating point, conditioning, backward stability, and the error analysis of every major algorithm.
-4. **IEEE Standard for Binary Floating-Point Arithmetic (ANSI/IEEE Std 754-1985)**. IEEE, 1985. _IEEE_. `undergrad · software · milestone`. [DOI 10.1109/ieeestd.1985.82928](https://doi.org/10.1109/ieeestd.1985.82928)
+4. ✅ **IEEE Standard for Binary Floating-Point Arithmetic (ANSI/IEEE Std 754-1985)**. IEEE, 1985. _IEEE_. `undergrad · software · milestone`. [DOI 10.1109/ieeestd.1985.82928](https://doi.org/10.1109/ieeestd.1985.82928)
    The standard, led by William Kahan (Turing Award 1989), that fixed how virtually every computer does arithmetic on real numbers, including rounding rules, infinities and NaN.
 5. **The Algebraic Eigenvalue Problem**. Wilkinson, James H., 1965. _Clarendon Press, Oxford_. `research · book · milestone`
    The bible of eigenvalue computation for decades, with a complete error analysis of the methods then in use.

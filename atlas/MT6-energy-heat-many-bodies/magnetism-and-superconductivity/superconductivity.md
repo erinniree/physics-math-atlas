@@ -65,7 +65,7 @@ Discovered by Kamerlingh Onnes in 1911, superconductivity took 46 years to expla
    Nobel laureate Leggett's unified account of superfluid helium and superconductors as macroscopic quantum states.
 3. **Introduction to Many-Body Physics**. Coleman, Piers, 2015. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9781139020916) · ISBN [9781139020916](https://openlibrary.org/isbn/9781139020916)
    A clear modern course in many-body methods with lively physical motivation, strong on Fermi liquids, magnetism and the Kondo effect.
-4. **The Nobel Prize in Physics 1972 (Bardeen, Cooper, Schrieffer)**. Nobel Committee for Physics, 1972. _NobelPrize.org_. `popular · encyclopedia · learning`. [link](https://www.nobelprize.org/prizes/physics/1972/summary/)
+4. ✅ **The Nobel Prize in Physics 1972 (Bardeen, Cooper, Schrieffer)**. Nobel Committee for Physics, 1972. _NobelPrize.org_. `popular · encyclopedia · learning`. [link](https://www.nobelprize.org/prizes/physics/1972/summary/)
    Prize page and Nobel lectures for the BCS theory of superconductivity.
 5. ✅ **Bound Electron Pairs in a Degenerate Fermi Gas**. Cooper, Leon N., 1956. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.104.1189](https://doi.org/10.1103/physrev.104.1189)
    Shows that any weak attraction lets two electrons above the Fermi sea form a bound pair (a Cooper pair). This was the key insight that unlocked the BCS theory a year later.
@@ -83,13 +83,13 @@ Discovered by Kamerlingh Onnes in 1911, superconductivity took 46 years to expla
    Describes superconductors with a single complex 'order parameter' field, without knowing the microscopic cause; the theory predicts vortices, coherence lengths and later inspired the Higgs mechanism (Nobel 2003 to Ginzburg).
 12. **On the magnetic properties of superconductors of the second group**. Abrikosov, Alexei A., 1957. _Soviet Physics JETP 5, 1174_. `research · paper · origin`
    From Ginzburg-Landau theory predicts type-II superconductors, which let magnetic field in as a lattice of quantized vortices; these are the materials in MRI magnets (Nobel 2003).
-13. **Energy Gap in Superconductors Measured by Electron Tunneling**. Giaever, Ivar, 1960. _Physical Review Letters_. `research · paper · experiment`. [DOI 10.1103/physrevlett.5.147](https://doi.org/10.1103/physrevlett.5.147)
+13. ✅ **Energy Gap in Superconductors Measured by Electron Tunneling**. Giaever, Ivar, 1960. _Physical Review Letters_. `research · paper · experiment`. [DOI 10.1103/physrevlett.5.147](https://doi.org/10.1103/physrevlett.5.147)
    Measures the BCS energy gap directly by letting electrons tunnel into a superconductor (Nobel 1973).
-14. **Unconventional superconductivity in magic-angle graphene superlattices**. Cao, Yuan; Fatemi, Valla; Fang, Shiang et al., 2018. _Nature_. `research · paper · milestone`. [DOI 10.1038/nature26160](https://doi.org/10.1038/nature26160) · [arXiv:1803.02342](https://arxiv.org/abs/1803.02342)
+14. ✅ **Unconventional superconductivity in magic-angle graphene superlattices**. Cao, Yuan; Fatemi, Valla; Fang, Shiang et al., 2018. _Nature_. `research · paper · milestone`. [DOI 10.1038/nature26160](https://doi.org/10.1038/nature26160) · [arXiv:1803.02342](https://arxiv.org/abs/1803.02342)
    Shows that magic-angle twisted bilayer graphene becomes a superconductor that can be switched on with a gate voltage, launching 'twistronics' and moiré materials.
 15. **The resistance of pure mercury at helium temperatures**. Kamerlingh Onnes, Heike, 1911. _Communications from the Physical Laboratory of the University of Leiden_. `intro · paper · experiment`
    After liquefying helium, Kamerlingh Onnes found that mercury's electrical resistance vanishes below about 4 kelvin: the discovery of superconductivity.
-16. **All Nobel Prizes in Physics**. Nobel Prize Outreach, 1901. _nobelprize.org_. `popular · dataset · survey`. [link](https://www.nobelprize.org/prizes/lists/all-nobel-prizes-in-physics/)
+16. ✅ **All Nobel Prizes in Physics**. Nobel Prize Outreach, 1901. _nobelprize.org_. `popular · dataset · survey`. [link](https://www.nobelprize.org/prizes/lists/all-nobel-prizes-in-physics/)
    The list of every physics Nobel with official citations and accessible background essays: a timeline of the discoveries the field regards as decisive.
 17. 🔒 **The Feynman Lectures on Physics, Volume III: Quantum Mechanics**. Feynman, Richard P.; Leighton, Robert B.; Sands, Matthew, 1965. _Addison-Wesley; free online edition, Caltech_. `undergrad · textbook · textbook`. [link](https://www.feynmanlectures.caltech.edu/III_toc.html)
    Quantum mechanics taught from probability amplitudes and two-state systems rather than wave equations, a uniquely physical first look at the quantum world.
@@ -98,7 +98,7 @@ Discovered by Kamerlingh Onnes in 1911, superconductivity took 46 years to expla
 
 - **Statistical Physics, Part 2: Theory of the Condensed State (Course of Theoretical Physics, Vol. 9)**. Lifshitz, Evgeny M.; Pitaevskii, Lev P., 1980. _Pergamon Press_. `grad · textbook · textbook`
 - **Electrodynamics of Continuous Media (Course of Theoretical Physics vol. 8)**. Landau, Lev D.; Lifshitz, Evgeny M.; Pitaevskii, Lev P., 1984. _Pergamon_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL29386466W) · ISBN [9780080570600](https://openlibrary.org/isbn/9780080570600)
-- **8.511 Theory of Solids I (MIT OpenCourseWare)**. MIT OpenCourseWare, 2004. _MIT OpenCourseWare_. `grad · course · learning`. [link](https://ocw.mit.edu/courses/8-511-theory-of-solids-i-fall-2004/)
+- ✅ **8.511 Theory of Solids I (MIT OpenCourseWare)**. MIT OpenCourseWare, 2004. _MIT OpenCourseWare_. `grad · course · learning`. [link](https://ocw.mit.edu/courses/8-511-theory-of-solids-i-fall-2004/)
 - **Methods of Quantum Field Theory in Statistical Physics**. Abrikosov, A. A.; Gorkov, L. P.; Dzyaloshinski, I. E., 1963. _Prentice-Hall (Dover reprint)_. `research · textbook · textbook`. [link](https://openlibrary.org/isbn/9780486632285) · ISBN [9780486632285](https://openlibrary.org/isbn/9780486632285)
 
 </details>

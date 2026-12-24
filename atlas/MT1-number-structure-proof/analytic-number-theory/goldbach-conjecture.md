@@ -31,7 +31,7 @@ It is a famous example of a question a child can understand but no one can prove
 
 ## MUST read/watch
 
-1. **The ternary Goldbach conjecture is true**. Helfgott, Harald A., 2013. _arXiv_. `research · paper · milestone`. [link](https://arxiv.org/abs/1312.7748) · [arXiv:1312.7748](https://arxiv.org/abs/1312.7748)
+1. ✅ **The ternary Goldbach conjecture is true**. Helfgott, Harald A., 2013. _arXiv_. `research · paper · milestone`. [link](https://arxiv.org/abs/1312.7748) · [arXiv:1312.7748](https://arxiv.org/abs/1312.7748)
    Proves every odd number greater than 5 is a sum of three primes, closing the 'weak' Goldbach problem (Vinogradov had done it only for huge numbers) with analysis plus computer checks.
 2. **Representation of an odd number as a sum of three primes**. Vinogradov, Ivan M., 1937. _Doklady Akademii Nauk SSSR_. `research · paper · milestone`
    Proves every sufficiently large odd number is a sum of three primes, unconditionally, using new estimates for sums over primes.
@@ -44,8 +44,14 @@ It is a famous example of a question a child can understand but no one can prove
    Chen's theorem: every large even number is a prime plus a number with at most two prime factors, the closest sieve methods have come to Goldbach.
 3. **Letter to Euler, 7 June 1742**. Goldbach, Christian, 1742. _Correspondence with Euler (Euler Archive OO765)_. `intro · historical-text · origin`
    The letter in which Goldbach proposed that every integer greater than 2 is a sum of three primes; Euler's reply reformulated it as the even-number conjecture.
-4. **The Hardy-Littlewood Method**. Vaughan, Robert C., 1997. _Cambridge University Press (2nd ed.)_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511470929](https://doi.org/10.1017/cbo9780511470929)
-   The standard monograph on the circle method: Waring's problem, Goldbach-type problems and Vinogradov's method.
+4. **Goldbach Conjecture - Numberphile**. Numberphile, 2017. _Numberphile (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=MxiTG96QOxw)
+   A popular introduction to Goldbach's conjecture that every even number above 2 is a sum of two primes, why it is believed and why it is still unproved.
+5. **The Little Book of Bigger Primes**. Ribenboim, Paulo, 2004. _Springer (2nd ed.)_. `undergrad · textbook · textbook`
+   A compact, readable catalogue of what is known about primes: how many there are, their gaps, twin primes, Goldbach's conjecture, primes of the form n squared plus 1 and the sieve results behind partial answers.
+6. **Additive Number Theory: The Classical Bases**. Nathanson, Melvyn B., 1996. _Springer (Graduate Texts in Mathematics 164)_. `undergrad · textbook · textbook`
+   A carefully paced text that proves Waring's problem with the Hardy-Littlewood circle method, Vinogradov's three-primes theorem towards Goldbach and Chen's theorem with sieve methods.
+7. ✅ **The Hardy-Littlewood Method**. Vaughan, Robert C., 1997. _Cambridge University Press (2nd ed.)_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511470929](https://doi.org/10.1017/cbo9780511470929)
+   The standard monograph on the circle method: writing a counting problem as an integral around a circle and separating major arcs (main term) from minor arcs (error).
 
 ---
 

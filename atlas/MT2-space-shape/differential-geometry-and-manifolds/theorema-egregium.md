@@ -31,7 +31,7 @@ It showed curvature is an intrinsic property that inhabitants of a space could d
 
 1. ✅ **Disquisitiones generales circa superficies curvas (General Investigations of Curved Surfaces)**. Gauss, Carl Friedrich, 1827. _Commentationes Societatis Regiae Scientiarum Gottingensis 6 (1828); English trans. Morehead and Hiltebeitel, Princeton 1902_. `undergrad · historical-text · origin`. [link](https://www.gutenberg.org/ebooks/36856)
    Gauss founded the differential geometry of surfaces and proved his 'remarkable theorem': the curvature of a surface can be measured by creatures living on it, using only distances, with no view from outside. This intrinsic viewpoint is the seed of Riemann's geometry and of general relativity.
-2. **Visual Differential Geometry and Forms: A Mathematical Drama in Five Acts**. Needham, Tristan, 2021. _Princeton University Press_. `undergrad · textbook · learning`. [DOI 10.1515/9780691219899](https://doi.org/10.1515/9780691219899) · ISBN [9780691203706](https://openlibrary.org/isbn/9780691203706)
+2. ✅ **Visual Differential Geometry and Forms: A Mathematical Drama in Five Acts**. Needham, Tristan, 2021. _Princeton University Press_. `undergrad · textbook · learning`. [DOI 10.1515/9780691219899](https://doi.org/10.1515/9780691219899) · ISBN [9780691203706](https://openlibrary.org/isbn/9780691203706)
    Explains curvature, parallel transport, the Theorema Egregium, Gauss-Bonnet, Einstein's curved spacetime and differential forms through hundreds of geometric pictures instead of computations. The most intuitive route into differential geometry for a non-specialist willing to think hard.
 
 ## SHOULD read/watch

@@ -59,21 +59,21 @@ Galois (1830-32, published 1846) explained once and for all which equations have
    The history of the mathematics of symmetry, from Babylonian equations through Galois to the Lie groups of particle physics.
 6. **Visual Group Theory**. Carter, Nathan C., 2009. _Mathematical Association of America_. `intro · textbook · learning`. [link](https://openlibrary.org/works/OL16132145W) · ISBN [9780883857571](https://openlibrary.org/isbn/9780883857571)
    Teaches groups through pictures (Cayley diagrams, multiplication tables) all the way to Sylow theorems and Galois theory; ideal for a non-specialist.
-7. ✅ **Réflexions sur la résolution algébrique des équations**. Lagrange, Joseph-Louis, 1770. _Nouveaux Mémoires de l'Académie royale des sciences et belles-lettres de Berlin (1770-1771)_. `research · historical-text · origin`. [link](https://fr.wikisource.org/wiki/M%C3%A9moires_extraits_des_recueils_de_l%E2%80%99Acad%C3%A9mie_royale_de_Berlin%2FR%C3%A9flexions_sur_la_r%C3%A9solution_alg%C3%A9brique_des_%C3%A9quations)
+7. ✅ **Mathematics and Its History**. Stillwell, John, 1989. _Springer, Undergraduate Texts in Mathematics (2nd ed. 2002, 3rd ed. 2010)_. `undergrad · book · learning`. [link](https://zbmath.org/1683527) · [DOI 10.1007/978-1-4419-6053-5](https://doi.org/10.1007/978-1-4419-6053-5) · ISBN [9780387953366](https://openlibrary.org/isbn/9780387953366)
+   A history told through the mathematics itself: Greek exhaustion and Eudoxus, Pell's equation in Greece and India, cubic equations, the birth of calculus from tangent and area problems, elliptic and abelian integrals, and the later push for rigour.
+8. ✅ **Réflexions sur la résolution algébrique des équations**. Lagrange, Joseph-Louis, 1770. _Nouveaux Mémoires de l'Académie royale des sciences et belles-lettres de Berlin (1770-1771)_. `research · historical-text · origin`. [link](https://fr.wikisource.org/wiki/M%C3%A9moires_extraits_des_recueils_de_l%E2%80%99Acad%C3%A9mie_royale_de_Berlin%2FR%C3%A9flexions_sur_la_r%C3%A9solution_alg%C3%A9brique_des_%C3%A9quations)
    Lagrange analysed why the cubic and quartic formulas work by studying how expressions change when the roots are permuted. This idea of permuting roots is the seed of both group theory and Galois theory.
-8. **A History of Abstract Algebra**. Kleiner, Israel, 2007. _Birkhäuser_. `undergrad · survey · survey`. [link](https://openlibrary.org/works/OL19505518W) · ISBN [9780817646851](https://openlibrary.org/isbn/9780817646851)
+9. **A History of Abstract Algebra**. Kleiner, Israel, 2007. _Birkhäuser_. `undergrad · survey · survey`. [link](https://openlibrary.org/works/OL19505518W) · ISBN [9780817646851](https://openlibrary.org/isbn/9780817646851)
    A short, readable history of how equations, number theory and geometry turned into groups, rings, fields and linear algebra; the best single map of this sub-domain's story.
-9. ✅ **Mathematics and Its History**. Stillwell, John, 1989. _Springer, Undergraduate Texts in Mathematics (2nd ed. 2002, 3rd ed. 2010)_. `undergrad · book · learning`. [link](https://zbmath.org/1683527) · [DOI 10.1007/978-1-4419-6053-5](https://doi.org/10.1007/978-1-4419-6053-5) · ISBN [9780387953366](https://openlibrary.org/isbn/9780387953366)
-   Textbook that teaches real mathematics through its history, starting from Pythagorean triples, Greek geometry and Diophantus and moving to modern topics; ideal for a learner who wants to do the maths, not only read about it.
 10. **A Book of Abstract Algebra**. Pinter, Charles C., 1982. _McGraw-Hill (Dover 2nd ed. 2010)_. `intro · textbook · learning`. [link](https://openlibrary.org/works/OL283950W) · ISBN [9780486474175](https://openlibrary.org/isbn/9780486474175)
    A cheap, conversational first course in abstract algebra, popular for self-study.
 11. **Unknown Quantity: A Real and Imaginary History of Algebra**. Derbyshire, John, 2006. _Joseph Henry Press_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL2939204W) · ISBN [9780309096577](https://openlibrary.org/isbn/9780309096577)
    A popular history of algebra from Babylon to Grothendieck, with short maths primers for non-specialists; the best single popular overview of this whole sub-domain.
-12. **MIT 18.702 Algebra II (Spring 2011)**. Artin, Michael, 2011. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/18-702-algebra-ii-spring-2011/)
+12. ✅ **MIT 18.702 Algebra II (Spring 2011)**. Artin, Michael, 2011. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/18-702-algebra-ii-spring-2011/)
    Second half of Artin's course: representations, rings, modules, fields and Galois theory.
-13. **Visual Algebra (YouTube lecture series)**. Macauley, Matthew, 2020. _Clemson University / YouTube_. `undergrad · video · learning`. [link](https://www.math.clemson.edu/~macaule/visualalgebra/youtube/)
+13. ✅ **Visual Algebra (YouTube lecture series)**. Macauley, Matthew, 2020. _Clemson University / YouTube_. `undergrad · video · learning`. [link](https://www.math.clemson.edu/~macaule/visualalgebra/youtube/)
    A full abstract-algebra course taught visually with Cayley diagrams and lattices, ending with Galois theory; companion to Carter's Visual Group Theory.
-14. **Algebra (revised third edition)**. Lang, Serge, 2002. _Springer (Graduate Texts in Mathematics 211)_. `grad · textbook · textbook`. [DOI 10.1007/978-1-4613-0041-0](https://doi.org/10.1007/978-1-4613-0041-0)
+14. ✅ **Algebra (revised third edition)**. Lang, Serge, 2002. _Springer (Graduate Texts in Mathematics 211)_. `grad · textbook · textbook`. [DOI 10.1007/978-1-4613-0041-0](https://doi.org/10.1007/978-1-4613-0041-0)
    The encyclopedic graduate reference for algebra (first edition 1965): groups, rings, modules, fields, Galois theory, representations and homological algebra, written in the Bourbaki-era abstract style.
 15. **Algebra**. Artin, Michael, 1991. _Prentice Hall / Pearson (2nd ed. 2010)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL19825343W) · ISBN [9780132413770](https://openlibrary.org/isbn/9780132413770)
    The MIT undergraduate algebra text: starts from matrices and symmetry and builds groups, rings and fields with concrete geometric examples. Basis of MIT 18.701/18.702 and Gross's Harvard lectures.
@@ -87,8 +87,8 @@ Galois (1830-32, published 1846) explained once and for all which equations have
 <details><summary>Also worth a look (COULD)</summary>
 
 - **Algebra**. Lang, Serge, 1965. _Addison-Wesley; later Springer GTM 211_. `grad · textbook · textbook`. [link](https://archive.org/details/algebrarevptgadd00serg) · ISBN [9780201041774](https://openlibrary.org/isbn/9780201041774)
-- **Richard E. Borcherds (YouTube channel: lecture courses in algebra, number theory, Lie groups)**. Borcherds, Richard E., 2020. _YouTube_. `grad · video · learning`. [link](https://www.youtube.com/@richarde.borcherds7998)
-- **Vorlesungen über das Ikosaeder und die Auflösung der Gleichungen vom fünften Grade (English: Lectures on the Icosahedron, 1888/1913)**. Klein, Felix, 1884. _Leipzig: Teubner_. `research · historical-text · milestone`. [link](https://archive.org/details/lecturesonicosah00klei)
+- 🔗 **Richard E. Borcherds (YouTube channel: lecture courses in algebra, number theory, Lie groups)**. Borcherds, Richard E., 2020. _YouTube_. `grad · video · learning`. [link](https://www.youtube.com/@richarde.borcherds7998)
+- 🔗 **Vorlesungen über das Ikosaeder und die Auflösung der Gleichungen vom fünften Grade (English: Lectures on the Icosahedron, 1888/1913)**. Klein, Felix, 1884. _Leipzig: Teubner_. `research · historical-text · milestone`. [link](https://archive.org/details/lecturesonicosah00klei)
 
 </details>
 

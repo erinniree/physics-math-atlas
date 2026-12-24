@@ -40,11 +40,11 @@ May showed in 1976 that the simplest imaginable nonlinear model already contains
 
 ## SHOULD read/watch
 
-1. **Coexistence of cycles of a continuous map of the line into itself**. Sharkovsky, Oleksandr M., 1964. _Ukrainian Mathematical Journal 16 (English translation: International Journal of Bifurcation and Chaos 5, 1995)_. `research · paper · origin`. [DOI 10.1142/s0218127495000934](https://doi.org/10.1142/s0218127495000934)
+1. ✅ **Coexistence of cycles of a continuous map of the line into itself**. Sharkovsky, Oleksandr M., 1964. _Ukrainian Mathematical Journal 16 (English translation: International Journal of Bifurcation and Chaos 5, 1995)_. `research · paper · origin`. [DOI 10.1142/s0218127495000934](https://doi.org/10.1142/s0218127495000934)
    Sharkovsky's theorem orders all whole numbers so that a map of the line with a cycle of one period must have cycles of every later period; it contains 'period three implies all periods' a decade before Li and Yorke.
 2. **An Introduction to Chaotic Dynamical Systems**. Devaney, Robert L., 1989. _Addison-Wesley (2nd ed.)_. `undergrad · textbook · textbook`
    An undergraduate mathematical treatment of chaos in one-dimensional and complex maps; gave a widely used definition of chaos (sensitivity, mixing, dense periodic orbits).
-3. **This equation will change how you see the world (the logistic map)**. Veritasium (Muller, Derek), 2020. _YouTube_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=ovJcsL7vyrk)
+3. ✅ **This equation will change how you see the world (the logistic map)**. Veritasium (Muller, Derek), 2020. _YouTube_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=ovJcsL7vyrk)
    A popular video on the logistic map, period doubling and Feigenbaum's constant, including its appearance in real experiments.
 
 ---

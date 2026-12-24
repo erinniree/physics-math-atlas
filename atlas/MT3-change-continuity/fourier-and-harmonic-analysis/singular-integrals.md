@@ -44,6 +44,10 @@ It turned harmonic analysis into a quantitative 'real-variable' subject with too
    Shows that the space BMO (functions of bounded mean oscillation) is the dual of the Hardy space H1 and develops real-variable Hardy space theory; cited in C. Fefferman's 1978 Fields Medal.
 3. **Classical Fourier Analysis (2nd ed.)**. Grafakos, Loukas, 2008. _Springer (Graduate Texts in Mathematics 249)_. `research · textbook · textbook`. [link](https://openlibrary.org/works/OL7945288W) · ISBN [9780387094311](https://openlibrary.org/isbn/9780387094311)
    Comprehensive modern graduate text on real-variable harmonic analysis, including singular integrals, Littlewood-Paley theory and a full proof of Carleson's theorem.
+4. **Real Analysis: Measure Theory, Integration, and Hilbert Spaces**. Stein, Elias M.; Shakarchi, Rami, 2005. _Princeton University Press (Princeton Lectures in Analysis III)_. `undergrad · textbook · textbook`
+   The standard readable course on Lebesgue integration, L1 and L2 spaces with Riesz-Fischer, and the differentiation and Hilbert-transform ideas that lead to singular integrals.
+5. **Fourier Analysis**. Duoandikoetxea, Javier, 2001. _American Mathematical Society (Graduate Studies in Mathematics 29)_. `grad · textbook · textbook`
+   A compact graduate text on the Hilbert transform, Calderón-Zygmund singular integrals, maximal functions and their bounds.
 
 ---
 

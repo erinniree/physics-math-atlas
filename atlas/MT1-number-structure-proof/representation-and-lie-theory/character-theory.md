@@ -42,15 +42,15 @@ Frobenius invented characters in 1896 answering a question of Dedekind; Maschke 
 
 ## SHOULD read/watch
 
-1. **Beweis des Satzes, dass diejenigen endlichen linearen Substitutionsgruppen, in welchen einige durchgehends verschwindende Coefficienten auftreten, intransitiv sind**. Maschke, Heinrich, 1899. _Mathematische Annalen 52_. `research · paper · origin`. [DOI 10.1007/bf01476165](https://doi.org/10.1007/bf01476165)
+1. ✅ **Beweis des Satzes, dass diejenigen endlichen linearen Substitutionsgruppen, in welchen einige durchgehends verschwindende Coefficienten auftreten, intransitiv sind**. Maschke, Heinrich, 1899. _Mathematische Annalen 52_. `research · paper · origin`. [DOI 10.1007/bf01476165](https://doi.org/10.1007/bf01476165)
    Maschke's theorem: every representation of a finite group (over the complex numbers) splits into irreducible pieces. This is why character tables can describe all representations.
-2. **On Groups of Order p^α q^β**. Burnside, William, 1904. _Proceedings of the London Mathematical Society (2) 1_. `research · paper · milestone`. [DOI 10.1112/plms/s2-1.1.388](https://doi.org/10.1112/plms/s2-1.1.388)
+2. ✅ **On Groups of Order p^α q^β**. Burnside, William, 1904. _Proceedings of the London Mathematical Society (2) 1_. `research · paper · milestone`. [DOI 10.1112/plms/s2-1.1.388](https://doi.org/10.1112/plms/s2-1.1.388)
    Using the new character theory, Burnside proved that a group whose order has only two prime factors is solvable, an early triumph showing representations can answer pure questions about groups.
 3. **ATLAS of Finite Groups**. Conway, J. H.; Curtis, R. T.; Norton, S. P. et al., 1985. _Oxford University Press_. `research · dataset · survey`. [link](https://openlibrary.org/works/OL1914183W) · ISBN [9780198531999](https://openlibrary.org/isbn/9780198531999)
    The famous large-format atlas of the sporadic and other simple groups with their subgroups and character tables; the reference everyone uses to look up a finite simple group.
-4. **GAP: Groups, Algorithms, Programming**. The GAP Group, 1986. _gap-system.org_. `grad · software · learning`. [link](https://www.gap-system.org/)
+4. ✅ **GAP: Groups, Algorithms, Programming**. The GAP Group, 1986. _gap-system.org_. `grad · software · learning`. [link](https://www.gap-system.org/)
    Free computer algebra system for computational group theory: compute character tables, subgroups and examples to experiment with groups.
-5. **Theory of Groups of Finite Order**. Burnside, William, 1897. _Cambridge University Press (2nd ed. 1911)_. `research · textbook · milestone`. [link](https://archive.org/details/cu31924086163726)
+5. ✅ **Theory of Groups of Finite Order**. Burnside, William, 1897. _Cambridge University Press (2nd ed. 1911)_. `research · textbook · milestone`. [link](https://archive.org/details/cu31924086163726)
    The first English book on finite groups; its 1911 edition used the new character theory and posed what became the Burnside problem.
 
 ---

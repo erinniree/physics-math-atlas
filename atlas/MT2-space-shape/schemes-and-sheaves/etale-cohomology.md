@@ -40,13 +40,17 @@ Built by Grothendieck, Artin and Verdier in SGA 4 (1963-64) precisely to attack 
 
 1. **The cohomology theory of abstract algebraic varieties**. Grothendieck, Alexander, 1960. _Proceedings of the International Congress of Mathematicians, Edinburgh 1958, Cambridge University Press, 103-118_. `research · paper · milestone`
    Grothendieck's ICM address announcing his programme: build a cohomology for varieties over any field, via schemes, strong enough to prove the Weil conjectures.
-2. **The Riemann Hypothesis over Finite Fields: From Weil to the Present Day**. Milne, James S., 2015. _arXiv (in The Legacy of Bernhard Riemann After One Hundred and Fifty Years, 2016)_. `grad · survey · survey`. [link](https://arxiv.org/abs/1509.00797) · [arXiv:1509.00797](https://arxiv.org/abs/1509.00797)
+2. ✅ **The Riemann Hypothesis over Finite Fields: From Weil to the Present Day**. Milne, James S., 2015. _arXiv (in The Legacy of Bernhard Riemann After One Hundred and Fifty Years, 2016)_. `grad · survey · survey`. [link](https://arxiv.org/abs/1509.00797) · [arXiv:1509.00797](https://arxiv.org/abs/1509.00797)
    A historical survey of the Weil conjectures from Artin and Hasse through Weil, Grothendieck and Deligne, explaining which ideas each step needed. The best map of how the problem shaped the field.
-3. ✅ **La conjecture de Weil: I**. Deligne, Pierre, 1974. _Publications Mathématiques de l'IHÉS 43, 273-307_. `research · paper · milestone`. [link](https://www.numdam.org/item/PMIHES_1974__43__273_0/) · [DOI 10.1007/bf02684373](https://doi.org/10.1007/bf02684373)
+3. **Schemes 1: Introduction**. Borcherds, Richard E., 2020. _Richard E Borcherds (YouTube)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=BX3jiLdehA4)
+   First lecture of a free course on schemes, covering sheaves, coherent sheaves and their cohomology, and the comparison between algebraic and analytic geometry.
+4. **Lectures on Etale Cohomology**. Milne, J. S., 2013. _jmilne.org (free notes)_. `grad · lecture-notes · learning`. [link](https://www.jmilne.org/math/CourseNotes/LEC.pdf)
+   Free, concise notes building étale cohomology and using it to prove the Weil conjectures' Lefschetz trace formula, the standard first reading.
+5. ✅ **La conjecture de Weil: I**. Deligne, Pierre, 1974. _Publications Mathématiques de l'IHÉS 43, 273-307_. `research · paper · milestone`. [link](https://www.numdam.org/item/PMIHES_1974__43__273_0/) · [DOI 10.1007/bf02684373](https://doi.org/10.1007/bf02684373)
    Deligne proves the last and hardest Weil conjecture, the analogue of the Riemann hypothesis for varieties over finite fields, using Grothendieck's étale cohomology. Cited for his 1978 Fields Medal and 2013 Abel Prize.
-4. **La conjecture de Weil: II**. Deligne, Pierre, 1980. _Publications Mathématiques de l'IHÉS 52, 137-252_. `research · paper · milestone`
+6. **La conjecture de Weil: II**. Deligne, Pierre, 1980. _Publications Mathématiques de l'IHÉS 52, 137-252_. `research · paper · milestone`
    Extends Deligne's 1974 theorem to a general theory of weights for sheaves, with many applications in number theory and representation theory.
-5. **The Stacks Project**. de Jong, Aise Johan; et al., 2005. _Columbia University (open-source, continually updated)_. `research · lecture-notes · textbook`. [link](https://stacks.math.columbia.edu)
+7. ✅ **The Stacks Project**. de Jong, Aise Johan; et al., 2005. _Columbia University (open-source, continually updated)_. `research · lecture-notes · textbook`. [link](https://stacks.math.columbia.edu)
    A collaborative, free, 7000+ page reference for schemes, cohomology and algebraic stacks with stable tags for every result; the modern successor to EGA.
 
 ---

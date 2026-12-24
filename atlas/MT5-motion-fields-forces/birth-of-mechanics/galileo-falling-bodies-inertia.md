@@ -39,11 +39,11 @@ This replaced Aristotle's qualitative picture with measurement and mathematics, 
 
 1. 🔗 **Dialogue Concerning the Two Chief World Systems (tr. S. Drake)**. Galilei, Galileo; Drake, Stillman, 1632. _Florence 1632; English tr. University of California Press 1953/1962_. `popular · historical-text · origin`. [link](https://archive.org/details/dialogodigalileo00gali_1) · ISBN [9780520004504](https://openlibrary.org/isbn/9780520004504)
    Contains the famous 'ship' thought experiment: inside a smoothly moving ship below deck, no experiment can tell you are moving. This is the first statement of the principle of relativity that Einstein later extended to light.
-2. **Galileo at Work: His Scientific Biography**. Drake, Stillman, 1978. _University of Chicago Press (Dover 1995)_. `undergrad · book · survey`. [link](https://archive.org/details/galileoatwork00stil)
+2. ✅ **Galileo at Work: His Scientific Biography**. Drake, Stillman, 1978. _University of Chicago Press (Dover 1995)_. `undergrad · book · survey`. [link](https://archive.org/details/galileoatwork00stil)
    The leading Galileo scholar reconstructs, from Galileo's working notes, how he actually discovered the law of fall and the parabolic path of projectiles.
-3. **The Construction of Modern Science: Mechanisms and Mechanics**. Westfall, Richard S., 1971. _Wiley / Cambridge University Press_. `intro · book · survey`. [link](https://archive.org/details/constructionofmo0000west)
+3. ✅ **The Construction of Modern Science: Mechanisms and Mechanics**. Westfall, Richard S., 1971. _Wiley / Cambridge University Press_. `intro · book · survey`. [link](https://archive.org/details/constructionofmo0000west)
    Short classic textbook on the 17th-century scientific revolution, organised around the tension between the mechanical philosophy and mathematical description.
-4. **The Mechanical Universe ... and Beyond (52-episode telecourse)**. Goodstein, David L., 1985. _Caltech / Annenberg; full series free on YouTube since 2016_. `intro · video · learning`. [link](https://www.pma.caltech.edu/news/pioneering-physics-show-mechanical-universe-now-youtube-53331)
+4. ✅ **The Mechanical Universe ... and Beyond (52-episode telecourse)**. Goodstein, David L., 1985. _Caltech / Annenberg; full series free on YouTube since 2016_. `intro · video · learning`. [link](https://www.pma.caltech.edu/news/pioneering-physics-show-mechanical-universe-now-youtube-53331)
    A celebrated 52-part television course mixing history, animation and lectures, covering Galileo, Kepler and Newton through energy, angular momentum and oscillations; excellent for seeing the story and the ideas together.
 
 ---

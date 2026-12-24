@@ -44,15 +44,15 @@ At first dismissed because it seemed to predict unseen massless particles, Yang-
 
 ## SHOULD read/watch
 
-1. **Feynman diagrams for the Yang-Mills field**. Faddeev, Ludvig D.; Popov, Victor N., 1967. _Physics Letters B_. `research · paper · origin`. [link](https://doi.org/10.1016/0370-2693%2867%2990067-6) · [DOI 10.1016/0370-2693(67)90067-6](https://doi.org/10.1016/0370-2693%2867%2990067-6)
+1. ✅ **Feynman diagrams for the Yang-Mills field**. Faddeev, Ludvig D.; Popov, Victor N., 1967. _Physics Letters B_. `research · paper · origin`. [link](https://doi.org/10.1016/0370-2693%2867%2990067-6) · [DOI 10.1016/0370-2693(67)90067-6](https://doi.org/10.1016/0370-2693%2867%2990067-6)
    Showed how to write correct Feynman rules for Yang-Mills theory using the path integral, introducing the 'ghost' fields needed to keep the bookkeeping consistent.
-2. **Renormalization of massless Yang-Mills fields**. 't Hooft, Gerard, 1971. _Nuclear Physics B_. `research · paper · origin`. [link](https://doi.org/10.1016/0550-3213%2871%2990395-6) · [DOI 10.1016/0550-3213(71)90395-6](https://doi.org/10.1016/0550-3213%2871%2990395-6)
+2. ✅ **Renormalization of massless Yang-Mills fields**. 't Hooft, Gerard, 1971. _Nuclear Physics B_. `research · paper · origin`. [link](https://doi.org/10.1016/0550-3213%2871%2990395-6) · [DOI 10.1016/0550-3213(71)90395-6](https://doi.org/10.1016/0550-3213%2871%2990395-6)
    't Hooft's first paper, as a student of Veltman, proving that massless Yang-Mills theories can be renormalised.
-3. **Quantum Yang-Mills Theory (Clay Millennium Prize problem description)**. Jaffe, Arthur; Witten, Edward, 2000. _Clay Mathematics Institute_. `research · problem-list · survey`. [link](https://www.arthurjaffe.com/Assets/pdf/QuantumYangMillsWebRevised.pdf)
+3. 🔗 **Quantum Yang-Mills Theory (Clay Millennium Prize problem description)**. Jaffe, Arthur; Witten, Edward, 2000. _Clay Mathematics Institute_. `research · problem-list · survey`. [link](https://www.arthurjaffe.com/Assets/pdf/QuantumYangMillsWebRevised.pdf)
    The official statement of the million-dollar problem: prove mathematically that quantum Yang-Mills theory exists and that its lightest particle has positive mass (the 'mass gap'), which would explain confinement rigorously.
-4. **Quantum Field Theory**. Srednicki, Mark, 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://web.physics.ucsb.edu/~mark/qft.html) · ISBN [9780521864497](https://openlibrary.org/isbn/9780521864497)
+4. ✅ **Quantum Field Theory**. Srednicki, Mark, 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://web.physics.ucsb.edu/~mark/qft.html) · ISBN [9780521864497](https://openlibrary.org/isbn/9780521864497)
    A clear modular graduate textbook built around path integrals; a free draft has long been on the author's web page.
-5. **Fearful Symmetry: The Search for Beauty in Modern Physics**. Zee, Anthony, 1986. _Princeton University Press_. `popular · popular-book · learning`. [DOI 10.1515/9781400874507](https://doi.org/10.1515/9781400874507) · ISBN [9781400874507](https://openlibrary.org/isbn/9781400874507)
+5. ✅ **Fearful Symmetry: The Search for Beauty in Modern Physics**. Zee, Anthony, 1986. _Princeton University Press_. `popular · popular-book · learning`. [DOI 10.1515/9781400874507](https://doi.org/10.1515/9781400874507) · ISBN [9781400874507](https://openlibrary.org/isbn/9781400874507)
    A popular account of how symmetry became the guiding principle of fundamental physics, from relativity to gauge theories and grand unification.
 6. ✅ **Gauge Theories of the Forces between Elementary Particles**. 't Hooft, Gerard, 1980. _Scientific American_. `popular · survey · learning`. [DOI 10.1038/scientificamerican0680-104](https://doi.org/10.1038/scientificamerican0680-104)
    't Hooft's popular explanation of gauge symmetry as the principle behind all the forces between elementary particles.

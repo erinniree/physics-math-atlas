@@ -42,6 +42,8 @@ _Nothing listed yet._
    Visual explanation of Hopfield networks: memories as minima of an energy landscape, recalled by sliding downhill.
 3. **Hopfield network: How are memories stored in neural networks? #SoME2**. Layerwise Lectures, 2022. _YouTube (Layerwise Lectures)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=piF6D6CQxUw)
    Intro-level explanation of how Hopfield networks store and retrieve patterns, linked to the 2024 physics Nobel.
+4. **The Nobel Prize in Physics 2024 - Popular science background (machine learning with artificial neural networks)**. Royal Swedish Academy of Sciences, 2024. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2024/popular-information/)
+   Explains Hopfield's associative-memory network built like a spin system and Hinton's Boltzmann machine, the physics roots of modern machine learning.
 
 ---
 

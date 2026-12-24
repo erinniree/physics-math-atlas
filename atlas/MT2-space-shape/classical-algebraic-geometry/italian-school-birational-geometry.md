@@ -44,6 +44,12 @@ The Italians had marvellous geometric intuition but their proofs grew unreliable
    Brill and Noether rebuild Riemann's results on curves purely algebraically and geometrically, without complex analysis, founding the algebro-geometric tradition later carried on by the Italian school.
 3. **History of Algebraic Geometry: An Outline of the History and Development of Algebraic Geometry**. Dieudonné, Jean, 1985. _Wadsworth (French original 1974)_. `undergrad · book · survey`
    Grothendieck's collaborator traces the subject in seven periods, from the Greeks through the Italians to schemes; the standard history.
+4. ⚠️ **Undergraduate Algebraic Geometry**. Reid, Miles, 1988. _Cambridge University Press (LMS Student Texts 12)_. `undergrad · textbook · textbook`
+   A short, witty student introduction to varieties and the Zariski topology, ending with an essay on the history of the subject from the Italian school to Weil, Zariski and Grothendieck.
+5. **An Innovator Who Brings Order to an Infinitude of Equations**. Kevin Hartnett, 2018. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/caucher-birkar-who-fled-war-and-found-asylum-wins-fields-medal-20180801/)
+   A popular account of Caucher Birkar's Fields Medal work in birational geometry, the programme of simplifying algebraic varieties to standard minimal models.
+6. ✅ **Complex Algebraic Surfaces**. Beauville, Arnaud, 1996. _Cambridge University Press (LMS Student Texts 34, 2nd ed.)_. `grad · textbook · textbook`
+   The short standard student text on the Enriques-Castelnuovo classification of algebraic surfaces, the crowning achievement of the Italian school, in modern language.
 
 ---
 

@@ -38,7 +38,7 @@ It was a key step between Kant and relativity, influencing Einstein and the logi
    Poincare on intuition and logic in mathematics, the meaning of physical laws and the objectivity of science.
 2. **Science et Methode (Science and Method)**. Poincare, Henri, 1908. _Flammarion, Paris_. `popular · historical-text · origin`
    Contains Poincare's famous account of mathematical discovery (the idea that came to him stepping onto a bus), a starting point for the psychology of invention.
-3. **Science and Hypothesis (English translation, Project Gutenberg)**. Poincare, Henri, 1905. _Project Gutenberg (Walter Scott Publishing translation)_. `popular · historical-text · learning`. [link](https://www.gutenberg.org/ebooks/37157)
+3. ✅ **Science and Hypothesis (English translation, Project Gutenberg)**. Poincare, Henri, 1905. _Project Gutenberg (Walter Scott Publishing translation)_. `popular · historical-text · learning`. [link](https://www.gutenberg.org/ebooks/37157)
    Free English text of Poincare's classic, discussing numbers, space, force and probability and arguing that some basic principles are conventions.
 
 ---

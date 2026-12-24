@@ -37,11 +37,11 @@ Derived in 1931 from the time-reversibility of microscopic laws, it was the firs
 
 ## SHOULD read/watch
 
-1. **Statistical-Mechanical Theory of Irreversible Processes. I.**. Kubo, Ryogo, 1957. _Journal of the Physical Society of Japan 12, 570_. `research · paper · origin`. [DOI 10.1143/jpsj.12.570](https://doi.org/10.1143/jpsj.12.570)
+1. ✅ **Statistical-Mechanical Theory of Irreversible Processes. I.**. Kubo, Ryogo, 1957. _Journal of the Physical Society of Japan 12, 570_. `research · paper · origin`. [DOI 10.1143/jpsj.12.570](https://doi.org/10.1143/jpsj.12.570)
    Linear response theory: how a system in equilibrium responds to a small push is fixed by its spontaneous fluctuations (Kubo formulas for conductivity and more).
 2. **Thermodynamic Theory of Structure, Stability and Fluctuations**. Glansdorff, P.; Prigogine, I., 1971. _Wiley-Interscience_. `research · book · origin`
    Technical statement of the theory of dissipative structures cited in Prigogine's 1977 Nobel Prize in Chemistry.
-3. **The Nobel Prize in Chemistry 1977: Ilya Prigogine, press release**. Royal Swedish Academy of Sciences, 1977. _nobelprize.org_. `intro · encyclopedia · learning`. [link](https://www.nobelprize.org/prizes/chemistry/1977/press-release/)
+3. ✅ **The Nobel Prize in Chemistry 1977: Ilya Prigogine, press release**. Royal Swedish Academy of Sciences, 1977. _nobelprize.org_. `intro · encyclopedia · learning`. [link](https://www.nobelprize.org/prizes/chemistry/1977/press-release/)
    Official account of the prize "for his contributions to non-equilibrium thermodynamics, particularly the theory of dissipative structures", with Benard convection as the key example.
 
 ---

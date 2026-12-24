@@ -104,22 +104,22 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
 | 1 | [Newton's fractal (which Newton knew nothing about)](https://www.youtube.com/watch?v=-RdOwhmqP5s) — Sanderson | 2021 | popular | video | [Newton's method for solving equations](newton-method.md) |
-| 2 | [Guest Editors' Introduction: The Top 10 Algorithms](https://doi.org/10.1109/MCISE.2000.814652) — Dongarra and Sullivan | 2000 | intro | survey | [Scientific computing and computer simulation](scientific-computing.md) |
-| 3 | [Numerical Analysis (essay in The Princeton Companion to Mathematics)](https://people.maths.ox.ac.uk/trefethen/NAessay.pdf) — Trefethen | 2008 | intro | encyclopedia | [Numerical analysis](numerical-analysis.md) |
-| 4 | [18.06 Linear Algebra (Spring 2010)](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/) — Strang | 2010 | intro | course | [Gaussian elimination and matrix factorization](gaussian-elimination.md) |
-| 5 | [Gauss and the history of the fast Fourier transform](https://doi.org/10.1109/MASSP.1984.1162257) — Heideman et al. | 1984 | undergrad | survey | [Fast Fourier Transform (FFT)](fast-fourier-transform.md) |
+| 2 | ✅ [Guest Editors' Introduction: The Top 10 Algorithms](https://doi.org/10.1109/MCISE.2000.814652) — Dongarra and Sullivan | 2000 | intro | survey | [Scientific computing and computer simulation](scientific-computing.md) |
+| 3 | 🔗 [Numerical Analysis (essay in The Princeton Companion to Mathematics)](https://people.maths.ox.ac.uk/trefethen/NAessay.pdf) — Trefethen | 2008 | intro | encyclopedia | [Numerical analysis](numerical-analysis.md) |
+| 4 | ✅ [18.06 Linear Algebra (Spring 2010)](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/) — Strang | 2010 | intro | course | [Gaussian elimination and matrix factorization](gaussian-elimination.md) |
+| 5 | ✅ [Gauss and the history of the fast Fourier transform](https://doi.org/10.1109/MASSP.1984.1162257) — Heideman et al. | 1984 | undergrad | survey | [Fast Fourier Transform (FFT)](fast-fourier-transform.md) |
 | 6 | Numerical Recipes: The Art of Scientific Computing — Press et al. | 1986 | undergrad | textbook | [Scientific computing and computer simulation](scientific-computing.md) |
 | 7 | ✅ [What every computer scientist should know about floating-point arithmetic](https://doi.org/10.1145/103162.103163) — Goldberg | 1991 | undergrad | survey | [Floating-point arithmetic, conditioning and numerical stability](floating-point-and-conditioning.md) |
-| 8 | [Historical Development of the Newton-Raphson Method](https://doi.org/10.1137/1037125) — Ypma | 1995 | undergrad | survey | [Newton's method for solving equations](newton-method.md) |
-| 9 | [Numerical Linear Algebra](https://doi.org/10.1137/1.9780898719574) — Trefethen and Bau | 1997 | undergrad | textbook | [Gaussian elimination and matrix factorization](gaussian-elimination.md), [Numerical analysis](numerical-analysis.md), [Floating-point arithmetic, conditioning and numerical stability](floating-point-and-conditioning.md) |
+| 8 | ✅ [Historical Development of the Newton-Raphson Method](https://doi.org/10.1137/1037125) — Ypma | 1995 | undergrad | survey | [Newton's method for solving equations](newton-method.md) |
+| 9 | ✅ [Numerical Linear Algebra](https://doi.org/10.1137/1.9780898719574) — Trefethen and Bau | 1997 | undergrad | textbook | [Gaussian elimination and matrix factorization](gaussian-elimination.md), [Numerical analysis](numerical-analysis.md), [Floating-point arithmetic, conditioning and numerical stability](floating-point-and-conditioning.md) |
 | 10 | Approximation Theory and Approximation Practice — Trefethen | 2013 | undergrad | textbook | [Approximation theory and spectral methods](spectral-methods-approximation.md) |
-| 11 | [The Princeton Companion to Applied Mathematics](https://doi.org/10.1515/9781400874477) — Higham and Dennis | 2015 | undergrad | encyclopedia | [Numerical analysis](numerical-analysis.md), [Scientific computing and computer simulation](scientific-computing.md) |
+| 11 | ✅ [The Princeton Companion to Applied Mathematics](https://doi.org/10.1515/9781400874477) — Higham and Dennis | 2015 | undergrad | encyclopedia | [Numerical analysis](numerical-analysis.md), [Scientific computing and computer simulation](scientific-computing.md) |
 | 12 | An Analysis of the Finite Element Method — Strang and Fix | 1973 | grad | textbook | [Finite element method](finite-element-method.md) |
 | 13 | [Matrix Computations](https://openlibrary.org/works/OL3261782W) — Golub and Van Loan | 1983 | grad | textbook | [Gaussian elimination and matrix factorization](gaussian-elimination.md), [Eigenvalue and SVD algorithms (QR algorithm)](eigenvalue-algorithms.md) |
 | 14 | Solving Ordinary Differential Equations I: Nonstiff Problems — Hairer et al. | 1987 | grad | textbook | [Numerical solution of ODEs (Runge-Kutta, multistep, stiffness)](runge-kutta-ode-solvers.md) |
-| 15 | [Spectral Methods in MATLAB](https://doi.org/10.1137/1.9780898719598) — Trefethen | 2000 | grad | textbook | [Approximation theory and spectral methods](spectral-methods-approximation.md) |
-| 16 | [Geometric Numerical Integration: Structure-Preserving Algorithms for Ordinary Differential Equations](https://doi.org/10.1007/3-540-30666-8) — Hairer et al. | 2006 | grad | textbook | [Geometric (symplectic) numerical integration](geometric-integration.md) |
-| 17 | [Finite Difference Methods for Ordinary and Partial Differential Equations](https://doi.org/10.1137/1.9780898717839) — LeVeque | 2007 | grad | textbook | [Numerical solution of ODEs (Runge-Kutta, multistep, stiffness)](runge-kutta-ode-solvers.md), [Finite differences, the CFL condition and stability of PDE schemes](finite-difference-methods.md) |
+| 15 | ✅ [Spectral Methods in MATLAB](https://doi.org/10.1137/1.9780898719598) — Trefethen | 2000 | grad | textbook | [Approximation theory and spectral methods](spectral-methods-approximation.md) |
+| 16 | ✅ [Geometric Numerical Integration: Structure-Preserving Algorithms for Ordinary Differential Equations](https://doi.org/10.1007/3-540-30666-8) — Hairer et al. | 2006 | grad | textbook | [Geometric (symplectic) numerical integration](geometric-integration.md) |
+| 17 | ✅ [Finite Difference Methods for Ordinary and Partial Differential Equations](https://doi.org/10.1137/1.9780898717839) — LeVeque | 2007 | grad | textbook | [Numerical solution of ODEs (Runge-Kutta, multistep, stiffness)](runge-kutta-ode-solvers.md), [Finite differences, the CFL condition and stability of PDE schemes](finite-difference-methods.md) |
 | 18 | ✅ [Ueber die numerische Auflösung von Differentialgleichungen](https://doi.org/10.1007/BF01446807) — Runge | 1895 | research | paper | [Numerical solution of ODEs (Runge-Kutta, multistep, stiffness)](runge-kutta-ode-solvers.md) |
 | 19 | ✅ [Über die partiellen Differenzengleichungen der mathematischen Physik](https://doi.org/10.1007/BF01448839) — Courant et al. | 1928 | research | paper | [Finite differences, the CFL condition and stability of PDE schemes](finite-difference-methods.md) |
 | 20 | ✅ [Variational methods for the solution of problems of equilibrium and vibrations](https://doi.org/10.1090/S0002-9904-1943-07818-4) — Courant | 1943 | research | paper | [Finite element method](finite-element-method.md) |
@@ -130,8 +130,8 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 25 | ✅ [An Algorithm for the Machine Calculation of Complex Fourier Series](https://doi.org/10.1090/S0025-5718-1965-0178586-1) — Cooley and Tukey | 1965 | research | paper | [Fast Fourier Transform (FFT)](fast-fourier-transform.md) |
 | 26 | ✅ [Multi-level adaptive solutions to boundary-value problems](https://doi.org/10.1090/S0025-5718-1977-0431719-X) — Brandt | 1977 | research | paper | [Multigrid and fast multipole methods](multigrid-fast-solvers.md) |
 | 27 | ✅ [A fast algorithm for particle simulations](https://doi.org/10.1016/0021-9991%2887%2990140-9) — Greengard and Rokhlin | 1987 | research | paper | [Multigrid and fast multipole methods](multigrid-fast-solvers.md) |
-| 28 | [Compressed sensing](https://doi.org/10.1109/TIT.2006.871582) — Donoho | 2006 | research | paper | [Compressed sensing and randomized numerical linear algebra](compressed-sensing-randomized-numerics.md) |
-| 29 | [Robust uncertainty principles: exact signal reconstruction from highly incomplete frequency information](https://arxiv.org/abs/math/0409186) — Candès et al. | 2006 | research | paper | [Compressed sensing and randomized numerical linear algebra](compressed-sensing-randomized-numerics.md) |
+| 28 | ✅ [Compressed sensing](https://doi.org/10.1109/TIT.2006.871582) — Donoho | 2006 | research | paper | [Compressed sensing and randomized numerical linear algebra](compressed-sensing-randomized-numerics.md) |
+| 29 | ✅ [Robust uncertainty principles: exact signal reconstruction from highly incomplete frequency information](https://arxiv.org/abs/math/0409186) — Candès et al. | 2006 | research | paper | [Compressed sensing and randomized numerical linear algebra](compressed-sensing-randomized-numerics.md) |
 
 ## Concepts
 
@@ -139,8 +139,8 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 |---|---|---|---|---|---|---|
 | [Newton's method for solving equations](newton-method.md) | technique | 1690 | ★☆☆☆☆ | settled | 2 | 3 |
 | [Gaussian elimination and matrix factorization](gaussian-elimination.md) | technique | 1809 | ★★☆☆☆ | settled | 3 | 7 |
-| [Numerical solution of ODEs (Runge-Kutta, multistep, stiffness)](runge-kutta-ode-solvers.md) | technique | 1895 | ★★☆☆☆ | settled | 3 | 4 |
-| [Finite differences, the CFL condition and stability of PDE schemes](finite-difference-methods.md) | technique | 1928 | ★★★☆☆ | settled | 3 | 5 |
+| [Numerical solution of ODEs (Runge-Kutta, multistep, stiffness)](runge-kutta-ode-solvers.md) | technique | 1895 | ★★☆☆☆ | settled | 3 | 7 |
+| [Finite differences, the CFL condition and stability of PDE schemes](finite-difference-methods.md) | technique | 1928 | ★★★☆☆ | settled | 3 | 9 |
 | [Finite element method](finite-element-method.md) | technique | 1943 | ★★★☆☆ | settled | 2 | 3 |
 | [Numerical analysis](numerical-analysis.md) | framework | 1947 | ★★☆☆☆ | active-research | 3 | 6 |
 | [Floating-point arithmetic, conditioning and numerical stability](floating-point-and-conditioning.md) | theory | 1948 | ★★☆☆☆ | settled | 3 | 5 |
@@ -150,7 +150,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | [Fast Fourier Transform (FFT)](fast-fourier-transform.md) | technique | 1965 | ★★★☆☆ | settled | 2 | 4 |
 | [Multigrid and fast multipole methods](multigrid-fast-solvers.md) | technique | 1977 | ★★★★☆ | settled | 2 | 2 |
 | [Approximation theory and spectral methods](spectral-methods-approximation.md) | technique | 1988 | ★★★☆☆ | active-research | 2 | 1 |
-| [Geometric (symplectic) numerical integration](geometric-integration.md) | technique | 1991 | ★★★★☆ | active-research | 1 | 2 |
-| [Compressed sensing and randomized numerical linear algebra](compressed-sensing-randomized-numerics.md) | technique | 2006 | ★★★★☆ | active-research | 2 | 1 |
+| [Geometric (symplectic) numerical integration](geometric-integration.md) | technique | 1991 | ★★★★☆ | active-research | 1 | 4 |
+| [Compressed sensing and randomized numerical linear algebra](compressed-sensing-randomized-numerics.md) | technique | 2006 | ★★★★☆ | active-research | 2 | 4 |
 
 **Badges.** ✅ verified: an outside database (Crossref, OpenAlex, arXiv, Open Library, YouTube) or the page itself confirmed the title · 🔗 reachable: the link opens but the title was not machine-confirmed · 🔒 the site refuses automated checks, open it yourself · ⚠️ unverified: treat as a lead, not a citation · no badge: not checked yet (or the check services did not answer; rerun `tools/verify.py --retry-failed`).

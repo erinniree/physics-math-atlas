@@ -61,21 +61,21 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 1 | ✅ [A method for obtaining digital signatures and public-key cryptosystems](https://doi.org/10.1145/359340.359342) — Rivest et al. | 1978 | undergrad | paper | [Public-key cryptography (Diffie-Hellman, RSA)](public-key-cryptography.md) |
 | 2 | Introduction to Modern Cryptography — Katz and Lindell | 2007 | undergrad | textbook | [Public-key cryptography (Diffie-Hellman, RSA)](public-key-cryptography.md) |
 | 3 | The Theory of Error-Correcting Codes — MacWilliams and Sloane | 1977 | grad | textbook | [Error-correcting codes](error-correcting-codes.md) |
-| 4 | [Information Theory, Inference, and Learning Algorithms](http://www.inference.phy.cam.ac.uk/mackay/itila/) — MacKay | 2003 | grad | textbook | [Error-correcting codes](error-correcting-codes.md), [Capacity-approaching codes: LDPC, turbo and polar codes](shannon-capacity-achieving-codes.md) |
-| 5 | [FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard](https://doi.org/10.6028/NIST.FIPS.203) — Technology | 2024 | grad | survey | [Lattice-based and post-quantum cryptography](lattice-cryptography.md) |
+| 4 | ✅ [Information Theory, Inference, and Learning Algorithms](http://www.inference.phy.cam.ac.uk/mackay/itila/) — MacKay | 2003 | grad | textbook | [Error-correcting codes](error-correcting-codes.md), [Capacity-approaching codes: LDPC, turbo and polar codes](shannon-capacity-achieving-codes.md) |
+| 5 | ✅ [FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard](https://doi.org/10.6028/NIST.FIPS.203) — Technology | 2024 | grad | survey | [Lattice-based and post-quantum cryptography](lattice-cryptography.md) |
 | 6 | ✅ [Error Detecting and Error Correcting Codes](https://doi.org/10.1002/j.1538-7305.1950.tb00463.x) — Hamming | 1950 | research | paper | [Error-correcting codes](error-correcting-codes.md) |
 | 7 | ✅ [Polynomial Codes Over Certain Finite Fields](https://doi.org/10.1137/0108018) — Reed and Solomon | 1960 | research | paper | [Error-correcting codes](error-correcting-codes.md) |
-| 8 | [Low-density parity-check codes](https://doi.org/10.1109/TIT.1962.1057683) — Gallager | 1962 | research | paper | [Capacity-approaching codes: LDPC, turbo and polar codes](shannon-capacity-achieving-codes.md) |
+| 8 | ✅ [Low-density parity-check codes](https://doi.org/10.1109/TIT.1962.1057683) — Gallager | 1962 | research | paper | [Capacity-approaching codes: LDPC, turbo and polar codes](shannon-capacity-achieving-codes.md) |
 | 9 | ✅ [New directions in cryptography](https://doi.org/10.1109/TIT.1976.1055638) — Diffie and Hellman | 1976 | research | paper | [Public-key cryptography (Diffie-Hellman, RSA)](public-key-cryptography.md) |
-| 10 | [Near Shannon limit error-correcting coding and decoding: Turbo-codes](https://doi.org/10.1109/ICC.1993.397441) — Berrou et al. | 1993 | research | paper | [Capacity-approaching codes: LDPC, turbo and polar codes](shannon-capacity-achieving-codes.md) |
-| 11 | [On lattices, learning with errors, random linear codes, and cryptography](https://doi.org/10.1145/1060590.1060603) — Regev | 2005 | research | paper | [Lattice-based and post-quantum cryptography](lattice-cryptography.md) |
+| 10 | ✅ [Near Shannon limit error-correcting coding and decoding: Turbo-codes](https://doi.org/10.1109/ICC.1993.397441) — Berrou et al. | 1993 | research | paper | [Capacity-approaching codes: LDPC, turbo and polar codes](shannon-capacity-achieving-codes.md) |
+| 11 | ✅ [On lattices, learning with errors, random linear codes, and cryptography](https://doi.org/10.1145/1060590.1060603) — Regev | 2005 | research | paper | [Lattice-based and post-quantum cryptography](lattice-cryptography.md) |
 
 ## Concepts
 
 | Concept | Kind | Since | Difficulty | Status | MUST | SHOULD |
 |---|---|---|---|---|---|---|
 | [Error-correcting codes](error-correcting-codes.md) | theory | 1950 | ★★★☆☆ | settled | 4 | 8 |
-| [Capacity-approaching codes: LDPC, turbo and polar codes](shannon-capacity-achieving-codes.md) | technique | 1962 | ★★★★☆ | settled | 3 | 4 |
+| [Capacity-approaching codes: LDPC, turbo and polar codes](shannon-capacity-achieving-codes.md) | technique | 1962 | ★★★★☆ | settled | 3 | 5 |
 | [Public-key cryptography (Diffie-Hellman, RSA)](public-key-cryptography.md) | technique | 1976 | ★★☆☆☆ | settled | 3 | 5 |
 | [Lattice-based and post-quantum cryptography](lattice-cryptography.md) | technique | 2005 | ★★★★☆ | active-research | 2 | 3 |
 

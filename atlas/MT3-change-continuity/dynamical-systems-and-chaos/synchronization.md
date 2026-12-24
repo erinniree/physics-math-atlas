@@ -38,13 +38,13 @@ Winfree and Kuramoto turned a biological curiosity into a mathematical theory re
 
 ## SHOULD read/watch
 
-1. **Biological rhythms and the behavior of populations of coupled oscillators**. Winfree, Arthur T., 1967. _Journal of Theoretical Biology 16_. `research · paper · origin`. [link](https://doi.org/10.1016/0022-5193%2867%2990051-3) · [DOI 10.1016/0022-5193(67)90051-3](https://doi.org/10.1016/0022-5193%2867%2990051-3)
+1. ✅ **Biological rhythms and the behavior of populations of coupled oscillators**. Winfree, Arthur T., 1967. _Journal of Theoretical Biology 16_. `research · paper · origin`. [link](https://doi.org/10.1016/0022-5193%2867%2990051-3) · [DOI 10.1016/0022-5193(67)90051-3](https://doi.org/10.1016/0022-5193%2867%2990051-3)
    Winfree modelled fireflies, heart cells and other biological clocks as many weakly coupled oscillators and found a sudden onset of collective synchrony, the start of the mathematical theory of sync.
-2. **From Kuramoto to Crawford: exploring the onset of synchronization in populations of coupled oscillators**. Strogatz, Steven H., 2000. _Physica D 143_. `research · survey · survey`. [link](https://doi.org/10.1016/S0167-2789%2800%2900094-4) · [DOI 10.1016/s0167-2789(00)00094-4](https://doi.org/10.1016/s0167-2789%2800%2900094-4)
+2. ✅ **From Kuramoto to Crawford: exploring the onset of synchronization in populations of coupled oscillators**. Strogatz, Steven H., 2000. _Physica D 143_. `research · survey · survey`. [link](https://doi.org/10.1016/S0167-2789%2800%2900094-4) · [DOI 10.1016/s0167-2789(00)00094-4](https://doi.org/10.1016/s0167-2789%2800%2900094-4)
    A readable survey of the history and mathematics of the Kuramoto model and its unsolved questions.
-3. **Synchronization in chaotic systems**. Pecora, Louis M.; Carroll, Thomas L., 1990. _Physical Review Letters 64_. `research · paper · milestone`. [DOI 10.1103/physrevlett.64.821](https://doi.org/10.1103/physrevlett.64.821)
+3. ✅ **Synchronization in chaotic systems**. Pecora, Louis M.; Carroll, Thomas L., 1990. _Physical Review Letters 64_. `research · paper · milestone`. [DOI 10.1103/physrevlett.64.821](https://doi.org/10.1103/physrevlett.64.821)
    Showed that two chaotic circuits can be made to move in perfect lockstep, surprising given chaos's sensitivity, with ideas for secure communication.
-4. **Collective dynamics of small-world networks**. Watts, Duncan J.; Strogatz, Steven H., 1998. _Nature_. `research · paper · origin`. [DOI 10.1038/30918](https://doi.org/10.1038/30918)
+4. ✅ **Collective dynamics of small-world networks**. Watts, Duncan J.; Strogatz, Steven H., 1998. _Nature_. `research · paper · origin`. [DOI 10.1038/30918](https://doi.org/10.1038/30918)
    Shows that adding a few random shortcuts to a regular network makes everyone only a few steps apart ("six degrees of separation"). It launched network science across physics, biology and sociology.
 5. **Nonlinear Dynamics and Chaos**. Strogatz, Steven H., 1994. _Addison-Wesley / Westview_. `undergrad · textbook · textbook`. ISBN [9780201543445](https://openlibrary.org/isbn/9780201543445)
    The best first textbook on the subject: geometric, picture-driven and full of real applications, from fixed points and bifurcations to the Lorenz equations, the logistic map and fractals, needing only calculus.

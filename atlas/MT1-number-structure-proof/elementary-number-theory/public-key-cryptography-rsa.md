@@ -36,14 +36,14 @@ It turned number theory, long praised by Hardy as useless, into the foundation o
    The RSA system: security rests on the fact that multiplying two big primes is easy but factoring the product is hard. Turned pure number theory (Fermat-Euler theorem) into the backbone of internet security; Turing Award 2002.
 2. ✅ **New directions in cryptography**. Diffie, Whitfield; Hellman, Martin E., 1976. _IEEE Transactions on Information Theory_. `research · paper · origin`. [DOI 10.1109/tit.1976.1055638](https://doi.org/10.1109/tit.1976.1055638)
    Shows how two strangers can agree on a secret key over a public channel, and proposes public-key cryptography and digital signatures. It is the foundation of secure internet communication; Turing Award 2015.
-3. **An Introduction to Mathematical Cryptography**. Hoffstein, Jeffrey; Pipher, Jill; Silverman, Joseph H., 2008. _Springer, Undergraduate Texts in Mathematics_. `undergrad · textbook · textbook`. [DOI 10.1007/978-0-387-77993-5](https://doi.org/10.1007/978-0-387-77993-5)
+3. ✅ **An Introduction to Mathematical Cryptography**. Hoffstein, Jeffrey; Pipher, Jill; Silverman, Joseph H., 2008. _Springer, Undergraduate Texts in Mathematics_. `undergrad · textbook · textbook`. [DOI 10.1007/978-0-387-77993-5](https://doi.org/10.1007/978-0-387-77993-5)
    Undergraduate textbook covering Diffie-Hellman, RSA, factoring and primality algorithms, elliptic-curve and lattice-based cryptography.
 
 ## SHOULD read/watch
 
-1. **Elliptic Curve Cryptosystems**. Koblitz, Neal, 1987. _Mathematics of Computation_. `undergrad · paper · origin`. [DOI 10.1090/s0025-5718-1987-0866109-5](https://doi.org/10.1090/s0025-5718-1987-0866109-5)
+1. ✅ **Elliptic Curve Cryptosystems**. Koblitz, Neal, 1987. _Mathematics of Computation_. `undergrad · paper · origin`. [DOI 10.1090/s0025-5718-1987-0866109-5](https://doi.org/10.1090/s0025-5718-1987-0866109-5)
    Proposes (independently of Victor Miller) building cryptography on the group of points of an elliptic curve over a finite field; elliptic-curve cryptography now secures most web traffic.
-2. **Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms on a Quantum Computer**. Shor, Peter W., 1997. _SIAM Journal on Computing_. `research · paper · origin`. [DOI 10.1137/s0097539795293172](https://doi.org/10.1137/s0097539795293172) · [arXiv:quant-ph/9508027](https://arxiv.org/abs/quant-ph/9508027)
+2. ✅ **Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms on a Quantum Computer**. Shor, Peter W., 1997. _SIAM Journal on Computing_. `research · paper · origin`. [DOI 10.1137/s0097539795293172](https://doi.org/10.1137/s0097539795293172) · [arXiv:quant-ph/9508027](https://arxiv.org/abs/quant-ph/9508027)
    Shows a quantum computer could factor large numbers quickly, which would break RSA encryption. It turned quantum computing from a curiosity into a major field (conference version 1994; Nevanlinna Prize 1998).
 3. **The Code Book**. Singh, Simon, 1999. _Fourth Estate / Doubleday_. `popular · popular-book · learning`
    Popular history of secret codes culminating in the invention of public-key cryptography and RSA, with clear explanations of the number theory used.

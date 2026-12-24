@@ -8,7 +8,7 @@ _Also known as:_ liquid-gas critical point, critical fluctuations
 |---|---|---|---|---|
 | discovery | settled | ★★☆☆☆ | 1869 | Andrews, Thomas; van der Waals, Johannes Diderik; Einstein, Albert |
 
-**Origin work:** [The Bakerian Lecture: On the continuity of the gaseous and liquid states of matter](https://doi.org/10.1098/rstl.1869.0021) (Andrews, 1869)
+**Origin work:** ✅ [The Bakerian Lecture: On the continuity of the gaseous and liquid states of matter](https://doi.org/10.1098/rstl.1869.0021) (Andrews, 1869)
 
 ## What it is
 
@@ -29,7 +29,7 @@ Van der Waals explained its existence in 1873 and Einstein explained critical op
 
 ## MUST read/watch
 
-1. **The Bakerian Lecture: On the continuity of the gaseous and liquid states of matter**. Andrews, Thomas, 1869. _Philosophical Transactions of the Royal Society 159, 575_. `research · experiment · origin`. [DOI 10.1098/rstl.1869.0021](https://doi.org/10.1098/rstl.1869.0021)
+1. ✅ **The Bakerian Lecture: On the continuity of the gaseous and liquid states of matter**. Andrews, Thomas, 1869. _Philosophical Transactions of the Royal Society 159, 575_. `research · experiment · origin`. [DOI 10.1098/rstl.1869.0021](https://doi.org/10.1098/rstl.1869.0021)
    Experiments on carbon dioxide discover the critical point: above about 31 degrees Celsius no pressure can liquefy the gas, and liquid and gas merge continuously.
 2. **Over de Continuiteit van den Gas- en Vloeistoftoestand**. van der Waals, Johannes Diderik, 1873. _Doctoral thesis, Leiden_. `research · historical-text · origin`
    The van der Waals equation: molecules with size and mutual attraction explain why gases condense to liquids and why there is a critical point; Nobel Prize 1910.
@@ -38,15 +38,21 @@ Van der Waals explained its existence in 1873 and Einstein explained critical op
 
 ## SHOULD read/watch
 
-1. **Theorie der Opaleszenz von homogenen Flussigkeiten und Flussigkeitsgemischen in der Nahe des kritischen Zustandes**. Einstein, Albert, 1910. _Annalen der Physik 338, 1275_. `research · paper · origin`. [DOI 10.1002/andp.19103381612](https://doi.org/10.1002/andp.19103381612)
+1. ✅ **Theorie der Opaleszenz von homogenen Flussigkeiten und Flussigkeitsgemischen in der Nahe des kritischen Zustandes**. Einstein, Albert, 1910. _Annalen der Physik 338, 1275_. `research · paper · origin`. [DOI 10.1002/andp.19103381612](https://doi.org/10.1002/andp.19103381612)
    Explains critical opalescence, the milky glow of a fluid at its critical point, as light scattered by huge density fluctuations.
-2. **The Principle of Corresponding States**. Guggenheim, E. A., 1945. _Journal of Chemical Physics 13, 253_. `research · paper · milestone`. [DOI 10.1063/1.1724033](https://doi.org/10.1063/1.1724033)
+2. ✅ **The Principle of Corresponding States**. Guggenheim, E. A., 1945. _Journal of Chemical Physics 13, 253_. `research · paper · milestone`. [DOI 10.1063/1.1724033](https://doi.org/10.1063/1.1724033)
    Plots the liquid-gas coexistence curves of eight different fluids on one universal curve and finds a cube-root shape, not the square root that mean-field theory predicts: early evidence for universality.
-3. **How Do Magnets Work? An Introduction to the Ising Model**. ThoughtBucket, 2026. _YouTube (ThoughtBucket)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=BHHoTagq03A)
+3. **Press release: The 1982 Nobel Prize in Physics (Wilson)**. Royal Swedish Academy of Sciences, 1982. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1982/press-release/)
+   Announces Kenneth Wilson's prize for the theory of critical phenomena in phase transitions, building on Kadanoff's block-spin scaling.
+4. ✅ **Lectures on Statistical Physics**. Tong, David, 2012. _University of Cambridge, DAMTP (Part II course)_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/statphys.html)
+   Cambridge undergraduate notes: ensembles, quantum gases (with white-dwarf degeneracy pressure), the Ising model, critical points and Landau theory, written with unusual clarity.
+5. ✅ **Lectures on Statistical Field Theory**. Tong, David, 2017. _University of Cambridge, DAMTP (Part III course)_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/sft.html)
+   Graduate-entry notes on phase transitions: Ising and Landau-Ginzburg, critical exponents, scaling, Kadanoff's coarse-graining and Wilson's renormalization group, Mermin-Wagner and a first look at conformal symmetry.
+6. **How Do Magnets Work? An Introduction to the Ising Model**. ThoughtBucket, 2026. _YouTube (ThoughtBucket)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=BHHoTagq03A)
    Introductory video on the Ising model of magnetism and its phase transition (content inferred from title).
-4. **Renormalization: Why Bigger is Simpler**. Broken Symmetries, 2023. _YouTube (Broken Symmetries)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=9vFbyHNz-8g)
+7. **Renormalization: Why Bigger is Simpler**. Broken Symmetries, 2023. _YouTube (Broken Symmetries)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=9vFbyHNz-8g)
    Visual explanation of coarse-graining (Kadanoff block spins) and why critical systems look the same at every scale.
-5. **The Renormalisation Group**. Douglas Ashton, 2012. _YouTube (Douglas Ashton)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=MxRddFrEnPc)
+8. **The Renormalisation Group**. Douglas Ashton, 2012. _YouTube (Douglas Ashton)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=MxRddFrEnPc)
    One-minute animation of repeated block-spin coarse-graining of an Ising model at, above and below the critical temperature.
 
 ---

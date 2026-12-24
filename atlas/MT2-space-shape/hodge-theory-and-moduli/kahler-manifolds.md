@@ -8,7 +8,7 @@ _Also known as:_ Kähler geometry, Kodaira embedding
 |---|---|---|---|---|
 | structure | settled | ★★★★☆ | 1954 | Kähler, Erich; Kodaira, Kunihiko |
 
-**Origin work:** [On Kähler Varieties of Restricted Type (An Intrinsic Characterization of Algebraic Varieties)](https://doi.org/10.2307/1969701) (Kodaira, 1954)
+**Origin work:** ✅ [On Kähler Varieties of Restricted Type (An Intrinsic Characterization of Algebraic Varieties)](https://doi.org/10.2307/1969701) (Kodaira, 1954)
 
 ## What it is
 
@@ -32,14 +32,18 @@ They are the meeting point of complex, Riemannian and symplectic geometry; Calab
 ## MUST read/watch
 
 1. **Complex Geometry: An Introduction**. Huybrechts, Daniel, 2005. _Springer (Universitext)_. `grad · textbook · textbook`
-   A modern introduction to complex manifolds, Kähler geometry, Hodge theory and Calabi-Yau basics, with a view to mirror symmetry.
+   The standard first-year graduate introduction to complex manifolds: Kähler geometry, Hodge theory, the Kodaira embedding theorem and Hirzebruch-Riemann-Roch.
 2. ⚠️ **Principles of Algebraic Geometry**. Griffiths, Phillip; Harris, Joseph, 1978. _Wiley (Wiley Classics Library reprint 1994)_. `grad · textbook · textbook`. [link](https://search.worldcat.org/oclc/3843444) · ISBN [9780471050599](https://openlibrary.org/isbn/9780471050599)
    The complex-analytic approach to algebraic geometry: Kähler manifolds, Hodge theory, Riemann surfaces and Jacobians, algebraic surfaces, residues. The standard reference for the transcendental side of the subject.
 
 ## SHOULD read/watch
 
-1. **On Kähler Varieties of Restricted Type (An Intrinsic Characterization of Algebraic Varieties)**. Kodaira, Kunihiko, 1954. _Annals of Mathematics_. `research · paper · origin`. [DOI 10.2307/1969701](https://doi.org/10.2307/1969701)
+1. ✅ **On Kähler Varieties of Restricted Type (An Intrinsic Characterization of Algebraic Varieties)**. Kodaira, Kunihiko, 1954. _Annals of Mathematics_. `research · paper · origin`. [DOI 10.2307/1969701](https://doi.org/10.2307/1969701)
    The Kodaira embedding theorem: a compact complex manifold is projective-algebraic exactly when it carries a suitable Kähler form, telling when analysis-defined spaces are secretly algebraic. Part of Kodaira's 1954 Fields Medal work.
+2. **Intro to Hodge Theory - Benjamin Thomas Bakker**. Bakker, Benjamin, 2025. _Institute for Advanced Study (YouTube)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=rI20Vp46JJU)
+   Introductory lectures on Hodge theory: harmonic forms on Kähler manifolds, the Hodge decomposition, and how Hodge structures vary in families.
+3. ✅ **Hodge Theory and Complex Algebraic Geometry I and II**. Voisin, Claire, 2002. _Cambridge University Press (Cambridge Studies in Advanced Mathematics 76, 77)_. `research · textbook · textbook`. [link](https://www.cambridge.org/core/books/hodge-theory-and-complex-algebraic-geometry-i/A6E52939BA107FFCB5A901D5B5D88025) · [DOI 10.1017/cbo9780511615344](https://doi.org/10.1017/cbo9780511615344) · ISBN [9780521802604](https://openlibrary.org/isbn/9780521802604)
+   The standard modern textbook on Hodge theory, variations of Hodge structure and algebraic cycles, by a leading expert on the Hodge conjecture.
 
 ---
 

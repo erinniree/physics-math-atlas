@@ -39,22 +39,22 @@ This 1877 formula, carved on Boltzmann's tomb, explains why entropy grows: there
    Entropy measures how many microscopic arrangements look the same from outside: the most probable state is equilibrium. The idea later written S = k log W.
 2. **An Introduction to Thermal Physics**. Schroeder, Daniel V., 2000. _Addison Wesley Longman; later Oxford University Press_. `undergrad · textbook · textbook`. ISBN [9780201380279](https://openlibrary.org/isbn/9780201380279)
    The friendliest undergraduate textbook: starts by counting microstates of simple systems, builds entropy and temperature from them, then covers engines, free energy and quantum gases.
-3. **Translation of Ludwig Boltzmann's 1877 paper "On the Relationship between the Second Fundamental Theorem of the Mechanical Theory of Heat and Probability Calculations Regarding the Conditions for Thermal Equilibrium"**. Sharp, Kim; Matschinsky, Franz, 2015. _Entropy 17(4)_. `grad · historical-text · origin`. [DOI 10.3390/e17041971](https://doi.org/10.3390/e17041971)
+3. ✅ **Translation of Ludwig Boltzmann's 1877 paper "On the Relationship between the Second Fundamental Theorem of the Mechanical Theory of Heat and Probability Calculations Regarding the Conditions for Thermal Equilibrium"**. Sharp, Kim; Matschinsky, Franz, 2015. _Entropy 17(4)_. `grad · historical-text · origin`. [DOI 10.3390/e17041971](https://doi.org/10.3390/e17041971)
    English translation of Boltzmann's 1877 paper linking entropy to counting microscopic arrangements, the bridge between heat and the mechanics of atoms.
 
 ## SHOULD read/watch
 
-1. **Boltzmann's Entropy and Time's Arrow**. Lebowitz, Joel L., 1993. _Physics Today 46(9), 32_. `undergrad · survey · survey`. [DOI 10.1063/1.881363](https://doi.org/10.1063/1.881363)
+1. ✅ **Boltzmann's Entropy and Time's Arrow**. Lebowitz, Joel L., 1993. _Physics Today 46(9), 32_. `undergrad · survey · survey`. [DOI 10.1063/1.881363](https://doi.org/10.1063/1.881363)
    Clear essay on why macroscopic irreversibility follows from reversible laws plus a low-entropy start, answering Loschmidt's and Zermelo's objections.
-2. **Modern Physics: Statistical Mechanics (The Theoretical Minimum, Spring 2013)**. Susskind, Leonard, 2013. _Stanford Continuing Studies_. `intro · video · learning`. [link](https://theoreticalminimum.com/node/505)
+2. ✅ **Modern Physics: Statistical Mechanics (The Theoretical Minimum, Spring 2013)**. Susskind, Leonard, 2013. _Stanford Continuing Studies_. `intro · video · learning`. [link](https://theoreticalminimum.com/node/505)
    Ten informal recorded lectures for adults with some calculus: entropy as conservation of information, the Boltzmann distribution, and phase transitions.
 3. **From Eternity to Here: The Quest for the Ultimate Theory of Time**. Carroll, Sean, 2010. _Dutton_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL5752308W) · ISBN [9780452296541](https://openlibrary.org/isbn/9780452296541)
    Popular book on why time has a direction: Boltzmann's entropy, the low-entropy Big Bang, and the open cosmological puzzle behind the second law.
 4. **Ludwig Boltzmann: The Man Who Trusted Atoms**. Cercignani, Carlo, 1998. _Oxford University Press_. `undergrad · popular-book · survey`. [link](https://archive.org/details/ludwigboltzmannm0000cerc) · ISBN [9780198501541](https://openlibrary.org/isbn/9780198501541)
    A scientific biography of Boltzmann explaining how he linked entropy to the counting of atomic arrangements.
-5. **The Arrow of Time and How to Reverse It**. PBS Space Time (O'Dowd, Matt), 2020. _PBS Space Time_. `popular · video · learning`. [link](https://www.pbs.org/video/the-arrow-of-time-and-how-to-reverse-it-mnqgfq)
+5. ⚠️ **The Arrow of Time and How to Reverse It**. PBS Space Time (O'Dowd, Matt), 2020. _PBS Space Time_. `popular · video · learning`. [link](https://www.pbs.org/video/the-arrow-of-time-and-how-to-reverse-it-mnqgfq)
    Explains how reversible microscopic laws give an arrow of time once you zoom out, tracing it back to the low-entropy Big Bang.
-6. **The Misunderstood Nature of Entropy**. PBS Space Time (O'Dowd, Matt), 2018. _PBS Space Time_. `popular · video · learning`. [link](https://www.pbs.org/video/the-misunderstood-nature-of-entropy-nyv9bu)
+6. ⚠️ **The Misunderstood Nature of Entropy**. PBS Space Time (O'Dowd, Matt), 2018. _PBS Space Time_. `popular · video · learning`. [link](https://www.pbs.org/video/the-misunderstood-nature-of-entropy-nyv9bu)
    Why entropy is better thought of as how evenly energy is spread among microstates than as "disorder".
 
 ---

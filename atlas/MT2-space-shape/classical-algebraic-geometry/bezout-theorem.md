@@ -33,14 +33,14 @@ _Also linked, but not yet in the atlas:_ `complex-numbers`
 
 1. 🔒 **Théorie générale des équations algébriques**. Bézout, Étienne, 1779. _Ph.-D. Pierres, Paris_. `research · historical-text · origin`. [link](https://press.princeton.edu/isbn/9780691114323) · ISBN [9780691114323](https://openlibrary.org/isbn/9780691114323)
    Bézout's treatise on eliminating unknowns from systems of polynomial equations; it gives the count that two plane curves of degrees m and n meet in m times n points, the first great counting theorem of algebraic geometry.
-2. ⚠️ **Algebraic Curves: An Introduction to Algebraic Geometry**. Fulton, William, 1969. _W. A. Benjamin; free author edition 2008_. `undergrad · textbook · learning`. [link](https://dept.math.lsa.umich.edu/~wfulton/CurveBook.pdf)
+2. ⚠️ **Algebraic Curves: An Introduction to Algebraic Geometry**. Fulton, William, 1969. _W. A. Benjamin; free author edition 2008_. `undergrad · textbook · learning`
    A compact, free classic proving Bézout's theorem and Riemann-Roch for plane curves using only basic algebra. Ideal first contact with how algebra and geometry meet.
 
 ## SHOULD read/watch
 
 1. **A Guide to Plane Algebraic Curves (Dolciani Mathematical Expositions 46)**. Kendig, Keith, 2011. _Mathematical Association of America_. `intro · popular-book · learning`
    A visual, intuitive introduction to curves, explaining why complex and projective points are needed for Bézout's theorem to hold.
-2. **Basic Algebraic Geometry 1: Varieties in Projective Space (3rd edition)**. Shafarevich, Igor R., 2013. _Springer (translated by Miles Reid); first Russian edition 1972_. `grad · textbook · textbook`. [link](https://link.springer.com/book/10.1007/978-3-642-37956-7) · [DOI 10.1007/978-3-642-37956-7](https://doi.org/10.1007/978-3-642-37956-7) · ISBN [9783642379550](https://openlibrary.org/isbn/9783642379550)
+2. ✅ **Basic Algebraic Geometry 1: Varieties in Projective Space (3rd edition)**. Shafarevich, Igor R., 2013. _Springer (translated by Miles Reid); first Russian edition 1972_. `grad · textbook · textbook`. [link](https://link.springer.com/book/10.1007/978-3-642-37956-7) · [DOI 10.1007/978-3-642-37956-7](https://doi.org/10.1007/978-3-642-37956-7) · ISBN [9783642379550](https://openlibrary.org/isbn/9783642379550)
    A geometric, example-driven introduction to varieties, curves and surfaces with minimal machinery; volume 2 introduces schemes and complex manifolds. A gentler partner to Hartshorne.
 
 ---

@@ -8,7 +8,7 @@ _Also known as:_ cosmic dawn, high-redshift galaxies
 |---|---|---|---|---|
 | discovery | active-research | ★★★☆☆ | 2023 | Labbé, Ivo; Carniani, Stefano; Curtis-Lake, Emma |
 
-**Origin work:** [A population of red candidate massive galaxies ~600 Myr after the Big Bang](https://doi.org/10.1038/s41586-023-05786-2) (Labbé and al., 2023)
+**Origin work:** ✅ [A population of red candidate massive galaxies ~600 Myr after the Big Bang](https://doi.org/10.1038/s41586-023-05786-2) (Labbé and al., 2023)
 
 ## What it is
 
@@ -30,14 +30,14 @@ These observations test how fast the first stars, galaxies and black holes forme
 
 ## MUST read/watch
 
-1. **A population of red candidate massive galaxies ~600 Myr after the Big Bang**. Labbé, I.; et al., 2023. _Nature_. `research · paper · milestone`. [DOI 10.1038/s41586-023-05786-2](https://doi.org/10.1038/s41586-023-05786-2)
+1. ✅ **A population of red candidate massive galaxies ~600 Myr after the Big Bang**. Labbé, I.; et al., 2023. _Nature_. `research · paper · milestone`. [DOI 10.1038/s41586-023-05786-2](https://doi.org/10.1038/s41586-023-05786-2)
    Early JWST paper reporting surprisingly massive-looking galaxies in the young universe, which triggered debate about whether early galaxy formation strains Lambda-CDM (some candidates later turned out less extreme).
-2. **Spectroscopic confirmation of two luminous galaxies at a redshift of 14**. Carniani, S.; et al., 2024. _Nature_. `research · paper · milestone`. [DOI 10.1038/s41586-024-07860-9](https://doi.org/10.1038/s41586-024-07860-9)
+2. ✅ **Spectroscopic confirmation of two luminous galaxies at a redshift of 14**. Carniani, S.; et al., 2024. _Nature_. `research · paper · milestone`. [DOI 10.1038/s41586-024-07860-9](https://doi.org/10.1038/s41586-024-07860-9)
    JWST's JADES survey confirmed a galaxy (JADES-GS-z14-0) seen less than 300 million years after the Big Bang, the most distant known at the time.
 
 ## SHOULD read/watch
 
-1. **Spectroscopic confirmation of four metal-poor galaxies at z = 10.3-13.2**. Curtis-Lake, E.; et al., 2023. _Nature Astronomy_. `research · paper · milestone`. [DOI 10.1038/s41550-023-01918-w](https://doi.org/10.1038/s41550-023-01918-w)
+1. ✅ **Spectroscopic confirmation of four metal-poor galaxies at z = 10.3-13.2**. Curtis-Lake, E.; et al., 2023. _Nature Astronomy_. `research · paper · milestone`. [DOI 10.1038/s41550-023-01918-w](https://doi.org/10.1038/s41550-023-01918-w)
    First spectroscopic confirmation by JWST of galaxies beyond redshift 13, showing they are young and chemically primitive.
 2. **We Found Galaxies Too Old for the Universe**. PBS Space Time, 2025. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=FMdrD_jcYgE)
    What JWST found about surprisingly bright, massive early galaxies and whether it strains standard cosmology.

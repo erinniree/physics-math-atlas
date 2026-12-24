@@ -39,13 +39,13 @@ Erdős's 1947 three-page proof that Ramsey numbers grow exponentially launched t
 
 ## SHOULD read/watch
 
-1. **Proofs from THE BOOK**. Aigner, Martin; Ziegler, Günter M., 1998. _Springer_. `undergrad · book · learning`. [DOI 10.1007/978-3-662-57265-8](https://doi.org/10.1007/978-3-662-57265-8)
+1. ✅ **Proofs from THE BOOK**. Aigner, Martin; Ziegler, Günter M., 1998. _Springer_. `undergrad · book · learning`. [DOI 10.1007/978-3-662-57265-8](https://doi.org/10.1007/978-3-662-57265-8)
    A collection of the most elegant proofs in mathematics, in Erdős's spirit of proofs from "God's book"; heavy on combinatorics and graph theory and accessible to undergraduates.
 2. **Randomized Algorithms**. Motwani, Rajeev; Raghavan, Prabhakar, 1995. _Cambridge University Press_. `grad · textbook · textbook`
    The standard text on algorithms that use randomness, from primality testing to random walks.
 3. **The Man Who Loved Only Numbers: The Story of Paul Erdős**. Hoffman, Paul, 1998. _Hyperion_. `popular · popular-book · learning`
    A lively biography of Erdős and his world of collaborators, problems and prizes, a good human door into combinatorics.
-4. **Mathematics for Computer Science (MIT 6.042J, free textbook and lectures)**. Lehman, Eric; Leighton, F. Thomson; Meyer, Albert R., 2017. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/)
+4. ✅ **Mathematics for Computer Science (MIT 6.042J, free textbook and lectures)**. Lehman, Eric; Leighton, F. Thomson; Meyer, Albert R., 2017. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/)
    MIT's free introductory course and 1,000-page textbook on proofs, counting, graphs and discrete probability; an ideal first contact for a self-learner.
 
 ---

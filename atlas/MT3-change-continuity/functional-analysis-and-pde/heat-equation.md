@@ -34,7 +34,7 @@ Fourier wrote it down and solved it in 1807-1822, inventing Fourier series to do
 1. ✅ **Théorie analytique de la chaleur**. Fourier, Joseph, 1822. _Firmin Didot, Paris_. `undergrad · historical-text · origin`. [link](https://archive.org/details/thorieanalytiqu00fourgoog)
    Fourier derives the heat equation and solves it by writing any temperature profile as a sum of sines and cosines. The claim that 'arbitrary' functions have such expansions forced mathematicians to ask what a function, a limit and an integral really are, and launched Fourier analysis.
 2. **Partial Differential Equations: An Introduction**. Strauss, Walter A., 1992. _Wiley (2nd ed. 2008)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0817.35001) · ISBN [9780471548683](https://openlibrary.org/isbn/9780471548683)
-   The most widely used undergraduate PDE text: the wave, heat and Laplace equations, Fourier series methods, Green's functions and a first look at distributions.
+   The standard undergraduate PDE text: heat, wave and Laplace equations, Dirichlet's principle as energy minimization, distributions and an introduction to finite-difference methods.
 
 ## SHOULD read/watch
 

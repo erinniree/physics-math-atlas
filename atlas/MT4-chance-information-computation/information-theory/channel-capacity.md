@@ -36,15 +36,19 @@ It told engineers that reliable communication over noise is possible and exactly
    Founded information theory: it defines information as reduction of uncertainty, measures it in bits (entropy), and proves that data can be compressed down to its entropy and sent reliably over a noisy channel at any rate below its capacity. Almost all of digital communication rests on it.
 2. **Elements of Information Theory**. Cover, Thomas M.; Thomas, Joy A., 1991. _Wiley_. `grad · textbook · textbook`. [link](https://archive.org/details/elementsofinform0000cove) · ISBN [9780471062592](https://openlibrary.org/isbn/9780471062592)
    The standard textbook of information theory: entropy, data compression, channel capacity, rate-distortion, network information theory and links to statistics and gambling.
-3. **Information Theory, Inference, and Learning Algorithms**. MacKay, David J. C., 2003. _Cambridge University Press (free online)_. `grad · textbook · textbook`. [link](http://www.inference.phy.cam.ac.uk/mackay/itila/) · ISBN [9780521642989](https://openlibrary.org/isbn/9780521642989)
-   A lively, free textbook that teaches information theory, coding and Bayesian inference together, showing they are one subject; with MacKay's recorded Cambridge lectures.
+3. ✅ **Information Theory, Inference, and Learning Algorithms**. MacKay, David J. C., 2003. _Cambridge University Press (free online)_. `grad · textbook · textbook`. [link](http://www.inference.phy.cam.ac.uk/mackay/itila/) · ISBN [9780521642989](https://openlibrary.org/isbn/9780521642989)
+   A free, beautifully written textbook covering Shannon's source and channel coding theorems, relative entropy, LDPC and turbo codes, and Monte Carlo methods including MCMC.
 
 ## SHOULD read/watch
 
-1. **Communication in the Presence of Noise**. Shannon, Claude E., 1949. _Proceedings of the IRE_. `research · paper · milestone`. [DOI 10.1109/jrproc.1949.232969](https://doi.org/10.1109/jrproc.1949.232969)
+1. ✅ **Communication in the Presence of Noise**. Shannon, Claude E., 1949. _Proceedings of the IRE_. `research · paper · milestone`. [DOI 10.1109/jrproc.1949.232969](https://doi.org/10.1109/jrproc.1949.232969)
    Proves the sampling theorem and the capacity formula for a band-limited channel with Gaussian noise, the Shannon-Hartley law that sets the speed limit for every modem and phone link.
-2. **Channel Polarization: A Method for Constructing Capacity-Achieving Codes for Symmetric Binary-Input Memoryless Channels**. Arıkan, Erdal, 2009. _IEEE Transactions on Information Theory_. `research · paper · milestone`. [DOI 10.1109/tit.2009.2021379](https://doi.org/10.1109/tit.2009.2021379)
+2. ✅ **Channel Polarization: A Method for Constructing Capacity-Achieving Codes for Symmetric Binary-Input Memoryless Channels**. Arıkan, Erdal, 2009. _IEEE Transactions on Information Theory_. `research · paper · milestone`. [DOI 10.1109/tit.2009.2021379](https://doi.org/10.1109/tit.2009.2021379)
    Polar codes: the first explicit codes provably reaching Shannon capacity with efficient decoding; adopted in the 5G standard (Shannon Award 2018).
+3. **Error Correction for 5G Communication (LDPC codes)**. Art of the Problem, 2018. _Art of the Problem (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=RWUxtGh-guY)
+   A popular explanation of low-density parity-check codes and how they get close to Shannon's channel capacity in modern phones.
+4. **Noisy Channel Theorem | Information Theory | Episode 6**. Simon Oz, 2024. _YouTube_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=jO2NxbKeIfk)
+   An intuitive explanation of Shannon's noisy-channel coding theorem: below capacity, errors can be made as rare as you like.
 
 ---
 

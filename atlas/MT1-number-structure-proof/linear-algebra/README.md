@@ -73,16 +73,16 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
 | 1 | [Introduction to Linear Algebra](https://openlibrary.org/works/OL3285486W) — Strang | 1993 | intro | textbook | [Eigenvalues and eigenvectors](eigenvalues-and-eigenvectors.md), [Spectral theorem](spectral-theorem.md), [Linear algebra](linear-algebra.md) |
-| 2 | [18.06 Linear Algebra (Spring 2010)](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/) — Strang | 2010 | intro | course | [Linear algebra](linear-algebra.md) |
-| 3 | [Essence of Linear Algebra (video series)](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab) — Sanderson | 2016 | intro | video | [Eigenvalues and eigenvectors](eigenvalues-and-eigenvectors.md), [Linear algebra](linear-algebra.md), [Matrices, matrix multiplication and determinants](matrices-and-determinants.md) |
-| 4 | [Linear Algebra Done Right](https://linear.axler.net/) — Axler | 1996 | undergrad | textbook | [Eigenvalues and eigenvectors](eigenvalues-and-eigenvectors.md), [Spectral theorem](spectral-theorem.md), [Linear algebra](linear-algebra.md) |
+| 2 | ✅ [18.06 Linear Algebra (Spring 2010)](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/) — Strang | 2010 | intro | course | [Linear algebra](linear-algebra.md) |
+| 3 | ✅ [Essence of Linear Algebra (video series)](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab) — Sanderson | 2016 | intro | video | [Eigenvalues and eigenvectors](eigenvalues-and-eigenvectors.md), [Linear algebra](linear-algebra.md), [Matrices, matrix multiplication and determinants](matrices-and-determinants.md) |
+| 4 | ✅ [Linear Algebra Done Right](https://linear.axler.net/) — Axler | 1996 | undergrad | textbook | [Eigenvalues and eigenvectors](eigenvalues-and-eigenvectors.md), [Spectral theorem](spectral-theorem.md), [Linear algebra](linear-algebra.md) |
 | 5 | [Matrix Analysis](https://openlibrary.org/works/OL21367998W) — Horn and Johnson | 1985 | grad | textbook | [Perron-Frobenius theorem](perron-frobenius-theorem.md) |
 | 6 | ✅ [Die lineale Ausdehnungslehre, ein neuer Zweig der Mathematik (2nd printing 1878 of the 1844 work)](https://archive.org/details/dieausdehnungsl06grasgoog) — Grassmann | 1844 | research | historical-text | [Linear algebra](linear-algebra.md), [Tensor, exterior and Clifford algebras](tensor-and-exterior-algebra.md) |
 | 7 | ✅ [A memoir on the theory of matrices](https://doi.org/10.1098/rstl.1858.0002) — Cayley | 1858 | research | paper | [Matrices, matrix multiplication and determinants](matrices-and-determinants.md) |
 | 8 | ✅ [Traité des substitutions et des équations algébriques](https://archive.org/details/traitdessubsti00jorduoft) — Jordan | 1870 | research | historical-text | [Jordan normal form](jordan-normal-form.md) |
-| 9 | [Applications of Grassmann's Extensive Algebra](https://doi.org/10.2307/2369379) — Clifford | 1878 | research | paper | [Tensor, exterior and Clifford algebras](tensor-and-exterior-algebra.md) |
-| 10 | [Zur Theorie der Matrices](https://doi.org/10.1007/BF01449896) — Perron | 1907 | research | paper | [Perron-Frobenius theorem](perron-frobenius-theorem.md) |
-| 11 | [The Approximation of One Matrix by Another of Lower Rank](https://doi.org/10.1007/BF02288367) — Eckart and Young | 1936 | research | paper | [Singular value decomposition (SVD)](singular-value-decomposition.md) |
+| 9 | ✅ [Applications of Grassmann's Extensive Algebra](https://doi.org/10.2307/2369379) — Clifford | 1878 | research | paper | [Tensor, exterior and Clifford algebras](tensor-and-exterior-algebra.md) |
+| 10 | ✅ [Zur Theorie der Matrices](https://doi.org/10.1007/BF01449896) — Perron | 1907 | research | paper | [Perron-Frobenius theorem](perron-frobenius-theorem.md) |
+| 11 | ✅ [The Approximation of One Matrix by Another of Lower Rank](https://doi.org/10.1007/BF02288367) — Eckart and Young | 1936 | research | paper | [Singular value decomposition (SVD)](singular-value-decomposition.md) |
 
 ## Concepts
 
@@ -91,10 +91,10 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | [Eigenvalues and eigenvectors](eigenvalues-and-eigenvectors.md) | structure | 1829 | ★★☆☆☆ | settled | 3 | 5 |
 | [Spectral theorem](spectral-theorem.md) | theorem | 1829 | ★★★☆☆ | settled | 2 | 3 |
 | [Linear algebra](linear-algebra.md) | theory | 1844 | ★★☆☆☆ | settled | 5 | 24 |
-| [Tensor, exterior and Clifford algebras](tensor-and-exterior-algebra.md) | structure | 1844 | ★★★★☆ | settled | 2 | 2 |
+| [Tensor, exterior and Clifford algebras](tensor-and-exterior-algebra.md) | structure | 1844 | ★★★★☆ | settled | 2 | 7 |
 | [Matrices, matrix multiplication and determinants](matrices-and-determinants.md) | technique | 1858 | ★★☆☆☆ | active-research | 3 | 5 |
 | [Jordan normal form](jordan-normal-form.md) | theorem | 1870 | ★★★☆☆ | settled | 2 | 2 |
-| [Perron-Frobenius theorem](perron-frobenius-theorem.md) | theorem | 1907 | ★★★☆☆ | settled | 2 | 0 |
+| [Perron-Frobenius theorem](perron-frobenius-theorem.md) | theorem | 1907 | ★★★☆☆ | settled | 2 | 3 |
 | [Singular value decomposition (SVD)](singular-value-decomposition.md) | theorem | 1936 | ★★★☆☆ | settled | 2 | 3 |
 
 **Badges.** ✅ verified: an outside database (Crossref, OpenAlex, arXiv, Open Library, YouTube) or the page itself confirmed the title · 🔗 reachable: the link opens but the title was not machine-confirmed · 🔒 the site refuses automated checks, open it yourself · ⚠️ unverified: treat as a lead, not a citation · no badge: not checked yet (or the check services did not answer; rerun `tools/verify.py --retry-failed`).

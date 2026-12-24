@@ -41,10 +41,22 @@ Grothendieck invented topoi for geometry; Lawvere and Tierney made them a genera
 
 1. **Sketches of an Elephant: A Topos Theory Compendium**. Johnstone, Peter T., 2002. _Oxford University Press_. `research · textbook · textbook`
    The encyclopedic reference on topos theory.
-2. **Adjointness in Foundations**. Lawvere, F. William, 1969. _Dialectica 23_. `research · paper · origin`. [DOI 10.1111/j.1746-8361.1969.tb01194.x](https://doi.org/10.1111/j.1746-8361.1969.tb01194.x)
+2. ✅ **Adjointness in Foundations**. Lawvere, F. William, 1969. _Dialectica 23_. `research · paper · origin`. [DOI 10.1111/j.1746-8361.1969.tb01194.x](https://doi.org/10.1111/j.1746-8361.1969.tb01194.x)
    Lawvere shows that the logical quantifiers "for all" and "there exists" are adjoint functors, revealing logic itself as a piece of category theory.
-3. **Category Theory**. Stanford Encyclopedia of Philosophy, 1996. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/category-theory/)
+3. ✅ **Category Theory**. Stanford Encyclopedia of Philosophy, 1996. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/category-theory/)
    History and philosophy of category theory, including its role as an alternative foundation.
+4. **Sheaf Theory through Examples**. Rosiak, Daniel, 2022. _MIT Press (open access)_. `undergrad · textbook · textbook`. [link](https://mitpress.mit.edu/9780262542159/sheaf-theory-through-examples/)
+   An open-access introduction to sheaves for readers without algebraic geometry, built on many concrete examples of gluing local data into global data.
+5. ✅ **Conceptual Mathematics: A First Introduction to Categories**. Lawvere, F. William; Schanuel, Stephen H., 1997. _Cambridge University Press_. `intro · textbook · learning`. [DOI 10.1017/cbo9780511804199](https://doi.org/10.1017/cbo9780511804199)
+   An introduction to categories for beginners by the founder of ETCS and elementary toposes, using sets, maps and simple dynamical systems as examples.
+6. **Topoi: The Categorial Analysis of Logic**. Goldblatt, Robert, 1984. _North-Holland (Dover reprint 2006)_. `undergrad · textbook · textbook`
+   The classic readable introduction to elementary toposes as universes of sets with their own internal logic, assuming little beyond basic algebra and logic.
+
+<details><summary>Also worth a look (COULD)</summary>
+
+- **André JOYAL - 1/4 A crash course in topos theory : the big picture**. Joyal, André, 2015. _IHES (YouTube)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=Ro8KoFFdtS4)
+
+</details>
 
 ---
 

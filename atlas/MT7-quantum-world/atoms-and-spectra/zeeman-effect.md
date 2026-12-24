@@ -38,7 +38,7 @@ Lorentz's explanation pointed to light charged particles inside atoms in the yea
 
 1. **Atomic Physics: An Exploration Through Problems and Solutions (2nd edition)**. Budker, Dmitry; Kimball, Derek F.; DeMille, David P., 2008. _Oxford University Press_. `grad · textbook · textbook`
    Learn atomic physics by working through physically insightful problems with full solutions.
-2. **8.421 Atomic and Optical Physics I (Spring 2014)**. Ketterle, Wolfgang, 2014. _MIT OpenCourseWare_. `grad · course · learning`. [link](https://ocw.mit.edu/courses/8-421-atomic-and-optical-physics-i-spring-2014/)
+2. ✅ **8.421 Atomic and Optical Physics I (Spring 2014)**. Ketterle, Wolfgang, 2014. _MIT OpenCourseWare_. `grad · course · learning`. [link](https://ocw.mit.edu/courses/8-421-atomic-and-optical-physics-i-spring-2014/)
    Free MIT graduate course by a BEC Nobel laureate: atoms, resonance, fine and hyperfine structure, atom-light interaction.
 
 ---

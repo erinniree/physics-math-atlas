@@ -42,12 +42,14 @@ Hilbert's formulation made gravity look like every other field theory, so it cou
 
 1. **Einstein Gravity in a Nutshell**. Zee, A., 2013. _Princeton University Press_. `grad · textbook · textbook`
    A lively, conversational graduate text that reaches GR through actions and symmetry, with many side trips into modern physics.
-2. **Lectures on General Relativity**. Tong, David, 2019. _University of Cambridge (DAMTP)_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/gr.html)
-   Free, beautifully clear Cambridge Part III lecture notes covering geometry, Einstein's equations, black holes and gravitational waves.
-3. **Belated Decision in the Hilbert-Einstein Priority Dispute**. Corry, Leo; Renn, Jürgen; Stachel, John, 1997. _Science 278, 1270-1273_. `research · paper · critique`. [DOI 10.1126/science.278.5341.1270](https://doi.org/10.1126/science.278.5341.1270)
+2. ✅ **Lectures on General Relativity**. Tong, David, 2019. _University of Cambridge (DAMTP)_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/gr.html)
+   Notes building GR from geometry to the Einstein-Hilbert action, gravitational waves and black holes including the rotating Kerr solution.
+3. ✅ **Belated Decision in the Hilbert-Einstein Priority Dispute**. Corry, Leo; Renn, Jürgen; Stachel, John, 1997. _Science 278, 1270-1273_. `research · paper · critique`. [DOI 10.1126/science.278.5341.1270](https://doi.org/10.1126/science.278.5341.1270)
    Using Hilbert's proofs, argues the final field equations were Einstein's, not taken by him from Hilbert; a famous and still-debated priority question.
-4. **A Relativist's Toolkit: The Mathematics of Black-Hole Mechanics**. Poisson, Eric, 2004. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511606601](https://doi.org/10.1017/cbo9780511606601)
+4. ✅ **A Relativist's Toolkit: The Mathematics of Black-Hole Mechanics**. Poisson, Eric, 2004. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511606601](https://doi.org/10.1017/cbo9780511606601)
    A practical toolkit of the mathematics used in black-hole research: congruences, hypersurfaces, actions and horizons.
+5. **The Perfect Theory: A Century of Geniuses and the Battle over General Relativity**. Ferreira, Pedro G., 2014. _Houghton Mifflin Harcourt_. `popular · popular-book · learning`
+   A lively history of general relativity from Einstein and Hilbert to Kerr, binary pulsars, numerical relativity and gravitational-wave hunting.
 
 <details><summary>Also worth a look (COULD)</summary>
 

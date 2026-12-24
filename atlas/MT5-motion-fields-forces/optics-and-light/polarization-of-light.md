@@ -38,11 +38,11 @@ Double refraction (Bartholin 1669) and polarisation by reflection (Malus 1808) p
 
 1. 🔗 **Traité de la lumière (Treatise on Light)**. Huygens, Christiaan, 1690. _Pieter van der Aa, Leiden_. `undergrad · historical-text · origin`. [link](https://archive.org/details/bub_gb_kVxsaYdZaaoC)
    Huygens treated light as a wave spreading through a medium, with each point of a wavefront acting as a new source (Huygens' principle); this explains reflection and refraction and became the core of the wave optics of Young and Fresnel.
-2. **On the Laws which Regulate the Polarisation of Light by Reflexion from Transparent Bodies**. Brewster, David, 1815. _Philosophical Transactions of the Royal Society of London_. `research · paper · origin`. [DOI 10.1098/rstl.1815.0010](https://doi.org/10.1098/rstl.1815.0010)
+2. ✅ **On the Laws which Regulate the Polarisation of Light by Reflexion from Transparent Bodies**. Brewster, David, 1815. _Philosophical Transactions of the Royal Society of London_. `research · paper · origin`. [DOI 10.1098/rstl.1815.0010](https://doi.org/10.1098/rstl.1815.0010)
    Brewster's law: at one special angle reflected light is completely polarised, used today in polarising sunglasses and laser windows.
-3. **Experimental Researches in Electricity, Nineteenth Series: On the Magnetization of Light**. Faraday, Michael, 1846. _Philosophical Transactions of the Royal Society of London_. `research · paper · origin`. [DOI 10.1098/rstl.1846.0001](https://doi.org/10.1098/rstl.1846.0001)
+3. ✅ **Experimental Researches in Electricity, Nineteenth Series: On the Magnetization of Light**. Faraday, Michael, 1846. _Philosophical Transactions of the Royal Society of London_. `research · paper · origin`. [DOI 10.1098/rstl.1846.0001](https://doi.org/10.1098/rstl.1846.0001)
    The Faraday effect: a magnetic field rotates the polarisation of light in glass, the first evidence linking light and magnetism.
-4. **A New Calculus for the Treatment of Optical Systems**. Jones, R. Clark, 1941. _Journal of the Optical Society of America_. `grad · paper · origin`. [DOI 10.1364/josa.31.000488](https://doi.org/10.1364/josa.31.000488)
+4. ✅ **A New Calculus for the Treatment of Optical Systems**. Jones, R. Clark, 1941. _Journal of the Optical Society of America_. `grad · paper · origin`. [DOI 10.1364/josa.31.000488](https://doi.org/10.1364/josa.31.000488)
    Jones calculus: a compact matrix bookkeeping for how polarisers and wave plates change polarised light, still used in every optics lab.
 5. **The Rise of the Wave Theory of Light**. Buchwald, Jed Z., 1989. _University of Chicago Press_. `grad · book · survey`. [link](https://openlibrary.org/works/OL3953339W) · ISBN [9780226078847](https://openlibrary.org/isbn/9780226078847)
    History of how Young and Fresnel's wave theory displaced Newton's rays in the early 1800s.
@@ -50,7 +50,7 @@ Double refraction (Bartholin 1669) and polarisation by reflection (Malus 1808) p
    An experiment-rich introduction to oscillations and waves, famous for its home experiments with slinkies, glasses of water and polarisers.
 7. **Ueber Strahlen elektrischer Kraft**. Hertz, Heinrich, 1888. _Sitzungsberichte der Preussischen Akademie der Wissenschaften / Annalen der Physik_. `research · paper · origin`
    Hertz focuses electric waves with metal mirrors and shows they reflect, refract and polarise exactly like light.
-8. **8.03SC Physics III: Vibrations and Waves**. MIT Physics, 2016. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/)
+8. ✅ **8.03SC Physics III: Vibrations and Waves**. MIT Physics, 2016. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/)
    MIT's course on oscillations, waves, interference and diffraction, linking mechanical waves to light.
 
 ---

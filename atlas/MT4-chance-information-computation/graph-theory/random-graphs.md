@@ -40,17 +40,17 @@ The 1959 to 1960 papers created random graph theory, a meeting point of combinat
 
 ## SHOULD read/watch
 
-1. **On random graphs I**. Erdős, Paul; Rényi, Alfréd, 1959. _Publicationes Mathematicae Debrecen_. `research · paper · origin`. [link](https://static.renyi.hu/~p_erdos/1959-11.pdf)
+1. 🔗 **On random graphs I**. Erdős, Paul; Rényi, Alfréd, 1959. _Publicationes Mathematicae Debrecen_. `research · paper · origin`. [link](https://static.renyi.hu/~p_erdos/1959-11.pdf)
    The first Erdős-Rényi paper, studying when a randomly built network becomes connected.
 2. **The Probabilistic Method**. Alon, Noga; Spencer, Joel H., 1992. _Wiley_. `grad · textbook · textbook`
    The standard textbook on proving existence by randomness, including the Lovász local lemma, concentration inequalities and random graphs, with short "Erdős magic" vignettes.
 3. **Random Graphs**. Janson, Svante; Łuczak, Tomasz; Ruciński, Andrzej, 2000. _Wiley_. `grad · textbook · textbook`
    A second standard text on random graphs, strong on probabilistic tools.
-4. **The Nature of Computation**. Moore, Cristopher; Mertens, Stephan, 2011. _Oxford University Press_. `undergrad · textbook · learning`. [link](https://nature-of-computation.org/)
+4. ✅ **The Nature of Computation**. Moore, Cristopher; Mertens, Stephan, 2011. _Oxford University Press_. `undergrad · textbook · learning`. [link](https://nature-of-computation.org/)
    A witty, physics-friendly tour of complexity theory, phase transitions in random problems and quantum computing.
 5. **The Man Who Loved Only Numbers: The Story of Paul Erdős**. Hoffman, Paul, 1998. _Hyperion_. `popular · popular-book · learning`
    A lively biography of Erdős and his world of collaborators, problems and prizes, a good human door into combinatorics.
-6. **A proof of the Kahn-Kalai conjecture**. Park, Jinyoung; Pham, Huy Tuan, 2024. _Journal of the American Mathematical Society_. `research · paper · milestone`. [DOI 10.1090/jams/1028](https://doi.org/10.1090/jams/1028) · [arXiv:2203.17207](https://arxiv.org/abs/2203.17207)
+6. ✅ **A proof of the Kahn-Kalai conjecture**. Park, Jinyoung; Pham, Huy Tuan, 2024. _Journal of the American Mathematical Society_. `research · paper · milestone`. [DOI 10.1090/jams/1028](https://doi.org/10.1090/jams/1028) · [arXiv:2203.17207](https://arxiv.org/abs/2203.17207)
    Proves that the point where a random network suddenly acquires a property is always close to a simple "expectation" prediction. It explains sharp tipping points in random structures in general.
 
 ---

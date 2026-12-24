@@ -1,0 +1,866 @@
+{
+ "raw_dir": "data/raw",
+ "doi_conflicts": [
+  {
+   "title": "Compression of Amplified Chirped Optical Pulses",
+   "dois": [
+    "10.1016/0030-4018(85)90120-8",
+    "10.1016/0030-4018(85)90151-8"
+   ],
+   "sources": [
+    "p02-electromagnetism-optics",
+    "p09-atomic-nuclear"
+   ],
+   "resolution": "kept apart; check whether both DOIs are right"
+  },
+  {
+   "title": "Nuclear Induction",
+   "dois": [
+    "10.1103/physrev.69.127",
+    "10.1103/physrev.70.460"
+   ],
+   "sources": [
+    "p09-atomic-nuclear",
+    "s1-prizes"
+   ],
+   "resolution": "kept apart; check whether both DOIs are right"
+  }
+ ],
+ "resource_duplicates_folded": 901,
+ "concept_near_duplicates": [
+  {
+   "kept": "anomalies",
+   "folded": [
+    "quantum-anomalies"
+   ]
+  },
+  {
+   "kept": "electron-discovery",
+   "folded": [
+    "discovery-of-the-electron"
+   ]
+  },
+  {
+   "kept": "grobner-bases",
+   "folded": [
+    "groebner-bases"
+   ]
+  },
+  {
+   "kept": "hilbert-problems",
+   "folded": [
+    "hilberts-problems"
+   ]
+  },
+  {
+   "kept": "keplers-laws",
+   "folded": [
+    "kepler-laws"
+   ]
+  },
+  {
+   "kept": "magnetic-monopole",
+   "folded": [
+    "magnetic-monopoles"
+   ]
+  },
+  {
+   "kept": "navier-stokes-existence-problem",
+   "folded": [
+    "navier-stokes-existence-smoothness"
+   ]
+  },
+  {
+   "kept": "symplectic-geometry",
+   "folded": [
+    "symplectic-geometry-mechanics"
+   ]
+  },
+  {
+   "kept": "wigner-classification",
+   "folded": [
+    "wigner-particle-classification"
+   ]
+  }
+ ],
+ "unknown_topics": [],
+ "dangling_resource_keys": [],
+ "links_added_from_resource_concepts": 2304,
+ "concepts_with_must_promoted_from_resources": [],
+ "prize_concepts_moved": [
+  {
+   "concept": "blue-led",
+   "to": "crystals-and-electrons"
+  },
+  {
+   "concept": "chirped-pulse-amplification",
+   "to": "light-matter-and-lasers"
+  },
+  {
+   "concept": "climate-modelling",
+   "to": "stochastic-processes"
+  },
+  {
+   "concept": "giant-magnetoresistance",
+   "to": "crystals-and-electrons"
+  },
+  {
+   "concept": "high-energy-neutrino-astronomy",
+   "to": "nuclear-and-radiation"
+  },
+  {
+   "concept": "high-harmonic-generation",
+   "to": "light-matter-and-lasers"
+  },
+  {
+   "concept": "hopfield-network",
+   "to": "phase-transitions-and-critical-phenomena"
+  },
+  {
+   "concept": "macroscopic-quantum-tunnelling",
+   "to": "magnetism-and-superconductivity"
+  },
+  {
+   "concept": "twisted-bilayer-graphene",
+   "to": "quantum-matter-and-topology"
+  }
+ ],
+ "prize_concepts_left_in_MT9": [],
+ "raw_resource_lines": 4271,
+ "resources": 3370,
+ "concept_rows": 974,
+ "concepts": 916,
+ "per_source": {
+  "g2-learning-gaps-physics": {
+   "resources": 82,
+   "concepts": 0
+  },
+  "m01-foundations-logic": {
+   "resources": 177,
+   "concepts": 45
+  },
+  "m02-number-theory": {
+   "resources": 157,
+   "concepts": 42
+  },
+  "m03-algebra": {
+   "resources": 144,
+   "concepts": 43
+  },
+  "m04-geometry-topology": {
+   "resources": 115,
+   "concepts": 36
+  },
+  "m05-algebraic-geometry": {
+   "resources": 108,
+   "concepts": 41
+  },
+  "m06-analysis-pde": {
+   "resources": 112,
+   "concepts": 43
+  },
+  "m07-probability-statistics-information": {
+   "resources": 130,
+   "concepts": 40
+  },
+  "m08-discrete-combinatorics-complexity": {
+   "resources": 178,
+   "concepts": 41
+  },
+  "m09-dynamics-applied-numerical": {
+   "resources": 193,
+   "concepts": 50
+  },
+  "p01-classical-mechanics": {
+   "resources": 102,
+   "concepts": 39
+  },
+  "p02-electromagnetism-optics": {
+   "resources": 182,
+   "concepts": 50
+  },
+  "p03-thermo-statmech-complex": {
+   "resources": 180,
+   "concepts": 60
+  },
+  "p04-relativity-gravitation": {
+   "resources": 163,
+   "concepts": 36
+  },
+  "p05-quantum-mechanics": {
+   "resources": 225,
+   "concepts": 41
+  },
+  "p06-qft-particle": {
+   "resources": 200,
+   "concepts": 46
+  },
+  "p07-quantum-gravity-mathphys": {
+   "resources": 150,
+   "concepts": 45
+  },
+  "p08-condensed-matter": {
+   "resources": 177,
+   "concepts": 45
+  },
+  "p09-atomic-nuclear": {
+   "resources": 186,
+   "concepts": 55
+  },
+  "p10-astrophysics-cosmology": {
+   "resources": 145,
+   "concepts": 45
+  },
+  "s1-prizes": {
+   "resources": 442,
+   "concepts": 14
+  },
+  "s2-learning-paths": {
+   "resources": 316,
+   "concepts": 0
+  },
+  "s3-premodern-history": {
+   "resources": 223,
+   "concepts": 79
+  },
+  "s4-big-picture": {
+   "resources": 184,
+   "concepts": 38
+  }
+ },
+ "by_priority": {
+  "MUST": 1367,
+  "SHOULD": 1533,
+  "COULD": 470
+ },
+ "by_type": {
+  "book": 186,
+  "course": 74,
+  "critique": 1,
+  "dataset": 7,
+  "encyclopedia": 185,
+  "experiment": 78,
+  "historical-text": 212,
+  "lecture-notes": 55,
+  "paper": 1475,
+  "popular-book": 183,
+  "problem-list": 17,
+  "software": 7,
+  "survey": 162,
+  "textbook": 563,
+  "video": 165
+ },
+ "by_level": {
+  "grad": 618,
+  "intro": 217,
+  "popular": 399,
+  "research": 1571,
+  "survey": 1,
+  "undergrad": 564
+ },
+ "by_meta_theme": {
+  "MT0-origins": {
+   "concepts": 69,
+   "topics": 2,
+   "resources": 207
+  },
+  "MT1-number-structure-proof": {
+   "concepts": 125,
+   "topics": 15,
+   "resources": 568
+  },
+  "MT2-space-shape": {
+   "concepts": 76,
+   "topics": 9,
+   "resources": 309
+  },
+  "MT3-change-continuity": {
+   "concepts": 90,
+   "topics": 10,
+   "resources": 390
+  },
+  "MT4-chance-information-computation": {
+   "concepts": 80,
+   "topics": 10,
+   "resources": 343
+  },
+  "MT5-motion-fields-forces": {
+   "concepts": 84,
+   "topics": 8,
+   "resources": 350
+  },
+  "MT6-energy-heat-many-bodies": {
+   "concepts": 105,
+   "topics": 8,
+   "resources": 451
+  },
+  "MT7-quantum-world": {
+   "concepts": 140,
+   "topics": 12,
+   "resources": 715
+  },
+  "MT8-spacetime-cosmos": {
+   "concepts": 116,
+   "topics": 12,
+   "resources": 540
+  },
+  "MT9-big-picture": {
+   "concepts": 31,
+   "topics": 3,
+   "resources": 159
+  }
+ },
+ "confirmed_resources": 2852,
+ "dangling_concept_refs": [
+  {
+   "concept": "bombelli-imaginary-numbers",
+   "field": "leads_to",
+   "missing": "complex-numbers"
+  },
+  {
+   "concept": "brahmagupta-negative-numbers",
+   "field": "leads_to",
+   "missing": "complex-numbers"
+  },
+  {
+   "concept": "cubic-equation-solution",
+   "field": "leads_to",
+   "missing": "complex-numbers"
+  },
+  {
+   "concept": "fermat-adequality",
+   "field": "leads_to",
+   "missing": "optimization"
+  },
+  {
+   "concept": "cubic-and-quartic-formulas",
+   "field": "leads_to",
+   "missing": "complex-numbers"
+  },
+  {
+   "concept": "group-theory",
+   "field": "leads_to",
+   "missing": "symmetry"
+  },
+  {
+   "concept": "quaternions-and-division-algebras",
+   "field": "prereqs",
+   "missing": "complex-numbers"
+  },
+  {
+   "concept": "erlangen-program",
+   "field": "leads_to",
+   "missing": "symmetry"
+  },
+  {
+   "concept": "brouwer-fixed-point-theorem",
+   "field": "leads_to",
+   "missing": "optimization"
+  },
+  {
+   "concept": "bezout-theorem",
+   "field": "prereqs",
+   "missing": "complex-numbers"
+  },
+  {
+   "concept": "complex-analysis",
+   "field": "prereqs",
+   "missing": "complex-numbers"
+  },
+  {
+   "concept": "compressed-sensing",
+   "field": "prereqs",
+   "missing": "optimization"
+  },
+  {
+   "concept": "fourier-analysis",
+   "field": "prereqs",
+   "missing": "complex-numbers"
+  },
+  {
+   "concept": "banach-spaces",
+   "field": "leads_to",
+   "missing": "optimization"
+  },
+  {
+   "concept": "calculus-of-variations",
+   "field": "leads_to",
+   "missing": "optimization"
+  },
+  {
+   "concept": "complex-dynamics",
+   "field": "prereqs",
+   "missing": "complex-numbers"
+  },
+  {
+   "concept": "compressed-sensing-randomized-numerics",
+   "field": "prereqs",
+   "missing": "optimization"
+  },
+  {
+   "concept": "fast-fourier-transform",
+   "field": "prereqs",
+   "missing": "complex-numbers"
+  },
+  {
+   "concept": "newton-method",
+   "field": "leads_to",
+   "missing": "optimization"
+  },
+  {
+   "concept": "backpropagation",
+   "field": "prereqs",
+   "missing": "optimization"
+  },
+  {
+   "concept": "feedback-control",
+   "field": "leads_to",
+   "missing": "optimization"
+  },
+  {
+   "concept": "markov-chain-monte-carlo",
+   "field": "leads_to",
+   "missing": "optimization"
+  },
+  {
+   "concept": "high-dimensional-statistics",
+   "field": "prereqs",
+   "missing": "optimization"
+  },
+  {
+   "concept": "least-squares",
+   "field": "leads_to",
+   "missing": "optimization"
+  },
+  {
+   "concept": "convex-optimization",
+   "field": "leads_to",
+   "missing": "optimization"
+  },
+  {
+   "concept": "noether-theorem",
+   "field": "prereqs",
+   "missing": "symmetry"
+  },
+  {
+   "concept": "electromagnetism-as-gauge-theory",
+   "field": "prereqs",
+   "missing": "symmetry"
+  },
+  {
+   "concept": "monte-carlo-method",
+   "field": "leads_to",
+   "missing": "optimization"
+  },
+  {
+   "concept": "landau-theory",
+   "field": "prereqs",
+   "missing": "symmetry"
+  },
+  {
+   "concept": "replica-symmetry-breaking",
+   "field": "leads_to",
+   "missing": "optimization"
+  },
+  {
+   "concept": "spin-glasses",
+   "field": "leads_to",
+   "missing": "optimization"
+  },
+  {
+   "concept": "blue-led",
+   "field": "prereqs",
+   "missing": "semiconductors"
+  },
+  {
+   "concept": "giant-magnetoresistance",
+   "field": "leads_to",
+   "missing": "spintronics"
+  },
+  {
+   "concept": "computational-materials-discovery",
+   "field": "prereqs",
+   "missing": "optimization"
+  },
+  {
+   "concept": "quasicrystals",
+   "field": "prereqs",
+   "missing": "symmetry"
+  },
+  {
+   "concept": "spin",
+   "field": "prereqs",
+   "missing": "symmetry"
+  },
+  {
+   "concept": "quantum-mechanics",
+   "field": "prereqs",
+   "missing": "complex-numbers"
+  },
+  {
+   "concept": "schrodinger-equation",
+   "field": "prereqs",
+   "missing": "complex-numbers"
+  },
+  {
+   "concept": "grover-algorithm",
+   "field": "leads_to",
+   "missing": "optimization"
+  },
+  {
+   "concept": "anomalies",
+   "field": "prereqs",
+   "missing": "symmetry"
+  },
+  {
+   "concept": "effective-field-theory",
+   "field": "prereqs",
+   "missing": "symmetry"
+  },
+  {
+   "concept": "spin-statistics-cpt",
+   "field": "prereqs",
+   "missing": "symmetry"
+  },
+  {
+   "concept": "gauge-theory",
+   "field": "prereqs",
+   "missing": "symmetry"
+  },
+  {
+   "concept": "parity-violation",
+   "field": "prereqs",
+   "missing": "symmetry"
+  },
+  {
+   "concept": "spontaneous-symmetry-breaking",
+   "field": "prereqs",
+   "missing": "symmetry"
+  },
+  {
+   "concept": "beta-decay-weak-interaction",
+   "field": "leads_to",
+   "missing": "symmetry"
+  },
+  {
+   "concept": "lorentz-transformations",
+   "field": "leads_to",
+   "missing": "symmetry"
+  },
+  {
+   "concept": "exoplanets",
+   "field": "leads_to",
+   "missing": "astrobiology"
+  },
+  {
+   "concept": "symmetry-as-organizing-principle",
+   "field": "leads_to",
+   "missing": "symmetry"
+  }
+ ],
+ "dangling_concept_targets": {
+  "optimization": 18,
+  "symmetry": 16,
+  "complex-numbers": 12,
+  "semiconductors": 1,
+  "spintronics": 1,
+  "astrobiology": 1
+ },
+ "concepts_without_must": [],
+ "resources_referenced_by_no_concept": [
+  "alvarez1968recent",
+  "appleton1925local",
+  "balbus1991powerful",
+  "bloch1946nuclear-2",
+  "bourgain1993fourier",
+  "bridgman1931physics",
+  "charpak1968use",
+  "connes1973classification",
+  "connes1994noncommutative",
+  "curie1903recherches",
+  "donaldson1990geometry",
+  "figalli2010mass",
+  "gaia2016gaia",
+  "giacconi1962evidence",
+  "glaser1952effects",
+  "guillaume1897invar",
+  "gunn1965density",
+  "hess1912beobachtungen",
+  "jewitt1993discovery",
+  "kashiwara1984riemann",
+  "kilby1976invention",
+  "knoll1932elektronenmikroskop",
+  "kontsevich2003deformation",
+  "lattes1947processes",
+  "lawrence1932production",
+  "lenard1902lichtelektrische",
+  "lorimer2007bright",
+  "mazur2003imagining",
+  "michel2010subconvexity",
+  "rayleigh1895argon",
+  "richardson1916emission",
+  "rudnick1994behaviour",
+  "ryle1960synthesis",
+  "sachdev1993gapless",
+  "sacks1981existence",
+  "schoen1984conformal",
+  "spitzer1978physical",
+  "teukolsky1973perturbations",
+  "tsimerman2018andre",
+  "vanvleck1932theory",
+  "villani2009optimal",
+  "voevodsky2003reduced",
+  "wang2025kakeya",
+  "welch2015imaginary",
+  "wilson1911method",
+  "zweig1964su3-2"
+ ],
+ "resource_concept_refs_undefined": {
+  "complex-numbers": 19,
+  "symmetry": 16,
+  "optimization": 10,
+  "number-theory": 5,
+  "harmonic-analysis": 4,
+  "neural-networks": 4,
+  "particle-detectors": 4,
+  "arithmetic-geometry": 3,
+  "ergodic-theory": 3,
+  "hyperbolic-geometry": 3,
+  "four-manifolds": 3,
+  "moduli-spaces": 3,
+  "navier-stokes-regularity": 3,
+  "x-rays": 3,
+  "ion-traps": 3,
+  "photoelectric-effect": 3,
+  "bell-inequalities": 3,
+  "quark-model": 3,
+  "higgs-boson": 3,
+  "semiconductors": 3,
+  "radioactivity": 3,
+  "cmb-anisotropy": 3,
+  "geometric-analysis": 3,
+  "bounded-prime-gaps": 2,
+  "finite-simple-groups": 2,
+  "differential-topology": 2,
+  "donaldson-theory": 2,
+  "de-giorgi-nash-moser": 2,
+  "conformal-invariance": 2,
+  "combinatorics": 2,
+  "quantum-unique-ergodicity": 2,
+  "quantum-chaos": 2,
+  "photon": 2,
+  "anomalous-magnetic-moment": 2,
+  "weak-interaction": 2,
+  "neutrino": 2,
+  "beta-decay": 2,
+  "cp-violation": 2,
+  "charm-quark": 2,
+  "november-revolution": 2,
+  "deep-inelastic-scattering": 2,
+  "meson-theory": 2,
+  "x-ray-crystallography": 2,
+  "graphene": 2,
+  "strongly-correlated-electrons": 2,
+  "transistor": 2,
+  "superfluid-helium-3": 2,
+  "collective-nuclear-model": 2,
+  "nuclear-magnetic-resonance": 2,
+  "particle-accelerators": 2,
+  "structure-formation": 2,
+  "neutrino-astronomy": 2,
+  "precision-measurement": 2,
+  "kakeya-problem": 2,
+  "optimal-transport": 2,
+  "cosmic-rays": 2,
+  "bubble-chamber": 2,
+  "higher-category-theory": 1,
+  "tates-thesis": 1,
+  "mordell-conjecture": 1,
+  "fundamental-lemma": 1,
+  "large-sieve": 1,
+  "composition-laws": 1,
+  "diophantine-approximation": 1,
+  "rsa-cryptography": 1,
+  "monstrous-moonshine": 1,
+  "vertex-algebras": 1,
+  "kadison-singer-problem": 1,
+  "spectral-graph-theory": 1,
+  "chern-gauss-bonnet": 1,
+  "cobordism": 1,
+  "gromov-nonsqueezing": 1,
+  "whitney-embedding": 1,
+  "spectral-sequences": 1,
+  "homotopy-groups-of-spheres": 1,
+  "nash-embedding": 1,
+  "h-cobordism": 1,
+  "virtual-haken-conjecture": 1,
+  "kodaira-embedding": 1,
+  "weak-solutions": 1,
+  "signal-processing": 1,
+  "regularity-structures": 1,
+  "stochastic-pde": 1,
+  "game-theory": 1,
+  "lll-algorithm": 1,
+  "period-doubling": 1,
+  "turbulence": 1,
+  "sinai-billiards": 1,
+  "teichmuller-dynamics": 1,
+  "almost-mathieu-operator": 1,
+  "kam-theory": 1,
+  "optical-fibre": 1,
+  "quantum-optics": 1,
+  "coherent-states": 1,
+  "elementary-charge": 1,
+  "phase-contrast-microscopy": 1,
+  "ccd-sensor": 1,
+  "raman-scattering": 1,
+  "van-der-waals-equation": 1,
+  "kt-transition": 1,
+  "complex-systems": 1,
+  "energy-quanta": 1,
+  "block-spin": 1,
+  "atomic-theory": 1,
+  "black-hole-imaging": 1,
+  "kerr-black-hole": 1,
+  "relativistic-jets": 1,
+  "nonlinear-stability": 1,
+  "quantum-cryptography": 1,
+  "topological-quantum-computing": 1,
+  "anyons": 1,
+  "superconducting-qubits": 1,
+  "compton-effect": 1,
+  "muon-g-2": 1,
+  "standard-model-tests": 1,
+  "nambu-goldstone-bosons": 1,
+  "faddeev-popov-ghosts": 1,
+  "dimensional-regularization": 1,
+  "ckm-matrix": 1,
+  "w-and-z-bosons": 1,
+  "tau-lepton": 1,
+  "extra-dimensions": 1,
+  "matrix-theory": 1,
+  "holographic-entanglement-entropy": 1,
+  "duality": 1,
+  "spintronics": 1,
+  "cooper-pairs": 1,
+  "scanning-tunneling-microscope": 1,
+  "scaling-laws": 1,
+  "type-ii-superconductors": 1,
+  "quasiparticles": 1,
+  "braggs-law": 1,
+  "chern-number": 1,
+  "quantum-spin-hall-effect": 1,
+  "two-dimensional-materials": 1,
+  "dirac-materials": 1,
+  "magic-angle": 1,
+  "haldane-gap": 1,
+  "topological-order": 1,
+  "optical-pumping": 1,
+  "nuclear-transmutation": 1,
+  "nucleon-structure": 1,
+  "ramsey-interferometry": 1,
+  "aperture-synthesis": 1,
+  "radio-astronomy": 1,
+  "interference-photography": 1,
+  "quantum-magnetism": 1,
+  "radio": 1,
+  "electron-microscope": 1,
+  "neutron-scattering": 1,
+  "semiconductor-heterostructures": 1,
+  "integrated-circuit": 1,
+  "x-ray-astronomy": 1,
+  "stark-effect": 1,
+  "greenhouse-effect": 1,
+  "boltzmann-machine": 1,
+  "multimessenger-astronomy": 1,
+  "plateau-problem": 1,
+  "minimal-surfaces": 1,
+  "transcendental-numbers": 1,
+  "arithmeticity": 1,
+  "operator-algebras": 1,
+  "von-neumann-algebras": 1,
+  "noncommutative-geometry": 1,
+  "x-ray-spectroscopy": 1,
+  "deformation-quantization": 1,
+  "mathematical-physics": 1,
+  "motivic-cohomology": 1,
+  "milnor-conjecture": 1,
+  "franck-hertz-experiment": 1,
+  "landau-damping": 1,
+  "fano-varieties": 1,
+  "log-concavity": 1,
+  "self-avoiding-walk": 1,
+  "kinetic-theory": 1,
+  "andre-oort-conjecture": 1,
+  "o-minimality": 1,
+  "geometric-measure-theory": 1,
+  "shock-waves": 1,
+  "buildings": 1,
+  "sobolev-inequalities": 1,
+  "bubbling": 1,
+  "cloud-chamber": 1,
+  "zero-knowledge-proofs": 1,
+  "rational-homotopy-theory": 1,
+  "free-boundary-problems": 1,
+  "concentration-of-measure": 1,
+  "d-modules": 1,
+  "riemann-hilbert-correspondence": 1,
+  "crystal-bases": 1,
+  "lang-conjecture": 1,
+  "thermionic-emission": 1,
+  "c-star-algebras": 1,
+  "yamabe-problem": 1,
+  "supergravity": 1,
+  "optical-lattice-clock": 1,
+  "singularity-formation": 1,
+  "superstring": 1,
+  "virasoro-algebra": 1,
+  "black-hole-perturbation-theory": 1,
+  "stability-of-matter": 1,
+  "thermodynamic-limit": 1,
+  "euclidean-quantum-gravity": 1,
+  "disordered-systems": 1,
+  "syk-model": 1,
+  "quark-gluon-plasma": 1,
+  "nonlinear-dispersive-pde": 1,
+  "isoperimetric-inequality": 1,
+  "subconvexity": 1,
+  "automorphic-forms": 1,
+  "weinstein-conjecture": 1,
+  "higgs-bundles": 1,
+  "property-t": 1,
+  "contact-geometry": 1,
+  "fast-radio-bursts": 1,
+  "magnetorotational-instability": 1,
+  "accretion-disks": 1,
+  "kuiper-belt": 1,
+  "astrometry": 1,
+  "magnetars": 1,
+  "solar-wind": 1,
+  "initial-mass-function": 1,
+  "intergalactic-medium": 1,
+  "reionization": 1,
+  "interstellar-medium": 1,
+  "p-versus-np": 1,
+  "neutron-induced-radioactivity": 1,
+  "cyclotron": 1,
+  "high-pressure-physics": 1,
+  "ionosphere": 1,
+  "pion-discovery": 1,
+  "argon-discovery": 1,
+  "maser": 1,
+  "hadron-resonances": 1
+ },
+ "concept_aliases": {
+  "discovery-of-the-electron": "electron-discovery",
+  "groebner-bases": "grobner-bases",
+  "hilberts-problems": "hilbert-problems",
+  "kepler-laws": "keplers-laws",
+  "magnetic-monopoles": "magnetic-monopole",
+  "navier-stokes-existence-smoothness": "navier-stokes-existence-problem",
+  "quantum-anomalies": "anomalies",
+  "symplectic-geometry-mechanics": "symplectic-geometry",
+  "wigner-particle-classification": "wigner-classification"
+ },
+ "bad_lines": []
+}

@@ -126,8 +126,8 @@ flowchart TD
 | [The big picture: unifications, open problems and method](../MT9-big-picture/README.md) | 5 | 13 |
 | [Origins: ancient to early-modern](../MT0-origins/README.md) | 9 | 9 |
 | [The quantum world](../MT7-quantum-world/README.md) | 5 | 9 |
-| [Motion, fields and forces (classical physics)](../MT5-motion-fields-forces/README.md) | 5 | 6 |
 | [Energy, heat and many bodies](../MT6-energy-heat-many-bodies/README.md) | 1 | 10 |
+| [Motion, fields and forces (classical physics)](../MT5-motion-fields-forces/README.md) | 5 | 6 |
 | [Chance, information and computation](../MT4-chance-information-computation/README.md) | 2 | 2 |
 
 **Badges.** ✅ verified: an outside database (Crossref, OpenAlex, arXiv, Open Library, YouTube) or the page itself confirmed the title · 🔗 reachable: the link opens but the title was not machine-confirmed · 🔒 the site refuses automated checks, open it yourself · ⚠️ unverified: treat as a lead, not a citation · no badge: not checked yet (or the check services did not answer; rerun `tools/verify.py --retry-failed`).

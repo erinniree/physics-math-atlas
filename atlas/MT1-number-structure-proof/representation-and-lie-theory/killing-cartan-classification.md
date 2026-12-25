@@ -43,7 +43,7 @@ Killing (1888) found the list and Cartan (1894) made it rigorous; Weyl and Dynki
 
 1. ✅ **Representation Theory: A First Course**. Fulton, William; Harris, Joe, 1991. _Springer (Graduate Texts in Mathematics 129)_. `grad · textbook · textbook`. [DOI 10.1007/978-1-4612-0979-9](https://doi.org/10.1007/978-1-4612-0979-9) · ISBN [9780387974958](https://openlibrary.org/isbn/9780387974958)
    The standard example-driven introduction to representations of finite groups and of Lie groups and Lie algebras, from character tables to Weyl's formulas.
-2. **Why Beauty Is Truth: A History of Symmetry**. Stewart, Ian, 2007. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/whybeautyistruth00stew_0) · ISBN [9780465082360](https://openlibrary.org/isbn/9780465082360)
+2. ✅ **Why Beauty Is Truth: A History of Symmetry**. Stewart, Ian, 2007. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/whybeautyistruth00stew_0) · ISBN [9780465082360](https://openlibrary.org/isbn/9780465082360)
    The history of the mathematics of symmetry, from Babylonian equations through Galois to the Lie groups of particle physics.
 3. ✅ **Sur certains groupes simples**. Chevalley, Claude, 1955. _Tohoku Mathematical Journal 7_. `research · paper · origin`. [DOI 10.2748/tmj/1178245104](https://doi.org/10.2748/tmj/1178245104)
    Chevalley built finite analogues of Lie groups over finite fields in one uniform way, producing most of the known finite simple groups. It linked Lie theory and finite group theory.

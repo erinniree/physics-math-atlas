@@ -35,14 +35,14 @@ It replaced the age-old picture of an eternal, unchanging cosmos with a universe
    Friedmann showed that Einstein's equations allow a universe whose size changes with time, giving the equations that every cosmology model still uses.
 2. **Un Univers homogène de masse constante et de rayon croissant rendant compte de la vitesse radiale des nébuleuses extra-galactiques**. Lemaître, Georges, 1927. _Annales de la Société Scientifique de Bruxelles_. `grad · paper · origin`
    The original French paper in which Lemaître proposed that the universe expands and that galaxy redshifts measure that expansion; it is why the law is now called the Hubble-Lemaître law.
-3. 🔒 **Introduction to Cosmology (2nd edition)**. Ryden, Barbara, 2017. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://www.cambridge.org/9781107154834) · ISBN [9781107154834](https://openlibrary.org/isbn/9781107154834)
+3. ⚠️ **Introduction to Cosmology (2nd edition)**. Ryden, Barbara, 2017. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://www.cambridge.org/9781107154834) · ISBN [9781107154834](https://openlibrary.org/isbn/9781107154834)
    The friendliest undergraduate cosmology textbook: expansion, the Friedmann equations, dark matter, the microwave background and inflation with only first-year mathematics. Required text for MIT 8.286.
 
 ## SHOULD read/watch
 
 1. ✅ **A Homogeneous Universe of Constant Mass and Increasing Radius accounting for the Radial Velocity of Extra-galactic Nebulae**. Lemaître, Georges, 1931. _Monthly Notices of the Royal Astronomical Society_. `grad · paper · origin`. [DOI 10.1093/mnras/91.5.483](https://doi.org/10.1093/mnras/91.5.483)
    English translation of Lemaître's 1927 paper: he derived an expanding universe from general relativity and linked it to galaxy redshifts, two years before Hubble's data. The translation famously omitted his own estimate of the expansion rate.
-2. **The First Three Minutes: A Modern View of the Origin of the Universe**. Weinberg, Steven, 1977. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/firstthreeminute00bant) · ISBN [9780553234633](https://openlibrary.org/isbn/9780553234633)
+2. ✅ **The First Three Minutes: A Modern View of the Origin of the Universe**. Weinberg, Steven, 1977. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/firstthreeminute00bant) · ISBN [9780553234633](https://openlibrary.org/isbn/9780553234633)
    Nobel laureate Steven Weinberg explains what happened in the first minutes after the big bang and how the cosmic microwave background proved it.
 3. **The Day We Found the Universe**. Bartusiak, Marcia, 2009. _Pantheon_. `popular · popular-book · learning`
    History of the 1900-1930 discoveries (Leavitt, Slipher, Shapley, Hubble, Lemaître) that revealed galaxies and cosmic expansion.

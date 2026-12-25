@@ -39,7 +39,7 @@ Found independently by Kac and Moody in 1968, they became essential in string th
 
 1. ✅ **Monstrous moonshine and monstrous Lie superalgebras**. Borcherds, Richard E., 1992. _Inventiones Mathematicae 109_. `research · paper · milestone`. [DOI 10.1007/bf01232032](https://doi.org/10.1007/bf01232032)
    Borcherds proved the Conway-Norton moonshine conjecture, linking the Monster group to a classical function from number theory, using ideas taken from string theory. Cited for his 1998 Fields Medal.
-2. **Moonshine beyond the Monster: The Bridge Connecting Algebra, Modular Forms and Physics**. Gannon, Terry, 2006. _Cambridge University Press_. `research · textbook · survey`. [link](https://openlibrary.org/works/OL8332008W) · ISBN [9780521835312](https://openlibrary.org/isbn/9780521835312)
+2. ⚠️ **Moonshine beyond the Monster: The Bridge Connecting Algebra, Modular Forms and Physics**. Gannon, Terry, 2006. _Cambridge University Press_. `research · textbook · survey`. [link](https://openlibrary.org/works/OL8332008W) · ISBN [9780521835312](https://openlibrary.org/isbn/9780521835312)
    The standard survey of moonshine, explaining how the Monster, modular functions and conformal field theory fit together.
 3. **What are...Kac-Moody algebras?**. VisualMath, 2023. _VisualMath (YouTube)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=7SLt1v21mDY)
    A short overview of Kac-Moody algebras as the infinite-dimensional cousins of simple Lie algebras, defined by generalized Cartan matrices.

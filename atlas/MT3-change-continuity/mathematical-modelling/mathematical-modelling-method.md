@@ -33,7 +33,7 @@ Modelling is how mathematics touches biology, engineering, medicine and economic
 
 ## MUST read/watch
 
-1. **Mathematics Applied to Deterministic Problems in the Natural Sciences**. Lin, C. C.; Segel, L. A., 1974. _Macmillan (SIAM Classics reprint 1988)_. `undergrad · textbook · textbook`. [DOI 10.1137/1.9781611971347](https://doi.org/10.1137/1.9781611971347)
+1. ✅ **Mathematics Applied to Deterministic Problems in the Natural Sciences**. Lin, C. C.; Segel, L. A., 1974. _Macmillan (SIAM Classics reprint 1988)_. `undergrad · textbook · textbook`. [DOI 10.1137/1.9781611971347](https://doi.org/10.1137/1.9781611971347)
    The classic textbook on how to build, scale, simplify and analyse mathematical models of natural phenomena, with perturbation methods and case studies.
 2. ✅ **The unreasonable effectiveness of mathematics in the natural sciences**. Wigner, Eugene P., 1960. _Communications on Pure and Applied Mathematics 13(1)_. `popular · paper · origin`. [DOI 10.1002/cpa.3160130102](https://doi.org/10.1002/cpa.3160130102)
    Wigner's famous essay asks why mathematics invented for its own beauty turns out to describe nature so precisely, calling it a gift we neither understand nor deserve; it named one of the central puzzles of the philosophy of science.
@@ -44,11 +44,11 @@ Modelling is how mathematics touches biology, engineering, medicine and economic
 
 1. **Advanced Mathematical Methods for Scientists and Engineers**. Bender, Carl M.; Orszag, Steven A., 1978. _McGraw-Hill (Springer reprint 1999)_. `grad · textbook · textbook`
    The standard book on asymptotic and perturbation methods: how to get excellent approximate answers when exact ones are impossible.
-2. **Science and Statistics**. Box, George E. P., 1976. _Journal of the American Statistical Association 71_. `intro · paper · critique`. [DOI 10.1080/01621459.1976.10480949](https://doi.org/10.1080/01621459.1976.10480949)
+2. ⚠️ **Science and Statistics**. Box, George E. P., 1976. _Journal of the American Statistical Association 71_. `intro · paper · critique`. [DOI 10.1080/01621459.1976.10480949](https://doi.org/10.1080/01621459.1976.10480949)
    Box's essay on the iterative cycle of model building, source of the idea that all models are wrong but some are useful.
 3. ✅ **Claims and accomplishments of applied catastrophe theory**. Zahler, Raphael S.; Sussmann, Hector J., 1977. _Nature 269_. `undergrad · paper · critique`. [DOI 10.1038/269759a0](https://doi.org/10.1038/269759a0)
    The famous critique arguing that many applications of catastrophe theory to biology and social science were unfounded; a cautionary tale about mathematical models that look deep but predict nothing.
-4. **The wave of advance of advantageous genes**. Fisher, Ronald A., 1937. _Annals of Eugenics 7_. `research · paper · origin`. [DOI 10.1111/j.1469-1809.1937.tb02153.x](https://doi.org/10.1111/j.1469-1809.1937.tb02153.x)
+4. ⚠️ **The wave of advance of advantageous genes**. Fisher, Ronald A., 1937. _Annals of Eugenics 7_. `research · paper · origin`. [DOI 10.1111/j.1469-1809.1937.tb02153.x](https://doi.org/10.1111/j.1469-1809.1937.tb02153.x)
    The Fisher-KPP equation for a favourable gene spreading as a travelling wave, the prototype of reaction-diffusion invasion fronts in ecology and epidemics.
 
 ---

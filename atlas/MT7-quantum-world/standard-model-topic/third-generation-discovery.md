@@ -47,9 +47,9 @@ Three generations are exactly what Kobayashi and Maskawa needed for CP violation
    The DONUT experiment observed the tau neutrino directly, the last Standard Model fermion to be seen.
 4. ✅ **Precision electroweak measurements on the Z resonance**. ALEPH Collaboration; DELPHI Collaboration; L3 Collaboration et al., 2006. _Physics Reports_. `research · survey · milestone`. [DOI 10.1016/j.physrep.2005.12.006](https://doi.org/10.1016/j.physrep.2005.12.006)
    The final combined analysis of millions of Z bosons made at LEP and SLC: it tests the Standard Model to a part in a thousand and shows there are exactly three light neutrino types.
-5. **The God Particle: If the Universe Is the Answer, What Is the Question?**. Lederman, Leon; Teresi, Dick, 1993. _Houghton Mifflin_. `popular · popular-book · learning`. [link](https://archive.org/details/godparticleifthe00lede) · ISBN [9780395558492](https://openlibrary.org/isbn/9780395558492)
+5. ✅ **The God Particle: If the Universe Is the Answer, What Is the Question?**. Lederman, Leon; Teresi, Dick, 1993. _Houghton Mifflin_. `popular · popular-book · learning`. [link](https://archive.org/details/godparticleifthe00lede) · ISBN [9780395558492](https://openlibrary.org/isbn/9780395558492)
    Humorous popular history of particle physics by the discoverer of the bottom quark, written as the top-quark hunt neared its end.
-6. **The Nobel Prize in Physics 2008 - Popular information (broken symmetries)**. Royal Swedish Academy of Sciences, 2008. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2008/popular-information/)
+6. ✅ **The Nobel Prize in Physics 2008 - Popular information (broken symmetries)**. Royal Swedish Academy of Sciences, 2008. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2008/popular-information/)
    Explains Nambu's spontaneous symmetry breaking and Kobayashi and Maskawa's CP-violation mechanism, which predicted a third generation of quarks.
 
 ---

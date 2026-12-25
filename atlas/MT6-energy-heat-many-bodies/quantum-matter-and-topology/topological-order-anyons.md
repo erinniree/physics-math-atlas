@@ -53,13 +53,13 @@ Wen's concept (1989-1990) and Kitaev's toric code (1997) linked condensed matter
    Independent derivation of the topological entanglement entropy.
 4. ✅ **Anyons in an exactly solved model and beyond**. Kitaev, Alexei Yu., 2006. _Annals of Physics_. `research · paper · origin`. [DOI 10.1016/j.aop.2005.10.005](https://doi.org/10.1016/j.aop.2005.10.005) · [arXiv:cond-mat/0506438](https://arxiv.org/abs/cond-mat/0506438)
    The Kitaev honeycomb model, an exactly solvable spin liquid with anyons; it set off a search for real 'Kitaev materials'.
-5. **Quantum Field Theory of Many-Body Systems**. Wen, Xiao-Gang, 2004. _Oxford University Press_. `research · textbook · textbook`. [link](https://openlibrary.org/isbn/9780198530947) · ISBN [9780198530947](https://openlibrary.org/isbn/9780198530947)
+5. ⚠️ **Quantum Field Theory of Many-Body Systems**. Wen, Xiao-Gang, 2004. _Oxford University Press_. `research · textbook · textbook`. [link](https://openlibrary.org/isbn/9780198530947) · ISBN [9780198530947](https://openlibrary.org/isbn/9780198530947)
    From the inventor of topological order: a field-theory text that goes from basics to topological and string-net order.
-6. **Topological Quantum**. Simon, Steven H., 2023. _Oxford University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780198886723) · ISBN [9780198886723](https://openlibrary.org/isbn/9780198886723)
+6. ⚠️ **Topological Quantum**. Simon, Steven H., 2023. _Oxford University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780198886723) · ISBN [9780198886723](https://openlibrary.org/isbn/9780198886723)
    A pedagogical book on anyons, braiding and topological quantum computing.
 7. ✅ **Lectures on the Quantum Hall Effect**. Tong, David, 2016. _University of Cambridge (DAMTP); arXiv_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/qhe.html) · [arXiv:1606.06687](https://arxiv.org/abs/1606.06687)
    Free, beautifully written notes covering the integer and fractional quantum Hall effects, Berry phase, Chern numbers and Chern-Simons theory.
-8. **Press release: The 1998 Nobel Prize in Physics (fractional quantum Hall effect)**. Royal Swedish Academy of Sciences, 1998. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1998/press-release/)
+8. ⚠️ **Press release: The 1998 Nobel Prize in Physics (fractional quantum Hall effect)**. Royal Swedish Academy of Sciences, 1998. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1998/press-release/)
    Announces the prize for a new quantum fluid with fractionally charged excitations, the first example of topological order.
 9. ✅ **Topology in Condensed Matter: Tying Quantum Knots (online course)**. Akhmerov, Anton; Delft University of Technology, 2015. _TU Delft / edX; topocondmat.org_. `grad · course · learning`. [link](https://topocondmat.org/)
    Free online course with notes, code and expert video talks: Berry phase, Kitaev chain and Majoranas, Chern and Z2 insulators, Weyl semimetals.
@@ -69,7 +69,7 @@ Wen's concept (1989-1990) and Kitaev's toric code (1997) linked condensed matter
    Five-minute animated introduction to topology in materials and the 2016 Nobel Prize ideas.
 12. **Anyons: New Types of Particles in Quantum Physics**. Department of Physics University of Oxford, 2025. _YouTube (Department of Physics University of Oxford)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=y5Q5raNnVT4)
    Public lecture from Oxford Physics on anyons, particles that are neither bosons nor fermions, and their use in topological quantum computing.
-13. **The Nobel Prize in Physics 2016 - Popular information (topological phase transitions)**. Royal Swedish Academy of Sciences, 2016. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2016/popular-information/)
+13. ⚠️ **The Nobel Prize in Physics 2016 - Popular information (topological phase transitions)**. Royal Swedish Academy of Sciences, 2016. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2016/popular-information/)
    Explains Thouless, Haldane and Kosterlitz's use of topology to understand phase transitions in flat materials (the KT transition that evades the Mermin-Wagner no-go) and quantised conductance.
 
 <details><summary>Also worth a look (COULD)</summary>

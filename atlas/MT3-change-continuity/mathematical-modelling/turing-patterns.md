@@ -41,9 +41,9 @@ It showed diffusion, normally a smoothing process, can create structure, a key i
    The first laboratory chemical reaction showing stationary Turing patterns, 38 years after Turing's prediction.
 2. ✅ **A reaction–diffusion wave on the skin of the marine angelfish Pomacanthus**. Kondo, Shigeru; Asai, Rihito, 1995. _Nature 376_. `research · paper · milestone`. [DOI 10.1038/376765a0](https://doi.org/10.1038/376765a0)
    Angelfish stripes move and split exactly as a Turing reaction-diffusion model predicts, strong evidence that Turing's mechanism works in living animals.
-3. **Concentration Wave Propagation in Two-dimensional Liquid-phase Self-oscillating System**. Zaikin, A. N.; Zhabotinsky, A. M., 1970. _Nature 225_. `research · experiment · milestone`. [DOI 10.1038/225535b0](https://doi.org/10.1038/225535b0)
+3. ⚠️ **Concentration Wave Propagation in Two-dimensional Liquid-phase Self-oscillating System**. Zaikin, A. N.; Zhabotinsky, A. M., 1970. _Nature 225_. `research · experiment · milestone`. [DOI 10.1038/225535b0](https://doi.org/10.1038/225535b0)
    Spiral and target waves in the Belousov-Zhabotinsky oscillating reaction, the iconic chemical demonstration of self-organising nonlinear dynamics.
-4. **The wave of advance of advantageous genes**. Fisher, Ronald A., 1937. _Annals of Eugenics 7_. `research · paper · origin`. [DOI 10.1111/j.1469-1809.1937.tb02153.x](https://doi.org/10.1111/j.1469-1809.1937.tb02153.x)
+4. ⚠️ **The wave of advance of advantageous genes**. Fisher, Ronald A., 1937. _Annals of Eugenics 7_. `research · paper · origin`. [DOI 10.1111/j.1469-1809.1937.tb02153.x](https://doi.org/10.1111/j.1469-1809.1937.tb02153.x)
    The Fisher-KPP equation for a favourable gene spreading as a travelling wave, the prototype of reaction-diffusion invasion fronts in ecology and epidemics.
 5. **Mathematical Biology**. Murray, J. D., 2002. _Springer (3rd ed., 2 vols)_. `undergrad · textbook · textbook`
    The standard textbook of mathematical biology; volume I covers epidemic models and volume II gives the full treatment of Turing's reaction-diffusion patterns, such as animal coat markings.

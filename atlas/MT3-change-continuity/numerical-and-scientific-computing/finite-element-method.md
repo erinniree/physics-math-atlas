@@ -43,7 +43,7 @@ Invented independently by mathematicians (Courant 1943) and aircraft engineers (
    Boeing engineers' method for computing stresses in aircraft wings by assembling small triangular elements, the engineering origin of finite elements (named by Clough in 1960).
 2. ✅ **The Mathematical Theory of Finite Element Methods**. Brenner, Susanne C.; Scott, L. Ridgway, 2008. _Springer (Texts in Applied Mathematics 15, 3rd ed.)_. `grad · textbook · textbook`. [DOI 10.1007/978-0-387-75934-0](https://doi.org/10.1007/978-0-387-75934-0)
    The standard graduate text on the functional-analytic theory of finite elements (Sobolev spaces, error estimates, multigrid).
-3. ✅ **18.085 Computational Science and Engineering I (MIT OpenCourseWare)**. Strang, Gilbert, 2008. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/18-085-computational-science-and-engineering-i-fall-2008/)
+3. ⚠️ **18.085 Computational Science and Engineering I (MIT OpenCourseWare)**. Strang, Gilbert, 2008. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/18-085-computational-science-and-engineering-i-fall-2008/)
    Strang's video course on the core of applied maths: matrices from physics, differential equations, finite elements and Fourier methods.
 
 ---

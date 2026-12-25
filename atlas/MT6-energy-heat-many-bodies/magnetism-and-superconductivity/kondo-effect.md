@@ -32,7 +32,7 @@ The Kondo problem could not be solved by ordinary approximations and became the 
 
 1. ✅ **Resistance Minimum in Dilute Magnetic Alloys**. Kondo, Jun, 1964. _Progress of Theoretical Physics_. `research · paper · origin`. [DOI 10.1143/ptp.32.37](https://doi.org/10.1143/ptp.32.37)
    Explains the 30-year-old puzzle of why some metals' resistance rises again at low temperature: electrons scatter off magnetic impurities ever more strongly. The 'Kondo problem' became a testbed for new many-body methods.
-2. **Introduction to Many-Body Physics**. Coleman, Piers, 2015. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9781139020916) · ISBN [9781139020916](https://openlibrary.org/isbn/9781139020916)
+2. ⚠️ **Introduction to Many-Body Physics**. Coleman, Piers, 2015. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9781139020916) · ISBN [9781139020916](https://openlibrary.org/isbn/9781139020916)
    A clear modern course in many-body methods with lively physical motivation, strong on Fermi liquids, magnetism and the Kondo effect.
 
 ## SHOULD read/watch

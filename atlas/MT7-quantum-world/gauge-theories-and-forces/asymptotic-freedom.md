@@ -37,7 +37,7 @@ Found in 1973 by Gross, Wilczek and Politzer, it explained the deep-inelastic sc
    Showed that in non-abelian gauge theories the force gets weaker at short distances (asymptotic freedom), explaining why quarks inside protons look nearly free and singling out QCD as the theory of the strong force.
 2. ✅ **Reliable Perturbative Results for Strong Interactions?**. Politzer, H. David, 1973. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.30.1346](https://doi.org/10.1103/physrevlett.30.1346)
    Independently discovered asymptotic freedom, showing that perturbative (step-by-step) calculations become reliable for the strong force at high energies.
-3. **The Lightness of Being: Mass, Ether, and the Unification of Forces**. Wilczek, Frank, 2008. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/lightnessofbeing0000wilc) · ISBN [9780465018956](https://openlibrary.org/isbn/9780465018956)
+3. ✅ **The Lightness of Being: Mass, Ether, and the Unification of Forces**. Wilczek, Frank, 2008. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/lightnessofbeing0000wilc) · ISBN [9780465018956](https://openlibrary.org/isbn/9780465018956)
    A Nobel laureate explains QCD, why most of the mass of ordinary matter is pure energy of quarks and gluons, and the hope of unifying the forces.
 
 ## SHOULD read/watch

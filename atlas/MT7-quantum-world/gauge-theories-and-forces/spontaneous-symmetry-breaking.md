@@ -76,7 +76,7 @@ _Also linked, but not yet in the atlas:_ `symmetry`
    Showed that in a gauge theory a spontaneously broken symmetry gives mass to the force-carrying particles instead of producing massless Goldstone bosons.
 11. ✅ **Theory of Superconductivity**. Bardeen, John; Cooper, Leon N.; Schrieffer, J. Robert, 1957. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.108.1175](https://doi.org/10.1103/physrev.108.1175)
    The BCS theory: vibrations of the crystal make electrons pair up, and all the pairs condense into one coherent quantum state with an energy gap. It explained 46 years of puzzles and became a template for symmetry breaking in particle physics (Nobel 1972).
-12. **Basic Notions of Condensed Matter Physics**. Anderson, Philip W., 1984. _Benjamin/Cummings_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780805302202) · ISBN [9780805302202](https://openlibrary.org/isbn/9780805302202)
+12. ⚠️ **Basic Notions of Condensed Matter Physics**. Anderson, Philip W., 1984. _Benjamin/Cummings_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780805302202) · ISBN [9780805302202](https://openlibrary.org/isbn/9780805302202)
    Anderson's deep, idiosyncratic book on the big organizing ideas: broken symmetry, adiabatic continuity and the renormalization group, with reprints of key papers.
 
 ---

@@ -95,7 +95,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 8 | ✅ [Multiplicative Number Theory](https://doi.org/10.1007/978-1-4757-5927-3) — Davenport | 1980 | grad | textbook | [Dirichlet's theorem on primes in arithmetic progressions and L-functions](dirichlet-primes-in-progressions.md) |
 | 9 | ✅ [The Hardy-Littlewood Method](https://doi.org/10.1017/CBO9780511470929) — Vaughan | 1997 | grad | textbook | [Hardy-Littlewood circle method](hardy-littlewood-circle-method.md) |
 | 10 | ✅ [Zeroes of zeta functions and symmetry](https://doi.org/10.1090/S0273-0979-99-00766-1) — Katz and Sarnak | 1999 | grad | survey | [Zeta zeros and random matrices (Montgomery-Dyson)](random-matrix-theory-and-zeta.md) |
-| 11 | 🔗 [The Riemann Hypothesis (official Clay Millennium Problem description)](https://www.claymath.org/millennium/riemann-hypothesis/) — Bombieri | 2000 | grad | survey | [Riemann hypothesis](riemann-hypothesis.md) |
+| 11 | ✅ [The Riemann Hypothesis (official Clay Millennium Problem description)](https://www.claymath.org/millennium/riemann-hypothesis/) — Bombieri | 2000 | grad | survey | [Riemann hypothesis](riemann-hypothesis.md) |
 | 12 | ✅ [Additive Combinatorics](https://doi.org/10.1017/CBO9780511755149) — Tao and Vu | 2006 | grad | textbook | [Green-Tao theorem (primes in arithmetic progressions)](green-tao-theorem.md) |
 | 13 | Recherches analytiques sur la théorie des nombres premiers — de la Vallée Poussin | 1896 | research | paper | [Prime number theorem](prime-number-theorem.md) |
 | 14 | ✅ [Sur la distribution des zéros de la fonction zeta(s) et ses conséquences arithmétiques](https://doi.org/10.24033/bsmf.545) — Hadamard | 1896 | research | paper | [Prime number theorem](prime-number-theorem.md) |

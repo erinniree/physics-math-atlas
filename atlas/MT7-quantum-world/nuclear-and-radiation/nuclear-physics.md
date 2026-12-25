@@ -64,9 +64,9 @@ Nuclear physics explains radioactivity, why stars shine, where the elements came
    A concise conceptual tour of nuclei and particles, built around scattering experiments that reveal structure.
 3. **Fundamentals in Nuclear Physics: From Nuclear Structure to Cosmology**. Basdevant, Jean-Louis; Rich, James; Spiro, Michel, 2005. _Springer_. `undergrad · textbook · textbook`
    A modern nuclear physics text with strong links to astrophysics and cosmology.
-4. **The Making of the Atomic Bomb**. Rhodes, Richard, 1986. _Simon and Schuster_. `popular · survey · survey`. [link](https://archive.org/details/makingofatomicbo0000rhod) · ISBN [9780671441333](https://openlibrary.org/isbn/9780671441333)
+4. ✅ **The Making of the Atomic Bomb**. Rhodes, Richard, 1986. _Simon and Schuster_. `popular · survey · survey`. [link](https://archive.org/details/makingofatomicbo0000rhod) · ISBN [9780671441333](https://openlibrary.org/isbn/9780671441333)
    Pulitzer Prize-winning history from Rutherford's nucleus through Chadwick, Hahn-Meitner, Fermi's pile and the Manhattan Project. The best way into nuclear physics for a non-specialist.
-5. **Inward Bound: Of Matter and Forces in the Physical World**. Pais, Abraham, 1986. _Oxford University Press_. `undergrad · survey · survey`. [link](https://archive.org/details/inwardboundofmat0000pais) · ISBN [9780198519713](https://openlibrary.org/isbn/9780198519713)
+5. ⚠️ **Inward Bound: Of Matter and Forces in the Physical World**. Pais, Abraham, 1986. _Oxford University Press_. `undergrad · survey · survey`. [link](https://archive.org/details/inwardboundofmat0000pais) · ISBN [9780198519713](https://openlibrary.org/isbn/9780198519713)
    A physicist-historian's detailed history of subatomic physics from radioactivity to the gauge theories of the 1980s.
 6. ✅ **22.02 Introduction to Applied Nuclear Physics (Spring 2012)**. MIT Department of Nuclear Science and Engineering, 2012. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/22-02-introduction-to-applied-nuclear-physics-spring-2012/)
    Free undergraduate course on nuclear structure, decays and reactions using quantum mechanics.
@@ -80,13 +80,13 @@ Nuclear physics explains radioactivity, why stars shine, where the elements came
    Uranium salts darken a photographic plate even in the dark: the discovery of radioactivity, a spontaneous energy source hidden inside atoms.
 11. **Sur une substance nouvelle radio-active, contenue dans la pechblende**. Curie, Pierre; Curie, Marie; Bémont, Gustave, 1898. _Comptes rendus de l'Académie des sciences_. `intro · paper · origin`
    Announces radium, after the Curies' polonium paper of the same year; their work showed radioactivity is a property of atoms themselves, a first sign that atoms can change.
-12. **The First Three Minutes: A Modern View of the Origin of the Universe**. Weinberg, Steven, 1977. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/firstthreeminute00bant) · ISBN [9780553234633](https://openlibrary.org/isbn/9780553234633)
+12. ✅ **The First Three Minutes: A Modern View of the Origin of the Universe**. Weinberg, Steven, 1977. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/firstthreeminute00bant) · ISBN [9780553234633](https://openlibrary.org/isbn/9780553234633)
    Nobel laureate Steven Weinberg explains what happened in the first minutes after the big bang and how the cosmic microwave background proved it.
 13. **Nuclear Structure (2 volumes)**. Bohr, Aage; Mottelson, Ben R., 1969. _W. A. Benjamin_. `grad · textbook · textbook`
    The laureates' monumental treatise on how single-particle and collective motion combine in nuclei; the standard reference of nuclear structure.
 14. ✅ **Artificial Radioactivity Produced by Neutron Bombardment**. Fermi, E.; Amaldi, E.; D'Agostino, O. et al., 1934. _Proceedings of the Royal Society A_. `undergrad · paper · origin`. [DOI 10.1098/rspa.1934.0168](https://doi.org/10.1098/rspa.1934.0168)
    Fermi's group made new radioactive elements by hitting nuclei with neutrons, and found that slowed neutrons work far better, the path to nuclear reactors.
-15. **Quantum Generations: A History of Physics in the Twentieth Century**. Kragh, Helge, 1999. _Princeton University Press_. `undergrad · survey · survey`. [link](https://archive.org/details/quantumgeneratio0000krag) · ISBN [9780691012063](https://openlibrary.org/isbn/9780691012063)
+15. ✅ **Quantum Generations: A History of Physics in the Twentieth Century**. Kragh, Helge, 1999. _Princeton University Press_. `undergrad · survey · survey`. [link](https://archive.org/details/quantumgeneratio0000krag) · ISBN [9780691012063](https://openlibrary.org/isbn/9780691012063)
    A balanced one-volume history of twentieth-century physics: quantum theory, relativity, nuclear and particle physics and cosmology, with their social context.
 
 <details><summary>Also worth a look (COULD)</summary>

@@ -43,7 +43,7 @@ Predicted by Ritchie (1957) and explaining the colours of gold and silver nanopa
    Exact solution for light scattered by a sphere of any size, explaining the colours of gold colloids, clouds and aerosols; the general theory behind which Rayleigh scattering is the small-particle limit.
 2. ✅ **Extraordinary Optical Transmission through Sub-Wavelength Hole Arrays**. Ebbesen, Thomas W.; Lezec, H. J.; Ghaemi, H. F. et al., 1998. _Nature_. `research · paper · milestone`. [DOI 10.1038/35570](https://doi.org/10.1038/35570)
    Finds that metal films with holes smaller than the wavelength transmit far more light than expected, thanks to surface plasmons; triggered the modern plasmonics boom.
-3. **Principles of Nano-Optics (2nd ed.)**. Novotny, Lukas; Hecht, Bert, 2012. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL21404599W)
+3. ⚠️ **Principles of Nano-Optics (2nd ed.)**. Novotny, Lukas; Hecht, Bert, 2012. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL21404599W)
    Optics below the wavelength: near-field microscopy, plasmonics, optical forces and single emitters.
 4. **Nanophotonics & Plasmonics - Ch. 8 | Surface Plasmons (1/2)**. Large, Nicolas, 2021. _YouTube (Nicolas Large)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=cHo-dCbqWjs)
    University lecture on surface plasmons: collective electron waves on metal surfaces that squeeze light below the wavelength.

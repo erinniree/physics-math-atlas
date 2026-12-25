@@ -92,7 +92,7 @@ Grown from solving simultaneous equations (Chinese 'fangcheng' method, Gauss eli
 
 ## SHOULD read/watch
 
-1. **Finite-Dimensional Vector Spaces**. Halmos, Paul R., 1942. _Princeton University Press (2nd ed. Van Nostrand 1958; Springer UTM)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL2776846W) · ISBN [9780387900933](https://openlibrary.org/isbn/9780387900933)
+1. ⚠️ **Finite-Dimensional Vector Spaces**. Halmos, Paul R., 1942. _Princeton University Press (2nd ed. Van Nostrand 1958; Springer UTM)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL2776846W) · ISBN [9780387900933](https://openlibrary.org/isbn/9780387900933)
    Halmos's classic, written in the spirit of von Neumann's operator theory, taught linear algebra abstractly in a way that prepares for infinite-dimensional (Hilbert space) methods.
 2. **Algebra**. Artin, Michael, 1991. _Prentice Hall / Pearson (2nd ed. 2010)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL19825343W) · ISBN [9780132413770](https://openlibrary.org/isbn/9780132413770)
    The MIT undergraduate algebra text: starts from matrices and symmetry and builds groups, rings and fields with concrete geometric examples. Basis of MIT 18.701/18.702 and Gross's Harvard lectures.
@@ -102,7 +102,7 @@ Grown from solving simultaneous equations (Chinese 'fangcheng' method, Gauss eli
    Self-study version of 18.06 with Strang's lectures plus short recitation videos and worked problems.
 5. **A History of Abstract Algebra**. Kleiner, Israel, 2007. _Birkhäuser_. `undergrad · survey · survey`. [link](https://openlibrary.org/works/OL19505518W) · ISBN [9780817646851](https://openlibrary.org/isbn/9780817646851)
    A short, readable history of how equations, number theory and geometry turned into groups, rings, fields and linear algebra; the best single map of this sub-domain's story.
-6. **Galois Theory (Notre Dame Mathematical Lectures 2)**. Artin, Emil, 1942. _University of Notre Dame (Dover reprint)_. `undergrad · textbook · milestone`. [link](https://openlibrary.org/works/OL1207126W) · ISBN [9780486623429](https://openlibrary.org/isbn/9780486623429)
+6. ⚠️ **Galois Theory (Notre Dame Mathematical Lectures 2)**. Artin, Emil, 1942. _University of Notre Dame (Dover reprint)_. `undergrad · textbook · milestone`. [link](https://openlibrary.org/works/OL1207126W) · ISBN [9780486623429](https://openlibrary.org/isbn/9780486623429)
    Artin's 80-page lectures recast Galois theory through linear algebra and field automorphisms; this is the form taught almost everywhere today.
 7. ✅ **18.701 Algebra I (Fall 2010)**. Artin, Michael, 2010. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/18-701-algebra-i-fall-2010/)
    Michael Artin's undergraduate abstract algebra course on groups, symmetry and linear algebra, following his textbook Algebra.
@@ -120,11 +120,11 @@ Grown from solving simultaneous equations (Chinese 'fangcheng' method, Gauss eli
    Teaches multivariable calculus together with linear algebra and differential forms, so Green's, Stokes' and Gauss's theorems appear as one general theorem.
 14. ✅ **Neural Networks (video series)**. Sanderson, Grant, 2017. _3Blue1Brown (YouTube)_. `intro · video · learning`. [link](https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi)
    How neural networks learn by gradient descent and backpropagation, and how transformers work, using calculus and linear algebra.
-15. ✅ **18.085 Computational Science and Engineering I (MIT OpenCourseWare)**. Strang, Gilbert, 2008. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/18-085-computational-science-and-engineering-i-fall-2008/)
+15. ⚠️ **18.085 Computational Science and Engineering I (MIT OpenCourseWare)**. Strang, Gilbert, 2008. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/18-085-computational-science-and-engineering-i-fall-2008/)
    Strang's video course on the core of applied maths: matrices from physics, differential equations, finite elements and Fourier methods.
 16. ✅ **Principles of Quantum Mechanics**. Shankar, Ramamurti, 1980. _Plenum_. `undergrad · textbook · textbook`. [DOI 10.1007/978-1-4757-0576-8](https://doi.org/10.1007/978-1-4757-0576-8) · ISBN [9780306403972](https://openlibrary.org/isbn/9780306403972)
    Self-contained advanced undergraduate text with an excellent opening chapter on the linear algebra of Hilbert spaces and a strong treatment of path integrals.
-17. **Mathematical Methods in the Physical Sciences**. Boas, Mary, 1966. _Wiley (3rd ed. 2006)_. `intro · textbook · textbook`. [link](https://archive.org/details/mathematicalmeth00boas) · ISBN [9780471044093](https://openlibrary.org/isbn/9780471044093)
+17. ✅ **Mathematical Methods in the Physical Sciences**. Boas, Mary, 1966. _Wiley (3rd ed. 2006)_. `intro · textbook · textbook`. [link](https://archive.org/details/mathematicalmeth00boas) · ISBN [9780471044093](https://openlibrary.org/isbn/9780471044093)
    The standard one-volume toolkit of mathematics for physics students: series, matrices, vector calculus, Fourier methods and differential equations.
 18. ✅ **3Blue1Brown: all lesson topics (website index)**. Sanderson, Grant, 2015. _3blue1brown.com_. `intro · video · learning`. [link](https://www.3blue1brown.com/topics)
    Index of all 3Blue1Brown lessons grouped by topic, including standalone classics on the Fourier transform, the Riemann zeta function, group theory and quantum mechanics.

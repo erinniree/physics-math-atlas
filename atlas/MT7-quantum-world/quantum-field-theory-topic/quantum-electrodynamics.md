@@ -77,7 +77,7 @@ QED, completed in 1947-49 by Tomonaga, Schwinger, Feynman and Dyson, was the fir
    David Tong's widely used free notes for Cambridge Part III quantum field theory: free fields, interactions, Feynman diagrams and QED.
 9. ✅ **The Quantum Theory of Optical Coherence**. Glauber, Roy J., 1963. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.130.2529](https://doi.org/10.1103/physrev.130.2529)
    Builds the quantum theory of light detection and coherence, explaining what distinguishes laser light from lamp light at the level of photons. It founded quantum optics.
-10. **Inward Bound: Of Matter and Forces in the Physical World**. Pais, Abraham, 1986. _Oxford University Press_. `undergrad · survey · survey`. [link](https://archive.org/details/inwardboundofmat0000pais) · ISBN [9780198519713](https://openlibrary.org/isbn/9780198519713)
+10. ⚠️ **Inward Bound: Of Matter and Forces in the Physical World**. Pais, Abraham, 1986. _Oxford University Press_. `undergrad · survey · survey`. [link](https://archive.org/details/inwardboundofmat0000pais) · ISBN [9780198519713](https://openlibrary.org/isbn/9780198519713)
    A physicist-historian's detailed history of subatomic physics from radioactivity to the gauge theories of the 1980s.
 11. ✅ **The quantum theory of the emission and absorption of radiation**. Dirac, Paul A. M., 1927. _Proceedings of the Royal Society A_. `research · paper · origin`. [DOI 10.1098/rspa.1927.0039](https://doi.org/10.1098/rspa.1927.0039)
    Dirac quantised the electromagnetic field itself, treating light as a collection of oscillators whose excitations are photons that can be created and destroyed. This is the birth certificate of quantum field theory: particles become ripples of an underlying field.

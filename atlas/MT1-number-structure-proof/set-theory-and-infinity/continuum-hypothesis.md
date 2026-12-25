@@ -60,9 +60,9 @@ CH was Hilbert’s first problem and became the emblem of independence: a natura
    A popular introduction to sizes of infinity and the question whether any infinity lies strictly between the whole numbers and the real line.
 8. **How To Count Past Infinity**. Michael Stevens, 2016. _Vsauce (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=SrU9YDoXE88)
    A popular tour of ordinal and cardinal numbers, from omega upward to inaccessible cardinals, the first of the large cardinals.
-9. **To Settle Infinity Dispute, a New Law of Logic**. Wolchover, Natalie, 2013. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/to-settle-infinity-question-a-new-law-of-mathematics-20131126/)
+9. ⚠️ **To Settle Infinity Dispute, a New Law of Logic**. Wolchover, Natalie, 2013. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/to-settle-infinity-question-a-new-law-of-mathematics-20131126/)
    A popular report on the debate among set theorists over which new axioms, such as large cardinals or forcing axioms, should decide the continuum hypothesis.
-10. **A beginner's guide to forcing**. Chow, Timothy Y., 2007. _arXiv (later in Communicating Mathematics, Contemp. Math. 479)_. `undergrad · lecture-notes · learning`. [link](https://arxiv.org/abs/0712.1320) · [arXiv:0712.1320](https://arxiv.org/abs/0712.1320)
+10. ✅ **A beginner's guide to forcing**. Chow, Timothy Y., 2007. _arXiv (later in Communicating Mathematics, Contemp. Math. 479)_. `undergrad · lecture-notes · learning`. [link](https://arxiv.org/abs/0712.1320) · [arXiv:0712.1320](https://arxiv.org/abs/0712.1320)
    A short, widely recommended exposition of the idea behind Cohen's forcing for readers who know basic logic, explaining how one adds a new set to a model of set theory to make the continuum hypothesis fail.
 11. **Infinity and the Mind: The Science and Philosophy of the Infinite**. Rucker, Rudy, 1982. _Birkhäuser (later Princeton University Press)_. `popular · popular-book · learning`
    A popular classic on the mathematics and philosophy of infinity, from Cantor's transfinite numbers to large cardinals and the continuum problem.

@@ -31,7 +31,7 @@ It shows that the failure of completeness for arithmetic (incompleteness) is not
 
 1. ✅ **Die Vollständigkeit der Axiome des logischen Funktionenkalküls**. Gödel, Kurt, 1930. _Monatshefte für Mathematik und Physik 37_. `research · paper · origin`. [DOI 10.1007/bf01696781](https://doi.org/10.1007/bf01696781)
    Gödel’s doctoral thesis result: in first-order logic, every statement that is true in all possible interpretations can actually be proved. It shows that the rules of logic themselves are complete.
-2. **A Mathematical Introduction to Logic**. Enderton, Herbert B., 1972. _Academic Press_. `undergrad · textbook · textbook`. [link](https://archive.org/details/mathematicalintr00ende) · ISBN [9780122384509](https://openlibrary.org/isbn/9780122384509)
+2. ✅ **A Mathematical Introduction to Logic**. Enderton, Herbert B., 1972. _Academic Press_. `undergrad · textbook · textbook`. [link](https://archive.org/details/mathematicalintr00ende) · ISBN [9780122384509](https://openlibrary.org/isbn/9780122384509)
    The classic undergraduate logic text: propositional and first-order logic, completeness, compactness, and an introduction to incompleteness.
 
 ## SHOULD read/watch

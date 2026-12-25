@@ -51,9 +51,9 @@ Weyl (1929) and Yang-Mills (1954) built gauge theories from physics; Wu and Yang
 
 1. ✅ **Elektron und Gravitation I**. Weyl, Hermann, 1929. _Zeitschrift für Physik_. `research · paper · origin`. [DOI 10.1007/bf01339504](https://doi.org/10.1007/bf01339504)
    Weyl recasts his earlier 'gauge' idea as a change of the quantum phase, showing that demanding this local phase freedom forces the existence of the electromagnetic field: the birth of modern gauge theory.
-2. **Gauge Fields, Knots and Gravity**. Baez, John; Muniain, Javier, 1994. _World Scientific_. `undergrad · textbook · learning`. [link](https://archive.org/details/gaugefieldsknots0000baez) · ISBN [9789810217297](https://openlibrary.org/isbn/9789810217297)
+2. ✅ **Gauge Fields, Knots and Gravity**. Baez, John; Muniain, Javier, 1994. _World Scientific_. `undergrad · textbook · learning`. [link](https://archive.org/details/gaugefieldsknots0000baez) · ISBN [9789810217297](https://openlibrary.org/isbn/9789810217297)
    A friendly introduction to the geometry of gauge fields, knot invariants and the loop approach to gravity, aimed at strong undergraduates.
-3. **The Geometry of Physics: An Introduction**. Frankel, Theodore, 1997. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL2972685W) · ISBN [9780521833301](https://openlibrary.org/isbn/9780521833301)
+3. ⚠️ **The Geometry of Physics: An Introduction**. Frankel, Theodore, 1997. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL2972685W) · ISBN [9780521833301](https://openlibrary.org/isbn/9780521833301)
    Teaches differential geometry, forms, bundles and Lie groups through physics applications from mechanics to gauge fields.
 
 ---

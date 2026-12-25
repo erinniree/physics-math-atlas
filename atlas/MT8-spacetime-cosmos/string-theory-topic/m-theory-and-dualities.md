@@ -37,7 +37,7 @@ Instead of five rival theories there was one web of descriptions, each valid in 
 
 1. ✅ **String Theory Dynamics In Various Dimensions**. Witten, Edward, 1995. _Nuclear Physics B_. `research · paper · origin`. [link](https://arxiv.org/abs/hep-th/9503124) · [DOI 10.1016/0550-3213(95)00158-o](https://doi.org/10.1016/0550-3213%2895%2900158-o) · [arXiv:hep-th/9503124](https://arxiv.org/abs/hep-th/9503124)
    Shows that the five different string theories and eleven-dimensional supergravity are linked by dualities, hinting at a single underlying theory later called M-theory. It launched the 'second superstring revolution'.
-2. **String Theory and M-Theory: A Modern Introduction**. Becker, Katrin; Becker, Melanie; Schwarz, John, 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL16955668W) · ISBN [9780521860697](https://openlibrary.org/isbn/9780521860697)
+2. ⚠️ **String Theory and M-Theory: A Modern Introduction**. Becker, Katrin; Becker, Melanie; Schwarz, John, 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL16955668W) · ISBN [9780521860697](https://openlibrary.org/isbn/9780521860697)
    A modern graduate text covering dualities, M-theory, flux compactifications and black hole microstates.
 
 ## SHOULD read/watch
@@ -50,7 +50,7 @@ Instead of five rival theories there was one web of descriptions, each valid in 
    Proposes a concrete definition of M-theory as quantum mechanics of large matrices (BFSS matrix model), one of the first non-perturbative definitions of a quantum gravity theory.
 4. **String Theory (Volume 1: An Introduction to the Bosonic String; Volume 2: Superstring Theory and Beyond)**. Polchinski, Joseph, 1998. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL1811028W) · ISBN [9780521672276](https://openlibrary.org/isbn/9780521672276)
    The standard graduate textbook of string theory, written by the discoverer of D-branes; it covers both the 1980s foundations and the 1990s dualities.
-5. **The Elegant Universe**. Greene, Brian, 1999. _W. W. Norton_. `popular · popular-book · learning`. [link](https://archive.org/details/elegantuniverses0000gree) · ISBN [9780375708114](https://openlibrary.org/isbn/9780375708114)
+5. ✅ **The Elegant Universe**. Greene, Brian, 1999. _W. W. Norton_. `popular · popular-book · learning`. [link](https://archive.org/details/elegantuniverses0000gree) · ISBN [9780375708114](https://openlibrary.org/isbn/9780375708114)
    The best-selling explanation of string theory as a unified theory of all forces, from relativity and quantum mechanics to extra dimensions.
 
 ---

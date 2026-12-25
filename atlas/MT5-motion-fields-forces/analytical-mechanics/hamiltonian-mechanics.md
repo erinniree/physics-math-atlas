@@ -59,9 +59,9 @@ The Hamiltonian view is the gateway to statistical mechanics (counting states in
    Rewrites classical mechanics in the language of modern geometry (manifolds, differential forms, symplectic structure); the book that made mechanics a living branch of mathematics again.
 3. 🔗 **The Theoretical Minimum: What You Need to Know to Start Doing Physics**. Susskind, Leonard; Hrabovsky, George, 2013. _Basic Books_. `intro · textbook · learning`. [link](https://theoreticalminimum.com/)
    The gentlest real introduction to analytical mechanics, written for a curious adult: what a state is, the principle of least action, symmetry and conservation, Hamilton's equations and phase space, with just enough calculus.
-4. **Mechanics (Course of Theoretical Physics, Vol. 1)**. Landau, Lev D.; Lifshitz, Evgeny M., 1960. _Pergamon Press_. `grad · textbook · textbook`. [link](https://archive.org/details/mechanicsland)
+4. 🔗 **Mechanics (Course of Theoretical Physics, Vol. 1)**. Landau, Lev D.; Lifshitz, Evgeny M., 1960. _Pergamon Press_. `grad · textbook · textbook`. [link](https://archive.org/details/mechanicsland)
    A famously compact derivation of all of classical mechanics from the principle of least action and the symmetries of space and time. Volume 1 of the Landau-Lifshitz course, the 20th century's most influential physics textbook series.
-5. **Hamilton's papers on dynamics (online edition)**. Wilkins, David R., 2000. _Trinity College Dublin, History of Mathematics_. `grad · historical-text · learning`. [link](https://www.maths.tcd.ie/pub/HistMath/People/Hamilton/Dynamics.html)
+5. ⚠️ **Hamilton's papers on dynamics (online edition)**. Wilkins, David R., 2000. _Trinity College Dublin, History of Mathematics_. `grad · historical-text · learning`. [link](https://www.maths.tcd.ie/pub/HistMath/People/Hamilton/Dynamics.html)
    Free transcriptions of Hamilton's original dynamics and optics papers with commentary, the easiest way to read the originals.
 6. ✅ **Proof of a theorem of A. N. Kolmogorov on the invariance of quasi-periodic motions under small perturbations of the Hamiltonian**. Arnold, Vladimir I., 1963. _Russian Mathematical Surveys 18(5)_. `research · paper · origin`. [DOI 10.1070/rm1963v018n05abeh004130](https://doi.org/10.1070/rm1963v018n05abeh004130)
    Arnold's full proof of Kolmogorov's theorem for analytic Hamiltonian systems, completing the KAM theorem: under small perturbations most invariant tori persist, while chaos fills thin gaps between them.
@@ -76,7 +76,7 @@ The Hamiltonian view is the gateway to statistical mechanics (counting states in
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **Structure and Interpretation of Classical Mechanics**. Sussman, Gerald Jay; Wisdom, Jack, 2001. _MIT Press (free online)_. `grad · textbook · learning`. [link](https://openlibrary.org/works/OL16797774W) · ISBN [9780262194556](https://openlibrary.org/isbn/9780262194556)
+- ⚠️ **Structure and Interpretation of Classical Mechanics**. Sussman, Gerald Jay; Wisdom, Jack, 2001. _MIT Press (free online)_. `grad · textbook · learning`. [link](https://openlibrary.org/works/OL16797774W) · ISBN [9780262194556](https://openlibrary.org/isbn/9780262194556)
 - ✅ **Foundations of Mechanics**. Abraham, Ralph; Marsden, Jerrold E., 1978. _Benjamin/Cummings (2nd ed.); AMS Chelsea reprint 2008_. `research · textbook · textbook`. [DOI 10.1090/chel/364](https://doi.org/10.1090/chel/364)
 
 </details>

@@ -8,7 +8,7 @@ _Also known as:_ higher homotopy groups, Hopf fibration, stable homotopy
 |---|---|---|---|---|
 | structure | active-research | ★★★★★ | 1935 | Hopf, Heinz; Hurewicz, Witold; Serre, Jean-Pierre |
 
-**Origin work:** 🔒 [Beitrage zur Topologie der Deformationen. I: Hoherdimensionale Homotopiegruppen](https://zbmath.org/3015898) (Hurewicz, 1935)
+**Origin work:** ⚠️ [Beitrage zur Topologie der Deformationen. I: Hoherdimensionale Homotopiegruppen](https://zbmath.org/3015898) (Hurewicz, 1935)
 
 ## What it is
 
@@ -41,7 +41,7 @@ Hopf (1931) and Hurewicz (1935) opened the subject and Serre showed in 1951 how 
 
 1. ✅ **Uber die Abbildungen der dreidimensionalen Sphare auf die Kugelflache**. Hopf, Heinz, 1931. _Mathematische Annalen 104_. `research · paper · origin`. [DOI 10.1007/bf01457962](https://doi.org/10.1007/bf01457962)
    Hopf found a map from the 3-sphere onto the ordinary 2-sphere that cannot be shrunk to a point (the Hopf fibration), showing higher-dimensional spheres can wrap around lower ones in knotted ways. It is the first example of non-trivial higher homotopy and a model fibre bundle, reappearing in magnetic monopoles and quantum spin.
-2. 🔒 **Beitrage zur Topologie der Deformationen. I: Hoherdimensionale Homotopiegruppen**. Hurewicz, Witold, 1935. _Proceedings Akademie van Wetenschappen Amsterdam 38, 112-119_. `research · paper · origin`. [link](https://zbmath.org/3015898)
+2. ⚠️ **Beitrage zur Topologie der Deformationen. I: Hoherdimensionale Homotopiegruppen**. Hurewicz, Witold, 1935. _Proceedings Akademie van Wetenschappen Amsterdam 38, 112-119_. `research · paper · origin`. [link](https://zbmath.org/3015898)
    Hurewicz defined the higher homotopy groups in general and related them to homology (the Hurewicz theorem). It opened homotopy theory as a field.
 3. ✅ **On the nonexistence of elements of Kervaire invariant one**. Hill, Michael A.; Hopkins, Michael J.; Ravenel, Douglas C., 2016. _Annals of Mathematics 184_. `research · paper · milestone`. [DOI 10.4007/annals.2016.184.1.1](https://doi.org/10.4007/annals.2016.184.1.1)
    Settled a 50-year-old question from Kervaire and Milnor's study of exotic spheres, showing certain 'framed' manifolds exist in only a handful of dimensions (with 126 resolved later, in 2024, by Lin, Wang and Xu). A showcase of modern homotopy theory.

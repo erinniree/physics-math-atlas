@@ -33,7 +33,7 @@ From Gilbert's amber to Gray's conduction experiments and Franklin's lightning k
 
 1. ✅ **Experiments and Observations on Electricity, Made at Philadelphia in America**. Franklin, Benjamin, 1751. _E. Cave, London_. `intro · historical-text · origin`. [link](https://archive.org/details/experimentsobser00fran)
    Franklin's one-fluid theory with 'positive' and 'negative' electricity, the idea that charge is conserved, and the proposal that lightning is electrical (kite and lightning rod).
-2. **Electricity and Magnetism (3rd ed., with D. J. Morin)**. Purcell, Edward M.; Morin, David J., 2013. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL5602040W) · ISBN [9781107014022](https://openlibrary.org/isbn/9781107014022)
+2. ⚠️ **Electricity and Magnetism (3rd ed., with D. J. Morin)**. Purcell, Edward M.; Morin, David J., 2013. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL5602040W) · ISBN [9781107014022](https://openlibrary.org/isbn/9781107014022)
    Berkeley Physics Course volume 2: introduces magnetism as a consequence of relativity applied to electric charges, a beautiful physical insight; ideal for strong first-year students.
 
 ## SHOULD read/watch

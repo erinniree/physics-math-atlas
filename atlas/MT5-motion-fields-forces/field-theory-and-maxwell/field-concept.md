@@ -34,7 +34,7 @@ The field replaced Newton-style action at a distance with a physical thing that 
 
 1. 🔗 **Experimental Researches in Electricity (collected, 3 vols.)**. Faraday, Michael, 1839. _Richard and John Edward Taylor, London_. `intro · historical-text · origin`. [link](https://archive.org/details/in.ernet.dli.2015.500031)
    Faraday's collected laboratory series (1831-1855): induction, electrochemistry, dielectrics, diamagnetism and the lines-of-force picture, written almost without mathematics.
-2. **Faraday, Maxwell, and the Electromagnetic Field: How Two Men Revolutionized Physics**. Forbes, Nancy; Mahon, Basil, 2014. _Prometheus Books_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL19709660W) · ISBN [9781616149420](https://openlibrary.org/isbn/9781616149420)
+2. ⚠️ **Faraday, Maxwell, and the Electromagnetic Field: How Two Men Revolutionized Physics**. Forbes, Nancy; Mahon, Basil, 2014. _Prometheus Books_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL19709660W) · ISBN [9781616149420](https://openlibrary.org/isbn/9781616149420)
    The best popular account of how Faraday's experiments and Maxwell's mathematics created the field concept and the theory of light.
 
 ## SHOULD read/watch
@@ -43,7 +43,7 @@ The field replaced Newton-style action at a distance with a physical thing that 
    Faraday's speculation that light might be vibrations of the lines of force themselves, with no ether: an intuition Maxwell later turned into mathematics.
 2. ✅ **On Physical Lines of Force (Parts I-IV)**. Maxwell, James Clerk, 1861. _Philosophical Magazine_. `research · paper · origin`. [DOI 10.1080/14786446108643033](https://doi.org/10.1080/14786446108643033)
    Maxwell's mechanical model of the ether as spinning vortices and idle wheels; along the way he invents the displacement current and first notices that the waves of his model move at the speed of light.
-3. **The Maxwellians**. Hunt, Bruce J., 1991. _Cornell University Press_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL4084239W) · ISBN [9780801426414](https://openlibrary.org/isbn/9780801426414)
+3. ⚠️ **The Maxwellians**. Hunt, Bruce J., 1991. _Cornell University Press_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL4084239W) · ISBN [9780801426414](https://openlibrary.org/isbn/9780801426414)
    How FitzGerald, Lodge, Heaviside and Hertz turned Maxwell's difficult treatise into modern electromagnetic theory.
 4. 🔒 **The Feynman Lectures on Physics, Volume II: Mainly Electromagnetism and Matter**. Feynman, Richard P.; Leighton, Robert B.; Sands, Matthew, 1964. _Addison-Wesley; free online edition, Caltech_. `undergrad · textbook · textbook`. [link](https://www.feynmanlectures.caltech.edu/II_toc.html)
    Electromagnetism from vector calculus to Maxwell's equations, plus elasticity, fluids and the principle of least action. Includes Feynman's celebrated lecture on least action.

@@ -36,7 +36,7 @@ Confinement explains why the fractional charges of quarks were never seen direct
    Formulated gauge theories on a grid of spacetime points (lattice gauge theory) and showed that at strong coupling quarks are confined, opening the way to computer calculations of QCD.
 2. ✅ **Monte Carlo study of quantized SU(2) gauge theory**. Creutz, Michael, 1980. _Physical Review D_. `research · paper · milestone`. [DOI 10.1103/physrevd.21.2308](https://doi.org/10.1103/physrevd.21.2308)
    First computer (Monte Carlo) simulation of a lattice gauge theory, showing numerically that the force between quarks stays constant at large distances: confinement.
-3. **The Lightness of Being: Mass, Ether, and the Unification of Forces**. Wilczek, Frank, 2008. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/lightnessofbeing0000wilc) · ISBN [9780465018956](https://openlibrary.org/isbn/9780465018956)
+3. ✅ **The Lightness of Being: Mass, Ether, and the Unification of Forces**. Wilczek, Frank, 2008. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/lightnessofbeing0000wilc) · ISBN [9780465018956](https://openlibrary.org/isbn/9780465018956)
    A Nobel laureate explains QCD, why most of the mass of ordinary matter is pure energy of quarks and gluons, and the hope of unifying the forces.
 
 ## SHOULD read/watch

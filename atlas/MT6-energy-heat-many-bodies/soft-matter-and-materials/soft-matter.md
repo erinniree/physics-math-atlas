@@ -43,9 +43,9 @@ De Gennes named and unified the field in his 1991 Nobel lecture, showing that id
 
 1. **Principles of Condensed Matter Physics**. Chaikin, Paul M.; Lubensky, Tom C., 1995. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780521794503) · ISBN [9780521794503](https://openlibrary.org/isbn/9780521794503)
    Graduate text on order, symmetry breaking, topological defects and response functions, with a statistical-mechanics viewpoint.
-2. **Soft Matter Physics**. Doi, Masao, 2013. _Oxford University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780199652952) · ISBN [9780199652952](https://openlibrary.org/isbn/9780199652952)
+2. ⚠️ **Soft Matter Physics**. Doi, Masao, 2013. _Oxford University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780199652952) · ISBN [9780199652952](https://openlibrary.org/isbn/9780199652952)
    A compact modern textbook on soft matter built on free energy and dynamics.
-3. **Stuff Matters: Exploring the Marvelous Materials That Shape Our Man-Made World**. Miodownik, Mark, 2013. _Viking / Houghton Mifflin_. `popular · popular-book · learning`. [link](https://openlibrary.org/isbn/9780544237049) · ISBN [9780544237049](https://openlibrary.org/isbn/9780544237049)
+3. ⚠️ **Stuff Matters: Exploring the Marvelous Materials That Shape Our Man-Made World**. Miodownik, Mark, 2013. _Viking / Houghton Mifflin_. `popular · popular-book · learning`. [link](https://openlibrary.org/isbn/9780544237049) · ISBN [9780544237049](https://openlibrary.org/isbn/9780544237049)
    A materials scientist explains, through everyday objects like steel, glass, concrete and graphite, why materials behave as they do.
 4. ✅ **Scaling Concepts in Polymer Physics**. de Gennes, Pierre-Gilles, 1979. _Cornell University Press_. `grad · book · origin`. [link](https://openlibrary.org/isbn/9780801412035) · [DOI 10.1063/1.2914118](https://doi.org/10.1063/1.2914118) · ISBN [9780801412035](https://openlibrary.org/isbn/9780801412035)
    De Gennes's classic showing how simple scaling ideas, borrowed from critical phenomena, explain the size and flow of long chain molecules (Nobel 1991).

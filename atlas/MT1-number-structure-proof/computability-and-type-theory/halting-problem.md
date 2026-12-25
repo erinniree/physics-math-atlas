@@ -35,7 +35,7 @@ It is the computational twin of Gödel’s theorem, proved with the same diagona
 
 1. ✅ **On Computable Numbers, with an Application to the Entscheidungsproblem**. Turing, Alan M., 1936. _Proceedings of the London Mathematical Society s2-42_. `research · paper · origin`. [DOI 10.1112/plms/s2-42.1.230](https://doi.org/10.1112/plms/s2-42.1.230)
    Turing describes an imaginary machine that captures everything a human calculator can do, a universal machine that can simulate any other, and proves no machine can decide every mathematical question. It founded computer science.
-2. **Introduction to the Theory of Computation**. Sipser, Michael, 1996. _PWS Publishing; later Cengage_. `undergrad · textbook · textbook`. [link](https://archive.org/details/introductiontoth00sips) · ISBN [9780534947286](https://openlibrary.org/isbn/9780534947286)
+2. ✅ **Introduction to the Theory of Computation**. Sipser, Michael, 1996. _PWS Publishing; later Cengage_. `undergrad · textbook · textbook`. [link](https://archive.org/details/introductiontoth00sips) · ISBN [9780534947286](https://openlibrary.org/isbn/9780534947286)
    The most widely used undergraduate text on automata, Turing machines, decidability and complexity, famous for clear proof ideas before each proof.
 3. ✅ **Math’s Fundamental Flaw**. Veritasium (Muller, Derek), 2021. _YouTube_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=HeQX2HjkcNo)
    A 34-minute story of Cantor, Hilbert, Gödel and Turing: how the dream of a complete, consistent, decidable mathematics collapsed, told with excellent visuals.

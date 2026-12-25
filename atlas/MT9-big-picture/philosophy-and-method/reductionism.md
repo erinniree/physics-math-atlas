@@ -31,7 +31,7 @@ It drove the hunt for fundamental laws and is defended by Weinberg as the arrow 
 
 ## MUST read/watch
 
-1. **Dreams of a Final Theory**. Weinberg, Steven, 1992. _Pantheon_. `popular · popular-book · learning`. [link](https://archive.org/details/dreamsoffinalthe0000wein_k3d8) · ISBN [9780679419235](https://openlibrary.org/isbn/9780679419235)
+1. ✅ **Dreams of a Final Theory**. Weinberg, Steven, 1992. _Pantheon_. `popular · popular-book · learning`. [link](https://archive.org/details/dreamsoffinalthe0000wein_k3d8) · ISBN [9780679419235](https://openlibrary.org/isbn/9780679419235)
    Weinberg's reflection on reductionism, beauty and the search for a final unified theory, written as the Superconducting Super Collider was being cancelled.
 2. ✅ **More Is Different**. Anderson, Philip W., 1972. _Science 177(4047)_. `popular · paper · origin`. [DOI 10.1126/science.177.4047.393](https://doi.org/10.1126/science.177.4047.393)
    Anderson argues that knowing the fundamental laws does not let you rebuild the world: at each level of complexity (atoms, solids, life) new properties and laws emerge, often through broken symmetry; the founding manifesto of emergence in physics.

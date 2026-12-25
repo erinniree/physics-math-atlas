@@ -60,9 +60,9 @@ Descartes and Fermat fused algebra and geometry in the 1630s, which made calculu
    Descartes' La Géométrie, his method of construction and its role in his philosophy.
 4. ✅ **The Mathematical Career of Pierre de Fermat, 1601-1665**. Mahoney, Michael Sean, 1973. _Princeton University Press (2nd ed. 1994)_. `research · book · survey`. [link](https://archive.org/details/mathematicalcare0000maho)
    The standard intellectual biography of Fermat, explaining his analytic geometry, methods for maxima and tangents, number theory and probability.
-5. ✅ **Mathematical Thought from Ancient to Modern Times**. Kline, Morris, 1972. _Oxford University Press_. `intro · book · survey`. [link](https://openlibrary.org/works/OL1947921W) · ISBN [9780195061352](https://openlibrary.org/isbn/9780195061352)
+5. **Mathematical Thought from Ancient to Modern Times**. Kline, Morris, 1972. _Oxford University Press_. `intro · book · survey`. [link](https://openlibrary.org/works/OL1947921W) · ISBN [9780195061352](https://openlibrary.org/isbn/9780195061352)
    A comprehensive one-author history of mathematics with long chapters on the calculus, series, differential equations, complex functions and the rigorization of analysis.
-6. 🔗 **A History of Mathematics**. Boyer, Carl B.; Merzbach, Uta C., 1968. _Wiley_. `undergrad · survey · survey`. [link](https://archive.org/details/historyofmathema0000boye_v7s4) · ISBN [9780471093749](https://openlibrary.org/isbn/9780471093749)
+6. ✅ **A History of Mathematics**. Boyer, Carl B.; Merzbach, Uta C., 1968. _Wiley_. `undergrad · survey · survey`. [link](https://archive.org/details/historyofmathema0000boye_v7s4) · ISBN [9780471093749](https://openlibrary.org/isbn/9780471093749)
    Long-standard one-volume textbook history of mathematics, especially detailed on the ancient Greeks and early modern Europe.
 7. ✅ **MacTutor History of Mathematics: Pierre de Fermat**. O'Connor, John J.; Robertson, Edmund F., 2002. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Fermat/)
    Fermat's analytic geometry, maxima and minima, number theory and probability.
@@ -70,7 +70,7 @@ Descartes and Fermat fused algebra and geometry in the 1630s, which made calculu
    Translated excerpts of the key European texts from Fibonacci to Lagrange, including Cardano, Viète, Napier, Descartes, Fermat, Pascal and Cavalieri.
 9. 🔒 **The Story of Maths (4-part BBC/Open University TV series)**. du Sautoy, Marcus, 2008. _BBC Four / Open University_. `popular · video · learning`. [link](https://www.open.ac.uk/library/digital-archive/video:LAAK550W)
    Four hour-long programmes; the first three (The Language of the Universe, The Genius of the East, The Frontiers of Space) cover Egypt, Mesopotamia, Greece, China, India, the Islamic world and 17th-century Europe: the best video overview of this whole sweep.
-10. ⚠️ **MathHistory: A course in the History of Mathematics (YouTube lecture series)**. Wildberger, N. J., 2011. _UNSW / YouTube_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=dW8Cy6WrO94)
+10. **MathHistory: A course in the History of Mathematics (YouTube lecture series)**. Wildberger, N. J., 2011. _UNSW / YouTube_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=dW8Cy6WrO94)
    About 40 university lectures that follow Stillwell's Mathematics and Its History, working through the actual mathematics of Pythagoras, Greek infinity, Asian number theory, cubic equations, analytic geometry and mechanics; idiosyncratic views in places.
 11. ✅ **Apollonius of Perga: Treatise on Conic Sections (ed. T. L. Heath)**. Apollonius of Perga; Heath, Thomas Little, 200 BCE. _Cambridge University Press, 1896 (reprints)_. `undergrad · historical-text · origin`. [link](https://openlibrary.org/works/OL26167259W) · ISBN [9781446021262](https://openlibrary.org/isbn/9781446021262)
    The eight books of Conics define the ellipse, parabola and hyperbola as slices of a cone and derive their properties; this theory waited 1800 years to become the orbits of Kepler and Newton.
@@ -79,7 +79,7 @@ Descartes and Fermat fused algebra and geometry in the 1630s, which made calculu
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- ✅ **Men of Mathematics**. Bell, E. T., 1937. _Simon and Schuster_. `popular · popular-book · survey`. [link](https://archive.org/details/menofmathematics0000bell_l0m1) · ISBN [9780671464011](https://openlibrary.org/isbn/9780671464011)
+- ⚠️ **Men of Mathematics**. Bell, E. T., 1937. _Simon and Schuster_. `popular · popular-book · survey`. [link](https://archive.org/details/menofmathematics0000bell_l0m1) · ISBN [9780671464011](https://openlibrary.org/isbn/9780671464011)
 - **Euclid's Window: The Story of Geometry from Parallel Lines to Hyperspace**. Mlodinow, Leonard, 2001. _Free Press_. `popular · popular-book · learning`
 - ✅ **A Source Book in Mathematics**. Smith, David Eugene, 1929. _McGraw-Hill (Dover reprint 1959)_. `undergrad · book · survey`. [link](https://archive.org/details/sourcebookinmath0000unse_s1g5)
 

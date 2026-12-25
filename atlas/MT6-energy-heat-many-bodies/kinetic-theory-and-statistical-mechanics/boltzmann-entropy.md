@@ -48,9 +48,9 @@ This 1877 formula, carved on Boltzmann's tomb, explains why entropy grows: there
    Clear essay on why macroscopic irreversibility follows from reversible laws plus a low-entropy start, answering Loschmidt's and Zermelo's objections.
 2. ✅ **Modern Physics: Statistical Mechanics (The Theoretical Minimum, Spring 2013)**. Susskind, Leonard, 2013. _Stanford Continuing Studies_. `intro · video · learning`. [link](https://theoreticalminimum.com/node/505)
    Ten informal recorded lectures for adults with some calculus: entropy as conservation of information, the Boltzmann distribution, and phase transitions.
-3. **From Eternity to Here: The Quest for the Ultimate Theory of Time**. Carroll, Sean, 2010. _Dutton_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL5752308W) · ISBN [9780452296541](https://openlibrary.org/isbn/9780452296541)
+3. ⚠️ **From Eternity to Here: The Quest for the Ultimate Theory of Time**. Carroll, Sean, 2010. _Dutton_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL5752308W) · ISBN [9780452296541](https://openlibrary.org/isbn/9780452296541)
    Popular book on why time has a direction: Boltzmann's entropy, the low-entropy Big Bang, and the open cosmological puzzle behind the second law.
-4. **Ludwig Boltzmann: The Man Who Trusted Atoms**. Cercignani, Carlo, 1998. _Oxford University Press_. `undergrad · popular-book · survey`. [link](https://archive.org/details/ludwigboltzmannm0000cerc) · ISBN [9780198501541](https://openlibrary.org/isbn/9780198501541)
+4. ⚠️ **Ludwig Boltzmann: The Man Who Trusted Atoms**. Cercignani, Carlo, 1998. _Oxford University Press_. `undergrad · popular-book · survey`. [link](https://archive.org/details/ludwigboltzmannm0000cerc) · ISBN [9780198501541](https://openlibrary.org/isbn/9780198501541)
    A scientific biography of Boltzmann explaining how he linked entropy to the counting of atomic arrangements.
 5. ⚠️ **The Arrow of Time and How to Reverse It**. PBS Space Time (O'Dowd, Matt), 2020. _PBS Space Time_. `popular · video · learning`. [link](https://www.pbs.org/video/the-arrow-of-time-and-how-to-reverse-it-mnqgfq)
    Explains how reversible microscopic laws give an arrow of time once you zoom out, tracing it back to the low-entropy Big Bang.

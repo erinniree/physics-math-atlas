@@ -37,7 +37,7 @@ Majoranas are the most-pursued route to topological qubits. Nanowire experiments
    The Kitaev chain: a simple model of a superconducting wire whose two ends host 'half-electrons' (Majorana modes) that could store quantum information safely.
 2. ✅ **Non-Abelian anyons and topological quantum computation**. Nayak, Chetan; Simon, Steven H.; Stern, Ady et al., 2008. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.80.1083](https://doi.org/10.1103/revmodphys.80.1083)
    The standard review on anyons and how braiding them could make error-resistant quantum computers.
-3. **Topological Insulators and Topological Superconductors**. Bernevig, B. Andrei; Hughes, Taylor L., 2013. _Princeton University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780691151755) · ISBN [9780691151755](https://openlibrary.org/isbn/9780691151755)
+3. ⚠️ **Topological Insulators and Topological Superconductors**. Bernevig, B. Andrei; Hughes, Taylor L., 2013. _Princeton University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780691151755) · ISBN [9780691151755](https://openlibrary.org/isbn/9780691151755)
    The standard graduate textbook on topological band theory, built step by step from Berry phases to Chern and Z2 insulators.
 
 ## SHOULD read/watch
@@ -50,7 +50,7 @@ Majoranas are the most-pursued route to topological qubits. Nanowire experiments
    Microsoft's 2025 parity-measurement paper, announced alongside claims of a topological qubit; the editors and many physicists noted it does not by itself prove Majorana modes, so the topological-qubit claim remains contested.
 4. ✅ **Topology in Condensed Matter: Tying Quantum Knots (online course)**. Akhmerov, Anton; Delft University of Technology, 2015. _TU Delft / edX; topocondmat.org_. `grad · course · learning`. [link](https://topocondmat.org/)
    Free online course with notes, code and expert video talks: Berry phase, Kitaev chain and Majoranas, Chern and Z2 insulators, Weyl semimetals.
-5. **Topological Quantum**. Simon, Steven H., 2023. _Oxford University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780198886723) · ISBN [9780198886723](https://openlibrary.org/isbn/9780198886723)
+5. ⚠️ **Topological Quantum**. Simon, Steven H., 2023. _Oxford University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780198886723) · ISBN [9780198886723](https://openlibrary.org/isbn/9780198886723)
    A pedagogical book on anyons, braiding and topological quantum computing.
 6. ✅ **Lectures on the Quantum Hall Effect**. Tong, David, 2016. _University of Cambridge (DAMTP); arXiv_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/qhe.html) · [arXiv:1606.06687](https://arxiv.org/abs/1606.06687)
    Free, beautifully written notes covering the integer and fractional quantum Hall effects, Berry phase, Chern numbers and Chern-Simons theory.

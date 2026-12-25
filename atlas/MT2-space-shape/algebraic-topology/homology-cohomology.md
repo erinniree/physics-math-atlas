@@ -41,7 +41,7 @@ From Poincare's Betti numbers, Noether's group viewpoint and the Eilenberg-Steen
 
 ## SHOULD read/watch
 
-1. 🔒 **Foundations of Algebraic Topology**. Eilenberg, Samuel; Steenrod, Norman, 1952. _Princeton Mathematical Series 15, Princeton University Press_. `grad · book · milestone`. [link](https://zbmath.org/3074646)
+1. ⚠️ **Foundations of Algebraic Topology**. Eilenberg, Samuel; Steenrod, Norman, 1952. _Princeton Mathematical Series 15, Princeton University Press_. `grad · book · milestone`. [link](https://zbmath.org/3074646)
    Put homology on an axiomatic footing: any theory obeying a short list of axioms gives the same answers on nice spaces. It unified competing homology theories and popularised the language of categories and functors.
 2. ✅ **Homologie singuliere des espaces fibres**. Serre, Jean-Pierre, 1951. _Annals of Mathematics 54_. `research · paper · milestone`. [DOI 10.2307/1969485](https://doi.org/10.2307/1969485)
    Serre's thesis used spectral sequences to compute topology of fibre spaces and showed homotopy groups of spheres are mostly finite. It turned the computation of homotopy groups into a systematic science; cited in his 1954 Fields Medal.
@@ -51,7 +51,7 @@ From Poincare's Betti numbers, Noether's group viewpoint and the Eilenberg-Steen
    Free notes and a full video lecture course that teach curvature, parallel transport, exterior calculus and de Rham cohomology through computer graphics on triangle meshes. A vivid, hands-on modern route into differential geometry.
 5. 🔒 **Geometry, Topology and Physics (2nd edition)**. Nakahara, Mikio, 2003. _Institute of Physics Publishing (1st ed. Adam Hilger 1990)_. `grad · textbook · textbook`. [link](https://zbmath.org/2018408) · ISBN [9780750306065](https://openlibrary.org/isbn/9780750306065)
    The standard physicist's textbook of modern geometry and topology: homotopy, homology, manifolds, bundles, connections, characteristic classes and index theorems, with gauge theory, monopoles and anomalies as examples.
-6. 🔒 **Papers on Topology: Analysis Situs and Its Five Supplements (trans. John Stillwell)**. Poincare, Henri; Stillwell, John, 2010. _American Mathematical Society, History of Mathematics 37_. `grad · book · learning`. [link](https://zbmath.org/5796329) · ISBN [9780821852347](https://openlibrary.org/isbn/9780821852347)
+6. ⚠️ **Papers on Topology: Analysis Situs and Its Five Supplements (trans. John Stillwell)**. Poincare, Henri; Stillwell, John, 2010. _American Mathematical Society, History of Mathematics 37_. `grad · book · learning`. [link](https://zbmath.org/5796329) · ISBN [9780821852347](https://openlibrary.org/isbn/9780821852347)
    English translation of Poincare's founding topology papers, including the 1904 fifth supplement that poses the Poincare conjecture, with Stillwell's commentary. The way to read the origin of algebraic topology in the original.
 
 ---

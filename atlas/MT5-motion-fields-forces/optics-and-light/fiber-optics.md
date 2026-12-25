@@ -36,7 +36,7 @@ Kao and Hockham (1966) showed that removing impurities could make glass clear en
 
 1. ✅ **Dielectric-Fibre Surface Waveguides for Optical Frequencies**. Kao, Charles K.; Hockham, George A., 1966. _Proceedings of the Institution of Electrical Engineers_. `research · paper · origin`. [DOI 10.1049/piee.1966.0189](https://doi.org/10.1049/piee.1966.0189)
    Argues that glass fibres could carry light signals over long distances if impurities were removed, launching optical-fibre communication, the backbone of the internet. Nobel Prize 2009.
-2. **Fundamentals of Photonics (3rd ed.)**. Saleh, Bahaa E. A.; Teich, Malvin Carl, 2019. _Wiley_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL14943409W)
+2. ⚠️ **Fundamentals of Photonics (3rd ed.)**. Saleh, Bahaa E. A.; Teich, Malvin Carl, 2019. _Wiley_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL14943409W)
    The standard broad textbook of modern photonics: beams, fibres, lasers, semiconductors, nonlinear and quantum optics.
 
 ## SHOULD read/watch
@@ -45,7 +45,7 @@ Kao and Hockham (1966) showed that removing impurities could make glass clear en
    The erbium-doped fibre amplifier boosts light signals directly inside the fibre, making transoceanic optical cables and the global internet possible.
 2. ✅ **Charge Coupled Semiconductor Devices**. Boyle, W. S.; Smith, G. E., 1970. _Bell System Technical Journal_. `research · paper · origin`. [DOI 10.1002/j.1538-7305.1970.tb01790.x](https://doi.org/10.1002/j.1538-7305.1970.tb01790.x)
    Invention of the CCD, the light-sensing chip behind digital cameras and telescopes. Nobel Prize 2009, shared with Kao.
-3. **Optics (5th ed.)**. Hecht, Eugene, 2017. _Pearson_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL29783W) · ISBN [9780201028355](https://openlibrary.org/isbn/9780201028355)
+3. ⚠️ **Optics (5th ed.)**. Hecht, Eugene, 2017. _Pearson_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL29783W) · ISBN [9780201028355](https://openlibrary.org/isbn/9780201028355)
    The standard undergraduate optics textbook: rays, lenses, waves, interference, diffraction, polarisation and lasers, richly illustrated with history.
 4. ✅ **The Nobel Prize in Physics 2009 (Kao; Boyle and Smith)**. Nobel Prize Outreach, 2009. _NobelPrize.org_. `popular · encyclopedia · learning`. [link](https://www.nobelprize.org/prizes/physics/2009/summary/)
    Prize page on optical fibre communication and the CCD image sensor.

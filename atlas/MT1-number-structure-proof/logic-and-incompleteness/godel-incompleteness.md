@@ -70,7 +70,7 @@ The most famous result in logic. It ended Hilbert’s hope of a complete, self-c
    English translations, with expert introductions, of the founding papers of logic from Frege to Gödel (Peano, Russell, Zermelo, Skolem, Hilbert, Brouwer...). The standard primary-source collection.
 9. **The Undecidable: Basic Papers on Undecidable Propositions, Unsolvable Problems and Computable Functions**. Davis, Martin (ed.), 1965. _Raven Press (Dover reprint)_. `research · book · survey`
    The original papers of Gödel, Church, Turing, Rosser, Kleene and Post in English, the founding documents of computability.
-10. **A Mathematical Introduction to Logic**. Enderton, Herbert B., 1972. _Academic Press_. `undergrad · textbook · textbook`. [link](https://archive.org/details/mathematicalintr00ende) · ISBN [9780122384509](https://openlibrary.org/isbn/9780122384509)
+10. ✅ **A Mathematical Introduction to Logic**. Enderton, Herbert B., 1972. _Academic Press_. `undergrad · textbook · textbook`. [link](https://archive.org/details/mathematicalintr00ende) · ISBN [9780122384509](https://openlibrary.org/isbn/9780122384509)
    The classic undergraduate logic text: propositional and first-order logic, completeness, compactness, and an introduction to incompleteness.
 11. **Logicomix: An Epic Search for Truth**. Doxiadis, Apostolos; Papadimitriou, Christos H., 2009. _Bloomsbury_. `popular · popular-book · learning`
    A graphic novel telling the story of Russell’s quest for certain foundations, with Frege, Hilbert and Gödel as characters.
@@ -84,12 +84,12 @@ The most famous result in logic. It ended Hilbert’s hope of a complete, self-c
    Peer-reviewed, free encyclopedia whose entries on the foundations of mathematics and the philosophy of physics are the best careful summaries of contested ideas.
 16. ✅ **Godel's Incompleteness Theorems (SEP entry)**. Raatikainen, Panu, 2013. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/goedel-incompleteness/)
    What Godel's incompleteness theorems actually say, how they are proved and what they do and do not imply.
-17. **Mathematics: The Loss of Certainty**. Kline, Morris, 1980. _Oxford University Press_. `popular · popular-book · critique`. [link](https://archive.org/details/mathematicslosso0000klin_z0t5) · ISBN [9780195027549](https://openlibrary.org/isbn/9780195027549)
+17. ⚠️ **Mathematics: The Loss of Certainty**. Kline, Morris, 1980. _Oxford University Press_. `popular · popular-book · critique`. [link](https://archive.org/details/mathematicslosso0000klin_z0t5) · ISBN [9780195027549](https://openlibrary.org/isbn/9780195027549)
    How non-Euclidean geometry, the paradoxes of set theory and Godel's theorems destroyed the belief that mathematics is absolutely certain.
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **Roads to Infinity: The Mathematics of Truth and Proof**. Stillwell, John, 2010. _A K Peters_. `intro · popular-book · learning`. [link](https://archive.org/details/roadstoinfinitym0000stil) · ISBN [9781568814667](https://openlibrary.org/isbn/9781568814667)
+- ⚠️ **Roads to Infinity: The Mathematics of Truth and Proof**. Stillwell, John, 2010. _A K Peters_. `intro · popular-book · learning`. [link](https://archive.org/details/roadstoinfinitym0000stil) · ISBN [9781568814667](https://openlibrary.org/isbn/9781568814667)
 - ✅ **Systems of Logic Based on Ordinals**. Turing, Alan M., 1939. _Proceedings of the London Mathematical Society s2-45_. `research · paper · origin`. [DOI 10.1112/plms/s2-45.1.161](https://doi.org/10.1112/plms/s2-45.1.161)
 - ✅ **A Theory of Program Size Formally Identical to Information Theory**. Chaitin, Gregory J., 1975. _Journal of the ACM 22_. `research · paper · origin`. [DOI 10.1145/321892.321894](https://doi.org/10.1145/321892.321894)
 

@@ -41,7 +41,7 @@ _Also linked, but not yet in the atlas:_ `symmetry`
 
 1. ✅ **Mathematics and Its History**. Stillwell, John, 1989. _Springer, Undergraduate Texts in Mathematics (2nd ed. 2002, 3rd ed. 2010)_. `undergrad · book · learning`. [link](https://zbmath.org/1683527) · [DOI 10.1007/978-1-4419-6053-5](https://doi.org/10.1007/978-1-4419-6053-5) · ISBN [9780387953366](https://openlibrary.org/isbn/9780387953366)
    A history told through the mathematics itself: Greek exhaustion and Eudoxus, Pell's equation in Greece and India, cubic equations, the birth of calculus from tangent and area problems, elliptic and abelian integrals, and the later push for rigour.
-2. 🔒 **Introduction to Geometry**. Coxeter, H. S. M., 1961. _John Wiley and Sons (2nd ed. 1969)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/3155900)
+2. ⚠️ **Introduction to Geometry**. Coxeter, H. S. M., 1961. _John Wiley and Sons (2nd ed. 1969)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/3155900)
    A wide-ranging tour of classical geometry (triangles, symmetry groups, tilings, polyhedra, projective, affine and hyperbolic geometry) by the 20th century's great classical geometer. A rich source of beautiful geometry beyond school.
 3. ✅ **Worlds Out of Nothing: A Course in the History of Geometry in the 19th Century**. Gray, Jeremy, 2007. _Springer Undergraduate Mathematics Series (2nd ed. 2011)_. `undergrad · book · survey`. [DOI 10.1007/978-1-84628-633-9](https://doi.org/10.1007/978-1-84628-633-9) · ISBN [9781846286322](https://openlibrary.org/isbn/9781846286322)
    A historian's course on how projective and non-Euclidean geometry, Riemann's ideas and Klein's programme transformed geometry in the 1800s, with translated source extracts.

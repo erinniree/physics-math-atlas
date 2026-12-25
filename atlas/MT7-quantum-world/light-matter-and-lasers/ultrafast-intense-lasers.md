@@ -39,7 +39,7 @@ CPA (Nobel 2018) created table-top lasers strong enough to rip electrons from at
 
 1. **Lasers**. Siegman, Anthony E., 1986. _University Science Books_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL9215354W)
    The encyclopaedic engineering-physics reference on how lasers work: gain, resonators, beams, pulses.
-2. **The Nobel Prize in Physics 2018 - Popular science background: Tools made of light**. Royal Swedish Academy of Sciences, 2018. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2018/popular-information/)
+2. ⚠️ **The Nobel Prize in Physics 2018 - Popular science background: Tools made of light**. Royal Swedish Academy of Sciences, 2018. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2018/popular-information/)
    Explains Strickland and Mourou's chirped pulse amplification (stretch, amplify, compress) for ultra-short intense laser pulses, plus Ashkin's optical tweezers.
 
 ---

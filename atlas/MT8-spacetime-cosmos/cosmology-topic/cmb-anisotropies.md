@@ -49,9 +49,9 @@ The pattern is a precise fingerprint that measures the universe's age, geometry 
    The first full-sky high-resolution maps of the microwave background ripples from WMAP.
 5. ✅ **Modern Cosmology (2nd edition)**. Dodelson, Scott; Schmidt, Fabian, 2020. _Academic Press (Elsevier)_. `grad · textbook · textbook`. [link](https://shop.elsevier.com/books/modern-cosmology/dodelson/978-0-12-815948-4) · ISBN [9780128159484](https://openlibrary.org/isbn/9780128159484)
    The standard graduate text on how small ripples evolve into the microwave-background pattern and galaxy clustering, and how cosmologists extract parameters from data. (A 3rd edition appeared in December 2024.)
-6. **The Nobel Prize in Physics 2019 - Popular science background (Peebles and cosmology)**. Royal Swedish Academy of Sciences, 2019. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2019/popular-information/)
+6. ⚠️ **The Nobel Prize in Physics 2019 - Popular science background (Peebles and cosmology)**. Royal Swedish Academy of Sciences, 2019. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2019/popular-information/)
    Explains Peebles's theoretical framework: how ripples in the cosmic microwave background and cold dark matter grew into today's galaxies.
-7. **The Nobel Prize in Physics 2006 - Popular information (COBE)**. Royal Swedish Academy of Sciences, 2006. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2006/popular-information/)
+7. ✅ **The Nobel Prize in Physics 2006 - Popular information (COBE)**. Royal Swedish Academy of Sciences, 2006. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2006/popular-information/)
    Explains how COBE measured the black-body spectrum of the CMB and its tiny temperature ripples, the seeds of cosmic structure.
 8. ✅ **Lectures on Cosmology**. Tong, David, 2019. _University of Cambridge, DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/cosmo.html)
    Undergraduate notes on the expanding universe, hot big bang and nucleosynthesis, and structure formation: Jeans instability, inflationary fluctuations, acoustic oscillations and CMB anisotropies.

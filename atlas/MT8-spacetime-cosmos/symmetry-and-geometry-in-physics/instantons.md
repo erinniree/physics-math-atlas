@@ -8,7 +8,7 @@ _Also known as:_ BPST instanton, pseudoparticles
 |---|---|---|---|---|
 | discovery | settled | ★★★★★ | 1975 | Belavin, Alexander; Polyakov, Alexander; Schwartz, Albert; Tyupkin, Yuri; 't Hooft, Gerard |
 
-**Origin work:** [Pseudoparticle solutions of the Yang-Mills equations](https://doi.org/10.1016/0370-2693%2875%2990163-X) (Belavin et al., 1975)
+**Origin work:** ✅ [Pseudoparticle solutions of the Yang-Mills equations](https://doi.org/10.1016/0370-2693%2875%2990163-X) (Belavin et al., 1975)
 
 ## What it is
 
@@ -32,7 +32,7 @@ Found in 1975, they explained real puzzles of the strong force (via the anomaly)
 
 ## MUST read/watch
 
-1. **Pseudoparticle solutions of the Yang-Mills equations**. Belavin, Alexander; Polyakov, Alexander; Schwartz, Albert et al., 1975. _Physics Letters B_. `research · paper · origin`. [link](https://doi.org/10.1016/0370-2693%2875%2990163-X) · [DOI 10.1016/0370-2693(75)90163-x](https://doi.org/10.1016/0370-2693%2875%2990163-x)
+1. ✅ **Pseudoparticle solutions of the Yang-Mills equations**. Belavin, Alexander; Polyakov, Alexander; Schwartz, Albert et al., 1975. _Physics Letters B_. `research · paper · origin`. [link](https://doi.org/10.1016/0370-2693%2875%2990163-X) · [DOI 10.1016/0370-2693(75)90163-x](https://doi.org/10.1016/0370-2693%2875%2990163-x)
    Finds instantons: localized-in-time solutions of the gauge field equations that describe quantum tunnelling between different twisted vacua.
 2. ✅ **Aspects of Symmetry: Selected Erice Lectures**. Coleman, Sidney, 1985. _Cambridge University Press_. `grad · book · survey`. [DOI 10.1017/cbo9780511565045](https://doi.org/10.1017/cbo9780511565045) · ISBN [9780521318273](https://openlibrary.org/isbn/9780521318273)
    Coleman's celebrated lectures on symmetry breaking, instantons, large-N and other gauge-theory topics; a model of clear exposition.

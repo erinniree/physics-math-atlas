@@ -55,7 +55,7 @@ Eilenberg and Mac Lane (1945) invented it to explain 'natural' constructions in 
    The gentlest rigorous introduction, built around one idea, the universal property, seen three ways: adjoint functors, representable functors and limits. Free under a Creative Commons licence.
 3. ✅ **Categories for the Working Mathematician**. Mac Lane, Saunders, 1971. _Springer (Graduate Texts in Mathematics 5)_. `grad · textbook · textbook`. [DOI 10.1007/978-1-4757-4721-8](https://doi.org/10.1007/978-1-4757-4721-8) · ISBN [9780387984032](https://openlibrary.org/isbn/9780387984032)
    The standard textbook of category theory by its co-founder, introducing adjoint functors, limits and monads with examples from across mathematics.
-4. 🔒 **Category Theory in Context**. Riehl, Emily, 2016. _Dover Publications_. `grad · textbook · textbook`. [link](https://math.jhu.edu/~eriehl/context) · ISBN [9780486809038](https://openlibrary.org/isbn/9780486809038)
+4. ⚠️ **Category Theory in Context**. Riehl, Emily, 2016. _Dover Publications_. `grad · textbook · textbook`. [link](https://math.jhu.edu/~eriehl/context) · ISBN [9780486809038](https://openlibrary.org/isbn/9780486809038)
    A modern graduate introduction to categories, universal properties, limits, adjunctions and the Yoneda lemma, with examples drawn from all of mathematics. Free PDF from the author.
 
 ## SHOULD read/watch
@@ -78,9 +78,9 @@ Eilenberg and Mac Lane (1945) invented it to explain 'natural' constructions in 
    A graduate algebra course that uses the language of categories from the start and ends with homological algebra; a modern bridge between classical algebra and categorical thinking.
 9. 🔗 **Higher Algebra**. Lurie, Jacob, 2017. _author's website (IAS)_. `research · lecture-notes · learning`. [link](https://www.math.ias.edu/~lurie/papers/HA.pdf)
    Lurie's huge treatise redoing algebra (rings, modules, derived categories) inside infinity-categories, the frontier language of homotopical algebra.
-10. **Basic Algebra I and II**. Jacobson, Nathan, 1974. _W. H. Freeman (Dover reprint)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL3290144W) · ISBN [9780716714804](https://openlibrary.org/isbn/9780716714804)
+10. ⚠️ **Basic Algebra I and II**. Jacobson, Nathan, 1974. _W. H. Freeman (Dover reprint)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL3290144W) · ISBN [9780716714804](https://openlibrary.org/isbn/9780716714804)
    Jacobson's two-volume graduate course, strong on rings, modules and non-commutative algebra.
-11. 🔒 **The Rising Sea: Foundations of Algebraic Geometry**. Vakil, Ravi, 2025. _Princeton University Press (free drafts online since 2010)_. `grad · textbook · textbook`. [link](https://press.princeton.edu/books/hardcover/9780691268668/the-rising-sea) · ISBN [9780691268668](https://openlibrary.org/isbn/9780691268668)
+11. ⚠️ **The Rising Sea: Foundations of Algebraic Geometry**. Vakil, Ravi, 2025. _Princeton University Press (free drafts online since 2010)_. `grad · textbook · textbook`. [link](https://press.princeton.edu/books/hardcover/9780691268668/the-rising-sea) · ISBN [9780691268668](https://openlibrary.org/isbn/9780691268668)
    The modern standard path into schemes, starting from category theory and sheaves and reaching cohomology, with many exercises and pictures. Its title quotes Grothendieck's image of a rising sea that dissolves hard problems.
 12. ✅ **Higher Topos Theory (Annals of Mathematics Studies 170)**. Lurie, Jacob, 2009. _Princeton University Press_. `research · book · origin`. [link](https://math.mit.edu/~lurie/papers/higher.pdf) · [DOI 10.1515/9781400830558](https://doi.org/10.1515/9781400830558) · [arXiv:math/0608040](https://arxiv.org/abs/math/0608040) · ISBN [9780691140490](https://openlibrary.org/isbn/9780691140490)
    Lurie's foundations of infinity-categories, now a working language of homotopy theory and algebraic geometry (Breakthrough 2015).
@@ -95,7 +95,7 @@ Eilenberg and Mac Lane (1945) invented it to explain 'natural' constructions in 
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **How to Bake Pi: An Edible Exploration of the Mathematics of Mathematics**. Cheng, Eugenia, 2015. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/howtobakepiedibl0000chen) · ISBN [9780465051717](https://openlibrary.org/isbn/9780465051717)
+- ⚠️ **How to Bake Pi: An Edible Exploration of the Mathematics of Mathematics**. Cheng, Eugenia, 2015. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/howtobakepiedibl0000chen) · ISBN [9780465051717](https://openlibrary.org/isbn/9780465051717)
 - ✅ **This Week's Finds in Mathematical Physics**. Baez, John, 1993. _University of California, Riverside_. `grad · lecture-notes · learning`. [link](https://math.ucr.edu/home/baez/TWF.html)
 - 🔗 **nLab**. nLab community, 2008. _ncatlab.org_. `research · encyclopedia · survey`. [link](https://ncatlab.org/nlab/show/HomePage)
 

@@ -31,7 +31,7 @@ It proved that statistical mechanics alone can produce a genuine phase transitio
 
 1. ✅ **Crystal Statistics. I. A Two-Dimensional Model with an Order-Disorder Transition**. Onsager, Lars, 1944. _Physical Review 65, 117_. `research · paper · origin`. [DOI 10.1103/physrev.65.117](https://doi.org/10.1103/physrev.65.117)
    Exact solution of the two-dimensional Ising magnet, proving that a simple model with only neighbour interactions really has a sharp phase transition, with critical behaviour different from the crude mean-field picture.
-2. **Exactly Solved Models in Statistical Mechanics**. Baxter, Rodney, 1982. _Academic Press_. `grad · textbook · textbook`. [link](https://archive.org/details/exactlysolvedmod0000baxt) · ISBN [9780120831807](https://openlibrary.org/isbn/9780120831807)
+2. ✅ **Exactly Solved Models in Statistical Mechanics**. Baxter, Rodney, 1982. _Academic Press_. `grad · textbook · textbook`. [link](https://archive.org/details/exactlysolvedmod0000baxt) · ISBN [9780120831807](https://openlibrary.org/isbn/9780120831807)
    Standard reference on exactly solvable lattice models, from Onsager's 2D Ising solution to Bethe ansatz and Yang-Baxter methods (graduate level).
 
 ## SHOULD read/watch

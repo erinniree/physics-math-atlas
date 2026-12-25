@@ -190,7 +190,7 @@ its cache). To add knowledge, add lines to a file in `data/raw/` following
 
 ## Honest limits
 
-- **Verification is partial.** An independent checker matched 2135 of the 3667 works against Crossref, OpenAlex, arXiv,
+- **Verification is partial.** An independent checker matched 2131 of the 3667 works against Crossref, OpenAlex, arXiv,
   Open Library or YouTube, and found the link working for 143 more. The rest could not be checked yet
   because the public databases throttled requests during the build. Separately, researchers marked 3078 works as
   *confirmed* (seen in a database or on the publisher's page during research). Run `verify.py` to continue.

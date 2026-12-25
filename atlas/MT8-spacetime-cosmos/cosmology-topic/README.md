@@ -113,7 +113,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
-| 1 | [The First Three Minutes: A Modern View of the Origin of the Universe](https://archive.org/details/firstthreeminute00bant) — Weinberg | 1977 | popular | popular-book | [Big Bang cosmology](big-bang-cosmology.md), [Big Bang nucleosynthesis](big-bang-nucleosynthesis.md) |
+| 1 | ✅ [The First Three Minutes: A Modern View of the Origin of the Universe](https://archive.org/details/firstthreeminute00bant) — Weinberg | 1977 | popular | popular-book | [Big Bang cosmology](big-bang-cosmology.md), [Big Bang nucleosynthesis](big-bang-nucleosynthesis.md) |
 | 2 | The Inflationary Universe: The Quest for a New Theory of Cosmic Origins — Guth | 1997 | popular | popular-book | [Cosmic inflation](cosmic-inflation.md), [Horizon and flatness problems](horizon-flatness-problems.md) |
 | 3 | ✅ [A relation between distance and radial velocity among extra-galactic nebulae](https://doi.org/10.1073/pnas.15.3.168) — Hubble | 1929 | intro | paper | [Hubble-Lemaître law](hubble-lemaitre-law.md) |
 | 4 | ✅ [The Beginning of the World from the Point of View of Quantum Theory](https://doi.org/10.1038/127706b0) — Lemaître | 1931 | intro | paper | [Big Bang cosmology](big-bang-cosmology.md) |
@@ -124,7 +124,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 9 | ✅ [Measurement of the cosmic microwave background spectrum by the COBE FIRAS instrument](https://doi.org/10.1086/173574) — Mather and al. | 1994 | undergrad | paper | [Cosmic microwave background](cosmic-microwave-background.md) |
 | 10 | ✅ [Observational Evidence from Supernovae for an Accelerating Universe and a Cosmological Constant](https://doi.org/10.1086/300499) — Riess and al. | 1998 | undergrad | paper | [Accelerating expansion of the universe](accelerating-universe.md), [Dark energy and the cosmological constant](dark-energy.md) |
 | 11 | ✅ [Measurements of Omega and Lambda from 42 High-Redshift Supernovae](https://doi.org/10.1086/307221) — Perlmutter and al. | 1999 | undergrad | paper | [Accelerating expansion of the universe](accelerating-universe.md) |
-| 12 | 🔒 [Introduction to Cosmology (2nd edition)](https://www.cambridge.org/9781107154834) — Ryden | 2017 | undergrad | textbook | [Friedmann equations and the FLRW model](friedmann-equations.md), [The expanding universe](expanding-universe.md) |
+| 12 | ⚠️ [Introduction to Cosmology (2nd edition)](https://www.cambridge.org/9781107154834) — Ryden | 2017 | undergrad | textbook | [Friedmann equations and the FLRW model](friedmann-equations.md), [The expanding universe](expanding-universe.md) |
 | 13 | ✅ [Nobel Lecture: How physical cosmology grew](https://doi.org/10.1103/RevModPhys.92.030501) — Peebles | 2020 | undergrad | paper | [Big Bang cosmology](big-bang-cosmology.md) |
 | 14 | ✅ [Über die Krümmung des Raumes](https://doi.org/10.1007/BF01332580) — Friedmann | 1922 | grad | paper | [Friedmann equations and the FLRW model](friedmann-equations.md), [The expanding universe](expanding-universe.md) |
 | 15 | Un Univers homogène de masse constante et de rayon croissant rendant compte de la vitesse radiale des nébuleuses extra-galactiques — Lemaître | 1927 | grad | paper | [The expanding universe](expanding-universe.md), [Hubble-Lemaître law](hubble-lemaitre-law.md) |

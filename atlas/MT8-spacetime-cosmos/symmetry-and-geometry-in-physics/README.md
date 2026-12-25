@@ -77,7 +77,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
-| 1 | [Group Theory in a Nutshell for Physicists](https://openlibrary.org/works/OL17929814W) — Zee | 2016 | undergrad | textbook | [Group theory and representations in quantum mechanics](group-theory-in-quantum-mechanics.md) |
+| 1 | ⚠️ [Group Theory in a Nutshell for Physicists](https://openlibrary.org/works/OL17929814W) — Zee | 2016 | undergrad | textbook | [Group theory and representations in quantum mechanics](group-theory-in-quantum-mechanics.md) |
 | 2 | 🔗 [The Theory of Groups and Quantum Mechanics (Gruppentheorie und Quantenmechanik, 1928)](https://archive.org/details/theoryofgroupsqu0000herm_z6t8) — Weyl | 1928 | grad | historical-text | [Group theory and representations in quantum mechanics](group-theory-in-quantum-mechanics.md) |
 | 3 | ✅ [Aspects of Symmetry: Selected Erice Lectures](https://doi.org/10.1017/cbo9780511565045) — Coleman | 1985 | grad | book | [Magnetic monopoles and charge quantization](magnetic-monopole.md), [Instantons](instantons.md) |
 | 4 | [Classical Electrodynamics (3rd ed.)](https://openlibrary.org/works/OL2743722W) — Jackson | 1999 | grad | textbook | [Magnetic monopoles and charge quantization](magnetic-monopole.md) |
@@ -87,7 +87,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 8 | ✅ [Quantised singularities in the electromagnetic field,](https://doi.org/10.1098/rspa.1931.0130) — Dirac | 1931 | research | paper | [Magnetic monopoles and charge quantization](magnetic-monopole.md) |
 | 9 | ✅ [Conservation of Isotopic Spin and Isotopic Gauge Invariance](https://doi.org/10.1103/PhysRev.96.191) — Yang and Mills | 1954 | research | paper | [Gauge fields as connections on fibre bundles](gauge-fields-as-connections.md) |
 | 10 | ✅ [Concept of nonintegrable phase factors and global formulation of gauge fields](https://doi.org/10.1103/PhysRevD.12.3845) — Wu and Yang | 1975 | research | paper | [Gauge fields as connections on fibre bundles](gauge-fields-as-connections.md) |
-| 11 | [Pseudoparticle solutions of the Yang-Mills equations](https://doi.org/10.1016/0370-2693%2875%2990163-X) — Belavin et al. | 1975 | research | paper | [Instantons](instantons.md) |
+| 11 | ✅ [Pseudoparticle solutions of the Yang-Mills equations](https://doi.org/10.1016/0370-2693%2875%2990163-X) — Belavin et al. | 1975 | research | paper | [Instantons](instantons.md) |
 | 12 | ✅ [Magnetic monopoles as gauge particles?](https://doi.org/10.1016/0370-2693%2877%2990076-4) — Montonen and Olive | 1977 | research | paper | [Electric-magnetic duality (S-duality)](electric-magnetic-duality.md) |
 | 13 | ✅ [A polynomial invariant for knots via von Neumann algebras](https://doi.org/10.1090/S0273-0979-1985-15304-2) — Jones | 1985 | research | paper | [Chern-Simons theory and knot invariants](chern-simons-knot-invariants.md) |
 | 14 | ✅ [Quantum field theory and the Jones polynomial](https://doi.org/10.1007/BF01217730) — Witten | 1989 | research | paper | [Chern-Simons theory and knot invariants](chern-simons-knot-invariants.md) |

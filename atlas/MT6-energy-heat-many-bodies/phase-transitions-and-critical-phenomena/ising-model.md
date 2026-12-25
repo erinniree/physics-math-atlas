@@ -45,7 +45,7 @@ Dismissed in 1925 when Ising found no transition in one dimension, it became the
    Peierls's argument proves that in two or more dimensions the Ising model does order at low temperature, overturning the gloom of Ising's 1D result.
 2. ✅ **History of the Lenz-Ising Model**. Brush, Stephen G., 1967. _Reviews of Modern Physics 39, 883_. `undergrad · survey · survey`. [DOI 10.1103/revmodphys.39.883](https://doi.org/10.1103/revmodphys.39.883)
    Historian's account of how a dismissed toy model became the central test case for phase transitions.
-3. **Exactly Solved Models in Statistical Mechanics**. Baxter, Rodney, 1982. _Academic Press_. `grad · textbook · textbook`. [link](https://archive.org/details/exactlysolvedmod0000baxt) · ISBN [9780120831807](https://openlibrary.org/isbn/9780120831807)
+3. ✅ **Exactly Solved Models in Statistical Mechanics**. Baxter, Rodney, 1982. _Academic Press_. `grad · textbook · textbook`. [link](https://archive.org/details/exactlysolvedmod0000baxt) · ISBN [9780120831807](https://openlibrary.org/isbn/9780120831807)
    Standard reference on exactly solvable lattice models, from Onsager's 2D Ising solution to Bethe ansatz and Yang-Baxter methods (graduate level).
 4. ✅ **Conformal invariance in random cluster models. I. Holomorphic fermions in the Ising model**. Smirnov, Stanislav, 2010. _Annals of Mathematics 172, 1441_. `research · paper · milestone`. [DOI 10.4007/annals.2010.172.1441](https://doi.org/10.4007/annals.2010.172.1441)
    Proves that the critical 2D Ising model has conformal (angle-preserving) symmetry in the scaling limit; part of Smirnov's 2010 Fields Medal.
@@ -55,7 +55,7 @@ Dismissed in 1925 when Ising found no transition in one dimension, it became the
    Introductory video on the Ising model of magnetism and its phase transition (content inferred from title).
 7. **The Renormalisation Group**. Douglas Ashton, 2012. _YouTube (Douglas Ashton)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=MxRddFrEnPc)
    One-minute animation of repeated block-spin coarse-graining of an Ising model at, above and below the critical temperature.
-8. **The Nobel Prize in Physics 2024 - Popular science background (machine learning with artificial neural networks)**. Royal Swedish Academy of Sciences, 2024. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2024/popular-information/)
+8. ⚠️ **The Nobel Prize in Physics 2024 - Popular science background (machine learning with artificial neural networks)**. Royal Swedish Academy of Sciences, 2024. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2024/popular-information/)
    Explains Hopfield's associative-memory network built like a spin system and Hinton's Boltzmann machine, the physics roots of modern machine learning.
 9. ✅ **Crystal Statistics. I. A Two-Dimensional Model with an Order-Disorder Transition**. Onsager, Lars, 1944. _Physical Review 65, 117_. `research · paper · origin`. [DOI 10.1103/physrev.65.117](https://doi.org/10.1103/physrev.65.117)
    Exact solution of the two-dimensional Ising magnet, proving that a simple model with only neighbour interactions really has a sharp phase transition, with critical behaviour different from the crude mean-field picture.

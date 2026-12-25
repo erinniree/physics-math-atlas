@@ -39,7 +39,7 @@ It extends the Italian classification of surfaces to all dimensions, giving a ro
 
 ## SHOULD read/watch
 
-1. 🔒 **The structure of algebraic threefolds: an introduction to Mori's program**. Kollár, János, 1987. _Bulletin of the American Mathematical Society 17, 211-273_. `grad · survey · survey`. [link](https://www.ams.org/journals/bull/1987-17-02/S0273-0979-1987-15548-0)
+1. ⚠️ **The structure of algebraic threefolds: an introduction to Mori's program**. Kollár, János, 1987. _Bulletin of the American Mathematical Society 17, 211-273_. `grad · survey · survey`. [link](https://www.ams.org/journals/bull/1987-17-02/S0273-0979-1987-15548-0)
    An influential expository survey of Mori's programme for classifying 3-dimensional varieties, written soon after the main breakthroughs.
 2. **Singularities of linear systems and boundedness of Fano varieties**. Birkar, Caucher, 2021. _Annals of Mathematics 193, 347-405_. `research · paper · milestone`. [arXiv:1609.05543](https://arxiv.org/abs/1609.05543)
    Proves the BAB conjecture that Fano varieties of given dimension form a bounded family, a result cited for Birkar's 2018 Fields Medal.

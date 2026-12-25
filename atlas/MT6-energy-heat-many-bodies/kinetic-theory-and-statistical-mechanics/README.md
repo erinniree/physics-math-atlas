@@ -104,8 +104,8 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
-| 1 | [From Eternity to Here: The Quest for the Ultimate Theory of Time](https://openlibrary.org/works/OL5752308W) — Carroll | 2010 | popular | popular-book | [The arrow of time and the reversibility paradox](arrow-of-time.md) |
-| 2 | [Thermal Physics](https://openlibrary.org/works/OL2922153W) — Kittel and Kroemer | 1980 | undergrad | textbook | [Blackbody radiation and Planck's law](blackbody-radiation.md), [Bose-Einstein statistics](bose-einstein-statistics.md), [Fermi-Dirac statistics](fermi-dirac-statistics.md) |
+| 1 | ⚠️ [From Eternity to Here: The Quest for the Ultimate Theory of Time](https://openlibrary.org/works/OL5752308W) — Carroll | 2010 | popular | popular-book | [The arrow of time and the reversibility paradox](arrow-of-time.md) |
+| 2 | ⚠️ [Thermal Physics](https://openlibrary.org/works/OL2922153W) — Kittel and Kroemer | 1980 | undergrad | textbook | [Blackbody radiation and Planck's law](blackbody-radiation.md), [Bose-Einstein statistics](bose-einstein-statistics.md), [Fermi-Dirac statistics](fermi-dirac-statistics.md) |
 | 3 | ✅ [Boltzmann's Entropy and Time's Arrow](https://doi.org/10.1063/1.881363) — Lebowitz | 1993 | undergrad | survey | [The arrow of time and the reversibility paradox](arrow-of-time.md) |
 | 4 | [An Introduction to Thermal Physics](https://openlibrary.org/isbn/9780201380279) — Schroeder | 2000 | undergrad | textbook | [Maxwell-Boltzmann distribution](maxwell-boltzmann-distribution.md), [Boltzmann entropy S = k log W](boltzmann-entropy.md) |
 | 5 | ✅ [Lectures on Statistical Physics](https://www.damtp.cam.ac.uk/user/tong/statphys.html) — Tong | 2012 | undergrad | lecture-notes | [Gibbs ensembles and the partition function](gibbs-ensembles.md), [Statistical mechanics](statistical-mechanics.md), [Bose-Einstein condensation](bose-einstein-condensation.md) |

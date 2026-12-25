@@ -42,7 +42,7 @@ Van der Waals explained its existence in 1873 and Einstein explained critical op
    Explains critical opalescence, the milky glow of a fluid at its critical point, as light scattered by huge density fluctuations.
 2. ✅ **The Principle of Corresponding States**. Guggenheim, E. A., 1945. _Journal of Chemical Physics 13, 253_. `research · paper · milestone`. [DOI 10.1063/1.1724033](https://doi.org/10.1063/1.1724033)
    Plots the liquid-gas coexistence curves of eight different fluids on one universal curve and finds a cube-root shape, not the square root that mean-field theory predicts: early evidence for universality.
-3. **Press release: The 1982 Nobel Prize in Physics (Wilson)**. Royal Swedish Academy of Sciences, 1982. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1982/press-release/)
+3. ⚠️ **Press release: The 1982 Nobel Prize in Physics (Wilson)**. Royal Swedish Academy of Sciences, 1982. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1982/press-release/)
    Announces Kenneth Wilson's prize for the theory of critical phenomena in phase transitions, building on Kadanoff's block-spin scaling.
 4. ✅ **Lectures on Statistical Physics**. Tong, David, 2012. _University of Cambridge, DAMTP (Part II course)_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/statphys.html)
    Cambridge undergraduate notes: ensembles, quantum gases (with white-dwarf degeneracy pressure), the Ising model, critical points and Landau theory, written with unusual clarity.

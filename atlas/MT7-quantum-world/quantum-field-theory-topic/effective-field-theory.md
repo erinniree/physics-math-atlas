@@ -38,7 +38,7 @@ _Also linked, but not yet in the atlas:_ `symmetry`
    Weinberg's "folk theorem": any theory consistent with the basic principles and symmetries looks, at low energy, like the most general effective theory with those symmetries; the founding statement of modern effective field theory.
 2. ✅ **Effective Field Theory**. Georgi, Howard, 1993. _Annual Review of Nuclear and Particle Science 43_. `grad · survey · survey`. [DOI 10.1146/annurev.ns.43.120193.001233](https://doi.org/10.1146/annurev.ns.43.120193.001233)
    Explains the philosophy that each energy scale has its own effective theory, so we can do physics without knowing the final theory; a standard reference point for effective field theory.
-3. 🔒 **Quantum Field Theory and the Standard Model**. Schwartz, Matthew D., 2014. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://www.cambridge.org/us/9781107034730) · ISBN [9781107034730](https://openlibrary.org/isbn/9781107034730)
+3. ⚠️ **Quantum Field Theory and the Standard Model**. Schwartz, Matthew D., 2014. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://www.cambridge.org/us/9781107034730) · ISBN [9781107034730](https://openlibrary.org/isbn/9781107034730)
    The modern successor to Peskin and Schroeder: QFT taught with the Standard Model and its experimental tests in view, up to the Higgs discovery, with a strong emphasis on effective field theory and physical intuition.
 
 ## SHOULD read/watch
@@ -55,7 +55,7 @@ _Also linked, but not yet in the atlas:_ `symmetry`
    Covers non-abelian gauge theories, the renormalisation group, symmetry breaking and anomalies from Weinberg's distinctive viewpoint.
 6. **Quantum Field Theory in a Nutshell**. Zee, Anthony, 2003. _Princeton University Press_. `grad · textbook · learning`. ISBN [9780691010199](https://openlibrary.org/isbn/9780691010199)
    A lively, idea-first tour of quantum field theory that favours physical insight over formal detail; the best first QFT book for many (second edition 2010).
-7. **Dreams of a Final Theory**. Weinberg, Steven, 1992. _Pantheon_. `popular · popular-book · learning`. [link](https://archive.org/details/dreamsoffinalthe0000wein_k3d8) · ISBN [9780679419235](https://openlibrary.org/isbn/9780679419235)
+7. ✅ **Dreams of a Final Theory**. Weinberg, Steven, 1992. _Pantheon_. `popular · popular-book · learning`. [link](https://archive.org/details/dreamsoffinalthe0000wein_k3d8) · ISBN [9780679419235](https://openlibrary.org/isbn/9780679419235)
    Weinberg's reflection on reductionism, beauty and the search for a final unified theory, written as the Superconducting Super Collider was being cancelled.
 
 <details><summary>Also worth a look (COULD)</summary>

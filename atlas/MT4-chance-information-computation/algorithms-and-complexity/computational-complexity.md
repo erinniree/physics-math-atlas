@@ -55,7 +55,7 @@ Hartmanis and Stearns (1965) founded the field by measuring Turing machines by t
 
 1. ✅ **On the Computational Complexity of Algorithms**. Hartmanis, Juris; Stearns, Richard E., 1965. _Transactions of the American Mathematical Society_. `research · paper · origin`. [DOI 10.1090/s0002-9947-1965-0170805-7](https://doi.org/10.1090/s0002-9947-1965-0170805-7)
    Founds complexity theory by measuring problems by the time a Turing machine needs, and proves that more time lets you solve strictly more problems (hierarchy theorem). Turing Award 1993.
-2. **Introduction to the Theory of Computation**. Sipser, Michael, 1996. _PWS Publishing; later Cengage_. `undergrad · textbook · textbook`. [link](https://archive.org/details/introductiontoth00sips) · ISBN [9780534947286](https://openlibrary.org/isbn/9780534947286)
+2. ✅ **Introduction to the Theory of Computation**. Sipser, Michael, 1996. _PWS Publishing; later Cengage_. `undergrad · textbook · textbook`. [link](https://archive.org/details/introductiontoth00sips) · ISBN [9780534947286](https://openlibrary.org/isbn/9780534947286)
    The most widely used undergraduate text on automata, Turing machines, decidability and complexity, famous for clear proof ideas before each proof.
 3. ✅ **Computational Complexity: A Modern Approach**. Arora, Sanjeev; Barak, Boaz, 2009. _Cambridge University Press (free draft online)_. `undergrad · textbook · textbook`. [link](https://theory.cs.princeton.edu/complexity/)
    The standard complexity textbook, with full chapters on interactive proofs, randomized computation and derandomization, expanders and the PCP theorem with hardness of approximation.
@@ -64,7 +64,7 @@ Hartmanis and Stearns (1965) founded the field by measuring Turing machines by t
 
 1. **Computational Complexity**. Papadimitriou, Christos H., 1994. _Addison-Wesley_. `grad · textbook · textbook`
    An elegant classic graduate text that shaped how complexity theory is taught.
-2. 🔒 **Mathematics and Computation: A Theory Revolutionizing Technology and Science**. Wigderson, Avi, 2019. _Princeton University Press (free draft at author's IAS page)_. `undergrad · textbook · learning`. [link](https://www.math.ias.edu/avi/book)
+2. ⚠️ **Mathematics and Computation: A Theory Revolutionizing Technology and Science**. Wigderson, Avi, 2019. _Princeton University Press (free draft at author's IAS page)_. `undergrad · textbook · learning`. [link](https://www.math.ias.edu/avi/book)
    An Abel and Turing laureate's broad, mostly non-technical tour of complexity theory: P vs NP, randomness and pseudorandomness, expanders, interactive and zero-knowledge proofs, and the PCP theorem.
 3. ✅ **The Complexity of Computing the Permanent**. Valiant, Leslie G., 1979. _Theoretical Computer Science_. `research · paper · origin`. [link](https://doi.org/10.1016/0304-3975%2879%2990044-6) · [DOI 10.1016/0304-3975(79)90044-6](https://doi.org/10.1016/0304-3975%2879%2990044-6)
    Introduces the class #P of counting problems and shows that computing the permanent of a matrix is #P-complete, even though the near-identical determinant is easy. Counting can be much harder than deciding.
@@ -78,7 +78,7 @@ Hartmanis and Stearns (1965) founded the field by measuring Turing machines by t
    A careful, readable overview of complexity theory and its philosophical significance, including what P vs NP means for the nature of mathematical knowledge.
 8. ✅ **The Nature of Computation**. Moore, Cristopher; Mertens, Stephan, 2011. _Oxford University Press_. `undergrad · textbook · learning`. [link](https://nature-of-computation.org/)
    A witty, physics-friendly tour of complexity theory, phase transitions in random problems and quantum computing.
-9. **The Millennium Problems: The Seven Greatest Unsolved Mathematical Puzzles of Our Time**. Devlin, Keith, 2002. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/millenniumproble0000devl_y0h3) · ISBN [9780465017294](https://openlibrary.org/isbn/9780465017294)
+9. ⚠️ **The Millennium Problems: The Seven Greatest Unsolved Mathematical Puzzles of Our Time**. Devlin, Keith, 2002. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/millenniumproble0000devl_y0h3) · ISBN [9780465017294](https://openlibrary.org/isbn/9780465017294)
    Plain-language chapters on each Clay Millennium problem, including the Navier-Stokes existence problem and the Hodge conjecture, explaining what they ask and why they matter.
 10. ✅ **Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms on a Quantum Computer**. Shor, Peter W., 1997. _SIAM Journal on Computing_. `research · paper · origin`. [DOI 10.1137/s0097539795293172](https://doi.org/10.1137/s0097539795293172) · [arXiv:quant-ph/9508027](https://arxiv.org/abs/quant-ph/9508027)
    Shows a quantum computer could factor large numbers quickly, which would break RSA encryption. It turned quantum computing from a curiosity into a major field (conference version 1994; Nevanlinna Prize 1998).
@@ -86,7 +86,7 @@ Hartmanis and Stearns (1965) founded the field by measuring Turing machines by t
    A ten-minute animated explanation of P, NP and the complexity zoo, a good first exposure.
 12. ✅ **Quantum Computation and Quantum Information (10th Anniversary Edition)**. Nielsen, Michael A.; Chuang, Isaac L., 2010. _Cambridge University Press (1st ed. 2000)_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511976667](https://doi.org/10.1017/cbo9780511976667) · ISBN [9780511976667](https://openlibrary.org/isbn/9780511976667)
    'Mike and Ike', the standard textbook of the field: qubits, circuits, algorithms, noise, error correction and quantum information theory, all from scratch.
-13. ✅ **Quantum Computing since Democritus**. Aaronson, Scott, 2013. _Cambridge University Press_. `undergrad · popular-book · learning`. [link](https://zbmath.org/?q=an:1353.68003) · ISBN [9780521199568](https://openlibrary.org/isbn/9780521199568)
+13. ⚠️ **Quantum Computing since Democritus**. Aaronson, Scott, 2013. _Cambridge University Press_. `undergrad · popular-book · learning`. [link](https://zbmath.org/?q=an:1353.68003) · ISBN [9780521199568](https://openlibrary.org/isbn/9780521199568)
    A witty, opinionated tour from logic and computability through complexity to quantum computing, grown from lecture notes that are free online.
 14. ✅ **The complexity of theorem-proving procedures**. Cook, Stephen A., 1971. _Proceedings of the 3rd ACM Symposium on Theory of Computing (STOC)_. `research · paper · origin`. [DOI 10.1145/800157.805047](https://doi.org/10.1145/800157.805047)
    Shows that checking whether a logical formula can be made true (SAT) is as hard as every problem whose solutions are easy to check: the first NP-complete problem. It framed the P versus NP question and won Cook the 1982 Turing Award.

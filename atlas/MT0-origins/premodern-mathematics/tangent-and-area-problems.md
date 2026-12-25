@@ -34,14 +34,14 @@ Recognising and systematising this inverse relation, the fundamental theorem of 
    Barrow's lectures contain, in geometric form, the inverse relation between finding tangents and finding areas: essentially the fundamental theorem of calculus, which his student Newton turned into an algorithm.
 2. ✅ **MacTutor History of Mathematics: The rise of calculus**. O'Connor, John J.; Robertson, Edmund F., 1996. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/The_rise_of_calculus/)
    Short history of the ideas that led to calculus, from Archimedes to Cavalieri, Fermat, Wallis, Barrow, Newton and Leibniz.
-3. ✅ **The History of the Calculus and Its Conceptual Development**. Boyer, Carl B., 1949. _Hafner (Dover reprint 1959)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL33724247W)
+3. ⚠️ **The History of the Calculus and Its Conceptual Development**. Boyer, Carl B., 1949. _Hafner (Dover reprint 1959)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL33724247W)
    The standard intellectual history of calculus, tracing how the ideas of limit, derivative and integral developed from the Greeks to Weierstrass.
 
 ## SHOULD read/watch
 
 1. ✅ **MacTutor History of Mathematics: Isaac Barrow**. O'Connor, John J.; Robertson, Edmund F., 1998. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Barrow/)
    Barrow, Newton's teacher, and his geometric form of the fundamental theorem of calculus.
-2. ✅ **Mathematical Thought from Ancient to Modern Times**. Kline, Morris, 1972. _Oxford University Press_. `intro · book · survey`. [link](https://openlibrary.org/works/OL1947921W) · ISBN [9780195061352](https://openlibrary.org/isbn/9780195061352)
+2. **Mathematical Thought from Ancient to Modern Times**. Kline, Morris, 1972. _Oxford University Press_. `intro · book · survey`. [link](https://openlibrary.org/works/OL1947921W) · ISBN [9780195061352](https://openlibrary.org/isbn/9780195061352)
    A comprehensive one-author history of mathematics with long chapters on the calculus, series, differential equations, complex functions and the rigorization of analysis.
 3. **A History of Mathematics: An Introduction (3rd ed.)**. Katz, Victor J., 2009. _Addison-Wesley / Pearson_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL1835829W) · ISBN [9780321387004](https://openlibrary.org/isbn/9780321387004)
    The standard university history of mathematics, unusually strong on Egypt, China, India and the Islamic world; it works through the actual methods (Egyptian fractions, kuttaka, chakravala, Khayyam's cubics, Fermat's tangents) so the reader can redo them.

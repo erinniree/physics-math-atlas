@@ -28,7 +28,7 @@ It is astronomy's periodic table: a star's position tells its mass, age and life
 
 ## MUST read/watch
 
-1. 🔒 **An Introduction to Modern Astrophysics (2nd edition)**. Carroll, Bradley W.; Ostlie, Dale A., 2017. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://www.cambridge.org/9781108422161) · ISBN [9781108422161](https://openlibrary.org/isbn/9781108422161)
+1. ⚠️ **An Introduction to Modern Astrophysics (2nd edition)**. Carroll, Bradley W.; Ostlie, Dale A., 2017. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://www.cambridge.org/9781108422161) · ISBN [9781108422161](https://openlibrary.org/isbn/9781108422161)
    "The big orange book": the standard undergraduate astrophysics text, covering everything from the history of astronomy and stars to galaxies and cosmology.
 2. ⚠️ **Stellar Structure and Evolution (2nd edition)**. Kippenhahn, Rudolf; Weigert, Alfred; Weiss, Achim, 2012. _Springer_. `grad · textbook · textbook`. [link](https://link.springer.com/978-3-642-30255-8) · ISBN [9783642302558](https://openlibrary.org/isbn/9783642302558)
    The standard graduate textbook on how stars are built and how they evolve from birth to white dwarf, neutron star or black hole.

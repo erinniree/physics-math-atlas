@@ -33,7 +33,7 @@ Raised against Boltzmann by Loschmidt (1876) and Zermelo (1896), it pushed the s
 
 1. ✅ **Boltzmann's Entropy and Time's Arrow**. Lebowitz, Joel L., 1993. _Physics Today 46(9), 32_. `undergrad · survey · survey`. [DOI 10.1063/1.881363](https://doi.org/10.1063/1.881363)
    Clear essay on why macroscopic irreversibility follows from reversible laws plus a low-entropy start, answering Loschmidt's and Zermelo's objections.
-2. **From Eternity to Here: The Quest for the Ultimate Theory of Time**. Carroll, Sean, 2010. _Dutton_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL5752308W) · ISBN [9780452296541](https://openlibrary.org/isbn/9780452296541)
+2. ⚠️ **From Eternity to Here: The Quest for the Ultimate Theory of Time**. Carroll, Sean, 2010. _Dutton_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL5752308W) · ISBN [9780452296541](https://openlibrary.org/isbn/9780452296541)
    Popular book on why time has a direction: Boltzmann's entropy, the low-entropy Big Bang, and the open cosmological puzzle behind the second law.
 
 ## SHOULD read/watch

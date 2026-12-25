@@ -34,7 +34,7 @@ DFT (1964-1965) made it possible to predict material properties from quantum mec
    Proves that the ground-state energy of any group of electrons is fixed by their density alone, a three-dimensional function rather than a hugely complex wavefunction. This is the theorem behind density functional theory (Nobel Chemistry 1998).
 2. ✅ **Self-Consistent Equations Including Exchange and Correlation Effects**. Kohn, Walter; Sham, Lu Jeu, 1965. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.140.a1133](https://doi.org/10.1103/physrev.140.a1133)
    Gives the practical recipe (Kohn-Sham equations) that turns DFT into a computer method; it is among the most cited physics papers ever and underpins most computational materials science.
-3. **Electronic Structure: Basic Theory and Practical Methods**. Martin, Richard M., 2004. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780521782852) · ISBN [9780521782852](https://openlibrary.org/isbn/9780521782852)
+3. ⚠️ **Electronic Structure: Basic Theory and Practical Methods**. Martin, Richard M., 2004. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780521782852) · ISBN [9780521782852](https://openlibrary.org/isbn/9780521782852)
    The standard reference on how band structures and DFT calculations are actually done.
 
 ## SHOULD read/watch

@@ -47,7 +47,7 @@ The wave theory (Young 1802-1804, Fresnel 1818) overturned Newton's particle vie
 
 1. ✅ **Experiments and Calculations Relative to Physical Optics (Bakerian Lecture)**. Young, Thomas, 1804. _Philosophical Transactions of the Royal Society of London_. `research · paper · origin`. [DOI 10.1098/rstl.1804.0001](https://doi.org/10.1098/rstl.1804.0001)
    Young's account of interference of light (fringes from two sources of light), the key evidence that light is a wave and the ancestor of the 'double-slit' experiment.
-2. **Optics (5th ed.)**. Hecht, Eugene, 2017. _Pearson_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL29783W) · ISBN [9780201028355](https://openlibrary.org/isbn/9780201028355)
+2. ⚠️ **Optics (5th ed.)**. Hecht, Eugene, 2017. _Pearson_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL29783W) · ISBN [9780201028355](https://openlibrary.org/isbn/9780201028355)
    The standard undergraduate optics textbook: rays, lenses, waves, interference, diffraction, polarisation and lasers, richly illustrated with history.
 3. **Principles of Optics (7th ed.)**. Born, Max; Wolf, Emil, 1999. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL717864W)
    The classic comprehensive reference on optics derived from Maxwell's equations: interference, diffraction, coherence, crystal optics and imaging.
@@ -58,11 +58,11 @@ The wave theory (Young 1802-1804, Fresnel 1818) overturned Newton's particle vie
    Young states the principle of interference and explains colours of thin films by wavelength, challenging Newton's particle view of light.
 2. 🔗 **Oeuvres complètes d'Augustin Fresnel (incl. Mémoire sur la diffraction de la lumière, 1818)**. Fresnel, Augustin-Jean, 1866. _Imprimerie impériale, Paris_. `research · historical-text · origin`. [link](https://archive.org/details/oeuvrescomplte02fresuoft)
    Fresnel's collected works, including his prize memoir on diffraction (1818) combining Huygens' wavelets with Young's interference, and his proof that light waves are transverse, which explains polarisation.
-3. **The Rise of the Wave Theory of Light**. Buchwald, Jed Z., 1989. _University of Chicago Press_. `grad · book · survey`. [link](https://openlibrary.org/works/OL3953339W) · ISBN [9780226078847](https://openlibrary.org/isbn/9780226078847)
+3. ⚠️ **The Rise of the Wave Theory of Light**. Buchwald, Jed Z., 1989. _University of Chicago Press_. `grad · book · survey`. [link](https://openlibrary.org/works/OL3953339W) · ISBN [9780226078847](https://openlibrary.org/isbn/9780226078847)
    History of how Young and Fresnel's wave theory displaced Newton's rays in the early 1800s.
 4. ✅ **8.03SC Physics III: Vibrations and Waves**. MIT Physics, 2016. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/)
    MIT's course on oscillations, waves, interference and diffraction, linking mechanical waves to light.
-5. **A History of Optics from Greek Antiquity to the Nineteenth Century**. Darrigol, Olivier, 2012. _Oxford University Press_. `grad · book · survey`. [link](https://openlibrary.org/works/OL16617531W)
+5. ⚠️ **A History of Optics from Greek Antiquity to the Nineteenth Century**. Darrigol, Olivier, 2012. _Oxford University Press_. `grad · book · survey`. [link](https://openlibrary.org/works/OL16617531W)
    Comprehensive history of optics from Euclid and Ibn al-Haytham to Fresnel and Maxwell.
 6. ✅ **2.71 Optics**. Barbastathis, George, 2009. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/2-71-optics-spring-2009/)
    MIT optics course from geometric optics to Fourier optics, imaging and holography.
@@ -74,7 +74,7 @@ The wave theory (Young 1802-1804, Fresnel 1818) overturned Newton's particle vie
    An experiment-rich introduction to oscillations and waves, famous for its home experiments with slinkies, glasses of water and polarisers.
 10. ✅ **A New Microscopic Principle**. Gabor, Dennis, 1948. _Nature_. `research · paper · origin`. [DOI 10.1038/161777a0](https://doi.org/10.1038/161777a0)
    Gabor invents holography: record both the brightness and the phase of light by interfering it with a reference wave, then rebuild the full 3D wave. Nobel Prize 1971.
-11. **Introduction to Fourier Optics (3rd ed.)**. Goodman, Joseph W., 2005. _Roberts and Company_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL3008985W)
+11. ⚠️ **Introduction to Fourier Optics (3rd ed.)**. Goodman, Joseph W., 2005. _Roberts and Company_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL3008985W)
    Treats lenses and diffraction as Fourier transforms; the standard text for imaging, holography and optical signal processing.
 12. **Light: A Very Short Introduction**. Walmsley, Ian A., 2015. _Oxford University Press_. `popular · popular-book · learning`
    Compact popular overview of what light is, from waves to photons and lasers.

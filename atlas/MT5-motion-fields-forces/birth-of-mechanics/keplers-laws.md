@@ -48,7 +48,7 @@ They were the first precise mathematical laws of the heavens and the puzzle Newt
    Newton's masterpiece of mechanics; Book I opens with his 'method of first and last ratios', a geometric theory of limits that underlies all the proofs. It shows calculus-style reasoning applied to motion and gravity, even though Newton dressed it in classical geometry.
 3. ✅ **The Sleepwalkers: A History of Man's Changing Vision of the Universe**. Koestler, Arthur, 1959. _Hutchinson / Macmillan_. `popular · popular-book · learning`. [link](https://archive.org/details/sleepwalkershist0000koes)
    Vivid, opinionated narrative of cosmology from the Pythagoreans to Newton, with a famous long portrait of Kepler; criticised by historians for its view of Galileo.
-4. **Harmonices Mundi (The Harmony of the World)**. Kepler, Johannes, 1619. _Linz; English transl. Aiton, Duncan and Field, American Philosophical Society 1997_. `undergrad · historical-text · origin`. [link](https://openlibrary.org/works/OL13146607W) · ISBN [9780871692092](https://openlibrary.org/isbn/9780871692092)
+4. ⚠️ **Harmonices Mundi (The Harmony of the World)**. Kepler, Johannes, 1619. _Linz; English transl. Aiton, Duncan and Field, American Philosophical Society 1997_. `undergrad · historical-text · origin`. [link](https://openlibrary.org/works/OL13146607W) · ISBN [9780871692092](https://openlibrary.org/isbn/9780871692092)
    Kepler's search for musical harmony in the cosmos, which contains his third law: the square of a planet's orbital period is proportional to the cube of its distance from the Sun, the key clue Newton used to find the inverse-square law.
 5. ✅ **MacTutor History of Mathematics: Johannes Kepler**. J. V. Field; London, 1999. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Kepler/)
    Kepler and his three laws of planetary motion.
@@ -61,7 +61,7 @@ They were the first precise mathematical laws of the heavens and the puzzle Newt
    Walter Lewin's famously theatrical first-year MIT lectures with live demonstrations (riding a pendulum, a wrecking ball to the chin) that make Newton's laws and energy conservation unforgettable.
 3. ✅ **Feynman's Lost Lecture: The Motion of Planets Around the Sun**. Goodstein, David L.; Goodstein, Judith R., 1996. _W. W. Norton_. `popular · popular-book · learning`. [link](https://calteches.library.caltech.edu/3822/) · ISBN [9780393039184](https://openlibrary.org/isbn/9780393039184)
    Reconstructs Feynman's 1964 lecture proving with only high-school geometry that an inverse-square force makes planets move on ellipses, the heart of Newton's Principia made accessible.
-4. 🔒 **An Introduction to Modern Astrophysics (2nd edition)**. Carroll, Bradley W.; Ostlie, Dale A., 2017. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://www.cambridge.org/9781108422161) · ISBN [9781108422161](https://openlibrary.org/isbn/9781108422161)
+4. ⚠️ **An Introduction to Modern Astrophysics (2nd edition)**. Carroll, Bradley W.; Ostlie, Dale A., 2017. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://www.cambridge.org/9781108422161) · ISBN [9781108422161](https://openlibrary.org/isbn/9781108422161)
    "The big orange book": the standard undergraduate astrophysics text, covering everything from the history of astronomy and stars to galaxies and cosmology.
 5. ✅ **Stanford Encyclopedia of Philosophy: Johannes Kepler**. Di Liscia, Daniel A., 2011. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/kepler/)
    Kepler's astronomy, optics and philosophy, including the physical reasoning behind his laws.
@@ -75,7 +75,7 @@ They were the first precise mathematical laws of the heavens and the puzzle Newt
    The standard modern textbook of celestial mechanics: two-body orbits, the restricted three-body problem and Lagrange points, perturbation theory, resonances, tides, rings and chaos.
 10. ✅ **The Mechanical Universe ... and Beyond (52-episode telecourse)**. Goodstein, David L., 1985. _Caltech / Annenberg; full series free on YouTube since 2016_. `intro · video · learning`. [link](https://www.pma.caltech.edu/news/pioneering-physics-show-mechanical-universe-now-youtube-53331)
    A celebrated 52-part television course mixing history, animation and lectures, covering Galileo, Kepler and Newton through energy, angular momentum and oscillations; excellent for seeing the story and the ideas together.
-11. ⚠️ **MathHistory: A course in the History of Mathematics (YouTube lecture series)**. Wildberger, N. J., 2011. _UNSW / YouTube_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=dW8Cy6WrO94)
+11. **MathHistory: A course in the History of Mathematics (YouTube lecture series)**. Wildberger, N. J., 2011. _UNSW / YouTube_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=dW8Cy6WrO94)
    About 40 university lectures that follow Stillwell's Mathematics and Its History, working through the actual mathematics of Pythagoras, Greek infinity, Asian number theory, cubic equations, analytic geometry and mechanics; idiosyncratic views in places.
 
 <details><summary>Also worth a look (COULD)</summary>

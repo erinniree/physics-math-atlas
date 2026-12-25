@@ -109,7 +109,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
-| 1 | [The Making of the Atomic Bomb](https://archive.org/details/makingofatomicbo0000rhod) — Rhodes | 1986 | popular | survey | [Nuclear fission](nuclear-fission.md), [Nuclear chain reaction and reactors](nuclear-chain-reaction.md) |
+| 1 | ✅ [The Making of the Atomic Bomb](https://archive.org/details/makingofatomicbo0000rhod) — Rhodes | 1986 | popular | survey | [Nuclear fission](nuclear-fission.md), [Nuclear chain reaction and reactors](nuclear-chain-reaction.md) |
 | 2 | Sur une substance nouvelle radio-active, contenue dans la pechblende — Curie et al. | 1898 | intro | paper | [Discovery of X-rays and radioactivity](x-rays-and-radioactivity-discovery.md) |
 | 3 | ✅ [22.01 Introduction to Nuclear Engineering and Ionizing Radiation (Fall 2016)](https://ocw.mit.edu/courses/22-01-introduction-to-nuclear-engineering-and-ionizing-radiation-fall-2016/) — Short | 2016 | intro | course | [Nuclear physics (the atomic nucleus)](nuclear-physics.md) |
 | 4 | Introductory Nuclear Physics — Krane | 1987 | undergrad | textbook | [Radioactive decay, transmutation and half-life](radioactive-decay.md), [Nuclear physics (the atomic nucleus)](nuclear-physics.md), [Nuclear reactions and artificial transmutation](nuclear-reactions.md) |

@@ -40,7 +40,7 @@ Buchberger's 1965 algorithm turned Hilbert's and Noether's abstract ideal theory
 
 ## SHOULD read/watch
 
-1. **Commutative Algebra with a View Toward Algebraic Geometry**. Eisenbud, David, 1995. _Springer (Graduate Texts in Mathematics 150)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL473824W) · ISBN [9780387942698](https://openlibrary.org/isbn/9780387942698)
+1. ⚠️ **Commutative Algebra with a View Toward Algebraic Geometry**. Eisenbud, David, 1995. _Springer (Graduate Texts in Mathematics 150)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL473824W) · ISBN [9780387942698](https://openlibrary.org/isbn/9780387942698)
    A large, motivated graduate text on commutative rings that keeps the geometry in view and includes Gröbner bases and homological methods.
 2. **Ein Algorithmus zum Auffinden der Basiselemente des Restklassenringes nach einem nulldimensionalen Polynomideal**. Buchberger, Bruno, 1965. _PhD thesis, University of Innsbruck_. `research · historical-text · origin`
    Buchberger's thesis introduces Gröbner bases and the algorithm to compute them, founding computational algebraic geometry.

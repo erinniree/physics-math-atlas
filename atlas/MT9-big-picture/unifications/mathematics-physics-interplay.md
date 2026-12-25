@@ -47,7 +47,7 @@ It is the hidden engine of both subjects and the practical side of Wigner's puzz
    Dyson's Einstein lecture: mathematics needs both birds (who see unifying vistas, like Descartes and Weyl) and frogs (who solve particular problems, like Bacon and von Neumann), with stories from the history of mathematics and physics.
 4. ✅ **Lectures on the Langlands Program and Conformal Field Theory**. Frenkel, Edward, 2007. _Frontiers in Number Theory, Physics, and Geometry II (Springer)_. `research · lecture-notes · survey`. [link](https://arxiv.org/abs/hep-th/0512172) · [DOI 10.1007/978-3-540-30308-4_11](https://doi.org/10.1007/978-3-540-30308-4_11) · [arXiv:hep-th/0512172](https://arxiv.org/abs/hep-th/0512172)
    Long expository lectures leading from classical Langlands to the geometric version and its links with 2D conformal field theory.
-5. **The Road to Reality: A Complete Guide to the Laws of the Universe**. Penrose, Roger, 2004. _Jonathan Cape / Knopf_. `intro · popular-book · learning`. [link](https://archive.org/details/roadtorealitycom00penr_0) · ISBN [9780679454434](https://openlibrary.org/isbn/9780679454434)
+5. ✅ **The Road to Reality: A Complete Guide to the Laws of the Universe**. Penrose, Roger, 2004. _Jonathan Cape / Knopf_. `intro · popular-book · learning`. [link](https://archive.org/details/roadtorealitycom00penr_0) · ISBN [9780679454434](https://openlibrary.org/isbn/9780679454434)
    Penrose's thousand-page tour of all the mathematics behind modern physics, from numbers to spacetime and quantum theory, ending with his own critical views on string theory. Demanding but unique in scope.
 
 ---

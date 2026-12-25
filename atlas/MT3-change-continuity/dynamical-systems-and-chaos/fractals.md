@@ -38,7 +38,7 @@ Mandelbrot argued that nature is rough rather than smooth and gave a geometry to
 
 1. ✅ **Dimension und äußeres Maß**. Hausdorff, Felix, 1918. _Mathematische Annalen 79_. `research · paper · origin`. [DOI 10.1007/bf01457179](https://doi.org/10.1007/bf01457179)
    Hausdorff defined a notion of dimension that can be a fraction, decades before fractals had a name; Hausdorff dimension is still the rigorous measure of how rough a fractal set is.
-2. **Chaos: Making a New Science**. Gleick, James, 1987. _Viking_. `popular · popular-book · learning`. [link](https://archive.org/details/ChaosMakingaNewScienceGleick1988)
+2. 🔗 **Chaos: Making a New Science**. Gleick, James, 1987. _Viking_. `popular · popular-book · learning`. [link](https://archive.org/details/ChaosMakingaNewScienceGleick1988)
    The bestseller that introduced the public to chaos: Lorenz's butterfly, strange attractors, turbulence and the end of the clockwork picture of Newtonian determinism.
 3. **Chaos: An Introduction to Dynamical Systems**. Alligood, Kathleen T.; Sauer, Tim D.; Yorke, James A., 1996. _Springer_. `undergrad · textbook · textbook`
    An undergraduate text co-written by one of the people who named chaos, strong on computer experiments, fractal dimension and Lyapunov exponents.

@@ -34,7 +34,7 @@ This was the first proof that electricity and magnetism are one phenomenon. It g
 
 1. ✅ **Théorie mathématique des phénomènes électro-dynamiques, uniquement déduite de l'expérience**. Ampère, André-Marie, 1826. _Méquignon-Marvis, Paris_. `research · historical-text · origin`. [link](https://archive.org/details/AmpereTheorieFr)
    Ampère's mathematical theory of forces between electric currents, founding 'electrodynamics'; Maxwell called him 'the Newton of electricity'.
-2. **Introduction to Electrodynamics (4th ed.)**. Griffiths, David J., 2017. _Cambridge University Press (earlier Pearson)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL1999763W) · ISBN [9780321856562](https://openlibrary.org/isbn/9780321856562)
+2. ⚠️ **Introduction to Electrodynamics (4th ed.)**. Griffiths, David J., 2017. _Cambridge University Press (earlier Pearson)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL1999763W) · ISBN [9780321856562](https://openlibrary.org/isbn/9780321856562)
    The most popular undergraduate electromagnetism textbook, famous for its clear, friendly explanations from vector calculus to radiation and relativity. The best first serious book.
 
 ## SHOULD read/watch
@@ -43,7 +43,7 @@ This was the first proof that electricity and magnetism are one phenomenon. It g
    Ørsted's four-page Latin report that an electric current deflects a compass needle, the first link between electricity and magnetism; it set off Ampère, Faraday and a wave of discoveries within weeks.
 2. **Electrodynamics from Ampère to Einstein**. Darrigol, Olivier, 2000. _Oxford University Press_. `grad · book · survey`. [link](https://openlibrary.org/works/OL2901847W) · ISBN [9780198505938](https://openlibrary.org/isbn/9780198505938)
    The best modern history of how electrodynamics was built, from Ampère and Faraday through Maxwell, Hertz and Lorentz to Einstein.
-3. **Faraday, Maxwell, and the Electromagnetic Field: How Two Men Revolutionized Physics**. Forbes, Nancy; Mahon, Basil, 2014. _Prometheus Books_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL19709660W) · ISBN [9781616149420](https://openlibrary.org/isbn/9781616149420)
+3. ⚠️ **Faraday, Maxwell, and the Electromagnetic Field: How Two Men Revolutionized Physics**. Forbes, Nancy; Mahon, Basil, 2014. _Prometheus Books_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL19709660W) · ISBN [9781616149420](https://openlibrary.org/isbn/9781616149420)
    The best popular account of how Faraday's experiments and Maxwell's mathematics created the field concept and the theory of light.
 4. **Magnetism: A Very Short Introduction**. Blundell, Stephen J., 2012. _Oxford University Press_. `popular · popular-book · learning`
    Short readable tour of magnetism from lodestones and Gilbert to electromagnetism and quantum magnets.

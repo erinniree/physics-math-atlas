@@ -64,7 +64,7 @@ Numerical analysis turns the equations of physics and engineering into numbers a
    The practical scientist's cookbook of numerical methods with code and candid advice; the most widely used book in computational science.
 4. **Functional analysis and applied mathematics**. Kantorovich, Leonid V., 1948. _Uspekhi Matematicheskikh Nauk 3(6)_. `research · paper · milestone`
    Kantorovich proved when Newton's method converges in infinite-dimensional spaces and argued that functional analysis is the natural language of numerical computation.
-5. ✅ **18.085 Computational Science and Engineering I (MIT OpenCourseWare)**. Strang, Gilbert, 2008. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/18-085-computational-science-and-engineering-i-fall-2008/)
+5. ⚠️ **18.085 Computational Science and Engineering I (MIT OpenCourseWare)**. Strang, Gilbert, 2008. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/18-085-computational-science-and-engineering-i-fall-2008/)
    Strang's video course on the core of applied maths: matrices from physics, differential equations, finite elements and Fourier methods.
 6. ✅ **Weak solutions of nonlinear hyperbolic equations and their numerical computation**. Lax, Peter D., 1954. _Communications on Pure and Applied Mathematics_. `research · paper · origin`. [DOI 10.1002/cpa.3160070112](https://doi.org/10.1002/cpa.3160070112)
    How to compute shock waves in fluids correctly; with the Lax equivalence theorem it set the foundations of numerical PDE.

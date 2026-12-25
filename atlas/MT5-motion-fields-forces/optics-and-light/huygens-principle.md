@@ -40,9 +40,9 @@ Huygens' 1690 picture explained reflection, refraction and double refraction wit
    Fresnel's collected works, including his prize memoir on diffraction (1818) combining Huygens' wavelets with Young's interference, and his proof that light waves are transverse, which explains polarisation.
 2. ✅ **Zur Theorie der Lichtstrahlen**. Kirchhoff, Gustav, 1883. _Annalen der Physik_. `research · paper · origin`. [DOI 10.1002/andp.18832540409](https://doi.org/10.1002/andp.18832540409)
    Puts Huygens' and Fresnel's wavelet picture of diffraction on a firm mathematical footing (Kirchhoff diffraction formula), still the starting point of diffraction theory.
-3. **Optics (5th ed.)**. Hecht, Eugene, 2017. _Pearson_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL29783W) · ISBN [9780201028355](https://openlibrary.org/isbn/9780201028355)
+3. ⚠️ **Optics (5th ed.)**. Hecht, Eugene, 2017. _Pearson_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL29783W) · ISBN [9780201028355](https://openlibrary.org/isbn/9780201028355)
    The standard undergraduate optics textbook: rays, lenses, waves, interference, diffraction, polarisation and lasers, richly illustrated with history.
-4. **Introduction to Fourier Optics (3rd ed.)**. Goodman, Joseph W., 2005. _Roberts and Company_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL3008985W)
+4. ⚠️ **Introduction to Fourier Optics (3rd ed.)**. Goodman, Joseph W., 2005. _Roberts and Company_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL3008985W)
    Treats lenses and diffraction as Fourier transforms; the standard text for imaging, holography and optical signal processing.
 
 ---

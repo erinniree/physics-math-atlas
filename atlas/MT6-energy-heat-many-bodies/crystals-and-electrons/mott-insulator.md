@@ -46,11 +46,11 @@ Mott's idea (1937-1949) and Hubbard's 1963 model opened the study of 'strongly c
    Explains how spins on metal atoms couple antiparallel through an oxygen atom between them (superexchange), the mechanism behind magnetism in most oxides including the cuprates.
 2. ✅ **Doping a Mott insulator: Physics of high-temperature superconductivity**. Lee, Patrick A.; Nagaosa, Naoto; Wen, Xiao-Gang, 2006. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.78.17](https://doi.org/10.1103/revmodphys.78.17)
    Review of the leading theoretical picture of cuprate superconductors: add holes to a Mott insulator and get superconductivity.
-3. **Field Theories of Condensed Matter Physics**. Fradkin, Eduardo, 2013. _Cambridge University Press (2nd ed.)_. `research · textbook · textbook`. [link](https://openlibrary.org/isbn/9780521764445) · ISBN [9780521764445](https://openlibrary.org/isbn/9780521764445)
+3. ⚠️ **Field Theories of Condensed Matter Physics**. Fradkin, Eduardo, 2013. _Cambridge University Press (2nd ed.)_. `research · textbook · textbook`. [link](https://openlibrary.org/isbn/9780521764445) · ISBN [9780521764445](https://openlibrary.org/isbn/9780521764445)
    Advanced field-theory treatment of strongly correlated systems, spin liquids and quantum Hall physics.
 4. ✅ **Correlated insulator behaviour at half-filling in magic-angle graphene superlattices**. Cao, Yuan; Fatemi, Valla; Demir, Ahmet et al., 2018. _Nature_. `research · paper · milestone`. [DOI 10.1038/nature26154](https://doi.org/10.1038/nature26154)
    Companion paper: the same device becomes an insulator caused by electron repulsion, echoing the copper-oxide high-Tc materials.
-5. **Press release: The 1977 Nobel Prize in Physics (Anderson, Mott, van Vleck)**. Royal Swedish Academy of Sciences, 1977. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1977/press-release/)
+5. ⚠️ **Press release: The 1977 Nobel Prize in Physics (Anderson, Mott, van Vleck)**. Royal Swedish Academy of Sciences, 1977. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1977/press-release/)
    Announces the prize for the electronic structure of magnetic and disordered systems: Anderson localization and Mott insulators.
 6. **Quantum Simulation using Ultracold Atoms in Optical Lattices - Immanuel Bloch**. Bloch, Immanuel, 2022. _YouTube (Università di Corsica Pasquale Paoli)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=WghKV3hRZbU)
    Lecture by Immanuel Bloch on atoms in crystals of light as quantum simulators, from the superfluid-Mott insulator transition to quantum gas microscopes.

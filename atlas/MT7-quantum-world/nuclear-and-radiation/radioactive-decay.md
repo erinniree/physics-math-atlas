@@ -45,7 +45,7 @@ Rutherford and Soddy's transmutation idea overturned the permanence of elements 
    The first textbook of radioactivity, setting out alpha, beta and gamma rays and the transmutation theory.
 3. **Radio-active Substances (thesis, 1903; English translation 1904)**. Curie, Marie, 1904. _Chemical News Office, London_. `research · historical-text · origin`
    Marie Curie's doctoral thesis: radioactivity is a property of atoms themselves, and polonium and radium are new elements.
-4. **Inward Bound: Of Matter and Forces in the Physical World**. Pais, Abraham, 1986. _Oxford University Press_. `undergrad · survey · survey`. [link](https://archive.org/details/inwardboundofmat0000pais) · ISBN [9780198519713](https://openlibrary.org/isbn/9780198519713)
+4. ⚠️ **Inward Bound: Of Matter and Forces in the Physical World**. Pais, Abraham, 1986. _Oxford University Press_. `undergrad · survey · survey`. [link](https://archive.org/details/inwardboundofmat0000pais) · ISBN [9780198519713](https://openlibrary.org/isbn/9780198519713)
    A physicist-historian's detailed history of subatomic physics from radioactivity to the gauge theories of the 1980s.
 5. **From X-rays to Quarks: Modern Physicists and Their Discoveries**. Segrè, Emilio, 1980. _W. H. Freeman_. `popular · popular-book · learning`
    A participant's history of twentieth-century atomic and nuclear physics.

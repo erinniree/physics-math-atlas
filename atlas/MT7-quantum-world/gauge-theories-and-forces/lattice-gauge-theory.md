@@ -52,7 +52,7 @@ Wilson introduced it in 1974 to understand confinement; by 2008 it computed the 
    The 2025 Theory Initiative update switched to lattice-QCD for the hardest strong-force piece; the Standard Model prediction now agrees with experiment, so the famous 'muon g-2 anomaly' essentially dissolved, though disagreements between methods remain unexplained.
 5. ✅ **Lectures on Gauge Theory**. Tong, David, 2018. _University of Cambridge, DAMTP_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/gaugetheory.html)
    Graduate notes on the non-perturbative side of gauge theory: theta angle and axions, instantons, monopoles and duality, confinement, lattice gauge theory, anomalies and large-N.
-6. **The Lightness of Being: Mass, Ether, and the Unification of Forces**. Wilczek, Frank, 2008. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/lightnessofbeing0000wilc) · ISBN [9780465018956](https://openlibrary.org/isbn/9780465018956)
+6. ✅ **The Lightness of Being: Mass, Ether, and the Unification of Forces**. Wilczek, Frank, 2008. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/lightnessofbeing0000wilc) · ISBN [9780465018956](https://openlibrary.org/isbn/9780465018956)
    A Nobel laureate explains QCD, why most of the mass of ordinary matter is pure energy of quarks and gluons, and the hope of unifying the forces.
 
 ---

@@ -49,7 +49,7 @@ This was the biggest progress on twin primes in history and showed that primes, 
    A popular introduction to the twin prime conjecture, that there are infinitely many pairs of primes two apart, and to the progress on bounded gaps between primes.
 6. **Gaps between Primes - Numberphile**. Numberphile, 2013. _Numberphile (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=vkMXdShDdtY)
    A popular explanation of how large and small gaps between consecutive primes behave and what Zhang's bounded-gaps theorem proved.
-7. **Unheralded Mathematician Bridges the Prime Gap**. Erica Klarreich, 2013. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/yitang-zhang-proves-landmark-theorem-in-distribution-of-prime-numbers-20130519/)
+7. ⚠️ **Unheralded Mathematician Bridges the Prime Gap**. Erica Klarreich, 2013. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/yitang-zhang-proves-landmark-theorem-in-distribution-of-prime-numbers-20130519/)
    The popular account of Yitang Zhang's proof that prime gaps stay below 70 million infinitely often, built on refined sieve methods.
 8. **The Little Book of Bigger Primes**. Ribenboim, Paulo, 2004. _Springer (2nd ed.)_. `undergrad · textbook · textbook`
    A compact, readable catalogue of what is known about primes: how many there are, their gaps, twin primes, Goldbach's conjecture, primes of the form n squared plus 1 and the sieve results behind partial answers.

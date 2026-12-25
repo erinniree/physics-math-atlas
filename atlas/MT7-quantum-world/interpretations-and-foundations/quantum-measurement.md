@@ -46,7 +46,7 @@ Von Neumann wrote collapse into the formalism in 1932, but nothing in the theory
    Schrödinger's reaction to EPR, containing the famous cat that is 'both alive and dead' until observed. The cat dramatises the measurement problem: why do we never see superpositions of everyday objects?
 3. **Quantum Mechanics and Experience**. Albert, David Z., 1992. _Harvard University Press_. `intro · book · learning`
    A short, rigorous but gentle introduction to the measurement problem and the main proposed solutions, building just enough mathematics from scratch.
-4. **Speakable and Unspeakable in Quantum Mechanics**. Bell, J. S., 1987. _Cambridge University Press (2nd ed. 2004)_. `grad · book · survey`. [link](https://zbmath.org/?q=an:1239.81001)
+4. 🔒 **Speakable and Unspeakable in Quantum Mechanics**. Bell, J. S., 1987. _Cambridge University Press (2nd ed. 2004)_. `grad · book · survey`. [link](https://zbmath.org/?q=an:1239.81001)
    Bell's collected papers on foundations, including the original theorem, 'Bertlmann's socks', and sharp critiques of vague talk about measurement. Essential reading for anyone serious about foundations.
 
 ## SHOULD read/watch
@@ -57,7 +57,7 @@ Von Neumann wrote collapse into the formalism in 1932, but nothing in the theory
    Anthology of the classic papers on measurement and interpretation (Bohr, Einstein, Schrödinger, von Neumann, Wigner, Everett, Bell, Wheeler's delayed choice) with commentary; the standard source collection.
 3. **Philosophy of Physics: Quantum Theory**. Maudlin, Tim, 2019. _Princeton University Press_. `intro · book · learning`
    A crisp guide for non-specialists to what quantum theory says about reality, comparing pilot waves, collapse and many worlds.
-4. ✅ **Quantum theory cannot consistently describe the use of itself**. Frauchiger, Daniela; Renner, Renato, 2018. _Nature Communications 9, 3711_. `research · paper · critique`. [DOI 10.1038/s41467-018-05739-8](https://doi.org/10.1038/s41467-018-05739-8) · [arXiv:1604.07422](https://arxiv.org/abs/1604.07422)
+4. ⚠️ **Quantum theory cannot consistently describe the use of itself**. Frauchiger, Daniela; Renner, Renato, 2018. _Nature Communications 9, 3711_. `research · paper · critique`. [DOI 10.1038/s41467-018-05739-8](https://doi.org/10.1038/s41467-018-05739-8) · [arXiv:1604.07422](https://arxiv.org/abs/1604.07422)
    A modern extension of Wigner's friend paradox: agents who use quantum theory to reason about each other reach contradictory conclusions, forcing every interpretation to give up some intuitive assumption.
 5. **Remarks on the Mind-Body Question**. Wigner, Eugene P., 1961. _in I. J. Good (ed.), The Scientist Speculates, Heinemann_. `research · paper · origin`
    Introduces 'Wigner's friend': if a friend measures a system inside a sealed lab, is the result definite before Wigner looks? A thought experiment at the heart of today's debates.
@@ -71,27 +71,27 @@ Von Neumann wrote collapse into the formalism in 1932, but nothing in the theory
    Shows that very frequent observation can freeze a quantum system's evolution: the quantum Zeno effect, later seen in experiments.
 10. **Beyond Weird**. Ball, Philip, 2018. _Bodley Head / University of Chicago Press_. `popular · popular-book · learning`
    Science writer's clear account of what quantum mechanics really says, emphasising information and contextuality over popular myths.
-11. **Lectures on Quantum Mechanics (2nd ed.)**. Weinberg, Steven, 2015. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an:1335.81005) · ISBN [9781107111660](https://openlibrary.org/isbn/9781107111660)
+11. ⚠️ **Lectures on Quantum Mechanics (2nd ed.)**. Weinberg, Steven, 2015. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an:1335.81005) · ISBN [9781107111660](https://openlibrary.org/isbn/9781107111660)
    A Nobel laureate's graduate course, notable for its historical opening and a frank chapter admitting that no interpretation is fully satisfactory.
-12. **Philosophical Issues in Quantum Theory**. Myrvold, Wayne, 2022. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/qt-issues/)
+12. ⚠️ **Philosophical Issues in Quantum Theory**. Myrvold, Wayne, 2022. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/qt-issues/)
    The best single starting point on the measurement problem and the menu of interpretations, written for non-specialists.
-13. **Consistent histories and the interpretation of quantum mechanics**. Griffiths, Robert B., 1984. _Journal of Statistical Physics 36, 219-272_. `research · paper · origin`. [DOI 10.1007/bf01015734](https://doi.org/10.1007/bf01015734)
+13. ⚠️ **Consistent histories and the interpretation of quantum mechanics**. Griffiths, Robert B., 1984. _Journal of Statistical Physics 36, 219-272_. `research · paper · origin`. [DOI 10.1007/bf01015734](https://doi.org/10.1007/bf01015734)
    Introduces the consistent-histories approach: quantum mechanics assigns probabilities to whole sequences of events, provided the alternatives do not interfere. Developed further by Omnès and by Gell-Mann and Hartle for quantum cosmology.
-14. **Quantum mechanical interaction-free measurements**. Elitzur, Avshalom C.; Vaidman, Lev, 1993. _Foundations of Physics 23(7), 987-997_. `research · paper · origin`. [DOI 10.1007/bf00736012](https://doi.org/10.1007/bf00736012)
+14. ⚠️ **Quantum mechanical interaction-free measurements**. Elitzur, Avshalom C.; Vaidman, Lev, 1993. _Foundations of Physics 23(7), 987-997_. `research · paper · origin`. [DOI 10.1007/bf00736012](https://doi.org/10.1007/bf00736012)
    The Elitzur-Vaidman 'bomb tester': interference lets you detect an object without any particle touching it, a striking illustration of counterfactual reasoning in quantum mechanics.
 15. **Something Deeply Hidden: Quantum Worlds and the Emergence of Spacetime**. Carroll, Sean, 2019. _Dutton_. `popular · popular-book · learning`
    A clear popular case for the many-worlds interpretation and the measurement problem at the heart of quantum mechanics.
 16. ✅ **Quantum Computation and Quantum Information (10th Anniversary Edition)**. Nielsen, Michael A.; Chuang, Isaac L., 2010. _Cambridge University Press (1st ed. 2000)_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511976667](https://doi.org/10.1017/cbo9780511976667) · ISBN [9780511976667](https://openlibrary.org/isbn/9780511976667)
    'Mike and Ike', the standard textbook of the field: qubits, circuits, algorithms, noise, error correction and quantum information theory, all from scratch.
-17. **The Conceptual Development of Quantum Mechanics**. Jammer, Max, 1966. _McGraw-Hill_. `grad · survey · survey`. [link](https://archive.org/details/isbn_070322791)
+17. ⚠️ **The Conceptual Development of Quantum Mechanics**. Jammer, Max, 1966. _McGraw-Hill_. `grad · survey · survey`. [link](https://archive.org/details/isbn_070322791)
    Classic history of how quantum mechanics was built, from Planck to the Copenhagen interpretation.
 18. ✅ **Der experimentelle Nachweis der Richtungsquantelung im Magnetfeld**. Gerlach, Walther; Stern, Otto, 1922. _Zeitschrift für Physik_. `research · paper · origin`. [DOI 10.1007/bf01326983](https://doi.org/10.1007/bf01326983)
    A beam of silver atoms passing through an uneven magnetic field splits into two separate spots instead of smearing out. This proved that atomic magnetism comes in discrete orientations, later understood as electron spin, and is the textbook picture of quantum measurement.
-19. **Quantum Theory: Concepts and Methods**. Peres, Asher, 1993. _Kluwer Academic_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an:0820.00011)
+19. ⚠️ **Quantum Theory: Concepts and Methods**. Peres, Asher, 1993. _Kluwer Academic_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an:0820.00011)
    A foundations-oriented textbook by a co-inventor of teleportation; the best single text on Bell, Kochen-Specker and measurement as operational tools.
 20. **What Is Real? The Unfinished Quest for the Meaning of Quantum Physics**. Becker, Adam, 2018. _Basic Books_. `popular · popular-book · critique`
    History of the fight over what quantum mechanics means, from Bohr and Einstein to Bell, Bohm and Everett, critical of the Copenhagen orthodoxy.
-21. **Quantum: Einstein, Bohr, and the Great Debate about the Nature of Reality**. Kumar, Manjit, 2008. _Icon Books_. `popular · popular-book · learning`. [link](https://archive.org/details/quantumeinsteinb0000kuma) · ISBN [9780393078299](https://openlibrary.org/isbn/9780393078299)
+21. ✅ **Quantum: Einstein, Bohr, and the Great Debate about the Nature of Reality**. Kumar, Manjit, 2008. _Icon Books_. `popular · popular-book · learning`. [link](https://archive.org/details/quantumeinsteinb0000kuma) · ISBN [9780393078299](https://openlibrary.org/isbn/9780393078299)
    Narrative history of the founders of quantum theory from Planck to Bell, centred on the Bohr-Einstein debate.
 22. ✅ **Observing the Progressive Decoherence of the "Meter" in a Quantum Measurement**. Brune, M.; Hagley, E.; Dreyer, J. et al., 1996. _Physical Review Letters 77(24), 4887-4890_. `research · paper · experiment`. [DOI 10.1103/physrevlett.77.4887](https://doi.org/10.1103/physrevlett.77.4887)
    Haroche's group creates a small 'Schrödinger cat' state of a microwave field and watches it decohere in real time, at the rate theory predicts (part of the 2012 Nobel work).
@@ -109,9 +109,9 @@ Von Neumann wrote collapse into the formalism in 1932, but nothing in the theory
 <details><summary>Also worth a look (COULD)</summary>
 
 - 🔗 **Looking Glass Universe (YouTube channel)**. Yoganathan, Mithuna, 2014. _YouTube_. `popular · video · learning`. [link](https://www.youtube.com/@LookingGlassUniverse)
-- **Our Mathematical Universe**. Tegmark, Max, 2014. _Knopf_. `popular · popular-book · learning`. [link](https://archive.org/details/ourmathematicalu0000tegm) · ISBN [9780307599803](https://openlibrary.org/isbn/9780307599803)
+- ⚠️ **Our Mathematical Universe**. Tegmark, Max, 2014. _Knopf_. `popular · popular-book · learning`. [link](https://archive.org/details/ourmathematicalu0000tegm) · ISBN [9780307599803](https://openlibrary.org/isbn/9780307599803)
 - **Helgoland: Making Sense of the Quantum Revolution**. Rovelli, Carlo, 2020. _Adelphi (Italian); Allen Lane / Riverhead (English 2021)_. `popular · popular-book · learning`
-- **Quantum Mechanics: A Modern Development**. Ballentine, Leslie E., 1998. _World Scientific_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an:0997.81501)
+- ⚠️ **Quantum Mechanics: A Modern Development**. Ballentine, Leslie E., 1998. _World Scientific_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an:0997.81501)
 
 </details>
 

@@ -43,9 +43,9 @@ Like the opening of radio and X-ray astronomy, this new window maps how black ho
    The proposal for LISA, a space-based detector with arms millions of kilometres long, adopted by ESA in 2024 for launch in the 2030s, to hear supermassive black holes merge.
 2. ✅ **Physics, Astrophysics and Cosmology with Gravitational Waves**. Sathyaprakash, B. S.; Schutz, Bernard F., 2009. _Living Reviews in Relativity 12, 2_. `research · survey · survey`. [DOI 10.12942/lrr-2009-2](https://doi.org/10.12942/lrr-2009-2) · [arXiv:0903.0338](https://arxiv.org/abs/0903.0338)
    Wide-ranging review of what gravitational waves can teach us about physics, astrophysics and cosmology, written just before the first detection.
-3. **The Nobel Prize in Physics 2017 - Popular Science Background: Cosmic chirps**. Royal Swedish Academy of Sciences, 2017. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2017/popular-information/)
+3. ⚠️ **The Nobel Prize in Physics 2017 - Popular Science Background: Cosmic chirps**. Royal Swedish Academy of Sciences, 2017. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2017/popular-information/)
    Explains LIGO's first detection of merging black holes, the decades of work behind it, and the computed waveforms used to recognise signals.
-4. **Black Hole Blues and Other Songs from Outer Space**. Levin, Janna, 2016. _Knopf_. `popular · popular-book · learning`. [link](https://archive.org/details/blackholebluesot0000levi) · ISBN [9780307958204](https://openlibrary.org/isbn/9780307958204)
+4. ⚠️ **Black Hole Blues and Other Songs from Outer Space**. Levin, Janna, 2016. _Knopf_. `popular · popular-book · learning`. [link](https://archive.org/details/blackholebluesot0000levi) · ISBN [9780307958204](https://openlibrary.org/isbn/9780307958204)
    The human story of LIGO's decades-long hunt for gravitational waves, ending with the 2015 detection.
 5. **How Physicists Detected The Gravitational Wave Background**. Dr Ben Miles, 2023. _YouTube (Dr Ben Miles)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=FwgMUlGEkIk)
    Explains how pulsar timing arrays (NANOGrav and others) found evidence for a nanohertz gravitational-wave background in 2023.

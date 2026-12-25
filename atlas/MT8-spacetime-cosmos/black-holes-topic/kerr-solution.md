@@ -56,7 +56,7 @@ Because real stars spin, Kerr's solution describes the black holes we actually o
    Notes building GR from geometry to the Einstein-Hilbert action, gravitational waves and black holes including the rotating Kerr solution.
 8. **Sergiu Klainerman - On the Nonlinear Stability of Slowly Rotating Kerr Black Holes (Nov 20, 2023)**. Klainerman, Sergiu, 2023. _YouTube (Simons Foundation)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=GF82ARGBSWw)
    Simons Foundation lecture by Sergiu Klainerman on the proof that slowly spinning Kerr black holes settle down after being disturbed.
-9. **Black Holes and Time Warps: Einstein's Outrageous Legacy**. Thorne, Kip S., 1994. _W. W. Norton_. `popular · popular-book · learning`. [link](https://archive.org/details/blackholestimewa0000thor_l6u6) · ISBN [9780330331623](https://openlibrary.org/isbn/9780330331623)
+9. ✅ **Black Holes and Time Warps: Einstein's Outrageous Legacy**. Thorne, Kip S., 1994. _W. W. Norton_. `popular · popular-book · learning`. [link](https://archive.org/details/blackholestimewa0000thor_l6u6) · ISBN [9780330331623](https://openlibrary.org/isbn/9780330331623)
    Kip Thorne's story of black-hole physics: Chandrasekhar's limit, neutron stars, spinning Kerr holes, no-hair and Hawking radiation, told through the people involved.
 10. **Cracking the Einstein Code: Relativity and the Birth of Black Hole Physics**. Melia, Fulvio, 2009. _University of Chicago Press_. `popular · popular-book · learning`
    Popular account of Roy Kerr's 1963 discovery of the spinning black-hole solution and its impact on astrophysics.

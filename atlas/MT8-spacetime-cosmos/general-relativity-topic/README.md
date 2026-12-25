@@ -78,7 +78,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
-| 1 | [Black Holes and Time Warps: Einstein's Outrageous Legacy](https://archive.org/details/blackholestimewa0000thor_l6u6) — Thorne | 1994 | popular | popular-book | [General relativity and the Einstein field equations](general-relativity.md), [Wormholes and closed timelike curves (time travel in GR)](closed-timelike-curves-wormholes.md) |
+| 1 | ✅ [Black Holes and Time Warps: Einstein's Outrageous Legacy](https://archive.org/details/blackholestimewa0000thor_l6u6) — Thorne | 1994 | popular | popular-book | [General relativity and the Einstein field equations](general-relativity.md), [Wormholes and closed timelike curves (time travel in GR)](closed-timelike-curves-wormholes.md) |
 | 2 | 🔗 [Die Mechanik in ihrer Entwickelung historisch-kritisch dargestellt (The Science of Mechanics)](https://archive.org/details/sciencemechanic00machgoog) — Mach | 1883 | undergrad | historical-text | [Mach's principle](machs-principle.md) |
 | 3 | [Gravity: An Introduction to Einstein's General Relativity](https://openlibrary.org/isbn/9780805386622) — Hartle | 2003 | undergrad | textbook | [Equivalence principle](equivalence-principle.md), [General relativity and the Einstein field equations](general-relativity.md) |
 | 4 | ✅ [Gravity Probe B: Final Results of a Space Experiment to Test General Relativity](https://doi.org/10.1103/PhysRevLett.106.221101) — Everitt and DeBra | 2011 | undergrad | experiment | [Frame dragging (Lense-Thirring effect)](frame-dragging.md) |

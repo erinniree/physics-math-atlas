@@ -32,7 +32,7 @@ A problem of thermodynamics and statistical mechanics became the birth of quantu
 
 1. ✅ **Ueber das Gesetz der Energieverteilung im Normalspectrum**. Planck, Max, 1901. _Annalen der Physik 309(3), 553-563_. `research · paper · origin`. [DOI 10.1002/andp.19013090310](https://doi.org/10.1002/andp.19013090310)
    Planck derives the black-body radiation law by assuming that matter exchanges energy with light only in packets of size h times frequency. This 'act of desperation' introduced Planck's constant and is the birth certificate of quantum theory.
-2. **Thermal Physics**. Kittel, Charles; Kroemer, Herbert, 1980. _W. H. Freeman (2nd ed.)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL2922153W) · ISBN [9780716710882](https://openlibrary.org/isbn/9780716710882)
+2. ⚠️ **Thermal Physics**. Kittel, Charles; Kroemer, Herbert, 1980. _W. H. Freeman (2nd ed.)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL2922153W) · ISBN [9780716710882](https://openlibrary.org/isbn/9780716710882)
    Friendly undergraduate text that starts from quantum states and counting, reaching Fermi and Bose gases and applications quickly.
 
 ## SHOULD read/watch

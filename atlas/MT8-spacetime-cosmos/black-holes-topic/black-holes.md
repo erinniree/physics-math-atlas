@@ -47,7 +47,7 @@ Oppenheimer and Snyder (1939) showed collapse can happen; in the 1960s horizons 
 
 1. ✅ **On Continued Gravitational Contraction**. Oppenheimer, J. R.; Snyder, H., 1939. _Physical Review 56, 455-459_. `grad · paper · origin`. [DOI 10.1103/physrev.56.455](https://doi.org/10.1103/physrev.56.455)
    First calculation showing that a heavy enough collapsing star shrinks forever and cuts itself off from the outside universe: the first black-hole formation model.
-2. **Black Holes and Time Warps: Einstein's Outrageous Legacy**. Thorne, Kip S., 1994. _W. W. Norton_. `popular · popular-book · learning`. [link](https://archive.org/details/blackholestimewa0000thor_l6u6) · ISBN [9780330331623](https://openlibrary.org/isbn/9780330331623)
+2. ✅ **Black Holes and Time Warps: Einstein's Outrageous Legacy**. Thorne, Kip S., 1994. _W. W. Norton_. `popular · popular-book · learning`. [link](https://archive.org/details/blackholestimewa0000thor_l6u6) · ISBN [9780330331623](https://openlibrary.org/isbn/9780330331623)
    Kip Thorne's story of black-hole physics: Chandrasekhar's limit, neutron stars, spinning Kerr holes, no-hair and Hawking radiation, told through the people involved.
 3. **Gravitation**. Misner, Charles W.; Thorne, Kip S.; Wheeler, John Archibald, 1973. _W. H. Freeman (reissued Princeton University Press 2017)_. `grad · textbook · textbook`. ISBN [9780691177793](https://openlibrary.org/isbn/9780691177793)
    'MTW', the giant black 1,200-page bible of GR: geometric, pictorial and encyclopedic, covering everything from tensors to black holes and gravitational-wave detection.
@@ -70,7 +70,7 @@ Oppenheimer and Snyder (1939) showed collapse can happen; in the 1960s horizons 
    The demanding mathematical monograph on the global shape of spacetime: causality, singularity theorems and black holes.
 7. 🔗 **PBS Space Time (YouTube series): relativity and black-hole episodes**. O'Dowd, Matt, 2016. _PBS Digital Studios / YouTube_. `popular · video · learning`. [link](https://www.youtube.com/@pbsspacetime)
    Long-running video series with accurate, intuition-building episodes on spacetime, black holes, Hawking radiation and gravitational waves.
-8. **A Brief History of Time**. Hawking, Stephen, 1988. _Bantam_. `popular · popular-book · learning`. [link](https://archive.org/details/briefhistoryofti0000hawk_i0i2) · ISBN [9780553052435](https://openlibrary.org/isbn/9780553052435)
+8. ✅ **A Brief History of Time**. Hawking, Stephen, 1988. _Bantam_. `popular · popular-book · learning`. [link](https://archive.org/details/briefhistoryofti0000hawk_i0i2) · ISBN [9780553052435](https://openlibrary.org/isbn/9780553052435)
    Hawking's bestseller on the origin of the universe, black holes and the search for a unified theory, the most read popular physics book ever.
 9. ✅ **Black Holes: Lecture notes**. Townsend, P. K., 1997. _arXiv lecture notes (Cambridge Part III)_. `grad · lecture-notes · learning`. [link](https://arxiv.org/abs/gr-qc/9707012) · [arXiv:gr-qc/9707012](https://arxiv.org/abs/gr-qc/9707012)
    Classic free Part III lecture notes on black holes from collapse to Hawking radiation.
@@ -80,9 +80,9 @@ Oppenheimer and Snyder (1939) showed collapse can happen; in the 1960s horizons 
    Free 24-lecture video course for non-specialists on three fast-moving frontiers: exoplanets, black holes and dark energy, with later update lectures.
 12. **The Perfect Theory: A Century of Geniuses and the Battle over General Relativity**. Ferreira, Pedro G., 2014. _Houghton Mifflin Harcourt_. `popular · popular-book · learning`
    A lively history of general relativity from Einstein and Hilbert to Kerr, binary pulsars, numerical relativity and gravitational-wave hunting.
-13. **Black Hole Blues and Other Songs from Outer Space**. Levin, Janna, 2016. _Knopf_. `popular · popular-book · learning`. [link](https://archive.org/details/blackholebluesot0000levi) · ISBN [9780307958204](https://openlibrary.org/isbn/9780307958204)
+13. ⚠️ **Black Hole Blues and Other Songs from Outer Space**. Levin, Janna, 2016. _Knopf_. `popular · popular-book · learning`. [link](https://archive.org/details/blackholebluesot0000levi) · ISBN [9780307958204](https://openlibrary.org/isbn/9780307958204)
    The human story of LIGO's decades-long hunt for gravitational waves, ending with the 2015 detection.
-14. **The Black Hole War: My Battle with Stephen Hawking to Make the World Safe for Quantum Mechanics**. Susskind, Leonard, 2008. _Little, Brown_. `popular · popular-book · learning`. [link](https://archive.org/details/blackholewarmyba0000suss) · ISBN [9780316016407](https://openlibrary.org/isbn/9780316016407)
+14. ⚠️ **The Black Hole War: My Battle with Stephen Hawking to Make the World Safe for Quantum Mechanics**. Susskind, Leonard, 2008. _Little, Brown_. `popular · popular-book · learning`. [link](https://archive.org/details/blackholewarmyba0000suss) · ISBN [9780316016407](https://openlibrary.org/isbn/9780316016407)
    Susskind's account of the information paradox, black-hole entropy and holography, the background to ER=EPR.
 15. ✅ **First M87 Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole**. Event Horizon Telescope Collaboration, 2019. _Astrophysical Journal Letters 875, L1_. `research · paper · milestone`. [DOI 10.3847/2041-8213/ab0ec7](https://doi.org/10.3847/2041-8213/ab0ec7) · [arXiv:1906.11238](https://arxiv.org/abs/1906.11238)
    First image of a black hole: an Earth-sized network of radio telescopes resolved the glowing ring and dark shadow around the 6.5-billion-solar-mass black hole in galaxy M87, matching GR's prediction.

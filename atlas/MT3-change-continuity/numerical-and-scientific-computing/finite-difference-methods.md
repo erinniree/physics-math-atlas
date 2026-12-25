@@ -50,7 +50,7 @@ Finite differences gave the first computer simulations of weather, bombs and flu
    Introduced artificial viscosity so computer simulations could handle shock waves, a key technique of early computational fluid dynamics.
 5. ✅ **Finite Volume Methods for Hyperbolic Problems**. LeVeque, Randall J., 2002. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511791253](https://doi.org/10.1017/cbo9780511791253)
    The standard textbook on computing waves and shocks with finite-volume methods.
-6. **Partial Differential Equations: An Introduction**. Strauss, Walter A., 1992. _Wiley (2nd ed. 2008)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0817.35001) · ISBN [9780471548683](https://openlibrary.org/isbn/9780471548683)
+6. 🔒 **Partial Differential Equations: An Introduction**. Strauss, Walter A., 1992. _Wiley (2nd ed. 2008)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0817.35001) · ISBN [9780471548683](https://openlibrary.org/isbn/9780471548683)
    The standard undergraduate PDE text: heat, wave and Laplace equations, Dirichlet's principle as energy minimization, distributions and an introduction to finite-difference methods.
 7. **A First Course in the Numerical Analysis of Differential Equations**. Iserles, Arieh, 2009. _Cambridge University Press (2nd ed.)_. `undergrad · textbook · textbook`
    The standard undergraduate text on numerical ODEs and PDEs: Runge-Kutta and multistep methods, stiffness, finite differences, stability and the CFL condition, with a chapter on geometric numerical integration.

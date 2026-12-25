@@ -41,7 +41,7 @@ It lets mathematicians see that results in distant fields are the same result, a
 
 ## SHOULD read/watch
 
-1. 🔒 **Category Theory in Context**. Riehl, Emily, 2016. _Dover Publications_. `grad · textbook · textbook`. [link](https://math.jhu.edu/~eriehl/context) · ISBN [9780486809038](https://openlibrary.org/isbn/9780486809038)
+1. ⚠️ **Category Theory in Context**. Riehl, Emily, 2016. _Dover Publications_. `grad · textbook · textbook`. [link](https://math.jhu.edu/~eriehl/context) · ISBN [9780486809038](https://openlibrary.org/isbn/9780486809038)
    A modern graduate introduction to categories, universal properties, limits, adjunctions and the Yoneda lemma, with examples drawn from all of mathematics. Free PDF from the author.
 2. ✅ **Physics, Topology, Logic and Computation: A Rosetta Stone**. Baez, John C.; Stay, Mike, 2009. _arXiv (in New Structures for Physics, Springer 2011)_. `grad · paper · survey`. [link](https://arxiv.org/abs/0903.0340) · [arXiv:0903.0340](https://arxiv.org/abs/0903.0340)
    Shows that physics (Feynman diagrams), topology (knots), logic (proofs) and computation (programs) share one categorical structure, a readable case for category theory as a common language.

@@ -113,7 +113,7 @@ _Also linked, but not yet in the atlas:_ `complex-numbers`
    The most widely used first course in quantum mechanics: clear, friendly, problem-driven, from the Schrödinger equation through spin, identical particles and approximation methods, ending with a short afterword on Bell and interpretation.
 5. 🔒 **The Feynman Lectures on Physics, Vol. III: Quantum Mechanics**. Feynman, Richard P.; Leighton, Robert B.; Sands, Matthew, 1965. _Addison-Wesley; free online edition Caltech_. `undergrad · textbook · learning`. [link](https://www.feynmanlectures.caltech.edu/III_toc.html)
    Feynman starts with the double-slit experiment ('the only mystery') and builds quantum mechanics from amplitudes and two-state systems. Free online, a uniquely insightful introduction.
-6. **Quantum Mechanics: The Theoretical Minimum**. Susskind, Leonard; Friedman, Art, 2014. _Basic Books_. `intro · popular-book · learning`. [link](https://zbmath.org/?q=an:1327.81003) · ISBN [9780465036677](https://openlibrary.org/isbn/9780465036677)
+6. ⚠️ **Quantum Mechanics: The Theoretical Minimum**. Susskind, Leonard; Friedman, Art, 2014. _Basic Books_. `intro · popular-book · learning`. [link](https://zbmath.org/?q=an:1327.81003) · ISBN [9780465036677](https://openlibrary.org/isbn/9780465036677)
    For adults who want the real thing with only basic maths: states, operators, spin, entanglement, taught step by step; with matching free Stanford video lectures.
 
 ## SHOULD read/watch
@@ -124,9 +124,9 @@ _Also linked, but not yet in the atlas:_ `complex-numbers`
    Self-contained advanced undergraduate text with an excellent opening chapter on the linear algebra of Hilbert spaces and a strong treatment of path integrals.
 3. **Quantum Mechanics (2 vols; 2nd ed. 3 vols 2019-2020)**. Cohen-Tannoudji, Claude; Diu, Bernard; Laloë, Franck, 1977. _Wiley / Hermann_. `grad · textbook · textbook`
    Exhaustive, carefully structured reference textbook with many worked complements, by a future Nobel laureate.
-4. **Quantum Mechanics: Non-Relativistic Theory (Course of Theoretical Physics, Vol. 3)**. Landau, Lev D.; Lifshitz, Evgeny M., 1958. _Pergamon Press_. `grad · textbook · textbook`. [link](https://archive.org/details/quantummechanics0000land_c4s3)
+4. ⚠️ **Quantum Mechanics: Non-Relativistic Theory (Course of Theoretical Physics, Vol. 3)**. Landau, Lev D.; Lifshitz, Evgeny M., 1958. _Pergamon Press_. `grad · textbook · textbook`. [link](https://archive.org/details/quantummechanics0000land_c4s3)
    The classic graduate treatment of non-relativistic quantum mechanics, rich in exactly solved problems on atoms, molecules and scattering.
-5. **Lectures on Quantum Mechanics (2nd ed.)**. Weinberg, Steven, 2015. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an:1335.81005) · ISBN [9781107111660](https://openlibrary.org/isbn/9781107111660)
+5. ⚠️ **Lectures on Quantum Mechanics (2nd ed.)**. Weinberg, Steven, 2015. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an:1335.81005) · ISBN [9781107111660](https://openlibrary.org/isbn/9781107111660)
    A Nobel laureate's graduate course, notable for its historical opening and a frank chapter admitting that no interpretation is fully satisfactory.
 6. ✅ **8.04 Quantum Physics I (Spring 2013)**. Adams, Allan, 2013. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2013/)
    Allan Adams's lively video course introducing wavefunctions, the Schrodinger equation and the strangeness of quantum measurement. A favourite first full quantum course for self-learners.
@@ -134,17 +134,17 @@ _Also linked, but not yet in the atlas:_ `complex-numbers`
    Undergraduate notes on applied quantum mechanics: particles in magnetic fields and Berry phase, atoms, band structure, scattering and quantum foundations (Bell and Kochen-Specker).
 8. **Mastering Quantum Mechanics: Essentials, Theory, and Applications**. Zwiebach, Barton, 2022. _MIT Press_. `undergrad · textbook · textbook`
    Textbook version of Zwiebach's celebrated MIT 8.04-8.06 sequence, from foundations to applications.
-9. **Quantum: Einstein, Bohr, and the Great Debate about the Nature of Reality**. Kumar, Manjit, 2008. _Icon Books_. `popular · popular-book · learning`. [link](https://archive.org/details/quantumeinsteinb0000kuma) · ISBN [9780393078299](https://openlibrary.org/isbn/9780393078299)
+9. ✅ **Quantum: Einstein, Bohr, and the Great Debate about the Nature of Reality**. Kumar, Manjit, 2008. _Icon Books_. `popular · popular-book · learning`. [link](https://archive.org/details/quantumeinsteinb0000kuma) · ISBN [9780393078299](https://openlibrary.org/isbn/9780393078299)
    Narrative history of the founders of quantum theory from Planck to Bell, centred on the Bohr-Einstein debate.
 10. ✅ **The quantum theory of the emission and absorption of radiation**. Dirac, Paul A. M., 1927. _Proceedings of the Royal Society A_. `research · paper · origin`. [DOI 10.1098/rspa.1927.0039](https://doi.org/10.1098/rspa.1927.0039)
    Dirac quantised the electromagnetic field itself, treating light as a collection of oscillators whose excitations are photons that can be created and destroyed. This is the birth certificate of quantum field theory: particles become ripples of an underlying field.
-11. **Quantum Mechanics: A Modern Development**. Ballentine, Leslie E., 1998. _World Scientific_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an:0997.81501)
+11. ⚠️ **Quantum Mechanics: A Modern Development**. Ballentine, Leslie E., 1998. _World Scientific_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an:0997.81501)
    Graduate text built on symmetry and the statistical (ensemble) interpretation, with unusually careful discussion of measurement.
 12. ✅ **8.04 Quantum Physics I (Spring 2016)**. Zwiebach, Barton, 2016. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/)
    Barton Zwiebach's careful, complete version of MIT's first quantum course with full lecture videos; a second, more systematic pass at the same material.
 13. 🔗 **The Theoretical Minimum: Quantum Mechanics (Stanford Continuing Studies lectures, Winter 2012)**. Susskind, Leonard, 2012. _theoreticalminimum.com / YouTube_. `intro · video · learning`. [link](https://theoreticalminimum.com/courses/quantum-mechanics/2012/winter)
    Ten recorded lectures accompanying the book.
-14. **The Nobel Prize in Physics 1932 (Heisenberg)**. Nobel Foundation, 1932. _NobelPrize.org_. `popular · encyclopedia · milestone`. [link](https://www.nobelprize.org/prizes/physics/1932/summary/)
+14. ⚠️ **The Nobel Prize in Physics 1932 (Heisenberg)**. Nobel Foundation, 1932. _NobelPrize.org_. `popular · encyclopedia · milestone`. [link](https://www.nobelprize.org/prizes/physics/1932/summary/)
    Heisenberg honoured 'for the creation of quantum mechanics'.
 15. ✅ **The Structure of Scientific Revolutions**. Kuhn, Thomas S., 1962. _University of Chicago Press_. `popular · book · origin`. [DOI 10.7208/chicago/9780226458144.001.0001](https://doi.org/10.7208/chicago/9780226458144.001.0001) · ISBN [9780226458038](https://openlibrary.org/isbn/9780226458038)
    Kuhn's short, widely read book arguing that science alternates between normal puzzle-solving inside a paradigm and revolutions that replace it, as with Copernicus, Newton and Einstein.
@@ -154,9 +154,9 @@ _Also linked, but not yet in the atlas:_ `complex-numbers`
    Feynman explains quantum electrodynamics with no equations, using little rotating arrows to show how light and electrons 'take every path'; the best non-technical explanation of how QFT works.
 18. ✅ **Ueber das Gesetz der Energieverteilung im Normalspectrum**. Planck, Max, 1901. _Annalen der Physik 309(3), 553-563_. `research · paper · origin`. [DOI 10.1002/andp.19013090310](https://doi.org/10.1002/andp.19013090310)
    Planck derives the black-body radiation law by assuming that matter exchanges energy with light only in packets of size h times frequency. This 'act of desperation' introduced Planck's constant and is the birth certificate of quantum theory.
-19. **Subtle Is the Lord: The Science and the Life of Albert Einstein**. Pais, Abraham, 1982. _Oxford University Press_. `undergrad · survey · survey`. [link](https://archive.org/details/subtleislordscie0000pais) · ISBN [9780198539070](https://openlibrary.org/isbn/9780198539070)
+19. ✅ **Subtle Is the Lord: The Science and the Life of Albert Einstein**. Pais, Abraham, 1982. _Oxford University Press_. `undergrad · survey · survey`. [link](https://archive.org/details/subtleislordscie0000pais) · ISBN [9780198539070](https://openlibrary.org/isbn/9780198539070)
    The definitive scientific biography of Einstein by a physicist who knew him, tracing exactly how special and general relativity were discovered.
-20. **The Conceptual Development of Quantum Mechanics**. Jammer, Max, 1966. _McGraw-Hill_. `grad · survey · survey`. [link](https://archive.org/details/isbn_070322791)
+20. ⚠️ **The Conceptual Development of Quantum Mechanics**. Jammer, Max, 1966. _McGraw-Hill_. `grad · survey · survey`. [link](https://archive.org/details/isbn_070322791)
    Classic history of how quantum mechanics was built, from Planck to the Copenhagen interpretation.
 21. ✅ **On the constitution of atoms and molecules (Part I)**. Bohr, Niels, 1913. _Philosophical Magazine 26(151), 1-25_. `research · paper · origin`. [DOI 10.1080/14786441308634955](https://doi.org/10.1080/14786441308634955)
    Bohr postulates stable electron orbits and quantum jumps between them, and so explains the hydrogen spectrum. It mixed classical orbits with quantum rules, worked astonishingly well for hydrogen, and launched the 'old quantum theory' (Nobel 1922).
@@ -178,11 +178,11 @@ _Also linked, but not yet in the atlas:_ `complex-numbers`
    Feynman reformulates quantum mechanics as a 'sum over histories': a particle takes every possible path at once, each contributing a little wave, and the waves add up. The path integral became the main language of quantum field theory and statistical physics.
 30. ✅ **Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt**. Einstein, Albert, 1905. _Annalen der Physik 322(6), 132-148_. `research · paper · origin`. [DOI 10.1002/andp.19053220607](https://doi.org/10.1002/andp.19053220607)
    Einstein proposes that light itself consists of independent energy quanta (later called photons) and uses this to explain the photoelectric effect. It was the work cited for his 1921 Nobel Prize and the first claim that radiation, not just matter, is quantised.
-31. **The Road to Reality: A Complete Guide to the Laws of the Universe**. Penrose, Roger, 2004. _Jonathan Cape / Knopf_. `intro · popular-book · learning`. [link](https://archive.org/details/roadtorealitycom00penr_0) · ISBN [9780679454434](https://openlibrary.org/isbn/9780679454434)
+31. ✅ **The Road to Reality: A Complete Guide to the Laws of the Universe**. Penrose, Roger, 2004. _Jonathan Cape / Knopf_. `intro · popular-book · learning`. [link](https://archive.org/details/roadtorealitycom00penr_0) · ISBN [9780679454434](https://openlibrary.org/isbn/9780679454434)
    Penrose's thousand-page tour of all the mathematics behind modern physics, from numbers to spacetime and quantum theory, ending with his own critical views on string theory. Demanding but unique in scope.
-32. **Reality Is Not What It Seems: The Journey to Quantum Gravity**. Rovelli, Carlo, 2016. _Allen Lane / Riverhead_. `popular · popular-book · learning`. [link](https://archive.org/details/realityisnotwhat0000rove) · ISBN [9780735213920](https://openlibrary.org/isbn/9780735213920)
+32. ⚠️ **Reality Is Not What It Seems: The Journey to Quantum Gravity**. Rovelli, Carlo, 2016. _Allen Lane / Riverhead_. `popular · popular-book · learning`. [link](https://archive.org/details/realityisnotwhat0000rove) · ISBN [9780735213920](https://openlibrary.org/isbn/9780735213920)
    From Democritus to loop quantum gravity, Rovelli's account of how space and time may be made of quanta.
-33. **The Making of the Atomic Bomb**. Rhodes, Richard, 1986. _Simon and Schuster_. `popular · survey · survey`. [link](https://archive.org/details/makingofatomicbo0000rhod) · ISBN [9780671441333](https://openlibrary.org/isbn/9780671441333)
+33. ✅ **The Making of the Atomic Bomb**. Rhodes, Richard, 1986. _Simon and Schuster_. `popular · survey · survey`. [link](https://archive.org/details/makingofatomicbo0000rhod) · ISBN [9780671441333](https://openlibrary.org/isbn/9780671441333)
    Pulitzer Prize-winning history from Rutherford's nucleus through Chadwick, Hahn-Meitner, Fermi's pile and the Manhattan Project. The best way into nuclear physics for a non-specialist.
 34. **Course of Theoretical Physics (10 volumes)**. Landau, L. D.; Lifshitz, E. M., 1938. _Pergamon Press_. `grad · textbook · textbook`
    The legendary ten-volume course written by the 1962 laureate and his student, covering all of theoretical physics; still the standard reference for graduate students.
@@ -202,11 +202,11 @@ _Also linked, but not yet in the atlas:_ `complex-numbers`
    Sean Carroll's lecture series explaining the core equations of physics to non-specialists, with real maths; later the basis of his book series.
 42. **The Biggest Ideas in the Universe: Quanta and Fields**. Carroll, Sean, 2024. _Dutton_. `intro · popular-book · learning`
    Second volume: wavefunctions, fields, gauge symmetry and the Standard Model with real but gentle mathematics.
-43. **Seven Brief Lessons on Physics**. Rovelli, Carlo, 2014. _Adelphi (Italian); Allen Lane / Riverhead (English 2015)_. `popular · popular-book · learning`. [link](https://archive.org/details/sevenbrieflesson0000rove_d3x5) · ISBN [9780141981727](https://openlibrary.org/isbn/9780141981727)
+43. ⚠️ **Seven Brief Lessons on Physics**. Rovelli, Carlo, 2014. _Adelphi (Italian); Allen Lane / Riverhead (English 2015)_. `popular · popular-book · learning`. [link](https://archive.org/details/sevenbrieflesson0000rove_d3x5) · ISBN [9780141981727](https://openlibrary.org/isbn/9780141981727)
    Seven short essays on relativity, quanta, particles, gravity and heat, a poetic overview of modern physics in under 100 pages.
 44. ✅ **8.06 Quantum Physics III (Spring 2018)**. Zwiebach, Barton, 2018. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/)
    Approximation methods that make quantum mechanics usable for real atoms and materials: perturbation theory, scattering and the adiabatic theorem.
-45. **Quantum Generations: A History of Physics in the Twentieth Century**. Kragh, Helge, 1999. _Princeton University Press_. `undergrad · survey · survey`. [link](https://archive.org/details/quantumgeneratio0000krag) · ISBN [9780691012063](https://openlibrary.org/isbn/9780691012063)
+45. ✅ **Quantum Generations: A History of Physics in the Twentieth Century**. Kragh, Helge, 1999. _Princeton University Press_. `undergrad · survey · survey`. [link](https://archive.org/details/quantumgeneratio0000krag) · ISBN [9780691012063](https://openlibrary.org/isbn/9780691012063)
    A balanced one-volume history of twentieth-century physics: quantum theory, relativity, nuclear and particle physics and cosmology, with their social context.
 46. ✅ **Quantum Mechanics (SEP entry)**. Ismael, Jenann, 2000. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/qm/)
    A careful non-technical overview of the structure of quantum mechanics and why its interpretation is debated.
@@ -218,7 +218,7 @@ _Also linked, but not yet in the atlas:_ `complex-numbers`
    A popular, carefully sequenced self-study curriculum for physics from high-school mathematics to graduate topics, naming one textbook per step.
 50. ✅ **All Nobel Prizes in Physics**. Nobel Prize Outreach, 1901. _nobelprize.org_. `popular · dataset · survey`. [link](https://www.nobelprize.org/prizes/lists/all-nobel-prizes-in-physics/)
    The list of every physics Nobel with official citations and accessible background essays: a timeline of the discoveries the field regards as decisive.
-51. **Six Easy Pieces: Essentials of Physics Explained by Its Most Brilliant Teacher**. Feynman, Richard P., 1994. _Addison-Wesley_. `popular · popular-book · learning`. [link](https://archive.org/details/B-001-001-233-NLA)
+51. ⚠️ **Six Easy Pieces: Essentials of Physics Explained by Its Most Brilliant Teacher**. Feynman, Richard P., 1994. _Addison-Wesley_. `popular · popular-book · learning`. [link](https://archive.org/details/B-001-001-233-NLA)
    The six most accessible chapters of the Feynman Lectures, starting with the famous idea that everything is made of atoms.
 52. 🔒 **The Feynman Lectures on Physics, Volume III: Quantum Mechanics**. Feynman, Richard P.; Leighton, Robert B.; Sands, Matthew, 1965. _Addison-Wesley; free online edition, Caltech_. `undergrad · textbook · textbook`. [link](https://www.feynmanlectures.caltech.edu/III_toc.html)
    Quantum mechanics taught from probability amplitudes and two-state systems rather than wave equations, a uniquely physical first look at the quantum world.
@@ -233,16 +233,16 @@ _Also linked, but not yet in the atlas:_ `complex-numbers`
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **Mr Tompkins in Wonderland**. Gamow, George, 1940. _Cambridge University Press_. `popular · popular-book · learning`. [link](https://archive.org/details/mrtompkinsinwond0000gamo_d8o3)
+- ⚠️ **Mr Tompkins in Wonderland**. Gamow, George, 1940. _Cambridge University Press_. `popular · popular-book · learning`. [link](https://archive.org/details/mrtompkinsinwond0000gamo_d8o3)
 - 🔗 **World Science Festival (YouTube channel)**. Greene, Brian, 2008. _YouTube_. `popular · video · learning`. [link](https://www.youtube.com/@WorldScienceFestival)
 - 🔗 **Sixty Symbols (YouTube channel)**. Haran, Brady, 2009. _University of Nottingham (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/@sixtysymbols)
 - 🔗 **The Royal Institution (YouTube channel; Christmas Lectures)**. Royal Institution of Great Britain, 2009. _YouTube_. `popular · video · learning`. [link](https://www.youtube.com/@TheRoyalInstitution)
-- **The Strangest Man: The Hidden Life of Paul Dirac, Quantum Genius**. Farmelo, Graham, 2009. _Faber and Faber_. `popular · popular-book · survey`. [link](https://archive.org/details/strangestmanhidd0000farm) · ISBN [9780465018277](https://openlibrary.org/isbn/9780465018277)
+- ⚠️ **The Strangest Man: The Hidden Life of Paul Dirac, Quantum Genius**. Farmelo, Graham, 2009. _Faber and Faber_. `popular · popular-book · survey`. [link](https://archive.org/details/strangestmanhidd0000farm) · ISBN [9780465018277](https://openlibrary.org/isbn/9780465018277)
 - ✅ **minutephysics (YouTube channel)**. Reich, Henry, 2011. _YouTube_. `popular · video · learning`. [link](https://www.youtube.com/@minutephysics)
 - 🔗 **Looking Glass Universe (YouTube channel)**. Yoganathan, Mithuna, 2014. _YouTube_. `popular · video · learning`. [link](https://www.youtube.com/@LookingGlassUniverse)
 - 🔗 **ScienceClic English (YouTube channel)**. ScienceClic, 2018. _YouTube_. `popular · video · learning`. [link](https://www.youtube.com/@ScienceClicEN)
 - **Helgoland: Making Sense of the Quantum Revolution**. Rovelli, Carlo, 2020. _Adelphi (Italian); Allen Lane / Riverhead (English 2021)_. `popular · popular-book · learning`
-- **World Science U (free online courses)**. Greene, Brian, 2014. _World Science Festival_. `intro · course · learning`. [link](https://www.worldscienceu.com/)
+- ⚠️ **World Science U (free online courses)**. Greene, Brian, 2014. _World Science Festival_. `intro · course · learning`. [link](https://www.worldscienceu.com/)
 - 🔗 **Physics Explained (YouTube channel)**. Physics Explained, 2019. _YouTube_. `intro · video · learning`. [link](https://www.youtube.com/@PhysicsExplainedVideos)
 - 🔗 **Physics with Elliot (YouTube channel)**. Physics with Elliot, 2020. _YouTube_. `intro · video · learning`. [link](https://www.youtube.com/@PhysicswithElliot)
 - 🔗 **Kevin Zhou: physics handouts and textbook reviews**. Zhou, Kevin, 2020. _Author's website_. `undergrad · lecture-notes · learning`. [link](https://knzhou.github.io/)

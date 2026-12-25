@@ -36,7 +36,7 @@ Mach's critique of Newton helped inspire GR, yet GR only partly obeys it: frame 
 
 ## SHOULD read/watch
 
-1. **Subtle Is the Lord: The Science and the Life of Albert Einstein**. Pais, Abraham, 1982. _Oxford University Press_. `undergrad · survey · survey`. [link](https://archive.org/details/subtleislordscie0000pais) · ISBN [9780198539070](https://openlibrary.org/isbn/9780198539070)
+1. ✅ **Subtle Is the Lord: The Science and the Life of Albert Einstein**. Pais, Abraham, 1982. _Oxford University Press_. `undergrad · survey · survey`. [link](https://archive.org/details/subtleislordscie0000pais) · ISBN [9780198539070](https://openlibrary.org/isbn/9780198539070)
    The definitive scientific biography of Einstein by a physicist who knew him, tracing exactly how special and general relativity were discovered.
 2. **Über den Einfluß der Eigenrotation der Zentralkörper auf die Bewegung der Planeten und Monde**. Lense, Josef; Thirring, Hans, 1918. _Physikalische Zeitschrift 19, 156-163_. `research · paper · origin`
    Shows that a spinning mass drags spacetime around with it (the Lense-Thirring effect or frame dragging), later measured by Gravity Probe B and laser-tracked satellites.

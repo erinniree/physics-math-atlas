@@ -46,7 +46,7 @@ The debate sets out what mathematicians value and how they trust results. It now
    How Freedman's 1981 proof classifying four-dimensional topological spaces was in danger of being lost until a new book rewrote it for today's mathematicians.
 5. **This 1994 essay foreshadowed the math conversation today, with Toby Hendy | 3b1b Podcast**. Grant Sanderson, 2026. _YouTube_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=ivoLGbfgwlc)
    A 3Blue1Brown podcast conversation about Thurston's 1994 essay on proof and understanding and what it means for mathematics today.
-6. **Titans of Mathematics Clash Over Epic Proof of ABC Conjecture**. Erica Klarreich, 2018. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/titans-of-mathematics-clash-over-epic-proof-of-abc-conjecture-20180920/)
+6. ⚠️ **Titans of Mathematics Clash Over Epic Proof of ABC Conjecture**. Erica Klarreich, 2018. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/titans-of-mathematics-clash-over-epic-proof-of-abc-conjecture-20180920/)
    Reports Scholze and Stix's objection to Mochizuki's claimed proof of abc, and why the community does not accept it, a case study in how proofs are judged.
 
 <details><summary>Also worth a look (COULD)</summary>

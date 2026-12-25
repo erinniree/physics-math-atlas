@@ -55,7 +55,7 @@ From the Fermi-Pasta-Ulam experiment and the first ENIAC weather forecast to cli
    Describes NumPy, the array library on which nearly all scientific Python (and much modern data science and machine learning) is built.
 4. ✅ **LAPACK Users' Guide**. Anderson, E.; Bai, Z.; Bischof, C., 1999. _SIAM (3rd ed.)_. `grad · software · learning`. [DOI 10.1137/1.9780898719604](https://doi.org/10.1137/1.9780898719604)
    LAPACK, the library of tested linear-algebra routines underneath MATLAB, NumPy and most scientific software.
-5. ✅ **18.085 Computational Science and Engineering I (MIT OpenCourseWare)**. Strang, Gilbert, 2008. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/18-085-computational-science-and-engineering-i-fall-2008/)
+5. ⚠️ **18.085 Computational Science and Engineering I (MIT OpenCourseWare)**. Strang, Gilbert, 2008. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/18-085-computational-science-and-engineering-i-fall-2008/)
    Strang's video course on the core of applied maths: matrices from physics, differential equations, finite elements and Fourier methods.
 
 <details><summary>Also worth a look (COULD)</summary>

@@ -51,13 +51,13 @@ _Also linked, but not yet in the atlas:_ `complex-numbers`
    Walks through a dozen great theorems in their original form, half of them pre-1700 (Hippocrates, Euclid, Archimedes, Heron, Cardano): the best gentle introduction to reading historical proofs.
 4. ✅ **Mathematics and Its History**. Stillwell, John, 1989. _Springer, Undergraduate Texts in Mathematics (2nd ed. 2002, 3rd ed. 2010)_. `undergrad · book · learning`. [link](https://zbmath.org/1683527) · [DOI 10.1007/978-1-4419-6053-5](https://doi.org/10.1007/978-1-4419-6053-5) · ISBN [9780387953366](https://openlibrary.org/isbn/9780387953366)
    A history told through the mathematics itself: Greek exhaustion and Eudoxus, Pell's equation in Greece and India, cubic equations, the birth of calculus from tangent and area problems, elliptic and abelian integrals, and the later push for rigour.
-5. ✅ **An Imaginary Tale: The Story of the Square Root of Minus One**. Nahin, Paul J., 1998. _Princeton University Press_. `popular · popular-book · learning`. [link](https://archive.org/details/imaginarytalesto0000nahi) · ISBN [9780691027951](https://openlibrary.org/isbn/9780691027951)
+5. ⚠️ **An Imaginary Tale: The Story of the Square Root of Minus One**. Nahin, Paul J., 1998. _Princeton University Press_. `popular · popular-book · learning`. [link](https://archive.org/details/imaginarytalesto0000nahi) · ISBN [9780691027951](https://openlibrary.org/isbn/9780691027951)
    Story of imaginary numbers from Cardano's and Bombelli's cubic puzzles to Euler and modern physics, at the level of a good undergraduate.
 6. ✅ **MacTutor History of Mathematics: Rafael Bombelli**. O'Connor, John J.; Robertson, Edmund F., 2000. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Bombelli/)
    Bombelli, who first wrote down rules for calculating with square roots of negative numbers.
 7. ✅ **L'Algebra parte maggiore dell'arimetica**. Bombelli, Rafael, 1572. _Giovanni Rossi, Bologna_. `undergrad · historical-text · origin`. [link](https://archive.org/details/sucho-id-l-algebra-parte-maggiore-dellarimetica)
    Bombelli faced cubics whose real roots Cardano's formula expresses through square roots of negatives, and wrote the first rules for computing with such "impossible" numbers, showing they cancel to give the real answer: the birth certificate of complex numbers.
-8. ⚠️ **MathHistory: A course in the History of Mathematics (YouTube lecture series)**. Wildberger, N. J., 2011. _UNSW / YouTube_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=dW8Cy6WrO94)
+8. **MathHistory: A course in the History of Mathematics (YouTube lecture series)**. Wildberger, N. J., 2011. _UNSW / YouTube_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=dW8Cy6WrO94)
    About 40 university lectures that follow Stillwell's Mathematics and Its History, working through the actual mathematics of Pythagoras, Greek infinity, Asian number theory, cubic equations, analytic geometry and mechanics; idiosyncratic views in places.
 
 ---

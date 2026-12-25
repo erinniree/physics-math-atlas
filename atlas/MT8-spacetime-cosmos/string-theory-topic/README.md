@@ -119,20 +119,20 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
-| 1 | [The Elegant Universe](https://archive.org/details/elegantuniverses0000gree) — Greene | 1999 | popular | popular-book | [String theory](string-theory.md) |
-| 2 | [Not Even Wrong: The Failure of String Theory and the Search for Unity in Physical Law](https://archive.org/details/notevenwrongfail00woit) — Woit | 2006 | popular | popular-book | [Critiques of string theory](string-theory-critiques.md) |
-| 3 | [The Trouble with Physics: The Rise of String Theory, the Fall of a Science, and What Comes Next](https://archive.org/details/troublewithphysi0000smol_l5h1) — Smolin | 2006 | popular | popular-book | [Critiques of string theory](string-theory-critiques.md) |
+| 1 | ✅ [The Elegant Universe](https://archive.org/details/elegantuniverses0000gree) — Greene | 1999 | popular | popular-book | [String theory](string-theory.md) |
+| 2 | ✅ [Not Even Wrong: The Failure of String Theory and the Search for Unity in Physical Law](https://archive.org/details/notevenwrongfail00woit) — Woit | 2006 | popular | popular-book | [Critiques of string theory](string-theory-critiques.md) |
+| 3 | ✅ [The Trouble with Physics: The Rise of String Theory, the Fall of a Science, and What Comes Next](https://archive.org/details/troublewithphysi0000smol_l5h1) — Smolin | 2006 | popular | popular-book | [Critiques of string theory](string-theory-critiques.md) |
 | 4 | [A First Course in String Theory](https://openlibrary.org/works/OL8331896W) — Zwiebach | 2004 | undergrad | textbook | [String theory](string-theory.md), [D-branes](d-branes.md) |
 | 5 | ✅ [Aspects of Symmetry: Selected Erice Lectures](https://doi.org/10.1017/cbo9780511565045) — Coleman | 1985 | grad | book | ['t Hooft large-N expansion](large-n-expansion.md) |
-| 6 | [Superstring Theory (2 volumes)](https://openlibrary.org/works/OL8321758W) — Green et al. | 1987 | grad | textbook | [Green-Schwarz anomaly cancellation (first superstring revolution)](green-schwarz-anomaly-cancellation.md), [Calabi-Yau compactification](calabi-yau-compactification.md) |
+| 6 | ⚠️ [Superstring Theory (2 volumes)](https://openlibrary.org/works/OL8321758W) — Green et al. | 1987 | grad | textbook | [Green-Schwarz anomaly cancellation (first superstring revolution)](green-schwarz-anomaly-cancellation.md), [Calabi-Yau compactification](calabi-yau-compactification.md) |
 | 7 | [String Theory (Volume 1: An Introduction to the Bosonic String; Volume 2: Superstring Theory and Beyond)](https://openlibrary.org/works/OL1811028W) — Polchinski | 1998 | grad | textbook | [String theory](string-theory.md) |
-| 8 | [String Theory and M-Theory: A Modern Introduction](https://openlibrary.org/works/OL16955668W) — Becker et al. | 2007 | grad | textbook | [String dualities and M-theory (second superstring revolution)](m-theory-and-dualities.md) |
-| 9 | [Gauge/Gravity Duality: Foundations and Applications](https://openlibrary.org/works/OL21090070W) — Ammon and Erdmenger | 2015 | grad | textbook | [AdS/CFT correspondence](holography-ads-cft.md) |
+| 8 | ⚠️ [String Theory and M-Theory: A Modern Introduction](https://openlibrary.org/works/OL16955668W) — Becker et al. | 2007 | grad | textbook | [String dualities and M-theory (second superstring revolution)](m-theory-and-dualities.md) |
+| 9 | ⚠️ [Gauge/Gravity Duality: Foundations and Applications](https://openlibrary.org/works/OL21090070W) — Ammon and Erdmenger | 2015 | grad | textbook | [AdS/CFT correspondence](holography-ads-cft.md) |
 | 10 | ✅ [The Swampland: Introduction and Review](https://arxiv.org/abs/1903.06239) — Palti | 2019 | grad | survey | [The swampland programme](swampland.md) |
 | 11 | ✅ [Construction of a crossing-symmetric, Regge-behaved amplitude for linearly rising trajectories](https://doi.org/10.1007/BF02824451) — Veneziano | 1968 | research | paper | [Veneziano amplitude and the dual resonance model](dual-resonance-model.md) |
 | 12 | ✅ [Black Holes and Entropy](https://doi.org/10.1103/PhysRevD.7.2333) — Bekenstein | 1973 | research | paper | [Black hole entropy from string microstates](black-hole-microstates.md) |
 | 13 | ✅ [A planar diagram theory for strong interactions](https://doi.org/10.1016/0550-3213%2874%2990154-0) — 't Hooft | 1974 | research | paper | ['t Hooft large-N expansion](large-n-expansion.md) |
-| 14 | [Dual models for non-hadrons](https://doi.org/10.1016/0550-3213%2874%2990010-8) — Scherk and Schwarz | 1974 | research | paper | [String theory](string-theory.md) |
+| 14 | ✅ [Dual models for non-hadrons](https://doi.org/10.1016/0550-3213%2874%2990010-8) — Scherk and Schwarz | 1974 | research | paper | [String theory](string-theory.md) |
 | 15 | ✅ [Anomaly cancellations in supersymmetric D=10 gauge theory and superstring theory](https://doi.org/10.1016/0370-2693%2884%2991565-X) — Green and Schwarz | 1984 | research | paper | [Green-Schwarz anomaly cancellation (first superstring revolution)](green-schwarz-anomaly-cancellation.md) |
 | 16 | ✅ [Vacuum configurations for superstrings](https://doi.org/10.1016/0550-3213%2885%2990602-9) — Candelas et al. | 1985 | research | paper | [Calabi-Yau compactification](calabi-yau-compactification.md) |
 | 17 | ✅ [Dimensional Reduction in Quantum Gravity](https://arxiv.org/abs/gr-qc/9310026) — 't Hooft | 1993 | research | paper | [Holographic principle](holographic-principle.md) |

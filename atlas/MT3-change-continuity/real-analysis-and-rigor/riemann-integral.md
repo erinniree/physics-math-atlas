@@ -34,16 +34,16 @@ Riemann defined it in 1854 to settle which functions have Fourier series, giving
 
 1. **Über die Darstellbarkeit einer Function durch eine trigonometrische Reihe (Habilitationsschrift)**. Riemann, Bernhard, 1854. _Abhandlungen der Königlichen Gesellschaft der Wissenschaften zu Göttingen 13 (published 1867)_. `grad · paper · origin`. [link](https://www.maths.tcd.ie/pub/HistMath/People/Riemann/Papers.html)
    To decide which functions have Fourier series, Riemann first had to say exactly what an integral is: he defines the Riemann integral by sums over finer and finer partitions. This is the integral taught in every calculus course.
-2. **Principles of Mathematical Analysis (3rd ed.)**. Rudin, Walter, 1976. _McGraw-Hill (1st ed. 1953)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0052.05301) · ISBN [9780070542358](https://openlibrary.org/isbn/9780070542358)
+2. 🔒 **Principles of Mathematical Analysis (3rd ed.)**. Rudin, Walter, 1976. _McGraw-Hill (1st ed. 1953)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0052.05301) · ISBN [9780070542358](https://openlibrary.org/isbn/9780070542358)
    'Baby Rudin', the terse, elegant standard of undergraduate real analysis worldwide: real numbers, metric spaces, continuity, series, the Riemann-Stieltjes integral and uniform convergence.
 
 ## SHOULD read/watch
 
-1. **Calculus**. Spivak, Michael, 1967. _W. A. Benjamin (later Publish or Perish)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0159.34302) · ISBN [9780521683852](https://openlibrary.org/isbn/9780521683852)
+1. 🔒 **Calculus**. Spivak, Michael, 1967. _W. A. Benjamin (later Publish or Perish)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0159.34302) · ISBN [9780521683852](https://openlibrary.org/isbn/9780521683852)
    The classic proof-based first course in calculus: it builds everything from the properties of numbers, so the reader learns both how to compute and why the theorems are true. The traditional bridge from school calculus to real analysis.
-2. **A Radical Approach to Lebesgue's Theory of Integration**. Bressoud, David M., 2008. _Cambridge University Press / MAA_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL14861746W) · ISBN [9780521711838](https://openlibrary.org/isbn/9780521711838)
+2. ⚠️ **A Radical Approach to Lebesgue's Theory of Integration**. Bressoud, David M., 2008. _Cambridge University Press / MAA_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL14861746W) · ISBN [9780521711838](https://openlibrary.org/isbn/9780521711838)
    A historically motivated introduction to measure and the Lebesgue integral, following the problems from Riemann to Lebesgue that forced the new theory.
-3. **Understanding Analysis (2nd ed.)**. Abbott, Stephen, 2015. _Springer (Undergraduate Texts in Mathematics)_. `undergrad · textbook · textbook`. [DOI 10.1007/978-1-4939-2712-8](https://doi.org/10.1007/978-1-4939-2712-8) · ISBN [9780387215068](https://openlibrary.org/isbn/9780387215068)
+3. ⚠️ **Understanding Analysis (2nd ed.)**. Abbott, Stephen, 2015. _Springer (Undergraduate Texts in Mathematics)_. `undergrad · textbook · textbook`. [DOI 10.1007/978-1-4939-2712-8](https://doi.org/10.1007/978-1-4939-2712-8) · ISBN [9780387215068](https://openlibrary.org/isbn/9780387215068)
    The friendliest rigorous introduction to real analysis: each chapter opens with a puzzle (such as rearranged series or nowhere-differentiable functions) that motivates the definitions.
 4. ✅ **18.100A Real Analysis (Fall 2020)**. Rodriguez, Casey, 2020. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/)
    Full video course on the rigorous foundations of calculus: real numbers, sequences, continuity, derivatives and integrals proved from scratch. This is where students learn to write proofs and see why calculus actually works.

@@ -44,13 +44,13 @@ Spin liquids are expected to host fractionalized excitations and topological ord
    Months after Bednorz-Müller, Anderson proposes that cuprate superconductivity grows out of an RVB spin liquid, a still-debated theory that shaped the field.
 2. ✅ **Anyons in an exactly solved model and beyond**. Kitaev, Alexei Yu., 2006. _Annals of Physics_. `research · paper · origin`. [DOI 10.1016/j.aop.2005.10.005](https://doi.org/10.1016/j.aop.2005.10.005) · [arXiv:cond-mat/0506438](https://arxiv.org/abs/cond-mat/0506438)
    The Kitaev honeycomb model, an exactly solvable spin liquid with anyons; it set off a search for real 'Kitaev materials'.
-3. **Quantum Field Theory of Many-Body Systems**. Wen, Xiao-Gang, 2004. _Oxford University Press_. `research · textbook · textbook`. [link](https://openlibrary.org/isbn/9780198530947) · ISBN [9780198530947](https://openlibrary.org/isbn/9780198530947)
+3. ⚠️ **Quantum Field Theory of Many-Body Systems**. Wen, Xiao-Gang, 2004. _Oxford University Press_. `research · textbook · textbook`. [link](https://openlibrary.org/isbn/9780198530947) · ISBN [9780198530947](https://openlibrary.org/isbn/9780198530947)
    From the inventor of topological order: a field-theory text that goes from basics to topological and string-net order.
-4. **Field Theories of Condensed Matter Physics**. Fradkin, Eduardo, 2013. _Cambridge University Press (2nd ed.)_. `research · textbook · textbook`. [link](https://openlibrary.org/isbn/9780521764445) · ISBN [9780521764445](https://openlibrary.org/isbn/9780521764445)
+4. ⚠️ **Field Theories of Condensed Matter Physics**. Fradkin, Eduardo, 2013. _Cambridge University Press (2nd ed.)_. `research · textbook · textbook`. [link](https://openlibrary.org/isbn/9780521764445) · ISBN [9780521764445](https://openlibrary.org/isbn/9780521764445)
    Advanced field-theory treatment of strongly correlated systems, spin liquids and quantum Hall physics.
 5. **Prof. Leon Balents: "Spin Liquids" (Lecture 1 of 2)**. Balents, Leon, 2020. _YouTube (Princeton Center for Complex Materials)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=CUg-sGeuJA8)
    Lecture by Leon Balents on magnets that never order even at zero temperature, with fractionalised excitations.
-6. **More and Different: Notes from a Thoughtful Curmudgeon**. Anderson, Philip W., 2011. _World Scientific_. `popular · popular-book · learning`. [link](https://openlibrary.org/isbn/9789814350143) · ISBN [9789814350143](https://openlibrary.org/isbn/9789814350143)
+6. ⚠️ **More and Different: Notes from a Thoughtful Curmudgeon**. Anderson, Philip W., 2011. _World Scientific_. `popular · popular-book · learning`. [link](https://openlibrary.org/isbn/9789814350143) · ISBN [9789814350143](https://openlibrary.org/isbn/9789814350143)
    Essays by P. W. Anderson on emergence, localization, spin liquids (RVB) and condensed-matter history.
 
 ---

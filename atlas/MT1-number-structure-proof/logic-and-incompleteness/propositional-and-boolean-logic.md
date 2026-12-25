@@ -36,7 +36,7 @@ _Nothing listed: a starting point._
 
 ## SHOULD read/watch
 
-1. **A Mathematical Introduction to Logic**. Enderton, Herbert B., 1972. _Academic Press_. `undergrad · textbook · textbook`. [link](https://archive.org/details/mathematicalintr00ende) · ISBN [9780122384509](https://openlibrary.org/isbn/9780122384509)
+1. ✅ **A Mathematical Introduction to Logic**. Enderton, Herbert B., 1972. _Academic Press_. `undergrad · textbook · textbook`. [link](https://archive.org/details/mathematicalintr00ende) · ISBN [9780122384509](https://openlibrary.org/isbn/9780122384509)
    The classic undergraduate logic text: propositional and first-order logic, completeness, compactness, and an introduction to incompleteness.
 
 ---

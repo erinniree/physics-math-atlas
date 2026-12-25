@@ -53,7 +53,7 @@ He turned number theory into a modern research field. The little theorem is used
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- ✅ **Men of Mathematics**. Bell, E. T., 1937. _Simon and Schuster_. `popular · popular-book · survey`. [link](https://archive.org/details/menofmathematics0000bell_l0m1) · ISBN [9780671464011](https://openlibrary.org/isbn/9780671464011)
+- ⚠️ **Men of Mathematics**. Bell, E. T., 1937. _Simon and Schuster_. `popular · popular-book · survey`. [link](https://archive.org/details/menofmathematics0000bell_l0m1) · ISBN [9780671464011](https://openlibrary.org/isbn/9780671464011)
 
 </details>
 

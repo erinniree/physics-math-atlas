@@ -40,7 +40,7 @@ Computation answered what three centuries of analysis could not: the solar syste
 
 1. ✅ **Existence of collisional trajectories of Mercury, Mars and Venus with the Earth**. Laskar, Jacques; Gastineau, Mickaël, 2009. _Nature 459, 817-819_. `research · paper · milestone`. [DOI 10.1038/nature08096](https://doi.org/10.1038/nature08096)
    2501 simulations of the full solar system over five billion years: in about one percent Mercury's orbit becomes unstable and it may collide with Venus or the Sun or even disturb Earth; the modern quantitative answer to Laplace's stability question.
-2. **Structure and Interpretation of Classical Mechanics**. Sussman, Gerald Jay; Wisdom, Jack, 2001. _MIT Press (free online)_. `grad · textbook · learning`. [link](https://openlibrary.org/works/OL16797774W) · ISBN [9780262194556](https://openlibrary.org/isbn/9780262194556)
+2. ⚠️ **Structure and Interpretation of Classical Mechanics**. Sussman, Gerald Jay; Wisdom, Jack, 2001. _MIT Press (free online)_. `grad · textbook · learning`. [link](https://openlibrary.org/works/OL16797774W) · ISBN [9780262194556](https://openlibrary.org/isbn/9780262194556)
    Teaches Lagrangian and Hamiltonian mechanics by writing computer programs that compute them, by a computer scientist and the astronomer who showed Pluto's orbit is chaotic.
 3. ✅ **Solar System Dynamics**. Murray, Carl D.; Dermott, Stanley F., 1999. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/cbo9781139174817](https://doi.org/10.1017/cbo9781139174817)
    The standard modern textbook of celestial mechanics: two-body orbits, the restricted three-body problem and Lagrange points, perturbation theory, resonances, tides, rings and chaos.

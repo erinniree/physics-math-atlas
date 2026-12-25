@@ -53,13 +53,13 @@ Grand unification follows the dream of Maxwell and the electroweak theory to its
    Proposed that quarks and leptons are parts of one family, with leptons as a fourth "colour"; one of the two founding grand unification models.
 2. ✅ **Softly broken supersymmetry and SU(5)**. Dimopoulos, Savas; Georgi, Howard, 1981. _Nuclear Physics B_. `research · paper · origin`. [link](https://doi.org/10.1016/0550-3213%2881%2990522-8) · [DOI 10.1016/0550-3213(81)90522-8](https://doi.org/10.1016/0550-3213%2881%2990522-8)
    Wrote down the supersymmetric Standard Model with superpartners near accessible energies, which protects the Higgs mass and makes the three forces' strengths meet at one point.
-3. **Dreams of a Final Theory**. Weinberg, Steven, 1992. _Pantheon_. `popular · popular-book · learning`. [link](https://archive.org/details/dreamsoffinalthe0000wein_k3d8) · ISBN [9780679419235](https://openlibrary.org/isbn/9780679419235)
+3. ✅ **Dreams of a Final Theory**. Weinberg, Steven, 1992. _Pantheon_. `popular · popular-book · learning`. [link](https://archive.org/details/dreamsoffinalthe0000wein_k3d8) · ISBN [9780679419235](https://openlibrary.org/isbn/9780679419235)
    Weinberg's reflection on reductionism, beauty and the search for a final unified theory, written as the Superconducting Super Collider was being cancelled.
 4. ✅ **The Standard Model and Beyond**. Langacker, Paul, 2009. _CRC Press_. `grad · textbook · textbook`. [DOI 10.1201/b12328](https://doi.org/10.1201/b12328)
    A thorough graduate text on the Standard Model and its main extensions (grand unification, neutrino masses, supersymmetry); second edition 2017.
 5. ✅ **Search for proton decay via p -&gt; e+ pi0 and p -&gt; mu+ pi0 in 0.31 megaton-years exposure of the Super-Kamiokande water Cherenkov detector**. Abe, K.; Haga, Y.; Hayato, Y., 2017. _Physical Review D 95_. `research · experiment · critique`. [DOI 10.1103/physrevd.95.012004](https://doi.org/10.1103/physrevd.95.012004)
    The strongest negative result for grand unification: no proton decay seen, so protons live more than about 10 to the 34 years, ruling out the simplest grand unified theory.
-6. **The Lightness of Being: Mass, Ether, and the Unification of Forces**. Wilczek, Frank, 2008. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/lightnessofbeing0000wilc) · ISBN [9780465018956](https://openlibrary.org/isbn/9780465018956)
+6. ✅ **The Lightness of Being: Mass, Ether, and the Unification of Forces**. Wilczek, Frank, 2008. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/lightnessofbeing0000wilc) · ISBN [9780465018956](https://openlibrary.org/isbn/9780465018956)
    A Nobel laureate explains QCD, why most of the mass of ordinary matter is pure energy of quarks and gluons, and the hope of unifying the forces.
 7. ✅ **Gauge unification of fundamental forces**. Salam, Abdus, 1980. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.52.525](https://doi.org/10.1103/revmodphys.52.525)
    Salam's Nobel lecture on gauge unification of the fundamental forces.

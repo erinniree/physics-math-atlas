@@ -45,7 +45,7 @@ These questions mark the edge of the current maps: the Standard Model and genera
 
 ## SHOULD read/watch
 
-1. **The Trouble with Physics: The Rise of String Theory, the Fall of a Science, and What Comes Next**. Smolin, Lee, 2006. _Houghton Mifflin_. `popular · popular-book · critique`. [link](https://archive.org/details/troublewithphysi0000smol_l5h1) · ISBN [9780618551057](https://openlibrary.org/isbn/9780618551057)
+1. ✅ **The Trouble with Physics: The Rise of String Theory, the Fall of a Science, and What Comes Next**. Smolin, Lee, 2006. _Houghton Mifflin_. `popular · popular-book · critique`. [link](https://archive.org/details/troublewithphysi0000smol_l5h1) · ISBN [9780618551057](https://openlibrary.org/isbn/9780618551057)
    A loop-gravity founder argues that string theory has failed to make testable predictions and has narrowed theoretical physics.
 2. ✅ **Pathways to Discovery in Astronomy and Astrophysics for the 2020s (Astro2020 decadal survey)**. National Academies of Sciences, Engineering, and Medicine, 2021. _National Academies Press_. `intro · survey · survey`. [DOI 10.17226/26141](https://doi.org/10.17226/26141)
    The US community consensus on the biggest open questions in astronomy for the 2020s (habitable worlds, the dynamic universe, galaxy origins) and the instruments to answer them.
@@ -53,7 +53,7 @@ These questions mark the edge of the current maps: the Standard Model and genera
    The US particle-physics community plan for the next decade, organised around decoding the quantum realm, revealing the hidden universe (dark matter, dark energy) and exploring new paradigms.
 4. ✅ **Physics in 100 Years**. Wilczek, Frank, 2015. _arXiv (Physics Today 2016)_. `intro · paper · survey`. [link](https://arxiv.org/abs/1503.07735) · [arXiv:1503.07735](https://arxiv.org/abs/1503.07735)
    A Nobel laureate's forecast of the open problems and likely breakthroughs of the next century: unification, quantum engineering, the brain and the cosmos.
-5. **The Road to Reality: A Complete Guide to the Laws of the Universe**. Penrose, Roger, 2004. _Jonathan Cape / Knopf_. `intro · popular-book · learning`. [link](https://archive.org/details/roadtorealitycom00penr_0) · ISBN [9780679454434](https://openlibrary.org/isbn/9780679454434)
+5. ✅ **The Road to Reality: A Complete Guide to the Laws of the Universe**. Penrose, Roger, 2004. _Jonathan Cape / Knopf_. `intro · popular-book · learning`. [link](https://archive.org/details/roadtorealitycom00penr_0) · ISBN [9780679454434](https://openlibrary.org/isbn/9780679454434)
    Penrose's thousand-page tour of all the mathematics behind modern physics, from numbers to spacetime and quantum theory, ending with his own critical views on string theory. Demanding but unique in scope.
 6. ✅ **The Dawn of the Post-Naturalness Era**. Giudice, Gian Francesco, 2017. _arXiv_. `grad · paper · critique`. [link](https://arxiv.org/abs/1710.07663) · [arXiv:1710.07663](https://arxiv.org/abs/1710.07663)
    After the LHC found the Higgs but no other new particles, the CERN theory head argues naturalness may have failed as a guide, marking a turning point in how physicists choose problems.

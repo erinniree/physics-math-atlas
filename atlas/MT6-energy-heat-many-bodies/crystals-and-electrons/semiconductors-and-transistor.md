@@ -47,13 +47,13 @@ The 1947 Bell Labs transistor and Shockley's junction theory launched the inform
    The tunnel diode: electrons quantum-tunnel through a thin p-n junction, the first device based on tunnelling in solids (Nobel 1973).
 3. ✅ **Candela-class high-brightness InGaN/AlGaN double-heterostructure blue-light-emitting diodes**. Nakamura, Shuji; Mukai, Takashi; Senoh, Masayuki, 1994. _Applied Physics Letters_. `grad · paper · origin`. [DOI 10.1063/1.111832](https://doi.org/10.1063/1.111832)
    Bright, efficient blue LEDs, which with phosphors made white LED lighting possible and cut electricity use worldwide.
-4. **Physics of Semiconductor Devices**. Sze, Simon M.; Ng, Kwok K., 1969. _Wiley (3rd ed. 2007)_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780470068328) · ISBN [9780470068328](https://openlibrary.org/isbn/9780470068328)
+4. ⚠️ **Physics of Semiconductor Devices**. Sze, Simon M.; Ng, Kwok K., 1969. _Wiley (3rd ed. 2007)_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780470068328) · ISBN [9780470068328](https://openlibrary.org/isbn/9780470068328)
    The engineering bible of semiconductor devices: diodes, transistors, LEDs and lasers.
-5. **Out of the Crystal Maze: Chapters from the History of Solid-State Physics**. Hoddeson, Lillian; Braun, Ernest; Teichmann, Jürgen et al., 1992. _Oxford University Press_. `undergrad · book · survey`. [link](https://openlibrary.org/isbn/9780195053296) · ISBN [9780195053296](https://openlibrary.org/isbn/9780195053296)
+5. ⚠️ **Out of the Crystal Maze: Chapters from the History of Solid-State Physics**. Hoddeson, Lillian; Braun, Ernest; Teichmann, Jürgen et al., 1992. _Oxford University Press_. `undergrad · book · survey`. [link](https://openlibrary.org/isbn/9780195053296) · ISBN [9780195053296](https://openlibrary.org/isbn/9780195053296)
    The standard scholarly history of solid-state physics from X-ray diffraction to the 1960s.
 6. **Solid State Physics**. Ashcroft, Neil W.; Mermin, N. David, 1976. _Holt, Rinehart and Winston_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780030839931) · ISBN [9780030839931](https://openlibrary.org/isbn/9780030839931)
    The classic graduate text on electrons and atoms in crystals, famous for its clarity and problems; the reference point every later solid-state book is compared with.
-7. **The Oxford Solid State Basics**. Simon, Steven H., 2013. _Oxford University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780199680764) · ISBN [9780199680764](https://openlibrary.org/isbn/9780199680764)
+7. ⚠️ **The Oxford Solid State Basics**. Simon, Steven H., 2013. _Oxford University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780199680764) · ISBN [9780199680764](https://openlibrary.org/isbn/9780199680764)
    A short, friendly modern introduction to solid state physics, born from Oxford lectures; the best first book for a newcomer.
 
 ---

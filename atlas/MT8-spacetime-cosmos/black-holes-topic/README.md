@@ -82,8 +82,8 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
-| 1 | [Black Holes and Time Warps: Einstein's Outrageous Legacy](https://archive.org/details/blackholestimewa0000thor_l6u6) — Thorne | 1994 | popular | popular-book | [Black holes and event horizons](black-holes.md), [Hawking radiation](hawking-radiation.md) |
-| 2 | [The Black Hole War: My Battle with Stephen Hawking to Make the World Safe for Quantum Mechanics](https://archive.org/details/blackholewarmyba0000suss) — Susskind | 2008 | popular | popular-book | [Black-hole information paradox](black-hole-information-paradox.md) |
+| 1 | ✅ [Black Holes and Time Warps: Einstein's Outrageous Legacy](https://archive.org/details/blackholestimewa0000thor_l6u6) — Thorne | 1994 | popular | popular-book | [Black holes and event horizons](black-holes.md), [Hawking radiation](hawking-radiation.md) |
+| 2 | ⚠️ [The Black Hole War: My Battle with Stephen Hawking to Make the World Safe for Quantum Mechanics](https://archive.org/details/blackholewarmyba0000suss) — Susskind | 2008 | popular | popular-book | [Black-hole information paradox](black-hole-information-paradox.md) |
 | 3 | [Gravity: An Introduction to Einstein's General Relativity](https://openlibrary.org/isbn/9780805386622) — Hartle | 2003 | undergrad | textbook | [Schwarzschild solution](schwarzschild-solution.md) |
 | 4 | ⚠️ [Über das Gravitationsfeld eines Massenpunktes nach der Einsteinschen Theorie](https://articles.adsabs.harvard.edu/pdf/1916SPAW.......189S) — Schwarzschild | 1916 | grad | paper | [Schwarzschild solution](schwarzschild-solution.md) |
 | 5 | ✅ [On Continued Gravitational Contraction](https://doi.org/10.1103/PhysRev.56.455) — Oppenheimer and Snyder | 1939 | grad | paper | [Black holes and event horizons](black-holes.md) |

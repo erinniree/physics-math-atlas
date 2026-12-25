@@ -45,7 +45,7 @@ It was the first claim that radiation, not just its emission, is quantised, and 
    Introduces spontaneous and stimulated emission (the A and B coefficients) and gives the photon momentum; the theoretical root of the laser and of quantum probabilities in emission.
 3. ✅ **Einstein and the quantum theory**. Pais, Abraham, 1979. _Reviews of Modern Physics 51(4), 863-914_. `grad · survey · survey`. [DOI 10.1103/revmodphys.51.863](https://doi.org/10.1103/revmodphys.51.863)
    A readable historical review of Einstein's many quantum contributions (light quanta, specific heats, stimulated emission, Bose-Einstein statistics, EPR) by his biographer.
-4. **The Nobel Prize in Physics 1921 (Einstein)**. Nobel Foundation, 1921. _NobelPrize.org_. `popular · encyclopedia · milestone`. [link](https://www.nobelprize.org/prizes/physics/1921/summary/)
+4. ⚠️ **The Nobel Prize in Physics 1921 (Einstein)**. Nobel Foundation, 1921. _NobelPrize.org_. `popular · encyclopedia · milestone`. [link](https://www.nobelprize.org/prizes/physics/1921/summary/)
    Einstein's prize was awarded for 'his discovery of the law of the photoelectric effect', not for relativity; the prize pages explain the light-quantum idea simply.
 5. **Photoelectric Effect Explained**. Perimeter Institute for Theoretical Physics, 2023. _YouTube (Perimeter Institute for Theoretical Physics)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=jWbwDTPju-M)
    Perimeter Institute explainer of why light ejects electrons only above a threshold frequency, and Einstein's light-quantum explanation.
@@ -54,7 +54,7 @@ It was the first claim that radiation, not just its emission, is quantised, and 
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **Albert Einstein - Facts**. Royal Swedish Academy of Sciences, 1921. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1921/einstein/facts/)
+- ⚠️ **Albert Einstein - Facts**. Royal Swedish Academy of Sciences, 1921. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1921/einstein/facts/)
 
 </details>
 

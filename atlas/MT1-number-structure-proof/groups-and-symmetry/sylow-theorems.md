@@ -37,7 +37,7 @@ Sylow's 1872 theorems are the first tool for taking a finite group apart by look
 
 1. **Visual Group Theory**. Carter, Nathan C., 2009. _Mathematical Association of America_. `intro · textbook · learning`. [link](https://openlibrary.org/works/OL16132145W) · ISBN [9780883857571](https://openlibrary.org/isbn/9780883857571)
    Teaches groups through pictures (Cayley diagrams, multiplication tables) all the way to Sylow theorems and Galois theory; ideal for a non-specialist.
-2. **Groups and Symmetry**. Armstrong, M. A., 1988. _Springer (Undergraduate Texts in Mathematics)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL4986638W)
+2. ⚠️ **Groups and Symmetry**. Armstrong, M. A., 1988. _Springer (Undergraduate Texts in Mathematics)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL4986638W)
    Introduces groups through the symmetries of geometric objects (polyhedra, wallpaper patterns), ending with Sylow theorems and finite rotation groups.
 3. ✅ **18.701 Algebra I (Fall 2010)**. Artin, Michael, 2010. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/18-701-algebra-i-fall-2010/)
    Michael Artin's undergraduate abstract algebra course on groups, symmetry and linear algebra, following his textbook Algebra.

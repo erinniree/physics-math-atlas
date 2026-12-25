@@ -35,14 +35,14 @@ It captures exactly what can be computed by any step-by-step procedure and is th
    Turing describes an imaginary machine that captures everything a human calculator can do, a universal machine that can simulate any other, and proves no machine can decide every mathematical question. It founded computer science.
 2. **The Annotated Turing**. Petzold, Charles, 2008. _Wiley_. `intro · popular-book · learning`
    Turing’s 1936 paper reproduced line by line with patient explanations for readers without a logic background.
-3. **Introduction to the Theory of Computation**. Sipser, Michael, 1996. _PWS Publishing; later Cengage_. `undergrad · textbook · textbook`. [link](https://archive.org/details/introductiontoth00sips) · ISBN [9780534947286](https://openlibrary.org/isbn/9780534947286)
+3. ✅ **Introduction to the Theory of Computation**. Sipser, Michael, 1996. _PWS Publishing; later Cengage_. `undergrad · textbook · textbook`. [link](https://archive.org/details/introductiontoth00sips) · ISBN [9780534947286](https://openlibrary.org/isbn/9780534947286)
    The most widely used undergraduate text on automata, Turing machines, decidability and complexity, famous for clear proof ideas before each proof.
 
 ## SHOULD read/watch
 
 1. ✅ **Turing Machines**. Stanford Encyclopedia of Philosophy, 2018. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/turing-machine/)
    Turing’s machine model, the universal machine and the halting problem, with history.
-2. **Alan Turing: The Enigma**. Hodges, Andrew, 1983. _Burnett Books / Simon and Schuster_. `popular · popular-book · survey`. [link](https://archive.org/details/alanturingenigma00hodg) · ISBN [9780671492076](https://openlibrary.org/isbn/9780671492076)
+2. ⚠️ **Alan Turing: The Enigma**. Hodges, Andrew, 1983. _Burnett Books / Simon and Schuster_. `popular · popular-book · survey`. [link](https://archive.org/details/alanturingenigma00hodg) · ISBN [9780671492076](https://openlibrary.org/isbn/9780671492076)
    The definitive biography of Turing, explaining his work on computability, codebreaking and the foundations of computer science.
 3. **The Universal Computer: The Road from Leibniz to Turing (Engines of Logic)**. Davis, Martin, 2000. _W. W. Norton_. `popular · popular-book · learning`
    A logician tells the story from Leibniz’s dream of a calculus of reasoning through Boole, Frege, Cantor, Hilbert and Gödel to Turing and the computer.

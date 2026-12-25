@@ -69,15 +69,15 @@ Proof is what separates mathematics from every other science: once proved, a the
    Best-selling story of the 358-year quest from Fermat's margin note to Wiles's proof, explaining modularity and the Frey-Ribet link in plain language.
 7. ✅ **The Princeton Companion to Mathematics**. Gowers, Timothy; Barrow-Green, June; Leader, Imre, 2008. _Princeton University Press_. `undergrad · encyclopedia · survey`. [link](https://zbmath.org/5356592) · [DOI 10.1515/9781400830398](https://doi.org/10.1515/9781400830398) · ISBN [9780691118802](https://openlibrary.org/isbn/9780691118802)
    A one-volume encyclopedia of modern mathematics by leading mathematicians, with clear articles on geometry, topology, manifolds, knots, Ricci flow and their history. The best single map of the whole subject for a serious amateur.
-8. **Euclid's Elements (online interactive edition)**. Joyce, David E., 1996. _Clark University_. `intro · historical-text · learning`. [link](https://mathcs.clarku.edu/~djoyce/java/elements/elements.html)
+8. 🔗 **Euclid's Elements (online interactive edition)**. Joyce, David E., 1996. _Clark University_. `intro · historical-text · learning`. [link](https://mathcs.clarku.edu/~djoyce/java/elements/elements.html)
    A free, complete web edition of all 13 books of the Elements, close to Heath's translation but more readable, with every figure interactive and short guides to each proposition. The easiest way for a modern reader to actually read Euclid.
-9. **Calculus**. Spivak, Michael, 1967. _W. A. Benjamin (later Publish or Perish)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0159.34302) · ISBN [9780521683852](https://openlibrary.org/isbn/9780521683852)
+9. 🔒 **Calculus**. Spivak, Michael, 1967. _W. A. Benjamin (later Publish or Perish)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0159.34302) · ISBN [9780521683852](https://openlibrary.org/isbn/9780521683852)
    The classic proof-based first course in calculus: it builds everything from the properties of numbers, so the reader learns both how to compute and why the theorems are true. The traditional bridge from school calculus to real analysis.
-10. **Understanding Analysis (2nd ed.)**. Abbott, Stephen, 2015. _Springer (Undergraduate Texts in Mathematics)_. `undergrad · textbook · textbook`. [DOI 10.1007/978-1-4939-2712-8](https://doi.org/10.1007/978-1-4939-2712-8) · ISBN [9780387215068](https://openlibrary.org/isbn/9780387215068)
+10. ⚠️ **Understanding Analysis (2nd ed.)**. Abbott, Stephen, 2015. _Springer (Undergraduate Texts in Mathematics)_. `undergrad · textbook · textbook`. [DOI 10.1007/978-1-4939-2712-8](https://doi.org/10.1007/978-1-4939-2712-8) · ISBN [9780387215068](https://openlibrary.org/isbn/9780387215068)
    The friendliest rigorous introduction to real analysis: each chapter opens with a puzzle (such as rearranged series or nowhere-differentiable functions) that motivates the definitions.
 11. ✅ **18.100A Real Analysis (Fall 2020)**. Rodriguez, Casey, 2020. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/)
    Full video course on the rigorous foundations of calculus: real numbers, sequences, continuity, derivatives and integrals proved from scratch. This is where students learn to write proofs and see why calculus actually works.
-12. **Analysis I**. Tao, Terence, 2006. _Hindustan Book Agency; later Springer_. `undergrad · textbook · textbook`. [link](https://archive.org/details/analysisi03edtaot) · ISBN [9789380250649](https://openlibrary.org/isbn/9789380250649)
+12. ⚠️ **Analysis I**. Tao, Terence, 2006. _Hindustan Book Agency; later Springer_. `undergrad · textbook · textbook`. [link](https://archive.org/details/analysisi03edtaot) · ISBN [9789380250649](https://openlibrary.org/isbn/9789380250649)
    Tao builds the numbers and calculus from scratch, from the natural numbers upward, as a training in rigorous thinking.
 13. ✅ **6.042J Mathematics for Computer Science (Fall 2010)**. Leighton, Tom; Dijk, Marten van, 2010. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/)
    An introduction to proofs, counting, number theory, graphs and discrete probability, with a free textbook. A friendly route into proof-based mathematics for people coming from computing.
@@ -87,29 +87,29 @@ Proof is what separates mathematics from every other science: once proved, a the
    Brady Haran's interviews with mathematicians on numbers, primes and famous problems; a gateway to the culture of mathematics.
 16. 🔗 **The Map of Mathematics / The Map of Physics**. Walliman, Dominic, 2017. _Domain of Science (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/@DomainofScience)
    Dominic Walliman's short animated maps showing how all branches of mathematics and physics fit together: exactly the big-picture view this atlas aims at.
-17. **Mathematics: A Very Short Introduction**. Gowers, Timothy, 2002. _Oxford University Press_. `popular · popular-book · learning`. [link](https://academic.oup.com/book/473/chapter/135248948) · ISBN [9780192853615](https://openlibrary.org/isbn/9780192853615)
+17. 🔒 **Mathematics: A Very Short Introduction**. Gowers, Timothy, 2002. _Oxford University Press_. `popular · popular-book · learning`. [link](https://academic.oup.com/book/473/chapter/135248948) · ISBN [9780192853615](https://openlibrary.org/isbn/9780192853615)
    Fields medallist Tim Gowers explains in 150 pages what mathematicians actually do: abstraction, proof, infinity and dimension.
-18. ✅ **The Mathematical Experience**. Davis, Philip J.; Hersh, Reuben, 1981. _Birkhauser_. `popular · popular-book · learning`. [link](https://archive.org/details/mathematicalexpe00davi) · ISBN [9780395321317](https://openlibrary.org/isbn/9780395321317)
+18. ⚠️ **The Mathematical Experience**. Davis, Philip J.; Hersh, Reuben, 1981. _Birkhauser_. `popular · popular-book · learning`. [link](https://archive.org/details/mathematicalexpe00davi) · ISBN [9780395321317](https://openlibrary.org/isbn/9780395321317)
    Award-winning essays on the nature, history and philosophy of mathematics: what proof is, why mathematics feels discovered, and how mathematicians work.
 19. ✅ **A Mathematician's Apology**. Hardy, G. H., 1940. _Cambridge University Press_. `popular · popular-book · learning`. [link](https://archive.org/details/dli.ernet.509680)
    Hardy's defence of pure mathematics as an art judged by beauty and seriousness; the most famous account of what drives a mathematician.
-20. **Philosophy of Mathematics (SEP entry)**. Horsten, Leon, 2007. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/philosophy-mathematics/)
+20. ✅ **Philosophy of Mathematics (SEP entry)**. Horsten, Leon, 2007. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/philosophy-mathematics/)
    The standard free survey of logicism, formalism, intuitionism, platonism, structuralism and the applicability of mathematics.
 21. ⚠️ **Book of Proof**. Hammack, Richard, 2009. _Virginia Commonwealth University (free online)_. `intro · textbook · learning`. [link](https://www.people.vcu.edu/~rhammack/BookOfProof/)
    A free, gentle introduction to sets, logic and proof techniques, an alternative to Velleman.
 22. ✅ **Career advice (essays on learning and doing mathematics)**. Tao, Terence, 2007. _What's new (blog)_. `intro · lecture-notes · learning`. [link](https://terrytao.wordpress.com/career-advice/)
    Terence Tao's collection of short essays on how to learn and do mathematics: work hard, learn other fields, use the wastebasket, and why rigour is a stage, not the goal.
-23. **The Shaping of Deduction in Greek Mathematics: A Study in Cognitive History**. Netz, Reviel, 1999. _Cambridge University Press_. `research · book · survey`. [link](https://openlibrary.org/works/OL1886648W) · ISBN [9780521541206](https://openlibrary.org/isbn/9780521541206)
+23. ⚠️ **The Shaping of Deduction in Greek Mathematics: A Study in Cognitive History**. Netz, Reviel, 1999. _Cambridge University Press_. `research · book · survey`. [link](https://openlibrary.org/works/OL1886648W) · ISBN [9780521541206](https://openlibrary.org/isbn/9780521541206)
    Explains how Greek mathematicians made deductive proof work in practice, through lettered diagrams and a fixed formulaic language; the key modern study of how the idea of proof was born.
 
 <details><summary>Also worth a look (COULD)</summary>
 
 - **A Mathematician's Lament**. Lockhart, Paul, 2009. _Bellevue Literary Press_. `popular · popular-book · critique`
-- **Is God a Mathematician?**. Livio, Mario, 2009. _Simon and Schuster_. `popular · popular-book · learning`. [link](https://archive.org/details/isgodmathematici0000livi) · ISBN [9780743294058](https://openlibrary.org/isbn/9780743294058)
-- **How Not to Be Wrong: The Power of Mathematical Thinking**. Ellenberg, Jordan, 2014. _Penguin Press_. `popular · popular-book · learning`. [link](https://archive.org/details/hownottobewrongp0000elle_e9m3) · ISBN [9780143127536](https://openlibrary.org/isbn/9780143127536)
+- ⚠️ **Is God a Mathematician?**. Livio, Mario, 2009. _Simon and Schuster_. `popular · popular-book · learning`. [link](https://archive.org/details/isgodmathematici0000livi) · ISBN [9780743294058](https://openlibrary.org/isbn/9780743294058)
+- ⚠️ **How Not to Be Wrong: The Power of Mathematical Thinking**. Ellenberg, Jordan, 2014. _Penguin Press_. `popular · popular-book · learning`. [link](https://archive.org/details/hownottobewrongp0000elle_e9m3) · ISBN [9780143127536](https://openlibrary.org/isbn/9780143127536)
 - ✅ **The First Six Books of the Elements of Euclid, in which Coloured Diagrams and Symbols are Used**. Byrne, Oliver; Euclid, 1847. _William Pickering, London_. `intro · historical-text · learning`. [link](https://archive.org/details/firstsixbooksel00byrn)
 - ✅ **The Elements of Euclid for the Use of Schools and Colleges**. Todhunter, Isaac, 1862. _Macmillan_. `intro · textbook · learning`. [link](https://archive.org/details/elementsofeuclid1903eucl)
-- **Introduction to Mathematical Thinking (Coursera)**. Devlin, Keith, 2012. _Stanford University / Coursera_. `intro · course · learning`. [link](https://www.coursera.org/learn/mathematical-thinking)
+- ⚠️ **Introduction to Mathematical Thinking (Coursera)**. Devlin, Keith, 2012. _Stanford University / Coursera_. `intro · course · learning`. [link](https://www.coursera.org/learn/mathematical-thinking)
 - ✅ **Summer of Math Exposition (SoME)**. Sanderson, Grant, 2021. _3Blue1Brown community contest_. `intro · video · learning`. [link](https://some.3b1b.co/)
 - ✅ **Lean prover and Mathlib (Lean community)**. Lean community, 2017. _leanprover-community_. `undergrad · software · learning`. [link](https://leanprover-community.github.io/)
 

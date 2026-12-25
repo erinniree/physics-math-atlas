@@ -43,7 +43,7 @@ Created in 1936 by Church, Turing, Kleene and Post to answer Hilbert’s questio
 
 1. ✅ **On Computable Numbers, with an Application to the Entscheidungsproblem**. Turing, Alan M., 1936. _Proceedings of the London Mathematical Society s2-42_. `research · paper · origin`. [DOI 10.1112/plms/s2-42.1.230](https://doi.org/10.1112/plms/s2-42.1.230)
    Turing describes an imaginary machine that captures everything a human calculator can do, a universal machine that can simulate any other, and proves no machine can decide every mathematical question. It founded computer science.
-2. **Introduction to the Theory of Computation**. Sipser, Michael, 1996. _PWS Publishing; later Cengage_. `undergrad · textbook · textbook`. [link](https://archive.org/details/introductiontoth00sips) · ISBN [9780534947286](https://openlibrary.org/isbn/9780534947286)
+2. ✅ **Introduction to the Theory of Computation**. Sipser, Michael, 1996. _PWS Publishing; later Cengage_. `undergrad · textbook · textbook`. [link](https://archive.org/details/introductiontoth00sips) · ISBN [9780534947286](https://openlibrary.org/isbn/9780534947286)
    The most widely used undergraduate text on automata, Turing machines, decidability and complexity, famous for clear proof ideas before each proof.
 3. ✅ **Sets, Logic, Computation: An Open Introduction to Metalogic**. Zach, Richard; Open Logic Project, 2017. _Open Logic Project (free, CC BY)_. `undergrad · textbook · learning`. [link](https://slc.openlogicproject.org)
    A free, regularly updated undergraduate textbook covering sets, first-order logic, completeness, Turing machines and incompleteness: the whole core of this sub-domain in one open book.
@@ -70,7 +70,7 @@ Created in 1936 by Church, Turing, Kleene and Post to answer Hilbert’s questio
    Turing’s Princeton thesis: tries to escape incompleteness by adding consistency statements again and again, and introduces oracle machines, the basis of relative computability.
 10. ✅ **The Church-Turing Thesis**. Stanford Encyclopedia of Philosophy, 1997. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/church-turing/)
    What the thesis says, what it does not say, and the evidence for it.
-11. **A Mathematical Introduction to Logic**. Enderton, Herbert B., 1972. _Academic Press_. `undergrad · textbook · textbook`. [link](https://archive.org/details/mathematicalintr00ende) · ISBN [9780122384509](https://openlibrary.org/isbn/9780122384509)
+11. ✅ **A Mathematical Introduction to Logic**. Enderton, Herbert B., 1972. _Academic Press_. `undergrad · textbook · textbook`. [link](https://archive.org/details/mathematicalintr00ende) · ISBN [9780122384509](https://openlibrary.org/isbn/9780122384509)
    The classic undergraduate logic text: propositional and first-order logic, completeness, compactness, and an introduction to incompleteness.
 12. 🔒 **Gödel, Escher, Bach: An Eternal Golden Braid**. Hofstadter, Douglas R., 1979. _Basic Books_. `popular · popular-book · learning`. [link](https://www.pulitzer.org/winners/douglas-r-hofstadter) · ISBN [9780465026562](https://openlibrary.org/isbn/9780465026562)
    Pulitzer-winning exploration of self-reference in Gödel, Escher’s art and Bach’s music, and what it might say about minds. Teaches formal systems through games and dialogues.
@@ -93,7 +93,7 @@ Created in 1936 by Church, Turing, Kleene and Post to answer Hilbert’s questio
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **Alan Turing: The Enigma**. Hodges, Andrew, 1983. _Burnett Books / Simon and Schuster_. `popular · popular-book · survey`. [link](https://archive.org/details/alanturingenigma00hodg) · ISBN [9780671492076](https://openlibrary.org/isbn/9780671492076)
+- ⚠️ **Alan Turing: The Enigma**. Hodges, Andrew, 1983. _Burnett Books / Simon and Schuster_. `popular · popular-book · survey`. [link](https://archive.org/details/alanturingenigma00hodg) · ISBN [9780671492076](https://openlibrary.org/isbn/9780671492076)
 
 </details>
 

@@ -41,7 +41,7 @@ It turned a numerical coincidence into a structural theorem-to-be, linking algeb
    The standard introduction to derived categories of coherent sheaves, the algebraic side of homological mirror symmetry.
 2. **Fukaya Categories and Picard-Lefschetz Theory**. Seidel, Paul, 2008. _European Mathematical Society (Zurich Lectures in Advanced Mathematics)_. `research · book · textbook`
    Constructs Fukaya categories, the symplectic side of homological mirror symmetry, by algebraic methods.
-3. **Derived categories for the working mathematician**. Thomas, R. P., 2000. _arXiv_. `grad · lecture-notes · learning`. [link](https://arxiv.org/abs/math/0001045) · [arXiv:math/0001045](https://arxiv.org/abs/math/0001045)
+3. ✅ **Derived categories for the working mathematician**. Thomas, R. P., 2000. _arXiv_. `grad · lecture-notes · learning`. [link](https://arxiv.org/abs/math/0001045) · [arXiv:math/0001045](https://arxiv.org/abs/math/0001045)
    A short, informal introduction to derived categories, from abelian categories of sheaves and chain complexes to why they appear in mirror symmetry.
 4. **Enumerative Geometry and String Theory**. Katz, Sheldon, 2006. _American Mathematical Society (Student Mathematical Library 32)_. `undergrad · textbook · textbook`
    An undergraduate-level book that starts with counting lines meeting other lines (Schubert calculus) and leads to Gromov-Witten invariants and mirror symmetry from string theory.

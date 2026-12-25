@@ -48,7 +48,7 @@ After 2000 years of failed attempts to prove the parallel postulate, Gauss, Boly
 
 ## SHOULD read/watch
 
-1. 🔒 **Saggio di interpretazione della geometria non-euclidea (Essay on the interpretation of non-Euclidean geometry)**. Beltrami, Eugenio, 1868. _Giornale di Matematiche 6, 285-315_. `undergrad · historical-text · origin`. [link](https://zbmath.org/2723120)
+1. ⚠️ **Saggio di interpretazione della geometria non-euclidea (Essay on the interpretation of non-Euclidean geometry)**. Beltrami, Eugenio, 1868. _Giornale di Matematiche 6, 285-315_. `undergrad · historical-text · origin`. [link](https://zbmath.org/2723120)
    Beltrami showed hyperbolic geometry is realised on surfaces of constant negative curvature (like the pseudosphere) and built the first models of the hyperbolic plane. This proved it is exactly as consistent as Euclidean geometry, ending doubts about its legitimacy.
 2. 🔗 **Non-Euclidean Geometry: A Critical and Historical Study of its Development (trans. H. S. Carslaw)**. Bonola, Roberto, 1912. _Open Court, Chicago (Dover 1955 with Halsted's Bolyai and Lobachevsky translations)_. `undergrad · book · survey`. [link](https://www.archive.org/download/noneuclideangeom00bonorich/noneuclideangeom00bonorich_bw.pdf)
    The classic history of the parallel postulate from the Greeks to Riemann, with the Dover edition reprinting the founding texts of Bolyai and Lobachevsky. Still the best one-volume source on how non-Euclidean geometry was discovered.
@@ -64,19 +64,19 @@ After 2000 years of failed attempts to prove the parallel postulate, Gauss, Boly
    Thurston's own intuitive introduction to the eight geometries, hyperbolic geometry, orbifolds and how geometric structures live on 3-manifolds. Builds geometric intuition rather than formalism.
 8. ✅ **A comparative review of recent researches in geometry (Erlangen Programme, English translation of the 1872 Vergleichende Betrachtungen)**. Klein, Felix, 1893. _Bulletin of the New York Mathematical Society 2(10)_. `undergrad · historical-text · origin`. [DOI 10.1090/s0002-9904-1893-00147-x](https://doi.org/10.1090/s0002-9904-1893-00147-x) · [arXiv:0807.3161](https://arxiv.org/abs/0807.3161)
    Klein proposed that a geometry is defined by its group of symmetries: Euclidean geometry studies what rigid motions preserve, projective geometry what projections preserve, and so on. This organised the zoo of 19th-century geometries into one family and made symmetry groups the central idea of geometry and later of physics.
-9. 🔒 **Introduction to Geometry**. Coxeter, H. S. M., 1961. _John Wiley and Sons (2nd ed. 1969)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/3155900)
+9. ⚠️ **Introduction to Geometry**. Coxeter, H. S. M., 1961. _John Wiley and Sons (2nd ed. 1969)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/3155900)
    A wide-ranging tour of classical geometry (triangles, symmetry groups, tilings, polyhedra, projective, affine and hyperbolic geometry) by the 20th century's great classical geometer. A rich source of beautiful geometry beyond school.
 10. 🔒 **Geometry: Euclid and Beyond**. Hartshorne, Robin, 2000. _Springer, Undergraduate Texts in Mathematics_. `undergrad · textbook · textbook`. [link](https://zbmath.org/1461211) · ISBN [9780387986500](https://openlibrary.org/isbn/9780387986500)
    Reads Euclid's Elements closely, then rebuilds it with Hilbert's axioms and explores constructions, area, polyhedra and non-Euclidean geometry. The best modern companion to reading Euclid seriously.
-11. **Geometry and the Imagination (Anschauliche Geometrie)**. Hilbert, David; Cohn-Vossen, Stephan, 1932. _Springer; English translation Chelsea 1952_. `undergrad · book · learning`. [link](https://archive.org/details/geometryimaginat00davi_0) · ISBN [9780828400879](https://openlibrary.org/isbn/9780828400879)
+11. ⚠️ **Geometry and the Imagination (Anschauliche Geometrie)**. Hilbert, David; Cohn-Vossen, Stephan, 1932. _Springer; English translation Chelsea 1952_. `undergrad · book · learning`. [link](https://archive.org/details/geometryimaginat00davi_0) · ISBN [9780828400879](https://openlibrary.org/isbn/9780828400879)
    Hilbert's tour of geometry through pictures and intuition rather than formulas: conics, lattices, crystal symmetry, curvature, polyhedra and topology of surfaces. A classic invitation to geometry for any curious reader.
-12. ✅ **Mathematical Thought from Ancient to Modern Times**. Kline, Morris, 1972. _Oxford University Press_. `intro · book · survey`. [link](https://openlibrary.org/works/OL1947921W) · ISBN [9780195061352](https://openlibrary.org/isbn/9780195061352)
+12. **Mathematical Thought from Ancient to Modern Times**. Kline, Morris, 1972. _Oxford University Press_. `intro · book · survey`. [link](https://openlibrary.org/works/OL1947921W) · ISBN [9780195061352](https://openlibrary.org/isbn/9780195061352)
    A comprehensive one-author history of mathematics with long chapters on the calculus, series, differential equations, complex functions and the rigorization of analysis.
-13. **Visual Complex Analysis**. Needham, Tristan, 1997. _Clarendon Press, Oxford_. `undergrad · textbook · learning`. [link](https://zbmath.org/?q=an%3A0893.30001) · ISBN [9780198534471](https://openlibrary.org/isbn/9780198534471)
+13. 🔒 **Visual Complex Analysis**. Needham, Tristan, 1997. _Clarendon Press, Oxford_. `undergrad · textbook · learning`. [link](https://zbmath.org/?q=an%3A0893.30001) · ISBN [9780198534471](https://openlibrary.org/isbn/9780198534471)
    Explains complex analysis almost entirely through pictures and geometric arguments in the spirit of Newton; the best book for building intuition about why complex functions behave as they do.
-14. **Mathematics: A Very Short Introduction**. Gowers, Timothy, 2002. _Oxford University Press_. `popular · popular-book · learning`. [link](https://academic.oup.com/book/473/chapter/135248948) · ISBN [9780192853615](https://openlibrary.org/isbn/9780192853615)
+14. 🔒 **Mathematics: A Very Short Introduction**. Gowers, Timothy, 2002. _Oxford University Press_. `popular · popular-book · learning`. [link](https://academic.oup.com/book/473/chapter/135248948) · ISBN [9780192853615](https://openlibrary.org/isbn/9780192853615)
    Fields medallist Tim Gowers explains in 150 pages what mathematicians actually do: abstraction, proof, infinity and dimension.
-15. **Mathematics: The Loss of Certainty**. Kline, Morris, 1980. _Oxford University Press_. `popular · popular-book · critique`. [link](https://archive.org/details/mathematicslosso0000klin_z0t5) · ISBN [9780195027549](https://openlibrary.org/isbn/9780195027549)
+15. ⚠️ **Mathematics: The Loss of Certainty**. Kline, Morris, 1980. _Oxford University Press_. `popular · popular-book · critique`. [link](https://archive.org/details/mathematicslosso0000klin_z0t5) · ISBN [9780195027549](https://openlibrary.org/isbn/9780195027549)
    How non-Euclidean geometry, the paradoxes of set theory and Godel's theorems destroyed the belief that mathematics is absolutely certain.
 16. ✅ **MacTutor History of Mathematics: Omar Khayyam**. O'Connor, John J.; Robertson, Edmund F., 1999. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Khayyam/)
    Khayyam's geometric solution of cubics by intersecting conics and his study of Euclid's parallel postulate.
@@ -84,7 +84,7 @@ After 2000 years of failed attempts to prove the parallel postulate, Gauss, Boly
 <details><summary>Also worth a look (COULD)</summary>
 
 - **Euclid's Window: The Story of Geometry from Parallel Lines to Hyperspace**. Mlodinow, Leonard, 2001. _Free Press_. `popular · popular-book · learning`
-- **Is God a Mathematician?**. Livio, Mario, 2009. _Simon and Schuster_. `popular · popular-book · learning`. [link](https://archive.org/details/isgodmathematici0000livi) · ISBN [9780743294058](https://openlibrary.org/isbn/9780743294058)
+- ⚠️ **Is God a Mathematician?**. Livio, Mario, 2009. _Simon and Schuster_. `popular · popular-book · learning`. [link](https://archive.org/details/isgodmathematici0000livi) · ISBN [9780743294058](https://openlibrary.org/isbn/9780743294058)
 
 </details>
 

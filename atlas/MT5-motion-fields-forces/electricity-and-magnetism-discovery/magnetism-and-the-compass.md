@@ -39,7 +39,7 @@ _Nothing listed: a starting point._
 
 1. **A History of the Theories of Aether and Electricity**. Whittaker, Edmund T., 1910. _Longmans, Green (enlarged 2 vols. 1951-1953)_. `grad · book · survey`. [link](https://openlibrary.org/works/OL1317804W)
    The classic, detailed history of electricity, magnetism and optics from Descartes to the electron and relativity; still the standard reference (its later volume's treatment of Einstein is famously controversial).
-2. **Electricity and Magnetism (3rd ed., with D. J. Morin)**. Purcell, Edward M.; Morin, David J., 2013. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL5602040W) · ISBN [9781107014022](https://openlibrary.org/isbn/9781107014022)
+2. ⚠️ **Electricity and Magnetism (3rd ed., with D. J. Morin)**. Purcell, Edward M.; Morin, David J., 2013. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL5602040W) · ISBN [9781107014022](https://openlibrary.org/isbn/9781107014022)
    Berkeley Physics Course volume 2: introduces magnetism as a consequence of relativity applied to electric charges, a beautiful physical insight; ideal for strong first-year students.
 
 ---

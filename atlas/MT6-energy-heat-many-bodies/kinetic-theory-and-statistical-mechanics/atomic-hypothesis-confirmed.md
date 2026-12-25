@@ -36,7 +36,7 @@ It settled a century-long argument (Mach and Ostwald doubted atoms) in favour of
 
 ## SHOULD read/watch
 
-1. **Ludwig Boltzmann: The Man Who Trusted Atoms**. Cercignani, Carlo, 1998. _Oxford University Press_. `undergrad · popular-book · survey`. [link](https://archive.org/details/ludwigboltzmannm0000cerc) · ISBN [9780198501541](https://openlibrary.org/isbn/9780198501541)
+1. ⚠️ **Ludwig Boltzmann: The Man Who Trusted Atoms**. Cercignani, Carlo, 1998. _Oxford University Press_. `undergrad · popular-book · survey`. [link](https://archive.org/details/ludwigboltzmannm0000cerc) · ISBN [9780198501541](https://openlibrary.org/isbn/9780198501541)
    A scientific biography of Boltzmann explaining how he linked entropy to the counting of atomic arrangements.
 2. **The Kind of Motion We Call Heat: A History of the Kinetic Theory of Gases in the 19th Century**. Brush, Stephen G., 1976. _North-Holland_. `undergrad · book · survey`
    The standard history of kinetic theory and statistical mechanics from Bernoulli to Boltzmann.

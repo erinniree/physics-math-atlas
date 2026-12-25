@@ -50,7 +50,7 @@ It is the link between length and area that makes distance measurable, and it is
    Argues for a common Neolithic source of the Pythagorean theorem and related algebra found in Babylon, India, China and Greece; influential and debated.
 4. ✅ **Stanford Encyclopedia of Philosophy: Pythagoreanism**. Huffman, Carl, 2006. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/pythagoreanism/)
    What is and is not known about Pythagorean number philosophy and mathematics, including the incommensurability story.
-5. ⚠️ **MathHistory: A course in the History of Mathematics (YouTube lecture series)**. Wildberger, N. J., 2011. _UNSW / YouTube_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=dW8Cy6WrO94)
+5. **MathHistory: A course in the History of Mathematics (YouTube lecture series)**. Wildberger, N. J., 2011. _UNSW / YouTube_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=dW8Cy6WrO94)
    About 40 university lectures that follow Stillwell's Mathematics and Its History, working through the actual mathematics of Pythagoras, Greek infinity, Asian number theory, cubic equations, analytic geometry and mechanics; idiosyncratic views in places.
 6. 🔗 **On the Sulvasutras**. Thibaut, George, 1875. _Journal of the Asiatic Society of Bengal_. `research · historical-text · origin`. [link](https://archive.org/details/biostor-281230)
    The first Western study and partial translation of the Sulba Sutras, Vedic manuals for building fire altars that state the Pythagorean theorem and a very close value for the square root of two.

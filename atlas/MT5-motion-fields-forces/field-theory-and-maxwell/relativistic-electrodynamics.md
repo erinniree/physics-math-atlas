@@ -46,11 +46,11 @@ Electromagnetism was the first relativistic theory, and its compact four-dimensi
    Minkowski writes electrodynamics in four-dimensional spacetime with the field as a single six-component object, the form used today.
 3. **Classical Electrodynamics (3rd ed.)**. Jackson, John David, 1999. _Wiley_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL2743722W) · ISBN [9780471309321](https://openlibrary.org/isbn/9780471309321)
    The standard graduate textbook ('Jackson') since 1962: rigorous treatment of boundary-value problems, radiation, scattering, relativity and self-force. Demanding but definitive.
-4. **Electricity and Magnetism (3rd ed., with D. J. Morin)**. Purcell, Edward M.; Morin, David J., 2013. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL5602040W) · ISBN [9781107014022](https://openlibrary.org/isbn/9781107014022)
+4. ⚠️ **Electricity and Magnetism (3rd ed., with D. J. Morin)**. Purcell, Edward M.; Morin, David J., 2013. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL5602040W) · ISBN [9781107014022](https://openlibrary.org/isbn/9781107014022)
    Berkeley Physics Course volume 2: introduces magnetism as a consequence of relativity applied to electric charges, a beautiful physical insight; ideal for strong first-year students.
 5. **Special Relativity and Classical Field Theory: The Theoretical Minimum**. Susskind, Leonard; Friedman, Art, 2017. _Basic Books_. `intro · textbook · learning`. ISBN [9780241293324](https://openlibrary.org/isbn/9780241293324)
    For motivated non-specialists: derives Maxwell's equations from relativity and an action principle, with gauge invariance, at a gentle mathematical level.
-6. **Classical Electricity and Magnetism (2nd ed.)**. Panofsky, Wolfgang K. H.; Phillips, Melba, 1962. _Addison-Wesley_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL12573762W)
+6. ⚠️ **Classical Electricity and Magnetism (2nd ed.)**. Panofsky, Wolfgang K. H.; Phillips, Melba, 1962. _Addison-Wesley_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL12573762W)
    A long-standard advanced undergraduate/graduate text, strong on relativity and radiation.
 7. ✅ **Lectures on Electromagnetism**. Tong, David, 2015. _University of Cambridge, DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/em.html)
    Undergraduate notes from Maxwell's equations to the Lorentz force, radiation and Rayleigh scattering (why the sky is blue), with a note on monopoles.

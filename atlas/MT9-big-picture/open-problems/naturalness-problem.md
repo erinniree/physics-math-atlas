@@ -46,7 +46,7 @@ Naturalness guided physics for 40 years: it predicted supersymmetry or other new
    After the LHC found the Higgs but no other new particles, the CERN theory head argues naturalness may have failed as a guide, marking a turning point in how physicists choose problems.
 3. ✅ **Living in the Multiverse**. Weinberg, Steven, 2005. _arXiv (in Universe or Multiverse?, CUP 2007)_. `grad · paper · critique`. [link](https://arxiv.org/abs/hep-th/0511037) · [arXiv:hep-th/0511037](https://arxiv.org/abs/hep-th/0511037)
    Weinberg weighs the anthropic multiverse as an explanation of fine-tuned constants, a turning point in the debate on what a final theory can explain.
-4. **Lost in Math: How Beauty Leads Physics Astray**. Hossenfelder, Sabine, 2018. _Basic Books_. `popular · popular-book · critique`. [link](https://www.hachettebookgroup.com/titles/sabine-hossenfelder/lost-in-math/9780465094264/) · ISBN [9780465094257](https://openlibrary.org/isbn/9780465094257)
+4. ⚠️ **Lost in Math: How Beauty Leads Physics Astray**. Hossenfelder, Sabine, 2018. _Basic Books_. `popular · popular-book · critique`. [link](https://www.hachettebookgroup.com/titles/sabine-hossenfelder/lost-in-math/9780465094264/) · ISBN [9780465094257](https://openlibrary.org/isbn/9780465094257)
    A critique arguing that particle theorists over-relied on beauty and naturalness (as in supersymmetry), which the LHC's null results have failed to support.
 
 ---

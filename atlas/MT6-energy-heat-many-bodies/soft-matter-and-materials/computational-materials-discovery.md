@@ -35,14 +35,14 @@ _Also linked, but not yet in the atlas:_ `optimization`
    Describes an open database of DFT calculations for tens of thousands of compounds, turning materials discovery into large-scale computation.
 2. ✅ **Scaling deep learning for materials discovery**. Merchant, Amil; Batzner, Simon; Schoenholz, Samuel S., 2023. _Nature_. `research · paper · milestone`. [DOI 10.1038/s41586-023-06735-9](https://doi.org/10.1038/s41586-023-06735-9)
    Google DeepMind's GNoME uses graph neural networks plus DFT to predict millions of candidate stable crystals; critics later questioned how many are truly new and useful.
-3. **Electronic Structure: Basic Theory and Practical Methods**. Martin, Richard M., 2004. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780521782852) · ISBN [9780521782852](https://openlibrary.org/isbn/9780521782852)
+3. ⚠️ **Electronic Structure: Basic Theory and Practical Methods**. Martin, Richard M., 2004. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780521782852) · ISBN [9780521782852](https://openlibrary.org/isbn/9780521782852)
    The standard reference on how band structures and DFT calculations are actually done.
 
 ## SHOULD read/watch
 
 1. **Density Functional Theory: A Practical Introduction**. Sholl, David S.; Steckel, Janice A., 2009. _Wiley_. `undergrad · textbook · textbook`
    A gentle hands-on introduction to running DFT calculations for real materials problems.
-2. **Stuff Matters: Exploring the Marvelous Materials That Shape Our Man-Made World**. Miodownik, Mark, 2013. _Viking / Houghton Mifflin_. `popular · popular-book · learning`. [link](https://openlibrary.org/isbn/9780544237049) · ISBN [9780544237049](https://openlibrary.org/isbn/9780544237049)
+2. ⚠️ **Stuff Matters: Exploring the Marvelous Materials That Shape Our Man-Made World**. Miodownik, Mark, 2013. _Viking / Houghton Mifflin_. `popular · popular-book · learning`. [link](https://openlibrary.org/isbn/9780544237049) · ISBN [9780544237049](https://openlibrary.org/isbn/9780544237049)
    A materials scientist explains, through everyday objects like steel, glass, concrete and graphite, why materials behave as they do.
 
 ---

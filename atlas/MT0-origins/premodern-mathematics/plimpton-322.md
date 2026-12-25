@@ -8,7 +8,7 @@ _Also known as:_ Babylonian Pythagorean triples, Babylonian square root of two
 |---|---|---|---|---|
 | discovery | active-research | ★☆☆☆☆ | 1800 BCE |  |
 
-**Origin work:** [Mathematical Cuneiform Texts](https://openlibrary.org/works/OL1376891W) (Neugebauer and Sachs, 1945)
+**Origin work:** ⚠️ [Mathematical Cuneiform Texts](https://openlibrary.org/works/OL1376891W) (Neugebauer and Sachs, 1945)
 
 ## What it is
 
@@ -33,7 +33,7 @@ These tablets prove that the relation between the sides of a right triangle was 
    Explains the tablets Plimpton 322 and YBC 7289 (a square root of two correct to about six decimal places) and what they show about Babylonian knowledge of right triangles.
 2. **Mathematics in Ancient Iraq: A Social History**. Robson, Eleanor, 2008. _Princeton University Press_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL1956129W) · ISBN [9780691091822](https://openlibrary.org/isbn/9780691091822)
    The leading modern history of Mesopotamian mathematics across three thousand years, set in the world of scribes and schools; it also gives the current reading of Plimpton 322 as a teacher's aid.
-3. **Mathematical Cuneiform Texts**. Neugebauer, Otto; Sachs, Abraham, 1945. _American Oriental Society / American Schools of Oriental Research_. `research · historical-text · origin`. [link](https://openlibrary.org/works/OL1376891W)
+3. ⚠️ **Mathematical Cuneiform Texts**. Neugebauer, Otto; Sachs, Abraham, 1945. _American Oriental Society / American Schools of Oriental Research_. `research · historical-text · origin`. [link](https://openlibrary.org/works/OL1376891W)
    The edition that published and interpreted Plimpton 322 and other Old Babylonian mathematical tablets, establishing that Babylonians knew Pythagorean triples a millennium before Pythagoras.
 
 ## SHOULD read/watch

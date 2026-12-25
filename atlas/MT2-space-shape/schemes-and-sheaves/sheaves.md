@@ -31,7 +31,7 @@ Invented by Leray (1946) and developed by Cartan and Serre, sheaves became the b
 
 ## MUST read/watch
 
-1. 🔒 **The Rising Sea: Foundations of Algebraic Geometry**. Vakil, Ravi, 2025. _Princeton University Press (free drafts online since 2010)_. `grad · textbook · textbook`. [link](https://press.princeton.edu/books/hardcover/9780691268668/the-rising-sea) · ISBN [9780691268668](https://openlibrary.org/isbn/9780691268668)
+1. ⚠️ **The Rising Sea: Foundations of Algebraic Geometry**. Vakil, Ravi, 2025. _Princeton University Press (free drafts online since 2010)_. `grad · textbook · textbook`. [link](https://press.princeton.edu/books/hardcover/9780691268668/the-rising-sea) · ISBN [9780691268668](https://openlibrary.org/isbn/9780691268668)
    The modern standard path into schemes, starting from category theory and sheaves and reaching cohomology, with many exercises and pictures. Its title quotes Grothendieck's image of a rising sea that dissolves hard problems.
 2. **L'anneau d'homologie d'une représentation**. Leray, Jean, 1946. _Comptes Rendus de l'Académie des Sciences 222, 1366-1368_. `research · paper · origin`
    Leray, working as a prisoner of war, introduces sheaves and spectral sequences to study how the topology of a space relates to that of a map, tools later adopted throughout geometry.

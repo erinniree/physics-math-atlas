@@ -38,7 +38,7 @@ _Also linked, but not yet in the atlas:_ `spintronics`
 
 ## SHOULD read/watch
 
-1. **The 2007 Nobel Prize in Physics - Popular information (giant magnetoresistance)**. Royal Swedish Academy of Sciences, 2007. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2007/popular-information/)
+1. ✅ **The 2007 Nobel Prize in Physics - Popular information (giant magnetoresistance)**. Royal Swedish Academy of Sciences, 2007. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2007/popular-information/)
    Explains how Fert and Grünberg found that thin magnetic layers change resistance hugely with magnetic field, the effect behind modern hard-disk read heads.
 
 ---

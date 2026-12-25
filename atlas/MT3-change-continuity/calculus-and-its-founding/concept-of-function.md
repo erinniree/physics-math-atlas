@@ -34,7 +34,7 @@ Euler's 1748 Introductio made functions, rather than curves, the subject of anal
 
 1. **Introductio in analysin infinitorum**. Euler, Leonhard, 1748. _Marcum-Michaelem Bousquet, Lausanne (English: Introduction to Analysis of the Infinite, trans. J. Blanton, Springer 1988)_. `undergrad · historical-text · origin`. [link](https://openlibrary.org/works/OL8059251W) · ISBN [9780387971322](https://openlibrary.org/isbn/9780387971322)
    Euler made the function, not the curve, the central object of analysis, and developed exponentials, logarithms and trigonometric functions through infinite series and products, including the formula linking the exponential with sine and cosine. Often called the most influential textbook since Euclid.
-2. ✅ **Mathematical Thought from Ancient to Modern Times**. Kline, Morris, 1972. _Oxford University Press_. `intro · book · survey`. [link](https://openlibrary.org/works/OL1947921W) · ISBN [9780195061352](https://openlibrary.org/isbn/9780195061352)
+2. **Mathematical Thought from Ancient to Modern Times**. Kline, Morris, 1972. _Oxford University Press_. `intro · book · survey`. [link](https://openlibrary.org/works/OL1947921W) · ISBN [9780195061352](https://openlibrary.org/isbn/9780195061352)
    A comprehensive one-author history of mathematics with long chapters on the calculus, series, differential equations, complex functions and the rigorization of analysis.
 
 ## SHOULD read/watch

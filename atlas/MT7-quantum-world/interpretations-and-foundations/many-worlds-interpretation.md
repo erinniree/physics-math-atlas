@@ -43,7 +43,7 @@ It takes the bare mathematics of quantum theory literally and needs no special m
    The Physics Today article that popularised Everett's idea under the name 'many worlds'.
 2. **The Many-Worlds Interpretation of Quantum Mechanics**. DeWitt, Bryce S.; Graham, Neill, 1973. _Princeton University Press_. `research · book · origin`
    Collects Everett's long thesis 'The Theory of the Universal Wave Function' with papers by Wheeler, DeWitt and others.
-3. **The Emergent Multiverse: Quantum Theory according to the Everett Interpretation**. Wallace, David, 2012. _Oxford University Press_. `grad · book · survey`. [link](https://zbmath.org/?q=an:1272.81003) · ISBN [9780199546961](https://openlibrary.org/isbn/9780199546961)
+3. ⚠️ **The Emergent Multiverse: Quantum Theory according to the Everett Interpretation**. Wallace, David, 2012. _Oxford University Press_. `grad · book · survey`. [link](https://zbmath.org/?q=an:1272.81003) · ISBN [9780199546961](https://openlibrary.org/isbn/9780199546961)
    The most thorough modern defence of many worlds, using decoherence to define the branches and decision theory to explain why the Born-rule probabilities apply.
 4. ✅ **Many-Worlds Interpretation of Quantum Mechanics**. Vaidman, Lev, 2026. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/qm-manyworlds/)
    Balanced survey of the many-worlds view, its motivation and the problem of probability.
@@ -51,7 +51,7 @@ It takes the bare mathematics of quantum theory literally and needs no special m
    A crisp guide for non-specialists to what quantum theory says about reality, comparing pilot waves, collapse and many worlds.
 6. **What Is Real? The Unfinished Quest for the Meaning of Quantum Physics**. Becker, Adam, 2018. _Basic Books_. `popular · popular-book · critique`
    History of the fight over what quantum mechanics means, from Bohr and Einstein to Bell, Bohm and Everett, critical of the Copenhagen orthodoxy.
-7. **Lectures on Quantum Mechanics (2nd ed.)**. Weinberg, Steven, 2015. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an:1335.81005) · ISBN [9781107111660](https://openlibrary.org/isbn/9781107111660)
+7. ⚠️ **Lectures on Quantum Mechanics (2nd ed.)**. Weinberg, Steven, 2015. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an:1335.81005) · ISBN [9781107111660](https://openlibrary.org/isbn/9781107111660)
    A Nobel laureate's graduate course, notable for its historical opening and a frank chapter admitting that no interpretation is fully satisfactory.
 
 ---

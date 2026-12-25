@@ -43,7 +43,7 @@ This single rule explains the periodic table, why matter is solid and does not c
    Pauli proved that in a relativistic field theory, particles with whole-number spin must be bosons and those with half-number spin must be fermions, explaining why matter obeys the exclusion principle.
 2. ✅ **On the theory of quantum mechanics**. Dirac, P. A. M., 1926. _Proceedings of the Royal Society A 112, 661-677_. `research · paper · origin`. [DOI 10.1098/rspa.1926.0133](https://doi.org/10.1098/rspa.1926.0133)
    Shows that wave functions of identical particles must be either symmetric or antisymmetric, giving Bose-Einstein and Fermi-Dirac statistics (found independently by Fermi), and develops time-dependent perturbation theory.
-3. **The Nobel Prize in Physics 1945 (Pauli)**. Nobel Foundation, 1945. _NobelPrize.org_. `popular · encyclopedia · milestone`. [link](https://www.nobelprize.org/prizes/physics/1945/summary/)
+3. ⚠️ **The Nobel Prize in Physics 1945 (Pauli)**. Nobel Foundation, 1945. _NobelPrize.org_. `popular · encyclopedia · milestone`. [link](https://www.nobelprize.org/prizes/physics/1945/summary/)
    Pauli honoured for the discovery of the exclusion principle.
 4. ✅ **Bound for the Kinetic Energy of Fermions Which Proves the Stability of Matter**. Lieb, Elliott H.; Thirring, Walter E., 1975. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.35.687](https://doi.org/10.1103/physrevlett.35.687)
    A short proof that ordinary matter does not collapse, thanks to the exclusion principle (Dirac 2022).

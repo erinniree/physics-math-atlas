@@ -42,7 +42,7 @@ _Also linked, but not yet in the atlas:_ `optimization`
 
 1. ✅ **Quantum Mechanics Helps in Searching for a Needle in a Haystack**. Grover, Lov K., 1997. _Physical Review Letters 79(2), 325-328_. `research · paper · origin`. [DOI 10.1103/physrevlett.79.325](https://doi.org/10.1103/physrevlett.79.325)
    Physics-journal presentation of Grover search.
-2. **Quantum Computer Science: An Introduction**. Mermin, N. David, 2007. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an:1148.81001) · ISBN [9780521876582](https://openlibrary.org/isbn/9780521876582)
+2. ⚠️ **Quantum Computer Science: An Introduction**. Mermin, N. David, 2007. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an:1148.81001) · ISBN [9780521876582](https://openlibrary.org/isbn/9780521876582)
    Concise introduction to quantum computing written for computer scientists, assuming no physics.
 
 ---

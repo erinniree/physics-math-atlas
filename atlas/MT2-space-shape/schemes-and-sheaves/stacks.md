@@ -42,7 +42,7 @@ Stacks are the right setting for moduli problems and for counting with symmetrie
    The standard guide to moduli spaces of curves, combining constructions, examples and the main open questions.
 2. **What is algebraic geometry?**. Aleph 0, 2023. _Aleph 0 (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=MflpyJwhMhQ)
    A popular overview of algebraic geometry from curves defined by equations to Grothendieck's idea of studying spaces through the functions on them.
-3. 🔒 **The Rising Sea: Foundations of Algebraic Geometry**. Vakil, Ravi, 2025. _Princeton University Press (free drafts online since 2010)_. `grad · textbook · textbook`. [link](https://press.princeton.edu/books/hardcover/9780691268668/the-rising-sea) · ISBN [9780691268668](https://openlibrary.org/isbn/9780691268668)
+3. ⚠️ **The Rising Sea: Foundations of Algebraic Geometry**. Vakil, Ravi, 2025. _Princeton University Press (free drafts online since 2010)_. `grad · textbook · textbook`. [link](https://press.princeton.edu/books/hardcover/9780691268668/the-rising-sea) · ISBN [9780691268668](https://openlibrary.org/isbn/9780691268668)
    The modern standard path into schemes, starting from category theory and sheaves and reaching cohomology, with many exercises and pictures. Its title quotes Grothendieck's image of a rising sea that dissolves hard problems.
 4. **Derived algebraic geometry**. Toën, Bertrand, 2014. _arXiv (EMS Surveys in Mathematical Sciences)_. `grad · survey · learning`. [link](https://arxiv.org/abs/1401.1044) · [arXiv:1401.1044](https://arxiv.org/abs/1401.1044)
    A survey for non-specialists of why derived and higher stacks were introduced, to handle intersections and moduli problems that ordinary schemes treat badly.

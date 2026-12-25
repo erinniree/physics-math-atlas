@@ -31,7 +31,7 @@ Galvani's twitching frog legs and Volta's reply gave physicists steady currents 
 
 1. ✅ **On the Electricity Excited by the Mere Contact of Conducting Substances of Different Kinds**. Volta, Alessandro, 1800. _Philosophical Transactions of the Royal Society of London_. `research · historical-text · origin`. [DOI 10.1098/rstl.1800.0018](https://doi.org/10.1098/rstl.1800.0018)
    Volta announces the voltaic pile, the first battery, giving the first steady electric current and opening electrochemistry and electromagnetism.
-2. **Electricity and Magnetism (3rd ed., with D. J. Morin)**. Purcell, Edward M.; Morin, David J., 2013. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL5602040W) · ISBN [9781107014022](https://openlibrary.org/isbn/9781107014022)
+2. ⚠️ **Electricity and Magnetism (3rd ed., with D. J. Morin)**. Purcell, Edward M.; Morin, David J., 2013. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL5602040W) · ISBN [9781107014022](https://openlibrary.org/isbn/9781107014022)
    Berkeley Physics Course volume 2: introduces magnetism as a consequence of relativity applied to electric charges, a beautiful physical insight; ideal for strong first-year students.
 
 ## SHOULD read/watch

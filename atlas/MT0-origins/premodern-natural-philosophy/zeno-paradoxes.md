@@ -39,7 +39,7 @@ _Nothing listed: a starting point._
 
 1. ✅ **MacTutor History of Mathematics: Infinity**. O'Connor, John J.; Robertson, Edmund F., 2002. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/Infinity/)
    History of the concept of infinity from Zeno, Aristotle's potential infinity and Archimedes to the modern theory.
-2. ✅ **The History of the Calculus and Its Conceptual Development**. Boyer, Carl B., 1949. _Hafner (Dover reprint 1959)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL33724247W)
+2. ⚠️ **The History of the Calculus and Its Conceptual Development**. Boyer, Carl B., 1949. _Hafner (Dover reprint 1959)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL33724247W)
    The standard intellectual history of calculus, tracing how the ideas of limit, derivative and integral developed from the Greeks to Weierstrass.
 3. **What is Zeno's Dichotomy Paradox? - Colm Kelleher**. Kelleher, Colm, 2013. _TED-Ed (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=EfqVnj-sgcc)
    An animated explanation of Zeno's dichotomy paradox and how the modern idea of a convergent infinite series answers it.

@@ -44,7 +44,7 @@ Physicists are confident from experiments and lattice simulations that the answe
    Formulated gauge theories on a grid of spacetime points (lattice gauge theory) and showed that at strong coupling quarks are confined, opening the way to computer calculations of QCD.
 4. ✅ **Lectures on Gauge Theory**. Tong, David, 2018. _University of Cambridge, DAMTP_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/gaugetheory.html)
    Graduate notes on the non-perturbative side of gauge theory: theta angle and axions, instantons, monopoles and duality, confinement, lattice gauge theory, anomalies and large-N.
-5. **The Lightness of Being: Mass, Ether, and the Unification of Forces**. Wilczek, Frank, 2008. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/lightnessofbeing0000wilc) · ISBN [9780465018956](https://openlibrary.org/isbn/9780465018956)
+5. ✅ **The Lightness of Being: Mass, Ether, and the Unification of Forces**. Wilczek, Frank, 2008. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/lightnessofbeing0000wilc) · ISBN [9780465018956](https://openlibrary.org/isbn/9780465018956)
    A Nobel laureate explains QCD, why most of the mass of ordinary matter is pure energy of quarks and gluons, and the hope of unifying the forces.
 6. 🔗 **The Millennium Prize Problems**. Carlson, James; Jaffe, Arthur; Wiles, Andrew, 2006. _American Mathematical Society / Clay Mathematics Institute_. `grad · book · survey`. [link](https://www.claymath.org/library/monographs/MPPc.pdf)
    Official descriptions of the seven $1 million Clay problems (Riemann, P vs NP, Navier-Stokes, Yang-Mills, Hodge, Birch-Swinnerton-Dyer, Poincaré, the last solved by Perelman).

@@ -52,7 +52,7 @@ It made complicated systems (double pendulums, spinning tops, planets) solvable 
 
 1. **Classical Mechanics**. Goldstein, Herbert; Poole, Charles; Safko, John, 1950. _Addison-Wesley (3rd ed. 2002 with Poole and Safko)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL6211080W) · ISBN [9780201029185](https://openlibrary.org/isbn/9780201029185)
    The standard graduate textbook of analytical mechanics for seventy years: Lagrange's and Hamilton's reformulations, rigid bodies, small oscillations, canonical transformations and Hamilton-Jacobi theory, written as a bridge to quantum mechanics.
-2. **Mechanics (Course of Theoretical Physics, Vol. 1)**. Landau, Lev D.; Lifshitz, Evgeny M., 1960. _Pergamon Press_. `grad · textbook · textbook`. [link](https://archive.org/details/mechanicsland)
+2. 🔗 **Mechanics (Course of Theoretical Physics, Vol. 1)**. Landau, Lev D.; Lifshitz, Evgeny M., 1960. _Pergamon Press_. `grad · textbook · textbook`. [link](https://archive.org/details/mechanicsland)
    A famously compact derivation of all of classical mechanics from the principle of least action and the symmetries of space and time. Volume 1 of the Landau-Lifshitz course, the 20th century's most influential physics textbook series.
 3. 🔗 **The Theoretical Minimum: What You Need to Know to Start Doing Physics**. Susskind, Leonard; Hrabovsky, George, 2013. _Basic Books_. `intro · textbook · learning`. [link](https://theoreticalminimum.com/)
    The gentlest real introduction to analytical mechanics, written for a curious adult: what a state is, the principle of least action, symmetry and conservation, Hamilton's equations and phase space, with just enough calculus.
@@ -60,7 +60,7 @@ It made complicated systems (double pendulums, spinning tops, planets) solvable 
    Ten evening lectures for adults with rusty mathematics, building from vectors to the Lagrangian, Hamiltonian, Poisson brackets and Liouville's theorem; the companion to the book.
 5. ✅ **8.09 Classical Mechanics III (Fall 2014)**. Stewart, Iain, 2014. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-09-classical-mechanics-iii-fall-2014)
    MIT's advanced undergraduate mechanics course with recorded lectures and notes: Lagrangian and Hamiltonian mechanics, symmetries and conservation laws, perturbation theory and an introduction to fluids and chaos, using Goldstein.
-6. **The Variational Principles of Mechanics**. Lanczos, Cornelius, 1949. _University of Toronto Press; Dover reprint_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL2020255W) · ISBN [9780486650678](https://openlibrary.org/isbn/9780486650678)
+6. ⚠️ **The Variational Principles of Mechanics**. Lanczos, Cornelius, 1949. _University of Toronto Press; Dover reprint_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL2020255W) · ISBN [9780486650678](https://openlibrary.org/isbn/9780486650678)
    A beautifully written, philosophical account of why mechanics can be built from variational (least action) principles, tracing the ideas from d'Alembert to Hamilton and Jacobi; cheap in Dover.
 7. **Special Relativity and Classical Field Theory: The Theoretical Minimum**. Susskind, Leonard; Friedman, Art, 2017. _Basic Books_. `intro · textbook · learning`. ISBN [9780241293324](https://openlibrary.org/isbn/9780241293324)
    For motivated non-specialists: derives Maxwell's equations from relativity and an action principle, with gauge invariance, at a gentle mathematical level.
@@ -72,7 +72,7 @@ It made complicated systems (double pendulums, spinning tops, planets) solvable 
 <details><summary>Also worth a look (COULD)</summary>
 
 - 🔗 **Physics with Elliot (YouTube channel)**. Physics with Elliot, 2020. _YouTube_. `intro · video · learning`. [link](https://www.youtube.com/@PhysicswithElliot)
-- **Structure and Interpretation of Classical Mechanics**. Sussman, Gerald Jay; Wisdom, Jack, 2001. _MIT Press (free online)_. `grad · textbook · learning`. [link](https://openlibrary.org/works/OL16797774W) · ISBN [9780262194556](https://openlibrary.org/isbn/9780262194556)
+- ⚠️ **Structure and Interpretation of Classical Mechanics**. Sussman, Gerald Jay; Wisdom, Jack, 2001. _MIT Press (free online)_. `grad · textbook · learning`. [link](https://openlibrary.org/works/OL16797774W) · ISBN [9780262194556](https://openlibrary.org/isbn/9780262194556)
 
 </details>
 

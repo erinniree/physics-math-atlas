@@ -85,7 +85,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 |---|---|---|---|---|---|
 | 1 | ✅ [Math’s Fundamental Flaw](https://www.youtube.com/watch?v=HeQX2HjkcNo) — Veritasium (Muller | 2021 | popular | video | [Halting problem and undecidability](halting-problem.md) |
 | 2 | The Annotated Turing — Petzold | 2008 | intro | popular-book | [Turing machine and universal machine](turing-machine.md) |
-| 3 | [Introduction to the Theory of Computation](https://archive.org/details/introductiontoth00sips) — Sipser | 1996 | undergrad | textbook | [Computability theory](computability.md), [Halting problem and undecidability](halting-problem.md), [Turing machine and universal machine](turing-machine.md) |
+| 3 | ✅ [Introduction to the Theory of Computation](https://archive.org/details/introductiontoth00sips) — Sipser | 1996 | undergrad | textbook | [Computability theory](computability.md), [Halting problem and undecidability](halting-problem.md), [Turing machine and universal machine](turing-machine.md) |
 | 4 | ✅ [The Church-Turing Thesis](https://plato.stanford.edu/entries/church-turing/) — Philosophy | 1997 | undergrad | encyclopedia | [Church–Turing thesis](church-turing-thesis.md) |
 | 5 | ✅ [Type Theory](https://plato.stanford.edu/entries/type-theory/) — Philosophy | 2006 | undergrad | encyclopedia | [Type theory](type-theory.md) |
 | 6 | ✅ [Propositions as Types](https://www.pure.ed.ac.uk/ws/files/20001186/propositions_as_types.pdf) — Wadler | 2015 | undergrad | paper | [Curry–Howard correspondence (propositions as types)](curry-howard-correspondence.md) |

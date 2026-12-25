@@ -53,7 +53,7 @@ Diagrams turned months of algebra into a visual bookkeeping system and spread th
    A historian's account of how Feynman diagrams spread through physics and changed how physicists calculate and think.
 5. **An Introduction to Quantum Field Theory**. Peskin, Michael E.; Schroeder, Daniel V., 1995. _Addison-Wesley_. `grad · textbook · textbook`. ISBN [9780201503975](https://openlibrary.org/isbn/9780201503975)
    The standard graduate QFT textbook for thirty years: from Feynman diagrams and QED through renormalisation, non-abelian gauge theory, QCD and the electroweak theory, with the calculations worked out.
-6. 🔒 **Lectures of Sidney Coleman on Quantum Field Theory**. Coleman, Sidney; Chen, Bryan Gin-ge (ed.); Derbes, David (ed.), 2018. _World Scientific_. `grad · textbook · textbook`. [link](https://worldscientific.com/worldscibooks/10.1142/9371) · ISBN [9789814632539](https://openlibrary.org/isbn/9789814632539)
+6. ⚠️ **Lectures of Sidney Coleman on Quantum Field Theory**. Coleman, Sidney; Chen, Bryan Gin-ge (ed.); Derbes, David (ed.), 2018. _World Scientific_. `grad · textbook · textbook`. [link](https://worldscientific.com/worldscibooks/10.1142/9371) · ISBN [9789814632539](https://openlibrary.org/isbn/9789814632539)
    Sidney Coleman's legendary Harvard QFT course (1975-76), edited from video and notes; famous for its clarity and wit.
 7. ✅ **Quantum Field Theory (University of Cambridge Part III lecture notes)**. Tong, David, 2006. _DAMTP, University of Cambridge_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/qft.html)
    Free, beautifully clear notes (with companion video lectures) taking you from classical fields to QED; used as the main text in Cambridge and Imperial master's courses.

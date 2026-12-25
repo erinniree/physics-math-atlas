@@ -47,7 +47,7 @@ This work by the Genzel and Ghez teams (Nobel Prize 2020) gave the strongest evi
    Explains how the Event Horizon Telescope linked radio dishes around Earth into one planet-sized telescope to image M87* and Sgr A*.
 5. **Simulation of the orbits of stars around the black hole at the centre of the Milky Way**. European Southern Observatory (ESO), 2018. _YouTube (European Southern Observatory (ESO))_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=wyuj7-XE8RE)
    Short ESO visualisation of the S-stars whose orbits weigh Sgr A* at about four million solar masses.
-6. **The Nobel Prize in Physics 2020 - Popular science background (black holes)**. Royal Swedish Academy of Sciences, 2020. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2020/popular-information/)
+6. ⚠️ **The Nobel Prize in Physics 2020 - Popular science background (black holes)**. Royal Swedish Academy of Sciences, 2020. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2020/popular-information/)
    Explains Penrose's proof that black holes form generically and Genzel and Ghez's tracking of stars around the Milky Way's central black hole.
 
 ---

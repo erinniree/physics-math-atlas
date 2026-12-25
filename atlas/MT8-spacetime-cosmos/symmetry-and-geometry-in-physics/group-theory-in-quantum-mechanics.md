@@ -37,12 +37,12 @@ Weyl and Wigner showed in 1928-1931 that much of atomic physics follows from sym
 
 1. 🔗 **The Theory of Groups and Quantum Mechanics (Gruppentheorie und Quantenmechanik, 1928)**. Weyl, Hermann, 1928. _S. Hirzel (German) / Methuen, Dover (English 1931)_. `grad · historical-text · origin`. [link](https://archive.org/details/theoryofgroupsqu0000herm_z6t8)
    Shows that the structure of atoms and spectra follows from symmetry groups and their representations, founding group theory as a working tool of quantum physics.
-2. **Group Theory in a Nutshell for Physicists**. Zee, A., 2016. _Princeton University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL17929814W) · ISBN [9780691162690](https://openlibrary.org/isbn/9780691162690)
+2. ⚠️ **Group Theory in a Nutshell for Physicists**. Zee, A., 2016. _Princeton University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL17929814W) · ISBN [9780691162690](https://openlibrary.org/isbn/9780691162690)
    A lively, intuitive physics-first tour of finite and Lie groups and their representations, ending with the Standard Model and grand unification.
 
 ## SHOULD read/watch
 
-1. **Group Theory and Its Application to the Quantum Mechanics of Atomic Spectra**. Wigner, Eugene P., 1959. _Academic Press (German original 1931)_. `grad · textbook · milestone`. [link](https://openlibrary.org/works/OL12598714W)
+1. ⚠️ **Group Theory and Its Application to the Quantum Mechanics of Atomic Spectra**. Wigner, Eugene P., 1959. _Academic Press (German original 1931)_. `grad · textbook · milestone`. [link](https://openlibrary.org/works/OL12598714W)
    Wigner's book explained atomic spectra, angular momentum and selection rules through group representations, a key reason Wigner received the 1963 Nobel Prize.
 2. **Lie Algebras in Particle Physics**. Georgi, Howard, 1982. _Benjamin/Cummings (2nd ed. Westview 1999)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL514849W) · ISBN [9780367091729](https://openlibrary.org/isbn/9780367091729)
    The physicist's standard guide to Lie algebras: SU(2), SU(3), weights, Young tableaux and grand unified theories, written for practitioners.

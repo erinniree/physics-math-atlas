@@ -53,11 +53,11 @@ _Also linked, but not yet in the atlas:_ `complex-numbers`
 
 ## MUST read/watch
 
-1. **Complex Analysis**. Ahlfors, Lars V., 1953. _McGraw-Hill_. `grad · textbook · textbook`. [link](https://archive.org/details/complexanalysisi0000ahlf_v7n1) · ISBN [9780070006577](https://openlibrary.org/isbn/9780070006577)
+1. ✅ **Complex Analysis**. Ahlfors, Lars V., 1953. _McGraw-Hill_. `grad · textbook · textbook`. [link](https://archive.org/details/complexanalysisi0000ahlf_v7n1) · ISBN [9780070006577](https://openlibrary.org/isbn/9780070006577)
    The classic graduate text by the first Fields medallist: Cauchy's theorem in its general topological form, conformal mapping, the Riemann mapping theorem and analytic continuation, written with great economy.
-2. **Visual Complex Analysis**. Needham, Tristan, 1997. _Clarendon Press, Oxford_. `undergrad · textbook · learning`. [link](https://zbmath.org/?q=an%3A0893.30001) · ISBN [9780198534471](https://openlibrary.org/isbn/9780198534471)
+2. 🔒 **Visual Complex Analysis**. Needham, Tristan, 1997. _Clarendon Press, Oxford_. `undergrad · textbook · learning`. [link](https://zbmath.org/?q=an%3A0893.30001) · ISBN [9780198534471](https://openlibrary.org/isbn/9780198534471)
    Explains complex analysis almost entirely through pictures and geometric arguments in the spirit of Newton; the best book for building intuition about why complex functions behave as they do.
-3. **Complex Analysis (Princeton Lectures in Analysis II)**. Stein, Elias M.; Shakarchi, Rami, 2003. _Princeton University Press_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A1020.30001) · ISBN [9780691113852](https://openlibrary.org/isbn/9780691113852)
+3. 🔒 **Complex Analysis (Princeton Lectures in Analysis II)**. Stein, Elias M.; Shakarchi, Rami, 2003. _Princeton University Press_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A1020.30001) · ISBN [9780691113852](https://openlibrary.org/isbn/9780691113852)
    Modern undergraduate complex analysis with strong links to Fourier analysis and number theory (the zeta function, the prime number theorem, elliptic functions); volume 2 of the Princeton Lectures.
 
 ## SHOULD read/watch
@@ -66,19 +66,19 @@ _Also linked, but not yet in the atlas:_ `complex-numbers`
    Cauchy's memoir proving that the integral of a well-behaved complex function along a path depends only on the endpoints: the Cauchy integral theorem, the cornerstone of complex analysis and the source of the residue method for computing integrals.
 2. **Grundlagen für eine allgemeine Theorie der Functionen einer veränderlichen complexen Grösse (Inauguraldissertation)**. Riemann, Bernhard, 1851. _Göttingen (Wilkins transcription, Trinity College Dublin)_. `grad · historical-text · origin`. [link](https://www.maths.tcd.ie/pub/HistMath/People/Riemann/Papers.html)
    Riemann's doctoral thesis treats complex functions geometrically, as conformal (angle-preserving) maps governed by the Cauchy-Riemann equations, introduces what became Riemann surfaces and states the Riemann mapping theorem. It turned complex analysis into a geometric subject.
-3. **Functions of One Complex Variable**. Conway, John B., 1973. _Springer (Graduate Texts in Mathematics 11)_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0277.30001)
+3. ⚠️ **Functions of One Complex Variable**. Conway, John B., 1973. _Springer (Graduate Texts in Mathematics 11)_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0277.30001)
    A thorough graduate reference for complex analysis, covering analytic continuation, the Riemann mapping theorem, harmonic functions and entire functions.
-4. **Real and Complex Analysis**. Rudin, Walter, 1966. _McGraw-Hill (3rd ed. 1987)_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0142.01701)
+4. ⚠️ **Real and Complex Analysis**. Rudin, Walter, 1966. _McGraw-Hill (3rd ed. 1987)_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0142.01701)
    'Big Rudin', the standard graduate text that develops measure theory, Lp and Hilbert spaces, and complex analysis as one unified subject.
-5. **Prime Obsession: Bernhard Riemann and the Greatest Unsolved Problem in Mathematics**. Derbyshire, John, 2003. _Joseph Henry Press_. `popular · popular-book · learning`. [link](https://archive.org/details/primeobsessionbe00derb_0) · ISBN [9780309085496](https://openlibrary.org/isbn/9780309085496)
+5. ✅ **Prime Obsession: Bernhard Riemann and the Greatest Unsolved Problem in Mathematics**. Derbyshire, John, 2003. _Joseph Henry Press_. `popular · popular-book · learning`. [link](https://archive.org/details/primeobsessionbe00derb_0) · ISBN [9780309085496](https://openlibrary.org/isbn/9780309085496)
    Alternates chapters of gentle mathematics with history to take a general reader all the way to what the Riemann hypothesis says and why random matrices appear.
-6. **The Music of the Primes**. du Sautoy, Marcus, 2003. _Fourth Estate / HarperCollins_. `popular · popular-book · learning`. [link](https://archive.org/details/musicofprimes00marc) · ISBN [9780060935580](https://openlibrary.org/isbn/9780060935580)
+6. ⚠️ **The Music of the Primes**. du Sautoy, Marcus, 2003. _Fourth Estate / HarperCollins_. `popular · popular-book · learning`. [link](https://archive.org/details/musicofprimes00marc) · ISBN [9780060935580](https://openlibrary.org/isbn/9780060935580)
    Narrative history of the Riemann hypothesis and the people who chased it, from Gauss to quantum chaos and cryptography.
 7. ✅ **The Princeton Companion to Mathematics**. Gowers, Timothy; Barrow-Green, June; Leader, Imre, 2008. _Princeton University Press_. `undergrad · encyclopedia · survey`. [link](https://zbmath.org/5356592) · [DOI 10.1515/9781400830398](https://doi.org/10.1515/9781400830398) · ISBN [9780691118802](https://openlibrary.org/isbn/9780691118802)
    A one-volume encyclopedia of modern mathematics by leading mathematicians, with clear articles on geometry, topology, manifolds, knots, Ricci flow and their history. The best single map of the whole subject for a serious amateur.
-8. ✅ **Mathematical Thought from Ancient to Modern Times**. Kline, Morris, 1972. _Oxford University Press_. `intro · book · survey`. [link](https://openlibrary.org/works/OL1947921W) · ISBN [9780195061352](https://openlibrary.org/isbn/9780195061352)
+8. **Mathematical Thought from Ancient to Modern Times**. Kline, Morris, 1972. _Oxford University Press_. `intro · book · survey`. [link](https://openlibrary.org/works/OL1947921W) · ISBN [9780195061352](https://openlibrary.org/isbn/9780195061352)
    A comprehensive one-author history of mathematics with long chapters on the calculus, series, differential equations, complex functions and the rigorization of analysis.
-9. **Mathematical Methods in the Physical Sciences**. Boas, Mary, 1966. _Wiley (3rd ed. 2006)_. `intro · textbook · textbook`. [link](https://archive.org/details/mathematicalmeth00boas) · ISBN [9780471044093](https://openlibrary.org/isbn/9780471044093)
+9. ✅ **Mathematical Methods in the Physical Sciences**. Boas, Mary, 1966. _Wiley (3rd ed. 2006)_. `intro · textbook · textbook`. [link](https://archive.org/details/mathematicalmeth00boas) · ISBN [9780471044093](https://openlibrary.org/isbn/9780471044093)
    The standard one-volume toolkit of mathematics for physics students: series, matrices, vector calculus, Fourier methods and differential equations.
 10. ✅ **Zur Theorie der Überlagerungsflächen**. Ahlfors, Lars, 1935. _Acta Mathematica_. `research · paper · origin`. [DOI 10.1007/bf02420945](https://doi.org/10.1007/bf02420945)
    Ahlfors gave a geometric theory of covering surfaces that explained Nevanlinna's theory of how often complex functions take each value; cited for the first Fields Medal.

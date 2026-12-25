@@ -84,9 +84,9 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
-| 1 | [Three Roads to Quantum Gravity](https://archive.org/details/threeroadstoquan0000smol) — Smolin | 2001 | popular | popular-book | [Quantum gravity](quantum-gravity.md) |
-| 2 | [Reality Is Not What It Seems: The Journey to Quantum Gravity](https://archive.org/details/realityisnotwhat0000rove) — Rovelli | 2016 | popular | popular-book | [Loop quantum gravity](loop-quantum-gravity.md) |
-| 3 | [Quantum Gravity](https://openlibrary.org/works/OL13630043W) — Kiefer | 2004 | grad | textbook | [Quantum gravity](quantum-gravity.md), [Wheeler-DeWitt equation and the problem of time](wheeler-dewitt-equation.md), [Non-renormalizability of gravity](nonrenormalizability-of-gravity.md) |
+| 1 | ✅ [Three Roads to Quantum Gravity](https://archive.org/details/threeroadstoquan0000smol) — Smolin | 2001 | popular | popular-book | [Quantum gravity](quantum-gravity.md) |
+| 2 | ⚠️ [Reality Is Not What It Seems: The Journey to Quantum Gravity](https://archive.org/details/realityisnotwhat0000rove) — Rovelli | 2016 | popular | popular-book | [Loop quantum gravity](loop-quantum-gravity.md) |
+| 3 | ⚠️ [Quantum Gravity](https://openlibrary.org/works/OL13630043W) — Kiefer | 2004 | grad | textbook | [Quantum gravity](quantum-gravity.md), [Wheeler-DeWitt equation and the problem of time](wheeler-dewitt-equation.md), [Non-renormalizability of gravity](nonrenormalizability-of-gravity.md) |
 | 4 | [Quantum Gravity](https://openlibrary.org/works/OL8332051W) — Rovelli | 2004 | grad | textbook | [Quantum gravity](quantum-gravity.md), [Loop quantum gravity](loop-quantum-gravity.md) |
 | 5 | ✅ [The causal set approach to quantum gravity](https://arxiv.org/abs/1903.11544) — Surya | 2019 | grad | survey | [Causal set theory](causal-sets.md) |
 | 6 | ✅ [The entropy of Hawking radiation](https://arxiv.org/abs/2006.06872) — Almheiri et al. | 2021 | grad | survey | [The Page curve, islands and replica wormholes](page-curve-islands.md) |

@@ -63,11 +63,11 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
-| 1 | [Visual Complex Analysis](https://zbmath.org/?q=an%3A0893.30001) — Needham | 1997 | undergrad | textbook | [Complex analysis (holomorphic functions)](complex-analysis.md), [Conformal maps and Riemann surfaces](conformal-maps.md) |
-| 2 | [Complex Analysis (Princeton Lectures in Analysis II)](https://zbmath.org/?q=an%3A1020.30001) — Stein and Shakarchi | 2003 | undergrad | textbook | [Complex analysis (holomorphic functions)](complex-analysis.md), [Analytic continuation](analytic-continuation.md) |
+| 1 | 🔒 [Visual Complex Analysis](https://zbmath.org/?q=an%3A0893.30001) — Needham | 1997 | undergrad | textbook | [Complex analysis (holomorphic functions)](complex-analysis.md), [Conformal maps and Riemann surfaces](conformal-maps.md) |
+| 2 | 🔒 [Complex Analysis (Princeton Lectures in Analysis II)](https://zbmath.org/?q=an%3A1020.30001) — Stein and Shakarchi | 2003 | undergrad | textbook | [Complex analysis (holomorphic functions)](complex-analysis.md), [Analytic continuation](analytic-continuation.md) |
 | 3 | Mémoire sur les intégrales définies, prises entre des limites imaginaires — Cauchy | 1825 | grad | paper | [Cauchy's integral theorem, integral formula and residues](cauchy-integral-theorem.md) |
 | 4 | [Grundlagen für eine allgemeine Theorie der Functionen einer veränderlichen complexen Grösse (Inauguraldissertation)](https://www.maths.tcd.ie/pub/HistMath/People/Riemann/Papers.html) — Riemann | 1851 | grad | historical-text | [Conformal maps and Riemann surfaces](conformal-maps.md), [Riemann mapping theorem](riemann-mapping-theorem.md) |
-| 5 | [Complex Analysis](https://archive.org/details/complexanalysisi0000ahlf_v7n1) — Ahlfors | 1953 | grad | textbook | [Cauchy's integral theorem, integral formula and residues](cauchy-integral-theorem.md), [Complex analysis (holomorphic functions)](complex-analysis.md), [Riemann mapping theorem](riemann-mapping-theorem.md) |
+| 5 | ✅ [Complex Analysis](https://archive.org/details/complexanalysisi0000ahlf_v7n1) — Ahlfors | 1953 | grad | textbook | [Cauchy's integral theorem, integral formula and residues](cauchy-integral-theorem.md), [Complex analysis (holomorphic functions)](complex-analysis.md), [Riemann mapping theorem](riemann-mapping-theorem.md) |
 
 ## Concepts
 

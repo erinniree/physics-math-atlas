@@ -36,7 +36,7 @@ Developed in the 1980s by Morlet, Grossmann, Meyer, Mallat and Daubechies, wavel
 
 ## SHOULD read/watch
 
-1. **A Wavelet Tour of Signal Processing**. Mallat, Stéphane, 1998. _Academic Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL515584W) · ISBN [9780124666061](https://openlibrary.org/isbn/9780124666061)
+1. ⚠️ **A Wavelet Tour of Signal Processing**. Mallat, Stéphane, 1998. _Academic Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL515584W) · ISBN [9780124666061](https://openlibrary.org/isbn/9780124666061)
    The standard engineering-and-mathematics treatment of wavelets and time-frequency analysis, by the inventor of multiresolution analysis; later editions cover sparse representations.
 2. **The World According to Wavelets: The Story of a Mathematical Technique in the Making**. Hubbard, Barbara Burke, 1996. _A K Peters_. `popular · popular-book · learning`
    A science writer's clear account of how wavelets emerged from geophysics, quantum physics and pure harmonic analysis, with a gentle explanation of Fourier analysis first.

@@ -38,16 +38,16 @@ Alfvén's 1942 theory joined Maxwell's equations with fluid dynamics and explain
 
 ## SHOULD read/watch
 
-1. **Principles of Magnetohydrodynamics**. Goedbloed, J. P. (Hans); Poedts, Stefaan, 2004. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL21374610W)
+1. ⚠️ **Principles of Magnetohydrodynamics**. Goedbloed, J. P. (Hans); Poedts, Stefaan, 2004. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL21374610W)
    Graduate textbook on MHD for laboratory and astrophysical plasmas.
-2. **Introduction to Plasma Physics and Controlled Fusion (3rd ed.)**. Chen, Francis F., 2016. _Springer_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL5600643W)
+2. ⚠️ **Introduction to Plasma Physics and Controlled Fusion (3rd ed.)**. Chen, Francis F., 2016. _Springer_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL5600643W)
    The classic friendly first textbook on plasmas: particle motion, waves, MHD and fusion confinement.
 3. ✅ **The Nobel Prize in Physics 1970 (Alfvén; Néel)**. Nobel Prize Outreach, 1970. _NobelPrize.org_. `popular · encyclopedia · learning`. [link](https://www.nobelprize.org/prizes/physics/1970/summary/)
    Prize page for Alfvén's magnetohydrodynamics.
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **Electrodynamics of Continuous Media (Course of Theoretical Physics vol. 8)**. Landau, Lev D.; Lifshitz, Evgeny M.; Pitaevskii, Lev P., 1984. _Pergamon_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL29386466W) · ISBN [9780080570600](https://openlibrary.org/isbn/9780080570600)
+- ⚠️ **Electrodynamics of Continuous Media (Course of Theoretical Physics vol. 8)**. Landau, Lev D.; Lifshitz, Evgeny M.; Pitaevskii, Lev P., 1984. _Pergamon_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL29386466W) · ISBN [9780080570600](https://openlibrary.org/isbn/9780080570600)
 
 </details>
 

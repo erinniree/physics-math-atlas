@@ -49,7 +49,7 @@ Lorentz split the world cleanly into fields and charged particles, explained dis
    The best modern history of how electrodynamics was built, from Ampère and Faraday through Maxwell, Hertz and Lorentz to Einstein.
 5. ✅ **Lectures on Electromagnetism**. Tong, David, 2015. _University of Cambridge, DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/em.html)
    Undergraduate notes from Maxwell's equations to the Lorentz force, radiation and Rayleigh scattering (why the sky is blue), with a note on monopoles.
-6. **Feynman Lectures Vol. II, Ch. 28: Electromagnetic Mass**. Feynman, Richard P.; Leighton, Robert B.; Sands, Matthew, 1964. _The Feynman Lectures on Physics (Caltech online edition)_. `undergrad · textbook · textbook`. [link](https://www.feynmanlectures.caltech.edu/II_28.html)
+6. ⚠️ **Feynman Lectures Vol. II, Ch. 28: Electromagnetic Mass**. Feynman, Richard P.; Leighton, Robert B.; Sands, Matthew, 1964. _The Feynman Lectures on Physics (Caltech online edition)_. `undergrad · textbook · textbook`. [link](https://www.feynmanlectures.caltech.edu/II_28.html)
    Lorentz's classical model of the electron, its field energy and why the classical theory breaks down.
 7. ✅ **Prinzipien der Dynamik des Elektrons**. Abraham, Max, 1902. _Annalen der Physik_. `research · paper · origin`. [DOI 10.1002/andp.19023150105](https://doi.org/10.1002/andp.19023150105)
    Abraham's model of the electron as a rigid charged sphere whose mass comes from its own field, and its radiation reaction force (Abraham-Lorentz force).
@@ -58,7 +58,7 @@ Lorentz split the world cleanly into fields and charged particles, explained dis
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **The Nobel Prize in Physics 1902 (Lorentz and Zeeman)**. Royal Swedish Academy of Sciences, 1902. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1902/summary/)
+- ⚠️ **The Nobel Prize in Physics 1902 (Lorentz and Zeeman)**. Royal Swedish Academy of Sciences, 1902. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1902/summary/)
 - ✅ **Aether and Matter**. Larmor, Joseph, 1900. _Cambridge University Press_. `research · book · milestone`. [link](https://archive.org/details/aethermatterdeve00larmuoft)
 
 </details>

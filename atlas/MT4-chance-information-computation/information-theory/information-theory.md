@@ -67,7 +67,7 @@ It is the theory behind the digital age (phones, internet, storage) and gives a 
    A prize-winning popular history of information, from talking drums and Babbage to Shannon, Kolmogorov complexity, genes and quantum information; the best big-picture read on the subject.
 6. **A Mind at Play: How Claude Shannon Invented the Information Age**. Soni, Jimmy; Goodman, Rob, 2017. _Simon & Schuster_. `popular · popular-book · learning`. ISBN [9781476766683](https://openlibrary.org/isbn/9781476766683)
    A readable biography of Claude Shannon that explains how his 1948 theory came about and why it mattered.
-7. **In Pursuit of the Unknown: 17 Equations That Changed the World**. Stewart, Ian, 2012. _Basic Books / Profile_. `popular · popular-book · learning`. [link](https://archive.org/details/inpursuitofunkno0000stew) · ISBN [9780465029730](https://openlibrary.org/isbn/9780465029730)
+7. ⚠️ **In Pursuit of the Unknown: 17 Equations That Changed the World**. Stewart, Ian, 2012. _Basic Books / Profile_. `popular · popular-book · learning`. [link](https://archive.org/details/inpursuitofunkno0000stew) · ISBN [9780465029730](https://openlibrary.org/isbn/9780465029730)
    Seventeen equations, from Pythagoras to Black-Scholes, each explained with its history and its consequences: a compact map of how mathematics shaped physics and society.
 
 ---

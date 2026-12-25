@@ -39,7 +39,7 @@ Proved by Peter and Weyl in 1927, it founded non-commutative harmonic analysis: 
 
 ## SHOULD read/watch
 
-1. **Gruppentheorie und Quantenmechanik (English: The Theory of Groups and Quantum Mechanics, 1931)**. Weyl, Hermann, 1928. _S. Hirzel (Dover reprint of English ed.)_. `grad · textbook · milestone`. [link](https://openlibrary.org/works/OL1136793W) · ISBN [9780486602691](https://openlibrary.org/isbn/9780486602691)
+1. ⚠️ **Gruppentheorie und Quantenmechanik (English: The Theory of Groups and Quantum Mechanics, 1931)**. Weyl, Hermann, 1928. _S. Hirzel (Dover reprint of English ed.)_. `grad · textbook · milestone`. [link](https://openlibrary.org/works/OL1136793W) · ISBN [9780486602691](https://openlibrary.org/isbn/9780486602691)
    Brings group theory and symmetry into quantum mechanics, showing how spectra and conservation laws follow from symmetry groups; a founding text of the symmetry-based view of modern physics.
 
 ---

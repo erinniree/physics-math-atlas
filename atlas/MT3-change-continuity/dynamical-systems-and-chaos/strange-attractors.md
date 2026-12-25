@@ -49,13 +49,13 @@ Strange attractors gave chaos a geometric shape and a theory of turbulence (Ruel
    The physicist's graduate text on chaos: fractal dimensions of attractors, Lyapunov exponents, transient chaos, Hamiltonian chaos and the control of chaos.
 5. ✅ **Mathematical problems for the next century**. Smale, Steve, 1998. _The Mathematical Intelligencer 20(2)_. `undergrad · paper · origin`. [DOI 10.1007/bf03025291](https://doi.org/10.1007/bf03025291)
    At Arnold's invitation Smale proposed 18 problems for the 21st century in the spirit of Hilbert, including the Riemann hypothesis, the Poincare conjecture, P versus NP and limits of intelligence; problem 14 (the Lorenz attractor) was solved by Tucker in 2002.
-6. **Chaos: Making a New Science**. Gleick, James, 1987. _Viking_. `popular · popular-book · learning`. [link](https://archive.org/details/ChaosMakingaNewScienceGleick1988)
+6. 🔗 **Chaos: Making a New Science**. Gleick, James, 1987. _Viking_. `popular · popular-book · learning`. [link](https://archive.org/details/ChaosMakingaNewScienceGleick1988)
    The bestseller that introduced the public to chaos: Lorenz's butterfly, strange attractors, turbulence and the end of the clockwork picture of Newtonian determinism.
 7. **Nonlinear Oscillations, Dynamical Systems, and Bifurcations of Vector Fields**. Guckenheimer, John; Holmes, Philip, 1983. _Springer (Applied Mathematical Sciences 42)_. `grad · textbook · textbook`
    The graduate classic that brought Smale-school geometric dynamics to engineers and physicists: centre manifolds, normal forms, bifurcations, horseshoes and the Lorenz system.
 8. ✅ **Detecting strange attractors in turbulence**. Takens, Floris, 1981. _Lecture Notes in Mathematics 898 (Springer)_. `research · paper · origin`. [DOI 10.1007/bfb0091924](https://doi.org/10.1007/bfb0091924)
    Takens' embedding theorem: from a single measured time series one can reconstruct a faithful copy of the hidden attractor using delayed copies of the signal, the basis of nonlinear time-series analysis.
-9. **Does God Play Dice? The Mathematics of Chaos**. Stewart, Ian, 1989. _Blackwell_. `popular · popular-book · learning`. [link](https://archive.org/details/doesgodplaydicem0000stew) · ISBN [9780631168478](https://openlibrary.org/isbn/9780631168478)
+9. ⚠️ **Does God Play Dice? The Mathematics of Chaos**. Stewart, Ian, 1989. _Blackwell_. `popular · popular-book · learning`. [link](https://archive.org/details/doesgodplaydicem0000stew) · ISBN [9780631168478](https://openlibrary.org/isbn/9780631168478)
    A mathematician's popular explanation of chaos theory, more about the mathematics than Gleick's book: phase space, attractors, period doubling and what chaos means for prediction.
 10. ✅ **Chaos: A Mathematical Adventure**. Ghys, Étienne; Leys, Jos; Alvarez, Aurélien, 2013. _chaos-math.org (free film, 9 chapters)_. `popular · video · learning`. [link](https://www.chaos-math.org/en.html)
    A free animated film by a leading dynamicist walking from Newton through Poincaré, Smale and Lorenz to statistical views of chaos; beautiful and accurate.

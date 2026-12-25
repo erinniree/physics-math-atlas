@@ -35,20 +35,20 @@ This is where dynamical systems, numerical linear algebra and machine learning m
 
 ## MUST read/watch
 
-1. **Data-Driven Science and Engineering: Machine Learning, Dynamical Systems, and Control**. Brunton, Steven L.; Kutz, J. Nathan, 2019. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/9781108380690](https://doi.org/10.1017/9781108380690)
+1. ⚠️ **Data-Driven Science and Engineering: Machine Learning, Dynamical Systems, and Control**. Brunton, Steven L.; Kutz, J. Nathan, 2019. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/9781108380690](https://doi.org/10.1017/9781108380690)
    A textbook with free lecture videos on SVD, randomized linear algebra, compressed sensing, dynamic mode decomposition and SINDy, the toolbox for learning dynamics from data.
 2. ✅ **Detecting strange attractors in turbulence**. Takens, Floris, 1981. _Lecture Notes in Mathematics 898 (Springer)_. `research · paper · origin`. [DOI 10.1007/bfb0091924](https://doi.org/10.1007/bfb0091924)
    Takens' embedding theorem: from a single measured time series one can reconstruct a faithful copy of the hidden attractor using delayed copies of the signal, the basis of nonlinear time-series analysis.
 
 ## SHOULD read/watch
 
-1. **Discovering governing equations from data by sparse identification of nonlinear dynamical systems**. Brunton, Steven L.; Proctor, Joshua L.; Kutz, J. Nathan, 2016. _Proceedings of the National Academy of Sciences 113_. `research · paper · milestone`. [DOI 10.1073/pnas.1517384113](https://doi.org/10.1073/pnas.1517384113)
+1. ⚠️ **Discovering governing equations from data by sparse identification of nonlinear dynamical systems**. Brunton, Steven L.; Proctor, Joshua L.; Kutz, J. Nathan, 2016. _Proceedings of the National Academy of Sciences 113_. `research · paper · milestone`. [DOI 10.1073/pnas.1517384113](https://doi.org/10.1073/pnas.1517384113)
    SINDy: recover the differential equations behind measured data by searching for the simplest (sparsest) combination of candidate terms.
-2. **Dynamic mode decomposition of numerical and experimental data**. Schmid, Peter J., 2010. _Journal of Fluid Mechanics 656_. `research · paper · milestone`. [DOI 10.1017/s0022112010001217](https://doi.org/10.1017/s0022112010001217)
+2. ⚠️ **Dynamic mode decomposition of numerical and experimental data**. Schmid, Peter J., 2010. _Journal of Fluid Mechanics 656_. `research · paper · milestone`. [DOI 10.1017/s0022112010001217](https://doi.org/10.1017/s0022112010001217)
    Dynamic mode decomposition extracts the dominant oscillating patterns and growth rates from snapshots of a flow, linking data analysis to Koopman's operator view of dynamics.
-3. **Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations**. Raissi, Maziar; Perdikaris, Paris; Karniadakis, George E., 2019. _Journal of Computational Physics 378_. `research · paper · milestone`. [DOI 10.1016/j.jcp.2018.10.045](https://doi.org/10.1016/j.jcp.2018.10.045)
+3. ⚠️ **Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations**. Raissi, Maziar; Perdikaris, Paris; Karniadakis, George E., 2019. _Journal of Computational Physics 378_. `research · paper · milestone`. [DOI 10.1016/j.jcp.2018.10.045](https://doi.org/10.1016/j.jcp.2018.10.045)
    Train a neural network to satisfy a differential equation and data at once, a widely used (and debated) bridge between machine learning and numerical PDEs.
-4. **Neural Ordinary Differential Equations**. Chen, Ricky T. Q.; Rubanova, Yulia; Bettencourt, Jesse et al., 2018. _NeurIPS 2018_. `research · paper · milestone`. [link](https://arxiv.org/abs/1806.07366) · [arXiv:1806.07366](https://arxiv.org/abs/1806.07366)
+4. ⚠️ **Neural Ordinary Differential Equations**. Chen, Ricky T. Q.; Rubanova, Yulia; Bettencourt, Jesse et al., 2018. _NeurIPS 2018_. `research · paper · milestone`. [link](https://arxiv.org/abs/1806.07366) · [arXiv:1806.07366](https://arxiv.org/abs/1806.07366)
    Treats a deep network as a continuous dynamical system solved by an ODE solver, uniting numerical ODE methods with deep learning.
 5. **Sparse Identification of Nonlinear Dynamics (SINDy): Sparse Machine Learning Models 5 Years Later!**. Brunton, Steve, 2021. _Steve Brunton (YouTube)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=NxAn0oglMVw)
    The co-inventor explains SINDy, which finds the few terms of a differential equation that explain measured data.

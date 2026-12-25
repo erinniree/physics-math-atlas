@@ -31,7 +31,7 @@ Plasma physics (Langmuir, 1928) is electromagnetism applied to huge numbers of f
 
 ## MUST read/watch
 
-1. **Introduction to Plasma Physics and Controlled Fusion (3rd ed.)**. Chen, Francis F., 2016. _Springer_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL5600643W)
+1. ⚠️ **Introduction to Plasma Physics and Controlled Fusion (3rd ed.)**. Chen, Francis F., 2016. _Springer_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL5600643W)
    The classic friendly first textbook on plasmas: particle motion, waves, MHD and fusion confinement.
 2. ✅ **Oscillations in Ionized Gases**. Langmuir, Irving, 1928. _Proceedings of the National Academy of Sciences_. `research · paper · origin`. [DOI 10.1073/pnas.14.8.627](https://doi.org/10.1073/pnas.14.8.627)
    Langmuir names the 'plasma' and describes its natural electron oscillations, founding plasma physics.
@@ -44,7 +44,7 @@ Plasma physics (Langmuir, 1928) is electromagnetism applied to huge numbers of f
    Predicts waves that travel along magnetic field lines in a conducting fluid (Alfvén waves), founding magnetohydrodynamics, essential for the Sun, stars and fusion. Nobel Prize 1970.
 3. ✅ **On Landau damping**. Mouhot, Clément; Villani, Cédric, 2011. _Acta Mathematica_. `research · paper · origin`. [DOI 10.1007/s11511-011-0068-9](https://doi.org/10.1007/s11511-011-0068-9) · [arXiv:0904.2760](https://arxiv.org/abs/0904.2760)
    A rigorous proof that waves in a collisionless plasma die out, a physics prediction from 1946.
-4. **Dynamics of the Interplanetary Gas and Magnetic Fields**. Parker, E. N., 1958. _The Astrophysical Journal_. `grad · paper · origin`. [DOI 10.1086/146579](https://doi.org/10.1086/146579)
+4. ✅ **Dynamics of the Interplanetary Gas and Magnetic Fields**. Parker, E. N., 1958. _The Astrophysical Journal_. `grad · paper · origin`. [DOI 10.1086/146579](https://doi.org/10.1086/146579)
    Parker predicted the solar wind, a continuous flow of plasma from the Sun, ridiculed at first and soon confirmed (Crafoord 2020).
 
 ---

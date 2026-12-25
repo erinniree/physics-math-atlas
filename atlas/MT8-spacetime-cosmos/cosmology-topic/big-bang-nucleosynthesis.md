@@ -34,7 +34,7 @@ The predicted light-element amounts match observations and fix how much ordinary
 
 1. ✅ **The Origin of Chemical Elements**. Alpher, Ralph A.; Bethe, Hans; Gamow, George, 1948. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.73.803](https://doi.org/10.1103/physrev.73.803)
    The "alpha-beta-gamma" paper proposing that elements were built by neutron capture in a hot early universe. It was right for helium and the lightest nuclei (Big Bang nucleosynthesis) though heavier elements come from stars.
-2. **The First Three Minutes: A Modern View of the Origin of the Universe**. Weinberg, Steven, 1977. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/firstthreeminute00bant) · ISBN [9780553234633](https://openlibrary.org/isbn/9780553234633)
+2. ✅ **The First Three Minutes: A Modern View of the Origin of the Universe**. Weinberg, Steven, 1977. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/firstthreeminute00bant) · ISBN [9780553234633](https://openlibrary.org/isbn/9780553234633)
    Nobel laureate Steven Weinberg explains what happened in the first minutes after the big bang and how the cosmic microwave background proved it.
 
 ## SHOULD read/watch

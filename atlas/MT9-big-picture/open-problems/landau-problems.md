@@ -40,7 +40,7 @@ They show how far elementary statements about primes can outrun our methods. The
    A much simpler and stronger sieve method than Zhang's, cutting the gap to 600 and showing clusters of many primes close together; cited in Maynard's 2022 Fields Medal.
 2. **Twin Prime Conjecture - Numberphile**. Numberphile, 2017. _Numberphile (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=QKHKD8bRAro)
    A popular introduction to the twin prime conjecture, that there are infinitely many pairs of primes two apart, and to the progress on bounded gaps between primes.
-3. **Unheralded Mathematician Bridges the Prime Gap**. Erica Klarreich, 2013. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/yitang-zhang-proves-landmark-theorem-in-distribution-of-prime-numbers-20130519/)
+3. ⚠️ **Unheralded Mathematician Bridges the Prime Gap**. Erica Klarreich, 2013. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/yitang-zhang-proves-landmark-theorem-in-distribution-of-prime-numbers-20130519/)
    The popular account of Yitang Zhang's proof that prime gaps stay below 70 million infinitely often, built on refined sieve methods.
 4. **Goldbach Conjecture - Numberphile**. Numberphile, 2017. _Numberphile (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=MxiTG96QOxw)
    A popular introduction to Goldbach's conjecture that every even number above 2 is a sum of two primes, why it is believed and why it is still unproved.

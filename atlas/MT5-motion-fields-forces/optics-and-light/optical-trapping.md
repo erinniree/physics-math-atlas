@@ -31,7 +31,7 @@ Ashkin's work (1970, 1986; Nobel 2018) turned the tiny forces of light into a pr
 
 1. ✅ **Observation of a single-beam gradient force optical trap for dielectric particles**. Ashkin, Arthur; Dziedzic, J. M.; Bjorkholm, John E. et al., 1986. _Optics Letters_. `research · paper · origin`. [DOI 10.1364/ol.11.000288](https://doi.org/10.1364/ol.11.000288)
    A single tightly focused laser beam holds a small particle in three dimensions: the optical tweezers. They are now used to grab and stretch viruses, cells and single DNA molecules.
-2. **Principles of Nano-Optics (2nd ed.)**. Novotny, Lukas; Hecht, Bert, 2012. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL21404599W)
+2. ⚠️ **Principles of Nano-Optics (2nd ed.)**. Novotny, Lukas; Hecht, Bert, 2012. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL21404599W)
    Optics below the wavelength: near-field microscopy, plasmonics, optical forces and single emitters.
 
 ## SHOULD read/watch

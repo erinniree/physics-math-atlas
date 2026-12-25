@@ -64,7 +64,7 @@ The first unification of forces since Maxwell, built on gauge symmetry and spont
    Glashow's Nobel lecture tracing the 'threads' of electroweak unification, charm and grand unification.
 4. ✅ **Gauge unification of fundamental forces**. Salam, Abdus, 1980. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.52.525](https://doi.org/10.1103/revmodphys.52.525)
    Salam's Nobel lecture on gauge unification of the fundamental forces.
-5. **The Infinity Puzzle: Quantum Field Theory and the Hunt for an Orderly Universe**. Close, Frank, 2011. _Basic Books / Oxford University Press_. `popular · popular-book · learning`. [link](https://archive.org/details/infinitypuzzlequ0000clos) · ISBN [9780465021444](https://openlibrary.org/isbn/9780465021444)
+5. ⚠️ **The Infinity Puzzle: Quantum Field Theory and the Hunt for an Orderly Universe**. Close, Frank, 2011. _Basic Books / Oxford University Press_. `popular · popular-book · learning`. [link](https://archive.org/details/infinitypuzzlequ0000clos) · ISBN [9780465021444](https://openlibrary.org/isbn/9780465021444)
    A gripping popular history of how infinities in quantum field theory were tamed, leading to the electroweak theory and the Higgs mechanism and the question of who deserved credit.
 6. ✅ **Modern Particle Physics**. Thomson, Mark, 2013. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://www.cambridge.org/core/books/modern-particle-physics/CDFEBC9AE513DA60AA12DE015181A948) · ISBN [9781107034266](https://openlibrary.org/isbn/9781107034266)
    An up-to-date undergraduate textbook connecting the Standard Model's theory to the actual experiments (LEP, LHC, neutrino oscillations), by a leading experimentalist.

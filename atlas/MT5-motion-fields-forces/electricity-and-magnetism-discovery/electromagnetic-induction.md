@@ -32,16 +32,16 @@ Faraday's 1831 discovery is the principle of every electric generator, transform
 
 1. ✅ **Experimental Researches in Electricity (First Series)**. Faraday, Michael, 1832. _Philosophical Transactions of the Royal Society of London_. `research · paper · origin`. [DOI 10.1098/rstl.1832.0006](https://doi.org/10.1098/rstl.1832.0006)
    Faraday's report of electromagnetic induction: a changing magnetic situation drives an electric current. It is the principle behind every generator and transformer and the start of the field idea.
-2. **Electricity and Magnetism (3rd ed., with D. J. Morin)**. Purcell, Edward M.; Morin, David J., 2013. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL5602040W) · ISBN [9781107014022](https://openlibrary.org/isbn/9781107014022)
+2. ⚠️ **Electricity and Magnetism (3rd ed., with D. J. Morin)**. Purcell, Edward M.; Morin, David J., 2013. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL5602040W) · ISBN [9781107014022](https://openlibrary.org/isbn/9781107014022)
    Berkeley Physics Course volume 2: introduces magnetism as a consequence of relativity applied to electric charges, a beautiful physical insight; ideal for strong first-year students.
-3. **Faraday, Maxwell, and the Electromagnetic Field: How Two Men Revolutionized Physics**. Forbes, Nancy; Mahon, Basil, 2014. _Prometheus Books_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL19709660W) · ISBN [9781616149420](https://openlibrary.org/isbn/9781616149420)
+3. ⚠️ **Faraday, Maxwell, and the Electromagnetic Field: How Two Men Revolutionized Physics**. Forbes, Nancy; Mahon, Basil, 2014. _Prometheus Books_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL19709660W) · ISBN [9781616149420](https://openlibrary.org/isbn/9781616149420)
    The best popular account of how Faraday's experiments and Maxwell's mathematics created the field concept and the theory of light.
 
 ## SHOULD read/watch
 
 1. 🔗 **Experimental Researches in Electricity (collected, 3 vols.)**. Faraday, Michael, 1839. _Richard and John Edward Taylor, London_. `intro · historical-text · origin`. [link](https://archive.org/details/in.ernet.dli.2015.500031)
    Faraday's collected laboratory series (1831-1855): induction, electrochemistry, dielectrics, diamagnetism and the lines-of-force picture, written almost without mathematics.
-2. **Introduction to Electrodynamics (4th ed.)**. Griffiths, David J., 2017. _Cambridge University Press (earlier Pearson)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL1999763W) · ISBN [9780321856562](https://openlibrary.org/isbn/9780321856562)
+2. ⚠️ **Introduction to Electrodynamics (4th ed.)**. Griffiths, David J., 2017. _Cambridge University Press (earlier Pearson)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL1999763W) · ISBN [9780321856562](https://openlibrary.org/isbn/9780321856562)
    The most popular undergraduate electromagnetism textbook, famous for its clear, friendly explanations from vector calculus to radiation and relativity. The best first serious book.
 3. 🔗 **8.02 Physics II: Electricity and Magnetism (Walter Lewin video lectures, recorded 2002)**. Lewin, Walter, 2007. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/8-02-physics-ii-electricity-and-magnetism-spring-2007/)
    MIT's first-year electricity and magnetism course; Lewin's 36 lectures (also at videolectures.net) are famous for spectacular demonstrations.

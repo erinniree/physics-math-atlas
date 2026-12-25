@@ -30,7 +30,7 @@ The saga shows how precision measurement probes physics far beyond collider ener
 
 ## MUST read/watch
 
-1. 🔒 **Measurement of the Positive Muon Anomalous Magnetic Moment to 127 ppb**. Muon g-2 Collaboration, 2025. _submitted to Physical Review Letters (arXiv June 2025)_. `research · experiment · milestone`. [link](https://muon-g-2.fnal.gov/result2025.pdf)
+1. ⚠️ **Measurement of the Positive Muon Anomalous Magnetic Moment to 127 ppb**. Muon g-2 Collaboration, 2025. _submitted to Physical Review Letters (arXiv June 2025)_. `research · experiment · milestone`. [link](https://muon-g-2.fnal.gov/result2025.pdf)
    Fermilab's final muon g-2 result (June 2025) measured the muon's anomalous magnetism to 127 parts per billion, agreeing with earlier runs and beating the design goal.
 2. ✅ **The anomalous magnetic moment of the muon in the Standard Model: an update**. Muon g-2 Theory Initiative, 2025. _Physics Reports 1143_. `research · survey · critique`. [link](https://arxiv.org/abs/2505.21476) · [arXiv:2505.21476](https://arxiv.org/abs/2505.21476)
    The 2025 Theory Initiative update switched to lattice-QCD for the hardest strong-force piece; the Standard Model prediction now agrees with experiment, so the famous 'muon g-2 anomaly' essentially dissolved, though disagreements between methods remain unexplained.

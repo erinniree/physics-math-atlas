@@ -40,7 +40,7 @@ Kadanoff's 1966 picture is the intuitive heart of the renormalization group: phy
    Compact, elegant graduate introduction to the renormalization group in real space, with conformal invariance and percolation.
 2. **Lectures on Phase Transitions and the Renormalization Group**. Goldenfeld, Nigel, 1992. _Addison-Wesley_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL4289742W) · ISBN [9780201554090](https://openlibrary.org/isbn/9780201554090)
    Beloved, physically intuitive lectures on why phase transitions happen and how the renormalization group explains universality.
-3. **Press release: The 1982 Nobel Prize in Physics (Wilson)**. Royal Swedish Academy of Sciences, 1982. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1982/press-release/)
+3. ⚠️ **Press release: The 1982 Nobel Prize in Physics (Wilson)**. Royal Swedish Academy of Sciences, 1982. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1982/press-release/)
    Announces Kenneth Wilson's prize for the theory of critical phenomena in phase transitions, building on Kadanoff's block-spin scaling.
 4. **Renormalization: Why Bigger is Simpler**. Broken Symmetries, 2023. _YouTube (Broken Symmetries)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=9vFbyHNz-8g)
    Visual explanation of coarse-graining (Kadanoff block spins) and why critical systems look the same at every scale.

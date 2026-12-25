@@ -45,7 +45,7 @@ Introduced by Vafa in 2005, it turns quantum gravity into a source of constraint
    Conjectures that stable universes with positive dark energy may be impossible in string theory, challenging KKLT and provoking a large debate.
 4. **String Theory Predictions through the Swampland! Miguel Montero Interview**. Montero, Miguel, 2025. _YouTube (International Society for Quantum Gravity)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=3trCZghXTsE)
    Interview explaining the swampland programme: which low-energy theories can or cannot come from consistent quantum gravity.
-5. **The Elegant Universe**. Greene, Brian, 1999. _W. W. Norton_. `popular · popular-book · learning`. [link](https://archive.org/details/elegantuniverses0000gree) · ISBN [9780375708114](https://openlibrary.org/isbn/9780375708114)
+5. ✅ **The Elegant Universe**. Greene, Brian, 1999. _W. W. Norton_. `popular · popular-book · learning`. [link](https://archive.org/details/elegantuniverses0000gree) · ISBN [9780375708114](https://openlibrary.org/isbn/9780375708114)
    The best-selling explanation of string theory as a unified theory of all forces, from relativity and quantum mechanics to extra dimensions.
 
 ---

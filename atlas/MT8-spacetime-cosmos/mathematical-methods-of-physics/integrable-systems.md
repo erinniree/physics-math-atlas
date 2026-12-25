@@ -34,7 +34,7 @@ Exact solutions are precious benchmarks in a subject full of approximations. The
 
 1. ✅ **Zur Theorie der Metalle I. Eigenwerte und Eigenfunktionen der linearen Atomkette**. Bethe, Hans, 1931. _Zeitschrift für Physik_. `research · paper · origin`. [DOI 10.1007/bf01341708](https://doi.org/10.1007/bf01341708)
    Solves a chain of interacting quantum magnets exactly with a clever guess (the Bethe ansatz), the origin of quantum integrable systems.
-2. **Exactly Solved Models in Statistical Mechanics**. Baxter, Rodney, 1982. _Academic Press_. `grad · textbook · textbook`. [link](https://archive.org/details/exactlysolvedmod0000baxt) · ISBN [9780120831807](https://openlibrary.org/isbn/9780120831807)
+2. ✅ **Exactly Solved Models in Statistical Mechanics**. Baxter, Rodney, 1982. _Academic Press_. `grad · textbook · textbook`. [link](https://archive.org/details/exactlysolvedmod0000baxt) · ISBN [9780120831807](https://openlibrary.org/isbn/9780120831807)
    Standard reference on exactly solvable lattice models, from Onsager's 2D Ising solution to Bethe ansatz and Yang-Baxter methods (graduate level).
 
 ## SHOULD read/watch
@@ -53,7 +53,7 @@ Exact solutions are precious benchmarks in a subject full of approximations. The
    Rewrites classical mechanics in the language of modern geometry (manifolds, differential forms, symplectic structure); the book that made mechanics a living branch of mathematics again.
 7. ✅ **Integrals of nonlinear equations of evolution and solitary waves**. Lax, Peter D., 1968. _Communications on Pure and Applied Mathematics 21_. `research · paper · milestone`. [DOI 10.1002/cpa.3160210503](https://doi.org/10.1002/cpa.3160210503)
    Lax recast the inverse scattering method in terms of a 'Lax pair' of operators, the algebraic structure that identifies and explains integrable equations; cited for Lax's 2005 Abel Prize.
-8. **The Self-Duality Equations on a Riemann Surface**. Hitchin, N. J., 1987. _Proceedings of the London Mathematical Society_. `research · paper · origin`. [DOI 10.1112/plms/s3-55.1.59](https://doi.org/10.1112/plms/s3-55.1.59)
+8. ⚠️ **The Self-Duality Equations on a Riemann Surface**. Hitchin, N. J., 1987. _Proceedings of the London Mathematical Society_. `research · paper · origin`. [DOI 10.1112/plms/s3-55.1.59](https://doi.org/10.1112/plms/s3-55.1.59)
    Higgs bundles and the Hitchin system, a meeting point of geometry, physics and the Langlands programme (Shaw 2016).
 
 ---

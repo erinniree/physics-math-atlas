@@ -34,7 +34,7 @@ _Also linked, but not yet in the atlas:_ `complex-numbers`
 
 1. ✅ **On quaternions; or on a new system of imaginaries in algebra**. Hamilton, William Rowan, 1844. _Philosophical Magazine 25_. `research · paper · origin`. [DOI 10.1080/14786444408644923](https://doi.org/10.1080/14786444408644923)
    Hamilton's quaternions were the first number system whose multiplication is not commutative (ij is not ji). They showed algebra could break old rules and are still used to describe 3D rotations.
-2. **Naive Lie Theory**. Stillwell, John, 2008. _Springer (Undergraduate Texts in Mathematics)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL890725W) · ISBN [9780387782140](https://openlibrary.org/isbn/9780387782140)
+2. ⚠️ **Naive Lie Theory**. Stillwell, John, 2008. _Springer (Undergraduate Texts in Mathematics)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL890725W) · ISBN [9780387782140](https://openlibrary.org/isbn/9780387782140)
    Introduces Lie groups through matrix groups and quaternions, needing only calculus and linear algebra.
 
 ## SHOULD read/watch
@@ -43,7 +43,7 @@ _Also linked, but not yet in the atlas:_ `complex-numbers`
    Frobenius developed matrix theory systematically (minimal polynomial, Cayley-Hamilton in general) and proved that the only finite-dimensional real division algebras are the reals, complex numbers and quaternions.
 2. ✅ **Applications of Grassmann's Extensive Algebra**. Clifford, William Kingdon, 1878. _American Journal of Mathematics 1_. `research · paper · origin`. [DOI 10.2307/2369379](https://doi.org/10.2307/2369379)
    Clifford fused Grassmann's algebra of directions with Hamilton's quaternions into 'geometric' (Clifford) algebras, which later describe electron spin through the Dirac equation.
-3. **Why Beauty Is Truth: A History of Symmetry**. Stewart, Ian, 2007. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/whybeautyistruth00stew_0) · ISBN [9780465082360](https://openlibrary.org/isbn/9780465082360)
+3. ✅ **Why Beauty Is Truth: A History of Symmetry**. Stewart, Ian, 2007. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/whybeautyistruth00stew_0) · ISBN [9780465082360](https://openlibrary.org/isbn/9780465082360)
    The history of the mathematics of symmetry, from Babylonian equations through Galois to the Lie groups of particle physics.
 4. **A History of Abstract Algebra**. Kleiner, Israel, 2007. _Birkhäuser_. `undergrad · survey · survey`. [link](https://openlibrary.org/works/OL19505518W) · ISBN [9780817646851](https://openlibrary.org/isbn/9780817646851)
    A short, readable history of how equations, number theory and geometry turned into groups, rings, fields and linear algebra; the best single map of this sub-domain's story.

@@ -50,7 +50,7 @@ Moduli spaces turn classification into geometry and are among the most studied s
    Proves Witten's conjecture linking intersection numbers on moduli spaces of curves to 2D quantum gravity, via ribbon graphs and matrix models; part of Kontsevich's 1998 Fields Medal.
 4. ✅ **Simple geodesics and Weil-Petersson volumes of moduli spaces of bordered Riemann surfaces**. Mirzakhani, Maryam, 2007. _Inventiones Mathematicae_. `research · paper · origin`. [DOI 10.1007/s00222-006-0013-2](https://doi.org/10.1007/s00222-006-0013-2)
    Computes volumes of moduli spaces by a recursion and gives a new proof of Witten's conjecture; cited for Mirzakhani's 2014 Fields Medal.
-5. 🔒 **A Primer on Mapping Class Groups**. Farb, Benson; Margalit, Dan, 2011. _Princeton University Press, Princeton Mathematical Series 49_. `grad · textbook · textbook`. [link](https://zbmath.org/5960418) · ISBN [9780691147949](https://openlibrary.org/isbn/9780691147949)
+5. ⚠️ **A Primer on Mapping Class Groups**. Farb, Benson; Margalit, Dan, 2011. _Princeton University Press, Princeton Mathematical Series 49_. `grad · textbook · textbook`. [link](https://zbmath.org/5960418) · ISBN [9780691147949](https://openlibrary.org/isbn/9780691147949)
    The standard textbook on mapping class groups of surfaces, the symmetries of surfaces up to deformation, including Dehn twists, Teichmuller space and Thurston's classification. Readable and full of pictures.
 6. **Algebraic Spaces and Stacks: Ideas**. Dupuy, Taylor, 2015. _YouTube_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=9SrNfj5OE8s)
    An informal lecture on the motivating ideas behind algebraic spaces and stacks: spaces that remember the symmetries of the objects they parametrize.

@@ -41,7 +41,7 @@ Invented by Grothendieck and Verdier in the early 1960s for duality theorems in 
    Verdier's thesis, written under Grothendieck, defined derived and triangulated categories, the framework now standard for homological algebra.
 2. 🔗 **Higher Algebra**. Lurie, Jacob, 2017. _author's website (IAS)_. `research · lecture-notes · learning`. [link](https://www.math.ias.edu/~lurie/papers/HA.pdf)
    Lurie's huge treatise redoing algebra (rings, modules, derived categories) inside infinity-categories, the frontier language of homotopical algebra.
-3. **Derived categories for the working mathematician**. Thomas, R. P., 2000. _arXiv_. `grad · lecture-notes · learning`. [link](https://arxiv.org/abs/math/0001045) · [arXiv:math/0001045](https://arxiv.org/abs/math/0001045)
+3. ✅ **Derived categories for the working mathematician**. Thomas, R. P., 2000. _arXiv_. `grad · lecture-notes · learning`. [link](https://arxiv.org/abs/math/0001045) · [arXiv:math/0001045](https://arxiv.org/abs/math/0001045)
    A short, informal introduction to derived categories, from abelian categories of sheaves and chain complexes to why they appear in mirror symmetry.
 
 ---

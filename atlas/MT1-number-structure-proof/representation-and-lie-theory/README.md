@@ -98,10 +98,10 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
-| 1 | [Representations and Characters of Groups](https://openlibrary.org/works/OL29345970W) — James and Liebeck | 1993 | undergrad | textbook | [Character theory of finite groups](character-theory.md) |
+| 1 | ⚠️ [Representations and Characters of Groups](https://openlibrary.org/works/OL29345970W) — James and Liebeck | 1993 | undergrad | textbook | [Character theory of finite groups](character-theory.md) |
 | 2 | [Lie Groups, Lie Algebras, and Representations: An Elementary Introduction](https://openlibrary.org/works/OL20671601W) — Hall | 2003 | undergrad | textbook | [Lie groups and Lie algebras](lie-groups-lie-algebras.md), [Peter-Weyl theorem](peter-weyl-theorem.md) |
-| 3 | [Naive Lie Theory](https://openlibrary.org/works/OL890725W) — Stillwell | 2008 | undergrad | textbook | [Lie groups and Lie algebras](lie-groups-lie-algebras.md) |
-| 4 | [Group Theory and Its Application to the Quantum Mechanics of Atomic Spectra](https://openlibrary.org/works/OL12598714W) — Wigner | 1959 | grad | textbook | [Wigner's classification of particles](wigner-classification.md) |
+| 3 | ⚠️ [Naive Lie Theory](https://openlibrary.org/works/OL890725W) — Stillwell | 2008 | undergrad | textbook | [Lie groups and Lie algebras](lie-groups-lie-algebras.md) |
+| 4 | ⚠️ [Group Theory and Its Application to the Quantum Mechanics of Atomic Spectra](https://openlibrary.org/works/OL12598714W) — Wigner | 1959 | grad | textbook | [Wigner's classification of particles](wigner-classification.md) |
 | 5 | [Introduction to Lie Algebras and Representation Theory](https://openlibrary.org/works/OL1729641W) — Humphreys | 1972 | grad | textbook | [Killing-Cartan classification of simple Lie algebras](killing-cartan-classification.md) |
 | 6 | [Linear Representations of Finite Groups](https://openlibrary.org/works/OL37609132W) — Serre | 1977 | grad | textbook | [Character theory of finite groups](character-theory.md), [Representation theory](representation-theory.md) |
 | 7 | [Lie Algebras in Particle Physics](https://openlibrary.org/works/OL514849W) — Georgi | 1982 | grad | textbook | [The eightfold way (SU(3) flavour symmetry)](eightfold-way.md) |
@@ -118,7 +118,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 18 | ✅ [A new class of Lie algebras](https://doi.org/10.1016/0021-8693%2868%2990096-3) — Moody | 1968 | research | paper | [Kac-Moody algebras](kac-moody-algebras.md) |
 | 19 | ✅ [Simple irreducible graded Lie algebras of finite growth](https://doi.org/10.1070/IM1968v002n06ABEH000729) — Kac | 1968 | research | paper | [Kac-Moody algebras](kac-moody-algebras.md) |
 | 20 | ✅ [A q-difference analogue of U(g) and the Yang-Baxter equation](https://doi.org/10.1007/BF00704588) — Jimbo | 1985 | research | paper | [Quantum groups and Hopf algebras](quantum-groups.md) |
-| 21 | [Vertex Operator Algebras and the Monster](https://openlibrary.org/works/OL3922298W) — Frenkel et al. | 1988 | research | textbook | [Vertex operator algebras](vertex-operator-algebras.md) |
+| 21 | ⚠️ [Vertex Operator Algebras and the Monster](https://openlibrary.org/works/OL3922298W) — Frenkel et al. | 1988 | research | textbook | [Vertex operator algebras](vertex-operator-algebras.md) |
 | 22 | ✅ [Monstrous moonshine and monstrous Lie superalgebras](https://doi.org/10.1007/BF01232032) — Borcherds | 1992 | research | paper | [Vertex operator algebras](vertex-operator-algebras.md) |
 
 ## Concepts

@@ -66,7 +66,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
-| 1 | [Quantum: Einstein, Bohr, and the Great Debate about the Nature of Reality](https://archive.org/details/quantumeinsteinb0000kuma) — Kumar | 2008 | popular | popular-book | [Planck's quantum hypothesis](planck-quantum-hypothesis.md), [Bohr model of the atom](bohr-model.md) |
+| 1 | ✅ [Quantum: Einstein, Bohr, and the Great Debate about the Nature of Reality](https://archive.org/details/quantumeinsteinb0000kuma) — Kumar | 2008 | popular | popular-book | [Planck's quantum hypothesis](planck-quantum-hypothesis.md), [Bohr model of the atom](bohr-model.md) |
 | 2 | 🔒 [The Feynman Lectures on Physics, Vol. III: Quantum Mechanics](https://www.feynmanlectures.caltech.edu/III_toc.html) — Feynman et al. | 1965 | undergrad | textbook | [Wave-particle duality and matter waves](wave-particle-duality.md) |
 | 3 | ✅ [Demonstration of single-electron buildup of an interference pattern](https://doi.org/10.1119/1.16104) — Tonomura et al. | 1989 | undergrad | paper | [Wave-particle duality and matter waves](wave-particle-duality.md) |
 | 4 | Atomic Physics — Foot | 2005 | undergrad | textbook | [Bohr model of the atom](bohr-model.md) |

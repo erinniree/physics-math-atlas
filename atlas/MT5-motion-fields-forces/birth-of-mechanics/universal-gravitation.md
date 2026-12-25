@@ -40,7 +40,7 @@ It was the first universal law of nature, joining heaven and Earth, and it expla
 
 ## SHOULD read/watch
 
-1. **Never at Rest: A Biography of Isaac Newton**. Westfall, Richard S., 1980. _Cambridge University Press_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL2940690W) · ISBN [9780521231435](https://openlibrary.org/isbn/9780521231435)
+1. ⚠️ **Never at Rest: A Biography of Isaac Newton**. Westfall, Richard S., 1980. _Cambridge University Press_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL2940690W) · ISBN [9780521231435](https://openlibrary.org/isbn/9780521231435)
    The definitive scholarly biography of Newton; shows how the Principia grew out of his work on calculus, optics, alchemy and theology and his rivalry with Hooke and Leibniz.
 2. ✅ **8.01 Physics I: Classical Mechanics (Fall 1999 video lectures)**. Lewin, Walter, 1999. _MIT OpenCourseWare, archived at Internet Archive_. `intro · video · learning`. [link](https://archive.org/details/MIT8.01F99/)
    Walter Lewin's famously theatrical first-year MIT lectures with live demonstrations (riding a pendulum, a wrecking ball to the chin) that make Newton's laws and energy conservation unforgettable.

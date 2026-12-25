@@ -35,14 +35,14 @@ It was the first great application of scientific computing and showed the power 
 
 1. **Numerical Integration of the Barotropic Vorticity Equation**. Charney, Jule G.; Fjørtoft, Ragnar; von Neumann, John, 1950. _Tellus 2_. `research · paper · milestone`
    The first successful computer weather forecast, made on ENIAC, which launched numerical weather prediction and computational science.
-2. ✅ **Weather Prediction by Numerical Process**. Richardson, Lewis Fry, 1922. _Cambridge University Press_. `research · historical-text · origin`
+2. **Weather Prediction by Numerical Process**. Richardson, Lewis Fry, 1922. _Cambridge University Press_. `research · historical-text · origin`
    Richardson's visionary plan to forecast weather by solving the equations of the atmosphere on a grid, with a hand-computed (and failed) trial forecast and his dream of a 'forecast factory' of human computers.
 
 ## SHOULD read/watch
 
 1. ✅ **Deterministic Nonperiodic Flow**. Lorenz, Edward N., 1963. _Journal of the Atmospheric Sciences 20(2)_. `research · paper · origin`. [link](https://doi.org/10.1175/1520-0469%281963%29020%3C0130:DNF%3E2.0.CO;2) · [DOI 10.1175/1520-0469(1963)020&lt;0130:dnf&gt;2.0.co;2](https://doi.org/10.1175/1520-0469%281963%29020%3C0130:dnf%3E2.0.co;2)
    Lorenz showed that three simple equations modelling convection have solutions that never repeat and are exquisitely sensitive to initial conditions (the butterfly effect), proving that determinism does not imply predictability and introducing the first strange attractor.
-2. **A New Approach to Linear Filtering and Prediction Problems**. Kalman, Rudolf E., 1960. _Journal of Basic Engineering 82_. `research · paper · origin`. [DOI 10.1115/1.3662552](https://doi.org/10.1115/1.3662552)
+2. ✅ **A New Approach to Linear Filtering and Prediction Problems**. Kalman, Rudolf E., 1960. _Journal of Basic Engineering 82_. `research · paper · origin`. [DOI 10.1115/1.3662552](https://doi.org/10.1115/1.3662552)
    The Kalman filter: a recursive recipe that combines a model's prediction with noisy measurements to give the best estimate of a system's state, used in Apollo navigation, GPS, phones and weather data assimilation.
 3. **The Emergence of Numerical Weather Prediction: Richardson's Dream**. Lynch, Peter, 2006. _Cambridge University Press_. `undergrad · textbook · learning`
    Reconstructs Richardson's 1922 hand-computed forecast, explains why it failed (unbalanced initial data and the CFL limit) and how the first computer forecasts of 1950 succeeded.

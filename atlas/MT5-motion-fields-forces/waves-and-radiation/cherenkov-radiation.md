@@ -45,8 +45,8 @@ It gives the blue glow of nuclear reactors and is the working principle of huge 
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **The Nobel Prize in Physics 1958 (Cherenkov, Frank, Tamm)**. Royal Swedish Academy of Sciences, 1958. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1958/summary/)
-- **Feynman Lectures Vol. I, Ch. 51: Waves**. Feynman, Richard P.; Leighton, Robert B.; Sands, Matthew, 1963. _The Feynman Lectures on Physics (Caltech online edition)_. `undergrad · textbook · textbook`. [link](https://www.feynmanlectures.caltech.edu/I_51.html)
+- ⚠️ **The Nobel Prize in Physics 1958 (Cherenkov, Frank, Tamm)**. Royal Swedish Academy of Sciences, 1958. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1958/summary/)
+- ⚠️ **Feynman Lectures Vol. I, Ch. 51: Waves**. Feynman, Richard P.; Leighton, Robert B.; Sands, Matthew, 1963. _The Feynman Lectures on Physics (Caltech online edition)_. `undergrad · textbook · textbook`. [link](https://www.feynmanlectures.caltech.edu/I_51.html)
 
 </details>
 

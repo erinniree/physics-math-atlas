@@ -47,14 +47,14 @@ Scattering explains the colours of the natural world, is used to measure particl
    The standard text on Rayleigh and Mie scattering by particles.
 5. ✅ **Lectures on Electromagnetism**. Tong, David, 2015. _University of Cambridge, DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/em.html)
    Undergraduate notes from Maxwell's equations to the Lorentz force, radiation and Rayleigh scattering (why the sky is blue), with a note on monopoles.
-6. **Feynman Lectures Vol. I, Ch. 32: Radiation Damping. Light Scattering**. Feynman, Richard P.; Leighton, Robert B.; Sands, Matthew, 1963. _The Feynman Lectures on Physics (Caltech online edition)_. `undergrad · textbook · textbook`. [link](https://www.feynmanlectures.caltech.edu/I_32.html)
+6. 🔒 **Feynman Lectures Vol. I, Ch. 32: Radiation Damping. Light Scattering**. Feynman, Richard P.; Leighton, Robert B.; Sands, Matthew, 1963. _The Feynman Lectures on Physics (Caltech online edition)_. `undergrad · textbook · textbook`. [link](https://www.feynmanlectures.caltech.edu/I_32.html)
    Why the sky is blue: Rayleigh scattering of light by atoms, explained from oscillating charges.
 7. ✅ **The Theory of Sound**. Strutt, John William (Lord Rayleigh), 1877. _Macmillan, London_. `research · book · milestone`. [link](https://archive.org/details/theorysound06raylgoog)
    Rayleigh's classic treatise on vibrations and waves, the general mathematics of oscillation, resonance and wave propagation shared by sound and light.
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **Sir Venkata Raman - Facts**. Royal Swedish Academy of Sciences, 1930. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1930/raman/facts/)
+- ⚠️ **Sir Venkata Raman - Facts**. Royal Swedish Academy of Sciences, 1930. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1930/raman/facts/)
 
 </details>
 

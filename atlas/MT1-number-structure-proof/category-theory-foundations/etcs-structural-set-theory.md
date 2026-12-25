@@ -40,7 +40,7 @@ It shows that mathematics can rest on the idea of structure-preserving maps rath
    Summary of Lawvere’s thesis: an algebraic theory (like "groups") is itself a category and its models are functors. The start of categorical logic.
 2. ✅ **Category Theory**. Stanford Encyclopedia of Philosophy, 1996. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/category-theory/)
    History and philosophy of category theory, including its role as an alternative foundation.
-3. **Rethinking set theory**. Leinster, Tom, 2012. _arXiv (American Mathematical Monthly 2014)_. `undergrad · survey · learning`. [link](https://arxiv.org/abs/1212.6543) · [arXiv:1212.6543](https://arxiv.org/abs/1212.6543)
+3. ⚠️ **Rethinking set theory**. Leinster, Tom, 2012. _arXiv (American Mathematical Monthly 2014)_. `undergrad · survey · learning`. [link](https://arxiv.org/abs/1212.6543) · [arXiv:1212.6543](https://arxiv.org/abs/1212.6543)
    A short, friendly article presenting Lawvere's Elementary Theory of the Category of Sets as ten plain axioms about functions, arguing it matches how working mathematicians actually use sets.
 4. ✅ **Conceptual Mathematics: A First Introduction to Categories**. Lawvere, F. William; Schanuel, Stephen H., 1997. _Cambridge University Press_. `intro · textbook · learning`. [DOI 10.1017/cbo9780511804199](https://doi.org/10.1017/cbo9780511804199)
    An introduction to categories for beginners by the founder of ETCS and elementary toposes, using sets, maps and simple dynamical systems as examples.

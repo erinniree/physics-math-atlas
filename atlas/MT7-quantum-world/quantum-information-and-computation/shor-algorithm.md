@@ -41,11 +41,11 @@ It showed that a quantum computer would break the RSA and elliptic-curve cryptog
 
 1. ✅ **Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms on a Quantum Computer**. Shor, Peter W., 1997. _SIAM Journal on Computing_. `research · paper · origin`. [DOI 10.1137/s0097539795293172](https://doi.org/10.1137/s0097539795293172) · [arXiv:quant-ph/9508027](https://arxiv.org/abs/quant-ph/9508027)
    Shows a quantum computer could factor large numbers quickly, which would break RSA encryption. It turned quantum computing from a curiosity into a major field (conference version 1994; Nevanlinna Prize 1998).
-2. **Quantum Computer Science: An Introduction**. Mermin, N. David, 2007. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an:1148.81001) · ISBN [9780521876582](https://openlibrary.org/isbn/9780521876582)
+2. ⚠️ **Quantum Computer Science: An Introduction**. Mermin, N. David, 2007. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an:1148.81001) · ISBN [9780521876582](https://openlibrary.org/isbn/9780521876582)
    Concise introduction to quantum computing written for computer scientists, assuming no physics.
 3. **Quantum Computing for Everyone**. Bernhardt, Chris, 2019. _MIT Press_. `intro · popular-book · learning`
    Gentle introduction using only high-school mathematics: qubits, entanglement, Bell, teleportation, Shor and Grover.
-4. **On the power of quantum computation**. Simon, Daniel R., 1994. _Proceedings 35th Annual Symposium on Foundations of Computer Science (FOCS), IEEE_. `research · paper · origin`. [DOI 10.1109/sfcs.1994.365701](https://doi.org/10.1109/sfcs.1994.365701)
+4. ⚠️ **On the power of quantum computation**. Simon, Daniel R., 1994. _Proceedings 35th Annual Symposium on Foundations of Computer Science (FOCS), IEEE_. `research · paper · origin`. [DOI 10.1109/sfcs.1994.365701](https://doi.org/10.1109/sfcs.1994.365701)
    Simon's problem: an exponential quantum speed-up for finding a hidden pattern, which directly inspired Shor's period-finding approach to factoring.
 
 ---

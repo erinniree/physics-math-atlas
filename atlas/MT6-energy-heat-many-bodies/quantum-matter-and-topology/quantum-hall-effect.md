@@ -42,7 +42,7 @@ Von Klitzing's 1980 discovery (Nobel 1985) is so exact that it now defines the o
    The TKNN paper shows the Hall conductance is a topological integer (a Chern number) of the electron bands, which is why it is so exact. It is the birth of topological band theory (Nobel 2016).
 3. ✅ **Lectures on the Quantum Hall Effect**. Tong, David, 2016. _University of Cambridge (DAMTP); arXiv_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/qhe.html) · [arXiv:1606.06687](https://arxiv.org/abs/1606.06687)
    Free, beautifully written notes covering the integer and fractional quantum Hall effects, Berry phase, Chern numbers and Chern-Simons theory.
-4. **Modern Condensed Matter Physics**. Girvin, Steven M.; Yang, Kun, 2019. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9781107137394) · ISBN [9781107137394](https://openlibrary.org/isbn/9781107137394)
+4. ⚠️ **Modern Condensed Matter Physics**. Girvin, Steven M.; Yang, Kun, 2019. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9781107137394) · ISBN [9781107137394](https://openlibrary.org/isbn/9781107137394)
    A modern graduate text that puts topology, Berry phases and quantum Hall physics alongside the classic topics.
 
 ## SHOULD read/watch

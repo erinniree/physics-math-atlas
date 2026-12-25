@@ -35,7 +35,7 @@ It solved a long-standing conflict between Ptolemy's accurate models and the phy
 
 ## SHOULD read/watch
 
-1. **Encyclopedia of the History of Arabic Science (3 vols)**. Rashed, Roshdi; Morelon, Régis, 1996. _Routledge_. `undergrad · encyclopedia · survey`. [link](https://openlibrary.org/works/OL16947103W) · ISBN [9780415124126](https://openlibrary.org/isbn/9780415124126)
+1. ⚠️ **Encyclopedia of the History of Arabic Science (3 vols)**. Rashed, Roshdi; Morelon, Régis, 1996. _Routledge_. `undergrad · encyclopedia · survey`. [link](https://openlibrary.org/works/OL16947103W) · ISBN [9780415124126](https://openlibrary.org/isbn/9780415124126)
    Chapters by leading specialists on astronomy, mathematics, optics and other sciences in the Islamic world, the reference work for this period.
 2. ✅ **The House of Wisdom: How Arabic Science Saved Ancient Knowledge and Gave Us the Renaissance (UK title: Pathfinders)**. Al-Khalili, Jim, 2011. _Penguin Press_. `popular · popular-book · learning`. [link](https://archive.org/details/houseofwisdomhow0000alkh)
    A physicist's readable account of the golden age of science in the Islamic world, from the Baghdad House of Wisdom to al-Biruni, Ibn al-Haytham and the Maragha astronomers.

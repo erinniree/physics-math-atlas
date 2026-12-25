@@ -52,7 +52,7 @@ _Nothing listed: a starting point._
    Translations of key original texts from five non-European traditions, each section edited by the leading specialist with clear introductions: the best single book for reading the sources yourself.
 6. 🔒 **The Story of Maths (4-part BBC/Open University TV series)**. du Sautoy, Marcus, 2008. _BBC Four / Open University_. `popular · video · learning`. [link](https://www.open.ac.uk/library/digital-archive/video:LAAK550W)
    Four hour-long programmes; the first three (The Language of the Universe, The Genius of the East, The Frontiers of Space) cover Egypt, Mesopotamia, Greece, China, India, the Islamic world and 17th-century Europe: the best video overview of this whole sweep.
-7. **Science and Civilisation in China, Volume 3: Mathematics and the Sciences of the Heavens and the Earth**. Needham, Joseph; Wang, Ling, 1959. _Cambridge University Press_. `research · book · survey`. [link](https://openlibrary.org/works/OL1186463W) · ISBN [9780521058018](https://openlibrary.org/isbn/9780521058018)
+7. ⚠️ **Science and Civilisation in China, Volume 3: Mathematics and the Sciences of the Heavens and the Earth**. Needham, Joseph; Wang, Ling, 1959. _Cambridge University Press_. `research · book · survey`. [link](https://openlibrary.org/works/OL1186463W) · ISBN [9780521058018](https://openlibrary.org/isbn/9780521058018)
    The volume of Needham's monumental series covering Chinese mathematics and astronomy; it put Chinese achievements on the world map of science history and posed the Needham question of why modern science arose in Europe.
 
 <details><summary>Also worth a look (COULD)</summary>

@@ -8,8 +8,8 @@
    "with_origin": 69,
    "with_learning": 69,
    "confirmed": 219,
-   "verified": 149,
-   "checked": 208
+   "verified": 145,
+   "checked": 225
   },
   "MT1-number-structure-proof": {
    "concepts": 125,
@@ -19,8 +19,8 @@
    "with_origin": 122,
    "with_learning": 121,
    "confirmed": 544,
-   "verified": 355,
-   "checked": 554
+   "verified": 362,
+   "checked": 616
   },
   "MT2-space-shape": {
    "concepts": 76,
@@ -30,8 +30,8 @@
    "with_origin": 75,
    "with_learning": 67,
    "confirmed": 292,
-   "verified": 164,
-   "checked": 301
+   "verified": 166,
+   "checked": 314
   },
   "MT3-change-continuity": {
    "concepts": 90,
@@ -41,8 +41,8 @@
    "with_origin": 88,
    "with_learning": 88,
    "confirmed": 347,
-   "verified": 180,
-   "checked": 305
+   "verified": 181,
+   "checked": 391
   },
   "MT4-chance-information-computation": {
    "concepts": 80,
@@ -52,8 +52,8 @@
    "with_origin": 80,
    "with_learning": 80,
    "confirmed": 296,
-   "verified": 223,
-   "checked": 340
+   "verified": 222,
+   "checked": 344
   },
   "MT5-motion-fields-forces": {
    "concepts": 84,
@@ -63,8 +63,8 @@
    "with_origin": 84,
    "with_learning": 84,
    "confirmed": 328,
-   "verified": 200,
-   "checked": 343
+   "verified": 203,
+   "checked": 374
   },
   "MT6-energy-heat-many-bodies": {
    "concepts": 105,
@@ -74,8 +74,8 @@
    "with_origin": 105,
    "with_learning": 103,
    "confirmed": 419,
-   "verified": 297,
-   "checked": 408
+   "verified": 299,
+   "checked": 468
   },
   "MT7-quantum-world": {
    "concepts": 139,
@@ -85,8 +85,8 @@
    "with_origin": 139,
    "with_learning": 138,
    "confirmed": 633,
-   "verified": 494,
-   "checked": 662
+   "verified": 484,
+   "checked": 733
   },
   "MT8-spacetime-cosmos": {
    "concepts": 117,
@@ -96,8 +96,8 @@
    "with_origin": 116,
    "with_learning": 109,
    "confirmed": 531,
-   "verified": 344,
-   "checked": 499
+   "verified": 362,
+   "checked": 587
   },
   "MT9-big-picture": {
    "concepts": 31,
@@ -107,8 +107,8 @@
    "with_origin": 31,
    "with_learning": 30,
    "confirmed": 126,
-   "verified": 103,
-   "checked": 154
+   "verified": 109,
+   "checked": 164
   }
  },
  "topics": {
@@ -120,8 +120,8 @@
    "with_origin": 46,
    "with_learning": 46,
    "confirmed": 152,
-   "verified": 103,
-   "checked": 148
+   "verified": 99,
+   "checked": 155
   },
   "premodern-natural-philosophy": {
    "concepts": 23,
@@ -131,8 +131,8 @@
    "with_origin": 23,
    "with_learning": 23,
    "confirmed": 88,
-   "verified": 60,
-   "checked": 82
+   "verified": 58,
+   "checked": 93
   },
   "axioms-and-proof": {
    "concepts": 7,
@@ -142,8 +142,8 @@
    "with_origin": 7,
    "with_learning": 7,
    "confirmed": 82,
-   "verified": 45,
-   "checked": 71
+   "verified": 47,
+   "checked": 91
   },
   "set-theory-and-infinity": {
    "concepts": 10,
@@ -153,8 +153,8 @@
    "with_origin": 9,
    "with_learning": 10,
    "confirmed": 54,
-   "verified": 32,
-   "checked": 51
+   "verified": 33,
+   "checked": 62
   },
   "logic-and-incompleteness": {
    "concepts": 12,
@@ -164,8 +164,8 @@
    "with_origin": 12,
    "with_learning": 12,
    "confirmed": 52,
-   "verified": 43,
-   "checked": 70
+   "verified": 44,
+   "checked": 73
   },
   "computability-and-type-theory": {
    "concepts": 10,
@@ -175,8 +175,8 @@
    "with_origin": 10,
    "with_learning": 10,
    "confirmed": 55,
-   "verified": 36,
-   "checked": 54
+   "verified": 39,
+   "checked": 65
   },
   "category-theory-foundations": {
    "concepts": 4,
@@ -187,7 +187,7 @@
    "with_learning": 4,
    "confirmed": 27,
    "verified": 19,
-   "checked": 29
+   "checked": 32
   },
   "elementary-number-theory": {
    "concepts": 10,
@@ -197,8 +197,8 @@
    "with_origin": 10,
    "with_learning": 10,
    "confirmed": 70,
-   "verified": 51,
-   "checked": 75
+   "verified": 53,
+   "checked": 76
   },
   "analytic-number-theory": {
    "concepts": 11,
@@ -208,8 +208,8 @@
    "with_origin": 11,
    "with_learning": 10,
    "confirmed": 48,
-   "verified": 37,
-   "checked": 54
+   "verified": 39,
+   "checked": 59
   },
   "algebraic-number-theory": {
    "concepts": 7,
@@ -220,7 +220,7 @@
    "with_learning": 7,
    "confirmed": 27,
    "verified": 24,
-   "checked": 30
+   "checked": 31
   },
   "arithmetic-geometry-and-langlands": {
    "concepts": 12,
@@ -231,7 +231,7 @@
    "with_learning": 12,
    "confirmed": 62,
    "verified": 47,
-   "checked": 64
+   "checked": 69
   },
   "equations-and-early-algebra": {
    "concepts": 5,
@@ -242,7 +242,7 @@
    "with_learning": 5,
    "confirmed": 36,
    "verified": 12,
-   "checked": 36
+   "checked": 37
   },
   "groups-and-symmetry": {
    "concepts": 6,
@@ -252,8 +252,8 @@
    "with_origin": 6,
    "with_learning": 6,
    "confirmed": 63,
-   "verified": 37,
-   "checked": 63
+   "verified": 35,
+   "checked": 65
   },
   "rings-fields-modules": {
    "concepts": 7,
@@ -263,8 +263,8 @@
    "with_origin": 7,
    "with_learning": 7,
    "confirmed": 30,
-   "verified": 14,
-   "checked": 31
+   "verified": 15,
+   "checked": 34
   },
   "linear-algebra": {
    "concepts": 8,
@@ -275,7 +275,7 @@
    "with_learning": 8,
    "confirmed": 49,
    "verified": 29,
-   "checked": 45
+   "checked": 51
   },
   "representation-and-lie-theory": {
    "concepts": 11,
@@ -285,8 +285,8 @@
    "with_origin": 11,
    "with_learning": 10,
    "confirmed": 61,
-   "verified": 28,
-   "checked": 57
+   "verified": 29,
+   "checked": 61
   },
   "homological-and-categorical-algebra": {
    "concepts": 5,
@@ -296,8 +296,8 @@
    "with_origin": 5,
    "with_learning": 3,
    "confirmed": 18,
-   "verified": 9,
-   "checked": 17
+   "verified": 10,
+   "checked": 19
   },
   "classical-geometry": {
    "concepts": 5,
@@ -307,8 +307,8 @@
    "with_origin": 5,
    "with_learning": 5,
    "confirmed": 50,
-   "verified": 28,
-   "checked": 47
+   "verified": 27,
+   "checked": 52
   },
   "non-euclidean-and-riemannian": {
    "concepts": 4,
@@ -318,8 +318,8 @@
    "with_origin": 4,
    "with_learning": 4,
    "confirmed": 35,
-   "verified": 15,
-   "checked": 34
+   "verified": 14,
+   "checked": 36
   },
   "differential-geometry-and-manifolds": {
    "concepts": 9,
@@ -329,8 +329,8 @@
    "with_origin": 9,
    "with_learning": 8,
    "confirmed": 67,
-   "verified": 42,
-   "checked": 65
+   "verified": 44,
+   "checked": 66
   },
   "algebraic-topology": {
    "concepts": 8,
@@ -340,8 +340,8 @@
    "with_origin": 8,
    "with_learning": 8,
    "confirmed": 55,
-   "verified": 27,
-   "checked": 50
+   "verified": 28,
+   "checked": 56
   },
   "low-dimensional-topology": {
    "concepts": 10,
@@ -363,7 +363,7 @@
    "with_learning": 15,
    "confirmed": 54,
    "verified": 27,
-   "checked": 69
+   "checked": 71
   },
   "schemes-and-sheaves": {
    "concepts": 11,
@@ -395,8 +395,8 @@
    "with_origin": 7,
    "with_learning": 7,
    "confirmed": 17,
-   "verified": 16,
-   "checked": 22
+   "verified": 17,
+   "checked": 23
   },
   "calculus-and-its-founding": {
    "concepts": 6,
@@ -406,8 +406,8 @@
    "with_origin": 6,
    "with_learning": 6,
    "confirmed": 61,
-   "verified": 28,
-   "checked": 61
+   "verified": 26,
+   "checked": 70
   },
   "real-analysis-and-rigor": {
    "concepts": 6,
@@ -417,8 +417,8 @@
    "with_origin": 5,
    "with_learning": 6,
    "confirmed": 33,
-   "verified": 12,
-   "checked": 29
+   "verified": 10,
+   "checked": 39
   },
   "complex-analysis": {
    "concepts": 5,
@@ -428,8 +428,8 @@
    "with_origin": 4,
    "with_learning": 5,
    "confirmed": 15,
-   "verified": 5,
-   "checked": 11
+   "verified": 7,
+   "checked": 16
   },
   "measure-and-integration": {
    "concepts": 3,
@@ -440,7 +440,7 @@
    "with_learning": 3,
    "confirmed": 12,
    "verified": 3,
-   "checked": 5
+   "checked": 12
   },
   "fourier-and-harmonic-analysis": {
    "concepts": 5,
@@ -450,8 +450,8 @@
    "with_origin": 5,
    "with_learning": 5,
    "confirmed": 35,
-   "verified": 14,
-   "checked": 20
+   "verified": 15,
+   "checked": 38
   },
   "functional-analysis-and-pde": {
    "concepts": 17,
@@ -461,8 +461,8 @@
    "with_origin": 17,
    "with_learning": 16,
    "confirmed": 88,
-   "verified": 29,
-   "checked": 62
+   "verified": 28,
+   "checked": 86
   },
   "dynamical-systems-and-chaos": {
    "concepts": 15,
@@ -472,8 +472,8 @@
    "with_origin": 15,
    "with_learning": 15,
    "confirmed": 69,
-   "verified": 51,
-   "checked": 83
+   "verified": 50,
+   "checked": 86
   },
   "ergodic-theory": {
    "concepts": 5,
@@ -484,7 +484,7 @@
    "with_learning": 4,
    "confirmed": 14,
    "verified": 12,
-   "checked": 20
+   "checked": 21
   },
   "numerical-and-scientific-computing": {
    "concepts": 15,
@@ -494,8 +494,8 @@
    "with_origin": 15,
    "with_learning": 15,
    "confirmed": 63,
-   "verified": 51,
-   "checked": 66
+   "verified": 50,
+   "checked": 71
   },
   "mathematical-modelling": {
    "concepts": 13,
@@ -505,8 +505,8 @@
    "with_origin": 13,
    "with_learning": 13,
    "confirmed": 44,
-   "verified": 17,
-   "checked": 22
+   "verified": 20,
+   "checked": 49
   },
   "classical-probability": {
    "concepts": 8,
@@ -539,7 +539,7 @@
    "with_learning": 10,
    "confirmed": 49,
    "verified": 35,
-   "checked": 59
+   "checked": 60
   },
   "statistics-and-inference": {
    "concepts": 10,
@@ -550,7 +550,7 @@
    "with_learning": 10,
    "confirmed": 40,
    "verified": 32,
-   "checked": 49
+   "checked": 50
   },
   "information-theory": {
    "concepts": 7,
@@ -561,7 +561,7 @@
    "with_learning": 7,
    "confirmed": 26,
    "verified": 17,
-   "checked": 24
+   "checked": 23
   },
   "combinatorics": {
    "concepts": 10,
@@ -572,7 +572,7 @@
    "with_learning": 10,
    "confirmed": 36,
    "verified": 29,
-   "checked": 46
+   "checked": 47
   },
   "graph-theory": {
    "concepts": 9,
@@ -593,8 +593,8 @@
    "with_origin": 10,
    "with_learning": 10,
    "confirmed": 63,
-   "verified": 52,
-   "checked": 69
+   "verified": 51,
+   "checked": 70
   },
   "cryptography-and-coding": {
    "concepts": 4,
@@ -605,7 +605,7 @@
    "with_learning": 4,
    "confirmed": 21,
    "verified": 18,
-   "checked": 26
+   "checked": 25
   },
   "game-theory-and-optimization": {
    "concepts": 8,
@@ -627,7 +627,7 @@
    "with_learning": 9,
    "confirmed": 72,
    "verified": 37,
-   "checked": 74
+   "checked": 76
   },
   "analytical-mechanics": {
    "concepts": 10,
@@ -638,7 +638,7 @@
    "with_learning": 10,
    "confirmed": 37,
    "verified": 15,
-   "checked": 39
+   "checked": 44
   },
   "celestial-mechanics": {
    "concepts": 6,
@@ -649,7 +649,7 @@
    "with_learning": 6,
    "confirmed": 21,
    "verified": 10,
-   "checked": 23
+   "checked": 26
   },
   "continuum-and-fluid-mechanics": {
    "concepts": 12,
@@ -660,7 +660,7 @@
    "with_learning": 12,
    "confirmed": 41,
    "verified": 25,
-   "checked": 45
+   "checked": 49
   },
   "electricity-and-magnetism-discovery": {
    "concepts": 7,
@@ -681,8 +681,8 @@
    "with_origin": 12,
    "with_learning": 12,
    "confirmed": 77,
-   "verified": 38,
-   "checked": 76
+   "verified": 40,
+   "checked": 83
   },
   "optics-and-light": {
    "concepts": 19,
@@ -692,8 +692,8 @@
    "with_origin": 19,
    "with_learning": 19,
    "confirmed": 94,
-   "verified": 66,
-   "checked": 98
+   "verified": 67,
+   "checked": 103
   },
   "waves-and-radiation": {
    "concepts": 9,
@@ -704,7 +704,7 @@
    "with_learning": 9,
    "confirmed": 51,
    "verified": 31,
-   "checked": 57
+   "checked": 62
   },
   "thermodynamics": {
    "concepts": 11,
@@ -726,7 +726,7 @@
    "with_learning": 15,
    "confirmed": 67,
    "verified": 46,
-   "checked": 74
+   "checked": 80
   },
   "phase-transitions-and-critical-phenomena": {
    "concepts": 16,
@@ -736,8 +736,8 @@
    "with_origin": 16,
    "with_learning": 16,
    "confirmed": 73,
-   "verified": 53,
-   "checked": 70
+   "verified": 54,
+   "checked": 84
   },
   "nonequilibrium-and-complex-systems": {
    "concepts": 14,
@@ -748,7 +748,7 @@
    "with_learning": 13,
    "confirmed": 62,
    "verified": 51,
-   "checked": 66
+   "checked": 75
   },
   "crystals-and-electrons": {
    "concepts": 13,
@@ -758,8 +758,8 @@
    "with_origin": 13,
    "with_learning": 13,
    "confirmed": 68,
-   "verified": 38,
-   "checked": 58
+   "verified": 39,
+   "checked": 70
   },
   "magnetism-and-superconductivity": {
    "concepts": 13,
@@ -770,7 +770,7 @@
    "with_learning": 13,
    "confirmed": 56,
    "verified": 39,
-   "checked": 57
+   "checked": 61
   },
   "quantum-matter-and-topology": {
    "concepts": 16,
@@ -781,7 +781,7 @@
    "with_learning": 16,
    "confirmed": 103,
    "verified": 71,
-   "checked": 86
+   "checked": 105
   },
   "soft-matter-and-materials": {
    "concepts": 6,
@@ -792,7 +792,7 @@
    "with_learning": 6,
    "confirmed": 24,
    "verified": 15,
-   "checked": 22
+   "checked": 25
   },
   "old-quantum-theory": {
    "concepts": 6,
@@ -802,8 +802,8 @@
    "with_origin": 6,
    "with_learning": 6,
    "confirmed": 41,
-   "verified": 27,
-   "checked": 41
+   "verified": 28,
+   "checked": 51
   },
   "quantum-formalism": {
    "concepts": 11,
@@ -813,8 +813,8 @@
    "with_origin": 11,
    "with_learning": 11,
    "confirmed": 113,
-   "verified": 61,
-   "checked": 113
+   "verified": 66,
+   "checked": 128
   },
   "interpretations-and-foundations": {
    "concepts": 12,
@@ -824,8 +824,8 @@
    "with_origin": 12,
    "with_learning": 12,
    "confirmed": 92,
-   "verified": 66,
-   "checked": 96
+   "verified": 57,
+   "checked": 111
   },
   "quantum-information-and-computation": {
    "concepts": 10,
@@ -835,8 +835,8 @@
    "with_origin": 10,
    "with_learning": 10,
    "confirmed": 70,
-   "verified": 50,
-   "checked": 68
+   "verified": 35,
+   "checked": 82
   },
   "quantum-field-theory-topic": {
    "concepts": 10,
@@ -846,8 +846,8 @@
    "with_origin": 10,
    "with_learning": 9,
    "confirmed": 96,
-   "verified": 71,
-   "checked": 100
+   "verified": 76,
+   "checked": 106
   },
   "gauge-theories-and-forces": {
    "concepts": 15,
@@ -857,7 +857,7 @@
    "with_origin": 15,
    "with_learning": 15,
    "confirmed": 89,
-   "verified": 75,
+   "verified": 79,
    "checked": 99
   },
   "standard-model-topic": {
@@ -868,8 +868,8 @@
    "with_origin": 11,
    "with_learning": 11,
    "confirmed": 79,
-   "verified": 61,
-   "checked": 86
+   "verified": 68,
+   "checked": 87
   },
   "beyond-the-standard-model": {
    "concepts": 9,
@@ -879,8 +879,8 @@
    "with_origin": 9,
    "with_learning": 9,
    "confirmed": 60,
-   "verified": 45,
-   "checked": 55
+   "verified": 48,
+   "checked": 64
   },
   "atoms-and-spectra": {
    "concepts": 15,
@@ -890,8 +890,8 @@
    "with_origin": 15,
    "with_learning": 15,
    "confirmed": 41,
-   "verified": 34,
-   "checked": 49
+   "verified": 36,
+   "checked": 51
   },
   "light-matter-and-lasers": {
    "concepts": 10,
@@ -901,8 +901,8 @@
    "with_origin": 10,
    "with_learning": 10,
    "confirmed": 43,
-   "verified": 38,
-   "checked": 53
+   "verified": 39,
+   "checked": 56
   },
   "cold-atoms-and-precision": {
    "concepts": 11,
@@ -912,8 +912,8 @@
    "with_origin": 11,
    "with_learning": 11,
    "confirmed": 63,
-   "verified": 56,
-   "checked": 65
+   "verified": 57,
+   "checked": 72
   },
   "nuclear-and-radiation": {
    "concepts": 19,
@@ -923,8 +923,8 @@
    "with_origin": 19,
    "with_learning": 19,
    "confirmed": 50,
-   "verified": 42,
-   "checked": 64
+   "verified": 45,
+   "checked": 67
   },
   "special-relativity-topic": {
    "concepts": 7,
@@ -934,8 +934,8 @@
    "with_origin": 7,
    "with_learning": 7,
    "confirmed": 57,
-   "verified": 29,
-   "checked": 60
+   "verified": 32,
+   "checked": 63
   },
   "general-relativity-topic": {
    "concepts": 8,
@@ -945,8 +945,8 @@
    "with_origin": 8,
    "with_learning": 7,
    "confirmed": 78,
-   "verified": 39,
-   "checked": 86
+   "verified": 45,
+   "checked": 96
   },
   "black-holes-topic": {
    "concepts": 9,
@@ -956,8 +956,8 @@
    "with_origin": 9,
    "with_learning": 8,
    "confirmed": 72,
-   "verified": 51,
-   "checked": 68
+   "verified": 53,
+   "checked": 76
   },
   "gravitational-waves-and-tests": {
    "concepts": 12,
@@ -967,8 +967,8 @@
    "with_origin": 12,
    "with_learning": 12,
    "confirmed": 81,
-   "verified": 53,
-   "checked": 68
+   "verified": 54,
+   "checked": 89
   },
   "mathematical-methods-of-physics": {
    "concepts": 4,
@@ -978,8 +978,8 @@
    "with_origin": 4,
    "with_learning": 2,
    "confirmed": 32,
-   "verified": 18,
-   "checked": 30
+   "verified": 22,
+   "checked": 34
   },
   "symmetry-and-geometry-in-physics": {
    "concepts": 8,
@@ -989,8 +989,8 @@
    "with_origin": 8,
    "with_learning": 5,
    "confirmed": 35,
-   "verified": 23,
-   "checked": 34
+   "verified": 25,
+   "checked": 35
   },
   "string-theory-topic": {
    "concepts": 16,
@@ -1000,8 +1000,8 @@
    "with_origin": 16,
    "with_learning": 15,
    "confirmed": 76,
-   "verified": 44,
-   "checked": 70
+   "verified": 50,
+   "checked": 77
   },
   "quantum-gravity-approaches": {
    "concepts": 9,
@@ -1011,8 +1011,8 @@
    "with_origin": 9,
    "with_learning": 9,
    "confirmed": 57,
-   "verified": 29,
-   "checked": 48
+   "verified": 35,
+   "checked": 60
   },
   "astronomy-to-astrophysics": {
    "concepts": 7,
@@ -1023,7 +1023,7 @@
    "with_learning": 7,
    "confirmed": 30,
    "verified": 20,
-   "checked": 32
+   "checked": 34
   },
   "stars-and-compact-objects": {
    "concepts": 9,
@@ -1033,8 +1033,8 @@
    "with_origin": 9,
    "with_learning": 9,
    "confirmed": 37,
-   "verified": 20,
-   "checked": 30
+   "verified": 22,
+   "checked": 45
   },
   "galaxies-and-dark-matter": {
    "concepts": 10,
@@ -1045,7 +1045,7 @@
    "with_learning": 10,
    "confirmed": 50,
    "verified": 38,
-   "checked": 49
+   "checked": 57
   },
   "cosmology-topic": {
    "concepts": 18,
@@ -1055,8 +1055,8 @@
    "with_origin": 18,
    "with_learning": 18,
    "confirmed": 77,
-   "verified": 56,
-   "checked": 81
+   "verified": 60,
+   "checked": 89
   },
   "open-problems": {
    "concepts": 6,
@@ -1066,8 +1066,8 @@
    "with_origin": 6,
    "with_learning": 5,
    "confirmed": 33,
-   "verified": 23,
-   "checked": 40
+   "verified": 26,
+   "checked": 42
   },
   "unifications": {
    "concepts": 14,
@@ -1077,8 +1077,8 @@
    "with_origin": 14,
    "with_learning": 14,
    "confirmed": 63,
-   "verified": 54,
-   "checked": 75
+   "verified": 58,
+   "checked": 79
   },
   "philosophy-and-method": {
    "concepts": 11,
@@ -1088,8 +1088,8 @@
    "with_origin": 11,
    "with_learning": 11,
    "confirmed": 50,
-   "verified": 40,
-   "checked": 65
+   "verified": 42,
+   "checked": 69
   },
   "prize-winning-ideas": {
    "concepts": 0,

@@ -39,7 +39,7 @@ Grothendieck's 1957 Tohoku paper showed one set of axioms lets the same homologi
 
 1. ✅ **Methods of Homological Algebra**. Gelfand, Sergei I.; Manin, Yuri I., 2003. _Springer (2nd ed.; 1st Russian ed. 1988)_. `grad · textbook · textbook`. [DOI 10.1007/978-3-662-12492-5](https://doi.org/10.1007/978-3-662-12492-5)
    Standard text on derived categories and triangulated categories, the modern framework for homological algebra used in algebraic geometry and mathematical physics.
-2. **Derived categories for the working mathematician**. Thomas, R. P., 2000. _arXiv_. `grad · lecture-notes · learning`. [link](https://arxiv.org/abs/math/0001045) · [arXiv:math/0001045](https://arxiv.org/abs/math/0001045)
+2. ✅ **Derived categories for the working mathematician**. Thomas, R. P., 2000. _arXiv_. `grad · lecture-notes · learning`. [link](https://arxiv.org/abs/math/0001045) · [arXiv:math/0001045](https://arxiv.org/abs/math/0001045)
    A short, informal introduction to derived categories, from abelian categories of sheaves and chain complexes to why they appear in mirror symmetry.
 
 ---

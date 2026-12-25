@@ -41,7 +41,7 @@ This short 1905 result explains why the Sun shines, how nuclear reactors and bom
    Classic first-year text that builds special relativity from the experiments, strong on the history and the evidence.
 2. **Special Relativity: For the Enthusiastic Beginner**. Morin, David, 2017. _CreateSpace Independent Publishing_. `intro · textbook · textbook`
    A friendly modern introduction with many solved problems and paradoxes (twins, ladders, trains), from a Harvard teacher.
-3. **Subtle Is the Lord: The Science and the Life of Albert Einstein**. Pais, Abraham, 1982. _Oxford University Press_. `undergrad · survey · survey`. [link](https://archive.org/details/subtleislordscie0000pais) · ISBN [9780198539070](https://openlibrary.org/isbn/9780198539070)
+3. ✅ **Subtle Is the Lord: The Science and the Life of Albert Einstein**. Pais, Abraham, 1982. _Oxford University Press_. `undergrad · survey · survey`. [link](https://archive.org/details/subtleislordscie0000pais) · ISBN [9780198539070](https://openlibrary.org/isbn/9780198539070)
    The definitive scientific biography of Einstein by a physicist who knew him, tracing exactly how special and general relativity were discovered.
 
 ---

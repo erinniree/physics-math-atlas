@@ -36,7 +36,7 @@ It is the first original theorem of Arabic number theory and an early example of
 
 ## SHOULD read/watch
 
-1. **The Development of Arabic Mathematics: Between Arithmetic and Algebra**. Rashed, Roshdi, 1994. _Kluwer (Boston Studies in the Philosophy of Science 156)_. `research · book · survey`. [link](https://openlibrary.org/works/OL8664916W) · ISBN [9780792325659](https://openlibrary.org/isbn/9780792325659)
+1. ⚠️ **The Development of Arabic Mathematics: Between Arithmetic and Algebra**. Rashed, Roshdi, 1994. _Kluwer (Boston Studies in the Philosophy of Science 156)_. `research · book · survey`. [link](https://openlibrary.org/works/OL8664916W) · ISBN [9780792325659](https://openlibrary.org/isbn/9780792325659)
    Rashed's essays showing how algebra grew in the Islamic world from al-Khwarizmi through al-Karaji and al-Samawal to the geometric theory of cubics, including early decimal fractions and induction-like arguments.
 2. **A History of Mathematics: An Introduction (3rd ed.)**. Katz, Victor J., 2009. _Addison-Wesley / Pearson_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL1835829W) · ISBN [9780321387004](https://openlibrary.org/isbn/9780321387004)
    The standard university history of mathematics, unusually strong on Egypt, China, India and the Islamic world; it works through the actual methods (Egyptian fractions, kuttaka, chakravala, Khayyam's cubics, Fermat's tangents) so the reader can redo them.

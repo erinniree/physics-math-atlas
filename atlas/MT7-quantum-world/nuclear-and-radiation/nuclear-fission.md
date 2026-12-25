@@ -38,7 +38,7 @@ Discovered by Hahn and Strassmann and explained by Meitner and Frisch in 1938-39
    Interprets Hahn's barium as the uranium nucleus splitting in two like a wobbling liquid drop, releasing about 200 million electron-volts. It names the process "fission" and makes clear the enormous energy it frees.
 3. ✅ **The Mechanism of Nuclear Fission**. Bohr, Niels; Wheeler, John Archibald, 1939. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.56.426](https://doi.org/10.1103/physrev.56.426)
    Uses the liquid-drop picture of the nucleus to explain when and why heavy nuclei split, and why rare uranium-235 fissions with slow neutrons. It became the theoretical basis of reactors and weapons.
-4. **The Making of the Atomic Bomb**. Rhodes, Richard, 1986. _Simon and Schuster_. `popular · survey · survey`. [link](https://archive.org/details/makingofatomicbo0000rhod) · ISBN [9780671441333](https://openlibrary.org/isbn/9780671441333)
+4. ✅ **The Making of the Atomic Bomb**. Rhodes, Richard, 1986. _Simon and Schuster_. `popular · survey · survey`. [link](https://archive.org/details/makingofatomicbo0000rhod) · ISBN [9780671441333](https://openlibrary.org/isbn/9780671441333)
    Pulitzer Prize-winning history from Rutherford's nucleus through Chadwick, Hahn-Meitner, Fermi's pile and the Manhattan Project. The best way into nuclear physics for a non-specialist.
 5. **Introductory Nuclear Physics**. Krane, Kenneth S., 1987. _Wiley_. `undergrad · textbook · textbook`
    The standard undergraduate nuclear physics textbook: nuclear sizes and masses, decays, models, reactions, fission, fusion and applications.

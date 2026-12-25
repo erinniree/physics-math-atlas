@@ -38,7 +38,7 @@ It was the first formal logic and remained the core of logic teaching until the 
 
 1. **The Beginnings of Western Science (2nd ed. 2007)**. Lindberg, David C., 1992. _University of Chicago Press_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL3260733W) · ISBN [9780226482316](https://openlibrary.org/isbn/9780226482316)
    The standard introductory history of science from the Greeks to 1450: Aristotle's natural philosophy and logic, Greek geometric astronomy, Islamic science, and the medieval Oxford and Paris work on motion, impetus and the possible rotation of the Earth.
-2. ✅ **Mathematical Thought from Ancient to Modern Times**. Kline, Morris, 1972. _Oxford University Press_. `intro · book · survey`. [link](https://openlibrary.org/works/OL1947921W) · ISBN [9780195061352](https://openlibrary.org/isbn/9780195061352)
+2. **Mathematical Thought from Ancient to Modern Times**. Kline, Morris, 1972. _Oxford University Press_. `intro · book · survey`. [link](https://openlibrary.org/works/OL1947921W) · ISBN [9780195061352](https://openlibrary.org/isbn/9780195061352)
    A comprehensive one-author history of mathematics with long chapters on the calculus, series, differential equations, complex functions and the rigorization of analysis.
 3. **Aristotelian Logic**. Farina, Dave, 2023. _Professor Dave Explains (YouTube)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=xVrSO9ThZRY)
    An introduction to Aristotle's categorical propositions and syllogisms, the first formal system of valid reasoning.

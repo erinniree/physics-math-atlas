@@ -36,7 +36,7 @@ Grothendieck introduced K(X) for his Riemann-Roch theorem (1957), Atiyah and Hir
    Quillen gave the right definition of the higher K-groups of a ring, using topology (the Q-construction). Cited for his 1978 Fields Medal, it founded modern algebraic K-theory.
 2. **K-Theory**. Atiyah, Michael F., 1967. _W. A. Benjamin (lecture notes, 1964-67)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL4475226W) · ISBN [9780201093940](https://openlibrary.org/isbn/9780201093940)
    Atiyah's classic lectures that introduced topological K-theory to the world: vector bundles turned into a cohomology theory, Bott periodicity, and applications. Still a standard first reading on K-theory.
-3. **Algebraic K-Theory and Its Applications**. Rosenberg, Jonathan, 1994. _Springer (Graduate Texts in Mathematics 147)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL27347488W) · ISBN [9781461243144](https://openlibrary.org/isbn/9781461243144)
+3. ⚠️ **Algebraic K-Theory and Its Applications**. Rosenberg, Jonathan, 1994. _Springer (Graduate Texts in Mathematics 147)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL27347488W) · ISBN [9781461243144](https://openlibrary.org/isbn/9781461243144)
    An accessible graduate introduction to algebraic K-theory from K0 and K1 up to Quillen's higher K-theory, with applications in topology and number theory.
 
 ## SHOULD read/watch

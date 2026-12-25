@@ -51,11 +51,11 @@ De Broglie's matter waves inspired Schrödinger's equation and were confirmed by
    X-rays bouncing off electrons change wavelength exactly as if they were particles carrying momentum. The Compton effect convinced most physicists that photons are real (Nobel 1927).
 3. ✅ **Wave-particle duality of C60 molecules**. Arndt, Markus; Nairz, Olaf; Vos-Andreae, Julian et al., 1999. _Nature 401, 680-682_. `research · paper · experiment`. [DOI 10.1038/44348](https://doi.org/10.1038/44348)
    Interference of buckyballs, 60-atom carbon molecules, showing that quantum superposition extends to large objects; a starting point for tests of where the quantum-classical boundary lies.
-4. **The Nobel Prize in Physics 1929 (de Broglie)**. Nobel Foundation, 1929. _NobelPrize.org_. `popular · encyclopedia · milestone`. [link](https://www.nobelprize.org/prizes/physics/1929/summary/)
+4. ⚠️ **The Nobel Prize in Physics 1929 (de Broglie)**. Nobel Foundation, 1929. _NobelPrize.org_. `popular · encyclopedia · milestone`. [link](https://www.nobelprize.org/prizes/physics/1929/summary/)
    De Broglie honoured 'for his discovery of the wave nature of electrons'.
-5. **Quantum eraser: A proposed photon correlation experiment concerning observation and "delayed choice" in quantum mechanics**. Scully, Marlan O.; Drühl, Kai, 1982. _Physical Review A 25(4), 2208-2213_. `research · paper · origin`. [DOI 10.1103/physreva.25.2208](https://doi.org/10.1103/physreva.25.2208)
+5. ⚠️ **Quantum eraser: A proposed photon correlation experiment concerning observation and "delayed choice" in quantum mechanics**. Scully, Marlan O.; Drühl, Kai, 1982. _Physical Review A 25(4), 2208-2213_. `research · paper · origin`. [DOI 10.1103/physreva.25.2208](https://doi.org/10.1103/physreva.25.2208)
    The quantum eraser: interference lost by recording which path a particle took can be restored by erasing that record, even later. A vivid test of complementarity.
-6. **Experimental Realization of Wheeler's Delayed-Choice Gedanken Experiment**. Jacques, Vincent; et al., 2007. _Science 315(5814), 966-968_. `research · paper · experiment`. [DOI 10.1126/science.1136303](https://doi.org/10.1126/science.1136303)
+6. ⚠️ **Experimental Realization of Wheeler's Delayed-Choice Gedanken Experiment**. Jacques, Vincent; et al., 2007. _Science 315(5814), 966-968_. `research · paper · experiment`. [DOI 10.1126/science.1136303](https://doi.org/10.1126/science.1136303)
    Realises Wheeler's 1978 delayed-choice thought experiment with single photons: whether a photon shows wave or particle behaviour can be decided after it has entered the interferometer, as quantum mechanics predicts.
 7. ✅ **8.04 Quantum Physics I (Spring 2013)**. Adams, Allan, 2013. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2013/)
    Allan Adams's lively video course introducing wavefunctions, the Schrodinger equation and the strangeness of quantum measurement. A favourite first full quantum course for self-learners.
@@ -64,7 +64,7 @@ De Broglie's matter waves inspired Schrödinger's equation and were confirmed by
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **Quantum mechanical interaction-free measurements**. Elitzur, Avshalom C.; Vaidman, Lev, 1993. _Foundations of Physics 23(7), 987-997_. `research · paper · origin`. [DOI 10.1007/bf00736012](https://doi.org/10.1007/bf00736012)
+- ⚠️ **Quantum mechanical interaction-free measurements**. Elitzur, Avshalom C.; Vaidman, Lev, 1993. _Foundations of Physics 23(7), 987-997_. `research · paper · origin`. [DOI 10.1007/bf00736012](https://doi.org/10.1007/bf00736012)
 
 </details>
 

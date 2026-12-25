@@ -37,7 +37,7 @@ Jordan (1870) gave the complete classification of linear maps up to change of co
 
 ## SHOULD read/watch
 
-1. **Matrix Analysis**. Horn, Roger A.; Johnson, Charles R., 1985. _Cambridge University Press (2nd ed. 2012)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL21367998W) · ISBN [9780521386326](https://openlibrary.org/isbn/9780521386326)
+1. ⚠️ **Matrix Analysis**. Horn, Roger A.; Johnson, Charles R., 1985. _Cambridge University Press (2nd ed. 2012)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL21367998W) · ISBN [9780521386326](https://openlibrary.org/isbn/9780521386326)
    The standard reference for the theory of matrices: canonical forms, eigenvalue inequalities, positive matrices and norms.
 2. **Abstract Algebra**. Dummit, David S.; Foote, Richard M., 1991. _Wiley (3rd ed. 2004)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL1968605W) · ISBN [9780471433347](https://openlibrary.org/isbn/9780471433347)
    The most widely used comprehensive undergraduate/first-year graduate algebra book, with thousands of exercises, from groups to Galois theory and an introduction to homological algebra.

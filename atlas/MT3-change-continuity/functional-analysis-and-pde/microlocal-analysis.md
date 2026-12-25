@@ -8,7 +8,7 @@ _Also known as:_ pseudodifferential operators, Lewy example, Hörmander theory, 
 |---|---|---|---|---|
 | theory | settled | ★★★★★ | 1957 | Hörmander, Lars; Lewy, Hans; Malgrange, Bernard; Ehrenpreis, Leon |
 
-**Origin work:** [An example of a smooth linear partial differential equation without solution](https://doi.org/10.2307/1970121) (Lewy, 1957)
+**Origin work:** ⚠️ [An example of a smooth linear partial differential equation without solution](https://doi.org/10.2307/1970121) (Lewy, 1957)
 
 ## What it is
 
@@ -36,7 +36,7 @@ Hans Lewy's 1957 example of a simple-looking linear equation with no solutions a
 
 ## SHOULD read/watch
 
-1. **An example of a smooth linear partial differential equation without solution**. Lewy, Hans, 1957. _Annals of Mathematics 66(1), 155-158_. `research · paper · critique`. [DOI 10.2307/1970121](https://doi.org/10.2307/1970121)
+1. ⚠️ **An example of a smooth linear partial differential equation without solution**. Lewy, Hans, 1957. _Annals of Mathematics 66(1), 155-158_. `research · paper · critique`. [DOI 10.2307/1970121](https://doi.org/10.2307/1970121)
    A three-page shock: a simple linear PDE with smooth (even polynomial) coefficients that has no solution at all for most right-hand sides, showing that general existence theorems fail and launching solvability theory.
 2. **Théorie des distributions (2 vols., 1950-1951)**. Schwartz, Laurent, 1950. _Hermann, Paris (Actualités scientifiques et industrielles)_. `research · book · origin`
    Schwartz's systematic theory of generalized functions, making the Dirac delta and derivatives of non-smooth functions rigorous and extending the Fourier transform to them; it earned him the 1950 Fields Medal.

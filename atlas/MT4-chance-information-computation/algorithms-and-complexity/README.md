@@ -88,12 +88,12 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
 | 1 | The Golden Ticket: P, NP, and the Search for the Impossible — Fortnow | 2013 | popular | popular-book | [The P versus NP problem](p-vs-np.md) |
-| 2 | [Introduction to the Theory of Computation](https://archive.org/details/introductiontoth00sips) — Sipser | 1996 | undergrad | textbook | [Computational complexity theory](computational-complexity.md) |
+| 2 | ✅ [Introduction to the Theory of Computation](https://archive.org/details/introductiontoth00sips) — Sipser | 1996 | undergrad | textbook | [Computational complexity theory](computational-complexity.md) |
 | 3 | ✅ [The P versus NP problem (Clay Millennium Prize official problem description)](https://www.claymath.org/millennium/p-vs-np/) — Cook | 2000 | undergrad | problem-list | [The P versus NP problem](p-vs-np.md) |
 | 4 | ✅ [Computational Complexity: A Modern Approach](https://theory.cs.princeton.edu/complexity/) — Arora and Barak | 2009 | undergrad | textbook | [Computational complexity theory](computational-complexity.md), [Interactive proofs and zero-knowledge](interactive-proofs-zero-knowledge.md), [The PCP theorem](pcp-theorem.md) |
 | 5 | Introduction to Algorithms (3rd ed.; 4th ed. 2022) — Cormen et al. | 2009 | undergrad | textbook | [Algorithms and their analysis](algorithm-analysis.md) |
 | 6 | [The Design of Approximation Algorithms](https://www.designofapproxalgs.com/) — Williamson and Shmoys | 2011 | undergrad | textbook | [Approximation algorithms and hardness of approximation](approximation-algorithms.md) |
-| 7 | ✅ [Quantum Computing since Democritus](https://zbmath.org/?q=an:1353.68003) — Aaronson | 2013 | undergrad | popular-book | [Quantum computing and quantum complexity](quantum-complexity.md) |
+| 7 | ⚠️ [Quantum Computing since Democritus](https://zbmath.org/?q=an:1353.68003) — Aaronson | 2013 | undergrad | popular-book | [Quantum computing and quantum complexity](quantum-complexity.md) |
 | 8 | The Art of Computer Programming (Vols 1-4B) — Knuth | 1968 | grad | textbook | [Algorithms and their analysis](algorithm-analysis.md) |
 | 9 | Computers and Intractability: A Guide to the Theory of NP-Completeness — Garey and Johnson | 1979 | grad | textbook | [NP-completeness and reductions](np-completeness.md) |
 | 10 | Randomized Algorithms — Motwani and Raghavan | 1995 | grad | textbook | [Randomized algorithms and derandomization](randomness-and-derandomization.md) |

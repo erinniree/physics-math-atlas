@@ -48,7 +48,7 @@ It unifies the microwave background, galaxy clustering, supernovae and the light
 
 1. ✅ **Nobel Lecture: How physical cosmology grew**. Peebles, P. J. E., 2020. _Reviews of Modern Physics_. `undergrad · paper · learning`. [DOI 10.1103/revmodphys.92.030501](https://doi.org/10.1103/revmodphys.92.030501)
    Peebles' personal account of how cosmology grew from a speculative field into a precise science, centred on the microwave background and dark matter. Nobel Prize 2019.
-2. 🔒 **Introduction to Cosmology (2nd edition)**. Ryden, Barbara, 2017. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://www.cambridge.org/9781107154834) · ISBN [9781107154834](https://openlibrary.org/isbn/9781107154834)
+2. ⚠️ **Introduction to Cosmology (2nd edition)**. Ryden, Barbara, 2017. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://www.cambridge.org/9781107154834) · ISBN [9781107154834](https://openlibrary.org/isbn/9781107154834)
    The friendliest undergraduate cosmology textbook: expansion, the Friedmann equations, dark matter, the microwave background and inflation with only first-year mathematics. Required text for MIT 8.286.
 3. ✅ **Cosmology**. Baumann, Daniel, 2022. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/9781108937092](https://doi.org/10.1017/9781108937092) · ISBN [9781108838078](https://openlibrary.org/isbn/9781108838078)
    Modern, self-contained textbook grown from Baumann's celebrated Cambridge Part III lectures; especially strong on inflation and the physics of the early universe.
@@ -56,7 +56,7 @@ It unifies the microwave background, galaxy clustering, supernovae and the light
    Weinberg's rigorous graduate treatment of modern cosmology, from expansion to microwave background and inflation.
 5. ✅ **Planck 2018 results. I. Overview and the cosmological legacy of Planck**. Planck Collaboration, 2020. _Astronomy & Astrophysics_. `grad · paper · survey`. [DOI 10.1051/0004-6361/201833880](https://doi.org/10.1051/0004-6361/201833880)
    Overview paper summarising what the Planck satellite learned about the microwave background and the universe.
-6. **The cosmological constant and cold dark matter**. Efstathiou, G.; Sutherland, W. J.; Maddox, S. J., 1990. _Nature_. `research · paper · milestone`. [DOI 10.1038/348705a0](https://doi.org/10.1038/348705a0)
+6. ⚠️ **The cosmological constant and cold dark matter**. Efstathiou, G.; Sutherland, W. J.; Maddox, S. J., 1990. _Nature_. `research · paper · milestone`. [DOI 10.1038/348705a0](https://doi.org/10.1038/348705a0)
    Galaxy clustering pointed to a cosmological constant years before supernovae confirmed it (Shaw 2025).
 
 <details><summary>Also worth a look (COULD)</summary>

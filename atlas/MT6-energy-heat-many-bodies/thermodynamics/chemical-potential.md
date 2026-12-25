@@ -39,7 +39,7 @@ Introduced by Gibbs, it governs chemical reactions, diffusion, batteries and pha
 
 1. **Thermodynamics and an Introduction to Thermostatistics**. Callen, Herbert B., 1985. _Wiley (2nd ed.)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL5476988W) · ISBN [9780471862567](https://openlibrary.org/isbn/9780471862567)
    The classic axiomatic treatment of thermodynamics: start from entropy as a function of energy, volume and particle number, and derive everything (potentials, stability, phase equilibria) cleanly.
-2. **Thermal Physics**. Kittel, Charles; Kroemer, Herbert, 1980. _W. H. Freeman (2nd ed.)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL2922153W) · ISBN [9780716710882](https://openlibrary.org/isbn/9780716710882)
+2. ⚠️ **Thermal Physics**. Kittel, Charles; Kroemer, Herbert, 1980. _W. H. Freeman (2nd ed.)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL2922153W) · ISBN [9780716710882](https://openlibrary.org/isbn/9780716710882)
    Friendly undergraduate text that starts from quantum states and counting, reaching Fermi and Bose gases and applications quickly.
 
 ---

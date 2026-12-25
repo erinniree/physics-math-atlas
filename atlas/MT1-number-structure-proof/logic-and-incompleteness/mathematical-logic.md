@@ -47,7 +47,7 @@ Logic turned the question "what is a proof?" into mathematics, which made it pos
 
 1. 🔗 **Begriffsschrift, eine der arithmetischen nachgebildete Formelsprache des reinen Denkens**. Frege, Gottlob, 1879. _Louis Nebert, Halle (English in vanheijenoort1967)_. `research · historical-text · origin`. [link](https://gdz.sub.uni-goettingen.de/download/pdf/PPN538957069/PPN538957069.pdf)
    Frege invents modern logic: quantifiers ("for all", "there exists"), variables and a precise proof system. Often called the most important single work in logic since Aristotle.
-2. **A Mathematical Introduction to Logic**. Enderton, Herbert B., 1972. _Academic Press_. `undergrad · textbook · textbook`. [link](https://archive.org/details/mathematicalintr00ende) · ISBN [9780122384509](https://openlibrary.org/isbn/9780122384509)
+2. ✅ **A Mathematical Introduction to Logic**. Enderton, Herbert B., 1972. _Academic Press_. `undergrad · textbook · textbook`. [link](https://archive.org/details/mathematicalintr00ende) · ISBN [9780122384509](https://openlibrary.org/isbn/9780122384509)
    The classic undergraduate logic text: propositional and first-order logic, completeness, compactness, and an introduction to incompleteness.
 3. ✅ **Sets, Logic, Computation: An Open Introduction to Metalogic**. Zach, Richard; Open Logic Project, 2017. _Open Logic Project (free, CC BY)_. `undergrad · textbook · learning`. [link](https://slc.openlogicproject.org)
    A free, regularly updated undergraduate textbook covering sets, first-order logic, completeness, Turing machines and incompleteness: the whole core of this sub-domain in one open book.
@@ -83,9 +83,9 @@ Logic turned the question "what is a proof?" into mathematics, which made it pos
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **Alan Turing: The Enigma**. Hodges, Andrew, 1983. _Burnett Books / Simon and Schuster_. `popular · popular-book · survey`. [link](https://archive.org/details/alanturingenigma00hodg) · ISBN [9780671492076](https://openlibrary.org/isbn/9780671492076)
-- **Roads to Infinity: The Mathematics of Truth and Proof**. Stillwell, John, 2010. _A K Peters_. `intro · popular-book · learning`. [link](https://archive.org/details/roadstoinfinitym0000stil) · ISBN [9781568814667](https://openlibrary.org/isbn/9781568814667)
-- **Introduction to Mathematical Thinking (Coursera)**. Devlin, Keith, 2012. _Stanford University / Coursera_. `intro · course · learning`. [link](https://www.coursera.org/learn/mathematical-thinking)
+- ⚠️ **Alan Turing: The Enigma**. Hodges, Andrew, 1983. _Burnett Books / Simon and Schuster_. `popular · popular-book · survey`. [link](https://archive.org/details/alanturingenigma00hodg) · ISBN [9780671492076](https://openlibrary.org/isbn/9780671492076)
+- ⚠️ **Roads to Infinity: The Mathematics of Truth and Proof**. Stillwell, John, 2010. _A K Peters_. `intro · popular-book · learning`. [link](https://archive.org/details/roadstoinfinitym0000stil) · ISBN [9781568814667](https://openlibrary.org/isbn/9781568814667)
+- ⚠️ **Introduction to Mathematical Thinking (Coursera)**. Devlin, Keith, 2012. _Stanford University / Coursera_. `intro · course · learning`. [link](https://www.coursera.org/learn/mathematical-thinking)
 - ✅ **Lean prover and Mathlib (Lean community)**. Lean community, 2017. _leanprover-community_. `undergrad · software · learning`. [link](https://leanprover-community.github.io/)
 
 </details>

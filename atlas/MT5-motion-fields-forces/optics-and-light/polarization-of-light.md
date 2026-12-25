@@ -31,7 +31,7 @@ Double refraction (Bartholin 1669) and polarisation by reflection (Malus 1808) p
 
 1. 🔗 **Oeuvres complètes d'Augustin Fresnel (incl. Mémoire sur la diffraction de la lumière, 1818)**. Fresnel, Augustin-Jean, 1866. _Imprimerie impériale, Paris_. `research · historical-text · origin`. [link](https://archive.org/details/oeuvrescomplte02fresuoft)
    Fresnel's collected works, including his prize memoir on diffraction (1818) combining Huygens' wavelets with Young's interference, and his proof that light waves are transverse, which explains polarisation.
-2. **Optics (5th ed.)**. Hecht, Eugene, 2017. _Pearson_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL29783W) · ISBN [9780201028355](https://openlibrary.org/isbn/9780201028355)
+2. ⚠️ **Optics (5th ed.)**. Hecht, Eugene, 2017. _Pearson_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL29783W) · ISBN [9780201028355](https://openlibrary.org/isbn/9780201028355)
    The standard undergraduate optics textbook: rays, lenses, waves, interference, diffraction, polarisation and lasers, richly illustrated with history.
 
 ## SHOULD read/watch
@@ -44,7 +44,7 @@ Double refraction (Bartholin 1669) and polarisation by reflection (Malus 1808) p
    The Faraday effect: a magnetic field rotates the polarisation of light in glass, the first evidence linking light and magnetism.
 4. ✅ **A New Calculus for the Treatment of Optical Systems**. Jones, R. Clark, 1941. _Journal of the Optical Society of America_. `grad · paper · origin`. [DOI 10.1364/josa.31.000488](https://doi.org/10.1364/josa.31.000488)
    Jones calculus: a compact matrix bookkeeping for how polarisers and wave plates change polarised light, still used in every optics lab.
-5. **The Rise of the Wave Theory of Light**. Buchwald, Jed Z., 1989. _University of Chicago Press_. `grad · book · survey`. [link](https://openlibrary.org/works/OL3953339W) · ISBN [9780226078847](https://openlibrary.org/isbn/9780226078847)
+5. ⚠️ **The Rise of the Wave Theory of Light**. Buchwald, Jed Z., 1989. _University of Chicago Press_. `grad · book · survey`. [link](https://openlibrary.org/works/OL3953339W) · ISBN [9780226078847](https://openlibrary.org/isbn/9780226078847)
    History of how Young and Fresnel's wave theory displaced Newton's rays in the early 1800s.
 6. **Waves (Berkeley Physics Course, Vol. 3)**. Crawford, Frank S., 1968. _McGraw-Hill_. `undergrad · textbook · textbook`
    An experiment-rich introduction to oscillations and waves, famous for its home experiments with slinkies, glasses of water and polarisers.

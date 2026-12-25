@@ -51,7 +51,7 @@ _Also linked, but not yet in the atlas:_ `symmetry`
 
 ## SHOULD read/watch
 
-1. **Mechanics (Course of Theoretical Physics, Vol. 1)**. Landau, Lev D.; Lifshitz, Evgeny M., 1960. _Pergamon Press_. `grad · textbook · textbook`. [link](https://archive.org/details/mechanicsland)
+1. 🔗 **Mechanics (Course of Theoretical Physics, Vol. 1)**. Landau, Lev D.; Lifshitz, Evgeny M., 1960. _Pergamon Press_. `grad · textbook · textbook`. [link](https://archive.org/details/mechanicsland)
    A famously compact derivation of all of classical mechanics from the principle of least action and the symmetries of space and time. Volume 1 of the Landau-Lifshitz course, the 20th century's most influential physics textbook series.
 2. ✅ **Lectures on Classical Dynamics**. Tong, David, 2005. _University of Cambridge, DAMTP (updated 2015); expanded as book 'Classical Mechanics' (David Tong Lectures Vol. 1)_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/dynamics.htm)
    Free, clear 130-page Cambridge notes covering Newton, Lagrange, rigid bodies and Hamilton, ending with Liouville's theorem, action-angle variables and a taste of chaos; the best free modern route into analytical mechanics.
@@ -63,7 +63,7 @@ _Also linked, but not yet in the atlas:_ `symmetry`
    The standard graduate textbook of analytical mechanics for seventy years: Lagrange's and Hamilton's reformulations, rigid bodies, small oscillations, canonical transformations and Hamilton-Jacobi theory, written as a bridge to quantum mechanics.
 6. **Mathematical Methods of Classical Mechanics**. Arnold, Vladimir I., 1978. _Springer, Graduate Texts in Mathematics 60 (transl. Vogtmann and Weinstein)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL27378785W) · ISBN [9781475716931](https://openlibrary.org/isbn/9781475716931)
    Rewrites classical mechanics in the language of modern geometry (manifolds, differential forms, symplectic structure); the book that made mechanics a living branch of mathematics again.
-7. **Group Theory in a Nutshell for Physicists**. Zee, A., 2016. _Princeton University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL17929814W) · ISBN [9780691162690](https://openlibrary.org/isbn/9780691162690)
+7. ⚠️ **Group Theory in a Nutshell for Physicists**. Zee, A., 2016. _Princeton University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL17929814W) · ISBN [9780691162690](https://openlibrary.org/isbn/9780691162690)
    A lively, intuitive physics-first tour of finite and Lie groups and their representations, ending with the Standard Model and grand unification.
 8. ✅ **The Theoretical Minimum: Classical Mechanics (Stanford Continuing Studies, Fall 2011)**. Susskind, Leonard, 2011. _Stanford University (YouTube / podcast)_. `intro · video · learning`. [link](https://podcasts.apple.com/us/podcast/modern-physics-classical-mechanics-fall-2011/id489919246)
    Ten evening lectures for adults with rusty mathematics, building from vectors to the Lagrangian, Hamiltonian, Poisson brackets and Liouville's theorem; the companion to the book.

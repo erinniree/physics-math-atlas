@@ -39,18 +39,18 @@ _Also linked, but not yet in the atlas:_ `optimization`
 
 ## SHOULD read/watch
 
-1. **Taylor expansion of the accumulated rounding error**. Linnainmaa, Seppo, 1976. _BIT Numerical Mathematics 16_. `research · paper · origin`. [DOI 10.1007/bf01931367](https://doi.org/10.1007/bf01931367)
+1. ⚠️ **Taylor expansion of the accumulated rounding error**. Linnainmaa, Seppo, 1976. _BIT Numerical Mathematics 16_. `research · paper · origin`. [DOI 10.1007/bf01931367](https://doi.org/10.1007/bf01931367)
    Gave reverse-mode automatic differentiation, the general algorithm behind backpropagation, while studying how rounding errors accumulate in numerical programs: a direct link from numerical analysis to machine learning.
-2. **A Stochastic Approximation Method**. Robbins, Herbert; Monro, Sutton, 1951. _The Annals of Mathematical Statistics 22_. `research · paper · origin`. [DOI 10.1214/aoms/1177729586](https://doi.org/10.1214/aoms/1177729586)
+2. ⚠️ **A Stochastic Approximation Method**. Robbins, Herbert; Monro, Sutton, 1951. _The Annals of Mathematical Statistics 22_. `research · paper · origin`. [DOI 10.1214/aoms/1177729586](https://doi.org/10.1214/aoms/1177729586)
    The origin of stochastic gradient descent: find the root of a function you can only measure noisily by taking small steps with shrinking sizes; how every neural network is trained.
-3. **Evaluating Derivatives: Principles and Techniques of Algorithmic Differentiation**. Griewank, Andreas; Walther, Andrea, 2008. _SIAM (2nd ed.)_. `grad · textbook · textbook`. [DOI 10.1137/1.9780898717761](https://doi.org/10.1137/1.9780898717761)
+3. ⚠️ **Evaluating Derivatives: Principles and Techniques of Algorithmic Differentiation**. Griewank, Andreas; Walther, Andrea, 2008. _SIAM (2nd ed.)_. `grad · textbook · textbook`. [DOI 10.1137/1.9780898717761](https://doi.org/10.1137/1.9780898717761)
    The standard reference on automatic differentiation, the exact computer computation of derivatives that underlies backpropagation and modern optimisation.
-4. **Deep Learning**. Goodfellow, Ian; Bengio, Yoshua; Courville, Aaron, 2016. _MIT Press (free online at deeplearningbook.org)_. `grad · textbook · textbook`. [link](https://www.deeplearningbook.org/)
+4. ⚠️ **Deep Learning**. Goodfellow, Ian; Bengio, Yoshua; Courville, Aaron, 2016. _MIT Press (free online at deeplearningbook.org)_. `grad · textbook · textbook`. [link](https://www.deeplearningbook.org/)
    The standard textbook on the mathematics of deep learning: linear algebra, probability, numerical computation, backpropagation and optimisation.
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **Neural Ordinary Differential Equations**. Chen, Ricky T. Q.; Rubanova, Yulia; Bettencourt, Jesse et al., 2018. _NeurIPS 2018_. `research · paper · milestone`. [link](https://arxiv.org/abs/1806.07366) · [arXiv:1806.07366](https://arxiv.org/abs/1806.07366)
+- ⚠️ **Neural Ordinary Differential Equations**. Chen, Ricky T. Q.; Rubanova, Yulia; Bettencourt, Jesse et al., 2018. _NeurIPS 2018_. `research · paper · milestone`. [link](https://arxiv.org/abs/1806.07366) · [arXiv:1806.07366](https://arxiv.org/abs/1806.07366)
 
 </details>
 

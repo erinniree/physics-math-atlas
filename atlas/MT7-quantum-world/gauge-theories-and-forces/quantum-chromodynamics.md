@@ -44,9 +44,9 @@ QCD completed the Standard Model's description of the forces, explaining the par
    Showed that in non-abelian gauge theories the force gets weaker at short distances (asymptotic freedom), explaining why quarks inside protons look nearly free and singling out QCD as the theory of the strong force.
 3. ✅ **Reliable Perturbative Results for Strong Interactions?**. Politzer, H. David, 1973. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.30.1346](https://doi.org/10.1103/physrevlett.30.1346)
    Independently discovered asymptotic freedom, showing that perturbative (step-by-step) calculations become reliable for the strong force at high energies.
-4. **The Lightness of Being: Mass, Ether, and the Unification of Forces**. Wilczek, Frank, 2008. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/lightnessofbeing0000wilc) · ISBN [9780465018956](https://openlibrary.org/isbn/9780465018956)
+4. ✅ **The Lightness of Being: Mass, Ether, and the Unification of Forces**. Wilczek, Frank, 2008. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/lightnessofbeing0000wilc) · ISBN [9780465018956](https://openlibrary.org/isbn/9780465018956)
    A Nobel laureate explains QCD, why most of the mass of ordinary matter is pure energy of quarks and gluons, and the hope of unifying the forces.
-5. 🔒 **Quantum Field Theory and the Standard Model**. Schwartz, Matthew D., 2014. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://www.cambridge.org/us/9781107034730) · ISBN [9781107034730](https://openlibrary.org/isbn/9781107034730)
+5. ⚠️ **Quantum Field Theory and the Standard Model**. Schwartz, Matthew D., 2014. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://www.cambridge.org/us/9781107034730) · ISBN [9781107034730](https://openlibrary.org/isbn/9781107034730)
    The modern successor to Peskin and Schroeder: QFT taught with the Standard Model and its experimental tests in view, up to the Higgs discovery, with a strong emphasis on effective field theory and physical intuition.
 
 ## SHOULD read/watch

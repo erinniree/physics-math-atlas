@@ -43,15 +43,15 @@ By keeping only what can be observed (spectral lines) and dropping unobservable 
    The 'three-man paper' gives the first complete, systematic formulation of matrix mechanics, including angular momentum, perturbation theory and a first quantised field.
 2. ✅ **The fundamental equations of quantum mechanics**. Dirac, P. A. M., 1925. _Proceedings of the Royal Society A 109, 642-653_. `research · paper · origin`. [DOI 10.1098/rspa.1925.0150](https://doi.org/10.1098/rspa.1925.0150)
    Independently of Born and Jordan, Dirac shows that quantum commutators play the role of classical Poisson brackets, a deep bridge between Hamilton's classical mechanics and the new quantum theory.
-3. **Über das Wasserstoffspektrum vom Standpunkte der neuen Quantenmechanik**. Pauli, Wolfgang, 1926. _Zeitschrift für Physik 36, 336-363_. `research · paper · milestone`. [link](https://zbmath.org/?q=an:52.0978.02)
+3. ⚠️ **Über das Wasserstoffspektrum vom Standpunkte der neuen Quantenmechanik**. Pauli, Wolfgang, 1926. _Zeitschrift für Physik 36, 336-363_. `research · paper · milestone`. [link](https://zbmath.org/?q=an:52.0978.02)
    Pauli solves the hydrogen atom with matrix mechanics, using a hidden symmetry, which convinced physicists that the new theory really worked.
-4. **Sources of Quantum Mechanics**. van der Waerden, B. L., 1967. _North-Holland (Dover reprint 2007)_. `research · book · survey`. [link](https://zbmath.org/?q=an:0151.43604)
+4. ⚠️ **Sources of Quantum Mechanics**. van der Waerden, B. L., 1967. _North-Holland (Dover reprint 2007)_. `research · book · survey`. [link](https://zbmath.org/?q=an:0151.43604)
    English translations of the key 1917-1926 papers that created matrix mechanics (Einstein, Bohr, Kramers, Heisenberg, Born, Jordan, Dirac, Pauli), with a historical introduction.
-5. **The Conceptual Development of Quantum Mechanics**. Jammer, Max, 1966. _McGraw-Hill_. `grad · survey · survey`. [link](https://archive.org/details/isbn_070322791)
+5. ⚠️ **The Conceptual Development of Quantum Mechanics**. Jammer, Max, 1966. _McGraw-Hill_. `grad · survey · survey`. [link](https://archive.org/details/isbn_070322791)
    Classic history of how quantum mechanics was built, from Planck to the Copenhagen interpretation.
-6. **The Nobel Prize in Physics 1932 (Heisenberg)**. Nobel Foundation, 1932. _NobelPrize.org_. `popular · encyclopedia · milestone`. [link](https://www.nobelprize.org/prizes/physics/1932/summary/)
+6. ⚠️ **The Nobel Prize in Physics 1932 (Heisenberg)**. Nobel Foundation, 1932. _NobelPrize.org_. `popular · encyclopedia · milestone`. [link](https://www.nobelprize.org/prizes/physics/1932/summary/)
    Heisenberg honoured 'for the creation of quantum mechanics'.
-7. **Quantum: Einstein, Bohr, and the Great Debate about the Nature of Reality**. Kumar, Manjit, 2008. _Icon Books_. `popular · popular-book · learning`. [link](https://archive.org/details/quantumeinsteinb0000kuma) · ISBN [9780393078299](https://openlibrary.org/isbn/9780393078299)
+7. ✅ **Quantum: Einstein, Bohr, and the Great Debate about the Nature of Reality**. Kumar, Manjit, 2008. _Icon Books_. `popular · popular-book · learning`. [link](https://archive.org/details/quantumeinsteinb0000kuma) · ISBN [9780393078299](https://openlibrary.org/isbn/9780393078299)
    Narrative history of the founders of quantum theory from Planck to Bell, centred on the Bohr-Einstein debate.
 
 ---

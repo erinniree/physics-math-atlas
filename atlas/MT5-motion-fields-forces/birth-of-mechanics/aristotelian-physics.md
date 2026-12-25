@@ -53,7 +53,7 @@ _Nothing listed: a starting point._
    Aristotle's logic and his views on mathematics, infinity and motion.
 5. **Concepts of Motion from Aristotle and Galileo**. wisebox, 2021. _YouTube (wisebox)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=IhlNv9FTikU)
    Introductory lesson contrasting Aristotle's natural and violent motion with Galileo's inertia.
-6. **To Explain the World: The Discovery of Modern Science**. Weinberg, Steven, 2015. _Harper_. `popular · survey · survey`. [link](https://archive.org/details/toexplainworlddi0000wein) · ISBN [9780141980874](https://openlibrary.org/isbn/9780141980874)
+6. ⚠️ **To Explain the World: The Discovery of Modern Science**. Weinberg, Steven, 2015. _Harper_. `popular · survey · survey`. [link](https://archive.org/details/toexplainworlddi0000wein) · ISBN [9780141980874](https://openlibrary.org/isbn/9780141980874)
    A Nobel physicist's history of science from the Greeks to Newton, arguing that modern science was the discovery of how to learn about the world through mathematical laws tested by experiment.
 7. ✅ **The Foundations of Modern Science in the Middle Ages**. Grant, Edward, 1996. _Cambridge University Press_. `undergrad · book · critique`. [link](https://archive.org/details/foundationsofmod0000gran)
    Argues that medieval universities, translations and natural philosophy laid essential foundations for the scientific revolution, against the image of a scientifically dark Middle Ages.

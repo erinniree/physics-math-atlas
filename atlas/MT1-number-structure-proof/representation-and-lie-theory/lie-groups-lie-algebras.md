@@ -56,7 +56,7 @@ Sophus Lie (1870s-1888) created them to solve differential equations by symmetry
    Lie's systematic theory of continuous groups of transformations, created to do for differential equations what Galois did for polynomial equations. Its infinitesimal version gives Lie algebras.
 2. **Lie Groups, Lie Algebras, and Representations: An Elementary Introduction**. Hall, Brian C., 2003. _Springer (Graduate Texts in Mathematics 222; 2nd ed. 2015)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL20671601W) · ISBN [9783319134673](https://openlibrary.org/isbn/9783319134673)
    Approaches Lie theory through matrix groups, so only linear algebra and calculus are needed; good first book on continuous symmetry.
-3. **Naive Lie Theory**. Stillwell, John, 2008. _Springer (Undergraduate Texts in Mathematics)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL890725W) · ISBN [9780387782140](https://openlibrary.org/isbn/9780387782140)
+3. ⚠️ **Naive Lie Theory**. Stillwell, John, 2008. _Springer (Undergraduate Texts in Mathematics)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL890725W) · ISBN [9780387782140](https://openlibrary.org/isbn/9780387782140)
    Introduces Lie groups through matrix groups and quaternions, needing only calculus and linear algebra.
 
 ## SHOULD read/watch
@@ -67,9 +67,9 @@ Sophus Lie (1870s-1888) created them to solve differential equations by symmetry
    The standard example-driven introduction to representations of finite groups and of Lie groups and Lie algebras, from character tables to Weyl's formulas.
 3. **Lie Algebras in Particle Physics**. Georgi, Howard, 1982. _Benjamin/Cummings (2nd ed. Westview 1999)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL514849W) · ISBN [9780367091729](https://openlibrary.org/isbn/9780367091729)
    The physicist's standard guide to Lie algebras: SU(2), SU(3), weights, Young tableaux and grand unified theories, written for practitioners.
-4. **Group Theory in a Nutshell for Physicists**. Zee, A., 2016. _Princeton University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL17929814W) · ISBN [9780691162690](https://openlibrary.org/isbn/9780691162690)
+4. ⚠️ **Group Theory in a Nutshell for Physicists**. Zee, A., 2016. _Princeton University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL17929814W) · ISBN [9780691162690](https://openlibrary.org/isbn/9780691162690)
    A lively, intuitive physics-first tour of finite and Lie groups and their representations, ending with the Standard Model and grand unification.
-5. **Why Beauty Is Truth: A History of Symmetry**. Stewart, Ian, 2007. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/whybeautyistruth00stew_0) · ISBN [9780465082360](https://openlibrary.org/isbn/9780465082360)
+5. ✅ **Why Beauty Is Truth: A History of Symmetry**. Stewart, Ian, 2007. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/whybeautyistruth00stew_0) · ISBN [9780465082360](https://openlibrary.org/isbn/9780465082360)
    The history of the mathematics of symmetry, from Babylonian equations through Galois to the Lie groups of particle physics.
 6. ✅ **MIT 18.755 Lie Groups and Lie Algebras II (Spring 2024)**. Etingof, Pavel, 2024. _MIT OpenCourseWare_. `grad · course · learning`. [link](https://ocw.mit.edu/courses/18-755-lie-groups-and-lie-algebras-ii-spring-2024/)
    Graduate course notes on structure and representation theory of Lie groups and Lie algebras.
@@ -85,7 +85,7 @@ Sophus Lie (1870s-1888) created them to solve differential equations by symmetry
    Killing found that the simple Lie algebras (the atoms of continuous symmetry) come in four infinite families plus a handful of exceptions, including the mysterious E8. Called by some the greatest mathematical paper of all time.
 12. ✅ **Introduction to Smooth Manifolds (2nd edition)**. Lee, John M., 2012. _Springer, Graduate Texts in Mathematics 218_. `grad · textbook · textbook`. [link](https://link.springer.com/book/10.1007/978-1-4419-9982-5) · [DOI 10.1007/978-1-4419-9982-5](https://doi.org/10.1007/978-1-4419-9982-5) · ISBN [9781441999818](https://openlibrary.org/isbn/9781441999818)
    The standard graduate introduction to smooth manifolds: tangent spaces, vector fields, differential forms, Stokes' theorem, Lie groups and de Rham cohomology. Clear and complete; the default reference for the subject.
-13. 🔒 **Lectures on the Geometric Anatomy of Theoretical Physics**. Schuller, Frederic P., 2014. _Friedrich-Alexander University Erlangen-Nuremberg (YouTube, 28 lectures, 2013/2014)_. `grad · video · learning`. [link](https://www.classcentral.com/course/youtube-lectures-on-geometrical-anatomy-of-theoretical-physics-53127)
+13. ⚠️ **Lectures on the Geometric Anatomy of Theoretical Physics**. Schuller, Frederic P., 2014. _Friedrich-Alexander University Erlangen-Nuremberg (YouTube, 28 lectures, 2013/2014)_. `grad · video · learning`. [link](https://www.classcentral.com/course/youtube-lectures-on-geometrical-anatomy-of-theoretical-physics-53127)
    A celebrated recorded lecture course building, from logic and sets up, topology, manifolds, tensors, Lie groups, bundles and connections, aimed at physicists. Exceptionally clear and complete, often recommended as the best video route to modern geometry.
 14. **Discrete groups of motions of manifolds of nonpositive curvature**. Margulis, G. A., 1975. _Proceedings of the International Congress of Mathematicians (Vancouver 1974)_. `research · paper · origin`
    Margulis's superrigidity and arithmeticity: lattices in large Lie groups come from number theory.

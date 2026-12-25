@@ -100,9 +100,9 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 6 | [Mécanique analytique](https://openlibrary.org/works/OL8361687W) — Lagrange | 1788 | grad | historical-text | [Lagrangian mechanics](lagrangian-mechanics.md) |
 | 7 | [On a General Method in Dynamics](https://www.maths.tcd.ie/pub/HistMath/People/Hamilton/Dynamics/) — Hamilton | 1834 | grad | paper | [Hamiltonian mechanics](hamiltonian-mechanics.md) |
 | 8 | ✅ [Invariante Variationsprobleme (English: Invariant Variation Problems, transl. M. A. Tavel)](https://arxiv.org/abs/physics/0503066) — Noether | 1918 | grad | historical-text | [Noether's theorem](noether-theorem.md) |
-| 9 | [The Variational Principles of Mechanics](https://openlibrary.org/works/OL2020255W) — Lanczos | 1949 | grad | textbook | [Virtual work and d'Alembert's principle](dalembert-principle.md) |
+| 9 | ⚠️ [The Variational Principles of Mechanics](https://openlibrary.org/works/OL2020255W) — Lanczos | 1949 | grad | textbook | [Virtual work and d'Alembert's principle](dalembert-principle.md) |
 | 10 | [Classical Mechanics](https://openlibrary.org/works/OL6211080W) — Goldstein et al. | 1950 | grad | textbook | [Virtual work and d'Alembert's principle](dalembert-principle.md), [Poisson brackets and canonical transformations](poisson-brackets-canonical-transformations.md), [Hamiltonian mechanics](hamiltonian-mechanics.md) |
-| 11 | [Mechanics (Course of Theoretical Physics, Vol. 1)](https://archive.org/details/mechanicsland) — Landau and Lifshitz | 1960 | grad | textbook | [Principle of least (stationary) action](principle-of-least-action.md) |
+| 11 | 🔗 [Mechanics (Course of Theoretical Physics, Vol. 1)](https://archive.org/details/mechanicsland) — Landau and Lifshitz | 1960 | grad | textbook | [Principle of least (stationary) action](principle-of-least-action.md) |
 | 12 | [Mathematical Methods of Classical Mechanics](https://openlibrary.org/works/OL27378785W) — Arnold | 1978 | grad | textbook | [Symplectic geometry of mechanics](symplectic-geometry.md), [Integrable systems and action-angle variables](integrable-systems-action-angle.md) |
 | 13 | Vorlesungen über Dynamik (Lectures on Dynamics, 1842-43) — Jacobi | 1866 | research | historical-text | [Hamilton-Jacobi theory](hamilton-jacobi-theory.md) |
 

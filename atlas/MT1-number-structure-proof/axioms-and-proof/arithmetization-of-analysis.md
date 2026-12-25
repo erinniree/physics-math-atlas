@@ -44,9 +44,9 @@ It removed the vague "infinitely small quantities" of Newton and Leibniz and gav
    A history told through the mathematics itself: Greek exhaustion and Eudoxus, Pell's equation in Greece and India, cubic equations, the birth of calculus from tangent and area problems, elliptic and abelian integrals, and the later push for rigour.
 4. **A Radical Approach to Real Analysis**. Bressoud, David M., 1994. _Mathematical Association of America_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL14861748W) · ISBN [9780883857014](https://openlibrary.org/isbn/9780883857014)
    Teaches real analysis through the crises that forced it, Fourier series that broke the old calculus, and shows how Cauchy, Dirichlet, Riemann and Weierstrass rebuilt calculus on precise statements about numbers.
-5. **A Radical Approach to Lebesgue's Theory of Integration**. Bressoud, David M., 2008. _Cambridge University Press / MAA_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL14861746W) · ISBN [9780521711838](https://openlibrary.org/isbn/9780521711838)
+5. ⚠️ **A Radical Approach to Lebesgue's Theory of Integration**. Bressoud, David M., 2008. _Cambridge University Press / MAA_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL14861746W) · ISBN [9780521711838](https://openlibrary.org/isbn/9780521711838)
    A historically motivated introduction to measure and the Lebesgue integral, following the problems from Riemann to Lebesgue that forced the new theory.
-6. **The Origins of Cauchy's Rigorous Calculus**. Grabiner, Judith V., 1981. _MIT Press (Dover 2005)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL4476724W) · ISBN [9780486143743](https://openlibrary.org/isbn/9780486143743)
+6. ⚠️ **The Origins of Cauchy's Rigorous Calculus**. Grabiner, Judith V., 1981. _MIT Press (Dover 2005)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL4476724W) · ISBN [9780486143743](https://openlibrary.org/isbn/9780486143743)
    A short history of how Cauchy turned eighteenth-century approximation techniques into the epsilon-style definitions of limit, continuity and derivative.
 
 ---

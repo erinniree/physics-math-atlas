@@ -50,9 +50,9 @@ Cohen invented it to prove the Continuum Hypothesis unprovable (Fields Medal 196
    Hamkins argues that there is no single "true" universe of sets but many, related by forcing, so questions like the Continuum Hypothesis have no single answer. A central position in today’s philosophy of set theory.
 6. **The unsolvable problem that launched a revolution in set theory**. Aleph 0, 2023. _Aleph 0 (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=neYulXSt7Tc)
    Explains Cantor's continuum hypothesis, Gödel's proof that it cannot be disproved and Cohen's forcing method showing it cannot be proved from the usual axioms.
-7. **To Settle Infinity Dispute, a New Law of Logic**. Wolchover, Natalie, 2013. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/to-settle-infinity-question-a-new-law-of-mathematics-20131126/)
+7. ⚠️ **To Settle Infinity Dispute, a New Law of Logic**. Wolchover, Natalie, 2013. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/to-settle-infinity-question-a-new-law-of-mathematics-20131126/)
    A popular report on the debate among set theorists over which new axioms, such as large cardinals or forcing axioms, should decide the continuum hypothesis.
-8. **A beginner's guide to forcing**. Chow, Timothy Y., 2007. _arXiv (later in Communicating Mathematics, Contemp. Math. 479)_. `undergrad · lecture-notes · learning`. [link](https://arxiv.org/abs/0712.1320) · [arXiv:0712.1320](https://arxiv.org/abs/0712.1320)
+8. ✅ **A beginner's guide to forcing**. Chow, Timothy Y., 2007. _arXiv (later in Communicating Mathematics, Contemp. Math. 479)_. `undergrad · lecture-notes · learning`. [link](https://arxiv.org/abs/0712.1320) · [arXiv:0712.1320](https://arxiv.org/abs/0712.1320)
    A short, widely recommended exposition of the idea behind Cohen's forcing for readers who know basic logic, explaining how one adds a new set to a model of set theory to make the continuum hypothesis fail.
 9. ✅ **Set Theory**. Stanford Encyclopedia of Philosophy, 2014. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/set-theory/)
    Overview of set theory from Cantor through ZFC, forcing and large cardinals.

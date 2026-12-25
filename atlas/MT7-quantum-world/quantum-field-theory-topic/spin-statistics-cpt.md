@@ -46,9 +46,9 @@ _Also linked, but not yet in the atlas:_ `symmetry`
    The classic rigorous (axiomatic) treatment of quantum field theory and its great general theorems.
 2. ✅ **Lectures on Quantum Field Theory**. Tong, David, 2007. _University of Cambridge, DAMTP_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/qft.html)
    David Tong's widely used free notes for Cambridge Part III quantum field theory: free fields, interactions, Feynman diagrams and QED.
-3. **Feynman Lectures Vol. III, Ch. 4: Identical Particles**. Feynman, Richard P.; Leighton, Robert B.; Sands, Matthew, 1965. _The Feynman Lectures on Physics (Caltech online edition)_. `undergrad · textbook · textbook`. [link](https://www.feynmanlectures.caltech.edu/III_04.html)
+3. ⚠️ **Feynman Lectures Vol. III, Ch. 4: Identical Particles**. Feynman, Richard P.; Leighton, Robert B.; Sands, Matthew, 1965. _The Feynman Lectures on Physics (Caltech online edition)_. `undergrad · textbook · textbook`. [link](https://www.feynmanlectures.caltech.edu/III_04.html)
    Bosons versus fermions and the exclusion principle; Feynman notes there is no simple explanation of the spin-statistics rule.
-4. **The Nobel Prize in Physics 2008 - Popular information (broken symmetries)**. Royal Swedish Academy of Sciences, 2008. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2008/popular-information/)
+4. ✅ **The Nobel Prize in Physics 2008 - Popular information (broken symmetries)**. Royal Swedish Academy of Sciences, 2008. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2008/popular-information/)
    Explains Nambu's spontaneous symmetry breaking and Kobayashi and Maskawa's CP-violation mechanism, which predicted a third generation of quarks.
 
 ---

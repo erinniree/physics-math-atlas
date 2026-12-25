@@ -37,7 +37,7 @@ This accident is the birth of string theory. The string picture failed as a theo
 
 1. **A First Course in String Theory**. Zwiebach, Barton, 2004. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL8331896W) · ISBN [9780511212925](https://openlibrary.org/isbn/9780511212925)
    String theory for undergraduates who know basic quantum mechanics and relativity; the gentlest serious introduction.
-2. **Superstring Theory (2 volumes)**. Green, Michael; Schwarz, John; Witten, Edward, 1987. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL8321758W) · ISBN [9781107029118](https://openlibrary.org/isbn/9781107029118)
+2. ⚠️ **Superstring Theory (2 volumes)**. Green, Michael; Schwarz, John; Witten, Edward, 1987. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL8321758W) · ISBN [9781107029118](https://openlibrary.org/isbn/9781107029118)
    The classic textbook of the first superstring revolution by its three leading figures.
 
 ---

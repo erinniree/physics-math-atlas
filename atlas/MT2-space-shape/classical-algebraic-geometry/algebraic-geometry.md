@@ -72,7 +72,7 @@ It began with Descartes' coordinates and Bézout's counting of intersection poin
 
 1. ✅ **Basic Algebraic Geometry 1: Varieties in Projective Space (3rd edition)**. Shafarevich, Igor R., 2013. _Springer (translated by Miles Reid); first Russian edition 1972_. `grad · textbook · textbook`. [link](https://link.springer.com/book/10.1007/978-3-642-37956-7) · [DOI 10.1007/978-3-642-37956-7](https://doi.org/10.1007/978-3-642-37956-7) · ISBN [9783642379550](https://openlibrary.org/isbn/9783642379550)
    A geometric, example-driven introduction to varieties, curves and surfaces with minimal machinery; volume 2 introduces schemes and complex manifolds. A gentler partner to Hartshorne.
-2. 🔒 **The Rising Sea: Foundations of Algebraic Geometry**. Vakil, Ravi, 2025. _Princeton University Press (free drafts online since 2010)_. `grad · textbook · textbook`. [link](https://press.princeton.edu/books/hardcover/9780691268668/the-rising-sea) · ISBN [9780691268668](https://openlibrary.org/isbn/9780691268668)
+2. ⚠️ **The Rising Sea: Foundations of Algebraic Geometry**. Vakil, Ravi, 2025. _Princeton University Press (free drafts online since 2010)_. `grad · textbook · textbook`. [link](https://press.princeton.edu/books/hardcover/9780691268668/the-rising-sea) · ISBN [9780691268668](https://openlibrary.org/isbn/9780691268668)
    The modern standard path into schemes, starting from category theory and sheaves and reaching cohomology, with many exercises and pictures. Its title quotes Grothendieck's image of a rising sea that dissolves hard problems.
 3. **History of Algebraic Geometry: An Outline of the History and Development of Algebraic Geometry**. Dieudonné, Jean, 1985. _Wadsworth (French original 1974)_. `undergrad · book · survey`
    Grothendieck's collaborator traces the subject in seven periods, from the Greeks through the Italians to schemes; the standard history.
@@ -106,7 +106,7 @@ It began with Descartes' coordinates and Bézout's counting of intersection poin
    Huh used algebraic geometry to prove the Read-Hoggar conjecture on graph colourings, starting a geometric approach to combinatorics.
 18. 🔗 **Quanta Magazine (YouTube channel and magazine)**. Quanta Magazine, 2012. _Simons Foundation_. `popular · video · learning`. [link](https://www.quantamagazine.org/)
    Editorially independent magazine and video channel reporting new results in mathematics and physics accurately for a general audience; the best way to follow 2010 to 2026 breakthroughs.
-19. **Encyclopedia of Mathematics (online edition)**. Hazewinkel, Michiel, 2002. _Springer / European Mathematical Society_. `grad · encyclopedia · survey`. [link](https://encyclopediaofmath.org/)
+19. ⚠️ **Encyclopedia of Mathematics (online edition)**. Hazewinkel, Michiel, 2002. _Springer / European Mathematical Society_. `grad · encyclopedia · survey`. [link](https://encyclopediaofmath.org/)
    An open wiki version of the 10-volume Encyclopaedia of Mathematics (Soviet original, English edition ed. Hazewinkel), with over 8,000 entries checked by experts.
 20. ✅ **The Millennium Prize Problems**. Clay Mathematics Institute, 2000. _Clay Mathematics Institute_. `popular · problem-list · survey`. [link](https://www.claymath.org/millennium-problems/)
    Seven great open problems with a million-dollar prize each (Riemann, P vs NP, Navier-Stokes, Yang-Mills, Hodge, Birch-Swinnerton-Dyer, Poincare, the last solved by Perelman); a map of the frontier.

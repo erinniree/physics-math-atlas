@@ -38,7 +38,7 @@ It joined algebra and geometry in a way that foreshadows Descartes and was the m
 
 ## SHOULD read/watch
 
-1. **The Development of Arabic Mathematics: Between Arithmetic and Algebra**. Rashed, Roshdi, 1994. _Kluwer (Boston Studies in the Philosophy of Science 156)_. `research · book · survey`. [link](https://openlibrary.org/works/OL8664916W) · ISBN [9780792325659](https://openlibrary.org/isbn/9780792325659)
+1. ⚠️ **The Development of Arabic Mathematics: Between Arithmetic and Algebra**. Rashed, Roshdi, 1994. _Kluwer (Boston Studies in the Philosophy of Science 156)_. `research · book · survey`. [link](https://openlibrary.org/works/OL8664916W) · ISBN [9780792325659](https://openlibrary.org/isbn/9780792325659)
    Rashed's essays showing how algebra grew in the Islamic world from al-Khwarizmi through al-Karaji and al-Samawal to the geometric theory of cubics, including early decimal fractions and induction-like arguments.
 2. ✅ **MacTutor History of Mathematics: Quadratic, cubic and quartic equations**. O'Connor, John J.; Robertson, Edmund F., 1996. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/Quadratic_etc_equations/)
    From Babylonian quadratic problems through al-Khwarizmi and Khayyam to del Ferro, Tartaglia, Cardano and Ferrari.
@@ -54,7 +54,7 @@ It joined algebra and geometry in a way that foreshadows Descartes and was the m
    A readable survey of Egyptian, Mesopotamian, Chinese, Indian and Islamic mathematics that shows how place value, zero and negatives, indeterminate equations, sine tables and numerical root-finding grew outside Europe.
 8. **Episodes in the Mathematics of Medieval Islam**. Berggren, J. Lennart, 1986. _Springer_. `undergrad · textbook · textbook`
    Short, exercise-driven chapters on mathematics in the medieval Islamic world: decimal fractions in arithmetic, algebra up to Khayyam's geometric solution of cubics, and trigonometry, all worked as the original authors did.
-9. **Encyclopedia of the History of Arabic Science (3 vols)**. Rashed, Roshdi; Morelon, Régis, 1996. _Routledge_. `undergrad · encyclopedia · survey`. [link](https://openlibrary.org/works/OL16947103W) · ISBN [9780415124126](https://openlibrary.org/isbn/9780415124126)
+9. ⚠️ **Encyclopedia of the History of Arabic Science (3 vols)**. Rashed, Roshdi; Morelon, Régis, 1996. _Routledge_. `undergrad · encyclopedia · survey`. [link](https://openlibrary.org/works/OL16947103W) · ISBN [9780415124126](https://openlibrary.org/isbn/9780415124126)
    Chapters by leading specialists on astronomy, mathematics, optics and other sciences in the Islamic world, the reference work for this period.
 
 ---

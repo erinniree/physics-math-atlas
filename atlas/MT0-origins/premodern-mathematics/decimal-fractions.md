@@ -38,7 +38,7 @@ They made all measurements, whole or fractional, into one kind of number written
 
 ## SHOULD read/watch
 
-1. **The Development of Arabic Mathematics: Between Arithmetic and Algebra**. Rashed, Roshdi, 1994. _Kluwer (Boston Studies in the Philosophy of Science 156)_. `research · book · survey`. [link](https://openlibrary.org/works/OL8664916W) · ISBN [9780792325659](https://openlibrary.org/isbn/9780792325659)
+1. ⚠️ **The Development of Arabic Mathematics: Between Arithmetic and Algebra**. Rashed, Roshdi, 1994. _Kluwer (Boston Studies in the Philosophy of Science 156)_. `research · book · survey`. [link](https://openlibrary.org/works/OL8664916W) · ISBN [9780792325659](https://openlibrary.org/isbn/9780792325659)
    Rashed's essays showing how algebra grew in the Islamic world from al-Khwarizmi through al-Karaji and al-Samawal to the geometric theory of cubics, including early decimal fractions and induction-like arguments.
 2. ✅ **MacTutor History of Mathematics: The real numbers: Pythagoras to Stevin**. O'Connor, John J.; Robertson, Edmund F., 2005. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/Real_numbers_1/)
    How the idea of number grew from Pythagorean whole-number ratios through incommensurables and Eudoxus to Stevin's view that all magnitudes are numbers.

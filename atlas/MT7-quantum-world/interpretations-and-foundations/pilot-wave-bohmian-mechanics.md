@@ -33,7 +33,7 @@ It disproved the belief, based on von Neumann's 1932 proof, that hidden variable
 
 1. ✅ **A Suggested Interpretation of the Quantum Theory in Terms of "Hidden" Variables. I**. Bohm, David, 1952. _Physical Review 85(2), 166-179_. `research · paper · origin`. [DOI 10.1103/physrev.85.166](https://doi.org/10.1103/physrev.85.166)
    Bohm revives and completes de Broglie's pilot-wave idea: particles always have definite positions and are guided by the wave function. It reproduces all quantum predictions deterministically, showing von Neumann's no-hidden-variables proof was too strong, at the price of explicit non-locality.
-2. **Speakable and Unspeakable in Quantum Mechanics**. Bell, J. S., 1987. _Cambridge University Press (2nd ed. 2004)_. `grad · book · survey`. [link](https://zbmath.org/?q=an:1239.81001)
+2. 🔒 **Speakable and Unspeakable in Quantum Mechanics**. Bell, J. S., 1987. _Cambridge University Press (2nd ed. 2004)_. `grad · book · survey`. [link](https://zbmath.org/?q=an:1239.81001)
    Bell's collected papers on foundations, including the original theorem, 'Bertlmann's socks', and sharp critiques of vague talk about measurement. Essential reading for anyone serious about foundations.
 
 ## SHOULD read/watch
@@ -44,7 +44,7 @@ It disproved the belief, based on von Neumann's 1932 proof, that hidden variable
    Shows how the Born rule's probabilities emerge in Bohmian mechanics from a 'quantum equilibrium' of particle positions; the standard modern foundation of the pilot-wave programme.
 3. ✅ **Bohmian Mechanics**. Goldstein, Sheldon, 2025. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/qm-bohm/)
    Authoritative overview of the pilot-wave theory: its equations, how it solves the measurement problem, and its non-locality.
-4. **Quantum Theory at the Crossroads: Reconsidering the 1927 Solvay Conference**. Bacciagaluppi, Guido; Valentini, Antony, 2009. _Cambridge University Press_. `grad · book · survey`. [link](https://arxiv.org/abs/quant-ph/0609184) · [arXiv:quant-ph/0609184](https://arxiv.org/abs/quant-ph/0609184) · ISBN [9780521814218](https://openlibrary.org/isbn/9780521814218)
+4. ⚠️ **Quantum Theory at the Crossroads: Reconsidering the 1927 Solvay Conference**. Bacciagaluppi, Guido; Valentini, Antony, 2009. _Cambridge University Press_. `grad · book · survey`. [link](https://arxiv.org/abs/quant-ph/0609184) · [arXiv:quant-ph/0609184](https://arxiv.org/abs/quant-ph/0609184) · ISBN [9780521814218](https://openlibrary.org/isbn/9780521814218)
    Translates and analyses the famous 1927 Solvay conference, showing that de Broglie's pilot-wave theory and Schrödinger's wave view were serious rivals to the Copenhagen view, not cranks.
 5. **Quantum Mechanics and Experience**. Albert, David Z., 1992. _Harvard University Press_. `intro · book · learning`
    A short, rigorous but gentle introduction to the measurement problem and the main proposed solutions, building just enough mathematics from scratch.

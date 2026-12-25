@@ -62,7 +62,7 @@ Predicted by Kane-Mele (2005) and Bernevig-Hughes-Zhang (2006), and seen in HgTe
    A short, readable overview of how topology entered band theory and what topological insulators are.
 7. ✅ **Experimental Observation of the Quantum Anomalous Hall Effect in a Magnetic Topological Insulator**. Chang, Cui-Zu; Zhang, Jinsong; Feng, Xiao et al., 2013. _Science_. `research · paper · milestone`. [DOI 10.1126/science.1234414](https://doi.org/10.1126/science.1234414)
    Realizes Haldane's 1988 idea: a quantized Hall effect with no external magnetic field, in a magnetic topological insulator film.
-8. **Topological Insulators and Topological Superconductors**. Bernevig, B. Andrei; Hughes, Taylor L., 2013. _Princeton University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780691151755) · ISBN [9780691151755](https://openlibrary.org/isbn/9780691151755)
+8. ⚠️ **Topological Insulators and Topological Superconductors**. Bernevig, B. Andrei; Hughes, Taylor L., 2013. _Princeton University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780691151755) · ISBN [9780691151755](https://openlibrary.org/isbn/9780691151755)
    The standard graduate textbook on topological band theory, built step by step from Berry phases to Chern and Z2 insulators.
 9. ✅ **Topology in Condensed Matter: Tying Quantum Knots (online course)**. Akhmerov, Anton; Delft University of Technology, 2015. _TU Delft / edX; topocondmat.org_. `grad · course · learning`. [link](https://topocondmat.org/)
    Free online course with notes, code and expert video talks: Berry phase, Kitaev chain and Majoranas, Chern and Z2 insulators, Weyl semimetals.
@@ -72,9 +72,9 @@ Predicted by Kane-Mele (2005) and Bernevig-Hughes-Zhang (2006), and seen in HgTe
    Five-minute animated introduction to topology in materials and the 2016 Nobel Prize ideas.
 12. **Topological insulators and how they might change the world**. Fuhrer, Michael, 2017. _YouTube (Monash Education (Michael Fuhrer))_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=jQ_ihxXcqpg)
    Accessible talk on materials that insulate inside but conduct on the surface, protected by topology.
-13. **The Nobel Prize in Physics 2016 - Popular information (topological phase transitions)**. Royal Swedish Academy of Sciences, 2016. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2016/popular-information/)
+13. ⚠️ **The Nobel Prize in Physics 2016 - Popular information (topological phase transitions)**. Royal Swedish Academy of Sciences, 2016. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2016/popular-information/)
    Explains Thouless, Haldane and Kosterlitz's use of topology to understand phase transitions in flat materials (the KT transition that evades the Mermin-Wagner no-go) and quantised conductance.
-14. **Modern Condensed Matter Physics**. Girvin, Steven M.; Yang, Kun, 2019. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9781107137394) · ISBN [9781107137394](https://openlibrary.org/isbn/9781107137394)
+14. ⚠️ **Modern Condensed Matter Physics**. Girvin, Steven M.; Yang, Kun, 2019. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9781107137394) · ISBN [9781107137394](https://openlibrary.org/isbn/9781107137394)
    A modern graduate text that puts topology, Berry phases and quantum Hall physics alongside the classic topics.
 15. ✅ **Nobel Lecture: Topological quantum matter**. Haldane, F. Duncan M., 2017. _Reviews of Modern Physics_. `grad · survey · learning`. [DOI 10.1103/revmodphys.89.040502](https://doi.org/10.1103/revmodphys.89.040502)
    Haldane's lecture tracing topological quantum matter from spin chains to the Haldane model.

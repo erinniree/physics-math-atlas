@@ -54,9 +54,9 @@ This was a shock: an object of pure geometry has entropy, so it must have hidden
    Free Cambridge graduate notes on black holes: collapse, causal structure, Kerr, the laws of black-hole mechanics and Hawking radiation.
 6. ✅ **Lectures on General Relativity**. Tong, David, 2019. _University of Cambridge (DAMTP)_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/gr.html)
    Notes building GR from geometry to the Einstein-Hilbert action, gravitational waves and black holes including the rotating Kerr solution.
-7. **Black Holes and Time Warps: Einstein's Outrageous Legacy**. Thorne, Kip S., 1994. _W. W. Norton_. `popular · popular-book · learning`. [link](https://archive.org/details/blackholestimewa0000thor_l6u6) · ISBN [9780330331623](https://openlibrary.org/isbn/9780330331623)
+7. ✅ **Black Holes and Time Warps: Einstein's Outrageous Legacy**. Thorne, Kip S., 1994. _W. W. Norton_. `popular · popular-book · learning`. [link](https://archive.org/details/blackholestimewa0000thor_l6u6) · ISBN [9780330331623](https://openlibrary.org/isbn/9780330331623)
    Kip Thorne's story of black-hole physics: Chandrasekhar's limit, neutron stars, spinning Kerr holes, no-hair and Hawking radiation, told through the people involved.
-8. **The Black Hole War: My Battle with Stephen Hawking to Make the World Safe for Quantum Mechanics**. Susskind, Leonard, 2008. _Little, Brown_. `popular · popular-book · learning`. [link](https://archive.org/details/blackholewarmyba0000suss) · ISBN [9780316016407](https://openlibrary.org/isbn/9780316016407)
+8. ⚠️ **The Black Hole War: My Battle with Stephen Hawking to Make the World Safe for Quantum Mechanics**. Susskind, Leonard, 2008. _Little, Brown_. `popular · popular-book · learning`. [link](https://archive.org/details/blackholewarmyba0000suss) · ISBN [9780316016407](https://openlibrary.org/isbn/9780316016407)
    Susskind's account of the information paradox, black-hole entropy and holography, the background to ER=EPR.
 9. **What Survives Inside A Black Hole?**. PBS Space Time, 2018. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=GscfuQWZFAo)
    Why a black hole keeps only mass, spin and charge (the no-hair theorem) and how that clashes with information and entropy.

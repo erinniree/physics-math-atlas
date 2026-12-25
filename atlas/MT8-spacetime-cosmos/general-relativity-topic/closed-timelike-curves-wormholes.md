@@ -32,7 +32,7 @@ Einstein-Rosen (1935) and Gödel (1949) showed GR allows strange shapes of space
 
 1. ✅ **Wormholes in spacetime and their use for interstellar travel: A tool for teaching general relativity**. Morris, Michael S.; Thorne, Kip S., 1988. _American Journal of Physics 56, 395-412_. `grad · paper · origin`. [DOI 10.1119/1.15620](https://doi.org/10.1119/1.15620)
    Asks what a traversable wormhole would require and finds it needs 'exotic' negative-energy matter; started the modern study of wormholes and time machines.
-2. **Black Holes and Time Warps: Einstein's Outrageous Legacy**. Thorne, Kip S., 1994. _W. W. Norton_. `popular · popular-book · learning`. [link](https://archive.org/details/blackholestimewa0000thor_l6u6) · ISBN [9780330331623](https://openlibrary.org/isbn/9780330331623)
+2. ✅ **Black Holes and Time Warps: Einstein's Outrageous Legacy**. Thorne, Kip S., 1994. _W. W. Norton_. `popular · popular-book · learning`. [link](https://archive.org/details/blackholestimewa0000thor_l6u6) · ISBN [9780330331623](https://openlibrary.org/isbn/9780330331623)
    Kip Thorne's story of black-hole physics: Chandrasekhar's limit, neutron stars, spinning Kerr holes, no-hair and Hawking radiation, told through the people involved.
 
 ## SHOULD read/watch

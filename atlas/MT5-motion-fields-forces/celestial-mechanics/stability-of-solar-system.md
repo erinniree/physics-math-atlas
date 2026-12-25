@@ -49,7 +49,7 @@ It is the oldest open question of mechanics and the reason for many of its metho
    A readable history of the n-body problem from Newton through Poincaré's prize memoir and KAM to modern chaos, written for non-specialists by two researchers in the field.
 5. **Newton's Clock: Chaos in the Solar System**. Peterson, Ivars, 1993. _W. H. Freeman_. `popular · popular-book · learning`
    A science journalist's history of the stability question from Newton to the computer discovery of chaos in the planets' motion.
-6. **Chaos: Making a New Science**. Gleick, James, 1987. _Viking_. `popular · popular-book · learning`. [link](https://archive.org/details/ChaosMakingaNewScienceGleick1988)
+6. 🔗 **Chaos: Making a New Science**. Gleick, James, 1987. _Viking_. `popular · popular-book · learning`. [link](https://archive.org/details/ChaosMakingaNewScienceGleick1988)
    The bestseller that introduced the public to chaos: Lorenz's butterfly, strange attractors, turbulence and the end of the clockwork picture of Newtonian determinism.
 7. 🔗 **Traité de mécanique céleste (5 vols.)**. Laplace, Pierre-Simon, 1799. _Duprat, Paris, 1799-1825; English transl. by Nathaniel Bowditch, Boston 1829-1839_. `research · historical-text · origin`. [link](https://lillonum.univ-lille.fr/s/lillonum/ark:/72505/bi6SV8)
    Laplace's monumental synthesis of eighteenth-century celestial mechanics, applying perturbation theory to planets, moons, tides and the shape of the Earth, and arguing that the solar system is stable; the high point of the clockwork universe.
@@ -59,7 +59,7 @@ It is the oldest open question of mechanics and the reason for many of its metho
 <details><summary>Also worth a look (COULD)</summary>
 
 - ⚠️ **From Le Verrier's first works to the discovery of Neptune**. Laskar, Jacques, 2017. _Comptes Rendus Physique 18_. `undergrad · paper · survey`. [link](https://comptes-rendus.academie-sciences.fr/physique/item/10.1016/j.crhy.2017.10.011.pdf) · [DOI 10.1016/j.crhy.2017.10.011](https://doi.org/10.1016/j.crhy.2017.10.011)
-- **Structure and Interpretation of Classical Mechanics**. Sussman, Gerald Jay; Wisdom, Jack, 2001. _MIT Press (free online)_. `grad · textbook · learning`. [link](https://openlibrary.org/works/OL16797774W) · ISBN [9780262194556](https://openlibrary.org/isbn/9780262194556)
+- ⚠️ **Structure and Interpretation of Classical Mechanics**. Sussman, Gerald Jay; Wisdom, Jack, 2001. _MIT Press (free online)_. `grad · textbook · learning`. [link](https://openlibrary.org/works/OL16797774W) · ISBN [9780262194556](https://openlibrary.org/isbn/9780262194556)
 
 </details>
 

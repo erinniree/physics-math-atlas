@@ -43,11 +43,11 @@ It sits at the heart of the whole atlas: it asks why the mathematical half and t
 
 1. ✅ **Missed opportunities**. Dyson, Freeman J., 1972. _Bulletin of the American Mathematical Society 78(5)_. `intro · paper · critique`. [DOI 10.1090/s0002-9904-1972-12971-9](https://doi.org/10.1090/s0002-9904-1972-12971-9)
    Dyson's Gibbs lecture lists cases where mathematicians and physicists missed discoveries because they stopped talking to each other, and pleads for reunion of the two fields.
-2. **The Road to Reality: A Complete Guide to the Laws of the Universe**. Penrose, Roger, 2004. _Jonathan Cape / Knopf_. `intro · popular-book · learning`. [link](https://archive.org/details/roadtorealitycom00penr_0) · ISBN [9780679454434](https://openlibrary.org/isbn/9780679454434)
+2. ✅ **The Road to Reality: A Complete Guide to the Laws of the Universe**. Penrose, Roger, 2004. _Jonathan Cape / Knopf_. `intro · popular-book · learning`. [link](https://archive.org/details/roadtorealitycom00penr_0) · ISBN [9780679454434](https://openlibrary.org/isbn/9780679454434)
    Penrose's thousand-page tour of all the mathematics behind modern physics, from numbers to spacetime and quantum theory, ending with his own critical views on string theory. Demanding but unique in scope.
 3. ✅ **The Octonions**. Baez, John, 2002. _Bulletin of the American Mathematical Society_. `undergrad · survey · learning`. [link](https://arxiv.org/abs/math/0105155) · [arXiv:math/0105155](https://arxiv.org/abs/math/0105155)
    Accessible survey of the eight-dimensional number system and its surprising links to string theory and exceptional symmetry groups.
-4. **Lost in Math: How Beauty Leads Physics Astray**. Hossenfelder, Sabine, 2018. _Basic Books_. `popular · popular-book · critique`. [link](https://www.hachettebookgroup.com/titles/sabine-hossenfelder/lost-in-math/9780465094264/) · ISBN [9780465094257](https://openlibrary.org/isbn/9780465094257)
+4. ⚠️ **Lost in Math: How Beauty Leads Physics Astray**. Hossenfelder, Sabine, 2018. _Basic Books_. `popular · popular-book · critique`. [link](https://www.hachettebookgroup.com/titles/sabine-hossenfelder/lost-in-math/9780465094264/) · ISBN [9780465094257](https://openlibrary.org/isbn/9780465094257)
    A critique arguing that particle theorists over-relied on beauty and naturalness (as in supersymmetry), which the LHC's null results have failed to support.
 5. **The Applicability of Mathematics as a Philosophical Problem**. Steiner, Mark, 1998. _Harvard University Press_. `grad · book · survey`
    A philosopher's detailed analysis of Wigner's puzzle, arguing physicists' use of mathematical analogies is surprisingly anthropocentric.

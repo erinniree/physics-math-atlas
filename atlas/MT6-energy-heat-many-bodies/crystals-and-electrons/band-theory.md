@@ -62,7 +62,7 @@ Band theory (Bloch 1928, Wilson 1931) explained at last why copper conducts and 
    Uses band theory to explain the difference between metals, insulators and semiconductors: what matters is whether the energy bands are full, empty or partly filled. It is the conceptual birth of semiconductor physics.
 3. **Solid State Physics**. Ashcroft, Neil W.; Mermin, N. David, 1976. _Holt, Rinehart and Winston_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780030839931) · ISBN [9780030839931](https://openlibrary.org/isbn/9780030839931)
    The classic graduate text on electrons and atoms in crystals, famous for its clarity and problems; the reference point every later solid-state book is compared with.
-4. **The Oxford Solid State Basics**. Simon, Steven H., 2013. _Oxford University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780199680764) · ISBN [9780199680764](https://openlibrary.org/isbn/9780199680764)
+4. ⚠️ **The Oxford Solid State Basics**. Simon, Steven H., 2013. _Oxford University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780199680764) · ISBN [9780199680764](https://openlibrary.org/isbn/9780199680764)
    A short, friendly modern introduction to solid state physics, born from Oxford lectures; the best first book for a newcomer.
 
 ## SHOULD read/watch
@@ -73,13 +73,13 @@ Band theory (Bloch 1928, Wilson 1931) explained at last why copper conducts and 
    Free undergraduate notes whose chapter on band structure is one of the clearest introductions to electrons in a lattice.
 3. ✅ **On the Constitution of Metallic Sodium**. Wigner, Eugene P.; Seitz, Frederick, 1933. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.43.804](https://doi.org/10.1103/physrev.43.804)
    First realistic calculation of a metal's band structure and cohesion (the Wigner-Seitz cell), the start of quantitative electronic-structure calculation.
-4. **Electronic Structure: Basic Theory and Practical Methods**. Martin, Richard M., 2004. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780521782852) · ISBN [9780521782852](https://openlibrary.org/isbn/9780521782852)
+4. ⚠️ **Electronic Structure: Basic Theory and Practical Methods**. Martin, Richard M., 2004. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780521782852) · ISBN [9780521782852](https://openlibrary.org/isbn/9780521782852)
    The standard reference on how band structures and DFT calculations are actually done.
-5. **Out of the Crystal Maze: Chapters from the History of Solid-State Physics**. Hoddeson, Lillian; Braun, Ernest; Teichmann, Jürgen et al., 1992. _Oxford University Press_. `undergrad · book · survey`. [link](https://openlibrary.org/isbn/9780195053296) · ISBN [9780195053296](https://openlibrary.org/isbn/9780195053296)
+5. ⚠️ **Out of the Crystal Maze: Chapters from the History of Solid-State Physics**. Hoddeson, Lillian; Braun, Ernest; Teichmann, Jürgen et al., 1992. _Oxford University Press_. `undergrad · book · survey`. [link](https://openlibrary.org/isbn/9780195053296) · ISBN [9780195053296](https://openlibrary.org/isbn/9780195053296)
    The standard scholarly history of solid-state physics from X-ray diffraction to the 1960s.
 6. ✅ **Lectures on Topics in Quantum Mechanics**. Tong, David, 2017. _University of Cambridge, DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/aqm.html)
    Undergraduate notes on applied quantum mechanics: particles in magnetic fields and Berry phase, atoms, band structure, scattering and quantum foundations (Bell and Kochen-Specker).
-7. **Modern Condensed Matter Physics**. Girvin, Steven M.; Yang, Kun, 2019. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9781107137394) · ISBN [9781107137394](https://openlibrary.org/isbn/9781107137394)
+7. ⚠️ **Modern Condensed Matter Physics**. Girvin, Steven M.; Yang, Kun, 2019. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9781107137394) · ISBN [9781107137394](https://openlibrary.org/isbn/9781107137394)
    A modern graduate text that puts topology, Berry phases and quantum Hall physics alongside the classic topics.
 8. ✅ **8.231 Physics of Solids I (MIT OpenCourseWare)**. MIT OpenCourseWare, 2006. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-231-physics-of-solids-i-fall-2006/)
    Free MIT course introducing the quantum theory of solids: crystals, phonons, electrons and bands.

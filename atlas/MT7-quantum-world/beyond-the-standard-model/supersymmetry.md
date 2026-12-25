@@ -45,7 +45,7 @@ Supersymmetry could stabilise the Higgs mass against the hierarchy problem, make
    The standard free introduction to supersymmetry and the minimal supersymmetric Standard Model, updated after the Higgs discovery.
 3. ✅ **Softly broken supersymmetry and SU(5)**. Dimopoulos, Savas; Georgi, Howard, 1981. _Nuclear Physics B_. `research · paper · origin`. [link](https://doi.org/10.1016/0550-3213%2881%2990522-8) · [DOI 10.1016/0550-3213(81)90522-8](https://doi.org/10.1016/0550-3213%2881%2990522-8)
    Wrote down the supersymmetric Standard Model with superpartners near accessible energies, which protects the Higgs mass and makes the three forces' strengths meet at one point.
-4. **Supersymmetry and Supergravity**. Wess, Julius; Bagger, Jonathan, 1983. _Princeton University Press (2nd ed. 1992)_. `grad · textbook · textbook`. [link](https://archive.org/details/supersymmetrysup0000wess) · ISBN [9780691083278](https://openlibrary.org/isbn/9780691083278)
+4. ✅ **Supersymmetry and Supergravity**. Wess, Julius; Bagger, Jonathan, 1983. _Princeton University Press (2nd ed. 1992)_. `grad · textbook · textbook`. [link](https://archive.org/details/supersymmetrysup0000wess) · ISBN [9780691083278](https://openlibrary.org/isbn/9780691083278)
    The standard compact textbook of supersymmetric field theory and supergravity.
 
 ## SHOULD read/watch
@@ -54,7 +54,7 @@ Supersymmetry could stabilise the Higgs mass against the hierarchy problem, make
    Weinberg's systematic treatment of supersymmetry and supersymmetric extensions of the Standard Model.
 2. ✅ **Supersymmetric dark matter**. Jungman, Gerard; Kamionkowski, Marc; Griest, Kim, 1996. _Physics Reports_. `grad · survey · survey`. [link](https://doi.org/10.1016/0370-1573%2895%2900058-5) · [DOI 10.1016/0370-1573(95)00058-5](https://doi.org/10.1016/0370-1573%2895%2900058-5)
    Classic review of the lightest supersymmetric particle as a weakly interacting massive particle (WIMP) dark-matter candidate and how to detect it.
-3. **Lost in Math: How Beauty Leads Physics Astray**. Hossenfelder, Sabine, 2018. _Basic Books_. `popular · popular-book · critique`. [link](https://www.hachettebookgroup.com/titles/sabine-hossenfelder/lost-in-math/9780465094264/) · ISBN [9780465094257](https://openlibrary.org/isbn/9780465094257)
+3. ⚠️ **Lost in Math: How Beauty Leads Physics Astray**. Hossenfelder, Sabine, 2018. _Basic Books_. `popular · popular-book · critique`. [link](https://www.hachettebookgroup.com/titles/sabine-hossenfelder/lost-in-math/9780465094264/) · ISBN [9780465094257](https://openlibrary.org/isbn/9780465094257)
    A critique arguing that particle theorists over-relied on beauty and naturalness (as in supersymmetry), which the LHC's null results have failed to support.
 4. ✅ **Supersymmetry and Morse theory**. Witten, Edward, 1982. _Journal of Differential Geometry_. `research · paper · milestone`. [DOI 10.4310/jdg/1214437492](https://doi.org/10.4310/jdg/1214437492)
    Shows that simple supersymmetric quantum mechanics reproduces deep results of topology (Morse theory), the first of Witten's many physics proofs of mathematics; cited for his Fields Medal.

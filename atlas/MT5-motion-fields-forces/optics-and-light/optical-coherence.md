@@ -45,7 +45,7 @@ Coherence explains why lasers make sharp interference and lamps do not; Glauber'
    Shows that photons from a light source arrive bunched together; the puzzle it raised led to Glauber's quantum theory of coherence and to a new way to measure star sizes.
 2. **Principles of Optics (7th ed.)**. Born, Max; Wolf, Emil, 1999. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL717864W)
    The classic comprehensive reference on optics derived from Maxwell's equations: interference, diffraction, coherence, crystal optics and imaging.
-3. **The Nobel Prize in Physics 2005 - Popular information (quantum optics and frequency combs)**. Royal Swedish Academy of Sciences, 2005. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2005/popular-information/)
+3. ✅ **The Nobel Prize in Physics 2005 - Popular information (quantum optics and frequency combs)**. Royal Swedish Academy of Sciences, 2005. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2005/popular-information/)
    Explains Glauber's quantum theory of optical coherence and the laser frequency comb of Hall and Hänsch.
 
 ---

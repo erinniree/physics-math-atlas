@@ -32,18 +32,18 @@ Courant and Hilbert's 1924 book was ready just as quantum mechanics arrived and 
 
 ## MUST read/watch
 
-1. **Mathematical Methods in the Physical Sciences**. Boas, Mary, 1966. _Wiley (3rd ed. 2006)_. `intro · textbook · textbook`. [link](https://archive.org/details/mathematicalmeth00boas) · ISBN [9780471044093](https://openlibrary.org/isbn/9780471044093)
+1. ✅ **Mathematical Methods in the Physical Sciences**. Boas, Mary, 1966. _Wiley (3rd ed. 2006)_. `intro · textbook · textbook`. [link](https://archive.org/details/mathematicalmeth00boas) · ISBN [9780471044093](https://openlibrary.org/isbn/9780471044093)
    The standard one-volume toolkit of mathematics for physics students: series, matrices, vector calculus, Fourier methods and differential equations.
-2. **Mathematical Methods for Physicists**. Arfken, George; Weber, Hans; Harris, Frank, 1966. _Academic Press (7th ed. 2013)_. `undergrad · textbook · textbook`. [link](https://archive.org/details/mathematicalmeth0000arfk) · ISBN [9780120598151](https://openlibrary.org/isbn/9780120598151)
+2. ✅ **Mathematical Methods for Physicists**. Arfken, George; Weber, Hans; Harris, Frank, 1966. _Academic Press (7th ed. 2013)_. `undergrad · textbook · textbook`. [link](https://archive.org/details/mathematicalmeth0000arfk) · ISBN [9780120598151](https://openlibrary.org/isbn/9780120598151)
    The standard upper-undergraduate reference of mathematical methods: vectors, complex variables, special functions, group theory, integral transforms.
 3. ✅ **Methods of Mathematical Physics**. Courant, Richard; Hilbert, David, 1924. _Springer (German) / Interscience (English 1953)_. `grad · textbook · textbook`. [link](https://archive.org/details/methodsofmathema0002cour)
    The classic text on eigenvalue problems, differential equations and variational methods that was ready just when quantum mechanics needed it.
 
 ## SHOULD read/watch
 
-1. **Methods of Theoretical Physics**. Morse, Philip; Feshbach, Herman, 1953. _McGraw-Hill_. `grad · textbook · textbook`. [link](https://archive.org/details/methodsoftheoret0000phil)
+1. ⚠️ **Methods of Theoretical Physics**. Morse, Philip; Feshbach, Herman, 1953. _McGraw-Hill_. `grad · textbook · textbook`. [link](https://archive.org/details/methodsoftheoret0000phil)
    The encyclopedic mid-century reference on solving the equations of physics: special functions, Green's functions, coordinate systems.
-2. **Methods of Modern Mathematical Physics (4 volumes)**. Reed, Michael; Simon, Barry, 1972. _Academic Press_. `grad · textbook · textbook`. [link](https://archive.org/details/methodsofmodernm0000reed_b5n6) · ISBN [9780125850018](https://openlibrary.org/isbn/9780125850018)
+2. ⚠️ **Methods of Modern Mathematical Physics (4 volumes)**. Reed, Michael; Simon, Barry, 1972. _Academic Press_. `grad · textbook · textbook`. [link](https://archive.org/details/methodsofmodernm0000reed_b5n6) · ISBN [9780125850018](https://openlibrary.org/isbn/9780125850018)
    The rigorous functional-analysis toolkit behind quantum mechanics: operators, spectra, scattering.
 
 ---

@@ -33,16 +33,16 @@ Laplace and Poisson used it for gravitation around 1800, and Green (1828) and Ga
 
 1. **An Essay on the Application of Mathematical Analysis to the Theories of Electricity and Magnetism**. Green, George, 1828. _Privately printed, Nottingham_. `grad · historical-text · origin`
    A self-taught miller's son introduces the potential function, Green's theorem and Green's functions, the basic tools for solving Laplace's and Poisson's equations; rediscovered by Kelvin in 1845 and fundamental to electromagnetism.
-2. **Partial Differential Equations**. Evans, Lawrence C., 1998. _American Mathematical Society (Graduate Studies in Mathematics 19; 2nd ed. 2010)_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0902.35002) · ISBN [9780821807729](https://openlibrary.org/isbn/9780821807729)
+2. 🔒 **Partial Differential Equations**. Evans, Lawrence C., 1998. _American Mathematical Society (Graduate Studies in Mathematics 19; 2nd ed. 2010)_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0902.35002) · ISBN [9780821807729](https://openlibrary.org/isbn/9780821807729)
    The standard graduate PDE text: explicit formulas for the classic equations, then Sobolev spaces, weak solutions and regularity, nonlinear methods and the calculus of variations.
 
 ## SHOULD read/watch
 
 1. 🔒 **Methoden der mathematischen Physik (English: Methods of Mathematical Physics, 2 vols.)**. Courant, Richard; Hilbert, David, 1924. _Springer, Berlin (vol. II 1937; English Interscience 1953-1962)_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0156.23201)
    'Courant-Hilbert', the great synthesis of Göttingen analysis for physics: eigenvalue problems, integral equations, the calculus of variations and the theory of PDE. It provided the mathematics just as quantum mechanics arrived.
-2. **Elliptic Partial Differential Equations of Second Order**. Gilbarg, David; Trudinger, Neil S., 1977. _Springer (Grundlehren der mathematischen Wissenschaften 224)_. `research · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0361.35003)
+2. 🔒 **Elliptic Partial Differential Equations of Second Order**. Gilbarg, David; Trudinger, Neil S., 1977. _Springer (Grundlehren der mathematischen Wissenschaften 224)_. `research · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0361.35003)
    The standard research reference on elliptic regularity: Schauder estimates, Sobolev-space methods and the De Giorgi-Nash-Moser theory for equations with rough coefficients.
-3. **Partial Differential Equations: An Introduction**. Strauss, Walter A., 1992. _Wiley (2nd ed. 2008)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0817.35001) · ISBN [9780471548683](https://openlibrary.org/isbn/9780471548683)
+3. 🔒 **Partial Differential Equations: An Introduction**. Strauss, Walter A., 1992. _Wiley (2nd ed. 2008)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0817.35001) · ISBN [9780471548683](https://openlibrary.org/isbn/9780471548683)
    The standard undergraduate PDE text: heat, wave and Laplace equations, Dirichlet's principle as energy minimization, distributions and an introduction to finite-difference methods.
 
 ---

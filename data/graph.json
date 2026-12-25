@@ -11772,7 +11772,7 @@
 "priority": "SHOULD",
 "level": "intro",
 "link": "https://openlibrary.org/works/OL10224481W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:ibnezra-1150-mispar",
@@ -12047,7 +12047,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://openlibrary.org/works/OL13146607W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:briggs-1624-arithmetica",
@@ -13587,7 +13587,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1098/rspl.1867.0055",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:beltrami1868saggio",
@@ -13598,7 +13598,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://zbmath.org/2723120",
-"verification": "blocked"
+"verification": "dead"
 },
 {
 "id": "resource:thomson1869vortex",
@@ -14016,7 +14016,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://zbmath.org/1706432",
-"verification": "blocked"
+"verification": "dead"
 },
 {
 "id": "resource:poynting1884transfer",
@@ -14247,7 +14247,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL240586W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:poincare1892methodes",
@@ -14632,7 +14632,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://zbmath.org/?q=an%3A31.0068.03",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:ricci1900methodes",
@@ -14687,7 +14687,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://zbmath.org/?q=an:31.0846.05",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:nichols1901preliminary",
@@ -14819,7 +14819,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "https://www.nobelprize.org/prizes/physics/1902/summary/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:jeans1902stability",
@@ -15061,7 +15061,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "https://www.nobelprize.org/prizes/physics/1907/michelson/facts/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:einstein1907plancksche",
@@ -15204,7 +15204,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://zbmath.org/2639571",
-"verification": "blocked"
+"verification": "dead"
 },
 {
 "id": "resource:zermelo1908untersuchungen",
@@ -15501,7 +15501,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://zbmath.org/?q=an%3A44.0492.01",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:einstein1913entwurf",
@@ -15534,7 +15534,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:bohr1913constitution",
@@ -15952,7 +15952,7 @@
 "priority": "COULD",
 "level": "undergrad",
 "link": "https://archive.org/details/in.ernet.dli.2015.212283",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:heath1921history-2",
@@ -15974,7 +15974,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "https://www.nobelprize.org/prizes/physics/1921/einstein/facts/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:noether1921idealtheorie",
@@ -16018,7 +16018,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "https://www.nobelprize.org/prizes/physics/1921/summary/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:shapley1921scale",
@@ -16040,7 +16040,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:polya1921aufgabe",
@@ -16062,7 +16062,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1002/andp.19223730903",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:gerlach1922experimentelle",
@@ -16128,7 +16128,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "https://www.nobelprize.org/prizes/physics/1922/summary/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:richardson1922weather",
@@ -16139,7 +16139,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "",
-"verification": "verified"
+"verification": "error"
 },
 {
 "id": "resource:friedmann1922krummung",
@@ -16205,7 +16205,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://zbmath.org/?q=an%3A49.0205.02",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:hasse1923darstellbarkeit",
@@ -16579,7 +16579,7 @@
 "priority": "COULD",
 "level": "research",
 "link": "https://zbmath.org/?q=an:52.0978.02",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:kermack1927contribution",
@@ -16711,7 +16711,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1007/BF01391200",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:born1927quantentheorie",
@@ -16777,7 +16777,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL1136793W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:langmuir1928oscillations",
@@ -16997,7 +16997,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "https://www.nobelprize.org/prizes/physics/1929/summary/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:robertson1929uncertainty",
@@ -17118,7 +17118,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "https://www.nobelprize.org/prizes/physics/1930/raman/facts/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:dirac1930principles",
@@ -17316,7 +17316,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://archive.org/details/geometryimaginat00davi_0",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:vonneumann1932mathematische",
@@ -17371,7 +17371,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1002/j.1538-7305.1932.tb02344.x",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:chadwick1932existence",
@@ -17393,7 +17393,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "https://www.nobelprize.org/prizes/physics/1932/summary/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:lawrence1932production",
@@ -17525,7 +17525,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://zbmath.org/?q=an:59.1527.03",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:nobel1933schrodinger",
@@ -17536,7 +17536,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "https://www.nobelprize.org/prizes/physics/1933/summary/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:anderson1933positive",
@@ -17657,7 +17657,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://zbmath.org/3015898",
-"verification": "blocked"
+"verification": "dead"
 },
 {
 "id": "resource:einstein1935can",
@@ -17954,7 +17954,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "https://archive.org/details/menofmathematics0000bell_l0m1",
-"verification": "verified"
+"verification": "dead"
 },
 {
 "id": "resource:zwicky1937nebulae",
@@ -18053,7 +18053,7 @@
 "priority": "COULD",
 "level": "research",
 "link": "https://doi.org/10.1111/j.1469-1809.1937.tb02153.x",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:fermi1937thermodynamics",
@@ -18152,7 +18152,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://zbmath.org/?q=an%3A0022.14803",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:godel1938consistency",
@@ -18295,7 +18295,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://openlibrary.org/works/OL15058312W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:bohr1939mechanism",
@@ -18394,7 +18394,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "https://archive.org/details/mrtompkinsinwond0000gamo_d8o3",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:pauli1940connection",
@@ -18449,7 +18449,7 @@
 "priority": "COULD",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL10446190W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:kolmogorov1941local",
@@ -18504,7 +18504,7 @@
 "priority": "MUST",
 "level": "intro",
 "link": "https://archive.org/details/whatismathematic01cour",
-"verification": "error"
+"verification": "verified"
 },
 {
 "id": "resource:hopf1941topologie",
@@ -18548,7 +18548,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://openlibrary.org/works/OL2776846W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:artin1942galois",
@@ -18559,7 +18559,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://openlibrary.org/works/OL1207126W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:zernike1942phase",
@@ -18735,7 +18735,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://openlibrary.org/works/OL1376891W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:nobel1945pauli",
@@ -18746,7 +18746,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "https://www.nobelprize.org/prizes/physics/1945/summary/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:guggenheim1945principle",
@@ -18933,7 +18933,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "https://archive.org/details/bwb_W9-CTS-648",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:lattes1947processes",
@@ -18988,7 +18988,7 @@
 "priority": "COULD",
 "level": "intro",
 "link": "https://archive.org/details/concisehistoryof0000dirk_w5g3",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:shannon1948mathematical",
@@ -19032,7 +19032,7 @@
 "priority": "SHOULD",
 "level": "intro",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:alpher1948evolution",
@@ -19263,7 +19263,7 @@
 "priority": "COULD",
 "level": "research",
 "link": "https://doi.org/10.1109/JRPROC.1949.233620",
-"verification": "mismatch"
+"verification": "dead"
 },
 {
 "id": "resource:weil1949numbers",
@@ -19373,7 +19373,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://openlibrary.org/works/OL33724247W",
-"verification": "verified"
+"verification": "dead"
 },
 {
 "id": "resource:metropolis1949monte",
@@ -19450,7 +19450,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL2020255W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:vonneumann1950method",
@@ -19483,7 +19483,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://archive.org/details/introductiontopr0001fell_edi2",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:feller1950introduction",
@@ -19659,7 +19659,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1214/aoms/1177729586",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:obrien1951study",
@@ -19791,7 +19791,7 @@
 "priority": "MUST",
 "level": "research",
 "link": "https://doi.org/10.1113/jphysiol.1952.sp004764",
-"verification": ""
+"verification": "verified"
 },
 {
 "id": "resource:bohm1952suggested",
@@ -19846,7 +19846,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://zbmath.org/3074646",
-"verification": "blocked"
+"verification": "dead"
 },
 {
 "id": "resource:curtiss1952integration",
@@ -19978,7 +19978,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "https://press.princeton.edu/isbn/9780691607085",
-"verification": "blocked"
+"verification": "dead"
 },
 {
 "id": "resource:ahlfors1953complex",
@@ -19989,7 +19989,7 @@
 "priority": "MUST",
 "level": "grad",
 "link": "https://archive.org/details/complexanalysisi0000ahlf_v7n1",
-"verification": "error"
+"verification": "verified"
 },
 {
 "id": "resource:metropolis1953equation",
@@ -20033,7 +20033,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://archive.org/details/methodsoftheoret0000phil",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:doob1953stochastic",
@@ -20154,7 +20154,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "https://www.nobelprize.org/prizes/physics/1954/summary/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:lax1954weak",
@@ -20275,7 +20275,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1086/145971",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:gordon1955maser",
@@ -20297,7 +20297,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://zbmath.org/?q=an%3A0064.33002",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:cooper1956bound",
@@ -20407,7 +20407,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://zbmath.org/3117161",
-"verification": "blocked"
+"verification": "dead"
 },
 {
 "id": "resource:milnor1956manifolds",
@@ -20495,7 +20495,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.2307/1970121",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:drake1957discoveries",
@@ -20517,7 +20517,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:wu1957experimental",
@@ -20550,7 +20550,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://zbmath.org/?q=an:0078.28803",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:garwin1957observations",
@@ -20649,7 +20649,7 @@
 "priority": "MUST",
 "level": "research",
 "link": "https://zbmath.org/?q=an%3A0084.31901",
-"verification": ""
+"verification": "blocked"
 },
 {
 "id": "resource:grothendieck1957quelques",
@@ -20781,7 +20781,7 @@
 "priority": "MUST",
 "level": "grad",
 "link": "https://doi.org/10.1086/146579",
-"verification": ""
+"verification": "verified"
 },
 {
 "id": "resource:nagel1958godel",
@@ -20869,7 +20869,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://archive.org/details/quantummechanics0000land_c4s3",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:landau1958statistical",
@@ -20913,7 +20913,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "https://www.nobelprize.org/prizes/physics/1958/summary/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:feynman1958theory",
@@ -20946,7 +20946,7 @@
 "priority": "COULD",
 "level": "grad",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:godel1958bisher",
@@ -20990,7 +20990,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL15017291W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:wigner1959group",
@@ -21001,7 +21001,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL12598714W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:nirenberg1959elliptic",
@@ -21056,7 +21056,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://openlibrary.org/works/OL1186463W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:aharonov1959significance",
@@ -21122,7 +21122,7 @@
 "priority": "COULD",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL26482177W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:kalman1960new",
@@ -21133,7 +21133,7 @@
 "priority": "MUST",
 "level": "research",
 "link": "https://doi.org/10.1115/1.3662552",
-"verification": ""
+"verification": "verified"
 },
 {
 "id": "resource:moser1960new",
@@ -21144,7 +21144,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1002/cpa.3160130308",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:pound1960apparent",
@@ -21221,7 +21221,7 @@
 "priority": "MUST",
 "level": "grad",
 "link": "https://archive.org/details/mechanicsland",
-"verification": "error"
+"verification": "reachable"
 },
 {
 "id": "resource:halmos1960naive",
@@ -21441,7 +21441,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1016/S0006-3495%2861%2986902-6",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:coxeter1961introduction",
@@ -21452,7 +21452,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://zbmath.org/3155900",
-"verification": "blocked"
+"verification": "dead"
 },
 {
 "id": "resource:landauer1961irreversibility",
@@ -21551,7 +21551,7 @@
 "priority": "COULD",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL12573762W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:gale1962college",
@@ -21617,7 +21617,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://zbmath.org/?q=an:0107.29301",
-"verification": "blocked"
+"verification": "dead"
 },
 {
 "id": "resource:rado1962noncomputable",
@@ -21694,7 +21694,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:grosser1962discovery",
@@ -21727,7 +21727,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:kuhn1962structure",
@@ -21771,7 +21771,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://zbmath.org/?q=an%3A0127.05402",
-"verification": ""
+"verification": "blocked"
 },
 {
 "id": "resource:jaynes1963comparison",
@@ -21815,7 +21815,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://www.feynmanlectures.caltech.edu/I_15.html",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:feynman1963scattering",
@@ -21826,7 +21826,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://www.feynmanlectures.caltech.edu/I_32.html",
-"verification": ""
+"verification": "blocked"
 },
 {
 "id": "resource:feynman1963brownian",
@@ -21837,7 +21837,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://www.feynmanlectures.caltech.edu/I_41.html",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:feynman1963energy",
@@ -21848,7 +21848,7 @@
 "priority": "COULD",
 "level": "undergrad",
 "link": "https://www.feynmanlectures.caltech.edu/I_04.html",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:feynman1963waves",
@@ -21859,7 +21859,7 @@
 "priority": "COULD",
 "level": "undergrad",
 "link": "https://www.feynmanlectures.caltech.edu/I_51.html",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:lawvere1963functorial",
@@ -21925,7 +21925,7 @@
 "priority": "COULD",
 "level": "research",
 "link": "https://openlibrary.org/isbn/9780486632285",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:milnor1963morse",
@@ -21980,7 +21980,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://zbmath.org/?q=an%3A0121.05501",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:hales1963regularity",
@@ -22035,7 +22035,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL1855408W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:feynman1963lectures-2",
@@ -22046,7 +22046,7 @@
 "priority": "SHOULD",
 "level": "intro",
 "link": "https://www.feynmanlectures.caltech.edu/I_44.html",
-"verification": "blocked"
+"verification": "dead"
 },
 {
 "id": "resource:feynman1963kinetic",
@@ -22057,7 +22057,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://www.feynmanlectures.caltech.edu/I_39.html",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:feynman1963lectures",
@@ -22233,7 +22233,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://www.feynmanlectures.caltech.edu/II_28.html",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:feynman1964tensors",
@@ -22244,7 +22244,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://www.feynmanlectures.caltech.edu/II_31.html",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:feynman1964elasticity",
@@ -22255,7 +22255,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://www.feynmanlectures.caltech.edu/II_38.html",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:shapiro1964fourth",
@@ -22431,7 +22431,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://openlibrary.org/works/OL2929167W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:penzias1965measurement",
@@ -22453,7 +22453,7 @@
 "priority": "COULD",
 "level": "grad",
 "link": "https://archive.org/details/algebrarevptgadd00serg",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:cooley1965algorithm",
@@ -22541,7 +22541,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://www.feynmanlectures.caltech.edu/III_04.html",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:reif1965fundamentals",
@@ -22552,7 +22552,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://openlibrary.org/works/OL3523481W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:mumford1965geometric",
@@ -22596,7 +22596,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://openlibrary.org/isbn/9780387971513",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:edmonds1965maximum",
@@ -22662,7 +22662,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1086/148444",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:bombieri1965large",
@@ -22695,7 +22695,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://zbmath.org/?q=an:0176.54902",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:kohn1965selfconsistent",
@@ -22838,7 +22838,7 @@
 "priority": "SHOULD",
 "level": "intro",
 "link": "https://doi.org/10.2307/2313748",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:kao1966dielectric",
@@ -22882,7 +22882,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://archive.org/details/mathematicalmeth0000arfk",
-"verification": "error"
+"verification": "verified"
 },
 {
 "id": "resource:boas2006mathematical",
@@ -22893,7 +22893,7 @@
 "priority": "MUST",
 "level": "intro",
 "link": "https://archive.org/details/mathematicalmeth00boas",
-"verification": ""
+"verification": "verified"
 },
 {
 "id": "resource:robinson1966nonstandard",
@@ -22948,7 +22948,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://zbmath.org/?q=an%3A0142.01701",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:kadanoff1966scaling",
@@ -22981,7 +22981,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://archive.org/details/isbn_070322791",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:martinlof1966definition",
@@ -23014,7 +23014,7 @@
 "priority": "COULD",
 "level": "grad",
 "link": "https://openlibrary.org/isbn/9780738202297",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:weinberg1967model",
@@ -23069,7 +23069,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://zbmath.org/?q=an%3A0159.34302",
-"verification": "error"
+"verification": "blocked"
 },
 {
 "id": "resource:apostol1967calculus",
@@ -23080,7 +23080,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://zbmath.org/?q=an%3A0148.28201",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:kazhdan1967connection",
@@ -23091,7 +23091,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1007/BF01075866",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:verdier1967categories",
@@ -23179,7 +23179,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "https://www.nobelprize.org/prizes/physics/1967/bethe/facts/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:brush1967history",
@@ -23300,7 +23300,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://zbmath.org/?q=an:0151.43604",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:kochen1967problem",
@@ -23322,7 +23322,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL3457364W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:manabe1967thermal",
@@ -23366,7 +23366,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://archive.org/details/historyofmathema0000boye_v7s4",
-"verification": "reachable"
+"verification": "verified"
 },
 {
 "id": "resource:oseledets1968multiplicative",
@@ -23410,7 +23410,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL6037233W",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:veneziano1968construction",
@@ -23443,7 +23443,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1103/PhysRev.169.1017",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:lax1968integrals",
@@ -23487,7 +23487,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://zbmath.org/?q=an%3A0159.35701",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:griffiths1968periods",
@@ -23806,7 +23806,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://openlibrary.org/isbn/9780470068328",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:clauser1969proposed",
@@ -23905,7 +23905,7 @@
 "priority": "COULD",
 "level": "research",
 "link": "https://doi.org/10.1038/225535b0",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:lakatos1970criticism",
@@ -24048,7 +24048,7 @@
 "priority": "MUST",
 "level": "research",
 "link": "https://openlibrary.org/works/OL2273043W",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:sunyaev1970small",
@@ -24378,7 +24378,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://archive.org/details/mathematicalintr00ende",
-"verification": ""
+"verification": "verified"
 },
 {
 "id": "resource:hafele1972around",
@@ -24455,7 +24455,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1007/BF02392215",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:humphreys1972introduction",
@@ -24477,7 +24477,7 @@
 "priority": "MUST",
 "level": "intro",
 "link": "https://openlibrary.org/works/OL1947921W",
-"verification": "verified"
+"verification": "error"
 },
 {
 "id": "resource:reed1972methods",
@@ -24488,7 +24488,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://zbmath.org/?q=an%3A0242.46001",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:reed1972methods-2",
@@ -24499,7 +24499,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://archive.org/details/methodsofmodernm0000reed_b5n6",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:dyson1972missed",
@@ -24598,7 +24598,7 @@
 "priority": "COULD",
 "level": "research",
 "link": "https://openlibrary.org/works/OL21225018W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:pathria1972statistical",
@@ -24697,7 +24697,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://openlibrary.org/works/OL5096257W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:bekenstein1973black",
@@ -24730,7 +24730,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://openlibrary.org/works/OL2388764W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:kobayashi1973cp",
@@ -24752,7 +24752,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://zbmath.org/?q=an%3A0253.46001",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:conway1973functions",
@@ -24763,7 +24763,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://zbmath.org/?q=an%3A0277.30001",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:stewart1973galois",
@@ -24884,7 +24884,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://zbmath.org/?q=an%3A0296.34001",
-"verification": "error"
+"verification": "blocked"
 },
 {
 "id": "resource:teukolsky1973perturbations",
@@ -25038,7 +25038,7 @@
 "priority": "COULD",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL3290144W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:hawking1974black",
@@ -25126,7 +25126,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://zbmath.org/3562121",
-"verification": "blocked"
+"verification": "dead"
 },
 {
 "id": "resource:augustin1974discovery",
@@ -25148,7 +25148,7 @@
 "priority": "MUST",
 "level": "research",
 "link": "https://doi.org/10.1016/0550-3213%2874%2990010-8",
-"verification": "error"
+"verification": "verified"
 },
 {
 "id": "resource:einasto1974dynamic",
@@ -25247,7 +25247,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://doi.org/10.1137/1.9781611971347",
-"verification": ""
+"verification": "verified"
 },
 {
 "id": "resource:thooft1974one",
@@ -25291,7 +25291,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "https://www.nobelprize.org/prizes/physics/1974/summary/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:degennes1974physics",
@@ -25357,7 +25357,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://zbmath.org/3479702",
-"verification": "blocked"
+"verification": "dead"
 },
 {
 "id": "resource:neugebauer1975history",
@@ -25456,7 +25456,7 @@
 "priority": "SHOULD",
 "level": "intro",
 "link": "https://archive.org/details/conceptsofmodern0000stew_m2t9",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:hansch1975cooling",
@@ -25577,7 +25577,7 @@
 "priority": "MUST",
 "level": "research",
 "link": "https://doi.org/10.1016/0370-2693%2875%2990163-X",
-"verification": "error"
+"verification": "verified"
 },
 {
 "id": "resource:baker1975relativizations",
@@ -25676,7 +25676,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://archive.org/details/isbn_9788177585797",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:henon1976two",
@@ -25709,7 +25709,7 @@
 "priority": "COULD",
 "level": "research",
 "link": "https://doi.org/10.1063/1.522979",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:docarmo1976differential",
@@ -25731,7 +25731,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://zbmath.org/?q=an%3A0325.26001",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:biggs1976graph",
@@ -25786,7 +25786,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://www.ams.org/books/pspum/028.1/",
-"verification": "blocked"
+"verification": "dead"
 },
 {
 "id": "resource:diffie1976new",
@@ -25830,7 +25830,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://zbmath.org/?q=an%3A0052.05301",
-"verification": ""
+"verification": "blocked"
 },
 {
 "id": "resource:kleiman1976problem",
@@ -25885,7 +25885,7 @@
 "priority": "COULD",
 "level": "intro",
 "link": "https://doi.org/10.1080/01621459.1976.10480949",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:may1976simple",
@@ -25940,7 +25940,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1007/BF01931367",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:brush1976kind",
@@ -25973,7 +25973,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL3260732W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:paris1977mathematical",
@@ -26072,7 +26072,7 @@
 "priority": "MUST",
 "level": "research",
 "link": "https://zbmath.org/?q=an%3A0361.35003",
-"verification": ""
+"verification": "blocked"
 },
 {
 "id": "resource:furstenberg1977ergodic",
@@ -26105,7 +26105,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:sullivan1977infinitesimal",
@@ -26215,7 +26215,7 @@
 "priority": "SHOULD",
 "level": "intro",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:nobel1977anderson",
@@ -26226,7 +26226,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://www.nobelprize.org/prizes/physics/1977/press-release/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:cohentannoudji1977quantum",
@@ -26259,7 +26259,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://archive.org/details/firstthreeminute00bant",
-"verification": "error"
+"verification": "verified"
 },
 {
 "id": "resource:nobel1977chemistry",
@@ -26358,7 +26358,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:kuhn1978blackbody",
@@ -26479,7 +26479,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:griffiths1978principles",
@@ -26534,7 +26534,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:halperin1978theory",
@@ -26776,7 +26776,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:weinberg1979ultraviolet",
@@ -26886,7 +26886,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://archive.org/details/mathematicslosso0000klin_z0t5",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:creutz1980monte",
@@ -26930,7 +26930,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://openlibrary.org/works/OL2940690W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:klitzing1980new",
@@ -27084,7 +27084,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://openlibrary.org/works/OL2922153W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:glashow1980towards",
@@ -27238,7 +27238,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1016/0370-2693%2881%2990743-7",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:derrida1981random",
@@ -27315,7 +27315,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://archive.org/details/mathematicalexpe00davi",
-"verification": "verified"
+"verification": "dead"
 },
 {
 "id": "resource:grabiner1981origins",
@@ -27326,7 +27326,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://openlibrary.org/works/OL4476724W",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:pinter1982book",
@@ -27337,7 +27337,7 @@
 "priority": "SHOULD",
 "level": "intro",
 "link": "https://openlibrary.org/works/OL283950W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:linde1982new",
@@ -27436,7 +27436,7 @@
 "priority": "MUST",
 "level": "grad",
 "link": "https://archive.org/details/exactlysolvedmod0000baxt",
-"verification": "error"
+"verification": "verified"
 },
 {
 "id": "resource:aspect1982realization",
@@ -27480,7 +27480,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://openlibrary.org/works/OL3489860W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:guth1982fluctuations",
@@ -27502,7 +27502,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:peebles1982large",
@@ -27579,7 +27579,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://www.nobelprize.org/prizes/physics/1982/press-release/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:thouless1982quantized",
@@ -27601,7 +27601,7 @@
 "priority": "COULD",
 "level": "research",
 "link": "https://doi.org/10.1103/PhysRevA.25.2208",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:uhlenbeck1982removable",
@@ -27634,7 +27634,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://archive.org/details/subtleislordscie0000pais",
-"verification": "error"
+"verification": "verified"
 },
 {
 "id": "resource:witten1982supersymmetry",
@@ -27810,7 +27810,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "https://archive.org/details/alanturingenigma00hodg",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:donaldson1983application",
@@ -28052,7 +28052,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "https://www.nobelprize.org/prizes/physics/1983/chandrasekhar/facts/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:wess1992supersymmetry",
@@ -28063,7 +28063,7 @@
 "priority": "MUST",
 "level": "grad",
 "link": "https://archive.org/details/supersymmetrysup0000wess",
-"verification": "error"
+"verification": "verified"
 },
 {
 "id": "resource:hormander1983analysis",
@@ -28173,7 +28173,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://openlibrary.org/isbn/9780805302202",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:mazur1984class",
@@ -28206,7 +28206,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1007/BF01015734",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:bond1984cosmic",
@@ -28217,7 +28217,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1086/184362",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:landau1984electrodynamics",
@@ -28228,7 +28228,7 @@
 "priority": "COULD",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL29386466W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:blumenthal1984formation",
@@ -28250,7 +28250,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://openlibrary.org/works/OL2434704W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:cheng1984gauge",
@@ -28437,7 +28437,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:ackley1985learning",
@@ -28547,7 +28547,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1103/PhysRevLett.54.502",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:dieudonne1985history",
@@ -28591,7 +28591,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL21367998W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:devoret1985measurements",
@@ -28690,7 +28690,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:davis1985evolution",
@@ -28822,7 +28822,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:tonomura1986evidence",
@@ -28888,7 +28888,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://archive.org/details/inwardboundofmat0000pais",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:feferman1986godel",
@@ -29031,7 +29031,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://archive.org/details/makingofatomicbo0000rhod",
-"verification": "error"
+"verification": "verified"
 },
 {
 "id": "resource:crease1986second",
@@ -29130,7 +29130,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:gleick1987chaos",
@@ -29141,7 +29141,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://archive.org/details/ChaosMakingaNewScienceGleick1988",
-"verification": "error"
+"verification": "reachable"
 },
 {
 "id": "resource:koblitz1987elliptic",
@@ -29306,7 +29306,7 @@
 "priority": "MUST",
 "level": "grad",
 "link": "https://zbmath.org/?q=an:1239.81001",
-"verification": "error"
+"verification": "blocked"
 },
 {
 "id": "resource:mezard1987spin",
@@ -29350,7 +29350,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL8321758W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:serre1987representations",
@@ -29394,7 +29394,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1112/plms/s3-55.1.59",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:kollar1987structure",
@@ -29405,7 +29405,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://www.ams.org/journals/bull/1987-17-02/S0273-0979-1987-15548-0",
-"verification": "blocked"
+"verification": "dead"
 },
 {
 "id": "resource:raab1987trapping",
@@ -29427,7 +29427,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://archive.org/details/briefhistoryofti0000hawk_i0i2",
-"verification": "error"
+"verification": "verified"
 },
 {
 "id": "resource:rolfs1988cauldrons",
@@ -29482,7 +29482,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://openlibrary.org/works/OL25683645W",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:tignol2001galois",
@@ -29493,7 +29493,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://openlibrary.org/works/OL22321543W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:baibich1988giant",
@@ -29515,7 +29515,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://openlibrary.org/works/OL4986638W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:aharonov1988result",
@@ -29691,7 +29691,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://openlibrary.org/works/OL3922298W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:morris1988wormholes",
@@ -29746,7 +29746,7 @@
 "priority": "MUST",
 "level": "research",
 "link": "https://doi.org/10.1007/BF02551274",
-"verification": ""
+"verification": "verified"
 },
 {
 "id": "resource:eliashberg1989classification",
@@ -29757,7 +29757,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1007/BF01393840",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:graham1989concrete",
@@ -29790,7 +29790,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://archive.org/details/doesgodplaydicem0000stew",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:binasch1989enhanced",
@@ -29834,7 +29834,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1016/0893-6080%2889%2990020-8",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:diperna1989cauchy",
@@ -29966,7 +29966,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL3953339W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:ireland1990classical",
@@ -30197,7 +30197,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1038/348705a0",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:kolb1990early",
@@ -30219,7 +30219,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://archive.org/details/geometryphysicso0000atiy",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:donaldson1990geometry",
@@ -30230,7 +30230,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:wen1990topological",
@@ -30263,7 +30263,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1086/170270",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:dummit2004abstract",
@@ -30318,7 +30318,7 @@
 "priority": "MUST",
 "level": "grad",
 "link": "https://archive.org/details/elementsofinform0000cove",
-"verification": "error"
+"verification": ""
 },
 {
 "id": "resource:iijima1991helical",
@@ -30340,7 +30340,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:siegel1991innovation",
@@ -30472,7 +30472,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://openlibrary.org/works/OL4084239W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:witten1991two",
@@ -30593,7 +30593,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://archive.org/details/dreamsoffinalthe0000wein_k3d8",
-"verification": "error"
+"verification": "verified"
 },
 {
 "id": "resource:donoghue1992dynamics",
@@ -30626,7 +30626,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:kontsevich1992intersection",
@@ -30692,7 +30692,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://arxiv.org/abs/math/9207215",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:hoddeson1992crystal",
@@ -30703,7 +30703,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://openlibrary.org/isbn/9780195053296",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:strauss1992partial",
@@ -30714,7 +30714,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://zbmath.org/?q=an%3A0817.35001",
-"verification": ""
+"verification": "blocked"
 },
 {
 "id": "resource:durr1992quantum",
@@ -30813,7 +30813,7 @@
 "priority": "MUST",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL4285930W",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:lindberg1992beginnings",
@@ -30945,7 +30945,7 @@
 "priority": "SHOULD",
 "level": "intro",
 "link": "https://doi.org/10.1038/362730a0",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:georgi1993effective",
@@ -30967,7 +30967,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1007/BF01896020",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:sachdev1993gapless",
@@ -30989,7 +30989,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://openlibrary.org/isbn/9780691032160",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:matiyasevich1993hilbert",
@@ -31088,7 +31088,7 @@
 "priority": "COULD",
 "level": "research",
 "link": "https://doi.org/10.1103/PhysRevLett.71.1665",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:corkum1993plasma",
@@ -31110,7 +31110,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://www.nobelprize.org/prizes/physics/1993/press-release/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:peebles1993principles",
@@ -31143,7 +31143,7 @@
 "priority": "COULD",
 "level": "research",
 "link": "https://doi.org/10.1007/BF00736012",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:peres1993quantum",
@@ -31154,7 +31154,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://zbmath.org/?q=an:0820.00011",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:james1993representations",
@@ -31165,7 +31165,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://openlibrary.org/works/OL29345970W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:bennett1993teleporting",
@@ -31198,7 +31198,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://archive.org/details/godparticleifthe00lede",
-"verification": "error"
+"verification": "verified"
 },
 {
 "id": "resource:nobel1993physics",
@@ -31253,7 +31253,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://openlibrary.org/works/OL14861748W",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:rosenberg1994algebraic",
@@ -31264,7 +31264,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL27347488W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:shor1994algorithms",
@@ -31297,7 +31297,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://archive.org/details/blackholestimewa0000thor_l6u6",
-"verification": "error"
+"verification": "verified"
 },
 {
 "id": "resource:hell1994breaking",
@@ -31341,7 +31341,7 @@
 "priority": "COULD",
 "level": "research",
 "link": "https://www.semanticscholar.org/paper/7b94807686405beaddcbbd3ec58af053dafbfe52",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:papadimitriou1994computational",
@@ -31363,7 +31363,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://archive.org/details/estoryofnumber0000maor",
-"verification": "verified"
+"verification": "dead"
 },
 {
 "id": "resource:seiberg1994electric",
@@ -31385,7 +31385,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://archive.org/details/gaugefieldsknots0000baez",
-"verification": "error"
+"verification": "verified"
 },
 {
 "id": "resource:sternberg1994group",
@@ -31396,7 +31396,7 @@
 "priority": "COULD",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL3572146W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:tracy1994level",
@@ -31506,7 +31506,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1109/SFCS.1994.365701",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:grant1994planets",
@@ -31550,7 +31550,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://archive.org/details/B-001-001-233-NLA",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:rudnick1994behaviour",
@@ -31561,7 +31561,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1007/BF02099418",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:rashed1994development",
@@ -31572,7 +31572,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://openlibrary.org/works/OL8664916W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:kanamori1994higher",
@@ -31660,7 +31660,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL473824W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:talagrand1995concentration",
@@ -31737,7 +31737,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL20775877W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:kontsevich1995enumeration",
@@ -31847,7 +31847,7 @@
 "priority": "COULD",
 "level": "research",
 "link": "https://doi.org/10.1103/PhysRevLett.75.4337",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:vicsek1995novel",
@@ -32122,7 +32122,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:hull1995unity",
@@ -32166,7 +32166,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:hairer1996analysis",
@@ -32177,7 +32177,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://openlibrary.org/works/OL3744331W",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:bertlmann1996anomalies",
@@ -32265,7 +32265,7 @@
 "priority": "COULD",
 "level": "undergrad",
 "link": "https://archive.org/details/cosmologycontrov00helg",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:rashed1996encyclopedia",
@@ -32276,7 +32276,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://openlibrary.org/works/OL16947103W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:givental1996equivariant",
@@ -32309,7 +32309,7 @@
 "priority": "MUST",
 "level": "intro",
 "link": "https://mathcs.clarku.edu/~djoyce/java/elements/elements.html",
-"verification": ""
+"verification": "reachable"
 },
 {
 "id": "resource:bbc1996horizon",
@@ -32408,7 +32408,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://archive.org/details/introductiontoth00sips",
-"verification": ""
+"verification": "verified"
 },
 {
 "id": "resource:axler1996linear",
@@ -32584,7 +32584,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://doi.org/10.1017/CBO9780511814921.005",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:peres1996separability",
@@ -32694,7 +32694,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:lloyd1996universal",
@@ -32738,7 +32738,7 @@
 "priority": "COULD",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL3290089W",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:bump1997automorphic",
@@ -32793,7 +32793,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL3276255W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:sep1997constructive",
@@ -32837,7 +32837,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://arxiv.org/abs/quant-ph/9611025",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:singh1997fermat",
@@ -33079,7 +33079,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://arxiv.org/abs/quant-ph/9705052",
-"verification": "unverified"
+"verification": "dead"
 },
 {
 "id": "resource:hamming1997art",
@@ -33134,7 +33134,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL2972685W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:vaughan1997hardy",
@@ -33211,7 +33211,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://zbmath.org/?q=an%3A0893.30001",
-"verification": "error"
+"verification": "blocked"
 },
 {
 "id": "resource:hersh1997what",
@@ -33244,7 +33244,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL515584W",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:nahin1998imaginary",
@@ -33255,7 +33255,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://archive.org/details/imaginarytalesto0000nahi",
-"verification": "verified"
+"verification": "dead"
 },
 {
 "id": "resource:kouveliotou1998x",
@@ -33266,7 +33266,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://doi.org/10.1038/30410",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:witten1998anti",
@@ -33299,7 +33299,7 @@
 "priority": "COULD",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL21652676W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:watts1998collective",
@@ -33475,7 +33475,7 @@
 "priority": "COULD",
 "level": "undergrad",
 "link": "https://archive.org/details/ludwigboltzmannm0000cerc",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:mactutor-cardan",
@@ -33629,7 +33629,7 @@
 "priority": "MUST",
 "level": "grad",
 "link": "https://zbmath.org/?q=an%3A0902.35002",
-"verification": "error"
+"verification": "blocked"
 },
 {
 "id": "resource:nobel1998fqhe",
@@ -33640,7 +33640,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://www.nobelprize.org/prizes/physics/1998/press-release/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:arora1998probabilistic",
@@ -33695,7 +33695,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1103/PhysRevA.57.120",
-"verification": "verified"
+"verification": "dead"
 },
 {
 "id": "resource:ballentine1998quantum",
@@ -33706,7 +33706,7 @@
 "priority": "COULD",
 "level": "grad",
 "link": "https://zbmath.org/?q=an:0997.81501",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:fisher1998renormalization",
@@ -33728,7 +33728,7 @@
 "priority": "COULD",
 "level": "research",
 "link": "https://doi.org/10.1126/science.279.5349.342",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:fowler1998square",
@@ -33805,7 +33805,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:hoffman1998man",
@@ -33838,7 +33838,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:gompf1999four",
@@ -33849,7 +33849,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://zbmath.org/1356915",
-"verification": "blocked"
+"verification": "dead"
 },
 {
 "id": "resource:lewin1999physics",
@@ -34344,7 +34344,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://zbmath.org/1385418",
-"verification": "blocked"
+"verification": "dead"
 },
 {
 "id": "resource:cox1999mirror",
@@ -34432,7 +34432,7 @@
 "priority": "COULD",
 "level": "research",
 "link": "https://www.math.ias.edu/qft",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:kragh1999quantum",
@@ -34443,7 +34443,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://archive.org/details/quantumgeneratio0000krag",
-"verification": "error"
+"verification": "verified"
 },
 {
 "id": "resource:sachdev2011quantum",
@@ -34454,7 +34454,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://openlibrary.org/isbn/9781139079464",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:folland1999real",
@@ -34465,7 +34465,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:stanley1999scaling",
@@ -34520,7 +34520,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://archive.org/details/elegantuniverses0000gree",
-"verification": "error"
+"verification": "verified"
 },
 {
 "id": "resource:barbour1999endoftime",
@@ -34531,7 +34531,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:chown1999furnace",
@@ -34542,7 +34542,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:shen1999nine",
@@ -34619,7 +34619,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://openlibrary.org/works/OL1886648W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:dalfovo1999theory",
@@ -34663,7 +34663,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.scottaaronson.com/writings/bignumbers.html",
-"verification": ""
+"verification": "verified"
 },
 {
 "id": "resource:weisstein1999mathworld",
@@ -34718,7 +34718,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.4310/MRL.2000.v7.n4.a1",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:chenciner2000remarkable",
@@ -34773,7 +34773,7 @@
 "priority": "MUST",
 "level": "grad",
 "link": "https://arxiv.org/abs/math/0001045",
-"verification": ""
+"verification": "verified"
 },
 {
 "id": "resource:charbonneau2000detection",
@@ -34817,7 +34817,7 @@
 "priority": "MUST",
 "level": "grad",
 "link": "https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf",
-"verification": ""
+"verification": "reachable"
 },
 {
 "id": "resource:fefferman2000navierstokes",
@@ -34894,7 +34894,7 @@
 "priority": "COULD",
 "level": "grad",
 "link": "https://www.maths.tcd.ie/pub/HistMath/People/Hamilton/Dynamics.html",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:baez2000learn",
@@ -35103,7 +35103,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:clay2000navier",
@@ -35334,7 +35334,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:claymath2000millennium",
@@ -35378,7 +35378,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://arxiv.org/abs/quant-ph/0002077",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:milnor2000poincare",
@@ -35422,7 +35422,7 @@
 "priority": "MUST",
 "level": "grad",
 "link": "https://www.claymath.org/millennium/riemann-hypothesis/",
-"verification": "reachable"
+"verification": "verified"
 },
 {
 "id": "resource:york2000sloan",
@@ -35840,7 +35840,7 @@
 "priority": "COULD",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL16797774W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:debenedetti2001supercooled",
@@ -35895,7 +35895,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://archive.org/details/threeroadstoquan0000smol",
-"verification": "error"
+"verification": "verified"
 },
 {
 "id": "resource:kitaev2001unpaired",
@@ -35917,7 +35917,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1007/BF02392618",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:lewin2002electricity",
@@ -35939,7 +35939,7 @@
 "priority": "MUST",
 "level": "grad",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:tucker2002rigorous",
@@ -36060,7 +36060,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://encyclopediaofmath.org/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:liphardt2002equilibrium",
@@ -36104,7 +36104,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL3299034W",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:voisin2002hodge",
@@ -36291,7 +36291,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://academic.oup.com/book/473/chapter/135248948",
-"verification": "error"
+"verification": "blocked"
 },
 {
 "id": "resource:lewin2002videolectures",
@@ -36368,7 +36368,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1103/RevModPhys.74.145",
-"verification": "verified"
+"verification": "dead"
 },
 {
 "id": "resource:greiner2002quantum",
@@ -36511,7 +36511,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://archive.org/details/millenniumproble0000devl_y0h3",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:nobel2002solar",
@@ -36522,7 +36522,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.nobelprize.org/prizes/physics/2002/popular-information/",
-"verification": ""
+"verification": "verified"
 },
 {
 "id": "resource:baez2002octonions",
@@ -36566,7 +36566,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1063/1.1499754",
-"verification": "verified"
+"verification": "dead"
 },
 {
 "id": "resource:pierce2002types",
@@ -36621,7 +36621,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1038/nature01997",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:schrijver2003combinatorial",
@@ -36643,7 +36643,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://zbmath.org/?q=an%3A1020.30001",
-"verification": ""
+"verification": "blocked"
 },
 {
 "id": "resource:kachru2003de",
@@ -36742,7 +36742,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://zbmath.org/?q=an%3A1026.42001",
-"verification": ""
+"verification": "blocked"
 },
 {
 "id": "resource:doran2003geometric",
@@ -36753,7 +36753,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:nakahara2003geometry",
@@ -36797,7 +36797,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "https://archive.org/details/imaginingnumbers0000mazu_t2d5",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:mackay2003information",
@@ -37006,7 +37006,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://openlibrary.org/isbn/9780198520597",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:derbyshire2003prime",
@@ -37017,7 +37017,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://archive.org/details/primeobsessionbe00derb_0",
-"verification": "error"
+"verification": "verified"
 },
 {
 "id": "resource:jaynes2003probability",
@@ -37149,7 +37149,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://openlibrary.org/works/OL3907582W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:abel2003prize",
@@ -37182,7 +37182,7 @@
 "priority": "MUST",
 "level": "grad",
 "link": "https://www.ams.org/journals/bull/2003-40-03/S0273-0979-03-00982-0",
-"verification": "blocked"
+"verification": "dead"
 },
 {
 "id": "resource:mahon2003man",
@@ -37193,7 +37193,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://openlibrary.org/works/OL8208713W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:dusautoy2003music",
@@ -37204,7 +37204,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://archive.org/details/musicofprimes00marc",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:conrey2003riemann",
@@ -37369,7 +37369,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://www.williamstein.org/sga/circle/allyn1.pdf",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:boyd2004convex",
@@ -37413,7 +37413,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://openlibrary.org/isbn/9780521782852",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:ambjorn2004emergence",
@@ -37578,7 +37578,7 @@
 "priority": "COULD",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL21374610W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:williams2004progress",
@@ -37589,7 +37589,7 @@
 "priority": "COULD",
 "level": "research",
 "link": "https://doi.org/10.1103/PhysRevLett.93.261101",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:wen2004quantum",
@@ -37600,7 +37600,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://openlibrary.org/isbn/9780198530947",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:rovelli2004quantum",
@@ -37622,7 +37622,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL13630043W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:mehta2004random",
@@ -37688,7 +37688,7 @@
 "priority": "COULD",
 "level": "research",
 "link": "https://openlibrary.org/works/OL502588W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:greene2004fabric",
@@ -37699,7 +37699,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://archive.org/details/fabricofcosmossp0000gree_i1g2",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:ribenboim2004new",
@@ -37732,7 +37732,7 @@
 "priority": "MUST",
 "level": "intro",
 "link": "https://archive.org/details/roadtorealitycom00penr_0",
-"verification": "error"
+"verification": "verified"
 },
 {
 "id": "resource:sep-kuhn",
@@ -37754,7 +37754,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://www.ams.org/notices/200503/fea-weil.pdf",
-"verification": "blocked"
+"verification": "dead"
 },
 {
 "id": "resource:laughlin2005different",
@@ -37930,7 +37930,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:pretorius2005evolution",
@@ -37985,7 +37985,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL3008985W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:tong2005classical",
@@ -38117,7 +38117,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "",
-"verification": "error"
+"verification": "blocked"
 },
 {
 "id": "resource:stein2005real-2",
@@ -38183,7 +38183,7 @@
 "priority": "SHOULD",
 "level": "intro",
 "link": "https://openlibrary.org/works/OL2040047W",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:susskind2005cosmic",
@@ -38194,7 +38194,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://archive.org/details/cosmiclandscapes0000leon",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:frigo2005design",
@@ -38216,7 +38216,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://openlibrary.org/works/OL8227995W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:nobel2005coherence",
@@ -38227,7 +38227,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.nobelprize.org/prizes/physics/2005/popular-information/",
-"verification": ""
+"verification": "verified"
 },
 {
 "id": "resource:stacks2025project",
@@ -38315,7 +38315,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://archive.org/details/warpedpassagesun00rand_1",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:kennedy2005what",
@@ -38447,7 +38447,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:tao2006analysis-2",
@@ -38458,7 +38458,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://archive.org/details/analysisi03edtaot",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:tao2006analysis",
@@ -38524,7 +38524,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://openlibrary.org/isbn/9781108494601",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:pendry2006controlling",
@@ -38579,7 +38579,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL8328207W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:katz2006enumerative",
@@ -38656,7 +38656,7 @@
 "priority": "SHOULD",
 "level": "intro",
 "link": "https://www.maths.tcd.ie/EMIS/mirror/IMU/medals/2006/WernerENG.pdf",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:bennett2006final",
@@ -38788,7 +38788,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://openlibrary.org/works/OL8332008W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:montgomery2007multiplicative",
@@ -38832,7 +38832,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://archive.org/details/notevenwrongfail00woit",
-"verification": "error"
+"verification": "verified"
 },
 {
 "id": "resource:nocedal2006numerical",
@@ -38843,7 +38843,7 @@
 "priority": "COULD",
 "level": "grad",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:baez2006open",
@@ -38898,7 +38898,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://openlibrary.org/isbn/9780198526438",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:fox2006quantum",
@@ -39063,7 +39063,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.nobelprize.org/prizes/physics/2006/popular-information/",
-"verification": ""
+"verification": "verified"
 },
 {
 "id": "resource:talagrand2006parisi",
@@ -39118,7 +39118,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://archive.org/details/troublewithphysi0000smol_l5h1",
-"verification": "error"
+"verification": "verified"
 },
 {
 "id": "resource:milton2006theoretical",
@@ -39228,7 +39228,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://arxiv.org/abs/0712.1320",
-"verification": ""
+"verification": "verified"
 },
 {
 "id": "resource:lorimer2007bright",
@@ -39239,7 +39239,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://doi.org/10.1126/science.1147532",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:kleiner2007history",
@@ -39338,7 +39338,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "https://archive.org/details/einsteinhislifeu0000isaa_m3x1",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:kapustin2007electric",
@@ -39360,7 +39360,7 @@
 "priority": "COULD",
 "level": "research",
 "link": "https://doi.org/10.1126/science.1136303",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:leveque2007finite",
@@ -39448,7 +39448,7 @@
 "priority": "COULD",
 "level": "research",
 "link": "https://openlibrary.org/works/OL8332151W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:smith2007newton",
@@ -39481,7 +39481,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://plato.stanford.edu/entries/philosophy-mathematics/",
-"verification": ""
+"verification": "verified"
 },
 {
 "id": "resource:maier2007plasmonics",
@@ -39503,7 +39503,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://zbmath.org/?q=an:1148.81001",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:srednicki2007quantum",
@@ -39591,7 +39591,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL16955668W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:kiritsis2007string",
@@ -39602,7 +39602,7 @@
 "priority": "COULD",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL849063W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:sep-structural-realism",
@@ -39624,7 +39624,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://archive.org/details/taminginfinitest0000stew_x7m0",
-"verification": "verified"
+"verification": "dead"
 },
 {
 "id": "resource:nobel2007giant",
@@ -39635,7 +39635,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.nobelprize.org/prizes/physics/2007/popular-information/",
-"verification": ""
+"verification": "verified"
 },
 {
 "id": "resource:netz2007archimedes",
@@ -39646,7 +39646,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://openlibrary.org/works/OL1886645W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:vogan2007character",
@@ -39701,7 +39701,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.2140/gt.2007.11.2117",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:arkanihamed2007string",
@@ -39778,7 +39778,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://archive.org/details/whybeautyistruth00stew_0",
-"verification": ""
+"verification": "verified"
 },
 {
 "id": "resource:gray2007worlds",
@@ -39800,7 +39800,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://ocw.mit.edu/courses/18-085-computational-science-and-engineering-i-fall-2008/",
-"verification": "verified"
+"verification": "dead"
 },
 {
 "id": "resource:mitocw2008differential",
@@ -39822,7 +39822,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://openlibrary.org/works/OL14861746W",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:hsieh2008topological",
@@ -39932,7 +39932,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://openlibrary.org/works/OL7945288W",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:schnyder2008classification",
@@ -39976,7 +39976,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://wstein.org/ent/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:richeson2008euler",
@@ -39998,7 +39998,7 @@
 "priority": "COULD",
 "level": "grad",
 "link": "https://doi.org/10.1137/1.9780898717761",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:astrom2008feedback",
@@ -40009,7 +40009,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:dusautoy2008finding",
@@ -40020,7 +40020,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://openlibrary.org/works/OL17450296W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:gonthier2008formal",
@@ -40262,7 +40262,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://openlibrary.org/works/OL890725W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:giudice2008naturally",
@@ -40361,7 +40361,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://archive.org/details/quantumeinsteinb0000kuma",
-"verification": "error"
+"verification": "verified"
 },
 {
 "id": "resource:sep-eudoxus",
@@ -40438,7 +40438,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://archive.org/details/blackholewarmyba0000suss",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:mlodinow2008drunkard",
@@ -40482,7 +40482,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "https://archive.org/details/greatequationsbr0000crea",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:touchette2008large",
@@ -40504,7 +40504,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://archive.org/details/lightnessofbeing0000wilc",
-"verification": "error"
+"verification": "verified"
 },
 {
 "id": "resource:diaconis2008markov",
@@ -40548,7 +40548,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.nobelprize.org/prizes/physics/2008/popular-information/",
-"verification": ""
+"verification": "verified"
 },
 {
 "id": "resource:green2008primes",
@@ -40702,7 +40702,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:aluffi2009algebra",
@@ -40779,7 +40779,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://doi.org/10.1007/978-1-4419-0549-9",
-"verification": "mismatch"
+"verification": "dead"
 },
 {
 "id": "resource:pearl2009causality",
@@ -40845,7 +40845,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:tongweb2009string",
@@ -40867,7 +40867,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:sholl2009density",
@@ -40933,7 +40933,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:lurie2009higher",
@@ -40988,7 +40988,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "https://archive.org/details/isgodmathematici0000livi",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:tong2009lectures",
@@ -41098,7 +41098,7 @@
 "priority": "MUST",
 "level": "research",
 "link": "https://doi.org/10.1007/978-3-540-71050-9",
-"verification": ""
+"verification": "verified"
 },
 {
 "id": "resource:gessen2009perfect",
@@ -41109,7 +41109,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://zbmath.org/5624652",
-"verification": "blocked"
+"verification": "dead"
 },
 {
 "id": "resource:perimeter2009psi",
@@ -41175,7 +41175,7 @@
 "priority": "COULD",
 "level": "research",
 "link": "https://doi.org/10.1103/PhysRevLett.103.150502",
-"verification": "verified"
+"verification": "dead"
 },
 {
 "id": "resource:horodecki2009quantum",
@@ -41186,7 +41186,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1103/RevModPhys.81.865",
-"verification": "verified"
+"verification": "dead"
 },
 {
 "id": "resource:bacciagaluppi2009quantum",
@@ -41197,7 +41197,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://arxiv.org/abs/quant-ph/0609184",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:zwicky2009republication",
@@ -41351,7 +41351,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "https://archive.org/details/strangestmanhidd0000farm",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:avila2009ten",
@@ -41450,7 +41450,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1007/s00222-010-0261-z",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:edwards2010vast",
@@ -41538,7 +41538,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "https://archive.org/details/danceofphotonsfr0000zeil",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:grzadkowski2010dimension",
@@ -41560,7 +41560,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1017/S0022112010001217",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:pressley2010elementary",
@@ -41626,7 +41626,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://openlibrary.org/works/OL5752308W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:mo2010galaxy",
@@ -41747,7 +41747,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://zbmath.org/5796329",
-"verification": "blocked"
+"verification": "dead"
 },
 {
 "id": "resource:yale2010fundamentals",
@@ -41835,7 +41835,7 @@
 "priority": "COULD",
 "level": "intro",
 "link": "https://archive.org/details/roadstoinfinitym0000stil",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:balents2010spin",
@@ -41879,7 +41879,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://openlibrary.org/works/OL15588367W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:yau2010shape",
@@ -41912,7 +41912,7 @@
 "priority": "COULD",
 "level": "research",
 "link": "https://doi.org/10.1007/s10240-010-0025-8",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:susskindstandardmodel",
@@ -41967,7 +41967,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://openlibrary.org/works/OL16571847W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:kendig2011guide",
@@ -41989,7 +41989,7 @@
 "priority": "MUST",
 "level": "grad",
 "link": "https://zbmath.org/5960418",
-"verification": "blocked"
+"verification": "dead"
 },
 {
 "id": "resource:gross2011abstract",
@@ -42011,7 +42011,7 @@
 "priority": "MUST",
 "level": "grad",
 "link": "https://zbmath.org/?q=an%3A1231.28001",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:neuenschwander2011emmy",
@@ -42088,7 +42088,7 @@
 "priority": "MUST",
 "level": "grad",
 "link": "https://zbmath.org/?q=an%3A1220.46002",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:stein2011functional",
@@ -42099,7 +42099,7 @@
 "priority": "MUST",
 "level": "grad",
 "link": "https://zbmath.org/?q=an%3A1235.46001",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:everitt2011gravity",
@@ -42143,7 +42143,7 @@
 "priority": "COULD",
 "level": "research",
 "link": "https://doi.org/10.1103/PhysRevA.84.012311",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:lee2011introduction",
@@ -42165,7 +42165,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://www.ams.org/notices/201106/rtx110600782p.pdf",
-"verification": "blocked"
+"verification": "dead"
 },
 {
 "id": "resource:wildberger2011mathhistory",
@@ -42176,7 +42176,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://www.youtube.com/watch?v=dW8Cy6WrO94",
-"verification": "dead"
+"verification": "error"
 },
 {
 "id": "resource:minutephysics2011channel",
@@ -42231,7 +42231,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://openlibrary.org/isbn/9789814350143",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:novoselov2011graphene",
@@ -42385,7 +42385,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1145/1993636.1993682",
-"verification": "verified"
+"verification": "dead"
 },
 {
 "id": "resource:williamson2011design",
@@ -42418,7 +42418,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://archive.org/details/infinitypuzzlequ0000clos",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:gleick2011information",
@@ -42440,7 +42440,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:moore2011nature",
@@ -42462,7 +42462,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.nobelprize.org/prizes/chemistry/2011/popular-information/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:kosmann2011noether",
@@ -42572,7 +42572,7 @@
 "priority": "MUST",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL16617531W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:numberphile2012abc",
@@ -42583,7 +42583,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=RkBl7WKzzRw",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:dolgachev2012classical",
@@ -42605,7 +42605,7 @@
 "priority": "COULD",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL21775791W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:ash2012elliptic",
@@ -42660,7 +42660,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://archive.org/details/inpursuitofunkno0000stew",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:ias1930videos",
@@ -42682,7 +42682,7 @@
 "priority": "COULD",
 "level": "intro",
 "link": "https://www.coursera.org/learn/mathematical-thinking",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:lee2012introduction",
@@ -42748,7 +42748,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=ga71v4nofVM",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:schmidt2012nobel",
@@ -42814,7 +42814,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1038/nphys2309",
-"verification": "verified"
+"verification": "dead"
 },
 {
 "id": "resource:scholze2012perfectoid",
@@ -42836,7 +42836,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL21404599W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:maini2012turing",
@@ -42880,7 +42880,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://arxiv.org/abs/1203.5813",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:wilczek2012quantum",
@@ -42902,7 +42902,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://arxiv.org/abs/1212.6543",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:beisert2012review",
@@ -43001,7 +43001,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://zbmath.org/?q=an:1272.81003",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:strogatz2012joy",
@@ -43012,7 +43012,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://archive.org/details/joyofxguidedtour0000stro",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:nobel2012haroche",
@@ -43034,7 +43034,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.nobelprize.org/prizes/physics/2012/popular-information/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:nobel2012single",
@@ -43078,7 +43078,7 @@
 "priority": "SHOULD",
 "level": "intro",
 "link": "https://www.youtube.com/watch?v=MxRddFrEnPc",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:hamkins2012settheoretic",
@@ -43188,7 +43188,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.quantamagazine.org/physicists-discover-geometry-underlying-particle-physics-20130917/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:gonthier2013machinechecked",
@@ -43210,7 +43210,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://doi.org/10.1007/978-0-8176-4948-7",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:smith2013introduction",
@@ -43331,7 +43331,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://openlibrary.org/works/OL5602040W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:icecube2013evidence",
@@ -43364,7 +43364,7 @@
 "priority": "COULD",
 "level": "research",
 "link": "https://openlibrary.org/isbn/9780521764445",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:numberphile2013gaps",
@@ -43375,7 +43375,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=vkMXdShDdtY",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:sep2015godel",
@@ -43430,7 +43430,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.quantamagazine.org/in-computers-we-trust-20130222/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:ijjas2013inflationary",
@@ -43529,7 +43529,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1103/RevModPhys.85.471",
-"verification": "verified"
+"verification": "dead"
 },
 {
 "id": "resource:zangwill2013modern",
@@ -43540,7 +43540,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL19888811W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:thomson2013modern",
@@ -43606,7 +43606,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://zbmath.org/?q=an:1353.68003",
-"verification": "verified"
+"verification": "dead"
 },
 {
 "id": "resource:hall2013quantum",
@@ -43617,7 +43617,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://zbmath.org/?q=an:1273.81001",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:doi2013soft",
@@ -43628,7 +43628,7 @@
 "priority": "COULD",
 "level": "grad",
 "link": "https://openlibrary.org/isbn/9780199652952",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:hairer2013solving",
@@ -43650,7 +43650,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://www.youtube.com/watch?v=Ycs0wHku5Cw",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:blitzstein2013stat110",
@@ -43672,7 +43672,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://openlibrary.org/isbn/9780544237049",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:sep2013continuum",
@@ -43716,7 +43716,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://openlibrary.org/isbn/9780199680764",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:helfgott2013ternary",
@@ -43760,7 +43760,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://www.quantamagazine.org/to-settle-infinity-question-a-new-law-of-mathematics-20131126/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:bernevig2013topological",
@@ -43771,7 +43771,7 @@
 "priority": "MUST",
 "level": "grad",
 "link": "https://openlibrary.org/isbn/9780691151755",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:preskill2013topological",
@@ -43782,7 +43782,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=igPXzKjqrNg",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:quanta2013zhang",
@@ -43793,7 +43793,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.quantamagazine.org/yitang-zhang-proves-landmark-theorem-in-distribution-of-prime-numbers-20130519/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:chalmers2013what",
@@ -43837,7 +43837,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://www.youtube.com/watch?v=O_zjGYvP4Ps",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:mitocw2014classical",
@@ -43881,7 +43881,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://ocw.mit.edu/courses/8-821-string-theory-and-holographic-duality-fall-2014/",
-"verification": "unverified"
+"verification": "dead"
 },
 {
 "id": "resource:bhargava2014majority",
@@ -43914,7 +43914,7 @@
 "priority": "COULD",
 "level": "research",
 "link": "https://doi.org/10.1038/ncomms5213",
-"verification": "verified"
+"verification": "dead"
 },
 {
 "id": "resource:fuchs2014introduction",
@@ -43925,7 +43925,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://doi.org/10.1119/1.4874855",
-"verification": "verified"
+"verification": "dead"
 },
 {
 "id": "resource:quanta2014bell",
@@ -43958,7 +43958,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1103/RevModPhys.86.419",
-"verification": "verified"
+"verification": "dead"
 },
 {
 "id": "resource:zhang2014bounded",
@@ -43980,7 +43980,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=CE8UhcyJS0I",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:rovelli2014covariant",
@@ -43991,7 +43991,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL21085357W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:toen2014derived",
@@ -44024,7 +44024,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://openlibrary.org/works/OL19709660W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:poisson2014gravity",
@@ -44046,7 +44046,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "https://archive.org/details/hownottobewrongp0000elle_e9m3",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:olver2014introduction",
@@ -44057,7 +44057,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://openlibrary.org/works/OL26500425W",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:schuller2014geometric",
@@ -44068,7 +44068,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://www.classcentral.com/course/youtube-lectures-on-geometrical-anatomy-of-theoretical-physics-53127",
-"verification": "blocked"
+"verification": "dead"
 },
 {
 "id": "resource:lookingglass2014channel",
@@ -44145,7 +44145,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "https://archive.org/details/ourmathematicalu0000tegm",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:hackerdashery2014pvsnp",
@@ -44178,7 +44178,7 @@
 "priority": "MUST",
 "level": "grad",
 "link": "https://www.cambridge.org/us/9781107034730",
-"verification": "blocked"
+"verification": "dead"
 },
 {
 "id": "resource:lancaster2014quantum",
@@ -44200,7 +44200,7 @@
 "priority": "MUST",
 "level": "intro",
 "link": "https://zbmath.org/?q=an:1327.81003",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:leinster2014rethinking",
@@ -44244,7 +44244,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://archive.org/details/sevenbrieflesson0000rove_d3x5",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:sachdev2014qpt",
@@ -44255,7 +44255,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=_LILRUprucU",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:arkanihamed2014amplituhedron",
@@ -44288,7 +44288,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:keevash2014existence",
@@ -44310,7 +44310,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.nobelprize.org/prizes/physics/2014/popular-information/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:dusautoy2014paradox",
@@ -44343,7 +44343,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=97Dg2sWXUiM",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:storey2014stress",
@@ -44354,7 +44354,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://www.youtube.com/watch?v=uO_bW2zzrNU",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:lu2014topological",
@@ -44387,7 +44387,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:kourovka2014unsolved",
@@ -44420,7 +44420,7 @@
 "priority": "COULD",
 "level": "intro",
 "link": "https://www.worldscienceu.com/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:mitocw2015algebraic",
@@ -44442,7 +44442,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://www.youtube.com/watch?v=ZkHd3TE5bI8",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:mitocw2015sde",
@@ -44486,7 +44486,7 @@
 "priority": "SHOULD",
 "level": "intro",
 "link": "https://arxiv.org/abs/1503.09060",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:dupuy2015stacks",
@@ -44519,7 +44519,7 @@
 "priority": "COULD",
 "level": "grad",
 "link": "https://www.youtube.com/watch?v=Ro8KoFFdtS4",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:bhargava2015binary",
@@ -44607,7 +44607,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL21090070W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:cheng2015bake",
@@ -44618,7 +44618,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "https://archive.org/details/howtobakepiedibl0000chen",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:cox2015ideals",
@@ -44662,7 +44662,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://openlibrary.org/isbn/9781139020916",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:bicep2015joint",
@@ -44684,7 +44684,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://www.youtube.com/watch?v=fZdmv6HC5OM",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:tong2015electromagnetism",
@@ -44706,7 +44706,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://zbmath.org/?q=an:1335.81005",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:schuller2015geometric",
@@ -44739,7 +44739,7 @@
 "priority": "MUST",
 "level": "research",
 "link": "https://doi.org/10.1038/nature15759",
-"verification": "verified"
+"verification": "dead"
 },
 {
 "id": "resource:mathologer2015channel",
@@ -44893,7 +44893,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1103/PhysRevLett.115.250401",
-"verification": "verified"
+"verification": "dead"
 },
 {
 "id": "resource:maynard2015small",
@@ -44915,7 +44915,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1103/PhysRevLett.115.250402",
-"verification": "verified"
+"verification": "dead"
 },
 {
 "id": "resource:senovilla2015penrose",
@@ -44937,7 +44937,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=s86-Z-CbaHA",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:zhao2015greentao",
@@ -44981,7 +44981,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.nobelprize.org/prizes/physics/2015/popular-information/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:higham2015princeton",
@@ -45036,7 +45036,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://archive.org/details/toexplainworlddi0000wein",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:topocondmat2015topology",
@@ -45069,7 +45069,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://doi.org/10.1007/978-1-4939-2712-8",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:welch2015imaginary",
@@ -45091,7 +45091,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://www.youtube.com/watch?v=MAWwa4r1qIc",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:witten2015what",
@@ -45113,7 +45113,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://www.quantamagazine.org/will-computers-redefine-the-roots-of-math-20150519/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:mitocw2016approximation",
@@ -45256,7 +45256,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://archive.org/details/blackholebluesot0000levi",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:pitaevskii2016bose",
@@ -45300,7 +45300,7 @@
 "priority": "MUST",
 "level": "grad",
 "link": "https://math.jhu.edu/~eriehl/context",
-"verification": "blocked"
+"verification": "dead"
 },
 {
 "id": "resource:maldacena2016remarks",
@@ -45311,7 +45311,7 @@
 "priority": "COULD",
 "level": "research",
 "link": "https://arxiv.org/abs/1604.07818",
-"verification": "verified"
+"verification": "dead"
 },
 {
 "id": "resource:efron2016computer",
@@ -45333,7 +45333,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=SSaj_5NXnQ0",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:goodfellow2016deep",
@@ -45344,7 +45344,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://www.deeplearningbook.org/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:brunton2016discovering",
@@ -45355,7 +45355,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1073/pnas.1517384113",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:3blue1brown2016essence",
@@ -45388,7 +45388,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://arxiv.org/abs/1402.0290",
-"verification": "verified"
+"verification": "dead"
 },
 {
 "id": "resource:babai2016graph",
@@ -45410,7 +45410,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://openlibrary.org/works/OL17929814W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:eumetsat2016forecasts",
@@ -45432,7 +45432,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=SrU9YDoXE88",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:sep-lakatos",
@@ -45465,7 +45465,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://openlibrary.org/works/OL5600643W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:harlow2016jerusalem",
@@ -45498,7 +45498,7 @@
 "priority": "COULD",
 "level": "grad",
 "link": "https://www.youtube.com/watch?v=snBftLFBlBw",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:vanraamsdonk2016spacetime",
@@ -45509,7 +45509,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://www.youtube.com/watch?v=Rj9SXDp8N1U",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:imhausen2016mathematics",
@@ -45520,7 +45520,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://openlibrary.org/works/OL20041666W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:quanta2016atiyah",
@@ -45674,7 +45674,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://archive.org/details/realityisnotwhat0000rove",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:abbott2016tests",
@@ -45685,7 +45685,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1103/PhysRevLett.116.221101",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:wasserstein2016asa",
@@ -45718,7 +45718,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://doi.org/10.1051/0004-6361/201629272",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:sobel2016glass",
@@ -45740,7 +45740,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=RGp3FZSi900",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:corwin2016kpz",
@@ -45751,7 +45751,7 @@
 "priority": "MUST",
 "level": "grad",
 "link": "https://www.youtube.com/watch?v=T_KBG1mtdug",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:wandida2016minimax",
@@ -45784,7 +45784,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.nobelprize.org/prizes/physics/2016/popular-information/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:quanta2016oracle",
@@ -45795,7 +45795,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.quantamagazine.org/peter-scholze-and-the-future-of-arithmetic-geometry-20160628/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:sep2016uncertainty",
@@ -45806,7 +45806,7 @@
 "priority": "COULD",
 "level": "undergrad",
 "link": "https://plato.stanford.edu/entries/qt-uncertainty/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:soare2016turing",
@@ -45839,7 +45839,7 @@
 "priority": "MUST",
 "level": "intro",
 "link": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:openstax2016archimedes",
@@ -45850,7 +45850,7 @@
 "priority": "MUST",
 "level": "intro",
 "link": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:openstax2016projectile",
@@ -45861,7 +45861,7 @@
 "priority": "MUST",
 "level": "intro",
 "link": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:openstax2016huygens",
@@ -45872,7 +45872,7 @@
 "priority": "MUST",
 "level": "intro",
 "link": "https://openstax.org/books/university-physics-volume-3/pages/1-6-huygenss-principle",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:openstax2016university",
@@ -45982,7 +45982,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://www.cambridge.org/9781108422161",
-"verification": "blocked"
+"verification": "dead"
 },
 {
 "id": "resource:giorgilli2017perturbation",
@@ -45993,7 +45993,7 @@
 "priority": "COULD",
 "level": "grad",
 "link": "https://www.youtube.com/watch?v=qplLn1XmATg",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:minutephysics2017bell",
@@ -46004,7 +46004,7 @@
 "priority": "MUST",
 "level": "intro",
 "link": "https://www.youtube.com/watch?v=zcqZHYo7ONs",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:pretorius2017nrmethods",
@@ -46015,7 +46015,7 @@
 "priority": "MUST",
 "level": "grad",
 "link": "https://www.youtube.com/watch?v=wOXXUJfHHpg",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:3b1b2017essence",
@@ -46026,7 +46026,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://3blue1brown.com/topics/calculus",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:scholze2017etale",
@@ -46048,7 +46048,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=Z2xosx2KF0E",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:laskar2017verrier",
@@ -46059,7 +46059,7 @@
 "priority": "COULD",
 "level": "undergrad",
 "link": "https://comptes-rendus.academie-sciences.fr/physique/item/10.1016/j.crhy.2017.10.011.pdf",
-"verification": "mismatch"
+"verification": "dead"
 },
 {
 "id": "resource:numberphile2017goldbach",
@@ -46092,7 +46092,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.3847/2041-8213/aa920c",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:ren2017groundtosatellite",
@@ -46103,7 +46103,7 @@
 "priority": "COULD",
 "level": "research",
 "link": "https://doi.org/10.1038/nature23655",
-"verification": "verified"
+"verification": "dead"
 },
 {
 "id": "resource:ozgrav2017gw170817",
@@ -46114,7 +46114,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=xBvz5ilc8rE",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:abbott2017gw170817",
@@ -46169,7 +46169,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=BIvezCVcsYs",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:scishowspace2017rubin",
@@ -46180,7 +46180,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=ywppy_2M03I",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:ryden2017introduction",
@@ -46191,7 +46191,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://www.cambridge.org/9781107154834",
-"verification": "blocked"
+"verification": "dead"
 },
 {
 "id": "resource:griffiths2017introduction",
@@ -46202,7 +46202,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://openlibrary.org/works/OL1999763W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:livan2017introduction",
@@ -46224,7 +46224,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=eis11j_iGMs",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:amaroseoane2017lisa",
@@ -46279,7 +46279,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=cPEwkMHRjZU",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:levin2017markov",
@@ -46433,7 +46433,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://openlibrary.org/works/OL29783W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:kasen2017origin",
@@ -46466,7 +46466,7 @@
 "priority": "COULD",
 "level": "grad",
 "link": "https://www.youtube.com/watch?v=KZD9AjPh4fU",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:mansfield2017plimpton",
@@ -46510,7 +46510,7 @@
 "priority": "COULD",
 "level": "grad",
 "link": "https://zbmath.org/?q=an:1379.81005",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:quanta2017quantum",
@@ -46532,7 +46532,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://www.math.columbia.edu/~woit/QM/qmbook.pdf",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:yin2017satellite",
@@ -46543,7 +46543,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1126/science.aan3211",
-"verification": "verified"
+"verification": "dead"
 },
 {
 "id": "resource:kemppainen2017schramm",
@@ -46576,7 +46576,7 @@
 "priority": "MUST",
 "level": "grad",
 "link": "https://www.youtube.com/watch?v=EC1SvnjYWsA",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:zach2017sets",
@@ -46631,7 +46631,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=bgg32f6wl4o",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:coffey2017plasmons",
@@ -46642,7 +46642,7 @@
 "priority": "SHOULD",
 "level": "intro",
 "link": "https://www.youtube.com/watch?v=eVpxn5Cw6YM",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:eigenchris2017tensors",
@@ -46686,7 +46686,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=XVla0Co4oJI",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:domainofscience2017map",
@@ -46719,7 +46719,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.nobelprize.org/prizes/physics/2017/popular-information/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:cohn2017sphere",
@@ -46752,7 +46752,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=qjnA7yifOo8",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:pbsspacetime2017timecrystals",
@@ -46763,7 +46763,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=5l1KxgHH2Ek",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:tong2017topics",
@@ -46785,7 +46785,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=jQ_ihxXcqpg",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:numberphile2017twin",
@@ -46807,7 +46807,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=GJHhnr9R_ZM",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:mitocw2018complex",
@@ -46873,7 +46873,7 @@
 "priority": "MUST",
 "level": "grad",
 "link": "https://www.youtube.com/watch?v=SIP5WAZzhuE",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:ball2018beyond",
@@ -46906,7 +46906,7 @@
 "priority": "COULD",
 "level": "grad",
 "link": "https://www.ams.org/journals/bull/0000-000-00/S0273-0979-2018-01617-0/S0273-0979-2018-01617-0.pdf",
-"verification": "blocked"
+"verification": "dead"
 },
 {
 "id": "resource:cao2018correlated",
@@ -47005,7 +47005,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=Yjx0BSXa0Ks",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:griffiths2018introduction",
@@ -47049,7 +47049,7 @@
 "priority": "COULD",
 "level": "intro",
 "link": "https://www.youtube.com/watch?v=1CCZkHPrhzk",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:coleman2018lectures",
@@ -47060,7 +47060,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://worldscientific.com/worldscibooks/10.1142/9371",
-"verification": "blocked"
+"verification": "dead"
 },
 {
 "id": "resource:tong2018gauge",
@@ -47093,7 +47093,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://www.hachettebookgroup.com/titles/sabine-hossenfelder/lost-in-math/9780465094264/",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:mactutor-prime-numbers",
@@ -47115,7 +47115,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://www.youtube.com/watch?v=O2HVCjhuJlE",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:qutech2018majorana",
@@ -47126,7 +47126,7 @@
 "priority": "MUST",
 "level": "intro",
 "link": "https://www.youtube.com/watch?v=_otDRv7IN28",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:vonneumann2018mathematical",
@@ -47170,7 +47170,7 @@
 "priority": "COULD",
 "level": "research",
 "link": "https://arxiv.org/abs/1806.07366",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:sep2018proof",
@@ -47192,7 +47192,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://doi.org/10.22331/q-2018-08-06-79",
-"verification": "verified"
+"verification": "dead"
 },
 {
 "id": "resource:frauchiger2018quantum",
@@ -47203,7 +47203,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1038/s41467-018-05739-8",
-"verification": "verified"
+"verification": "dead"
 },
 {
 "id": "resource:pbsspacetime2018maxwell",
@@ -47225,7 +47225,7 @@
 "priority": "MUST",
 "level": "grad",
 "link": "https://www.youtube.com/watch?v=oAQjN3SwnoQ",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:scienceclic2018channel",
@@ -47247,7 +47247,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=wyuj7-XE8RE",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:tsimerman2018andre",
@@ -47269,7 +47269,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=Ab8JIzckx_M",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:pbsspacetime2018information",
@@ -47280,7 +47280,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=9XkHBmE-N34",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:pearl2018book",
@@ -47346,7 +47346,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.nobelprize.org/prizes/physics/2018/popular-information/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:rovelli2018order",
@@ -47357,7 +47357,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://archive.org/details/the-order-of-time-carlo-rovelli",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:marchetti2018flocking",
@@ -47368,7 +47368,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=TKj-9yFuyeA",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:watrous2018theory",
@@ -47379,7 +47379,7 @@
 "priority": "COULD",
 "level": "research",
 "link": "https://zbmath.org/?q=an:1393.81004",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:3blue1brown2018wallis",
@@ -47390,7 +47390,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=8GPy_UMV-08",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:quanta2018titans",
@@ -47401,7 +47401,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://www.quantamagazine.org/titans-of-mathematics-clash-over-epic-proof-of-abc-conjecture-20180920/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:sep2018turing",
@@ -47456,7 +47456,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=GscfuQWZFAo",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:scholze2018why",
@@ -47478,7 +47478,7 @@
 "priority": "MUST",
 "level": "grad",
 "link": "",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:birkar2019antipluricanonical",
@@ -47511,7 +47511,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://3blue1brown.com/lessons/fourier-series",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:milewski2019category",
@@ -47544,7 +47544,7 @@
 "priority": "MUST",
 "level": "grad",
 "link": "https://doi.org/10.1017/9781108380690",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:quanta2019sensitivity",
@@ -47588,7 +47588,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://openlibrary.org/works/OL14943409W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:alkhalili2019galileo",
@@ -47643,7 +47643,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://www.youtube.com/watch?v=iGG9EG3SNz0",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:tong2019cosmology",
@@ -47687,7 +47687,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://www.math.ias.edu/avi/book",
-"verification": "blocked"
+"verification": "dead"
 },
 {
 "id": "resource:lukin2019rydberg",
@@ -47698,7 +47698,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://www.youtube.com/watch?v=fGF93VRAzzs",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:girvin2019modern",
@@ -47709,7 +47709,7 @@
 "priority": "MUST",
 "level": "grad",
 "link": "https://openlibrary.org/isbn/9781107137394",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:kennefick2019shadow",
@@ -47786,7 +47786,7 @@
 "priority": "COULD",
 "level": "research",
 "link": "https://doi.org/10.1016/j.jcp.2018.10.045",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:maynard2019primes",
@@ -47841,7 +47841,7 @@
 "priority": "MUST",
 "level": "research",
 "link": "https://doi.org/10.1038/s41586-019-1666-5",
-"verification": "verified"
+"verification": "dead"
 },
 {
 "id": "resource:complexityexplorer2019fdt",
@@ -47852,7 +47852,7 @@
 "priority": "SHOULD",
 "level": "intro",
 "link": "https://www.youtube.com/watch?v=gwoM-Hw8ztk",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:penington2019replica",
@@ -47907,7 +47907,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=PPpUxoeooZk",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:girvin2019qec",
@@ -47918,7 +47918,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://www.youtube.com/watch?v=uD69GCYF9Zg",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:spiegelhalter2019art",
@@ -47973,7 +47973,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.nobelprize.org/prizes/physics/2019/popular-information/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:dinur2019pcp",
@@ -47995,7 +47995,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:palti2019swampland",
@@ -48138,7 +48138,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=e7yXqF32Yvw",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:harris2020array",
@@ -48160,7 +48160,7 @@
 "priority": "COULD",
 "level": "undergrad",
 "link": "https://www.youtube.com/watch?v=Tiv9nQ7K9nw",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:manabe2020beyond",
@@ -48226,7 +48226,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://www.youtube.com/watch?v=ZjbfF0pyndc",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:brunton2020compressed",
@@ -48248,7 +48248,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://www.youtube.com/watch?v=xbU_2DWhfSg",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:brightside2020distributions",
@@ -48314,7 +48314,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:rovelli2020helgoland",
@@ -48325,7 +48325,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:adams2020morse",
@@ -48347,7 +48347,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=o9_TArqcZ74",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:pbsspacetime2020spin",
@@ -48358,7 +48358,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=UjgGdGzDFiM",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:mit6006introduction",
@@ -48380,7 +48380,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://www.youtube.com/watch?v=X24TofviZm4",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:burgess2020introduction",
@@ -48523,7 +48523,7 @@
 "priority": "MUST",
 "level": "grad",
 "link": "https://openlibrary.org/works/OL4079855W",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:etingof2020quantum",
@@ -48600,7 +48600,7 @@
 "priority": "MUST",
 "level": "grad",
 "link": "https://www.youtube.com/watch?v=CUg-sGeuJA8",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:schalek2020epicycles",
@@ -48611,7 +48611,7 @@
 "priority": "SHOULD",
 "level": "intro",
 "link": "https://www.youtube.com/watch?v=MThd6Jxylog",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:zhong2020quantum",
@@ -48622,7 +48622,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1126/science.abe8770",
-"verification": "verified"
+"verification": "dead"
 },
 {
 "id": "resource:snider2020roomtemperature",
@@ -48677,7 +48677,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=RphKbdFhMs4",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:mcelreath2020statistical",
@@ -48699,7 +48699,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=915Vky7r_gk",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:aoyama2020anomalous",
@@ -48743,7 +48743,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://www.scottaaronson.com/papers/bb.pdf",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:piccirillo2020conway",
@@ -48820,7 +48820,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.nobelprize.org/prizes/physics/2020/popular-information/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:almheiri2019page",
@@ -48908,7 +48908,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=zZYHPSONxqI",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:scishow2020neutrinomass",
@@ -48919,7 +48919,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=pIq654AMHEw",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:tremblay2021quasiparticles",
@@ -48930,7 +48930,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://www.youtube.com/watch?v=H0A488TWXUU",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:mitocw2021number",
@@ -49007,7 +49007,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://www.quantamagazine.org/how-a-mathematical-paradox-allows-infinite-cloning-20210826/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:loll2021cdt",
@@ -49018,7 +49018,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://www.youtube.com/watch?v=4o7Y_zFKBvQ",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:surya2021causalsets",
@@ -49029,7 +49029,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://www.youtube.com/watch?v=0VCZVoTbFl8",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:quanta2021r0",
@@ -49051,7 +49051,7 @@
 "priority": "SHOULD",
 "level": "intro",
 "link": "https://www.youtube.com/watch?v=IhlNv9FTikU",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:freed2021atiyah",
@@ -49095,7 +49095,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://www.youtube.com/watch?v=LqQOcLHvL0Y",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:pbsspacetime2021entanglemententropy",
@@ -49106,7 +49106,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=vgYQglmYU-8",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:riddell2021eth",
@@ -49117,7 +49117,7 @@
 "priority": "MUST",
 "level": "intro",
 "link": "https://www.youtube.com/watch?v=p4fpzYD_WRU",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:mathvisualized2021regular",
@@ -49139,7 +49139,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://www.youtube.com/watch?v=Cb6H3zdj6HU",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:alweiss2021improved",
@@ -49216,7 +49216,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://www.youtube.com/watch?v=PhuAthTPGrc",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:falcke2021darkness",
@@ -49227,7 +49227,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:ajith2021gw170817",
@@ -49238,7 +49238,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=ij_84WA9v94",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:aspero2021martins",
@@ -49249,7 +49249,7 @@
 "priority": "COULD",
 "level": "research",
 "link": "https://doi.org/10.4007/annals.2021.193.3.3",
-"verification": "mismatch"
+"verification": "dead"
 },
 {
 "id": "resource:castelvecchi2021mathematicians",
@@ -49293,7 +49293,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://www.youtube.com/watch?v=cHo-dCbqWjs",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:pbsspacetime2021neutronstars",
@@ -49304,7 +49304,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=1Ou1MckZHTA",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:quanta2021freedman",
@@ -49326,7 +49326,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=-RdOwhmqP5s",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:baumgarte2021nrscratch",
@@ -49337,7 +49337,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:reall2021general",
@@ -49370,7 +49370,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=TKmC5GzxEgk",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:quanta2021lean",
@@ -49381,7 +49381,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://www.quantamagazine.org/lean-computer-program-confirms-peter-scholze-proof-20210728/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:scienceclic2021pulsars",
@@ -49392,7 +49392,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=oLoLey75i2k",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:birkar2021singularities",
@@ -49469,7 +49469,7 @@
 "priority": "MUST",
 "level": "intro",
 "link": "https://www.youtube.com/watch?v=xC5PvbbU-TI",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:almheiri2021entropy",
@@ -49502,7 +49502,7 @@
 "priority": "COULD",
 "level": "grad",
 "link": "https://www.youtube.com/watch?v=LKjOWn1z_D4",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:physicsoh2021kondo",
@@ -49513,7 +49513,7 @@
 "priority": "MUST",
 "level": "intro",
 "link": "https://www.youtube.com/watch?v=3nX4frKyT2E",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:demoura2021lean4",
@@ -49535,7 +49535,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.nobelprize.org/prizes/physics/2021/popular-information/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:nobel2021physics",
@@ -49579,7 +49579,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=eCCGr4BqElE",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:riddell2021anderson",
@@ -49590,7 +49590,7 @@
 "priority": "MUST",
 "level": "intro",
 "link": "https://www.youtube.com/watch?v=TvD0zbF7z5U",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:physicsexplained2021chandrasekhar",
@@ -49601,7 +49601,7 @@
 "priority": "MUST",
 "level": "intro",
 "link": "https://www.youtube.com/watch?v=oxYbShKkw-4",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:visualmath2021burnside",
@@ -49623,7 +49623,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://www.youtube.com/watch?v=jMmagF4IWrY",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:visualmath2021robertson",
@@ -49656,7 +49656,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://www.youtube.com/watch?v=QXd0L4oRzPw",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:mitocw2022probability",
@@ -49810,7 +49810,7 @@
 "priority": "SHOULD",
 "level": "intro",
 "link": "https://www.youtube.com/watch?v=piF6D6CQxUw",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:veritasium2022vlbi",
@@ -49821,7 +49821,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=Q1bSDnuIPbo",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:quanta2022secret",
@@ -49887,7 +49887,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://www.youtube.com/watch?v=B6XiNCofzug",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:zwiebach2022mastering",
@@ -49920,7 +49920,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=iNugreoNuo0",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:touboul2022microscope",
@@ -49953,7 +49953,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://www.youtube.com/watch?v=xqPBYd5eMS4",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:sep2022issues",
@@ -49964,7 +49964,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://plato.stanford.edu/entries/qt-issues/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:lessonsfromspace2022ptolemy",
@@ -49975,7 +49975,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=CXwB5g_EcWc",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:bloch2022lattices",
@@ -49986,7 +49986,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://www.youtube.com/watch?v=WghKV3hRZbU",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:hbaristas2022random",
@@ -50052,7 +50052,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://www.youtube.com/watch?v=LRR4-txaFsE",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:carroll2022biggest",
@@ -50107,7 +50107,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "https://www.nobelprize.org/prizes/physics/2022/popular-information/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:numberphile2022fourth",
@@ -50151,7 +50151,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://www.youtube.com/watch?v=LB11-exGvBQ",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:mitocw2023relativistic",
@@ -50184,7 +50184,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=HJPFy-TTchQ",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:quanta2023ramsey",
@@ -50228,7 +50228,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://www.youtube.com/watch?v=iybnJPJm1A4",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:sanderson2023central",
@@ -50261,7 +50261,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://www.youtube.com/watch?v=5BMQCZj0ml8",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:googleqai2023qec",
@@ -50272,7 +50272,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=_ugJLuJ1_gM",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:apsdgrav2023pta",
@@ -50283,7 +50283,7 @@
 "priority": "COULD",
 "level": "undergrad",
 "link": "https://www.youtube.com/watch?v=rkCN2xDrhCA",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:numberphile2023egyptian",
@@ -50393,7 +50393,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=FwgMUlGEkIk",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:jwstert2022identification",
@@ -50415,7 +50415,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:drbecky2023jwstimf",
@@ -50426,7 +50426,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=W4KH1Jw6HBI",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:fan2023measurement",
@@ -50459,7 +50459,7 @@
 "priority": "SHOULD",
 "level": "intro",
 "link": "https://www.youtube.com/watch?v=fLbI4mgzGgA",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:perimeter2023photoelectric",
@@ -50470,7 +50470,7 @@
 "priority": "MUST",
 "level": "intro",
 "link": "https://www.youtube.com/watch?v=jWbwDTPju-M",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:allen2023potential",
@@ -50503,7 +50503,7 @@
 "priority": "MUST",
 "level": "intro",
 "link": "https://www.youtube.com/watch?v=9vFbyHNz-8g",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:merchant2023scaling",
@@ -50525,7 +50525,7 @@
 "priority": "MUST",
 "level": "grad",
 "link": "https://www.youtube.com/watch?v=GF82ARGBSWw",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:cai2023signatures",
@@ -50580,7 +50580,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1038/s41586-022-05434-1",
-"verification": "verified"
+"verification": "dead"
 },
 {
 "id": "resource:aaij2023test",
@@ -50602,7 +50602,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=A7NTNkYPr9Q",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:lee2023first",
@@ -50635,7 +50635,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=DFQtVFEp_3E",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:veritasium2023misunderstood",
@@ -50679,7 +50679,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.nobelprize.org/prizes/physics/2023/popular-information/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:aleph02023unsolvable",
@@ -50701,7 +50701,7 @@
 "priority": "SHOULD",
 "level": "grad",
 "link": "https://openlibrary.org/isbn/9780198886723",
-"verification": "error"
+"verification": "dead"
 },
 {
 "id": "resource:watrous2023understanding",
@@ -50712,7 +50712,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:pardon2023universally",
@@ -50756,7 +50756,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://www.youtube.com/watch?v=swAVTQQS5MA",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:kirsanov2024memory",
@@ -50767,7 +50767,7 @@
 "priority": "MUST",
 "level": "intro",
 "link": "https://www.youtube.com/watch?v=1WPJdAW-sFo",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:skydivephil2024fractal",
@@ -50778,7 +50778,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=uPuoC6BNoJo",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:park2024proof",
@@ -50811,7 +50811,7 @@
 "priority": "COULD",
 "level": "grad",
 "link": "https://www.youtube.com/watch?v=S1YTOC_EqnQ",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:compass2024sobolev",
@@ -50855,7 +50855,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=ef-kMKjpAEw",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:sep2024copenhagen",
@@ -50877,7 +50877,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://www.youtube.com/watch?v=OoQSdcKAIZc",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:qiskit2024density",
@@ -50888,7 +50888,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://www.youtube.com/watch?v=CeK9ry8G8HQ",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:buzzard2024fermat",
@@ -50943,7 +50943,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=Zr8zwfm1Ub8",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:svanes2024tqft",
@@ -50965,7 +50965,7 @@
 "priority": "SHOULD",
 "level": "undergrad",
 "link": "https://www.youtube.com/watch?v=94MZXKqbjs8",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:tong2024fluid",
@@ -50987,7 +50987,7 @@
 "priority": "SHOULD",
 "level": "research",
 "link": "https://doi.org/10.1038/s41586-023-06927-3",
-"verification": "verified"
+"verification": "dead"
 },
 {
 "id": "resource:deng2024long",
@@ -51097,7 +51097,7 @@
 "priority": "COULD",
 "level": "undergrad",
 "link": "https://plato.stanford.edu/entries/qt-quantcomp/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:navas2024review",
@@ -51119,7 +51119,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://softwarefoundations.cis.upenn.edu/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:trinh2024solving",
@@ -51163,7 +51163,7 @@
 "priority": "MUST",
 "level": "intro",
 "link": "https://www.youtube.com/watch?v=Jr1GdNI3Vfo",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:carroll2024quanta",
@@ -51185,7 +51185,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.nobelprize.org/prizes/physics/2024/popular-information/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:pbsspacetime2024entropic",
@@ -51196,7 +51196,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=qYSKEbd956M",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:visualmath2024hodge",
@@ -51218,7 +51218,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=AF8d72mA41M",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:quanta2024fifth",
@@ -51229,7 +51229,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://www.quantamagazine.org/amateur-mathematicians-find-fifth-busy-beaver-turing-machine-20240702/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:lmu2025langevin",
@@ -51240,7 +51240,7 @@
 "priority": "MUST",
 "level": "undergrad",
 "link": "https://www.youtube.com/watch?v=jonJHFcYTso",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:sweeney2025sphere",
@@ -51262,7 +51262,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=y5Q5raNnVT4",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:sep2025bohmian",
@@ -51339,7 +51339,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=rHgaSPzTnlo",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:crane2025discrete",
@@ -51361,7 +51361,7 @@
 "priority": "COULD",
 "level": "research",
 "link": "https://www.youtube.com/watch?v=sIJoQM3J27A",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:susskind2026ererpr",
@@ -51372,7 +51372,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=SF-YEQ0gcFA",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:verlinde2025entropic",
@@ -51383,7 +51383,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=2apVtFjU-Rk",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:abbott2025gw250114",
@@ -51438,7 +51438,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=v8tiQHQ6Dv4",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:schwarz2025aspen",
@@ -51449,7 +51449,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=fxz1gIP18KY",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:sisl2025mcmc",
@@ -51471,7 +51471,7 @@
 "priority": "MUST",
 "level": "research",
 "link": "https://muon-g-2.fnal.gov/result2025.pdf",
-"verification": "blocked"
+"verification": "dead"
 },
 {
 "id": "resource:quera2025neutralatom",
@@ -51482,7 +51482,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=JmnZVhQc-H8",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:nobel2025macroscopic",
@@ -51493,7 +51493,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.nobelprize.org/prizes/physics/2025/popular-information/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:google2025constructive",
@@ -51526,7 +51526,7 @@
 "priority": "MUST",
 "level": "research",
 "link": "https://doi.org/10.1038/s41586-024-08449-y",
-"verification": "verified"
+"verification": "dead"
 },
 {
 "id": "resource:aronson2025qpt",
@@ -51537,7 +51537,7 @@
 "priority": "SHOULD",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=eStz5lHrkRA",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:sep2025relational",
@@ -51548,7 +51548,7 @@
 "priority": "COULD",
 "level": "grad",
 "link": "https://plato.stanford.edu/entries/qm-relational/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:montero2025swampland",
@@ -51559,7 +51559,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=3trCZghXTsE",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:numberphile2strong",
@@ -51570,7 +51570,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=Efj1ZSsHVcw",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:muontheory2025anomalous",
@@ -51658,7 +51658,7 @@
 "priority": "MUST",
 "level": "grad",
 "link": "https://press.princeton.edu/books/hardcover/9780691268668/the-rising-sea",
-"verification": "blocked"
+"verification": "dead"
 },
 {
 "id": "resource:sep2025decoherence",
@@ -51691,7 +51691,7 @@
 "priority": "MUST",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=FMdrD_jcYgE",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:physicsexplained2026photons",
@@ -51702,7 +51702,7 @@
 "priority": "SHOULD",
 "level": "intro",
 "link": "https://www.youtube.com/watch?v=3uJriCSlTF8",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:physicsexplained2025qg",
@@ -51713,7 +51713,7 @@
 "priority": "MUST",
 "level": "intro",
 "link": "https://www.youtube.com/watch?v=yTEPm5d6mrI",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:hani2025sixth",
@@ -51768,7 +51768,7 @@
 "priority": "SHOULD",
 "level": "intro",
 "link": "https://www.youtube.com/watch?v=BHHoTagq03A",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:ming2026ito",
@@ -51790,7 +51790,7 @@
 "priority": "COULD",
 "level": "intro",
 "link": "https://www.youtube.com/watch?v=UjgQFcIS7Ds",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:sachdev2026hubbard",
@@ -51801,7 +51801,7 @@
 "priority": "COULD",
 "level": "grad",
 "link": "https://www.youtube.com/watch?v=5o9RD30CVXM",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:sep2026manyworlds",
@@ -51834,7 +51834,7 @@
 "priority": "COULD",
 "level": "intro",
 "link": "https://www.youtube.com/watch?v=nNUepmoIRnw",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:sep2026qbism",
@@ -51845,7 +51845,7 @@
 "priority": "COULD",
 "level": "grad",
 "link": "https://plato.stanford.edu/entries/quantum-bayesian/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:quanta2026fourcolor",
@@ -51856,7 +51856,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "https://www.quantamagazine.org/the-four-color-theorem-gets-a-rare-new-proof-20260910/",
-"verification": ""
+"verification": "dead"
 },
 {
 "id": "resource:teded2026antikythera",
@@ -51878,7 +51878,7 @@
 "priority": "COULD",
 "level": "popular",
 "link": "https://www.youtube.com/watch?v=bR8gKoG3tng",
-"verification": ""
+"verification": "error"
 },
 {
 "id": "resource:sanderson2026thurston",

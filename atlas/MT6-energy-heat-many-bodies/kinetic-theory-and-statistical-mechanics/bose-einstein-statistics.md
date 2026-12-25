@@ -33,7 +33,7 @@ Bose's 1924 counting re-derived Planck's law; Einstein extended it to atoms. It 
 
 1. ✅ **Plancks Gesetz und Lichtquantenhypothese**. Bose, Satyendra Nath, 1924. _Zeitschrift für Physik_. `research · paper · origin`. [DOI 10.1007/bf01327326](https://doi.org/10.1007/bf01327326)
    Derives Planck's law by counting light quanta as indistinguishable particles. Einstein extended the counting to atoms and predicted that a cold gas would collapse into one state: the Bose-Einstein condensate.
-2. **Thermal Physics**. Kittel, Charles; Kroemer, Herbert, 1980. _W. H. Freeman (2nd ed.)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL2922153W) · ISBN [9780716710882](https://openlibrary.org/isbn/9780716710882)
+2. ⚠️ **Thermal Physics**. Kittel, Charles; Kroemer, Herbert, 1980. _W. H. Freeman (2nd ed.)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL2922153W) · ISBN [9780716710882](https://openlibrary.org/isbn/9780716710882)
    Friendly undergraduate text that starts from quantum states and counting, reaching Fermi and Bose gases and applications quickly.
 
 ## SHOULD read/watch

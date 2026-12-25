@@ -29,9 +29,9 @@ Elasticity underpins structural engineering (bridges, buildings, buckling), seis
 
 ## MUST read/watch
 
-1. **A Treatise on the Mathematical Theory of Elasticity**. Love, Augustus Edward Hough, 1892. _Cambridge University Press (4th ed. 1927, Dover reprint)_. `grad · textbook · milestone`. [link](https://openlibrary.org/works/OL240586W)
+1. ⚠️ **A Treatise on the Mathematical Theory of Elasticity**. Love, Augustus Edward Hough, 1892. _Cambridge University Press (4th ed. 1927, Dover reprint)_. `grad · textbook · milestone`. [link](https://openlibrary.org/works/OL240586W)
    The great classical synthesis of elasticity theory, including an influential historical introduction tracing the subject from Galileo, Hooke and Euler to Cauchy, Navier and Saint-Venant.
-2. **Theory of Elasticity (Course of Theoretical Physics, Vol. 7)**. Landau, Lev; Lifshitz, Evgeny, 1959. _Pergamon (3rd ed. 1986)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL26482177W) · ISBN [9780750626330](https://openlibrary.org/isbn/9780750626330)
+2. ⚠️ **Theory of Elasticity (Course of Theoretical Physics, Vol. 7)**. Landau, Lev; Lifshitz, Evgeny, 1959. _Pergamon (3rd ed. 1986)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL26482177W) · ISBN [9780750626330](https://openlibrary.org/isbn/9780750626330)
    The physicist's standard compact treatment of elastic solids: stress and strain tensors, bending of plates and rods, elastic waves and dislocations.
 
 ## SHOULD read/watch
@@ -44,7 +44,7 @@ Elasticity underpins structural engineering (bridges, buildings, buckling), seis
    Stokes's careful derivation of the equations of motion of a viscous (sticky) fluid from the idea that friction depends on how fast neighbouring layers slide; together with Navier's earlier work these are the Navier-Stokes equations that govern almost all everyday flows.
 4. **An Introduction to Continuum Mechanics**. Gurtin, Morton E., 1981. _Academic Press (Mathematics in Science and Engineering 158)_. `grad · textbook · textbook`
    A clean, rigorous introduction to the modern theory of continua: kinematics, stress, balance laws and constitutive laws for fluids and elastic solids.
-5. **Feynman Lectures Vol. II, Ch. 38: Elasticity**. Feynman, Richard P.; Leighton, Robert B.; Sands, Matthew, 1964. _The Feynman Lectures on Physics (Caltech online edition)_. `undergrad · textbook · textbook`. [link](https://www.feynmanlectures.caltech.edu/II_38.html)
+5. ⚠️ **Feynman Lectures Vol. II, Ch. 38: Elasticity**. Feynman, Richard P.; Leighton, Robert B.; Sands, Matthew, 1964. _The Feynman Lectures on Physics (Caltech online edition)_. `undergrad · textbook · textbook`. [link](https://www.feynmanlectures.caltech.edu/II_38.html)
    Feynman's introduction to Hooke's law in solids, bending beams and the elastic constants.
 6. **Structures: Or Why Things Don't Fall Down**. Gordon, J. E., 1978. _Penguin_. `popular · popular-book · learning`
    Classic witty popular book on stress, strain, Hooke's law and elasticity in bridges, bones and ships.

@@ -49,11 +49,11 @@ Before 1965 many thought singularities were artefacts of perfect symmetry. Penro
    Introduces the Penrose process (extracting energy from a spinning black hole) and the cosmic censorship conjecture (singularities are always hidden behind horizons).
 4. ✅ **The Nobel Prize in Physics 2020 (Penrose; Genzel and Ghez)**. Nobel Foundation, 2020. _nobelprize.org_. `popular · encyclopedia · survey`. [link](https://www.nobelprize.org/prizes/physics/2020/summary/)
    Prize page: half to Penrose for showing black holes are a robust prediction of GR, half to Genzel and Ghez for discovering a supermassive compact object at the centre of our galaxy.
-5. **Black Holes and Time Warps: Einstein's Outrageous Legacy**. Thorne, Kip S., 1994. _W. W. Norton_. `popular · popular-book · learning`. [link](https://archive.org/details/blackholestimewa0000thor_l6u6) · ISBN [9780330331623](https://openlibrary.org/isbn/9780330331623)
+5. ✅ **Black Holes and Time Warps: Einstein's Outrageous Legacy**. Thorne, Kip S., 1994. _W. W. Norton_. `popular · popular-book · learning`. [link](https://archive.org/details/blackholestimewa0000thor_l6u6) · ISBN [9780330331623](https://openlibrary.org/isbn/9780330331623)
    Kip Thorne's story of black-hole physics: Chandrasekhar's limit, neutron stars, spinning Kerr holes, no-hair and Hawking radiation, told through the people involved.
 6. **The Nature of Space and Time**. Hawking, Stephen; Penrose, Roger, 1996. _Princeton University Press_. `research · book · critique`
    Transcript of a 1994 debate between Hawking and Penrose on singularities, black-hole information and quantum gravity.
-7. **A Brief History of Time**. Hawking, Stephen, 1988. _Bantam_. `popular · popular-book · learning`. [link](https://archive.org/details/briefhistoryofti0000hawk_i0i2) · ISBN [9780553052435](https://openlibrary.org/isbn/9780553052435)
+7. ✅ **A Brief History of Time**. Hawking, Stephen, 1988. _Bantam_. `popular · popular-book · learning`. [link](https://archive.org/details/briefhistoryofti0000hawk_i0i2) · ISBN [9780553052435](https://openlibrary.org/isbn/9780553052435)
    Hawking's bestseller on the origin of the universe, black holes and the search for a unified theory, the most read popular physics book ever.
 8. 🔗 **Part 3 Black Holes lecture notes**. Reall, Harvey S., 2024. _University of Cambridge (DAMTP)_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/hsr1000/black_holes_lectures_2024.pdf)
    Free Cambridge graduate notes on black holes: collapse, causal structure, Kerr, the laws of black-hole mechanics and Hawking radiation.

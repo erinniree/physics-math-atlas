@@ -64,7 +64,7 @@ Dark matter is the scaffolding on which galaxies formed, and without it the stan
    The standard reference on how stars move in galaxies and what that reveals about mass and dark matter.
 9. **Extragalactic Astronomy and Cosmology: An Introduction (2nd edition)**. Schneider, Peter, 2015. _Springer_. `undergrad · textbook · textbook`
    Clear introductory text on galaxies, active galaxies, clusters, lensing and cosmology.
-10. 🔒 **Introduction to Cosmology (2nd edition)**. Ryden, Barbara, 2017. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://www.cambridge.org/9781107154834) · ISBN [9781107154834](https://openlibrary.org/isbn/9781107154834)
+10. ⚠️ **Introduction to Cosmology (2nd edition)**. Ryden, Barbara, 2017. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://www.cambridge.org/9781107154834) · ISBN [9781107154834](https://openlibrary.org/isbn/9781107154834)
    The friendliest undergraduate cosmology textbook: expansion, the Friedmann equations, dark matter, the microwave background and inflation with only first-year mathematics. Required text for MIT 8.286.
 11. ✅ **Rotation of the Andromeda Nebula from a Spectroscopic Survey of Emission Regions**. Rubin, Vera C.; Ford, W. Kent, 1970. _The Astrophysical Journal_. `undergrad · paper · origin`. [DOI 10.1086/150317](https://doi.org/10.1086/150317)
    Rubin and Ford measured how fast gas orbits at different distances in the Andromeda galaxy and found the outer parts moving surprisingly fast.
@@ -76,7 +76,7 @@ Dark matter is the scaffolding on which galaxies formed, and without it the stan
    Origin of MOND, the main alternative to dark matter: gravity behaves differently at very low accelerations.
 15. ✅ **Republication of: The redshift of extragalactic nebulae**. Zwicky, Fritz, 2009. _General Relativity and Gravitation_. `undergrad · paper · origin`. [DOI 10.1007/s10714-008-0707-4](https://doi.org/10.1007/s10714-008-0707-4)
    English translation of Zwicky's 1933 dark-matter paper, with an editorial introduction; the easiest way to read the original argument.
-16. **Cosmic background radiation anisotropies in universes dominated by nonbaryonic dark matter**. Bond, J. R.; Efstathiou, G., 1984. _The Astrophysical Journal Letters_. `research · paper · origin`. [DOI 10.1086/184362](https://doi.org/10.1086/184362)
+16. ⚠️ **Cosmic background radiation anisotropies in universes dominated by nonbaryonic dark matter**. Bond, J. R.; Efstathiou, G., 1984. _The Astrophysical Journal Letters_. `research · paper · origin`. [DOI 10.1086/184362](https://doi.org/10.1086/184362)
    Predicted the pattern of ripples in the microwave background for a cold-dark-matter universe, later confirmed in detail (Shaw 2025).
 17. ✅ **PBS Space Time (YouTube channel)**. O'Dowd, Matt, 2015. _PBS Digital Studios (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/@pbsspacetime)
    Astrophysicist Matt O'Dowd's weekly episodes on relativity, quantum physics and cosmology, unusually deep for a popular channel.

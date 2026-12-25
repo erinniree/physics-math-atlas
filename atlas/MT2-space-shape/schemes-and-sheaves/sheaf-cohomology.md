@@ -42,7 +42,7 @@ Serre's FAC (1955) brought this tool into algebraic geometry and Grothendieck's 
 
 ## SHOULD read/watch
 
-1. 🔒 **The Rising Sea: Foundations of Algebraic Geometry**. Vakil, Ravi, 2025. _Princeton University Press (free drafts online since 2010)_. `grad · textbook · textbook`. [link](https://press.princeton.edu/books/hardcover/9780691268668/the-rising-sea) · ISBN [9780691268668](https://openlibrary.org/isbn/9780691268668)
+1. ⚠️ **The Rising Sea: Foundations of Algebraic Geometry**. Vakil, Ravi, 2025. _Princeton University Press (free drafts online since 2010)_. `grad · textbook · textbook`. [link](https://press.princeton.edu/books/hardcover/9780691268668/the-rising-sea) · ISBN [9780691268668](https://openlibrary.org/isbn/9780691268668)
    The modern standard path into schemes, starting from category theory and sheaves and reaching cohomology, with many exercises and pictures. Its title quotes Grothendieck's image of a rising sea that dissolves hard problems.
 2. **Schemes 1: Introduction**. Borcherds, Richard E., 2020. _Richard E Borcherds (YouTube)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=BX3jiLdehA4)
    First lecture of a free course on schemes, covering sheaves, coherent sheaves and their cohomology, and the comparison between algebraic and analytic geometry.

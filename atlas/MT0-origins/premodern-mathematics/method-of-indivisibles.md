@@ -35,7 +35,7 @@ It was a fast, intuitive way to do integration and an important step toward calc
 
 1. ✅ **MacTutor History of Mathematics: Bonaventura Cavalieri**. O'Connor, John J.; Robertson, Edmund F., 2014. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Cavalieri/)
    Cavalieri's method of indivisibles and his principle for comparing volumes.
-2. ✅ **The History of the Calculus and Its Conceptual Development**. Boyer, Carl B., 1949. _Hafner (Dover reprint 1959)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL33724247W)
+2. ⚠️ **The History of the Calculus and Its Conceptual Development**. Boyer, Carl B., 1949. _Hafner (Dover reprint 1959)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL33724247W)
    The standard intellectual history of calculus, tracing how the ideas of limit, derivative and integral developed from the Greeks to Weierstrass.
 
 ## SHOULD read/watch
@@ -50,7 +50,7 @@ It was a fast, intuitive way to do integration and an important step toward calc
    The standard university history of mathematics, unusually strong on Egypt, China, India and the Islamic world; it works through the actual methods (Egyptian fractions, kuttaka, chakravala, Khayyam's cubics, Fermat's tangents) so the reader can redo them.
 5. **The Historical Development of the Calculus**. Edwards, C. H., Jr., 1979. _Springer_. `undergrad · textbook · textbook`
    Rebuilds calculus from its sources: Greek exhaustion, Cavalieri's indivisibles, Fermat's tangents and maxima, Wallis's infinite product, then Newton and Leibniz and the later rigorous foundations, with the original arguments worked in modern notation.
-6. **The Archimedes Codex**. Netz, Reviel; Noel, William, 2007. _Weidenfeld & Nicolson / Da Capo_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL1886645W) · ISBN [9780297645474](https://openlibrary.org/isbn/9780297645474)
+6. ⚠️ **The Archimedes Codex**. Netz, Reviel; Noel, William, 2007. _Weidenfeld & Nicolson / Da Capo_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL1886645W) · ISBN [9780297645474](https://openlibrary.org/isbn/9780297645474)
    How a reused prayer-book revealed Archimedes' lost Method, in which he weighs slices of solids on an imaginary lever, an early use of indivisibles and infinity; also explains the floating-bodies and lever work.
 7. **Cavalieri's principle in 3D | Solid geometry | High school geometry | Khan Academy**. Khan Academy, 2020. _Khan Academy (YouTube)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=2TDFtCKMoKk)
    A school-level demonstration of Cavalieri's principle: two solids whose slices have equal areas at every height have the same volume.

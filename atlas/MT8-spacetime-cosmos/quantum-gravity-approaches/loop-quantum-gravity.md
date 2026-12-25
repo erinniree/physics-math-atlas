@@ -40,7 +40,7 @@ Built on Ashtekar's 1986 variables and Rovelli-Smolin's loops (1990), it is the 
    Uses closed loops as the basic quantum states of gravity, the founding paper of loop quantum gravity.
 3. **Quantum Gravity**. Rovelli, Carlo, 2004. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL8332051W) · ISBN [9780521715966](https://openlibrary.org/isbn/9780521715966)
    Rovelli's textbook on background-independent quantum gravity, with a strong conceptual first half on what space and time mean.
-4. **Reality Is Not What It Seems: The Journey to Quantum Gravity**. Rovelli, Carlo, 2016. _Allen Lane / Riverhead_. `popular · popular-book · learning`. [link](https://archive.org/details/realityisnotwhat0000rove) · ISBN [9780735213920](https://openlibrary.org/isbn/9780735213920)
+4. ⚠️ **Reality Is Not What It Seems: The Journey to Quantum Gravity**. Rovelli, Carlo, 2016. _Allen Lane / Riverhead_. `popular · popular-book · learning`. [link](https://archive.org/details/realityisnotwhat0000rove) · ISBN [9780735213920](https://openlibrary.org/isbn/9780735213920)
    From Democritus to loop quantum gravity, Rovelli's account of how space and time may be made of quanta.
 
 ## SHOULD read/watch
@@ -49,19 +49,19 @@ Built on Ashtekar's 1986 variables and Rovelli-Smolin's loops (1990), it is the 
    Shows that in loop quantum gravity area and volume come in discrete chunks, a concrete prediction that space is grainy at the Planck scale.
 2. ✅ **Spin Networks and Quantum Gravity**. Rovelli, Carlo; Smolin, Lee, 1995. _Physical Review D_. `research · paper · milestone`. [link](https://arxiv.org/abs/gr-qc/9505006) · [DOI 10.1103/physrevd.52.5743](https://doi.org/10.1103/physrevd.52.5743) · [arXiv:gr-qc/9505006](https://arxiv.org/abs/gr-qc/9505006)
    Introduces spin networks (graphs labelled by spins, an idea of Penrose) as the quantum states of geometry.
-3. **Covariant Loop Quantum Gravity: An Elementary Introduction to Quantum Gravity and Spinfoam Theory**. Rovelli, Carlo; Vidotto, Francesca, 2014. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL21085357W) · ISBN [9781107706910](https://openlibrary.org/isbn/9781107706910)
+3. ⚠️ **Covariant Loop Quantum Gravity: An Elementary Introduction to Quantum Gravity and Spinfoam Theory**. Rovelli, Carlo; Vidotto, Francesca, 2014. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL21085357W) · ISBN [9781107706910](https://openlibrary.org/isbn/9781107706910)
    The modern, shorter route into loop quantum gravity through spin foams.
-4. **A First Course in Loop Quantum Gravity**. Gambini, Rodolfo; Pullin, Jorge, 2011. _Oxford University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL16571847W) · ISBN [9781299559332](https://openlibrary.org/isbn/9781299559332)
+4. ⚠️ **A First Course in Loop Quantum Gravity**. Gambini, Rodolfo; Pullin, Jorge, 2011. _Oxford University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL16571847W) · ISBN [9781299559332](https://openlibrary.org/isbn/9781299559332)
    An undergraduate-level introduction to loop quantum gravity.
 5. ✅ **Background Independent Quantum Gravity: A Status Report**. Ashtekar, Abhay; Lewandowski, Jerzy, 2004. _Classical and Quantum Gravity_. `research · survey · survey`. [link](https://arxiv.org/abs/gr-qc/0404018) · [DOI 10.1088/0264-9381/21/15/r01](https://doi.org/10.1088/0264-9381/21/15/r01) · [arXiv:gr-qc/0404018](https://arxiv.org/abs/gr-qc/0404018)
    The standard technical status report on loop quantum gravity.
 6. ✅ **Loop Quantum Gravity**. Rovelli, Carlo, 1998. _Living Reviews in Relativity_. `grad · survey · survey`. [link](https://arxiv.org/abs/gr-qc/9710008) · [DOI 10.12942/lrr-1998-1](https://doi.org/10.12942/lrr-1998-1) · [arXiv:gr-qc/9710008](https://arxiv.org/abs/gr-qc/9710008)
    Accessible review of loop quantum gravity by one of its founders.
-7. **Modern Canonical Quantum General Relativity**. Thiemann, Thomas, 2007. _Cambridge University Press_. `research · textbook · textbook`. [link](https://openlibrary.org/works/OL8332151W) · ISBN [9780521741873](https://openlibrary.org/isbn/9780521741873)
+7. ⚠️ **Modern Canonical Quantum General Relativity**. Thiemann, Thomas, 2007. _Cambridge University Press_. `research · textbook · textbook`. [link](https://openlibrary.org/works/OL8332151W) · ISBN [9780521741873](https://openlibrary.org/isbn/9780521741873)
    The mathematically rigorous reference on canonical loop quantum gravity.
-8. **Gauge Fields, Knots and Gravity**. Baez, John; Muniain, Javier, 1994. _World Scientific_. `undergrad · textbook · learning`. [link](https://archive.org/details/gaugefieldsknots0000baez) · ISBN [9789810217297](https://openlibrary.org/isbn/9789810217297)
+8. ✅ **Gauge Fields, Knots and Gravity**. Baez, John; Muniain, Javier, 1994. _World Scientific_. `undergrad · textbook · learning`. [link](https://archive.org/details/gaugefieldsknots0000baez) · ISBN [9789810217297](https://openlibrary.org/isbn/9789810217297)
    A friendly introduction to the geometry of gauge fields, knot invariants and the loop approach to gravity, aimed at strong undergraduates.
-9. **Three Roads to Quantum Gravity**. Smolin, Lee, 2001. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/threeroadstoquan0000smol) · ISBN [9780465078363](https://openlibrary.org/isbn/9780465078363)
+9. ✅ **Three Roads to Quantum Gravity**. Smolin, Lee, 2001. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/threeroadstoquan0000smol) · ISBN [9780465078363](https://openlibrary.org/isbn/9780465078363)
    Short popular map of the three routes to quantum gravity: strings, loops, and black hole thermodynamics/holography.
 
 ---

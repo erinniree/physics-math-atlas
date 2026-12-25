@@ -46,7 +46,7 @@ It links logic, homotopy theory (the study of shapes up to deformation) and comp
    Gives a version of type theory in which the univalence axiom is no longer an assumption but something a computer can actually compute with, making homotopy type theory fully constructive.
 4. ✅ **Higher Topos Theory (Annals of Mathematics Studies 170)**. Lurie, Jacob, 2009. _Princeton University Press_. `research · book · origin`. [link](https://math.mit.edu/~lurie/papers/higher.pdf) · [DOI 10.1515/9781400830558](https://doi.org/10.1515/9781400830558) · [arXiv:math/0608040](https://arxiv.org/abs/math/0608040) · ISBN [9780691140490](https://openlibrary.org/isbn/9780691140490)
    Lurie's foundations of infinity-categories, now a working language of homotopy theory and algebraic geometry (Breakthrough 2015).
-5. **Will Computers Redefine the Roots of Math?**. Kevin Hartnett, 2015. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/will-computers-redefine-the-roots-of-math-20150519/)
+5. ⚠️ **Will Computers Redefine the Roots of Math?**. Kevin Hartnett, 2015. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/will-computers-redefine-the-roots-of-math-20150519/)
    A popular account of Voevodsky's univalent foundations and the hope that proof assistants can check all of mathematics.
 
 ---

@@ -48,7 +48,7 @@ They are the leading candidates for new axioms beyond ZFC: they measure the cons
    A set theorist explains large cardinal axioms, assumptions about enormous infinities that the usual axioms cannot prove exist, and why they are used to measure the strength of theories.
 6. **How To Count Past Infinity**. Michael Stevens, 2016. _Vsauce (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=SrU9YDoXE88)
    A popular tour of ordinal and cardinal numbers, from omega upward to inaccessible cardinals, the first of the large cardinals.
-7. **To Settle Infinity Dispute, a New Law of Logic**. Wolchover, Natalie, 2013. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/to-settle-infinity-question-a-new-law-of-mathematics-20131126/)
+7. ⚠️ **To Settle Infinity Dispute, a New Law of Logic**. Wolchover, Natalie, 2013. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/to-settle-infinity-question-a-new-law-of-mathematics-20131126/)
    A popular report on the debate among set theorists over which new axioms, such as large cardinals or forcing axioms, should decide the continuum hypothesis.
 8. **Infinity and the Mind: The Science and Philosophy of the Infinite**. Rucker, Rudy, 1982. _Birkhäuser (later Princeton University Press)_. `popular · popular-book · learning`
    A popular classic on the mathematics and philosophy of infinity, from Cantor's transfinite numbers to large cardinals and the continuum problem.

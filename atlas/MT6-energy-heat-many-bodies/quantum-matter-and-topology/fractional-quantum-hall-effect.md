@@ -41,9 +41,9 @@ The 1982 discovery and 1983 theory (Nobel 1998) showed that interacting electron
 
 ## SHOULD read/watch
 
-1. **Modern Condensed Matter Physics**. Girvin, Steven M.; Yang, Kun, 2019. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9781107137394) · ISBN [9781107137394](https://openlibrary.org/isbn/9781107137394)
+1. ⚠️ **Modern Condensed Matter Physics**. Girvin, Steven M.; Yang, Kun, 2019. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9781107137394) · ISBN [9781107137394](https://openlibrary.org/isbn/9781107137394)
    A modern graduate text that puts topology, Berry phases and quantum Hall physics alongside the classic topics.
-2. **Quantum Field Theory of Many-Body Systems**. Wen, Xiao-Gang, 2004. _Oxford University Press_. `research · textbook · textbook`. [link](https://openlibrary.org/isbn/9780198530947) · ISBN [9780198530947](https://openlibrary.org/isbn/9780198530947)
+2. ⚠️ **Quantum Field Theory of Many-Body Systems**. Wen, Xiao-Gang, 2004. _Oxford University Press_. `research · textbook · textbook`. [link](https://openlibrary.org/isbn/9780198530947) · ISBN [9780198530947](https://openlibrary.org/isbn/9780198530947)
    From the inventor of topological order: a field-theory text that goes from basics to topological and string-net order.
 3. **A Different Universe: Reinventing Physics from the Bottom Down**. Laughlin, Robert B., 2005. _Basic Books_. `popular · popular-book · learning`. [link](https://openlibrary.org/isbn/9780465038282) · ISBN [9780465038282](https://openlibrary.org/isbn/9780465038282)
    A Nobel laureate argues for a non-specialist audience that the most important laws of nature emerge from collective organization, not from the smallest parts.
@@ -54,7 +54,7 @@ The 1982 discovery and 1983 theory (Nobel 1998) showed that interacting electron
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **Field Theories of Condensed Matter Physics**. Fradkin, Eduardo, 2013. _Cambridge University Press (2nd ed.)_. `research · textbook · textbook`. [link](https://openlibrary.org/isbn/9780521764445) · ISBN [9780521764445](https://openlibrary.org/isbn/9780521764445)
+- ⚠️ **Field Theories of Condensed Matter Physics**. Fradkin, Eduardo, 2013. _Cambridge University Press (2nd ed.)_. `research · textbook · textbook`. [link](https://openlibrary.org/isbn/9780521764445) · ISBN [9780521764445](https://openlibrary.org/isbn/9780521764445)
 
 </details>
 

@@ -36,7 +36,7 @@ Birkhoff's 1935 paper turned 'algebra' itself into an object of study, a step to
 
 ## SHOULD read/watch
 
-1. **Basic Algebra I and II**. Jacobson, Nathan, 1974. _W. H. Freeman (Dover reprint)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL3290144W) · ISBN [9780716714804](https://openlibrary.org/isbn/9780716714804)
+1. ⚠️ **Basic Algebra I and II**. Jacobson, Nathan, 1974. _W. H. Freeman (Dover reprint)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL3290144W) · ISBN [9780716714804](https://openlibrary.org/isbn/9780716714804)
    Jacobson's two-volume graduate course, strong on rings, modules and non-commutative algebra.
 2. ✅ **A Course in Universal Algebra**. Burris, Stanley; Sankappanavar, H. P., 1981. _Springer (free Millennium edition online)_. `undergrad · textbook · textbook`. [link](https://www.math.uwaterloo.ca/~snburris/htdocs/ualg.html)
    The standard free textbook on universal algebra: algebras of any signature, subalgebras, congruences, varieties and Birkhoff's HSP theorem.

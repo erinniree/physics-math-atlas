@@ -31,14 +31,14 @@ Stated by Riemann in 1851 with a proof that relied on the then-unjustified Diric
 
 1. **Grundlagen für eine allgemeine Theorie der Functionen einer veränderlichen complexen Grösse (Inauguraldissertation)**. Riemann, Bernhard, 1851. _Göttingen (Wilkins transcription, Trinity College Dublin)_. `grad · historical-text · origin`. [link](https://www.maths.tcd.ie/pub/HistMath/People/Riemann/Papers.html)
    Riemann's doctoral thesis treats complex functions geometrically, as conformal (angle-preserving) maps governed by the Cauchy-Riemann equations, introduces what became Riemann surfaces and states the Riemann mapping theorem. It turned complex analysis into a geometric subject.
-2. **Complex Analysis**. Ahlfors, Lars V., 1953. _McGraw-Hill_. `grad · textbook · textbook`. [link](https://archive.org/details/complexanalysisi0000ahlf_v7n1) · ISBN [9780070006577](https://openlibrary.org/isbn/9780070006577)
+2. ✅ **Complex Analysis**. Ahlfors, Lars V., 1953. _McGraw-Hill_. `grad · textbook · textbook`. [link](https://archive.org/details/complexanalysisi0000ahlf_v7n1) · ISBN [9780070006577](https://openlibrary.org/isbn/9780070006577)
    The classic graduate text by the first Fields medallist: Cauchy's theorem in its general topological form, conformal mapping, the Riemann mapping theorem and analytic continuation, written with great economy.
 
 ## SHOULD read/watch
 
-1. **Complex Analysis (Princeton Lectures in Analysis II)**. Stein, Elias M.; Shakarchi, Rami, 2003. _Princeton University Press_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A1020.30001) · ISBN [9780691113852](https://openlibrary.org/isbn/9780691113852)
+1. 🔒 **Complex Analysis (Princeton Lectures in Analysis II)**. Stein, Elias M.; Shakarchi, Rami, 2003. _Princeton University Press_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A1020.30001) · ISBN [9780691113852](https://openlibrary.org/isbn/9780691113852)
    Modern undergraduate complex analysis with strong links to Fourier analysis and number theory (the zeta function, the prime number theorem, elliptic functions); volume 2 of the Princeton Lectures.
-2. **Visual Complex Analysis**. Needham, Tristan, 1997. _Clarendon Press, Oxford_. `undergrad · textbook · learning`. [link](https://zbmath.org/?q=an%3A0893.30001) · ISBN [9780198534471](https://openlibrary.org/isbn/9780198534471)
+2. 🔒 **Visual Complex Analysis**. Needham, Tristan, 1997. _Clarendon Press, Oxford_. `undergrad · textbook · learning`. [link](https://zbmath.org/?q=an%3A0893.30001) · ISBN [9780198534471](https://openlibrary.org/isbn/9780198534471)
    Explains complex analysis almost entirely through pictures and geometric arguments in the spirit of Newton; the best book for building intuition about why complex functions behave as they do.
 
 ---

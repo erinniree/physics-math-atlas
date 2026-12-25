@@ -102,15 +102,15 @@ It ended centuries of paradoxes by making probability a branch of measure theory
    Random quantities depending on many independent pieces are nearly constant: Talagrand's concentration inequalities.
 13. ✅ **6.042J Mathematics for Computer Science (Fall 2010)**. Leighton, Tom; Dijk, Marten van, 2010. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/)
    An introduction to proofs, counting, number theory, graphs and discrete probability, with a free textbook. A friendly route into proof-based mathematics for people coming from computing.
-14. **An Introduction to Probability Theory and Its Applications, Vol. 1**. Feller, William, 1950. _Wiley_. `undergrad · textbook · textbook`. [link](https://archive.org/details/introductiontopr0001fell_edi2) · ISBN [9780471257097](https://openlibrary.org/isbn/9780471257097)
+14. ⚠️ **An Introduction to Probability Theory and Its Applications, Vol. 1**. Feller, William, 1950. _Wiley_. `undergrad · textbook · textbook`. [link](https://archive.org/details/introductiontopr0001fell_edi2) · ISBN [9780471257097](https://openlibrary.org/isbn/9780471257097)
    The classic that made probability a mainstream mathematical subject, rich in random walks and surprising examples.
 15. ✅ **3Blue1Brown: all lesson topics (website index)**. Sanderson, Grant, 2015. _3blue1brown.com_. `intro · video · learning`. [link](https://www.3blue1brown.com/topics)
    Index of all 3Blue1Brown lessons grouped by topic, including standalone classics on the Fourier transform, the Riemann zeta function, group theory and quantum mechanics.
 16. 🔗 **Khan Academy: Math and Physics**. Khan, Salman, 2008. _Khan Academy_. `intro · course · learning`. [link](https://www.khanacademy.org/math)
    Free practice and short videos from arithmetic through multivariable calculus and linear algebra, with physics courses; the standard remedial path.
-17. **The Joy of x: A Guided Tour of Math, from One to Infinity**. Strogatz, Steven, 2012. _Houghton Mifflin Harcourt_. `popular · popular-book · learning`. [link](https://archive.org/details/joyofxguidedtour0000stro) · ISBN [9780547517650](https://openlibrary.org/isbn/9780547517650)
+17. ⚠️ **The Joy of x: A Guided Tour of Math, from One to Infinity**. Strogatz, Steven, 2012. _Houghton Mifflin Harcourt_. `popular · popular-book · learning`. [link](https://archive.org/details/joyofxguidedtour0000stro) · ISBN [9780547517650](https://openlibrary.org/isbn/9780547517650)
    Short chapters, from the author's New York Times series, walking from counting to calculus, group theory and infinity.
-18. **Encyclopedia of Mathematics (online edition)**. Hazewinkel, Michiel, 2002. _Springer / European Mathematical Society_. `grad · encyclopedia · survey`. [link](https://encyclopediaofmath.org/)
+18. ⚠️ **Encyclopedia of Mathematics (online edition)**. Hazewinkel, Michiel, 2002. _Springer / European Mathematical Society_. `grad · encyclopedia · survey`. [link](https://encyclopediaofmath.org/)
    An open wiki version of the 10-volume Encyclopaedia of Mathematics (Soviet original, English edition ed. Hazewinkel), with over 8,000 entries checked by experts.
 19. ✅ **6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)**. Tsitsiklis, John, 2010. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/)
    John Tsitsiklis's clear video lectures on probability, random processes and inference, following the Bertsekas-Tsitsiklis textbook.
@@ -122,7 +122,7 @@ It ended centuries of paradoxes by making probability a branch of measure theory
 <details><summary>Also worth a look (COULD)</summary>
 
 - 🔗 **The Abel Prize (laureates and prize citations)**. Norwegian Academy of Science and Letters, 2003. _abelprize.no_. `popular · dataset · survey`. [link](https://abelprize.no/)
-- **How Not to Be Wrong: The Power of Mathematical Thinking**. Ellenberg, Jordan, 2014. _Penguin Press_. `popular · popular-book · learning`. [link](https://archive.org/details/hownottobewrongp0000elle_e9m3) · ISBN [9780143127536](https://openlibrary.org/isbn/9780143127536)
+- ⚠️ **How Not to Be Wrong: The Power of Mathematical Thinking**. Ellenberg, Jordan, 2014. _Penguin Press_. `popular · popular-book · learning`. [link](https://archive.org/details/hownottobewrongp0000elle_e9m3) · ISBN [9780143127536](https://openlibrary.org/isbn/9780143127536)
 - ✅ **What's new (Terence Tao's research blog)**. Tao, Terence, 2007. _WordPress_. `research · lecture-notes · learning`. [link](https://terrytao.wordpress.com/)
 
 </details>

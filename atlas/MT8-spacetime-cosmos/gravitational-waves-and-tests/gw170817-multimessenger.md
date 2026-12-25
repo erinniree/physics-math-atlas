@@ -38,7 +38,7 @@ One event showed that gravitational waves travel at the speed of light (ruling o
 
 ## SHOULD read/watch
 
-1. **Gravitational Waves and Gamma-Rays from a Binary Neutron Star Merger: GW170817 and GRB 170817A**. Abbott, B. P.; LIGO, Virgo, Fermi GBM and INTEGRAL, 2017. _Astrophysical Journal Letters 848, L13_. `research · paper · milestone`. [DOI 10.3847/2041-8213/aa920c](https://doi.org/10.3847/2041-8213/aa920c)
+1. ⚠️ **Gravitational Waves and Gamma-Rays from a Binary Neutron Star Merger: GW170817 and GRB 170817A**. Abbott, B. P.; LIGO, Virgo, Fermi GBM and INTEGRAL, 2017. _Astrophysical Journal Letters 848, L13_. `research · paper · milestone`. [DOI 10.3847/2041-8213/aa920c](https://doi.org/10.3847/2041-8213/aa920c)
    Gamma rays arrived 1.7 seconds after gravitational waves that had travelled 130 million light-years, showing gravity and light move at the same speed to about one part in a million billion and ruling out many alternative theories.
 2. ✅ **Gravitational Waves, Volume 1: Theory and Experiments**. Maggiore, Michele, 2008. _Oxford University Press_. `grad · textbook · textbook`. [DOI 10.1093/acprof:oso/9780198570745.001.0001](https://doi.org/10.1093/acprof:oso/9780198570745.001.0001)
    The standard graduate text on gravitational waves: how they are produced, propagate and are detected.

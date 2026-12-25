@@ -49,12 +49,12 @@ It was the first attempt to derive the second law from mechanics, and its object
    Notes on how macroscopic irreversible behaviour emerges: Brownian motion and the Langevin and Fokker-Planck equations, the Boltzmann equation and H-theorem, and the derivation of fluid equations.
 6. ✅ **8.333 Statistical Mechanics I: Statistical Mechanics of Particles (Fall 2013)**. Kardar, Mehran, 2013. _MIT OpenCourseWare_. `grad · course · learning`. [link](https://ocw.mit.edu/courses/8-333-statistical-mechanics-i-statistical-mechanics-of-particles-fall-2013/)
    Full MIT graduate course with video lectures, notes, problem sets and exams: thermodynamics, probability, kinetic theory, classical and quantum statistical mechanics.
-7. **Statistical Mechanics**. Huang, Kerson, 1963. _Wiley (2nd ed. 1987)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL1855408W) · ISBN [9780471859130](https://openlibrary.org/isbn/9780471859130)
+7. ⚠️ **Statistical Mechanics**. Huang, Kerson, 1963. _Wiley (2nd ed. 1987)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL1855408W) · ISBN [9780471859130](https://openlibrary.org/isbn/9780471859130)
    Classic graduate text with strong treatment of kinetic theory, the Boltzmann equation and quantum statistical mechanics.
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **Ludwig Boltzmann: The Man Who Trusted Atoms**. Cercignani, Carlo, 1998. _Oxford University Press_. `undergrad · popular-book · survey`. [link](https://archive.org/details/ludwigboltzmannm0000cerc) · ISBN [9780198501541](https://openlibrary.org/isbn/9780198501541)
+- ⚠️ **Ludwig Boltzmann: The Man Who Trusted Atoms**. Cercignani, Carlo, 1998. _Oxford University Press_. `undergrad · popular-book · survey`. [link](https://archive.org/details/ludwigboltzmannm0000cerc) · ISBN [9780198501541](https://openlibrary.org/isbn/9780198501541)
 
 </details>
 

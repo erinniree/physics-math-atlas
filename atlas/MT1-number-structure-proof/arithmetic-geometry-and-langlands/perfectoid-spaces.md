@@ -42,9 +42,9 @@ They solved long-standing problems (cases of the weight-monodromy conjecture, Ga
    Turns the local Langlands correspondence for p-adic groups into a geometric Langlands-type statement on the Fargues-Fontaine curve, using perfectoid geometry; a bridge between the arithmetic and geometric programmes.
 2. ✅ **On torsion in the cohomology of locally symmetric varieties**. Scholze, Peter, 2015. _Annals of Mathematics_. `research · paper · milestone`. [DOI 10.4007/annals.2015.182.3.3](https://doi.org/10.4007/annals.2015.182.3.3)
    Uses perfectoid methods to attach Galois representations to torsion classes, a major new input into modularity beyond the classical setting.
-3. **Proof Assistant Makes Jump to Big-League Math**. Kevin Hartnett, 2021. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/lean-computer-program-confirms-peter-scholze-proof-20210728/)
+3. ⚠️ **Proof Assistant Makes Jump to Big-League Math**. Kevin Hartnett, 2021. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/lean-computer-program-confirms-peter-scholze-proof-20210728/)
    How the Lean proof assistant community checked a hard theorem of Peter Scholze, a milestone for machine-verified research mathematics.
-4. **The Oracle of Arithmetic**. Erica Klarreich, 2016. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/peter-scholze-and-the-future-of-arithmetic-geometry-20160628/)
+4. ⚠️ **The Oracle of Arithmetic**. Erica Klarreich, 2016. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/peter-scholze-and-the-future-of-arithmetic-geometry-20160628/)
    Profile of Peter Scholze that explains perfectoid spaces in plain terms: a way to move problems between p-adic numbers and simpler characteristic-p worlds.
 
 <details><summary>Also worth a look (COULD)</summary>

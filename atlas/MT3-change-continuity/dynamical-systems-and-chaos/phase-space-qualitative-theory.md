@@ -41,7 +41,7 @@ Poincaré's change of viewpoint from formulas to pictures is the foundation of a
 
 ## SHOULD read/watch
 
-1. **Ordinary Differential Equations**. Arnold, Vladimir I., 1973. _MIT Press (trans. R. A. Silverman; Russian 1971)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0296.34001)
+1. 🔒 **Ordinary Differential Equations**. Arnold, Vladimir I., 1973. _MIT Press (trans. R. A. Silverman; Russian 1971)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0296.34001)
    A famously geometric introduction to ODEs: phase spaces, vector fields and flows, existence and uniqueness, linear systems and stability, all with pictures and physical intuition.
 2. **Differential Equations, Dynamical Systems, and Linear Algebra**. Hirsch, Morris W.; Smale, Stephen, 1974. _Academic Press (3rd ed. with Devaney, 2013)_. `undergrad · textbook · textbook`
    The text that taught a generation the modern dynamical-systems view of ODEs: linear systems, stability, Lyapunov functions and the qualitative picture, later extended to chaos.

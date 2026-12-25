@@ -31,7 +31,7 @@ Feigenbaum showed chaos has precise, predictable laws, explained by the renormal
 
 1. ✅ **Quantitative universality for a class of nonlinear transformations**. Feigenbaum, Mitchell J., 1978. _Journal of Statistical Physics 19_. `research · paper · origin`. [DOI 10.1007/bf01020332](https://doi.org/10.1007/bf01020332)
    Feigenbaum discovered that period-doubling cascades in completely different systems approach chaos at the same geometric rate (about 4.669), a universal constant explained by a renormalization argument borrowed from physics.
-2. **Chaos: Making a New Science**. Gleick, James, 1987. _Viking_. `popular · popular-book · learning`. [link](https://archive.org/details/ChaosMakingaNewScienceGleick1988)
+2. 🔗 **Chaos: Making a New Science**. Gleick, James, 1987. _Viking_. `popular · popular-book · learning`. [link](https://archive.org/details/ChaosMakingaNewScienceGleick1988)
    The bestseller that introduced the public to chaos: Lorenz's butterfly, strange attractors, turbulence and the end of the clockwork picture of Newtonian determinism.
 
 ## SHOULD read/watch

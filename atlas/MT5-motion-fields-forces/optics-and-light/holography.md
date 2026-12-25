@@ -32,14 +32,14 @@ Invented by Gabor in 1948 (Nobel 1971) to improve electron microscopes, holograp
 
 1. ✅ **A New Microscopic Principle**. Gabor, Dennis, 1948. _Nature_. `research · paper · origin`. [DOI 10.1038/161777a0](https://doi.org/10.1038/161777a0)
    Gabor invents holography: record both the brightness and the phase of light by interfering it with a reference wave, then rebuild the full 3D wave. Nobel Prize 1971.
-2. **Introduction to Fourier Optics (3rd ed.)**. Goodman, Joseph W., 2005. _Roberts and Company_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL3008985W)
+2. ⚠️ **Introduction to Fourier Optics (3rd ed.)**. Goodman, Joseph W., 2005. _Roberts and Company_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL3008985W)
    Treats lenses and diffraction as Fourier transforms; the standard text for imaging, holography and optical signal processing.
 
 ## SHOULD read/watch
 
 1. ✅ **Reconstructed Wavefronts and Communication Theory**. Leith, Emmett N.; Upatnieks, Juris, 1962. _Journal of the Optical Society of America_. `research · paper · milestone`. [DOI 10.1364/josa.52.001123](https://doi.org/10.1364/josa.52.001123)
    Off-axis holography with a reference beam at an angle, which with the laser made sharp 3D holograms practical.
-2. **Optics (5th ed.)**. Hecht, Eugene, 2017. _Pearson_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL29783W) · ISBN [9780201028355](https://openlibrary.org/isbn/9780201028355)
+2. ⚠️ **Optics (5th ed.)**. Hecht, Eugene, 2017. _Pearson_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL29783W) · ISBN [9780201028355](https://openlibrary.org/isbn/9780201028355)
    The standard undergraduate optics textbook: rays, lenses, waves, interference, diffraction, polarisation and lasers, richly illustrated with history.
 3. ✅ **Laser Beams and Resonators**. Kogelnik, H.; Li, T., 1966. _Applied Optics_. `grad · survey · survey`. [DOI 10.1364/ao.5.001550](https://doi.org/10.1364/ao.5.001550)
    Classic review of Gaussian laser beams and optical cavities, the working language of laser optics.

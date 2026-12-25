@@ -55,7 +55,7 @@ These conjectures drove the creation of schemes, étale cohomology and motives. 
    Dwork proves the first Weil conjecture (rationality of the zeta function) using p-adic analysis, before Grothendieck's cohomological proof.
 3. **La conjecture de Weil: II**. Deligne, Pierre, 1980. _Publications Mathématiques de l'IHÉS 52, 137-252_. `research · paper · milestone`
    Extends Deligne's 1974 theorem to a general theory of weights for sheaves, with many applications in number theory and representation theory.
-4. 🔒 **Commentary on 'Numbers of solutions of equations in finite fields' by André Weil**. Goresky, Mark, 2018. _Bulletin of the American Mathematical Society_. `grad · survey · survey`. [link](https://www.ams.org/journals/bull/0000-000-00/S0273-0979-2018-01617-0/S0273-0979-2018-01617-0.pdf)
+4. ⚠️ **Commentary on 'Numbers of solutions of equations in finite fields' by André Weil**. Goresky, Mark, 2018. _Bulletin of the American Mathematical Society_. `grad · survey · survey`. [link](https://www.ams.org/journals/bull/0000-000-00/S0273-0979-2018-01617-0/S0273-0979-2018-01617-0.pdf)
    A modern guided reading of Weil's 1949 paper, reprinted with commentary explaining what Weil computed and how it led to his conjectures.
 5. ✅ **Zeroes of zeta functions and symmetry**. Katz, Nicholas M.; Sarnak, Peter, 1999. _Bulletin of the American Mathematical Society_. `grad · survey · survey`. [DOI 10.1090/s0273-0979-99-00766-1](https://doi.org/10.1090/s0273-0979-99-00766-1)
    Survey of the evidence that zeros of whole families of L-functions behave like eigenvalues of random matrices, explained through the function-field analogue where it can be proved.

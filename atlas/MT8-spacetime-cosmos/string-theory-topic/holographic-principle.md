@@ -40,11 +40,11 @@ Proposed by 't Hooft (1993) and Susskind (1995), it was radical: it says our thr
 
 1. ✅ **Anti de Sitter space and holography**. Witten, Edward, 1998. _Advances in Theoretical and Mathematical Physics_. `research · paper · origin`. [DOI 10.4310/atmp.1998.v2.n2.a2](https://doi.org/10.4310/atmp.1998.v2.n2.a2) · [arXiv:hep-th/9802150](https://arxiv.org/abs/hep-th/9802150)
    Independently states the AdS/CFT dictionary and explains why the correspondence is 'holographic': the boundary theory encodes everything in the interior. It also links black holes in the interior to heat in the boundary theory.
-2. **The Black Hole War: My Battle with Stephen Hawking to Make the World Safe for Quantum Mechanics**. Susskind, Leonard, 2008. _Little, Brown_. `popular · popular-book · learning`. [link](https://archive.org/details/blackholewarmyba0000suss) · ISBN [9780316016407](https://openlibrary.org/isbn/9780316016407)
+2. ⚠️ **The Black Hole War: My Battle with Stephen Hawking to Make the World Safe for Quantum Mechanics**. Susskind, Leonard, 2008. _Little, Brown_. `popular · popular-book · learning`. [link](https://archive.org/details/blackholewarmyba0000suss) · ISBN [9780316016407](https://openlibrary.org/isbn/9780316016407)
    Susskind's account of the information paradox, black-hole entropy and holography, the background to ER=EPR.
 3. ✅ **Lectures on the Infrared Structure of Gravity and Gauge Theory**. Strominger, Andrew, 2018. _Princeton University Press / arXiv_. `grad · lecture-notes · learning`. [link](https://arxiv.org/abs/1703.05448) · [arXiv:1703.05448](https://arxiv.org/abs/1703.05448)
    Links three ideas (soft particles, symmetries at infinity and memory effects) into a triangle, the basis of celestial holography for flat spacetime.
-4. **Three Roads to Quantum Gravity**. Smolin, Lee, 2001. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/threeroadstoquan0000smol) · ISBN [9780465078363](https://openlibrary.org/isbn/9780465078363)
+4. ✅ **Three Roads to Quantum Gravity**. Smolin, Lee, 2001. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/threeroadstoquan0000smol) · ISBN [9780465078363](https://openlibrary.org/isbn/9780465078363)
    Short popular map of the three routes to quantum gravity: strings, loops, and black hole thermodynamics/holography.
 
 ---

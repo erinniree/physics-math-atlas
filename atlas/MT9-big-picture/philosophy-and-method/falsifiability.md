@@ -40,7 +40,7 @@ It is the most widely quoted criterion for what counts as science and is used, f
    Argues a physical theory is a mathematical system for organising laws and that no single experiment can refute an isolated hypothesis (the Duhem thesis).
 3. ✅ **Two Dogmas of Empiricism**. Quine, Willard Van Orman, 1951. _The Philosophical Review 60(1)_. `undergrad · paper · critique`. [DOI 10.2307/2181906](https://doi.org/10.2307/2181906)
    Argues that theories face experience as a whole web, so no single experiment refutes a single hypothesis (the Duhem-Quine thesis), a key challenge to simple falsificationism.
-4. **Not Even Wrong: The Failure of String Theory and the Search for Unity in Physical Law**. Woit, Peter, 2006. _Jonathan Cape / Basic Books_. `popular · popular-book · critique`. [link](https://archive.org/details/notevenwrongfail00woit) · ISBN [9780465092758](https://openlibrary.org/isbn/9780465092758)
+4. ✅ **Not Even Wrong: The Failure of String Theory and the Search for Unity in Physical Law**. Woit, Peter, 2006. _Jonathan Cape / Basic Books_. `popular · popular-book · critique`. [link](https://archive.org/details/notevenwrongfail00woit) · ISBN [9780465092758](https://openlibrary.org/isbn/9780465092758)
    A critique of string theory as untestable, with a history of the Standard Model and a plea for other approaches.
 5. ✅ **Karl Popper**. Thornton, Stephen, 1997. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/popper/)
    Survey of Popper's falsificationism, the demarcation problem and its critics.

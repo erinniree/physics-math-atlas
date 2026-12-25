@@ -65,9 +65,9 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
-| 1 | [But what is a Fourier series? From heat flow to drawing with circles (Differential Equations, chapter 4)](https://3blue1brown.com/lessons/fourier-series) — Sanderson | 2019 | popular | video | [Fourier analysis (series and transform)](fourier-analysis.md) |
+| 1 | ⚠️ [But what is a Fourier series? From heat flow to drawing with circles (Differential Equations, chapter 4)](https://3blue1brown.com/lessons/fourier-series) — Sanderson | 2019 | popular | video | [Fourier analysis (series and transform)](fourier-analysis.md) |
 | 2 | ✅ [Théorie analytique de la chaleur](https://archive.org/details/thorieanalytiqu00fourgoog) — Fourier | 1822 | undergrad | historical-text | [Fourier analysis (series and transform)](fourier-analysis.md) |
-| 3 | [Fourier Analysis: An Introduction (Princeton Lectures in Analysis I)](https://zbmath.org/?q=an%3A1026.42001) — Stein and Shakarchi | 2003 | undergrad | textbook | [Fourier analysis (series and transform)](fourier-analysis.md) |
+| 3 | 🔒 [Fourier Analysis: An Introduction (Princeton Lectures in Analysis I)](https://zbmath.org/?q=an%3A1026.42001) — Stein and Shakarchi | 2003 | undergrad | textbook | [Fourier analysis (series and transform)](fourier-analysis.md) |
 | 4 | [Ten Lectures on Wavelets](https://openlibrary.org/works/OL4285930W) — Daubechies | 1992 | grad | textbook | [Wavelets](wavelets.md) |
 | 5 | ✅ [On the existence of certain singular integrals](https://doi.org/10.1007/BF02392130) — Calderón and Zygmund | 1952 | research | paper | [Singular integrals and Calderón-Zygmund theory](singular-integrals.md) |
 | 6 | ✅ [On convergence and growth of partial sums of Fourier series](https://doi.org/10.1007/BF02392815) — Carleson | 1966 | research | paper | [Carleson's theorem (almost-everywhere convergence of Fourier series)](carleson-theorem.md) |

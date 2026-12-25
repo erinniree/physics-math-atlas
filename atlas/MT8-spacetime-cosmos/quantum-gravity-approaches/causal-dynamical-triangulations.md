@@ -34,7 +34,7 @@ Ambjorn, Jurkiewicz and Loll found in 2004 that a large-scale four-dimensional u
 
 ## SHOULD read/watch
 
-1. **Quantum Gravity**. Kiefer, Claus, 2004. _Oxford University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL13630043W) · ISBN [9780199212521](https://openlibrary.org/isbn/9780199212521)
+1. ⚠️ **Quantum Gravity**. Kiefer, Claus, 2004. _Oxford University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL13630043W) · ISBN [9780199212521](https://openlibrary.org/isbn/9780199212521)
    A balanced survey textbook of all approaches to quantum gravity, strong on quantum cosmology and the problem of time.
 2. **The Digital Quest for Quantum Gravity**. Quanta Magazine, 2023. _YouTube (Quanta Magazine)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=A7NTNkYPr9Q)
    Quanta video on building spacetime from tiny triangles (causal dynamical triangulations) and seeing a 4D universe emerge.

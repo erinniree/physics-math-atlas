@@ -34,9 +34,9 @@ CPA raised laser peak power by many orders of magnitude, enabling eye surgery, p
 
 ## SHOULD read/watch
 
-1. **The Nobel Prize in Physics 2018 - Popular science background: Tools made of light**. Royal Swedish Academy of Sciences, 2018. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2018/popular-information/)
+1. ⚠️ **The Nobel Prize in Physics 2018 - Popular science background: Tools made of light**. Royal Swedish Academy of Sciences, 2018. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2018/popular-information/)
    Explains Strickland and Mourou's chirped pulse amplification (stretch, amplify, compress) for ultra-short intense laser pulses, plus Ashkin's optical tweezers.
-2. **The Nobel Prize in Physics 2023 - Popular science background (attosecond pulses)**. Royal Swedish Academy of Sciences, 2023. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2023/popular-information/)
+2. ⚠️ **The Nobel Prize in Physics 2023 - Popular science background (attosecond pulses)**. Royal Swedish Academy of Sciences, 2023. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2023/popular-information/)
    Explains how high-harmonic generation in gases yields attosecond light pulses that can film electron motion (Agostini, Krausz, L'Huillier).
 
 ---

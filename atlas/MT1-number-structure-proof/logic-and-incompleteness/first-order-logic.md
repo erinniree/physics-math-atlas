@@ -38,7 +38,7 @@ First-order logic hits a sweet spot: it is expressive enough for all of mathemat
 
 1. 🔗 **Begriffsschrift, eine der arithmetischen nachgebildete Formelsprache des reinen Denkens**. Frege, Gottlob, 1879. _Louis Nebert, Halle (English in vanheijenoort1967)_. `research · historical-text · origin`. [link](https://gdz.sub.uni-goettingen.de/download/pdf/PPN538957069/PPN538957069.pdf)
    Frege invents modern logic: quantifiers ("for all", "there exists"), variables and a precise proof system. Often called the most important single work in logic since Aristotle.
-2. **A Mathematical Introduction to Logic**. Enderton, Herbert B., 1972. _Academic Press_. `undergrad · textbook · textbook`. [link](https://archive.org/details/mathematicalintr00ende) · ISBN [9780122384509](https://openlibrary.org/isbn/9780122384509)
+2. ✅ **A Mathematical Introduction to Logic**. Enderton, Herbert B., 1972. _Academic Press_. `undergrad · textbook · textbook`. [link](https://archive.org/details/mathematicalintr00ende) · ISBN [9780122384509](https://openlibrary.org/isbn/9780122384509)
    The classic undergraduate logic text: propositional and first-order logic, completeness, compactness, and an introduction to incompleteness.
 
 ## SHOULD read/watch

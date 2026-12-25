@@ -30,16 +30,16 @@ It is what makes calculus a calculus: it turns hard area problems into easy rule
 
 ## MUST read/watch
 
-1. **Calculus**. Spivak, Michael, 1967. _W. A. Benjamin (later Publish or Perish)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0159.34302) · ISBN [9780521683852](https://openlibrary.org/isbn/9780521683852)
+1. 🔒 **Calculus**. Spivak, Michael, 1967. _W. A. Benjamin (later Publish or Perish)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0159.34302) · ISBN [9780521683852](https://openlibrary.org/isbn/9780521683852)
    The classic proof-based first course in calculus: it builds everything from the properties of numbers, so the reader learns both how to compute and why the theorems are true. The traditional bridge from school calculus to real analysis.
-2. **Essence of Calculus (video series)**. Sanderson, Grant (3Blue1Brown), 2017. _3Blue1Brown (YouTube)_. `popular · video · learning`. [link](https://3blue1brown.com/topics/calculus)
+2. ⚠️ **Essence of Calculus (video series)**. Sanderson, Grant (3Blue1Brown), 2017. _3Blue1Brown (YouTube)_. `popular · video · learning`. [link](https://3blue1brown.com/topics/calculus)
    A short animated series that makes derivatives, integrals, the fundamental theorem, limits and Taylor series visual and intuitive; the best first contact with calculus for an adult learner.
 
 ## SHOULD read/watch
 
 1. **De geometria recondita et analysi indivisibilium atque infinitorum**. Leibniz, Gottfried Wilhelm, 1686. _Acta Eruditorum_. `undergrad · paper · origin`
    Leibniz's first published paper on integral calculus, introducing the elongated-S integral sign and showing that integration undoes differentiation.
-2. **Calculus, Vol. I: One-Variable Calculus, with an Introduction to Linear Algebra (2nd ed.)**. Apostol, Tom M., 1967. _Blaisdell / Wiley_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0148.28201)
+2. ⚠️ **Calculus, Vol. I: One-Variable Calculus, with an Introduction to Linear Algebra (2nd ed.)**. Apostol, Tom M., 1967. _Blaisdell / Wiley_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0148.28201)
    A rigorous two-volume calculus course that, unusually, introduces integration before differentiation, following the historical order from Archimedes; volume II covers multivariable calculus and linear algebra.
 3. **Infinite Powers: How Calculus Reveals the Secrets of the Universe**. Strogatz, Steven, 2019. _Houghton Mifflin Harcourt_. `popular · popular-book · learning`. ISBN [9781328879981](https://openlibrary.org/isbn/9781328879981)
    A lively popular history of calculus from Archimedes to modern applications such as GPS and epidemics, built around the 'infinity principle' of slicing hard problems into infinitely many easy pieces.

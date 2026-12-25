@@ -35,7 +35,7 @@ It vindicated Leibniz's intuitive infinitesimals 300 years later by showing they
 
 1. **Non-standard Analysis**. Robinson, Abraham, 1966. _North-Holland (Princeton University Press reprint 1996)_. `research · book · origin`. [link](https://openlibrary.org/works/OL1308946W) · ISBN [9780691044903](https://openlibrary.org/isbn/9780691044903)
    Robinson's founding book, using model theory to build number systems with true infinitesimals and re-deriving calculus with them, vindicating Leibniz.
-2. **Elementary Calculus: An Infinitesimal Approach**. Keisler, H. Jerome, 1976. _Prindle, Weber and Schmidt (free online edition by the author)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0325.26001)
+2. ⚠️ **Elementary Calculus: An Infinitesimal Approach**. Keisler, H. Jerome, 1976. _Prindle, Weber and Schmidt (free online edition by the author)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0325.26001)
    A first-year calculus textbook that uses Robinson's rigorous infinitesimals instead of limits, showing Leibniz's intuitive approach can be taught honestly.
 
 ## SHOULD read/watch

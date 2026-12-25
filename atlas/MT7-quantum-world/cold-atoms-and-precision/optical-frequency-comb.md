@@ -48,7 +48,7 @@ The comb (Nobel 2005: Hall, Hänsch) made it simple to measure light frequencies
    Hänsch's account of precision hydrogen spectroscopy and the invention of the frequency comb.
 4. ✅ **An Optical Clock Based on a Single Trapped 199Hg+ Ion**. Diddams, Scott A.; Udem, Thomas; Bergquist, J. C. et al., 2001. _Science_. `research · paper · milestone`. [DOI 10.1126/science.1061171](https://doi.org/10.1126/science.1061171)
    The first optical atomic clock, using a frequency comb to count the ticks of a single mercury ion's optical transition.
-5. **The Nobel Prize in Physics 2005 - Popular information (quantum optics and frequency combs)**. Royal Swedish Academy of Sciences, 2005. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2005/popular-information/)
+5. ✅ **The Nobel Prize in Physics 2005 - Popular information (quantum optics and frequency combs)**. Royal Swedish Academy of Sciences, 2005. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2005/popular-information/)
    Explains Glauber's quantum theory of optical coherence and the laser frequency comb of Hall and Hänsch.
 6. ✅ **An optical lattice clock**. Takamoto, Masao; Hong, Feng-Lei; Higashi, Ryoichi et al., 2005. _Nature_. `research · paper · experiment`. [DOI 10.1038/nature03541](https://doi.org/10.1038/nature03541)
    Atoms held in a "magic" laser lattice tick so steadily that clocks lose less than a second over the age of the universe (Breakthrough 2022 with Jun Ye).

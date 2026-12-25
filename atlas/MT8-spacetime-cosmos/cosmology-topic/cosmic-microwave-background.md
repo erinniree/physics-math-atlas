@@ -49,7 +49,7 @@ It is the strongest single proof of the hot Big Bang and killed the steady-state
    Peebles's comprehensive text on how the universe evolved from a hot dense state to galaxies, by the theorist who turned cosmology into a precision science.
 4. ✅ **Lectures on Cosmology (Cambridge Part II)**. Tong, David, 2019. _University of Cambridge DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/cosmo.html)
    Free, beautifully clear lecture notes (~170 pages) on the expanding universe, the hot Big Bang and structure formation.
-5. **The First Three Minutes: A Modern View of the Origin of the Universe**. Weinberg, Steven, 1977. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/firstthreeminute00bant) · ISBN [9780553234633](https://openlibrary.org/isbn/9780553234633)
+5. ✅ **The First Three Minutes: A Modern View of the Origin of the Universe**. Weinberg, Steven, 1977. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/firstthreeminute00bant) · ISBN [9780553234633](https://openlibrary.org/isbn/9780553234633)
    Nobel laureate Steven Weinberg explains what happened in the first minutes after the big bang and how the cosmic microwave background proved it.
 6. ✅ **Structure in the COBE differential microwave radiometer first-year maps**. Smoot, G. F.; et al., 1992. _The Astrophysical Journal Letters_. `undergrad · paper · milestone`. [DOI 10.1086/186504](https://doi.org/10.1086/186504)
    COBE found tiny temperature ripples (one part in 100,000) in the microwave background: the seeds from which galaxies grew. Nobel Prize 2006.

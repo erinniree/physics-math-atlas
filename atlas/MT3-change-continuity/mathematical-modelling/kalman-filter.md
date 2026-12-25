@@ -8,7 +8,7 @@ _Also known as:_ linear quadratic estimation, state estimation, data assimilatio
 |---|---|---|---|---|
 | technique | settled | ★★★☆☆ | 1960 | Kalman, Rudolf E. |
 
-**Origin work:** [A New Approach to Linear Filtering and Prediction Problems](https://doi.org/10.1115/1.3662552) (Kalman, 1960)
+**Origin work:** ✅ [A New Approach to Linear Filtering and Prediction Problems](https://doi.org/10.1115/1.3662552) (Kalman, 1960)
 
 ## What it is
 
@@ -31,14 +31,14 @@ Kalman's 1960 filter guided Apollo to the Moon and now runs in GPS, phones, airc
 
 ## MUST read/watch
 
-1. **A New Approach to Linear Filtering and Prediction Problems**. Kalman, Rudolf E., 1960. _Journal of Basic Engineering 82_. `research · paper · origin`. [DOI 10.1115/1.3662552](https://doi.org/10.1115/1.3662552)
+1. ✅ **A New Approach to Linear Filtering and Prediction Problems**. Kalman, Rudolf E., 1960. _Journal of Basic Engineering 82_. `research · paper · origin`. [DOI 10.1115/1.3662552](https://doi.org/10.1115/1.3662552)
    The Kalman filter: a recursive recipe that combines a model's prediction with noisy measurements to give the best estimate of a system's state, used in Apollo navigation, GPS, phones and weather data assimilation.
 2. **Feedback Systems: An Introduction for Scientists and Engineers**. Åström, Karl J.; Murray, Richard M., 2008. _Princeton University Press (free online edition)_. `undergrad · textbook · textbook`
    A modern, freely available introduction to feedback and control for scientists, from cruise control to biology, covering stability, frequency response and state estimation.
 
 ## SHOULD read/watch
 
-1. **Data-Driven Science and Engineering: Machine Learning, Dynamical Systems, and Control**. Brunton, Steven L.; Kutz, J. Nathan, 2019. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/9781108380690](https://doi.org/10.1017/9781108380690)
+1. ⚠️ **Data-Driven Science and Engineering: Machine Learning, Dynamical Systems, and Control**. Brunton, Steven L.; Kutz, J. Nathan, 2019. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/9781108380690](https://doi.org/10.1017/9781108380690)
    A textbook with free lecture videos on SVD, randomized linear algebra, compressed sensing, dynamic mode decomposition and SINDy, the toolbox for learning dynamics from data.
 
 ---

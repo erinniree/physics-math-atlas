@@ -31,7 +31,7 @@ Maxwell's theory predicted the speed of electromagnetic waves from electrical me
 
 1. ✅ **A Demonstration Concerning the Motion of Light**. Rømer, Ole, 1677. _Philosophical Transactions of the Royal Society of London_. `research · historical-text · origin`. [DOI 10.1098/rstl.1677.0024](https://doi.org/10.1098/rstl.1677.0024)
    English report of Rømer's discovery that Jupiter's moon Io appears early or late depending on Earth's distance: light takes time to travel, so its speed is finite.
-2. **Optics (5th ed.)**. Hecht, Eugene, 2017. _Pearson_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL29783W) · ISBN [9780201028355](https://openlibrary.org/isbn/9780201028355)
+2. ⚠️ **Optics (5th ed.)**. Hecht, Eugene, 2017. _Pearson_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL29783W) · ISBN [9780201028355](https://openlibrary.org/isbn/9780201028355)
    The standard undergraduate optics textbook: rays, lenses, waves, interference, diffraction, polarisation and lasers, richly illustrated with history.
 
 ## SHOULD read/watch
@@ -40,7 +40,7 @@ Maxwell's theory predicted the speed of electromagnetic waves from electrical me
    While trying to measure star distances, Bradley discovered the aberration of starlight: the first direct proof that the Earth moves around the Sun, and a measurement of the speed of light.
 2. ✅ **On the Relative Motion of the Earth and the Luminiferous Ether**. Michelson, Albert A.; Morley, Edward W., 1887. _American Journal of Science_. `research · experiment · milestone`. [DOI 10.2475/ajs.s3-34.203.333](https://doi.org/10.2475/ajs.s3-34.203.333)
    The most famous null result in physics: an interferometer precise enough to feel the Earth's motion through the ether found none, setting the stage for Lorentz contraction and Einstein's relativity.
-3. **A History of Optics from Greek Antiquity to the Nineteenth Century**. Darrigol, Olivier, 2012. _Oxford University Press_. `grad · book · survey`. [link](https://openlibrary.org/works/OL16617531W)
+3. ⚠️ **A History of Optics from Greek Antiquity to the Nineteenth Century**. Darrigol, Olivier, 2012. _Oxford University Press_. `grad · book · survey`. [link](https://openlibrary.org/works/OL16617531W)
    Comprehensive history of optics from Euclid and Ibn al-Haytham to Fresnel and Maxwell.
 
 ---

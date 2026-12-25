@@ -41,7 +41,7 @@ It is the shared root of combinatorics, the binomial theorem and probability. It
 
 1. **Chandahsutra (Pingala's treatise on Sanskrit metre)**. Pingala, 200 BCE. _Sanskrit sutra text_. `intro · historical-text · origin`
    Pingala's rules for listing all patterns of long and short syllables amount to a binary encoding and give rules equivalent to Pascal's triangle and Fibonacci-like counts, an early root of combinatorics.
-2. **Lilavati (in Colebrooke's translation)**. Bhaskara II; Colebrooke, Henry Thomas, 1150. _Sanskrit; English tr. Colebrooke 1817; reprint ed. H. C. Banerji, Asian Educational Services 1993_. `intro · historical-text · origin`. [link](https://openlibrary.org/works/OL10224481W) · ISBN [9788120608405](https://openlibrary.org/isbn/9788120608405)
+2. ⚠️ **Lilavati (in Colebrooke's translation)**. Bhaskara II; Colebrooke, Henry Thomas, 1150. _Sanskrit; English tr. Colebrooke 1817; reprint ed. H. C. Banerji, Asian Educational Services 1993_. `intro · historical-text · origin`. [link](https://openlibrary.org/works/OL10224481W) · ISBN [9788120608405](https://openlibrary.org/isbn/9788120608405)
    Bhaskara II's arithmetic textbook in verse, addressed in legend to his daughter; for centuries the standard Indian school text on arithmetic, geometry, permutations and indeterminate equations.
 3. ✅ **MacTutor History of Mathematics: Blaise Pascal**. O'Connor, John J.; Robertson, Edmund F., 1996. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Pascal/)
    Pascal's triangle, his calculating machine, his work on probability and on air pressure.

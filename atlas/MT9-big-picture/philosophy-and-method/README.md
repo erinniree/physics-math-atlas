@@ -80,7 +80,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 3 | ✅ [How to Solve It: A New Aspect of Mathematical Method](https://doi.org/10.1515/9781400828678) — Polya | 1945 | popular | book | [Heuristic problem solving (Polya)](heuristic-problem-solving.md) |
 | 4 | ✅ [The Structure of Scientific Revolutions](https://doi.org/10.7208/chicago/9780226458144.001.0001) — Kuhn | 1962 | popular | book | [Paradigm shifts and scientific revolutions](paradigm-shifts.md) |
 | 5 | ✅ [More Is Different](https://doi.org/10.1126/science.177.4047.393) — Anderson | 1972 | popular | paper | [Reductionism](reductionism.md) |
-| 6 | [Dreams of a Final Theory](https://archive.org/details/dreamsoffinalthe0000wein_k3d8) — Weinberg | 1992 | popular | popular-book | [Reductionism](reductionism.md) |
+| 6 | ✅ [Dreams of a Final Theory](https://archive.org/details/dreamsoffinalthe0000wein_k3d8) — Weinberg | 1992 | popular | popular-book | [Reductionism](reductionism.md) |
 | 7 | ✅ [On proof and progress in mathematics](https://arxiv.org/abs/math/9404236) — Thurston | 1994 | popular | paper | [Proof as human understanding (Thurston and the rigor debate)](proof-as-social-understanding.md) |
 | 8 | 🔒 [Birds and Frogs](https://www.ams.org/notices/200902/rtx090200212p.pdf) — Dyson | 2009 | popular | paper | [Mathematical beauty, taste and style](mathematical-beauty-and-taste.md) |
 | 9 | ✅ [Proofs and Refutations: The Logic of Mathematical Discovery](https://doi.org/10.1017/CBO9781139171472) — Lakatos | 1976 | intro | book | [Proofs and refutations (how mathematics grows)](proofs-and-refutations.md) |
@@ -91,7 +91,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 14 | ✅ [The Logic of Scientific Discovery (English edition of Logik der Forschung, 1934)](https://doi.org/10.4324/9780203994627) — Popper | 1959 | undergrad | book | [Falsifiability](falsifiability.md) |
 | 15 | ✅ [Mathematical Truth](https://doi.org/10.2307/2025075) — Benacerraf | 1973 | undergrad | paper | [Philosophy of mathematics: what are numbers and how do we know them?](philosophy-of-mathematics.md) |
 | 16 | ✅ [Structural Realism: The Best of Both Worlds?](https://doi.org/10.1111/j.1746-8361.1989.tb00933.x) — Worrall | 1989 | undergrad | paper | [Scientific realism and structural realism](scientific-realism.md) |
-| 17 | [Philosophy of Mathematics (SEP entry)](https://plato.stanford.edu/entries/philosophy-mathematics/) — Horsten | 2007 | undergrad | encyclopedia | [Philosophy of mathematics: what are numbers and how do we know them?](philosophy-of-mathematics.md) |
+| 17 | ✅ [Philosophy of Mathematics (SEP entry)](https://plato.stanford.edu/entries/philosophy-mathematics/) — Horsten | 2007 | undergrad | encyclopedia | [Philosophy of mathematics: what are numbers and how do we know them?](philosophy-of-mathematics.md) |
 | 18 | ✅ [The Princeton Companion to Mathematics](https://zbmath.org/5356592) — Gowers et al. | 2008 | undergrad | encyclopedia | [Maps of the field: classification schemes and reference works](maps-of-knowledge.md) |
 
 ## Concepts

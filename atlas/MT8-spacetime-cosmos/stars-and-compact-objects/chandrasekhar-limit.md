@@ -42,7 +42,7 @@ It proved that heavy dead stars must collapse further, into neutron stars or bla
    Chandrasekhar's rigorous classic on the mathematics of stellar interiors and white dwarfs.
 2. ✅ **Lectures on Statistical Physics**. Tong, David, 2012. _University of Cambridge, DAMTP (Part II course)_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/statphys.html)
    Cambridge undergraduate notes: ensembles, quantum gases (with white-dwarf degeneracy pressure), the Ising model, critical points and Landau theory, written with unusual clarity.
-3. **Black Holes and Time Warps: Einstein's Outrageous Legacy**. Thorne, Kip S., 1994. _W. W. Norton_. `popular · popular-book · learning`. [link](https://archive.org/details/blackholestimewa0000thor_l6u6) · ISBN [9780330331623](https://openlibrary.org/isbn/9780330331623)
+3. ✅ **Black Holes and Time Warps: Einstein's Outrageous Legacy**. Thorne, Kip S., 1994. _W. W. Norton_. `popular · popular-book · learning`. [link](https://archive.org/details/blackholestimewa0000thor_l6u6) · ISBN [9780330331623](https://openlibrary.org/isbn/9780330331623)
    Kip Thorne's story of black-hole physics: Chandrasekhar's limit, neutron stars, spinning Kerr holes, no-hair and Hawking radiation, told through the people involved.
 4. **What is the Chandrasekhar limit for White Dwarf Stars?**. Physics Explained, 2021. _YouTube (Physics Explained)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=oxYbShKkw-4)
    Long, step-by-step derivation of the maximum white-dwarf mass from electron degeneracy pressure and relativity, at first-year maths level.
@@ -51,7 +51,7 @@ It proved that heavy dead stars must collapse further, into neutron stars or bla
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- **Subrahmanyan Chandrasekhar - Facts**. Royal Swedish Academy of Sciences, 1983. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1983/chandrasekhar/facts/)
+- ⚠️ **Subrahmanyan Chandrasekhar - Facts**. Royal Swedish Academy of Sciences, 1983. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1983/chandrasekhar/facts/)
 
 </details>
 

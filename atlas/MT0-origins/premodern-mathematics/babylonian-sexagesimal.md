@@ -8,7 +8,7 @@ _Also known as:_ sexagesimal system, cuneiform mathematics
 |---|---|---|---|---|
 | structure | settled | ★☆☆☆☆ | 2000 BCE |  |
 
-**Origin work:** [Mathematical Cuneiform Texts](https://openlibrary.org/works/OL1376891W) (Neugebauer and Sachs, 1945)
+**Origin work:** ⚠️ [Mathematical Cuneiform Texts](https://openlibrary.org/works/OL1376891W) (Neugebauer and Sachs, 1945)
 
 ## What it is
 
@@ -44,7 +44,7 @@ _Nothing listed: a starting point._
    A mathematician's history of Egyptian, Babylonian and Greek mathematics showing the Greek debt to Babylonian algebra.
 2. **The Crest of the Peacock: Non-European Roots of Mathematics**. Joseph, George Gheverghese, 1991. _I. B. Tauris / Penguin (3rd ed. Princeton 2011)_. `popular · popular-book · survey`. [link](https://openlibrary.org/works/OL4212351W) · ISBN [9781400836369](https://openlibrary.org/isbn/9781400836369)
    A readable survey of Egyptian, Mesopotamian, Chinese, Indian and Islamic mathematics that shows how place value, zero and negatives, indeterminate equations, sine tables and numerical root-finding grew outside Europe.
-3. **Mathematical Cuneiform Texts**. Neugebauer, Otto; Sachs, Abraham, 1945. _American Oriental Society / American Schools of Oriental Research_. `research · historical-text · origin`. [link](https://openlibrary.org/works/OL1376891W)
+3. ⚠️ **Mathematical Cuneiform Texts**. Neugebauer, Otto; Sachs, Abraham, 1945. _American Oriental Society / American Schools of Oriental Research_. `research · historical-text · origin`. [link](https://openlibrary.org/works/OL1376891W)
    The edition that published and interpreted Plimpton 322 and other Old Babylonian mathematical tablets, establishing that Babylonians knew Pythagorean triples a millennium before Pythagoras.
 4. ✅ **Words and Pictures: New Light on Plimpton 322**. Robson, Eleanor, 2002. _The American Mathematical Monthly 109(2)_. `undergrad · paper · critique`. [DOI 10.1080/00029890.2002.11919845](https://doi.org/10.1080/00029890.2002.11919845)
    Award-winning article showing how to read Plimpton 322 in the context of Old Babylonian scribal culture and arguing it was most likely a teacher's aid for generating right-triangle problems, not a trigonometric table.

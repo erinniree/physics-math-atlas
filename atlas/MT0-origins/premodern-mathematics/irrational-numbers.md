@@ -49,7 +49,7 @@ The discovery broke the Pythagorean belief that everything is whole-number ratio
    Studies the famous tablet YBC 7289, which gives the diagonal of a square as 1;24,51,10 times the side (the square root of two to about six decimals), and how scribes may have computed it.
 5. ✅ **Stanford Encyclopedia of Philosophy: Pythagoreanism**. Huffman, Carl, 2006. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/pythagoreanism/)
    What is and is not known about Pythagorean number philosophy and mathematics, including the incommensurability story.
-6. ⚠️ **MathHistory: A course in the History of Mathematics (YouTube lecture series)**. Wildberger, N. J., 2011. _UNSW / YouTube_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=dW8Cy6WrO94)
+6. **MathHistory: A course in the History of Mathematics (YouTube lecture series)**. Wildberger, N. J., 2011. _UNSW / YouTube_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=dW8Cy6WrO94)
    About 40 university lectures that follow Stillwell's Mathematics and Its History, working through the actual mathematics of Pythagoras, Greek infinity, Asian number theory, cubic equations, analytic geometry and mechanics; idiosyncratic views in places.
 7. ✅ **Number: The Language of Science**. Dantzig, Tobias, 1930. _Macmillan (4th ed. 1954)_. `popular · popular-book · learning`. [link](https://archive.org/details/bwb_T2-CRY-192)
    A classic popular history of how the number concept grew from counting to place value, zero, irrational and real numbers; praised by Einstein.

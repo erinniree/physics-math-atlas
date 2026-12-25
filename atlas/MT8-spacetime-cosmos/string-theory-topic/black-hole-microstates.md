@@ -39,9 +39,9 @@ It was the first time any theory explained black hole entropy microscopically, a
 
 ## SHOULD read/watch
 
-1. **String Theory and M-Theory: A Modern Introduction**. Becker, Katrin; Becker, Melanie; Schwarz, John, 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL16955668W) · ISBN [9780521860697](https://openlibrary.org/isbn/9780521860697)
+1. ⚠️ **String Theory and M-Theory: A Modern Introduction**. Becker, Katrin; Becker, Melanie; Schwarz, John, 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL16955668W) · ISBN [9780521860697](https://openlibrary.org/isbn/9780521860697)
    A modern graduate text covering dualities, M-theory, flux compactifications and black hole microstates.
-2. **The Black Hole War: My Battle with Stephen Hawking to Make the World Safe for Quantum Mechanics**. Susskind, Leonard, 2008. _Little, Brown_. `popular · popular-book · learning`. [link](https://archive.org/details/blackholewarmyba0000suss) · ISBN [9780316016407](https://openlibrary.org/isbn/9780316016407)
+2. ⚠️ **The Black Hole War: My Battle with Stephen Hawking to Make the World Safe for Quantum Mechanics**. Susskind, Leonard, 2008. _Little, Brown_. `popular · popular-book · learning`. [link](https://archive.org/details/blackholewarmyba0000suss) · ISBN [9780316016407](https://openlibrary.org/isbn/9780316016407)
    Susskind's account of the information paradox, black-hole entropy and holography, the background to ER=EPR.
 
 ---

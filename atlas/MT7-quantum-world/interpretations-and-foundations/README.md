@@ -106,8 +106,8 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 4 | ✅ [Is the moon there when nobody looks? Reality and the quantum theory](https://doi.org/10.1063/1.880968) — Mermin | 1985 | intro | paper | [Bell's theorem](bell-theorem.md) |
 | 5 | Quantum Mechanics and Experience — Albert | 1992 | intro | book | [Quantum measurement problem](quantum-measurement.md), [Objective collapse models](objective-collapse-models.md) |
 | 6 | [Bell's Theorem: The Quantum Venn Diagram Paradox](https://www.youtube.com/watch?v=zcqZHYo7ONs) — MinutePhysics and Sanderson | 2017 | intro | video | [Bell's theorem](bell-theorem.md) |
-| 7 | ✅ [An introduction to QBism with an application to the locality of quantum mechanics](https://doi.org/10.1119/1.4874855) — Fuchs et al. | 2014 | undergrad | paper | [Epistemic, QBist and relational interpretations](epistemic-and-relational-interpretations.md) |
-| 8 | [Speakable and Unspeakable in Quantum Mechanics](https://zbmath.org/?q=an:1239.81001) — Bell | 1987 | grad | book | [Quantum measurement problem](quantum-measurement.md), [Pilot-wave theory (Bohmian mechanics)](pilot-wave-bohmian-mechanics.md) |
+| 7 | ⚠️ [An introduction to QBism with an application to the locality of quantum mechanics](https://doi.org/10.1119/1.4874855) — Fuchs et al. | 2014 | undergrad | paper | [Epistemic, QBist and relational interpretations](epistemic-and-relational-interpretations.md) |
+| 8 | 🔒 [Speakable and Unspeakable in Quantum Mechanics](https://zbmath.org/?q=an:1239.81001) — Bell | 1987 | grad | book | [Quantum measurement problem](quantum-measurement.md), [Pilot-wave theory (Bohmian mechanics)](pilot-wave-bohmian-mechanics.md) |
 | 9 | ✅ [Quantum Computation and Quantum Information (10th Anniversary Edition)](https://doi.org/10.1017/CBO9780511976667) — Nielsen and Chuang | 2010 | grad | textbook | [Quantum entanglement](quantum-entanglement.md) |
 | 10 | ✅ [The Quantum Postulate and the Recent Development of Atomic Theory](https://doi.org/10.1038/121580a0) — Bohr | 1928 | research | paper | [Copenhagen interpretation and complementarity](copenhagen-interpretation.md) |
 | 11 | 🔒 [Mathematische Grundlagen der Quantenmechanik](https://zbmath.org/?q=an%3A58.0929.06) — von Neumann | 1932 | research | book | [Quantum measurement problem](quantum-measurement.md) |
@@ -127,8 +127,8 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 25 | ✅ [Unified dynamics for microscopic and macroscopic systems](https://doi.org/10.1103/PhysRevD.34.470) — Ghirardi et al. | 1986 | research | paper | [Objective collapse models](objective-collapse-models.md) |
 | 26 | ✅ [Relational quantum mechanics](https://doi.org/10.1007/BF02302261) — Rovelli | 1996 | research | paper | [Epistemic, QBist and relational interpretations](epistemic-and-relational-interpretations.md) |
 | 27 | ✅ [Decoherence, einselection, and the quantum origins of the classical](https://doi.org/10.1103/RevModPhys.75.715) — Zurek | 2003 | research | survey | [Decoherence](decoherence.md) |
-| 28 | ✅ [On the reality of the quantum state](https://doi.org/10.1038/nphys2309) — Pusey et al. | 2012 | research | paper | [Epistemic, QBist and relational interpretations](epistemic-and-relational-interpretations.md) |
-| 29 | ✅ [Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres](https://doi.org/10.1038/nature15759) — Hensen and al. | 2015 | research | paper | [Bell test experiments](bell-test-experiments.md) |
+| 28 | ⚠️ [On the reality of the quantum state](https://doi.org/10.1038/nphys2309) — Pusey et al. | 2012 | research | paper | [Epistemic, QBist and relational interpretations](epistemic-and-relational-interpretations.md) |
+| 29 | ⚠️ [Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres](https://doi.org/10.1038/nature15759) — Hensen and al. | 2015 | research | paper | [Bell test experiments](bell-test-experiments.md) |
 
 ## Concepts
 

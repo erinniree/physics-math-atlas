@@ -41,7 +41,7 @@ The neutron explained isotopes (same element, different weight) and nuclear mass
 
 1. ✅ **The existence of a neutron**. Chadwick, James, 1932. _Proceedings of the Royal Society A_. `research · paper · origin`. [DOI 10.1098/rspa.1932.0112](https://doi.org/10.1098/rspa.1932.0112)
    The full paper behind Chadwick's Nature letter, giving the collision measurements that fix the neutron's mass.
-2. **The Making of the Atomic Bomb**. Rhodes, Richard, 1986. _Simon and Schuster_. `popular · survey · survey`. [link](https://archive.org/details/makingofatomicbo0000rhod) · ISBN [9780671441333](https://openlibrary.org/isbn/9780671441333)
+2. ✅ **The Making of the Atomic Bomb**. Rhodes, Richard, 1986. _Simon and Schuster_. `popular · survey · survey`. [link](https://archive.org/details/makingofatomicbo0000rhod) · ISBN [9780671441333](https://openlibrary.org/isbn/9780671441333)
    Pulitzer Prize-winning history from Rutherford's nucleus through Chadwick, Hahn-Meitner, Fermi's pile and the Manhattan Project. The best way into nuclear physics for a non-specialist.
 3. **The Discovery of Subatomic Particles**. Weinberg, Steven, 1983. _Scientific American Library / W. H. Freeman_. `popular · popular-book · learning`
    A Nobel laureate retells the discoveries of the electron, proton and neutron, with the simple physics behind each.

@@ -30,7 +30,7 @@ _Nothing listed yet._
 
 1. ✅ **Experimental Production of a Divergent Chain Reaction**. Fermi, Enrico, 1952. _American Journal of Physics_. `research · paper · origin`. [DOI 10.1119/1.1933322](https://doi.org/10.1119/1.1933322)
    Fermi's account of Chicago Pile-1, which on 2 December 1942 sustained the first human-made self-sustaining nuclear chain reaction. It is the founding report of nuclear reactors.
-2. **The Making of the Atomic Bomb**. Rhodes, Richard, 1986. _Simon and Schuster_. `popular · survey · survey`. [link](https://archive.org/details/makingofatomicbo0000rhod) · ISBN [9780671441333](https://openlibrary.org/isbn/9780671441333)
+2. ✅ **The Making of the Atomic Bomb**. Rhodes, Richard, 1986. _Simon and Schuster_. `popular · survey · survey`. [link](https://archive.org/details/makingofatomicbo0000rhod) · ISBN [9780671441333](https://openlibrary.org/isbn/9780671441333)
    Pulitzer Prize-winning history from Rutherford's nucleus through Chadwick, Hahn-Meitner, Fermi's pile and the Manhattan Project. The best way into nuclear physics for a non-specialist.
 3. **Introductory Nuclear Physics**. Krane, Kenneth S., 1987. _Wiley_. `undergrad · textbook · textbook`
    The standard undergraduate nuclear physics textbook: nuclear sizes and masses, decays, models, reactions, fission, fusion and applications.

@@ -8,7 +8,7 @@ _Also known as:_ superstring theory
 |---|---|---|---|---|
 | theory | active-research | ★★★★★ | 1974 | Scherk, Joel; Schwarz, John; Green, Michael; Witten, Edward; Polchinski, Joseph |
 
-**Origin work:** [Dual models for non-hadrons](https://doi.org/10.1016/0550-3213%2874%2990010-8) (Scherk and Schwarz, 1974)
+**Origin work:** ✅ [Dual models for non-hadrons](https://doi.org/10.1016/0550-3213%2874%2990010-8) (Scherk and Schwarz, 1974)
 
 ## What it is
 
@@ -62,50 +62,50 @@ Since Scherk and Schwarz (1974) it has been the main candidate to unify all forc
 
 ## MUST read/watch
 
-1. **Dual models for non-hadrons**. Scherk, Joel; Schwarz, John, 1974. _Nuclear Physics B_. `research · paper · origin`. [link](https://doi.org/10.1016/0550-3213%2874%2990010-8) · [DOI 10.1016/0550-3213(74)90010-8](https://doi.org/10.1016/0550-3213%2874%2990010-8)
+1. ✅ **Dual models for non-hadrons**. Scherk, Joel; Schwarz, John, 1974. _Nuclear Physics B_. `research · paper · origin`. [link](https://doi.org/10.1016/0550-3213%2874%2990010-8) · [DOI 10.1016/0550-3213(74)90010-8](https://doi.org/10.1016/0550-3213%2874%2990010-8)
    Notices that string theory always contains a massless spin-2 particle that behaves exactly like the graviton, and proposes reinterpreting string theory as a quantum theory of gravity and all forces.
 2. **A First Course in String Theory**. Zwiebach, Barton, 2004. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL8331896W) · ISBN [9780511212925](https://openlibrary.org/isbn/9780511212925)
    String theory for undergraduates who know basic quantum mechanics and relativity; the gentlest serious introduction.
 3. **String Theory (Volume 1: An Introduction to the Bosonic String; Volume 2: Superstring Theory and Beyond)**. Polchinski, Joseph, 1998. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL1811028W) · ISBN [9780521672276](https://openlibrary.org/isbn/9780521672276)
    The standard graduate textbook of string theory, written by the discoverer of D-branes; it covers both the 1980s foundations and the 1990s dualities.
-4. **The Elegant Universe**. Greene, Brian, 1999. _W. W. Norton_. `popular · popular-book · learning`. [link](https://archive.org/details/elegantuniverses0000gree) · ISBN [9780375708114](https://openlibrary.org/isbn/9780375708114)
+4. ✅ **The Elegant Universe**. Greene, Brian, 1999. _W. W. Norton_. `popular · popular-book · learning`. [link](https://archive.org/details/elegantuniverses0000gree) · ISBN [9780375708114](https://openlibrary.org/isbn/9780375708114)
    The best-selling explanation of string theory as a unified theory of all forces, from relativity and quantum mechanics to extra dimensions.
 
 ## SHOULD read/watch
 
 1. ✅ **Lectures on String Theory**. Tong, David, 2009. _University of Cambridge (DAMTP) / arXiv_. `grad · lecture-notes · learning`. [link](https://arxiv.org/abs/0908.0333) · [arXiv:0908.0333](https://arxiv.org/abs/0908.0333)
    Free, clear lecture notes on the bosonic string, conformal field theory and D-branes; the most popular first graduate introduction.
-2. **Superstring Theory (2 volumes)**. Green, Michael; Schwarz, John; Witten, Edward, 1987. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL8321758W) · ISBN [9781107029118](https://openlibrary.org/isbn/9781107029118)
+2. ⚠️ **Superstring Theory (2 volumes)**. Green, Michael; Schwarz, John; Witten, Edward, 1987. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL8321758W) · ISBN [9781107029118](https://openlibrary.org/isbn/9781107029118)
    The classic textbook of the first superstring revolution by its three leading figures.
-3. **String Theory and M-Theory: A Modern Introduction**. Becker, Katrin; Becker, Melanie; Schwarz, John, 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL16955668W) · ISBN [9780521860697](https://openlibrary.org/isbn/9780521860697)
+3. ⚠️ **String Theory and M-Theory: A Modern Introduction**. Becker, Katrin; Becker, Melanie; Schwarz, John, 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL16955668W) · ISBN [9780521860697](https://openlibrary.org/isbn/9780521860697)
    A modern graduate text covering dualities, M-theory, flux compactifications and black hole microstates.
 4. ✅ **8.251 String Theory for Undergraduates (MIT OpenCourseWare)**. Zwiebach, Barton, 2007. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-251-string-theory-for-undergraduates-spring-2007/)
    Free MIT course with notes and problem sets based on Zwiebach's textbook.
 5. ✅ **What every physicist should know about string theory**. Witten, Edward, 2015. _Physics Today_. `undergrad · paper · learning`. [DOI 10.1063/pt.3.2980](https://doi.org/10.1063/pt.3.2980)
    Witten's short non-technical explanation of why strings naturally give gravity and remove the infinities of point particles.
-6. **String Theory in a Nutshell**. Kiritsis, Elias, 2007. _Princeton University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL849063W) · ISBN [9780691122304](https://openlibrary.org/isbn/9780691122304)
+6. ⚠️ **String Theory in a Nutshell**. Kiritsis, Elias, 2007. _Princeton University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL849063W) · ISBN [9780691122304](https://openlibrary.org/isbn/9780691122304)
    A compact, wide-ranging graduate textbook of string theory.
 7. ✅ **David Tong: Lectures on String Theory (course web page)**. Tong, David, 2009. _University of Cambridge DAMTP_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/string.html)
    Author web page hosting the string theory notes and Tong's other free lecture notes.
 8. ✅ **Microscopic Origin of the Bekenstein-Hawking Entropy**. Strominger, Andrew; Vafa, Cumrun, 1996. _Physics Letters B_. `research · paper · origin`. [link](https://arxiv.org/abs/hep-th/9601029) · [DOI 10.1016/0370-2693(96)00345-0](https://doi.org/10.1016/0370-2693%2896%2900345-0) · [arXiv:hep-th/9601029](https://arxiv.org/abs/hep-th/9601029)
    Counts the quantum states of a black hole built from D-branes and gets exactly the entropy Bekenstein and Hawking predicted, the first microscopic explanation of black hole entropy.
-9. **Dreams of a Final Theory**. Weinberg, Steven, 1992. _Pantheon_. `popular · popular-book · learning`. [link](https://archive.org/details/dreamsoffinalthe0000wein_k3d8) · ISBN [9780679419235](https://openlibrary.org/isbn/9780679419235)
+9. ✅ **Dreams of a Final Theory**. Weinberg, Steven, 1992. _Pantheon_. `popular · popular-book · learning`. [link](https://archive.org/details/dreamsoffinalthe0000wein_k3d8) · ISBN [9780679419235](https://openlibrary.org/isbn/9780679419235)
    Weinberg's reflection on reductionism, beauty and the search for a final unified theory, written as the Superconducting Super Collider was being cancelled.
-10. **Lost in Math: How Beauty Leads Physics Astray**. Hossenfelder, Sabine, 2018. _Basic Books_. `popular · popular-book · critique`. [link](https://www.hachettebookgroup.com/titles/sabine-hossenfelder/lost-in-math/9780465094264/) · ISBN [9780465094257](https://openlibrary.org/isbn/9780465094257)
+10. ⚠️ **Lost in Math: How Beauty Leads Physics Astray**. Hossenfelder, Sabine, 2018. _Basic Books_. `popular · popular-book · critique`. [link](https://www.hachettebookgroup.com/titles/sabine-hossenfelder/lost-in-math/9780465094264/) · ISBN [9780465094257](https://openlibrary.org/isbn/9780465094257)
    A critique arguing that particle theorists over-relied on beauty and naturalness (as in supersymmetry), which the LHC's null results have failed to support.
-11. **Warped Passages: Unraveling the Mysteries of the Universe's Hidden Dimensions**. Randall, Lisa, 2005. _Ecco_. `popular · popular-book · learning`. [link](https://archive.org/details/warpedpassagesun00rand_1) · ISBN [9780060531089](https://openlibrary.org/isbn/9780060531089)
+11. ⚠️ **Warped Passages: Unraveling the Mysteries of the Universe's Hidden Dimensions**. Randall, Lisa, 2005. _Ecco_. `popular · popular-book · learning`. [link](https://archive.org/details/warpedpassagesun00rand_1) · ISBN [9780060531089](https://openlibrary.org/isbn/9780060531089)
    Particle physics and the idea of extra dimensions explained by one of the physicists who proposed warped extra dimensions.
 12. ✅ **The Large N Limit of Superconformal Field Theories and Supergravity**. Maldacena, Juan, 1997. _Advances in Theoretical and Mathematical Physics_. `research · paper · origin`. [link](https://arxiv.org/abs/hep-th/9711200) · [DOI 10.4310/atmp.1998.v2.n2.a1](https://doi.org/10.4310/atmp.1998.v2.n2.a1) · [arXiv:hep-th/9711200](https://arxiv.org/abs/hep-th/9711200)
    Proposes that a particular quantum theory of particles without gravity (a supersymmetric cousin of the theory of quarks and gluons) is exactly the same as string theory in a curved five-dimensional space. This 'AdS/CFT correspondence' became the most cited idea in modern theoretical physics and the main laboratory for quantum gravity.
 13. ✅ **M Theory As A Matrix Model: A Conjecture**. Banks, Tom; Fischler, Willy; Shenker, Stephen et al., 1997. _Physical Review D_. `research · paper · milestone`. [link](https://arxiv.org/abs/hep-th/9610043) · [DOI 10.1103/physrevd.55.5112](https://doi.org/10.1103/physrevd.55.5112) · [arXiv:hep-th/9610043](https://arxiv.org/abs/hep-th/9610043)
    Proposes a concrete definition of M-theory as quantum mechanics of large matrices (BFSS matrix model), one of the first non-perturbative definitions of a quantum gravity theory.
-14. **The Trouble with Physics: The Rise of String Theory, the Fall of a Science, and What Comes Next**. Smolin, Lee, 2006. _Houghton Mifflin_. `popular · popular-book · critique`. [link](https://archive.org/details/troublewithphysi0000smol_l5h1) · ISBN [9780618551057](https://openlibrary.org/isbn/9780618551057)
+14. ✅ **The Trouble with Physics: The Rise of String Theory, the Fall of a Science, and What Comes Next**. Smolin, Lee, 2006. _Houghton Mifflin_. `popular · popular-book · critique`. [link](https://archive.org/details/troublewithphysi0000smol_l5h1) · ISBN [9780618551057](https://openlibrary.org/isbn/9780618551057)
    A loop-gravity founder argues that string theory has failed to make testable predictions and has narrowed theoretical physics.
-15. **Not Even Wrong: The Failure of String Theory and the Search for Unity in Physical Law**. Woit, Peter, 2006. _Jonathan Cape / Basic Books_. `popular · popular-book · critique`. [link](https://archive.org/details/notevenwrongfail00woit) · ISBN [9780465092758](https://openlibrary.org/isbn/9780465092758)
+15. ✅ **Not Even Wrong: The Failure of String Theory and the Search for Unity in Physical Law**. Woit, Peter, 2006. _Jonathan Cape / Basic Books_. `popular · popular-book · critique`. [link](https://archive.org/details/notevenwrongfail00woit) · ISBN [9780465092758](https://openlibrary.org/isbn/9780465092758)
    A critique of string theory as untestable, with a history of the Standard Model and a plea for other approaches.
 16. ✅ **Construction of a crossing-symmetric, Regge-behaved amplitude for linearly rising trajectories**. Veneziano, Gabriele, 1968. _Il Nuovo Cimento A_. `research · paper · origin`. [DOI 10.1007/bf02824451](https://doi.org/10.1007/bf02824451)
    Guesses a simple formula (built from Euler's beta function) that fits patterns in strong-force scattering data. Physicists soon realised the formula describes vibrating strings: the accidental birth of string theory.
-17. **Quantum geometry of bosonic strings**. Polyakov, Alexander, 1981. _Physics Letters B_. `research · paper · milestone`. [link](https://doi.org/10.1016/0370-2693%2881%2990743-7) · [DOI 10.1016/0370-2693(81)90743-7](https://doi.org/10.1016/0370-2693%2881%2990743-7)
+17. ⚠️ **Quantum geometry of bosonic strings**. Polyakov, Alexander, 1981. _Physics Letters B_. `research · paper · milestone`. [link](https://doi.org/10.1016/0370-2693%2881%2990743-7) · [DOI 10.1016/0370-2693(81)90743-7](https://doi.org/10.1016/0370-2693%2881%2990743-7)
    Reformulates string theory as a sum over all two-dimensional surfaces, explaining why the bosonic string needs 26 dimensions and making two-dimensional conformal field theory central.
 18. ✅ **Anomaly cancellations in supersymmetric D=10 gauge theory and superstring theory**. Green, Michael; Schwarz, John, 1984. _Physics Letters B_. `research · paper · origin`. [link](https://doi.org/10.1016/0370-2693%2884%2991565-X) · [DOI 10.1016/0370-2693(84)91565-x](https://doi.org/10.1016/0370-2693%2884%2991565-x)
    Shows that a dangerous quantum inconsistency (an anomaly) cancels in ten-dimensional superstring theory for one special symmetry group. This made string theory a consistent candidate for unification and started the 'first superstring revolution'.
@@ -126,7 +126,7 @@ Since Scherk and Schwarz (1974) it has been the main candidate to unify all forc
 
 - 🔗 **World Science Festival (YouTube channel)**. Greene, Brian, 2008. _YouTube_. `popular · video · learning`. [link](https://www.youtube.com/@WorldScienceFestival)
 - ✅ **Memories of a Theoretical Physicist**. Polchinski, Joseph, 2017. _arXiv / MIT Press (2020)_. `popular · book · learning`. [link](https://arxiv.org/abs/1708.09093) · [arXiv:1708.09093](https://arxiv.org/abs/1708.09093)
-- **Quantum Fields and Strings: A Course for Mathematicians (2 volumes)**. Deligne, Pierre; Etingof, Pavel; Freed, Daniel et al., 1999. _American Mathematical Society / IAS_. `research · textbook · textbook`. [link](https://www.math.ias.edu/qft) · ISBN [9780821820148](https://openlibrary.org/isbn/9780821820148)
+- ⚠️ **Quantum Fields and Strings: A Course for Mathematicians (2 volumes)**. Deligne, Pierre; Etingof, Pavel; Freed, Daniel et al., 1999. _American Mathematical Society / IAS_. `research · textbook · textbook`. [link](https://www.math.ias.edu/qft) · ISBN [9780821820148](https://openlibrary.org/isbn/9780821820148)
 
 </details>
 

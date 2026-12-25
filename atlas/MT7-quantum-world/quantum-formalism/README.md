@@ -93,7 +93,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
-| 1 | [Quantum Mechanics: The Theoretical Minimum](https://zbmath.org/?q=an:1327.81003) — Susskind and Friedman | 2014 | intro | popular-book | [Quantum mechanics](quantum-mechanics.md) |
+| 1 | ⚠️ [Quantum Mechanics: The Theoretical Minimum](https://zbmath.org/?q=an:1327.81003) — Susskind and Friedman | 2014 | intro | popular-book | [Quantum mechanics](quantum-mechanics.md) |
 | 2 | 🔒 [The Feynman Lectures on Physics, Vol. III: Quantum Mechanics](https://www.feynmanlectures.caltech.edu/III_toc.html) — Feynman et al. | 1965 | undergrad | textbook | [Quantum mechanics](quantum-mechanics.md) |
 | 3 | ✅ [Principles of Quantum Mechanics](https://doi.org/10.1007/978-1-4757-0576-8) — Shankar | 1980 | undergrad | textbook | [Hilbert-space formalism of quantum mechanics](quantum-hilbert-space-formalism.md), [Feynman path integral](path-integral.md) |
 | 4 | ✅ [Introduction to Quantum Mechanics (3rd ed.)](https://doi.org/10.1017/9781316995433) — Griffiths and Schroeter | 2018 | undergrad | textbook | [Quantum mechanics](quantum-mechanics.md), [Born rule](born-rule.md), [Schrödinger equation](schrodinger-equation.md) |

@@ -42,7 +42,7 @@ Bohr replied that the question was badly posed, and most physicists moved on. Bu
 
 1. ✅ **The Einstein-Podolsky-Rosen Argument in Quantum Theory**. Fine, Arthur, 2017. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/qt-epr/)
    Walks through the EPR argument, Einstein's own simpler versions of it, Bohr's reply, and the path to Bell.
-2. **Quantum: Einstein, Bohr, and the Great Debate about the Nature of Reality**. Kumar, Manjit, 2008. _Icon Books_. `popular · popular-book · learning`. [link](https://archive.org/details/quantumeinsteinb0000kuma) · ISBN [9780393078299](https://openlibrary.org/isbn/9780393078299)
+2. ✅ **Quantum: Einstein, Bohr, and the Great Debate about the Nature of Reality**. Kumar, Manjit, 2008. _Icon Books_. `popular · popular-book · learning`. [link](https://archive.org/details/quantumeinsteinb0000kuma) · ISBN [9780393078299](https://openlibrary.org/isbn/9780393078299)
    Narrative history of the founders of quantum theory from Planck to Bell, centred on the Bohr-Einstein debate.
 3. **What Is Real? The Unfinished Quest for the Meaning of Quantum Physics**. Becker, Adam, 2018. _Basic Books_. `popular · popular-book · critique`
    History of the fight over what quantum mechanics means, from Bohr and Einstein to Bell, Bohm and Everett, critical of the Copenhagen orthodoxy.

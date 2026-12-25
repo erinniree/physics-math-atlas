@@ -34,16 +34,16 @@ Candelas, Horowitz, Strominger and Witten (1985) turned particle physics into a 
 
 1. ✅ **Vacuum configurations for superstrings**. Candelas, Philip; Horowitz, Gary; Strominger, Andrew et al., 1985. _Nuclear Physics B_. `research · paper · origin`. [link](https://doi.org/10.1016/0550-3213%2885%2990602-9) · [DOI 10.1016/0550-3213(85)90602-9](https://doi.org/10.1016/0550-3213%2885%2990602-9)
    Shows that curling up six of string theory's ten dimensions into a Calabi-Yau shape gives a four-dimensional world with features like ours. The geometry of the hidden shape decides the particles we see.
-2. **Superstring Theory (2 volumes)**. Green, Michael; Schwarz, John; Witten, Edward, 1987. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL8321758W) · ISBN [9781107029118](https://openlibrary.org/isbn/9781107029118)
+2. ⚠️ **Superstring Theory (2 volumes)**. Green, Michael; Schwarz, John; Witten, Edward, 1987. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL8321758W) · ISBN [9781107029118](https://openlibrary.org/isbn/9781107029118)
    The classic textbook of the first superstring revolution by its three leading figures.
 
 ## SHOULD read/watch
 
-1. **String Theory and M-Theory: A Modern Introduction**. Becker, Katrin; Becker, Melanie; Schwarz, John, 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL16955668W) · ISBN [9780521860697](https://openlibrary.org/isbn/9780521860697)
+1. ⚠️ **String Theory and M-Theory: A Modern Introduction**. Becker, Katrin; Becker, Melanie; Schwarz, John, 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL16955668W) · ISBN [9780521860697](https://openlibrary.org/isbn/9780521860697)
    A modern graduate text covering dualities, M-theory, flux compactifications and black hole microstates.
-2. **Heterotic String**. Gross, David; Harvey, Jeffrey; Martinec, Emil et al., 1985. _Physical Review Letters_. `research · paper · milestone`. [DOI 10.1103/physrevlett.54.502](https://doi.org/10.1103/physrevlett.54.502)
+2. ⚠️ **Heterotic String**. Gross, David; Harvey, Jeffrey; Martinec, Emil et al., 1985. _Physical Review Letters_. `research · paper · milestone`. [DOI 10.1103/physrevlett.54.502](https://doi.org/10.1103/physrevlett.54.502)
    Builds the heterotic string, a hybrid string theory whose built-in symmetry looked promising for reproducing the particles of the Standard Model.
-3. **The Elegant Universe**. Greene, Brian, 1999. _W. W. Norton_. `popular · popular-book · learning`. [link](https://archive.org/details/elegantuniverses0000gree) · ISBN [9780375708114](https://openlibrary.org/isbn/9780375708114)
+3. ✅ **The Elegant Universe**. Greene, Brian, 1999. _W. W. Norton_. `popular · popular-book · learning`. [link](https://archive.org/details/elegantuniverses0000gree) · ISBN [9780375708114](https://openlibrary.org/isbn/9780375708114)
    The best-selling explanation of string theory as a unified theory of all forces, from relativity and quantum mechanics to extra dimensions.
 
 ---

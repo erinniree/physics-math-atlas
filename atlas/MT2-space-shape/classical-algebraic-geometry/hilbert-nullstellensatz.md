@@ -40,7 +40,7 @@ This dictionary between ideals and shapes is the bridge on which all of modern a
 
 1. ✅ **Ueber die Theorie der algebraischen Formen**. Hilbert, David, 1890. _Mathematische Annalen 36_. `research · paper · origin`. [DOI 10.1007/bf01208503](https://doi.org/10.1007/bf01208503)
    Hilbert proved that every system of polynomial equations can be reduced to finitely many (the basis theorem) without constructing them, a famous non-constructive proof that ended the old computational invariant theory and pointed toward abstract algebra.
-2. **Commutative Algebra with a View Toward Algebraic Geometry**. Eisenbud, David, 1995. _Springer (Graduate Texts in Mathematics 150)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL473824W) · ISBN [9780387942698](https://openlibrary.org/isbn/9780387942698)
+2. ⚠️ **Commutative Algebra with a View Toward Algebraic Geometry**. Eisenbud, David, 1995. _Springer (Graduate Texts in Mathematics 150)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL473824W) · ISBN [9780387942698](https://openlibrary.org/isbn/9780387942698)
    A large, motivated graduate text on commutative rings that keeps the geometry in view and includes Gröbner bases and homological methods.
 3. **Undergraduate Algebraic Geometry (LMS Student Texts 12)**. Reid, Miles, 1988. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://old.maa.org/node/106884) · ISBN [9780521356626](https://openlibrary.org/isbn/9780521356626)
    A short, witty first course: conics, cubic curves and their group law, the Nullstellensatz, and the 27 lines on a cubic surface, with a lively history of the subject's 'Grothendieck revolution'.

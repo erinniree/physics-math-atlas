@@ -48,7 +48,7 @@ Testing became the gatekeeper of scientific claims in medicine, psychology and p
 
 ## SHOULD read/watch
 
-1. **The Design of Experiments**. Fisher, Ronald A., 1935. _Oliver and Boyd, Edinburgh_. `intro · book · origin`
+1. ✅ **The Design of Experiments**. Fisher, Ronald A., 1935. _Oliver and Boyd, Edinburgh_. `intro · book · origin`
    Introduces randomised experiments and the null hypothesis through the 'lady tasting tea'; randomisation is what lets an experiment establish cause and effect.
 2. ✅ **Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing**. Benjamini, Yoav; Hochberg, Yosef, 1995. _Journal of the Royal Statistical Society B_. `research · paper · milestone`. [DOI 10.1111/j.2517-6161.1995.tb02031.x](https://doi.org/10.1111/j.2517-6161.1995.tb02031.x)
    Introduces the false discovery rate and a simple procedure to control it when testing thousands of hypotheses at once (genomics, imaging).

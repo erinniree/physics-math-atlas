@@ -114,7 +114,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 21 | ✅ [Über die analytischen Methoden in der Wahrscheinlichkeitsrechnung](https://doi.org/10.1007/BF01457949) — Kolmogorov | 1931 | research | paper | [Stochastic processes](stochastic-processes.md) |
 | 22 | ✅ [Stochastic integral](https://doi.org/10.3792/pia/1195572786) — Itô | 1944 | research | paper | [Itô calculus (stochastic integration)](ito-calculus.md), [Stochastic differential equations](stochastic-differential-equations.md) |
 | 23 | ✅ [Equation of State Calculations by Fast Computing Machines](https://doi.org/10.1063/1.1699114) — Metropolis et al. | 1953 | research | paper | [Markov chain Monte Carlo (MCMC)](markov-chain-monte-carlo.md) |
-| 24 | Stochastic Processes — Doob | 1953 | research | textbook | [Stochastic processes](stochastic-processes.md) |
+| 24 | ✅ Stochastic Processes — Doob | 1953 | research | textbook | [Stochastic processes](stochastic-processes.md) |
 | 25 | ✅ [Percolation processes: I. Crystals and mazes](https://doi.org/10.1017/S0305004100032680) — Broadbent and Hammersley | 1957 | research | paper | [Percolation](percolation.md) |
 | 26 | ✅ [Stochastic climate models Part I. Theory](https://doi.org/10.1111/j.2153-3490.1976.tb00696.x) — Hasselmann | 1976 | research | paper | [Physical climate modelling](climate-modelling.md) |
 | 27 | ✅ [Scaling limits of loop-erased random walks and uniform spanning trees](https://doi.org/10.1007/BF02803524) — Schramm | 2000 | research | paper | [Schramm-Loewner evolution (SLE) and conformal invariance](schramm-loewner-evolution.md) |

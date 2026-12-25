@@ -102,7 +102,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 11 | [Data-Driven Science and Engineering: Machine Learning, Dynamical Systems, and Control](https://doi.org/10.1017/9781108380690) — Brunton and Kutz | 2019 | grad | textbook | [Data-driven dynamics (embedding, DMD, SINDy, scientific machine learning)](data-driven-dynamics.md) |
 | 12 | [On Governors](https://doi.org/10.1098/rspl.1867.0055) — Maxwell | 1868 | research | paper | [Feedback and optimal control theory](feedback-control.md) |
 | 13 | Weather Prediction by Numerical Process — Richardson | 1922 | research | historical-text | [Numerical weather prediction](numerical-weather-prediction.md) |
-| 14 | Numerical Integration of the Barotropic Vorticity Equation — Charney et al. | 1950 | research | paper | [Numerical weather prediction](numerical-weather-prediction.md) |
+| 14 | ✅ Numerical Integration of the Barotropic Vorticity Equation — Charney et al. | 1950 | research | paper | [Numerical weather prediction](numerical-weather-prediction.md) |
 | 15 | ✅ [A quantitative description of membrane current and its application to conduction and excitation in nerve](https://doi.org/10.1113/jphysiol.1952.sp004764) — Hodgkin and Huxley | 1952 | research | paper | [Hodgkin-Huxley model of the nerve impulse](hodgkin-huxley.md) |
 | 16 | ✅ [The chemical basis of morphogenesis](https://doi.org/10.1098/rstb.1952.0012) — Turing | 1952 | research | paper | [Turing patterns (reaction-diffusion morphogenesis)](turing-patterns.md) |
 | 17 | ✅ [A New Approach to Linear Filtering and Prediction Problems](https://doi.org/10.1115/1.3662552) — Kalman | 1960 | research | paper | [Kalman filter](kalman-filter.md) |

@@ -81,13 +81,13 @@ Discovered by Kamerlingh Onnes in 1911, superconductivity took 46 years to expla
    Reports superconductivity near 35 K in a copper-oxide ceramic, far above what BCS-type materials allowed, launching the high-temperature superconductivity rush (Nobel 1987, the fastest ever).
 11. **On the theory of superconductivity**. Ginzburg, Vitaly L.; Landau, Lev D., 1950. _Zhurnal Eksperimental'noi i Teoreticheskoi Fiziki 20, 1064_. `research · paper · origin`
    Describes superconductors with a single complex 'order parameter' field, without knowing the microscopic cause; the theory predicts vortices, coherence lengths and later inspired the Higgs mechanism (Nobel 2003 to Ginzburg).
-12. **On the magnetic properties of superconductors of the second group**. Abrikosov, Alexei A., 1957. _Soviet Physics JETP 5, 1174_. `research · paper · origin`
+12. ✅ **On the magnetic properties of superconductors of the second group**. Abrikosov, Alexei A., 1957. _Soviet Physics JETP 5, 1174_. `research · paper · origin`
    From Ginzburg-Landau theory predicts type-II superconductors, which let magnetic field in as a lattice of quantized vortices; these are the materials in MRI magnets (Nobel 2003).
 13. ✅ **Energy Gap in Superconductors Measured by Electron Tunneling**. Giaever, Ivar, 1960. _Physical Review Letters_. `research · paper · experiment`. [DOI 10.1103/physrevlett.5.147](https://doi.org/10.1103/physrevlett.5.147)
    Measures the BCS energy gap directly by letting electrons tunnel into a superconductor (Nobel 1973).
 14. ✅ **Unconventional superconductivity in magic-angle graphene superlattices**. Cao, Yuan; Fatemi, Valla; Fang, Shiang et al., 2018. _Nature_. `research · paper · milestone`. [DOI 10.1038/nature26160](https://doi.org/10.1038/nature26160) · [arXiv:1803.02342](https://arxiv.org/abs/1803.02342)
    Shows that magic-angle twisted bilayer graphene becomes a superconductor that can be switched on with a gate voltage, launching 'twistronics' and moiré materials.
-15. **The resistance of pure mercury at helium temperatures**. Kamerlingh Onnes, Heike, 1911. _Communications from the Physical Laboratory of the University of Leiden_. `intro · paper · experiment`
+15. ⚠️ **The resistance of pure mercury at helium temperatures**. Kamerlingh Onnes, Heike, 1911. _Communications from the Physical Laboratory of the University of Leiden_. `intro · paper · experiment`
    After liquefying helium, Kamerlingh Onnes found that mercury's electrical resistance vanishes below about 4 kelvin: the discovery of superconductivity.
 16. ✅ **All Nobel Prizes in Physics**. Nobel Prize Outreach, 1901. _nobelprize.org_. `popular · dataset · survey`. [link](https://www.nobelprize.org/prizes/lists/all-nobel-prizes-in-physics/)
    The list of every physics Nobel with official citations and accessible background essays: a timeline of the discoveries the field regards as decisive.

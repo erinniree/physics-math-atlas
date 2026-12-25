@@ -125,7 +125,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 10 | ✅ [The Bakerian Lecture: On the continuity of the gaseous and liquid states of matter](https://doi.org/10.1098/rstl.1869.0021) — Andrews | 1869 | research | experiment | [Critical point and critical opalescence](critical-point.md) |
 | 11 | Over de Continuiteit van den Gas- en Vloeistoftoestand — van der Waals | 1873 | research | historical-text | [Critical point and critical opalescence](critical-point.md) |
 | 12 | ✅ [Beitrag zur Theorie des Ferromagnetismus](https://doi.org/10.1007/BF02980577) — Ising | 1925 | research | paper | [Ising model](ising-model.md) |
-| 13 | On the theory of phase transitions — Landau | 1937 | research | paper | [Landau theory of phase transitions](landau-theory.md), [Order parameter](order-parameter.md) |
+| 13 | ✅ On the theory of phase transitions — Landau | 1937 | research | paper | [Landau theory of phase transitions](landau-theory.md), [Order parameter](order-parameter.md) |
 | 14 | ✅ [Crystal Statistics. I. A Two-Dimensional Model with an Order-Disorder Transition](https://doi.org/10.1103/PhysRev.65.117) — Onsager | 1944 | research | paper | [Onsager's exact solution of the 2D Ising model](onsager-exact-solution.md) |
 | 15 | ✅ [Statistical Theory of Equations of State and Phase Transitions. I. Theory of Condensation](https://doi.org/10.1103/PhysRev.87.404) — Yang and Lee | 1952 | research | paper | [Phase transitions](phase-transitions.md) |
 | 16 | ✅ [Equation of State in the Neighborhood of the Critical Point](https://doi.org/10.1063/1.1696618) — Widom | 1965 | research | paper | [Scaling hypothesis and scaling laws](scaling-hypothesis.md) |

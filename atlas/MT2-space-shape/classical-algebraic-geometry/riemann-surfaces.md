@@ -35,7 +35,7 @@ Riemann's 1857 idea turned algebraic functions into geometry and topology, intro
 
 1. 🔒 **Theorie der Abel'schen Functionen**. Riemann, Bernhard, 1857. _Journal für die reine und angewandte Mathematik 54, 115-155_. `research · historical-text · origin`. [link](https://eudml.org/doc/147699)
    Riemann treats algebraic functions as living on surfaces (Riemann surfaces), introduces the genus as the key invariant and proves the inequality half of Riemann-Roch. It is the birth of the geometric view of algebraic curves.
-2. **Complex Algebraic Curves (LMS Student Texts 23)**. Kirwan, Frances, 1992. _Cambridge University Press_. `undergrad · textbook · learning`. [link](https://www.cambridge.org/core/books/complex-algebraic-curves/1DA895ACD18127789DC05F212A8330E7) · ISBN [9780521423533](https://openlibrary.org/isbn/9780521423533)
+2. 🔗 **Complex Algebraic Curves (LMS Student Texts 23)**. Kirwan, Frances, 1992. _Cambridge University Press_. `undergrad · textbook · learning`. [link](https://www.cambridge.org/core/books/complex-algebraic-curves/1DA895ACD18127789DC05F212A8330E7) · ISBN [9780521423533](https://openlibrary.org/isbn/9780521423533)
    An undergraduate introduction showing how a complex curve is a surface with holes, with the degree-genus formula and Riemann-Roch.
 
 ## SHOULD read/watch

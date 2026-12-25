@@ -97,7 +97,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 10 | ✅ [Ueber die bewegende Kraft der Warme und die Gesetze, welche sich daraus fur die Warmelehre selbst ableiten lassen](https://doi.org/10.1002/andp.18501550306) — Clausius | 1850 | research | paper | [First law of thermodynamics](first-law-of-thermodynamics.md), [Second law of thermodynamics](second-law-of-thermodynamics.md), [The laws of thermodynamics](thermodynamics-laws.md) |
 | 11 | ✅ [Ueber verschiedene fur die Anwendung bequeme Formen der Hauptgleichungen der mechanischen Warmetheorie](https://doi.org/10.1002/andp.18652010702) — Clausius | 1865 | research | paper | [Entropy](entropy.md) |
 | 12 | ✅ [On the Equilibrium of Heterogeneous Substances](https://archive.org/details/Onequilibriumhe00Gibb) — Gibbs | 1876 | research | historical-text | [Chemical potential](chemical-potential.md), [Free energy and thermodynamic potentials](thermodynamic-potentials.md), [Gibbs phase rule](gibbs-phase-rule.md) |
-| 13 | Ueber die Berechnung chemischer Gleichgewichte aus thermischen Messungen — Nernst | 1906 | research | paper | [Third law of thermodynamics (Nernst heat theorem)](third-law-of-thermodynamics.md) |
+| 13 | ✅ Ueber die Berechnung chemischer Gleichgewichte aus thermischen Messungen — Nernst | 1906 | research | paper | [Third law of thermodynamics (Nernst heat theorem)](third-law-of-thermodynamics.md) |
 
 ## Concepts
 

@@ -119,7 +119,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 14 | ✅ [Propriétés magnétiques des ferrites; ferrimagnétisme et antiferromagnétisme](https://doi.org/10.1051/anphys/194812030137) — Néel | 1948 | research | paper | [Antiferromagnetism and superexchange](antiferromagnetism.md) |
 | 15 | On the theory of superconductivity — Ginzburg and Landau | 1950 | research | paper | [Ginzburg-Landau theory and vortices](ginzburg-landau-theory.md) |
 | 16 | ✅ [Bound Electron Pairs in a Degenerate Fermi Gas](https://doi.org/10.1103/PhysRev.104.1189) — Cooper | 1956 | research | paper | [BCS theory of superconductivity](bcs-theory.md) |
-| 17 | On the magnetic properties of superconductors of the second group — Abrikosov | 1957 | research | paper | [Ginzburg-Landau theory and vortices](ginzburg-landau-theory.md) |
+| 17 | ✅ On the magnetic properties of superconductors of the second group — Abrikosov | 1957 | research | paper | [Ginzburg-Landau theory and vortices](ginzburg-landau-theory.md) |
 | 18 | ✅ [Theory of Superconductivity](https://doi.org/10.1103/PhysRev.108.1175) — Bardeen et al. | 1957 | research | paper | [Superconductivity](superconductivity.md), [BCS theory of superconductivity](bcs-theory.md) |
 | 19 | ✅ [Possible new effects in superconductive tunnelling](https://doi.org/10.1016/0031-9163%2862%2991369-0) — Josephson | 1962 | research | paper | [Josephson effect](josephson-effect.md) |
 | 20 | ✅ [Resistance Minimum in Dilute Magnetic Alloys](https://doi.org/10.1143/PTP.32.37) — Kondo | 1964 | research | paper | [Kondo effect](kondo-effect.md) |

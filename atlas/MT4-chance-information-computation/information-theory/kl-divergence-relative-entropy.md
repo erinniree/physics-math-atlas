@@ -34,7 +34,7 @@ It connects information theory to statistics (likelihood, hypothesis testing), l
 
 1. ✅ **On Information and Sufficiency**. Kullback, Solomon; Leibler, Richard A., 1951. _The Annals of Mathematical Statistics_. `research · paper · origin`. [DOI 10.1214/aoms/1177729694](https://doi.org/10.1214/aoms/1177729694)
    Defines the Kullback-Leibler divergence (relative entropy), a measure of how different two probability distributions are; it links statistics, information theory, physics and machine learning.
-2. **Elements of Information Theory**. Cover, Thomas M.; Thomas, Joy A., 1991. _Wiley_. `grad · textbook · textbook`. [link](https://archive.org/details/elementsofinform0000cove) · ISBN [9780471062592](https://openlibrary.org/isbn/9780471062592)
+2. ✅ **Elements of Information Theory**. Cover, Thomas M.; Thomas, Joy A., 1991. _Wiley_. `grad · textbook · textbook`. [link](https://archive.org/details/elementsofinform0000cove) · ISBN [9780471062592](https://openlibrary.org/isbn/9780471062592)
    The standard textbook of information theory: entropy, data compression, channel capacity, rate-distortion, network information theory and links to statistics and gambling.
 
 ## SHOULD read/watch

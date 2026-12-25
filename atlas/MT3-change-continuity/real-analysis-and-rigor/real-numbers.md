@@ -8,7 +8,7 @@ _Also known as:_ completeness of the reals, Dedekind cut, continuum
 |---|---|---|---|---|
 | structure | settled | ★★★☆☆ | 1872 | Dedekind, Richard; Cantor, Georg; Weierstrass, Karl |
 
-**Origin work:** [Stetigkeit und irrationale Zahlen](https://openlibrary.org/works/OL2409718W) (Dedekind, 1872)
+**Origin work:** ✅ [Stetigkeit und irrationale Zahlen](https://openlibrary.org/works/OL2409718W) (Dedekind, 1872)
 
 ## What it is
 
@@ -40,7 +40,7 @@ Every theorem of calculus that says 'there exists a point where...' secretly dep
 
 ## MUST read/watch
 
-1. **Stetigkeit und irrationale Zahlen**. Dedekind, Richard, 1872. _Vieweg, Braunschweig (English: Essays on the Theory of Numbers, trans. W. W. Beman, 1901)_. `undergrad · historical-text · origin`. [link](https://openlibrary.org/works/OL2409718W) · ISBN [9780548089859](https://openlibrary.org/isbn/9780548089859)
+1. ✅ **Stetigkeit und irrationale Zahlen**. Dedekind, Richard, 1872. _Vieweg, Braunschweig (English: Essays on the Theory of Numbers, trans. W. W. Beman, 1901)_. `undergrad · historical-text · origin`. [link](https://openlibrary.org/works/OL2409718W) · ISBN [9780548089859](https://openlibrary.org/isbn/9780548089859)
    Dedekind defines each real number as a 'cut' that splits the rational numbers into a lower and an upper part, finally giving a precise meaning to the continuity of the number line. With Cantor's 1872 construction by sequences, it completed the arithmetisation of analysis.
 2. 🔒 **Principles of Mathematical Analysis (3rd ed.)**. Rudin, Walter, 1976. _McGraw-Hill (1st ed. 1953)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0052.05301) · ISBN [9780070542358](https://openlibrary.org/isbn/9780070542358)
    'Baby Rudin', the terse, elegant standard of undergraduate real analysis worldwide: real numbers, metric spaces, continuity, series, the Riemann-Stieltjes integral and uniform convergence.

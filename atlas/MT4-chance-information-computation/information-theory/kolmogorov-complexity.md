@@ -44,7 +44,7 @@ It gives the first rigorous definition of randomness for individual sequences, l
    Independent discovery of program-size complexity; Chaitin later used it to show incompleteness is everywhere (most true statements about randomness cannot be proved).
 3. ✅ **The definition of random sequences**. Martin-Löf, Per, 1966. _Information and Control_. `research · paper · origin`. [link](https://doi.org/10.1016/S0019-9958%2866%2980018-9) · [DOI 10.1016/s0019-9958(66)80018-9](https://doi.org/10.1016/s0019-9958%2866%2980018-9)
    Gives the first satisfactory definition of an individual random sequence (one that passes every effective statistical test), solving a problem von Mises had raised.
-4. **Elements of Information Theory**. Cover, Thomas M.; Thomas, Joy A., 1991. _Wiley_. `grad · textbook · textbook`. [link](https://archive.org/details/elementsofinform0000cove) · ISBN [9780471062592](https://openlibrary.org/isbn/9780471062592)
+4. ✅ **Elements of Information Theory**. Cover, Thomas M.; Thomas, Joy A., 1991. _Wiley_. `grad · textbook · textbook`. [link](https://archive.org/details/elementsofinform0000cove) · ISBN [9780471062592](https://openlibrary.org/isbn/9780471062592)
    The standard textbook of information theory: entropy, data compression, channel capacity, rate-distortion, network information theory and links to statistics and gambling.
 5. **The Information: A History, a Theory, a Flood**. Gleick, James, 2011. _Pantheon Books_. `popular · popular-book · learning`. ISBN [9780375423727](https://openlibrary.org/isbn/9780375423727)
    A prize-winning popular history of information, from talking drums and Babbage to Shannon, Kolmogorov complexity, genes and quantum information; the best big-picture read on the subject.

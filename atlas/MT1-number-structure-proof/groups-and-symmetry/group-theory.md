@@ -115,7 +115,7 @@ _Also linked, but not yet in the atlas:_ `symmetry`
    The encyclopedic graduate reference for algebra (first edition 1965): groups, rings, modules, fields, Galois theory, representations and homological algebra, written in the Bourbaki-era abstract style.
 20. **Topics in Algebra**. Herstein, I. N., 1964. _Blaisdell / Wiley (2nd ed. 1975)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL2929167W) · ISBN [9780471010906](https://openlibrary.org/isbn/9780471010906)
    A classic, elegant undergraduate algebra text that trained generations of mathematicians.
-21. **Moderne Algebra (English: Algebra)**. van der Waerden, B. L., 1930. _Springer_. `grad · textbook · milestone`. [link](https://openlibrary.org/works/OL1304732W) · ISBN [9780387974248](https://openlibrary.org/isbn/9780387974248)
+21. ✅ **Moderne Algebra (English: Algebra)**. van der Waerden, B. L., 1930. _Springer_. `grad · textbook · milestone`. [link](https://openlibrary.org/works/OL1304732W) · ISBN [9780387974248](https://openlibrary.org/isbn/9780387974248)
    Written from the lectures of Emmy Noether and Emil Artin, this book defined 'modern algebra' as the study of structures (groups, rings, fields) and set the template for every algebra textbook since.
 22. **Group Theory in a Nutshell for Physicists**. Zee, A., 2016. _Princeton University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL17929814W) · ISBN [9780691162690](https://openlibrary.org/isbn/9780691162690)
    A lively, intuitive physics-first tour of finite and Lie groups and their representations, ending with the Standard Model and grand unification.

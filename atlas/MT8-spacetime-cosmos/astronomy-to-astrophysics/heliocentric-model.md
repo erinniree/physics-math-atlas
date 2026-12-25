@@ -32,7 +32,7 @@ It demoted the Earth from the centre of everything and explained odd planetary l
 
 1. ✅ **De revolutionibus orbium coelestium libri VI (On the Revolutions of the Heavenly Spheres)**. Copernicus, Nicolaus, 1543. _Johannes Petreius, Nuremberg_. `undergrad · historical-text · origin`. [link](https://archive.org/details/nicolaicopernici00cope_1) · ISBN [9781573920353](https://openlibrary.org/isbn/9781573920353)
    The book that put the Sun, not the Earth, at the centre of the planetary system, explaining the planets' looping motions as an effect of our own orbit; it began the Copernican revolution though it still used circles and epicycles. (ISBN is the Prometheus English translation.)
-2. **The Copernican Revolution: Planetary Astronomy in the Development of Western Thought**. Kuhn, Thomas S., 1957. _Harvard University Press_. `popular · book · survey`. [link](https://openlibrary.org/works/OL3259266W) · ISBN [9780674171039](https://openlibrary.org/isbn/9780674171039)
+2. ✅ **The Copernican Revolution: Planetary Astronomy in the Development of Western Thought**. Kuhn, Thomas S., 1957. _Harvard University Press_. `popular · book · survey`. [link](https://openlibrary.org/works/OL3259266W) · ISBN [9780674171039](https://openlibrary.org/isbn/9780674171039)
    Kuhn's clear account of how the earth-centred universe of Aristotle and Ptolemy gave way to Copernicus, Kepler and Galileo, and why that change reshaped physics, philosophy and religion.
 
 ## SHOULD read/watch

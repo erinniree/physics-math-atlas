@@ -68,7 +68,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 4 | Large Deviations Techniques and Applications (2nd edition) — Dembo and Zeitouni | 1998 | grad | textbook | [Large deviations](large-deviations.md) |
 | 5 | An Introduction to Random Matrices — Anderson et al. | 2010 | grad | textbook | [Random matrix theory](random-matrix-theory.md) |
 | 6 | ✅ [Probability: Theory and Examples (5th edition)](https://sites.math.duke.edu/~rtd/PTE/pte.html) — Durrett | 2019 | grad | textbook | [Probability theory on Kolmogorov's axioms](probability-theory.md), [Martingales](martingales.md) |
-| 7 | Stochastic Processes — Doob | 1953 | research | textbook | [Martingales](martingales.md) |
+| 7 | ✅ Stochastic Processes — Doob | 1953 | research | textbook | [Martingales](martingales.md) |
 | 8 | ✅ [Characteristic Vectors of Bordered Matrices With Infinite Dimensions](https://doi.org/10.2307/1970079) — Wigner | 1955 | research | paper | [Random matrix theory](random-matrix-theory.md) |
 | 9 | ✅ [Statistical Theory of the Energy Levels of Complex Systems. I](https://doi.org/10.1063/1.1703773) — Dyson | 1962 | research | paper | [Random matrix theory](random-matrix-theory.md) |
 | 10 | ✅ [Asymptotic probabilities and differential equations](https://doi.org/10.1002/cpa.3160190303) — Varadhan | 1966 | research | paper | [Large deviations](large-deviations.md) |

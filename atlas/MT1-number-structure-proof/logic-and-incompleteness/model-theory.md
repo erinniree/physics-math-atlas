@@ -35,7 +35,7 @@ Begun by Löwenheim, Skolem and Tarski, it grew into a powerful branch of mathem
 
 1. ✅ **Model Theory: An Introduction**. Marker, David, 2002. _Springer (GTM 217)_. `grad · textbook · textbook`. [DOI 10.1007/b98860](https://doi.org/10.1007/b98860)
    The standard graduate introduction to modern model theory, from compactness to stability and applications to algebra.
-2. **Pojęcie prawdy w językach nauk dedukcyjnych (The Concept of Truth in Formalized Languages; German 1935/36)**. Tarski, Alfred, 1933. _Warsaw Scientific Society; German: Studia Philosophica 1 (1935)_. `research · paper · origin`
+2. ⚠️ **Pojęcie prawdy w językach nauk dedukcyjnych (The Concept of Truth in Formalized Languages; German 1935/36)**. Tarski, Alfred, 1933. _Warsaw Scientific Society; German: Studia Philosophica 1 (1935)_. `research · paper · origin`
    Tarski gives the first precise definition of truth for a formal language and proves arithmetic truth cannot be defined inside arithmetic. Founded formal semantics and model theory.
 3. ✅ **Über Möglichkeiten im Relativkalkül**. Löwenheim, Leopold, 1915. _Mathematische Annalen 76_. `research · paper · origin`. [DOI 10.1007/bf01458217](https://doi.org/10.1007/bf01458217)
    The first theorem of model theory: if a first-order statement has an infinite model, it has a countable one. Skolem’s refinement leads to the "Skolem paradox" that set theory itself has countable models.

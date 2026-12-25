@@ -34,7 +34,7 @@ It created the methods and institutions of modern physics, such as experiment, m
 
 ## MUST read/watch
 
-1. **The Copernican Revolution: Planetary Astronomy in the Development of Western Thought**. Kuhn, Thomas S., 1957. _Harvard University Press_. `popular · book · survey`. [link](https://openlibrary.org/works/OL3259266W) · ISBN [9780674171039](https://openlibrary.org/isbn/9780674171039)
+1. ✅ **The Copernican Revolution: Planetary Astronomy in the Development of Western Thought**. Kuhn, Thomas S., 1957. _Harvard University Press_. `popular · book · survey`. [link](https://openlibrary.org/works/OL3259266W) · ISBN [9780674171039](https://openlibrary.org/isbn/9780674171039)
    Kuhn's clear account of how the earth-centred universe of Aristotle and Ptolemy gave way to Copernicus, Kepler and Galileo, and why that change reshaped physics, philosophy and religion.
 2. ✅ **The Construction of Modern Science: Mechanisms and Mechanics**. Westfall, Richard S., 1971. _Wiley / Cambridge University Press_. `intro · book · survey`. [link](https://archive.org/details/constructionofmo0000west)
    Short classic textbook on the 17th-century scientific revolution, organised around the tension between the mechanical philosophy and mathematical description.

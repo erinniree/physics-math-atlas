@@ -8,7 +8,7 @@ _Also known as:_ lunes of Hippocrates
 |---|---|---|---|---|
 | theorem | settled | ★☆☆☆☆ | 440 BCE | Hippocrates of Chios |
 
-**Origin work:** [A History of Greek Mathematics (2 vols)](https://openlibrary.org/works/OL1099251W) (Heath, 1921)
+**Origin work:** ✅ [A History of Greek Mathematics (2 vols)](https://openlibrary.org/works/OL1099251W) (Heath, 1921)
 
 ## What it is
 
@@ -29,7 +29,7 @@ It raised hopes of squaring the circle and is the oldest surviving Greek proof, 
 
 ## MUST read/watch
 
-1. **A History of Greek Mathematics (2 vols)**. Heath, Thomas Little, 1921. _Clarendon Press, Oxford (Dover reprint 1981)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL1099251W) · ISBN [9780486240732](https://openlibrary.org/isbn/9780486240732)
+1. ✅ **A History of Greek Mathematics (2 vols)**. Heath, Thomas Little, 1921. _Clarendon Press, Oxford (Dover reprint 1981)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL1099251W) · ISBN [9780486240732](https://openlibrary.org/isbn/9780486240732)
    The classic two-volume survey of Greek mathematics from Thales to the late commentators, still the standard English reference for who proved what and how.
 2. ✅ **MacTutor History of Mathematics: Hippocrates of Chios**. O'Connor, John J.; Robertson, Edmund F., 1999. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Hippocrates/)
    Hippocrates of Chios, first known author of an Elements and of the quadrature of lunes.

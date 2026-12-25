@@ -8,7 +8,7 @@ _Also known as:_ theory of stellar interiors, Eddington's standard model
 |---|---|---|---|---|
 | theory | settled | ★★★☆☆ | 1926 | Eddington, Arthur; Chandrasekhar, Subrahmanyan; Schwarzschild, Martin |
 
-**Origin work:** The Internal Constitution of the Stars (Eddington, 1926)
+**Origin work:** ✅ The Internal Constitution of the Stars (Eddington, 1926)
 
 ## What it is
 
@@ -45,7 +45,7 @@ Eddington's Internal Constitution of the Stars (1926) made stars a solvable phys
 
 ## MUST read/watch
 
-1. **The Internal Constitution of the Stars**. Eddington, Arthur S., 1926. _Cambridge University Press_. `grad · book · origin`
+1. ✅ **The Internal Constitution of the Stars**. Eddington, Arthur S., 1926. _Cambridge University Press_. `grad · book · origin`
    The founding textbook of stellar physics: it treats a star as a ball of gas balanced between gravity and the pressure of gas and radiation, and derives the link between a star's mass and brightness.
 2. **Stellar Structure and Evolution (2nd edition)**. Kippenhahn, Rudolf; Weigert, Alfred; Weiss, Achim, 2012. _Springer_. `grad · textbook · textbook`. [link](https://link.springer.com/978-3-642-30255-8) · ISBN [9783642302558](https://openlibrary.org/isbn/9783642302558)
    The standard graduate textbook on how stars are built and how they evolve from birth to white dwarf, neutron star or black hole.

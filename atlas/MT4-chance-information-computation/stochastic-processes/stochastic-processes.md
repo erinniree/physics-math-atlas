@@ -43,7 +43,7 @@ Random processes are how probability models change: from the diffusion of molecu
 
 ## MUST read/watch
 
-1. **Stochastic Processes**. Doob, Joseph L., 1953. _Wiley_. `research · textbook · origin`
+1. ✅ **Stochastic Processes**. Doob, Joseph L., 1953. _Wiley_. `research · textbook · origin`
    Doob's treatise put the theory of stochastic processes on Kolmogorov's foundations and developed martingale theory (convergence theorems, optional stopping), which became one of probability's main tools.
 2. **Probability and Random Processes (3rd edition)**. Grimmett, Geoffrey; Stirzaker, David, 2001. _Oxford University Press_. `undergrad · textbook · textbook`
    A comprehensive undergraduate-to-graduate text on probability and random processes (Markov chains, queues, martingales, diffusion), with a large companion problem book.

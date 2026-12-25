@@ -62,7 +62,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
 | 1 | [A Radical Approach to Lebesgue's Theory of Integration](https://openlibrary.org/works/OL14861746W) — Bressoud | 2008 | undergrad | textbook | [Lebesgue integral](lebesgue-integral.md) |
-| 2 | [Real Analysis: Measure Theory, Integration, and Hilbert Spaces (Princeton Lectures in Analysis III)](https://zbmath.org/?q=an%3A1081.28001) — Stein and Shakarchi | 2005 | grad | textbook | [Lebesgue integral](lebesgue-integral.md), [Measure theory](measure-theory.md), [Lp spaces and the Riesz-Fischer theorem](lp-spaces.md) |
+| 2 | 🔒 [Real Analysis: Measure Theory, Integration, and Hilbert Spaces (Princeton Lectures in Analysis III)](https://zbmath.org/?q=an%3A1081.28001) — Stein and Shakarchi | 2005 | grad | textbook | [Lebesgue integral](lebesgue-integral.md), [Measure theory](measure-theory.md), [Lp spaces and the Riesz-Fischer theorem](lp-spaces.md) |
 | 3 | [An Introduction to Measure Theory](https://zbmath.org/?q=an%3A1231.28001) — Tao | 2011 | grad | textbook | [Measure theory](measure-theory.md) |
 | 4 | ✅ [Intégrale, longueur, aire (thèse)](https://doi.org/10.1007/BF02420592) — Lebesgue | 1902 | research | paper | [Lebesgue integral](lebesgue-integral.md), [Measure theory](measure-theory.md) |
 | 5 | 🔒 [Sur les systèmes orthogonaux de fonctions](https://zbmath.org/?q=an%3A38.0420.04) — Riesz | 1907 | research | paper | [Lp spaces and the Riesz-Fischer theorem](lp-spaces.md) |

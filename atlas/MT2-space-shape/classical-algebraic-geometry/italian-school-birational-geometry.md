@@ -31,7 +31,7 @@ The Italians had marvellous geometric intuition but their proofs grew unreliable
 
 ## MUST read/watch
 
-1. **Complex Algebraic Surfaces (2nd edition, LMS Student Texts 34)**. Beauville, Arnaud, 1996. _Cambridge University Press (French original 1978)_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511623936](https://doi.org/10.1017/cbo9780511623936) · ISBN [9780521498425](https://openlibrary.org/isbn/9780521498425)
+1. ✅ **Complex Algebraic Surfaces (2nd edition, LMS Student Texts 34)**. Beauville, Arnaud, 1996. _Cambridge University Press (French original 1978)_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511623936](https://doi.org/10.1017/cbo9780511623936) · ISBN [9780521498425](https://openlibrary.org/isbn/9780521498425)
    A short, clear account of the Enriques-Kodaira classification of complex surfaces, the best route to the Italian school's results in modern form.
 2. **Le superficie algebriche**. Enriques, Federigo, 1949. _Zanichelli, Bologna_. `research · historical-text · milestone`
    Enriques' summing-up of the Italian school's classification of algebraic surfaces, brilliant in intuition but criticised for gaps in rigour, which prompted Zariski's and Weil's rebuilding of foundations.

@@ -35,7 +35,7 @@ It was the 'periodic table' of particle physics, famously confirmed when the pre
 
 1. ✅ **A schematic model of baryons and mesons**. Gell-Mann, Murray, 1964. _Physics Letters_. `research · paper · origin`. [link](https://doi.org/10.1016/S0031-9163%2864%2992001-3) · [DOI 10.1016/s0031-9163(64)92001-3](https://doi.org/10.1016/s0031-9163%2864%2992001-3)
    Two pages proposing that protons, neutrons and mesons are made of three kinds of 'quarks' with fractional electric charge, explaining the eightfold-way patterns.
-2. **An SU(3) model for strong interaction symmetry and its breaking**. Zweig, George, 1964. _CERN preprint CERN-TH-401/412_. `research · paper · origin`
+2. ✅ **An SU(3) model for strong interaction symmetry and its breaking**. Zweig, George, 1964. _CERN preprint CERN-TH-401/412_. `research · paper · origin`
    Zweig independently proposed that hadrons are built from three fundamental constituents he called 'aces', at the same time as Gell-Mann's quarks.
 3. ✅ **Introduction to Elementary Particles (2nd revised edition)**. Griffiths, David, 2008. _Wiley-VCH_. `undergrad · textbook · textbook`. [link](https://www.wiley-vch.de/en/areas-interest/natural-sciences/introduction-to-elementary-particles-978-3-527-40601-2) · ISBN [9783527406012](https://openlibrary.org/isbn/9783527406012)
    The standard undergraduate introduction to particle physics, opening with a famous historical chapter on how the particle zoo was discovered and tamed, then teaching Feynman diagrams, QED, QCD and the weak force.

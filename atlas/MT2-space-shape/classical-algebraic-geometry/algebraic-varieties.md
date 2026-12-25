@@ -50,7 +50,7 @@ Varieties are the basic objects of the subject, the way groups are for algebra. 
    Free, very clear lecture notes widely used worldwide; the 2014 version needs almost no prerequisites and is a gentle bridge from classical varieties to schemes and cohomology.
 4. ✅ **18.725 Algebraic Geometry (Fall 2015)**. MIT OpenCourseWare, 2015. _MIT OpenCourseWare_. `grad · course · learning`. [link](https://ocw.mit.edu/courses/18-725-algebraic-geometry-fall-2015/)
    A free graduate first course: varieties over algebraically closed fields, the complex-analytic comparison, curves and surfaces, and an introduction to schemes, with lecture notes and problem sets.
-5. **Algebraic geometry lecture series (YouTube channel of Richard E. Borcherds)**. Borcherds, Richard E., 2020. _YouTube_. `grad · video · learning`. [link](https://www.youtube.com/@richarde.borcherds7998)
+5. 🔗 **Algebraic geometry lecture series (YouTube channel of Richard E. Borcherds)**. Borcherds, Richard E., 2020. _YouTube_. `grad · video · learning`. [link](https://www.youtube.com/@richarde.borcherds7998)
    A Fields medallist's recorded Berkeley courses on algebraic geometry (varieties, then schemes), used by learning seminars alongside Hartshorne; clear and free.
 6. ⚠️ **Algebraic Geometry (article IV.4 in The Princeton Companion to Mathematics)**. Kollár, János, 2008. _The Princeton Companion to Mathematics (ed. T. Gowers), Princeton University Press_. `intro · encyclopedia · survey`
    A short, non-technical overview of what algebraic geometers study and why, written by a leading expert for the Princeton Companion.

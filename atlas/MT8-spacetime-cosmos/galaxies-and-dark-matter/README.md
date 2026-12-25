@@ -78,7 +78,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 |---|---|---|---|---|---|
 | 1 | The Day We Found the Universe — Bartusiak | 2009 | popular | popular-book | [Island universes and the Great Debate](island-universes-debate.md) |
 | 2 | ✅ [Extragalactic nebulae](https://doi.org/10.1086/143018) — Hubble | 1926 | undergrad | paper | [Island universes and the Great Debate](island-universes-debate.md) |
-| 3 | Die Rotverschiebung von extragalaktischen Nebeln — Zwicky | 1933 | undergrad | paper | [Dark matter](dark-matter.md) |
+| 3 | ✅ Die Rotverschiebung von extragalaktischen Nebeln — Zwicky | 1933 | undergrad | paper | [Dark matter](dark-matter.md) |
 | 4 | ✅ [Nebulae as Gravitational Lenses](https://doi.org/10.1103/PhysRev.51.290) — Zwicky | 1937 | undergrad | paper | [Gravitational lensing](gravitational-lensing.md) |
 | 5 | ✅ [3C 273: A Star-Like Object with Large Red-Shift](https://doi.org/10.1038/1971040a0) — Schmidt | 1963 | undergrad | paper | [Quasars and active galactic nuclei](quasars-and-agn.md) |
 | 6 | ✅ [Rotation of the Andromeda Nebula from a Spectroscopic Survey of Emission Regions](https://doi.org/10.1086/150317) — Rubin and Ford | 1970 | undergrad | paper | [Flat galaxy rotation curves](galaxy-rotation-curves.md) |

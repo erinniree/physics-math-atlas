@@ -32,7 +32,7 @@ The discovery broke the Pythagorean belief that everything is whole-number ratio
 
 ## MUST read/watch
 
-1. **A History of Greek Mathematics (2 vols)**. Heath, Thomas Little, 1921. _Clarendon Press, Oxford (Dover reprint 1981)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL1099251W) · ISBN [9780486240732](https://openlibrary.org/isbn/9780486240732)
+1. ✅ **A History of Greek Mathematics (2 vols)**. Heath, Thomas Little, 1921. _Clarendon Press, Oxford (Dover reprint 1981)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL1099251W) · ISBN [9780486240732](https://openlibrary.org/isbn/9780486240732)
    The classic two-volume survey of Greek mathematics from Thales to the late commentators, still the standard English reference for who proved what and how.
 2. ✅ **MacTutor History of Mathematics: The real numbers: Pythagoras to Stevin**. O'Connor, John J.; Robertson, Edmund F., 2005. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/Real_numbers_1/)
    How the idea of number grew from Pythagorean whole-number ratios through incommensurables and Eudoxus to Stevin's view that all magnitudes are numbers.

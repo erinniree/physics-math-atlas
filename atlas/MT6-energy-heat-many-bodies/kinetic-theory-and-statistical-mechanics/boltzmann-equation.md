@@ -8,7 +8,7 @@ _Also known as:_ Boltzmann equation
 |---|---|---|---|---|
 | law | active-research | ★★★★☆ | 1872 | Boltzmann, Ludwig |
 
-**Origin work:** Weitere Studien uber das Warmegleichgewicht unter Gasmolekulen (Boltzmann, 1872)
+**Origin work:** ⚠️ Weitere Studien uber das Warmegleichgewicht unter Gasmolekulen (Boltzmann, 1872)
 
 ## What it is
 
@@ -31,7 +31,7 @@ It explains viscosity, heat conduction and the approach to equilibrium, and is s
 
 ## MUST read/watch
 
-1. **Weitere Studien uber das Warmegleichgewicht unter Gasmolekulen**. Boltzmann, Ludwig, 1872. _Sitzungsberichte der Kaiserlichen Akademie der Wissenschaften Wien 66, 275-370; English in Brush, Kinetic Theory vol. 2_. `research · paper · origin`
+1. ⚠️ **Weitere Studien uber das Warmegleichgewicht unter Gasmolekulen**. Boltzmann, Ludwig, 1872. _Sitzungsberichte der Kaiserlichen Akademie der Wissenschaften Wien 66, 275-370; English in Brush, Kinetic Theory vol. 2_. `research · paper · origin`
    Introduces the Boltzmann transport equation and the H-theorem: collisions drive any gas toward the Maxwell distribution while a quantity H only decreases, a mechanical picture of the second law.
 2. ✅ **Lectures on Kinetic Theory**. Tong, David, 2012. _University of Cambridge, DAMTP_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/kinetic.html)
    Notes on how macroscopic irreversible behaviour emerges: Brownian motion and the Langevin and Fokker-Planck equations, the Boltzmann equation and H-theorem, and the derivation of fluid equations.

@@ -8,7 +8,7 @@ _Also known as:_ missing mass, cold dark matter
 |---|---|---|---|---|
 | discovery | open-problem | ★★☆☆☆ | 1933 | Zwicky, Fritz; Rubin, Vera; Ford, W. Kent; Peebles, P. J. E.; Ostriker, Jeremiah |
 
-**Origin work:** Die Rotverschiebung von extragalaktischen Nebeln (Zwicky, 1933)
+**Origin work:** ✅ Die Rotverschiebung von extragalaktischen Nebeln (Zwicky, 1933)
 
 ## What it is
 
@@ -37,7 +37,7 @@ Dark matter is the scaffolding on which galaxies formed, and without it the stan
 
 ## MUST read/watch
 
-1. **Die Rotverschiebung von extragalaktischen Nebeln**. Zwicky, Fritz, 1933. _Helvetica Physica Acta_. `undergrad · paper · origin`
+1. ✅ **Die Rotverschiebung von extragalaktischen Nebeln**. Zwicky, Fritz, 1933. _Helvetica Physica Acta_. `undergrad · paper · origin`
    Zwicky measured galaxy speeds in the Coma cluster and found they move far too fast for the visible mass to hold them together, inferring huge amounts of unseen "dunkle Materie" (dark matter).
 2. ✅ **Rotational properties of 21 Sc galaxies with a large range of luminosities and radii**. Rubin, Vera C.; Ford, W. Kent; Thonnard, Norbert, 1980. _The Astrophysical Journal_. `undergrad · paper · milestone`. [DOI 10.1086/158003](https://doi.org/10.1086/158003)
    Showed that "flat" rotation curves are the rule in spiral galaxies: stars far from the centre orbit as fast as those near it, so most of a galaxy's mass must be invisible. This convinced astronomers that dark matter is real.

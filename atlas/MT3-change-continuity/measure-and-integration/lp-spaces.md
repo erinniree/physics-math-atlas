@@ -35,7 +35,7 @@ This showed that functions can be treated like vectors in an infinite-dimensiona
 
 ## MUST read/watch
 
-1. **Real Analysis: Measure Theory, Integration, and Hilbert Spaces (Princeton Lectures in Analysis III)**. Stein, Elias M.; Shakarchi, Rami, 2005. _Princeton University Press_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A1081.28001) · ISBN [9780691113869](https://openlibrary.org/isbn/9780691113869)
+1. 🔒 **Real Analysis: Measure Theory, Integration, and Hilbert Spaces (Princeton Lectures in Analysis III)**. Stein, Elias M.; Shakarchi, Rami, 2005. _Princeton University Press_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A1081.28001) · ISBN [9780691113869](https://openlibrary.org/isbn/9780691113869)
    A motivated introduction to Lebesgue measure and integration and Hilbert spaces, always tied back to the Fourier-analysis problems that created them.
 2. 🔒 **Sur les systèmes orthogonaux de fonctions**. Riesz, Frigyes, 1907. _Comptes Rendus de l'Académie des Sciences 144, 615-619_. `research · paper · origin`. [link](https://zbmath.org/?q=an%3A38.0420.04)
    Riesz (simultaneously with Fischer) proves that square-integrable functions form a complete space and correspond exactly to square-summable Fourier coefficients: the Riesz-Fischer theorem, showing functions can be treated as infinite-dimensional vectors.

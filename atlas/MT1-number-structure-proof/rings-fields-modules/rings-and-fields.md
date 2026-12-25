@@ -46,7 +46,7 @@ These notions, named by Dedekind, Hilbert and Steinitz and made axiomatic by Noe
 
 ## MUST read/watch
 
-1. **Moderne Algebra (English: Algebra)**. van der Waerden, B. L., 1930. _Springer_. `grad · textbook · milestone`. [link](https://openlibrary.org/works/OL1304732W) · ISBN [9780387974248](https://openlibrary.org/isbn/9780387974248)
+1. ✅ **Moderne Algebra (English: Algebra)**. van der Waerden, B. L., 1930. _Springer_. `grad · textbook · milestone`. [link](https://openlibrary.org/works/OL1304732W) · ISBN [9780387974248](https://openlibrary.org/isbn/9780387974248)
    Written from the lectures of Emmy Noether and Emil Artin, this book defined 'modern algebra' as the study of structures (groups, rings, fields) and set the template for every algebra textbook since.
 2. ✅ **Algebraische Theorie der Körper**. Steinitz, Ernst, 1910. _Journal für die reine und angewandte Mathematik 137_. `research · paper · origin`. [DOI 10.1515/crll.1910.137.167](https://doi.org/10.1515/crll.1910.137.167)
    The first fully abstract theory of fields: classifies field extensions, proves every field has an algebraic closure, and introduces transcendence degree. A model for the axiomatic style of 20th-century algebra.

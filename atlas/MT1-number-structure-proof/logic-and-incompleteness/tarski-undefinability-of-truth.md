@@ -8,7 +8,7 @@ _Also known as:_ semantic theory of truth, Tarski’s theorem
 |---|---|---|---|---|
 | theorem | settled | ★★★☆☆ | 1933 | Tarski, Alfred |
 
-**Origin work:** Pojęcie prawdy w językach nauk dedukcyjnych (The Concept of Truth in Formalized Languages; German 1935/36) (Tarski, 1933)
+**Origin work:** ⚠️ Pojęcie prawdy w językach nauk dedukcyjnych (The Concept of Truth in Formalized Languages; German 1935/36) (Tarski, 1933)
 
 ## What it is
 
@@ -29,7 +29,7 @@ It separated the language being studied from the language used to study it, whic
 
 ## MUST read/watch
 
-1. **Pojęcie prawdy w językach nauk dedukcyjnych (The Concept of Truth in Formalized Languages; German 1935/36)**. Tarski, Alfred, 1933. _Warsaw Scientific Society; German: Studia Philosophica 1 (1935)_. `research · paper · origin`
+1. ⚠️ **Pojęcie prawdy w językach nauk dedukcyjnych (The Concept of Truth in Formalized Languages; German 1935/36)**. Tarski, Alfred, 1933. _Warsaw Scientific Society; German: Studia Philosophica 1 (1935)_. `research · paper · origin`
    Tarski gives the first precise definition of truth for a formal language and proves arithmetic truth cannot be defined inside arithmetic. Founded formal semantics and model theory.
 2. ✅ **The Semantic Conception of Truth and the Foundations of Semantics**. Tarski, Alfred, 1944. _Philosophy and Phenomenological Research 4_. `undergrad · paper · survey`. [DOI 10.2307/2102968](https://doi.org/10.2307/2102968)
    Tarski’s own non-technical explanation of his definition of truth ("snow is white" is true if and only if snow is white) and why a language cannot define its own truth.

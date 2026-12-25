@@ -31,7 +31,7 @@ Surfaces are where new phenomena first appear (blowing up points, exceptional cu
 
 ## MUST read/watch
 
-1. **Complex Algebraic Surfaces (2nd edition, LMS Student Texts 34)**. Beauville, Arnaud, 1996. _Cambridge University Press (French original 1978)_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511623936](https://doi.org/10.1017/cbo9780511623936) · ISBN [9780521498425](https://openlibrary.org/isbn/9780521498425)
+1. ✅ **Complex Algebraic Surfaces (2nd edition, LMS Student Texts 34)**. Beauville, Arnaud, 1996. _Cambridge University Press (French original 1978)_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511623936](https://doi.org/10.1017/cbo9780511623936) · ISBN [9780521498425](https://openlibrary.org/isbn/9780521498425)
    A short, clear account of the Enriques-Kodaira classification of complex surfaces, the best route to the Italian school's results in modern form.
 2. **Algebraic Geometry (Graduate Texts in Mathematics 52)**. Hartshorne, Robin, 1977. _Springer-Verlag_. `grad · textbook · textbook`. [link](https://link.springer.com/978-0-387-90244-9) · ISBN [9780387902449](https://openlibrary.org/isbn/9780387902449)
    The classic graduate text that made Grothendieck's schemes and sheaf cohomology learnable, followed by curves and surfaces; its appendix outlines the Weil conjectures. Nearly every algebraic geometer of the last 45 years learned from it.

@@ -8,7 +8,7 @@ _Also known as:_ buoyancy, Archimedes' principle, Pascal's law, Stevin's hydrost
 |---|---|---|---|---|
 | law | settled | ★☆☆☆☆ | 250 BCE | Archimedes; Stevin, Simon; Pascal, Blaise |
 
-**Origin work:** [The Works of Archimedes](https://openlibrary.org/works/OL5681640W) (Archimedes and Heath, 1897)
+**Origin work:** ✅ [The Works of Archimedes](https://openlibrary.org/works/OL5681640W) (Archimedes and Heath, 1897)
 
 ## What it is
 
@@ -29,7 +29,7 @@ Archimedes' On Floating Bodies is the oldest surviving piece of mathematical phy
 
 ## MUST read/watch
 
-1. **The Works of Archimedes**. Archimedes; Heath, Thomas L. (ed. and trans.), 1897. _Cambridge University Press_. `undergrad · historical-text · origin`. [link](https://openlibrary.org/works/OL5681640W) · ISBN [9780521661614](https://openlibrary.org/isbn/9780521661614)
+1. ✅ **The Works of Archimedes**. Archimedes; Heath, Thomas L. (ed. and trans.), 1897. _Cambridge University Press_. `undergrad · historical-text · origin`. [link](https://openlibrary.org/works/OL5681640W) · ISBN [9780521661614](https://openlibrary.org/isbn/9780521661614)
    English translation of Archimedes' surviving treatises, including On the Sphere and Cylinder, Measurement of a Circle, The Sand Reckoner, On Floating Bodies and On the Equilibrium of Planes. It shows the high point of ancient mathematics: areas and volumes found by limiting arguments and the first mathematical physics of levers and floating.
 2. ✅ **Elementary Fluid Dynamics**. Acheson, David J., 1990. _Oxford University Press (Oxford Applied Mathematics and Computing Science Series)_. `undergrad · textbook · textbook`. [DOI 10.1093/oso/9780198596608.001.0001](https://doi.org/10.1093/oso/9780198596608.001.0001)
    The friendliest rigorous introduction to fluid dynamics, full of real-world puzzles (why does a wing lift? why do vortices tilt?) and short historical notes; the best first textbook on fluids.

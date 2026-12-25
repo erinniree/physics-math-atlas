@@ -8,7 +8,7 @@ _Also known as:_ GIT quotients, stability
 |---|---|---|---|---|
 | technique | settled | ★★★★★ | 1965 | Mumford, David; Hilbert, David |
 
-**Origin work:** [Geometric Invariant Theory](https://link.springer.com/book/9783540569633) (Mumford, 1965)
+**Origin work:** ✅ [Geometric Invariant Theory](https://link.springer.com/book/9783540569633) (Mumford, 1965)
 
 ## What it is
 
@@ -32,7 +32,7 @@ GIT, rooted in Hilbert's 19th-century invariant theory, constructs moduli spaces
 
 ## MUST read/watch
 
-1. **Geometric Invariant Theory**. Mumford, David, 1965. _Springer (Ergebnisse 34; 3rd ed with Fogarty and Kirwan 1994)_. `research · book · origin`. [link](https://link.springer.com/book/9783540569633) · ISBN [9783540569633](https://openlibrary.org/isbn/9783540569633)
+1. ✅ **Geometric Invariant Theory**. Mumford, David, 1965. _Springer (Ergebnisse 34; 3rd ed with Fogarty and Kirwan 1994)_. `research · book · origin`. [link](https://link.springer.com/book/9783540569633) · ISBN [9783540569633](https://openlibrary.org/isbn/9783540569633)
    Creates GIT to construct moduli spaces as quotients, introducing stability; central to Mumford's 1974 Fields Medal.
 
 ## SHOULD read/watch

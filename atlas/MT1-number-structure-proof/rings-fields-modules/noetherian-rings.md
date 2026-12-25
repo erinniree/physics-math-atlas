@@ -41,7 +41,7 @@ Hilbert's 1890 non-constructive proof shocked invariant theorists and Noether's 
 
 ## SHOULD read/watch
 
-1. **Moderne Algebra (English: Algebra)**. van der Waerden, B. L., 1930. _Springer_. `grad · textbook · milestone`. [link](https://openlibrary.org/works/OL1304732W) · ISBN [9780387974248](https://openlibrary.org/isbn/9780387974248)
+1. ✅ **Moderne Algebra (English: Algebra)**. van der Waerden, B. L., 1930. _Springer_. `grad · textbook · milestone`. [link](https://openlibrary.org/works/OL1304732W) · ISBN [9780387974248](https://openlibrary.org/isbn/9780387974248)
    Written from the lectures of Emmy Noether and Emil Artin, this book defined 'modern algebra' as the study of structures (groups, rings, fields) and set the template for every algebra textbook since.
 2. **Commutative Algebra with a View Toward Algebraic Geometry**. Eisenbud, David, 1995. _Springer (Graduate Texts in Mathematics 150)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL473824W) · ISBN [9780387942698](https://openlibrary.org/isbn/9780387942698)
    A large, motivated graduate text on commutative rings that keeps the geometry in view and includes Gröbner bases and homological methods.

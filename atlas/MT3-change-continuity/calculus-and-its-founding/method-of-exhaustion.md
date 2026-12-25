@@ -8,7 +8,7 @@ _Also known as:_ Archimedes' method, exhaustion, exhaustion proofs
 |---|---|---|---|---|
 | technique | settled | ★★☆☆☆ | 250 BCE | Eudoxus of Cnidus; Archimedes |
 
-**Origin work:** [The Works of Archimedes](https://openlibrary.org/works/OL5681640W) (Archimedes and Heath, 1897)
+**Origin work:** ✅ [The Works of Archimedes](https://openlibrary.org/works/OL5681640W) (Archimedes and Heath, 1897)
 
 ## What it is
 
@@ -37,7 +37,7 @@ It is the first rigorous handling of the infinitely small: Archimedes used it to
 
 ## MUST read/watch
 
-1. **The Works of Archimedes**. Archimedes; Heath, Thomas L. (ed. and trans.), 1897. _Cambridge University Press_. `undergrad · historical-text · origin`. [link](https://openlibrary.org/works/OL5681640W) · ISBN [9780521661614](https://openlibrary.org/isbn/9780521661614)
+1. ✅ **The Works of Archimedes**. Archimedes; Heath, Thomas L. (ed. and trans.), 1897. _Cambridge University Press_. `undergrad · historical-text · origin`. [link](https://openlibrary.org/works/OL5681640W) · ISBN [9780521661614](https://openlibrary.org/isbn/9780521661614)
    English translation of Archimedes' surviving treatises, including On the Sphere and Cylinder, Measurement of a Circle, The Sand Reckoner, On Floating Bodies and On the Equilibrium of Planes. It shows the high point of ancient mathematics: areas and volumes found by limiting arguments and the first mathematical physics of levers and floating.
 2. **The Method of Archimedes, Recently Discovered by Heiberg (supplement to The Works of Archimedes)**. Archimedes; Heath, Thomas L. (ed. and trans.), 1912. _Cambridge University Press_. `undergrad · historical-text · origin`
    Archimedes' letter to Eratosthenes (c. 250 BC, rediscovered in a palimpsest in 1906) shows how he found areas and volumes by slicing figures into infinitely thin pieces and 'weighing' them, then proved the results rigorously by exhaustion. It is the deepest ancient anticipation of integral calculus.
@@ -52,7 +52,7 @@ It is the first rigorous handling of the infinitely small: Archimedes used it to
    A lively popular history of calculus from Archimedes to modern applications such as GPS and epidemics, built around the 'infinity principle' of slicing hard problems into infinitely many easy pieces.
 2. ✅ **MacTutor History of Mathematics: The rise of calculus**. O'Connor, John J.; Robertson, Edmund F., 1996. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/The_rise_of_calculus/)
    Short history of the ideas that led to calculus, from Archimedes to Cavalieri, Fermat, Wallis, Barrow, Newton and Leibniz.
-3. **A History of Greek Mathematics (2 vols)**. Heath, Thomas Little, 1921. _Clarendon Press, Oxford (Dover reprint 1981)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL1099251W) · ISBN [9780486240732](https://openlibrary.org/isbn/9780486240732)
+3. ✅ **A History of Greek Mathematics (2 vols)**. Heath, Thomas Little, 1921. _Clarendon Press, Oxford (Dover reprint 1981)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL1099251W) · ISBN [9780486240732](https://openlibrary.org/isbn/9780486240732)
    The classic two-volume survey of Greek mathematics from Thales to the late commentators, still the standard English reference for who proved what and how.
 4. ✅ **MacTutor History of Mathematics: Archimedes of Syracuse**. O'Connor, John J.; Robertson, Edmund F., 1999. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Archimedes/)
    Archimedes' life and the content of all his surviving works.

@@ -32,7 +32,7 @@ This is the single most important change in the history of mathematics: it turne
 
 ## MUST read/watch
 
-1. **A History of Greek Mathematics (2 vols)**. Heath, Thomas Little, 1921. _Clarendon Press, Oxford (Dover reprint 1981)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL1099251W) · ISBN [9780486240732](https://openlibrary.org/isbn/9780486240732)
+1. ✅ **A History of Greek Mathematics (2 vols)**. Heath, Thomas Little, 1921. _Clarendon Press, Oxford (Dover reprint 1981)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL1099251W) · ISBN [9780486240732](https://openlibrary.org/isbn/9780486240732)
    The classic two-volume survey of Greek mathematics from Thales to the late commentators, still the standard English reference for who proved what and how.
 2. **The Shaping of Deduction in Greek Mathematics: A Study in Cognitive History**. Netz, Reviel, 1999. _Cambridge University Press_. `research · book · survey`. [link](https://openlibrary.org/works/OL1886648W) · ISBN [9780521541206](https://openlibrary.org/isbn/9780521541206)
    Explains how Greek mathematicians made deductive proof work in practice, through lettered diagrams and a fixed formulaic language; the key modern study of how the idea of proof was born.

@@ -352,7 +352,7 @@
  "newton1687principia": {
   "status": "error",
   "via": "http",
-  "note": "URLError: <urlopen error _ssl.c:1112: The handshake operation timed out>",
+  "note": "URLError: <urlopen error [Errno 61] Connection refused>",
   "trail": "http=error, search_openalex=error",
   "sig": "|||https://openlibrary.org/works/OL20715916W|Philosophiae Naturalis Principia Mathematica",
   "checked": "2026-12-25"
@@ -863,8 +863,8 @@
  "riemann1854hypothesen": {
   "status": "error",
   "via": "http",
-  "note": "HTTP 503 (reclassified: network or server-side, retry later)",
-  "trail": "http=dead, search_openalex=error",
+  "note": "HTTP 503 (server-side, retry later)",
+  "trail": "http=error, search_openalex=error",
   "sig": "|||https://emis.univie.ac.at/classics/Riemann/WKCGeom.pdf|Uber die Hypothesen, welche der Geometrie zu Grunde liegen (On the Hypotheses which lie at the Bases of Geometry)",
   "checked": "2026-12-25"
  },
@@ -979,7 +979,7 @@
   "status": "error",
   "via": "http",
   "note": "URLError: <urlopen error timed out>",
-  "trail": "http=error, search_openalex=error",
+  "trail": "http=error, openalex-search=unverified",
   "sig": "|||https://www.maths.tcd.ie/pub/HistMath/People/Riemann/Papers.html|Grundlagen für eine allgemeine Theorie der Functionen einer veränderlichen complexen Grösse (Inauguraldissertation)",
   "checked": "2026-12-25"
  },
@@ -1018,10 +1018,13 @@
   "checked": "2026-12-25"
  },
  "dedekind1872stetigkeit": {
-  "status": "error",
-  "via": "isbn",
-  "note": "RuntimeError: openlibrary gave no answer after 2 tries",
-  "trail": "isbn=error, http=error, search_openalex=error",
+  "status": "verified",
+  "via": "openalex-search",
+  "found_title": "Stetigkeit und Irrationale Zahlen",
+  "found_year": 1965,
+  "sim": 1.0,
+  "suggested_doi": "10.1007/978-3-663-19573-3_2",
+  "note": "found by title search; earlier checks: isbn=error, http=error",
   "sig": "||9780548089859|https://openlibrary.org/works/OL2409718W|Stetigkeit und irrationale Zahlen",
   "checked": "2026-12-25"
  },
@@ -1053,10 +1056,10 @@
   "checked": "2026-12-24"
  },
  "boltzmann1872weitere": {
-  "status": "error",
-  "via": "search_openalex",
-  "note": "RuntimeError: openalex gave no answer after 3 tries",
-  "trail": "search_openalex=error",
+  "status": "unverified",
+  "via": "openalex-search",
+  "note": "no close match",
+  "trail": "openalex-search=unverified",
   "sig": "||||Weitere Studien uber das Warmegleichgewicht unter Gasmolekulen",
   "checked": "2026-12-25"
  },
@@ -1383,10 +1386,10 @@
   "checked": "2026-12-24"
  },
  "frobenius1896gruppencharaktere": {
-  "status": "error",
-  "via": "search_openalex",
-  "note": "RuntimeError: openalex gave no answer after 3 tries",
-  "trail": "search_openalex=error",
+  "status": "unverified",
+  "via": "openalex-search",
+  "note": "no close match",
+  "trail": "openalex-search=unverified",
   "sig": "||||Über Gruppencharaktere",
   "checked": "2026-12-25"
  },
@@ -1603,10 +1606,13 @@
   "checked": "2026-12-24"
  },
  "nernst1906berechnung": {
-  "status": "error",
-  "via": "search_openalex",
-  "note": "RuntimeError: openalex gave no answer after 3 tries",
-  "trail": "search_openalex=error",
+  "status": "verified",
+  "via": "openalex-search",
+  "found_title": "Ueber die Berechnung chemischer Gleichgewichte aus thermischen Messungen",
+  "found_year": 1906,
+  "sim": 1.0,
+  "suggested_doi": "",
+  "note": "found by title search; earlier checks: none",
   "sig": "||||Ueber die Berechnung chemischer Gleichgewichte aus thermischen Messungen",
   "checked": "2026-12-25"
  },
@@ -1620,10 +1626,10 @@
   "checked": "2026-12-24"
  },
  "brouwer1907grondslagen": {
-  "status": "error",
-  "via": "search_openalex",
-  "note": "RuntimeError: openalex gave no answer after 3 tries",
-  "trail": "search_openalex=error",
+  "status": "unverified",
+  "via": "openalex-search",
+  "note": "no close match",
+  "trail": "openalex-search=unverified",
   "sig": "||||Over de grondslagen der wiskunde (On the Foundations of Mathematics), doctoral thesis",
   "checked": "2026-12-25"
  },
@@ -1760,10 +1766,10 @@
   "checked": "2026-12-24"
  },
  "kamerlinghonnes1911resistance-2": {
-  "status": "error",
-  "via": "search_openalex",
-  "note": "RuntimeError: openalex gave no answer after 3 tries",
-  "trail": "search_openalex=error",
+  "status": "unverified",
+  "via": "openalex-search",
+  "note": "no close match",
+  "trail": "openalex-search=unverified",
   "sig": "||||The resistance of pure mercury at helium temperatures",
   "checked": "2026-12-25"
  },
@@ -2169,10 +2175,10 @@
   "checked": "2026-12-24"
  },
  "einstein1924quantentheorie": {
-  "status": "error",
-  "via": "search_openalex",
-  "note": "RuntimeError: openalex gave no answer after 3 tries",
-  "trail": "search_openalex=error",
+  "status": "unverified",
+  "via": "openalex-search",
+  "note": "no close match",
+  "trail": "openalex-search=unverified",
   "sig": "||||Quantentheorie des einatomigen idealen Gases. Zweite Abhandlung",
   "checked": "2026-12-25"
  },
@@ -2294,10 +2300,13 @@
   "checked": "2026-12-24"
  },
  "eddington1926internal": {
-  "status": "error",
-  "via": "search_openalex",
-  "note": "RuntimeError: openalex gave no answer after 3 tries",
-  "trail": "search_openalex=error",
+  "status": "verified",
+  "via": "openalex-search",
+  "found_title": "The Internal Constitution of the Stars",
+  "found_year": 1920,
+  "sim": 1.0,
+  "suggested_doi": "10.1038/106014a0",
+  "note": "found by title search; earlier checks: none",
   "sig": "||||The Internal Constitution of the Stars",
   "checked": "2026-12-25"
  },
@@ -2462,10 +2471,13 @@
   "checked": "2026-12-24"
  },
  "vanderwaerden1930moderne": {
-  "status": "error",
-  "via": "isbn",
-  "note": "RuntimeError: openlibrary gave no answer after 2 tries",
-  "trail": "isbn=error, http=error, search_openalex=error",
+  "status": "verified",
+  "via": "openalex-search",
+  "found_title": "Book Review: Moderne Algebra",
+  "found_year": 1951,
+  "sim": 0.95,
+  "suggested_doi": "10.1090/s0002-9904-1951-09496-3",
+  "note": "found by title search; earlier checks: isbn=error, http=error",
   "sig": "||9780387974248|https://openlibrary.org/works/OL1304732W|Moderne Algebra (English: Algebra)",
   "checked": "2026-12-25"
  },
@@ -2604,10 +2616,13 @@
   "checked": "2026-12-24"
  },
  "zwicky1933rotverschiebung": {
-  "status": "error",
-  "via": "search_openalex",
-  "note": "RuntimeError: openalex gave no answer after 3 tries",
-  "trail": "search_openalex=error",
+  "status": "verified",
+  "via": "openalex-search",
+  "found_title": "Die Rotverschiebung von extragalaktischen Nebeln",
+  "found_year": 1933,
+  "sim": 1.0,
+  "suggested_doi": "10.5169/seals-110267",
+  "note": "found by title search; earlier checks: none",
   "sig": "||||Die Rotverschiebung von extragalaktischen Nebeln",
   "checked": "2026-12-25"
  },
@@ -2666,10 +2681,10 @@
   "checked": "2026-12-24"
  },
  "tarski1933concept": {
-  "status": "error",
-  "via": "search_openalex",
-  "note": "RuntimeError: openalex gave no answer after 3 tries",
-  "trail": "search_openalex=error",
+  "status": "unverified",
+  "via": "openalex-search",
+  "note": "no close match",
+  "trail": "openalex-search=unverified",
   "sig": "||||Pojęcie prawdy w językach nauk dedukcyjnych (The Concept of Truth in Formalized Languages; German 1935/36)",
   "checked": "2026-12-25"
  },
@@ -2701,10 +2716,13 @@
   "checked": "2026-12-24"
  },
  "fisher1935design": {
-  "status": "error",
-  "via": "search_openalex",
-  "note": "RuntimeError: openalex gave no answer after 3 tries",
-  "trail": "search_openalex=error",
+  "status": "verified",
+  "via": "openalex-search",
+  "found_title": "Design of Experiments",
+  "found_year": 1936,
+  "sim": 1.0,
+  "suggested_doi": "10.1136/bmj.1.3923.554-a",
+  "note": "found by title search; earlier checks: none",
   "sig": "||||The Design of Experiments",
   "checked": "2026-12-25"
  },
@@ -2799,10 +2817,13 @@
   "checked": "2026-12-24"
  },
  "landau1937theory": {
-  "status": "error",
-  "via": "search_openalex",
-  "note": "RuntimeError: openalex gave no answer after 3 tries",
-  "trail": "search_openalex=error",
+  "status": "verified",
+  "via": "openalex-search",
+  "found_title": "The Theory of Phase Transitions",
+  "found_year": 1936,
+  "sim": 1.0,
+  "suggested_doi": "10.1038/138840a0",
+  "note": "found by title search; earlier checks: none",
   "sig": "||||On the theory of phase transitions",
   "checked": "2026-12-25"
  },
@@ -3238,7 +3259,7 @@
   "status": "error",
   "via": "isbn",
   "note": "RuntimeError: openlibrary gave no answer after 2 tries",
-  "trail": "isbn=error, search_openalex=error",
+  "trail": "isbn=error, openalex-search=unverified",
   "sig": "||9780471257080||An Introduction to Probability Theory and Its Applications, Vol. 1 (3rd ed. 1968) and Vol. 2 (1966)",
   "checked": "2026-12-25"
  },
@@ -3260,10 +3281,13 @@
   "checked": "2026-12-24"
  },
  "charney1950numerical": {
-  "status": "error",
-  "via": "search_openalex",
-  "note": "RuntimeError: openalex gave no answer after 3 tries",
-  "trail": "search_openalex=error",
+  "status": "verified",
+  "via": "openalex-search",
+  "found_title": "Numerical Integration of the Barotropic Vorticity Equation",
+  "found_year": 1950,
+  "sim": 1.0,
+  "suggested_doi": "10.3402/tellusa.v2i4.8607",
+  "note": "found by title search; earlier checks: none",
   "sig": "||||Numerical Integration of the Barotropic Vorticity Equation",
   "checked": "2026-12-25"
  },
@@ -3289,7 +3313,7 @@
   "status": "error",
   "via": "isbn",
   "note": "RuntimeError: openlibrary gave no answer after 2 tries",
-  "trail": "isbn=error, search_openalex=error",
+  "trail": "isbn=error, openalex-search=unverified",
   "sig": "||9780950273426||Fourier analysis in number fields and Hecke's zeta-functions (Tate's thesis)",
   "checked": "2026-12-25"
  },
@@ -3531,10 +3555,13 @@
   "checked": "2026-12-24"
  },
  "doob1953stochastic": {
-  "status": "error",
-  "via": "search_openalex",
-  "note": "RuntimeError: openalex gave no answer after 3 tries",
-  "trail": "search_openalex=error",
+  "status": "verified",
+  "via": "openalex-search",
+  "found_title": "Stochastic Processes",
+  "found_year": 1999,
+  "sim": 1.0,
+  "suggested_doi": "10.1137/1.9781611971125",
+  "note": "found by title search; earlier checks: none",
   "sig": "||||Stochastic Processes",
   "checked": "2026-12-25"
  },
@@ -3584,12 +3611,10 @@
   "checked": "2026-12-24"
  },
  "kolmogorov1954conservation": {
-  "status": "mismatch",
-  "via": "crossref",
-  "found_title": "Preservation of conditionally periodic movements with small change in the Hamilton function",
-  "found_year": 2006,
-  "sim": 0.36,
-  "trail": "crossref=mismatch, search_openalex=error",
+  "status": "error",
+  "via": "doi",
+  "note": "RuntimeError: crossref gave no answer after 4 tries",
+  "trail": "doi=error, openalex-search=unverified",
   "sig": "10.1007/bfb0021737||||On the conservation of conditionally periodic motions under small perturbation of the Hamiltonian",
   "checked": "2026-12-25"
  },
@@ -3708,10 +3733,13 @@
   "checked": "2026-12-24"
  },
  "abrikosov1957magnetic": {
-  "status": "error",
-  "via": "search_openalex",
-  "note": "RuntimeError: openalex gave no answer after 3 tries",
-  "trail": "search_openalex=error",
+  "status": "verified",
+  "via": "openalex-search",
+  "found_title": "Magnetic properties of superconductors of the second group",
+  "found_year": 1956,
+  "sim": 1.0,
+  "suggested_doi": "",
+  "note": "found by title search; earlier checks: none",
   "sig": "||||On the magnetic properties of superconductors of the second group",
   "checked": "2026-12-25"
  },
@@ -3734,10 +3762,13 @@
   "checked": "2026-12-24"
  },
  "kuhn1957copernican": {
-  "status": "error",
-  "via": "isbn",
-  "note": "RuntimeError: openlibrary gave no answer after 2 tries",
-  "trail": "isbn=error, http=error, search_openalex=error",
+  "status": "verified",
+  "via": "openalex-search",
+  "found_title": "The Copernican Revolution: Planetary Astronomy in the Development of Western Thought",
+  "found_year": 1970,
+  "sim": 1.0,
+  "suggested_doi": "",
+  "note": "found by title search; earlier checks: isbn=error, http=error",
   "sig": "||9780674171039|https://openlibrary.org/works/OL3259266W|The Copernican Revolution: Planetary Astronomy in the Development of Western Thought",
   "checked": "2026-12-25"
  },
@@ -3769,10 +3800,10 @@
   "checked": "2026-12-24"
  },
  "kolmogorov1958new": {
-  "status": "error",
-  "via": "search_openalex",
-  "note": "RuntimeError: openalex gave no answer after 3 tries",
-  "trail": "search_openalex=error",
+  "status": "unverified",
+  "via": "openalex-search",
+  "note": "no close match",
+  "trail": "openalex-search=unverified",
   "sig": "||||A new metric invariant of transitive dynamical systems and automorphisms of Lebesgue spaces",
   "checked": "2026-12-25"
  },
@@ -3905,7 +3936,7 @@
   "status": "error",
   "via": "isbn",
   "note": "RuntimeError: openlibrary gave no answer after 2 tries",
-  "trail": "isbn=error, search_openalex=error",
+  "trail": "isbn=error, openalex-search=unverified",
   "sig": "||9780814758168||Gödel’s Proof",
   "checked": "2026-12-25"
  },
@@ -4379,10 +4410,13 @@
   "checked": "2026-12-24"
  },
  "zweig1964su3": {
-  "status": "error",
-  "via": "search_openalex",
-  "note": "RuntimeError: openalex gave no answer after 3 tries",
-  "trail": "search_openalex=error",
+  "status": "verified",
+  "via": "openalex-search",
+  "found_title": "The symmetry breaking interaction",
+  "found_year": 1965,
+  "sim": 0.95,
+  "suggested_doi": "10.1103/physicsphysiquefizika.1.203",
+  "note": "found by title search; earlier checks: none",
   "sig": "||||An SU(3) model for strong interaction symmetry and its breaking",
   "checked": "2026-12-25"
  },
@@ -4423,10 +4457,13 @@
   "checked": "2026-12-24"
  },
  "mumford1965geometric": {
-  "status": "error",
-  "via": "http",
-  "note": "HTTP 503 (reclassified: network or server-side, retry later)",
-  "trail": "http=dead, isbn=error, search_openalex=error",
+  "status": "verified",
+  "via": "openalex-search",
+  "found_title": "Geometric Invariant Theory",
+  "found_year": 1994,
+  "sim": 1.0,
+  "suggested_doi": "10.1007/978-3-642-57916-5",
+  "note": "found by title search; earlier checks: isbn=error, http=error",
   "sig": "||9783540569633|https://link.springer.com/book/9783540569633|Geometric Invariant Theory",
   "checked": "2026-12-25"
  },
@@ -4700,11 +4737,11 @@
   "checked": "2026-12-24"
  },
  "fulton1969algebraic": {
-  "status": "dead",
-  "via": "http",
-  "note": "HTTP 404",
-  "trail": "http=dead, search_openalex=error",
-  "sig": "|||https://dept.math.lsa.umich.edu/~wfulton/CurveBook.pdf|Algebraic Curves: An Introduction to Algebraic Geometry",
+  "status": "error",
+  "via": "search_openalex",
+  "note": "RuntimeError: openalex gave no answer after 3 tries",
+  "trail": "search_openalex=error",
+  "sig": "||||Algebraic Curves: An Introduction to Algebraic Geometry",
   "checked": "2026-12-25"
  },
  "harrison1970fluctuations": {
@@ -27008,10 +27045,13 @@
   "checked": "2026-12-24"
  },
  "heath1921history-2": {
-  "status": "error",
-  "via": "isbn",
-  "note": "RuntimeError: openlibrary gave no answer after 2 tries",
-  "trail": "isbn=error, http=error, search_openalex=error",
+  "status": "verified",
+  "via": "openalex-search",
+  "found_title": "A History of Greek Mathematics (2 vols.). By Sir Thomas Heath",
+  "found_year": 1984,
+  "sim": 0.95,
+  "suggested_doi": "10.1080/00029890.1984.11971341",
+  "note": "found by title search; earlier checks: isbn=error, http=error",
   "sig": "||9780486240732|https://openlibrary.org/works/OL1099251W|A History of Greek Mathematics (2 vols)",
   "checked": "2026-12-25"
  },
@@ -27121,10 +27161,13 @@
   "checked": "2026-12-25"
  },
  "heath1897works": {
-  "status": "error",
-  "via": "isbn",
-  "note": "RuntimeError: openlibrary gave no answer after 2 tries",
-  "trail": "isbn=error, http=error, search_openalex=error",
+  "status": "verified",
+  "via": "openalex-search",
+  "found_title": "The works of archimedes",
+  "found_year": 2002,
+  "sim": 1.0,
+  "suggested_doi": "",
+  "note": "found by title search; earlier checks: isbn=error, http=error",
   "sig": "||9780521661614|https://openlibrary.org/works/OL5681640W|The Works of Archimedes",
   "checked": "2026-12-25"
  },
@@ -30743,6 +30786,338 @@
   "note": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known> (reclassified: network or server-side, retry later)",
   "trail": "http=dead, search_openalex=error",
   "sig": "|||https://www.quantamagazine.org/the-four-color-theorem-gets-a-rare-new-proof-20260910/|The Four-Color Theorem Gets a Rare New Proof",
+  "checked": "2026-12-25"
+ },
+ "reid1988undergraduate-2": {
+  "status": "error",
+  "via": "http",
+  "note": "HTTP 521 (reclassified: network or server-side, retry later)",
+  "trail": "http=dead, isbn=error, search_openalex=error",
+  "sig": "||9780521356626|https://old.maa.org/node/106884|Undergraduate Algebraic Geometry (LMS Student Texts 12)",
+  "checked": "2026-12-25"
+ },
+ "cover2006elements": {
+  "via": "http",
+  "found_title": "Elements of information theory : Cover, T. M., 1938- : Free Download, Borrow, and Streaming : Internet Archive",
+  "sim": 1.0,
+  "note": "HTTP 200",
+  "status": "verified",
+  "sig": "||9780471062592|https://archive.org/details/elementsofinform0000cove|Elements of Information Theory",
+  "checked": "2026-12-25"
+ },
+ "kirwan1992complex-2": {
+  "via": "http",
+  "found_title": "Complex Algebraic Curves",
+  "sim": 0.57,
+  "note": "HTTP 200",
+  "status": "reachable",
+  "sig": "||9780521423533|https://www.cambridge.org/core/books/complex-algebraic-curves/1DA895ACD18127789DC05F212A8330E7|Complex Algebraic Curves (LMS Student Texts 23)",
+  "checked": "2026-12-24"
+ },
+ "beauville1996complex-2": {
+  "status": "verified",
+  "via": "openalex",
+  "found_title": "Complex Algebraic Surfaces",
+  "found_year": 1996,
+  "sim": 1.0,
+  "sig": "10.1017/cbo9780511623936||9780521498425|https://doi.org/10.1017/CBO9780511623936|Complex Algebraic Surfaces (2nd edition, LMS Student Texts 34)",
+  "checked": "2026-12-24"
+ },
+ "murray2002mathematical-2": {
+  "status": "error",
+  "via": "search_openalex",
+  "note": "RuntimeError: openalex gave no answer after 3 tries",
+  "trail": "search_openalex=error",
+  "sig": "||||Mathematical Biology I: An Introduction",
+  "checked": "2026-12-25"
+ },
+ "ribenboim2004new": {
+  "status": "error",
+  "via": "search_openalex",
+  "note": "RuntimeError: openalex gave no answer after 3 tries",
+  "trail": "search_openalex=error",
+  "sig": "||||The Little Book of Bigger Primes",
+  "checked": "2026-12-25"
+ },
+ "stein2005real-2": {
+  "status": "blocked",
+  "via": "http",
+  "note": "HTTP 403 (site refuses automated clients)",
+  "trail": "http=blocked, isbn=error",
+  "sig": "||9780691113869|https://zbmath.org/?q=an%3A1081.28001|Real Analysis: Measure Theory, Integration, and Hilbert Spaces (Princeton Lectures in Analysis III)",
+  "checked": "2026-12-25"
+ },
+ "katz2006enumerative-2": {
+  "status": "error",
+  "via": "search_openalex",
+  "note": "RuntimeError: openalex gave no answer after 3 tries",
+  "trail": "search_openalex=error",
+  "sig": "||||Enumerative Geometry and String Theory (Student Mathematical Library 32)",
+  "checked": "2026-12-25"
+ },
+ "sagan2009eratosthenes": {
+  "status": "verified",
+  "via": "youtube-oembed",
+  "found_title": "Carl Sagan - Cosmos - Eratosthenes",
+  "note": "carlsagandotcom",
+  "sig": "|||https://www.youtube.com/watch?v=G8cbIWMv0rI|Carl Sagan - Cosmos - Eratosthenes",
+  "checked": "2026-12-25"
+ },
+ "numberphile2011amicable": {
+  "status": "error",
+  "via": "url",
+  "note": "RuntimeError: youtube gave no answer after 2 tries",
+  "trail": "url=error",
+  "sig": "|||https://www.youtube.com/watch?v=fUSZBVYZdKY|220 and 284 (Amicable Numbers) - Numberphile",
+  "checked": "2026-12-25"
+ },
+ "teded2013zeno": {
+  "status": "error",
+  "via": "url",
+  "note": "RuntimeError: youtube gave no answer after 2 tries",
+  "trail": "url=error",
+  "sig": "|||https://www.youtube.com/watch?v=EfqVnj-sgcc|What is Zeno's Dichotomy Paradox? - Colm Kelleher",
+  "checked": "2026-12-25"
+ },
+ "numberphile2013zeno": {
+  "status": "error",
+  "via": "url",
+  "note": "RuntimeError: youtube gave no answer after 2 tries",
+  "trail": "url=error",
+  "sig": "|||https://www.youtube.com/watch?v=u7Z9UnWOJNY|Zeno's Paradox - Numberphile",
+  "checked": "2026-12-25"
+ },
+ "zhao2015greentao": {
+  "status": "error",
+  "via": "url",
+  "note": "RuntimeError: youtube gave no answer after 2 tries",
+  "trail": "url=error",
+  "sig": "|||https://www.youtube.com/watch?v=KgcDTcAwLJA|The Green-Tao theorem and a relative Szemeredi theorem - Yufei Zhao",
+  "checked": "2026-12-25"
+ },
+ "maa2016khayyam": {
+  "status": "error",
+  "via": "url",
+  "note": "RuntimeError: youtube gave no answer after 2 tries",
+  "trail": "url=error",
+  "sig": "|||https://www.youtube.com/watch?v=2t-Gv8RoXSM|Omar Khayyam's Geometric Solution to a Cubic Equation",
+  "checked": "2026-12-25"
+ },
+ "numberphile2017goldbach": {
+  "status": "error",
+  "via": "url",
+  "note": "RuntimeError: youtube gave no answer after 2 tries",
+  "trail": "url=error",
+  "sig": "|||https://www.youtube.com/watch?v=MxiTG96QOxw|Goldbach Conjecture - Numberphile",
+  "checked": "2026-12-25"
+ },
+ "numberphile2017pascal": {
+  "status": "error",
+  "via": "url",
+  "note": "RuntimeError: youtube gave no answer after 2 tries",
+  "trail": "url=error",
+  "sig": "|||https://www.youtube.com/watch?v=0iMtlus-afo|Pascal's Triangle - Numberphile",
+  "checked": "2026-12-25"
+ },
+ "eigenchris2017tensors": {
+  "status": "error",
+  "via": "url",
+  "note": "RuntimeError: youtube gave no answer after 2 tries",
+  "trail": "url=error",
+  "sig": "|||https://www.youtube.com/watch?v=8ptMTLzV4-I|Tensors For Beginners (-1): Motivation",
+  "checked": "2026-12-25"
+ },
+ "numberphile2017twin": {
+  "status": "error",
+  "via": "url",
+  "note": "RuntimeError: youtube gave no answer after 2 tries",
+  "trail": "url=error",
+  "sig": "|||https://www.youtube.com/watch?v=QKHKD8bRAro|Twin Prime Conjecture - Numberphile",
+  "checked": "2026-12-25"
+ },
+ "alkhalili2019galileo": {
+  "status": "error",
+  "via": "url",
+  "note": "RuntimeError: youtube gave no answer after 2 tries",
+  "trail": "url=error",
+  "sig": "|||https://www.youtube.com/watch?v=ZBr8Q2ROX9s|Galileo's Measure Of Gravity Explained By Jim Al-Khalili | The Amazing World Of Gravity",
+  "checked": "2026-12-25"
+ },
+ "mitocw2020regularity": {
+  "status": "error",
+  "via": "url",
+  "note": "RuntimeError: youtube gave no answer after 2 tries",
+  "trail": "url=error",
+  "sig": "|||https://www.youtube.com/watch?v=vcsxCFSLyP8|6. Szemerédi's graph regularity lemma I: statement and proof",
+  "checked": "2026-12-25"
+ },
+ "sudgylacmoe2020swift": {
+  "status": "error",
+  "via": "url",
+  "note": "RuntimeError: youtube gave no answer after 2 tries",
+  "trail": "url=error",
+  "sig": "|||https://www.youtube.com/watch?v=60z_hpEAtD8|A Swift Introduction to Geometric Algebra",
+  "checked": "2026-12-25"
+ },
+ "borcherds2020algebraic-2": {
+  "via": "http",
+  "found_title": "",
+  "sim": 0.33,
+  "note": "HTTP 200",
+  "status": "reachable",
+  "sig": "|||https://www.youtube.com/@richarde.borcherds7998|Algebraic geometry lecture series (YouTube channel of Richard E. Borcherds)",
+  "checked": "2026-12-24"
+ },
+ "khanacademy2020cavalieri": {
+  "status": "error",
+  "via": "url",
+  "note": "RuntimeError: youtube gave no answer after 2 tries",
+  "trail": "url=error",
+  "sig": "|||https://www.youtube.com/watch?v=2TDFtCKMoKk|Cavalieri's principle in 3D | Solid geometry | High school geometry | Khan Academy",
+  "checked": "2026-12-25"
+ },
+ "borcherds2020moonshine": {
+  "status": "error",
+  "via": "url",
+  "note": "RuntimeError: youtube gave no answer after 2 tries",
+  "trail": "url=error",
+  "sig": "|||https://www.youtube.com/watch?v=5Mg25JK31wE|Monstrous moonshine",
+  "checked": "2026-12-25"
+ },
+ "etingof2020quantum": {
+  "status": "error",
+  "via": "url",
+  "note": "RuntimeError: youtube gave no answer after 2 tries",
+  "trail": "url=error",
+  "sig": "|||https://www.youtube.com/watch?v=yG2b4QIQ6Qg|Pavel Etingof | Quantum Groups",
+  "checked": "2026-12-25"
+ },
+ "penn2020vertex": {
+  "status": "error",
+  "via": "url",
+  "note": "RuntimeError: youtube gave no answer after 2 tries",
+  "trail": "url=error",
+  "sig": "|||https://www.youtube.com/watch?v=ZAXiht8UK5I|The Genesis of Vertex Algebras",
+  "checked": "2026-12-25"
+ },
+ "standupmaths2021abc": {
+  "status": "error",
+  "via": "url",
+  "note": "RuntimeError: youtube gave no answer after 2 tries",
+  "trail": "url=error",
+  "sig": "|||https://www.youtube.com/watch?v=ueEOHk1UzrA|Find your own ABC Conjecture Triple",
+  "checked": "2026-12-25"
+ },
+ "mathvisualized2021regular": {
+  "status": "error",
+  "via": "url",
+  "note": "RuntimeError: youtube gave no answer after 2 tries",
+  "trail": "url=error",
+  "sig": "|||https://www.youtube.com/watch?v=X6DTIsfyD34|How Was Fermat's Last Theorem Proved for Regular Primes?",
+  "checked": "2026-12-25"
+ },
+ "visualmath2021burnside": {
+  "status": "error",
+  "via": "url",
+  "note": "RuntimeError: youtube gave no answer after 2 tries",
+  "trail": "url=error",
+  "sig": "|||https://www.youtube.com/watch?v=46iOECyjjwM|What is...the Burnside problem?",
+  "checked": "2026-12-25"
+ },
+ "thomas2022psammites": {
+  "status": "error",
+  "via": "url",
+  "note": "RuntimeError: youtube gave no answer after 2 tries",
+  "trail": "url=error",
+  "sig": "|||https://www.youtube.com/watch?v=9um_gOKIRuI|Archimedes' Psammites (\"Sand-Reckoner\") 1: Describing large numbers",
+  "checked": "2026-12-25"
+ },
+ "professordave2023aristotelian": {
+  "status": "error",
+  "via": "url",
+  "note": "RuntimeError: youtube gave no answer after 2 tries",
+  "trail": "url=error",
+  "sig": "|||https://www.youtube.com/watch?v=xVrSO9ThZRY|Aristotelian Logic",
+  "checked": "2026-12-25"
+ },
+ "numberphile2023egyptian": {
+  "status": "error",
+  "via": "url",
+  "note": "RuntimeError: youtube gave no answer after 2 tries",
+  "trail": "url=error",
+  "sig": "|||https://www.youtube.com/watch?v=aVUUbNbQkbQ|Egyptian Fractions and the Greedy Algorithm - Numberphile",
+  "checked": "2026-12-25"
+ },
+ "eigenchris2023clifford": {
+  "status": "error",
+  "via": "url",
+  "note": "RuntimeError: youtube gave no answer after 2 tries",
+  "trail": "url=error",
+  "sig": "|||https://www.youtube.com/watch?v=nktgFWLy32U|Spinors for Beginners 11: What is a Clifford Algebra? (and Geometric, Grassmann, Exterior Algebras)",
+  "checked": "2026-12-25"
+ },
+ "aleph02023unsolvable": {
+  "status": "error",
+  "via": "url",
+  "note": "RuntimeError: youtube gave no answer after 2 tries",
+  "trail": "url=error",
+  "sig": "|||https://www.youtube.com/watch?v=neYulXSt7Tc|The unsolvable problem that launched a revolution in set theory",
+  "checked": "2026-12-25"
+ },
+ "visualmath2023kacmoody": {
+  "status": "error",
+  "via": "url",
+  "note": "RuntimeError: youtube gave no answer after 2 tries",
+  "trail": "url=error",
+  "sig": "|||https://www.youtube.com/watch?v=7SLt1v21mDY|What are...Kac-Moody algebras?",
+  "checked": "2026-12-25"
+ },
+ "tomrocks2024mordell": {
+  "status": "error",
+  "via": "url",
+  "note": "RuntimeError: youtube gave no answer after 2 tries",
+  "trail": "url=error",
+  "sig": "|||https://www.youtube.com/watch?v=FVULa2yjUe0|Mordell Conjecture with Gerd Faltings (1986 Fields Medal)",
+  "checked": "2026-12-25"
+ },
+ "eyesomorphic2024lambda": {
+  "status": "error",
+  "via": "url",
+  "note": "RuntimeError: youtube gave no answer after 2 tries",
+  "trail": "url=error",
+  "sig": "|||https://www.youtube.com/watch?v=ViPNHMSUcog|Programming with Math | The Lambda Calculus",
+  "checked": "2026-12-25"
+ },
+ "quanta2025busyvideo": {
+  "status": "error",
+  "via": "url",
+  "note": "RuntimeError: youtube gave no answer after 2 tries",
+  "trail": "url=error",
+  "sig": "|||https://www.youtube.com/watch?v=rmx3FBPzDuk|Busy Beaver: The Hardest Game in Computer Science",
+  "checked": "2026-12-25"
+ },
+ "upandatom2025continuum": {
+  "status": "error",
+  "via": "url",
+  "note": "RuntimeError: youtube gave no answer after 2 tries",
+  "trail": "url=error",
+  "sig": "|||https://www.youtube.com/watch?v=Gz6qefUi3Ho|The Infinity Problem that BROKE Mathematics (The Continuum Hypothesis)",
+  "checked": "2026-12-25"
+ },
+ "caraiani2026diophantine": {
+  "status": "error",
+  "via": "url",
+  "note": "RuntimeError: youtube gave no answer after 2 tries",
+  "trail": "url=error",
+  "sig": "|||https://www.youtube.com/watch?v=BXh9i7rBaiY|Ana Caraiani – Diophantine equations, the Mordell conjecture, and how Faltings reshaped arithmetic",
+  "checked": "2026-12-25"
+ },
+ "teded2026antikythera": {
+  "status": "error",
+  "via": "url",
+  "note": "RuntimeError: youtube gave no answer after 2 tries",
+  "trail": "url=error",
+  "sig": "|||https://www.youtube.com/watch?v=XNEHP6qFeCs|The machine that changed our understanding of human history - Max G. Levy",
   "checked": "2026-12-25"
  }
 }

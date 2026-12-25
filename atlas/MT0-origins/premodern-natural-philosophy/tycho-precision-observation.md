@@ -36,7 +36,7 @@ His data were the first in astronomy good enough to rule out circular orbits, an
 
 ## SHOULD read/watch
 
-1. **The Copernican Revolution: Planetary Astronomy in the Development of Western Thought**. Kuhn, Thomas S., 1957. _Harvard University Press_. `popular · book · survey`. [link](https://openlibrary.org/works/OL3259266W) · ISBN [9780674171039](https://openlibrary.org/isbn/9780674171039)
+1. ✅ **The Copernican Revolution: Planetary Astronomy in the Development of Western Thought**. Kuhn, Thomas S., 1957. _Harvard University Press_. `popular · book · survey`. [link](https://openlibrary.org/works/OL3259266W) · ISBN [9780674171039](https://openlibrary.org/isbn/9780674171039)
    Kuhn's clear account of how the earth-centred universe of Aristotle and Ptolemy gave way to Copernicus, Kepler and Galileo, and why that change reshaped physics, philosophy and religion.
 2. ✅ **The Sleepwalkers: A History of Man's Changing Vision of the Universe**. Koestler, Arthur, 1959. _Hutchinson / Macmillan_. `popular · popular-book · learning`. [link](https://archive.org/details/sleepwalkershist0000koes)
    Vivid, opinionated narrative of cosmology from the Pythagoreans to Newton, with a famous long portrait of Kepler; criticised by historians for its view of Galileo.

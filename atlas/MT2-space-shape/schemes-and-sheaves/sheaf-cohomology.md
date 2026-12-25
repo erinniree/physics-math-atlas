@@ -48,7 +48,7 @@ Serre's FAC (1955) brought this tool into algebraic geometry and Grothendieck's 
    First lecture of a free course on schemes, covering sheaves, coherent sheaves and their cohomology, and the comparison between algebraic and analytic geometry.
 3. **Sheaf Theory through Examples**. Rosiak, Daniel, 2022. _MIT Press (open access)_. `undergrad · textbook · textbook`. [link](https://mitpress.mit.edu/9780262542159/sheaf-theory-through-examples/)
    An open-access introduction to sheaves for readers without algebraic geometry, built on many concrete examples of gluing local data into global data.
-4. **Algebraic geometry lecture series (YouTube channel of Richard E. Borcherds)**. Borcherds, Richard E., 2020. _YouTube_. `grad · video · learning`. [link](https://www.youtube.com/@richarde.borcherds7998)
+4. 🔗 **Algebraic geometry lecture series (YouTube channel of Richard E. Borcherds)**. Borcherds, Richard E., 2020. _YouTube_. `grad · video · learning`. [link](https://www.youtube.com/@richarde.borcherds7998)
    A Fields medallist's recorded Berkeley courses on algebraic geometry (varieties, then schemes), used by learning seminars alongside Hartshorne; clear and free.
 
 ---

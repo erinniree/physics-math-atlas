@@ -8,7 +8,7 @@ _Also known as:_ metric entropy, measure-theoretic entropy, Ornstein isomorphism
 |---|---|---|---|---|
 | structure | settled | ★★★★☆ | 1958 | Kolmogorov, Andrey N.; Sinai, Yakov G.; Ornstein, Donald S. |
 
-**Origin work:** A new metric invariant of transitive dynamical systems and automorphisms of Lebesgue spaces (Kolmogorov, 1958)
+**Origin work:** ⚠️ A new metric invariant of transitive dynamical systems and automorphisms of Lebesgue spaces (Kolmogorov, 1958)
 
 ## What it is
 
@@ -30,7 +30,7 @@ It was the first invariant able to tell apart systems that looked identical to e
 
 ## MUST read/watch
 
-1. **A new metric invariant of transitive dynamical systems and automorphisms of Lebesgue spaces**. Kolmogorov, Andrey N., 1958. _Doklady Akademii Nauk SSSR 119_. `research · paper · origin`
+1. ⚠️ **A new metric invariant of transitive dynamical systems and automorphisms of Lebesgue spaces**. Kolmogorov, Andrey N., 1958. _Doklady Akademii Nauk SSSR 119_. `research · paper · origin`
    Kolmogorov imported Shannon's information entropy into dynamics, defining a number that measures how much new information a system generates per step and that distinguishes systems no earlier invariant could.
 2. **On the notion of entropy of a dynamical system**. Sinai, Yakov G., 1959. _Doklady Akademii Nauk SSSR 124_. `research · paper · origin`
    Sinai's improved definition gave the Kolmogorov-Sinai entropy its modern form, applicable to every measure-preserving system; cited in his 2014 Abel Prize.

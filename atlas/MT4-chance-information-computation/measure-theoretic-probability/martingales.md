@@ -8,7 +8,7 @@ _Also known as:_ fair game process, Doob's martingale theory
 |---|---|---|---|---|
 | structure | settled | ★★★★☆ | 1953 | Ville, Jean; Lévy, Paul; Doob, Joseph L. |
 
-**Origin work:** Stochastic Processes (Doob, 1953)
+**Origin work:** ✅ Stochastic Processes (Doob, 1953)
 
 ## What it is
 
@@ -33,7 +33,7 @@ Martingale theorems (convergence, optional stopping) are among the most powerful
 
 ## MUST read/watch
 
-1. **Stochastic Processes**. Doob, Joseph L., 1953. _Wiley_. `research · textbook · origin`
+1. ✅ **Stochastic Processes**. Doob, Joseph L., 1953. _Wiley_. `research · textbook · origin`
    Doob's treatise put the theory of stochastic processes on Kolmogorov's foundations and developed martingale theory (convergence theorems, optional stopping), which became one of probability's main tools.
 2. **Probability with Martingales**. Williams, David, 1991. _Cambridge University Press_. `grad · textbook · textbook`
    A short, witty introduction to measure-theoretic probability built around martingales; the favourite first graduate text of many.

@@ -8,7 +8,7 @@ _Also known as:_ KAM theorem, KAM theory, persistence of invariant tori, small d
 |---|---|---|---|---|
 | theorem | settled | ★★★★★ | 1954 | Kolmogorov, Andrey N.; Arnold, Vladimir I.; Moser, Jürgen |
 
-**Origin work:** ⚠️ [On the conservation of conditionally periodic motions under small perturbation of the Hamiltonian](https://doi.org/10.1007/bfb0021737) (Kolmogorov, 1954)
+**Origin work:** [On the conservation of conditionally periodic motions under small perturbation of the Hamiltonian](https://doi.org/10.1007/bfb0021737) (Kolmogorov, 1954)
 
 ## What it is
 
@@ -36,7 +36,7 @@ KAM answered the centuries-old question of whether small planetary interactions 
 
 ## MUST read/watch
 
-1. ⚠️ **On the conservation of conditionally periodic motions under small perturbation of the Hamiltonian**. Kolmogorov, Andrey N., 1954. _Doklady Akademii Nauk SSSR 98, 527-530; English transl. in Lecture Notes in Physics 93 (1979)_. `research · paper · origin`. [DOI 10.1007/bfb0021737](https://doi.org/10.1007/bfb0021737)
+1. **On the conservation of conditionally periodic motions under small perturbation of the Hamiltonian**. Kolmogorov, Andrey N., 1954. _Doklady Akademii Nauk SSSR 98, 527-530; English transl. in Lecture Notes in Physics 93 (1979)_. `research · paper · origin`. [DOI 10.1007/bfb0021737](https://doi.org/10.1007/bfb0021737)
    A four-page announcement, presented at the 1954 International Congress of Mathematicians, that most orderly motions of a slightly perturbed Hamiltonian system survive; the 'K' of KAM and one of the great results of twentieth-century mechanics.
 2. ✅ **Small denominators and problems of stability of motion in classical and celestial mechanics**. Arnold, Vladimir I., 1963. _Russian Mathematical Surveys 18(6), 85-191_. `research · paper · origin`. [DOI 10.1070/rm1963v018n06abeh001143](https://doi.org/10.1070/rm1963v018n06abeh001143)
    Arnold's long paper proving Kolmogorov's claim for planetary-type systems: most orderly orbits survive small disturbances, giving the first rigorous partial answer to whether the solar system is stable.

@@ -39,7 +39,7 @@ It rescued Greek geometry after the discovery of irrationals by giving a rigorou
 
 1. ✅ **MacTutor History of Mathematics: The real numbers: Pythagoras to Stevin**. O'Connor, John J.; Robertson, Edmund F., 2005. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/Real_numbers_1/)
    How the idea of number grew from Pythagorean whole-number ratios through incommensurables and Eudoxus to Stevin's view that all magnitudes are numbers.
-2. **A History of Greek Mathematics (2 vols)**. Heath, Thomas Little, 1921. _Clarendon Press, Oxford (Dover reprint 1981)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL1099251W) · ISBN [9780486240732](https://openlibrary.org/isbn/9780486240732)
+2. ✅ **A History of Greek Mathematics (2 vols)**. Heath, Thomas Little, 1921. _Clarendon Press, Oxford (Dover reprint 1981)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL1099251W) · ISBN [9780486240732](https://openlibrary.org/isbn/9780486240732)
    The classic two-volume survey of Greek mathematics from Thales to the late commentators, still the standard English reference for who proved what and how.
 3. ✅ **The Mathematics of Plato's Academy: A New Reconstruction**. Fowler, David H., 1987. _Oxford University Press (2nd ed. 1999)_. `research · book · critique`. [link](https://archive.org/details/mathematicsofpla0000fowl_h9l3)
    Argues that early Greek ratio theory was based on anthyphairesis (a continued-fraction-like process) and questions the story of a crisis caused by irrationals.

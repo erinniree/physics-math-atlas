@@ -78,7 +78,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 2 | [Algebra](https://openlibrary.org/works/OL19825343W) — Artin | 1991 | undergrad | textbook | [Rings and fields](rings-and-fields.md) |
 | 3 | [Naive Lie Theory](https://openlibrary.org/works/OL890725W) — Stillwell | 2008 | undergrad | textbook | [Quaternions and division algebras](quaternions-and-division-algebras.md) |
 | 4 | ✅ [Ideals, Varieties, and Algorithms: An Introduction to Computational Algebraic Geometry and Commutative Algebra (4th edition)](https://link.springer.com/10.1007/978-3-319-16721-3) — Cox et al. | 2015 | undergrad | textbook | [Gröbner bases](grobner-bases.md) |
-| 5 | [Moderne Algebra (English: Algebra)](https://openlibrary.org/works/OL1304732W) — van der Waerden | 1930 | grad | textbook | [Rings and fields](rings-and-fields.md) |
+| 5 | ✅ [Moderne Algebra (English: Algebra)](https://openlibrary.org/works/OL1304732W) — van der Waerden | 1930 | grad | textbook | [Rings and fields](rings-and-fields.md) |
 | 6 | [Introduction to Commutative Algebra](https://openlibrary.org/works/OL4475224W) — Atiyah and Macdonald | 1969 | grad | textbook | [Ideals](ideals.md), [Modules](modules.md), [Noetherian rings and Hilbert's basis theorem](noetherian-rings.md) |
 | 7 | ✅ [Algebra (revised third edition)](https://doi.org/10.1007/978-1-4613-0041-0) — Lang | 2002 | grad | textbook | [Artin-Wedderburn theorem (semisimple algebras)](artin-wedderburn-theorem.md) |
 | 8 | ✅ [On quaternions; or on a new system of imaginaries in algebra](https://doi.org/10.1080/14786444408644923) — Hamilton | 1844 | research | paper | [Quaternions and division algebras](quaternions-and-division-algebras.md) |

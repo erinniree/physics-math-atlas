@@ -62,7 +62,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 3 | ✅ [Ergodic Theory with a view towards Number Theory](https://doi.org/10.1007/978-0-85729-021-2) — Einsiedler and Ward | 2011 | grad | textbook | [Ergodic Ramsey theory (Furstenberg multiple recurrence)](ergodic-ramsey-theory.md), [Homogeneous dynamics and rigidity](homogeneous-dynamics.md) |
 | 4 | ✅ [Proof of the ergodic theorem](https://doi.org/10.1073/pnas.17.12.656) — Birkhoff | 1931 | research | paper | [Ergodic theorems (Birkhoff and von Neumann)](ergodic-theorem.md) |
 | 5 | ✅ [Proof of the quasi-ergodic hypothesis](https://doi.org/10.1073/pnas.18.1.70) — von Neumann | 1932 | research | paper | [Ergodic theorems (Birkhoff and von Neumann)](ergodic-theorem.md) |
-| 6 | A new metric invariant of transitive dynamical systems and automorphisms of Lebesgue spaces — Kolmogorov | 1958 | research | paper | [Kolmogorov-Sinai entropy](kolmogorov-sinai-entropy.md) |
+| 6 | ⚠️ A new metric invariant of transitive dynamical systems and automorphisms of Lebesgue spaces — Kolmogorov | 1958 | research | paper | [Kolmogorov-Sinai entropy](kolmogorov-sinai-entropy.md) |
 | 7 | On the notion of entropy of a dynamical system — Sinai | 1959 | research | paper | [Kolmogorov-Sinai entropy](kolmogorov-sinai-entropy.md) |
 | 8 | ✅ [Differentiable dynamical systems](https://doi.org/10.1090/S0002-9904-1967-11798-1) — Smale | 1967 | research | paper | [Hyperbolic dynamics and structural stability](hyperbolic-dynamics.md) |
 | 9 | ✅ [Ergodic behavior of diagonal measures and a theorem of Szemerédi on arithmetic progressions](https://doi.org/10.1007/BF02813304) — Furstenberg | 1977 | research | paper | [Ergodic Ramsey theory (Furstenberg multiple recurrence)](ergodic-ramsey-theory.md) |

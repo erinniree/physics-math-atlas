@@ -60,7 +60,7 @@ Grothendieck's schemes (EGA, 1960 onwards) unified algebraic geometry and number
    A free graduate first course: varieties over algebraically closed fields, the complex-analytic comparison, curves and surfaces, and an introduction to schemes, with lecture notes and problem sets.
 7. ✅ **Algebraic Geometry (class notes, 2014 and 2021/22 versions)**. Gathmann, Andreas, 2021. _RPTU Kaiserslautern-Landau_. `undergrad · lecture-notes · learning`. [link](https://agag-gathmann.math.rptu.de/alggeom)
    Free, very clear lecture notes widely used worldwide; the 2014 version needs almost no prerequisites and is a gentle bridge from classical varieties to schemes and cohomology.
-8. **Algebraic geometry lecture series (YouTube channel of Richard E. Borcherds)**. Borcherds, Richard E., 2020. _YouTube_. `grad · video · learning`. [link](https://www.youtube.com/@richarde.borcherds7998)
+8. 🔗 **Algebraic geometry lecture series (YouTube channel of Richard E. Borcherds)**. Borcherds, Richard E., 2020. _YouTube_. `grad · video · learning`. [link](https://www.youtube.com/@richarde.borcherds7998)
    A Fields medallist's recorded Berkeley courses on algebraic geometry (varieties, then schemes), used by learning seminars alongside Hartshorne; clear and free.
 9. **The cohomology theory of abstract algebraic varieties**. Grothendieck, Alexander, 1960. _Proceedings of the International Congress of Mathematicians, Edinburgh 1958, Cambridge University Press, 103-118_. `research · paper · milestone`
    Grothendieck's ICM address announcing his programme: build a cohomology for varieties over any field, via schemes, strong enough to prove the Weil conjectures.

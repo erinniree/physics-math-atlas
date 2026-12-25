@@ -81,7 +81,7 @@ Galois (1830-32, published 1846) explained once and for all which equations have
    The most widely used comprehensive undergraduate/first-year graduate algebra book, with thousands of exercises, from groups to Galois theory and an introduction to homological algebra.
 17. **Topics in Algebra**. Herstein, I. N., 1964. _Blaisdell / Wiley (2nd ed. 1975)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL2929167W) · ISBN [9780471010906](https://openlibrary.org/isbn/9780471010906)
    A classic, elegant undergraduate algebra text that trained generations of mathematicians.
-18. **Moderne Algebra (English: Algebra)**. van der Waerden, B. L., 1930. _Springer_. `grad · textbook · milestone`. [link](https://openlibrary.org/works/OL1304732W) · ISBN [9780387974248](https://openlibrary.org/isbn/9780387974248)
+18. ✅ **Moderne Algebra (English: Algebra)**. van der Waerden, B. L., 1930. _Springer_. `grad · textbook · milestone`. [link](https://openlibrary.org/works/OL1304732W) · ISBN [9780387974248](https://openlibrary.org/isbn/9780387974248)
    Written from the lectures of Emmy Noether and Emil Artin, this book defined 'modern algebra' as the study of structures (groups, rings, fields) and set the template for every algebra textbook since.
 
 <details><summary>Also worth a look (COULD)</summary>

@@ -44,7 +44,7 @@ Causal inference answers the questions people actually care about (does the drug
 
 ## SHOULD read/watch
 
-1. **The Design of Experiments**. Fisher, Ronald A., 1935. _Oliver and Boyd, Edinburgh_. `intro · book · origin`
+1. ✅ **The Design of Experiments**. Fisher, Ronald A., 1935. _Oliver and Boyd, Edinburgh_. `intro · book · origin`
    Introduces randomised experiments and the null hypothesis through the 'lady tasting tea'; randomisation is what lets an experiment establish cause and effect.
 2. **Causal Inference for Statistics, Social, and Biomedical Sciences: An Introduction**. Imbens, Guido W.; Rubin, Donald B., 2015. _Cambridge University Press_. `grad · textbook · textbook`
    The potential-outcomes approach to causal inference from experiments and observational studies, by a 2021 economics Nobel laureate and the framework's creator.

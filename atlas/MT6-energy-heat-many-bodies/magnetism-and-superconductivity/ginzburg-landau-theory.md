@@ -35,7 +35,7 @@ Ginzburg and Landau (1950) showed how far you can get with symmetry and a smart 
 
 1. **On the theory of superconductivity**. Ginzburg, Vitaly L.; Landau, Lev D., 1950. _Zhurnal Eksperimental'noi i Teoreticheskoi Fiziki 20, 1064_. `research · paper · origin`
    Describes superconductors with a single complex 'order parameter' field, without knowing the microscopic cause; the theory predicts vortices, coherence lengths and later inspired the Higgs mechanism (Nobel 2003 to Ginzburg).
-2. **On the magnetic properties of superconductors of the second group**. Abrikosov, Alexei A., 1957. _Soviet Physics JETP 5, 1174_. `research · paper · origin`
+2. ✅ **On the magnetic properties of superconductors of the second group**. Abrikosov, Alexei A., 1957. _Soviet Physics JETP 5, 1174_. `research · paper · origin`
    From Ginzburg-Landau theory predicts type-II superconductors, which let magnetic field in as a lattice of quantized vortices; these are the materials in MRI magnets (Nobel 2003).
 3. **Introduction to Superconductivity**. Tinkham, Michael, 1975. _McGraw-Hill (2nd ed. 1996; Dover 2004)_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780070648784) · ISBN [9780070648784](https://openlibrary.org/isbn/9780070648784)
    The standard textbook on superconductivity, from London and Ginzburg-Landau to BCS, vortices and Josephson junctions.

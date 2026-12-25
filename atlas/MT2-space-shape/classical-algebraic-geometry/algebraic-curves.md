@@ -35,7 +35,7 @@ Curves are the first fully understood chapter of the subject: classified by Newt
 
 1. ⚠️ **Algebraic Curves: An Introduction to Algebraic Geometry**. Fulton, William, 1969. _W. A. Benjamin; free author edition 2008_. `undergrad · textbook · learning`
    A compact, free classic proving Bézout's theorem and Riemann-Roch for plane curves using only basic algebra. Ideal first contact with how algebra and geometry meet.
-2. **Complex Algebraic Curves (LMS Student Texts 23)**. Kirwan, Frances, 1992. _Cambridge University Press_. `undergrad · textbook · learning`. [link](https://www.cambridge.org/core/books/complex-algebraic-curves/1DA895ACD18127789DC05F212A8330E7) · ISBN [9780521423533](https://openlibrary.org/isbn/9780521423533)
+2. 🔗 **Complex Algebraic Curves (LMS Student Texts 23)**. Kirwan, Frances, 1992. _Cambridge University Press_. `undergrad · textbook · learning`. [link](https://www.cambridge.org/core/books/complex-algebraic-curves/1DA895ACD18127789DC05F212A8330E7) · ISBN [9780521423533](https://openlibrary.org/isbn/9780521423533)
    An undergraduate introduction showing how a complex curve is a surface with holes, with the degree-genus formula and Riemann-Roch.
 
 ## SHOULD read/watch

@@ -84,7 +84,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 3 | ✅ [On Super-Novae](https://doi.org/10.1073/pnas.20.5.254) — Baade and Zwicky | 1934 | undergrad | paper | [Neutron stars](neutron-stars.md), [Supernovae](supernovae.md) |
 | 4 | ✅ [Rotating Neutron Stars as the Origin of the Pulsating Radio Sources](https://doi.org/10.1038/218731a0) — Gold | 1968 | undergrad | paper | [Pulsars](pulsars.md) |
 | 5 | ✅ [Observation of a neutrino burst from the supernova SN1987A](https://doi.org/10.1103/PhysRevLett.58.1490) — Hirata and al. | 1987 | undergrad | paper | [Supernovae](supernovae.md) |
-| 6 | The Internal Constitution of the Stars — Eddington | 1926 | grad | book | [Stellar structure and evolution](stellar-structure.md) |
+| 6 | ✅ The Internal Constitution of the Stars — Eddington | 1926 | grad | book | [Stellar structure and evolution](stellar-structure.md) |
 | 7 | ✅ [The Maximum Mass of Ideal White Dwarfs](https://doi.org/10.1086/143324) — Chandrasekhar | 1931 | grad | paper | [White dwarfs](white-dwarfs.md), [Chandrasekhar limit](chandrasekhar-limit.md) |
 | 8 | ✅ [On Massive Neutron Cores](https://doi.org/10.1103/PhysRev.55.374) — Oppenheimer and Volkoff | 1939 | grad | paper | [Neutron stars](neutron-stars.md) |
 | 9 | ✅ [Solar Neutrinos. I. Theoretical](https://doi.org/10.1103/PhysRevLett.12.300) — Bahcall | 1964 | grad | paper | [Solar neutrino problem](solar-neutrino-problem.md) |

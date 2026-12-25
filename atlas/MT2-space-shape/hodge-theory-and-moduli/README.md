@@ -70,7 +70,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 1 | [Principles of Algebraic Geometry](https://search.worldcat.org/oclc/3843444) — Griffiths and Harris | 1978 | grad | textbook | [Hodge theory](hodge-theory.md), [Kähler manifolds and the Kodaira embedding theorem](kahler-manifolds.md) |
 | 2 | Complex Geometry: An Introduction — Huybrechts | 2005 | grad | textbook | [Kähler manifolds and the Kodaira embedding theorem](kahler-manifolds.md) |
 | 3 | 🔒 [The Theory and Applications of Harmonic Integrals](https://www.ams.org/bull/1944-50-01/S0002-9904-1944-08054-3) — Hodge | 1941 | research | book | [Hodge theory](hodge-theory.md) |
-| 4 | [Geometric Invariant Theory](https://link.springer.com/book/9783540569633) — Mumford | 1965 | research | book | [Geometric invariant theory (GIT)](geometric-invariant-theory.md) |
+| 4 | ✅ [Geometric Invariant Theory](https://link.springer.com/book/9783540569633) — Mumford | 1965 | research | book | [Geometric invariant theory (GIT)](geometric-invariant-theory.md) |
 | 5 | Periods of integrals on algebraic manifolds I, II — Griffiths | 1968 | research | paper | [Variations of Hodge structure, periods and mixed Hodge theory](variation-of-hodge-structure.md) |
 | 6 | ✅ [The irreducibility of the space of curves of given genus](https://numdam.org/articles/10.1007/BF02684599/) — Deligne and Mumford | 1969 | research | paper | [Moduli spaces of curves](moduli-of-curves.md) |
 | 7 | ✅ [Théorie de Hodge II](https://numdam.org/item/PMIHES_1971__40__5_0/) — Deligne | 1971 | research | paper | [Variations of Hodge structure, periods and mixed Hodge theory](variation-of-hodge-structure.md) |

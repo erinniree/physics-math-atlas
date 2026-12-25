@@ -38,7 +38,7 @@ Bose's 1924 counting re-derived Planck's law; Einstein extended it to atoms. It 
 
 ## SHOULD read/watch
 
-1. **Quantentheorie des einatomigen idealen Gases. Zweite Abhandlung**. Einstein, Albert, 1925. _Sitzungsberichte der Preussischen Akademie der Wissenschaften_. `research · paper · origin`
+1. ⚠️ **Quantentheorie des einatomigen idealen Gases. Zweite Abhandlung**. Einstein, Albert, 1925. _Sitzungsberichte der Preussischen Akademie der Wissenschaften_. `research · paper · origin`
    Applies Bose's counting to atoms and predicts that below a critical temperature a finite fraction gathers in the lowest state, the condensate realised in 1995.
 2. **Statistical Mechanics**. Pathria, R. K., 1972. _Pergamon; later editions with Beale (Academic Press)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL1624664W) · ISBN [9780080189949](https://openlibrary.org/isbn/9780080189949)
    Standard graduate textbook: ensembles, quantum gases, phase transitions and fluctuations, widely used for problem sets and qualifying exams.

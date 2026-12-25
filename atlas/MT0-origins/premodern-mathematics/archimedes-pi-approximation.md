@@ -8,7 +8,7 @@ _Also known as:_ Archimedes' bounds for pi, Liu Hui's algorithm
 |---|---|---|---|---|
 | technique | settled | ★☆☆☆☆ | 250 BCE | Archimedes; Liu Hui; Zu Chongzhi; al-Kashi |
 
-**Origin work:** [The Works of Archimedes](https://openlibrary.org/works/OL5681640W) (Archimedes and Heath, 1897)
+**Origin work:** ✅ [The Works of Archimedes](https://openlibrary.org/works/OL5681640W) (Archimedes and Heath, 1897)
 
 ## What it is
 
@@ -31,7 +31,7 @@ It is the first rigorous algorithm for a fundamental constant and a model of app
 
 ## MUST read/watch
 
-1. **The Works of Archimedes**. Archimedes; Heath, Thomas L. (ed. and trans.), 1897. _Cambridge University Press_. `undergrad · historical-text · origin`. [link](https://openlibrary.org/works/OL5681640W) · ISBN [9780521661614](https://openlibrary.org/isbn/9780521661614)
+1. ✅ **The Works of Archimedes**. Archimedes; Heath, Thomas L. (ed. and trans.), 1897. _Cambridge University Press_. `undergrad · historical-text · origin`. [link](https://openlibrary.org/works/OL5681640W) · ISBN [9780521661614](https://openlibrary.org/isbn/9780521661614)
    English translation of Archimedes' surviving treatises, including On the Sphere and Cylinder, Measurement of a Circle, The Sand Reckoner, On Floating Bodies and On the Equilibrium of Planes. It shows the high point of ancient mathematics: areas and volumes found by limiting arguments and the first mathematical physics of levers and floating.
 2. ✅ **MacTutor History of Mathematics: A history of Pi**. O'Connor, John J.; Robertson, Edmund F., 2001. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/Pi_through_the_ages/)
    From the Rhind papyrus and Archimedes' polygons through Liu Hui, Zu Chongzhi, Madhava and al-Kashi to the series of the 17th century.

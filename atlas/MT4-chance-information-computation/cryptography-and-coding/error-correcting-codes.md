@@ -58,7 +58,7 @@ Hamming (1950), Golay (1949) and Reed-Solomon (1960) answered Shannon's 1948 pro
    Introduces LDPC codes, defined by sparse networks of parity checks and decoded by passing messages. Forgotten for 30 years, they were rediscovered and now come close to Shannon's limit in Wi-Fi and 5G.
 6. ✅ **Channel Polarization: A Method for Constructing Capacity-Achieving Codes for Symmetric Binary-Input Memoryless Channels**. Arıkan, Erdal, 2009. _IEEE Transactions on Information Theory_. `research · paper · milestone`. [DOI 10.1109/tit.2009.2021379](https://doi.org/10.1109/tit.2009.2021379)
    Polar codes: the first explicit codes provably reaching Shannon capacity with efficient decoding; adopted in the 5G standard (Shannon Award 2018).
-7. **Elements of Information Theory**. Cover, Thomas M.; Thomas, Joy A., 1991. _Wiley_. `grad · textbook · textbook`. [link](https://archive.org/details/elementsofinform0000cove) · ISBN [9780471062592](https://openlibrary.org/isbn/9780471062592)
+7. ✅ **Elements of Information Theory**. Cover, Thomas M.; Thomas, Joy A., 1991. _Wiley_. `grad · textbook · textbook`. [link](https://archive.org/details/elementsofinform0000cove) · ISBN [9780471062592](https://openlibrary.org/isbn/9780471062592)
    The standard textbook of information theory: entropy, data compression, channel capacity, rate-distortion, network information theory and links to statistics and gambling.
 8. **A Course in Combinatorics**. van Lint, J. H.; Wilson, R. M., 1992. _Cambridge University Press_. `undergrad · textbook · textbook`
    A broad, rigorous one-volume survey of combinatorics, from graphs and designs to codes and partitions.

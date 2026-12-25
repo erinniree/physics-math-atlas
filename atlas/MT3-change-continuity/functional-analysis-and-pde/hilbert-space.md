@@ -47,7 +47,7 @@ It grew out of Hilbert's 1904-1910 work on integral equations and was axiomatize
 
 ## SHOULD read/watch
 
-1. **Real Analysis: Measure Theory, Integration, and Hilbert Spaces (Princeton Lectures in Analysis III)**. Stein, Elias M.; Shakarchi, Rami, 2005. _Princeton University Press_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A1081.28001) · ISBN [9780691113869](https://openlibrary.org/isbn/9780691113869)
+1. 🔒 **Real Analysis: Measure Theory, Integration, and Hilbert Spaces (Princeton Lectures in Analysis III)**. Stein, Elias M.; Shakarchi, Rami, 2005. _Princeton University Press_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A1081.28001) · ISBN [9780691113869](https://openlibrary.org/isbn/9780691113869)
    A motivated introduction to Lebesgue measure and integration and Hilbert spaces, always tied back to the Fourier-analysis problems that created them.
 2. **Methods of Modern Mathematical Physics (4 vols.), Vol. 1: Functional Analysis**. Reed, Michael; Simon, Barry, 1972. _Academic Press_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0242.46001)
    The standard reference for functional analysis as used in quantum mechanics: self-adjoint operators, spectral theory, Fourier analysis and scattering, across four volumes.

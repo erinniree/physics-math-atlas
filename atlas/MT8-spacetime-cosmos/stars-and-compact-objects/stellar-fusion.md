@@ -44,7 +44,7 @@ It solved the old puzzle of how the Sun can shine for billions of years, which c
    Long, step-by-step derivation of the maximum white-dwarf mass from electron degeneracy pressure and relativity, at first-year maths level.
 3. **The Magic Furnace: The Search for the Origins of Atoms**. Chown, Marcus, 1999. _Jonathan Cape / Oxford University Press_. `popular · popular-book · learning`
    Popular history of how stars were found to burn by nuclear fusion and to forge the elements.
-4. **The Internal Constitution of the Stars**. Eddington, Arthur S., 1926. _Cambridge University Press_. `grad · book · origin`
+4. ✅ **The Internal Constitution of the Stars**. Eddington, Arthur S., 1926. _Cambridge University Press_. `grad · book · origin`
    The founding textbook of stellar physics: it treats a star as a ball of gas balanced between gravity and the pressure of gas and radiation, and derives the link between a star's mass and brightness.
 
 <details><summary>Also worth a look (COULD)</summary>

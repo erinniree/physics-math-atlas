@@ -8,7 +8,7 @@ _Also known as:_ constructivism, intuitionistic logic, BHK interpretation
 |---|---|---|---|---|
 | framework | settled | ★★★☆☆ | 1907 | Brouwer, L. E. J.; Heyting, Arend; Kolmogorov, Andrey N.; Bishop, Errett |
 
-**Origin work:** Over de grondslagen der wiskunde (On the Foundations of Mathematics), doctoral thesis (Brouwer, 1907)
+**Origin work:** ⚠️ Over de grondslagen der wiskunde (On the Foundations of Mathematics), doctoral thesis (Brouwer, 1907)
 
 ## What it is
 
@@ -31,7 +31,7 @@ It was the main rival of Hilbert’s formalism in the 1920s. Bishop later showed
 
 ## MUST read/watch
 
-1. **Over de grondslagen der wiskunde (On the Foundations of Mathematics), doctoral thesis**. Brouwer, L. E. J., 1907. _University of Amsterdam_. `research · historical-text · origin`
+1. ⚠️ **Over de grondslagen der wiskunde (On the Foundations of Mathematics), doctoral thesis**. Brouwer, L. E. J., 1907. _University of Amsterdam_. `research · historical-text · origin`
    Brouwer’s thesis launches intuitionism: mathematics is a construction of the mind, so an object exists only when you can build it. Later he rejects the law of excluded middle for infinite collections.
 2. **Foundations of Constructive Analysis**. Bishop, Errett, 1967. _McGraw-Hill_. `research · book · milestone`
    Bishop shows that a large part of real analysis can be done constructively without Brouwer’s mysticism, reviving constructive mathematics and later inspiring type-theoretic proof assistants.

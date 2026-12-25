@@ -8,7 +8,7 @@ _Also known as:_ group representations, linear representations
 |---|---|---|---|---|
 | theory | active-research | ★★★★☆ | 1896 | Frobenius, Georg; Schur, Issai; Weyl, Hermann; Wigner, Eugene |
 
-**Origin work:** Über Gruppencharaktere (Frobenius, 1896)
+**Origin work:** ⚠️ Über Gruppencharaktere (Frobenius, 1896)
 
 ## What it is
 
@@ -82,7 +82,7 @@ Started by Frobenius (1896) for finite groups and extended by Schur, Weyl and Ca
    Second half of Artin's course: representations, rings, modules, fields and Galois theory.
 10. ⚠️ **Abstract Algebra (Harvard Math E-222 lecture videos)**. Gross, Benedict, 2011. _Harvard Extension School_. `undergrad · video · learning`
    Recorded lectures by Benedict Gross following Artin's Algebra; widely recommended for self-study of a full year of algebra.
-11. **Über Gruppencharaktere**. Frobenius, Georg, 1896. _Sitzungsberichte der Königlich Preußischen Akademie der Wissenschaften zu Berlin_. `research · paper · origin`
+11. ⚠️ **Über Gruppencharaktere**. Frobenius, Georg, 1896. _Sitzungsberichte der Königlich Preußischen Akademie der Wissenschaften zu Berlin_. `research · paper · origin`
    Frobenius defined group characters, answering Dedekind's question about factoring the 'group determinant'; with his follow-ups it created the representation theory of finite groups.
 12. **The Character Table for E8**. Vogan, David, 2007. _Notices of the American Mathematical Society 54_. `undergrad · survey · milestone`. [link](https://klein.mit.edu/~dav/notices07.pdf)
    Explains how the Atlas of Lie Groups team computed the Kazhdan-Lusztig data for the exceptional group E8, a 453,060 by 453,060 matrix, and why it matters for understanding all representations of Lie groups.

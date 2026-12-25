@@ -61,7 +61,7 @@ For two thousand years the Elements was the model of what certain knowledge look
    Reads Euclid's Elements closely, then rebuilds it with Hilbert's axioms and explores constructions, area, polyhedra and non-Euclidean geometry. The best modern companion to reading Euclid seriously.
 4. ✅ **MacTutor History of Mathematics: Euclid of Alexandria**. O'Connor, John J.; Robertson, Edmund F., 1999. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Euclid/)
    What is known of Euclid and his works, and the history of the Elements.
-5. **A History of Greek Mathematics (2 vols)**. Heath, Thomas Little, 1921. _Clarendon Press, Oxford (Dover reprint 1981)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL1099251W) · ISBN [9780486240732](https://openlibrary.org/isbn/9780486240732)
+5. ✅ **A History of Greek Mathematics (2 vols)**. Heath, Thomas Little, 1921. _Clarendon Press, Oxford (Dover reprint 1981)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL1099251W) · ISBN [9780486240732](https://openlibrary.org/isbn/9780486240732)
    The classic two-volume survey of Greek mathematics from Thales to the late commentators, still the standard English reference for who proved what and how.
 
 ## SHOULD read/watch

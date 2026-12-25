@@ -42,7 +42,7 @@ Moduli spaces turn classification into geometry and are among the most studied s
 
 ## SHOULD read/watch
 
-1. **Geometric Invariant Theory**. Mumford, David, 1965. _Springer (Ergebnisse 34; 3rd ed with Fogarty and Kirwan 1994)_. `research · book · origin`. [link](https://link.springer.com/book/9783540569633) · ISBN [9783540569633](https://openlibrary.org/isbn/9783540569633)
+1. ✅ **Geometric Invariant Theory**. Mumford, David, 1965. _Springer (Ergebnisse 34; 3rd ed with Fogarty and Kirwan 1994)_. `research · book · origin`. [link](https://link.springer.com/book/9783540569633) · ISBN [9783540569633](https://openlibrary.org/isbn/9783540569633)
    Creates GIT to construct moduli spaces as quotients, introducing stability; central to Mumford's 1974 Fields Medal.
 2. **Two-dimensional gravity and intersection theory on moduli space**. Witten, Edward, 1991. _Surveys in Differential Geometry 1, 243-310_. `research · paper · origin`
    Witten conjectures that intersection numbers on moduli spaces of curves obey the KdV equations of 2D quantum gravity, a striking physics prediction about pure geometry.

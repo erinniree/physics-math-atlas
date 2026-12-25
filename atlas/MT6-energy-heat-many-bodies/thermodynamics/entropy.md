@@ -69,7 +69,7 @@ Entropy is the bridge concept of this meta-theme: from engines (Clausius) to ato
    Ten informal recorded lectures for adults with some calculus: entropy as conservation of information, the Boltzmann distribution, and phase transitions.
 5. **The Misunderstood Nature of Entropy**. PBS Space Time (O'Dowd, Matt), 2018. _PBS Space Time_. `popular · video · learning`. [link](https://www.pbs.org/video/the-misunderstood-nature-of-entropy-nyv9bu)
    Why entropy is better thought of as how evenly energy is spread among microstates than as "disorder".
-6. **Elements of Information Theory**. Cover, Thomas M.; Thomas, Joy A., 1991. _Wiley_. `grad · textbook · textbook`. [link](https://archive.org/details/elementsofinform0000cove) · ISBN [9780471062592](https://openlibrary.org/isbn/9780471062592)
+6. ✅ **Elements of Information Theory**. Cover, Thomas M.; Thomas, Joy A., 1991. _Wiley_. `grad · textbook · textbook`. [link](https://archive.org/details/elementsofinform0000cove) · ISBN [9780471062592](https://openlibrary.org/isbn/9780471062592)
    The standard textbook of information theory: entropy, data compression, channel capacity, rate-distortion, network information theory and links to statistics and gambling.
 7. ✅ **Lectures on Statistical Physics**. Tong, David, 2012. _University of Cambridge, DAMTP (Part II course)_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/statphys.html)
    Cambridge undergraduate notes: ensembles, quantum gases (with white-dwarf degeneracy pressure), the Ising model, critical points and Landau theory, written with unusual clarity.

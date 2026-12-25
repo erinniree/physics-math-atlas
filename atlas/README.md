@@ -37,22 +37,22 @@ flowchart LR
   m_MT0_origins ---|35| m_MT3_change_continuity
   m_MT0_origins ---|30| m_MT1_number_structure_proof
   m_MT1_number_structure_proof ---|30| m_MT9_big_picture
-  m_MT3_change_continuity ---|29| m_MT4_chance_information_computation
   m_MT3_change_continuity ---|29| m_MT2_space_shape
+  m_MT3_change_continuity ---|29| m_MT4_chance_information_computation
   m_MT0_origins ---|28| m_MT5_motion_fields_forces
   m_MT2_space_shape ---|27| m_MT8_spacetime_cosmos
   m_MT9_big_picture ---|25| m_MT8_spacetime_cosmos
-  m_MT5_motion_fields_forces ---|24| m_MT6_energy_heat_many_bodies
   m_MT7_quantum_world ---|24| m_MT9_big_picture
+  m_MT5_motion_fields_forces ---|24| m_MT6_energy_heat_many_bodies
   m_MT6_energy_heat_many_bodies ---|22| m_MT8_spacetime_cosmos
-  m_MT4_chance_information_computation ---|19| m_MT7_quantum_world
   m_MT3_change_continuity ---|19| m_MT6_energy_heat_many_bodies
-  m_MT0_origins ---|18| m_MT2_space_shape
+  m_MT4_chance_information_computation ---|19| m_MT7_quantum_world
   m_MT2_space_shape ---|18| m_MT9_big_picture
+  m_MT0_origins ---|18| m_MT2_space_shape
   m_MT3_change_continuity ---|16| m_MT7_quantum_world
   m_MT1_number_structure_proof ---|15| m_MT8_spacetime_cosmos
-  m_MT3_change_continuity ---|14| m_MT8_spacetime_cosmos
   m_MT2_space_shape ---|14| m_MT7_quantum_world
+  m_MT3_change_continuity ---|14| m_MT8_spacetime_cosmos
   m_MT5_motion_fields_forces ---|12| m_MT9_big_picture
   m_MT6_energy_heat_many_bodies ---|11| m_MT9_big_picture
   m_MT2_space_shape ---|11| m_MT6_energy_heat_many_bodies

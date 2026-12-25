@@ -109,7 +109,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 18 | ✅ [Evidence for the Existence of New Unstable Elementary Particles](https://doi.org/10.1038/160855a0) — Rochester and Butler | 1947 | research | experiment | [The particle zoo and strangeness](particle-zoo-and-strangeness.md) |
 | 19 | ✅ [Detection of the Free Neutrino: a Confirmation](https://doi.org/10.1126/science.124.3212.103) — Cowan et al. | 1956 | research | experiment | [The neutrino and its flavours](neutrino-discovery.md) |
 | 20 | ✅ [A schematic model of baryons and mesons](https://doi.org/10.1016/S0031-9163%2864%2992001-3) — Gell-Mann | 1964 | research | paper | [Eightfold way and the quark model](eightfold-way-quark-model.md) |
-| 21 | An SU(3) model for strong interaction symmetry and its breaking — Zweig | 1964 | research | paper | [Eightfold way and the quark model](eightfold-way-quark-model.md) |
+| 21 | ✅ An SU(3) model for strong interaction symmetry and its breaking — Zweig | 1964 | research | paper | [Eightfold way and the quark model](eightfold-way-quark-model.md) |
 | 22 | ✅ [Evidence for the 2 π Decay of the K 2 0 Meson](https://doi.org/10.1103/PhysRevLett.13.138) — Christenson et al. | 1964 | research | experiment | [CP violation and the CKM matrix](cp-violation-ckm.md) |
 | 23 | ✅ [A Model of Leptons](https://doi.org/10.1103/PhysRevLett.19.1264) — Weinberg | 1967 | research | paper | [The Standard Model of particle physics](standard-model.md) |
 | 24 | ✅ [High-Energy Inelastic e − p Scattering at 6° and 10°](https://doi.org/10.1103/PhysRevLett.23.930) — Bloom | 1969 | research | experiment | [Deep inelastic scattering and partons](deep-inelastic-scattering-partons.md) |

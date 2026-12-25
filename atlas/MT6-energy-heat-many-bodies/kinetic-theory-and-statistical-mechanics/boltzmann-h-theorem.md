@@ -8,7 +8,7 @@ _Also known as:_ H-theorem
 |---|---|---|---|---|
 | theorem | settled | ★★★★☆ | 1872 | Boltzmann, Ludwig |
 
-**Origin work:** Weitere Studien uber das Warmegleichgewicht unter Gasmolekulen (Boltzmann, 1872)
+**Origin work:** ⚠️ Weitere Studien uber das Warmegleichgewicht unter Gasmolekulen (Boltzmann, 1872)
 
 ## What it is
 
@@ -30,7 +30,7 @@ It was the first attempt to derive the second law from mechanics, and its object
 
 ## MUST read/watch
 
-1. **Weitere Studien uber das Warmegleichgewicht unter Gasmolekulen**. Boltzmann, Ludwig, 1872. _Sitzungsberichte der Kaiserlichen Akademie der Wissenschaften Wien 66, 275-370; English in Brush, Kinetic Theory vol. 2_. `research · paper · origin`
+1. ⚠️ **Weitere Studien uber das Warmegleichgewicht unter Gasmolekulen**. Boltzmann, Ludwig, 1872. _Sitzungsberichte der Kaiserlichen Akademie der Wissenschaften Wien 66, 275-370; English in Brush, Kinetic Theory vol. 2_. `research · paper · origin`
    Introduces the Boltzmann transport equation and the H-theorem: collisions drive any gas toward the Maxwell distribution while a quantity H only decreases, a mechanical picture of the second law.
 2. **Statistical Physics of Particles**. Kardar, Mehran, 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL8332705W) · ISBN [9780511815898](https://openlibrary.org/isbn/9780511815898)
    Compact MIT graduate course book: thermodynamics, probability, kinetic theory with the H-theorem, ensembles and quantum gases.

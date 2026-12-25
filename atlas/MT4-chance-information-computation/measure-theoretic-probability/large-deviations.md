@@ -42,7 +42,7 @@ It is the mathematics of rare events, used in insurance, queueing networks, comm
 
 1. ✅ **Asymptotic evaluation of certain Markov process expectations for large time, I**. Donsker, Monroe D.; Varadhan, S. R. Srinivasa, 1975. _Communications on Pure and Applied Mathematics_. `research · paper · milestone`. [DOI 10.1002/cpa.3160280102](https://doi.org/10.1002/cpa.3160280102)
    Large deviations theory: how likely rare events are, decaying exponentially; a unifying tool in probability and statistical physics.
-2. **Elements of Information Theory**. Cover, Thomas M.; Thomas, Joy A., 1991. _Wiley_. `grad · textbook · textbook`. [link](https://archive.org/details/elementsofinform0000cove) · ISBN [9780471062592](https://openlibrary.org/isbn/9780471062592)
+2. ✅ **Elements of Information Theory**. Cover, Thomas M.; Thomas, Joy A., 1991. _Wiley_. `grad · textbook · textbook`. [link](https://archive.org/details/elementsofinform0000cove) · ISBN [9780471062592](https://openlibrary.org/isbn/9780471062592)
    The standard textbook of information theory: entropy, data compression, channel capacity, rate-distortion, network information theory and links to statistics and gambling.
 3. **At the Far Ends of a New Universal Law**. Natalie Wolchover, 2014. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/beyond-the-bell-curve-a-new-universal-law-20141015/)
    A popular account of the Tracy-Widom distribution from random matrix theory and why it turns up in many unrelated systems, including the shape of its rare-event tails.

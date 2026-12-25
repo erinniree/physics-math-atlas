@@ -77,7 +77,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
 | 1 | ✅ [Cours d'analyse de l'École royale polytechnique. Ire partie: Analyse algébrique](https://archive.org/details/coursdanalysedel00cauc) — Cauchy | 1821 | undergrad | historical-text | [Limits and the epsilon-delta rigorization of analysis](limits-and-rigor.md) |
-| 2 | [Stetigkeit und irrationale Zahlen](https://openlibrary.org/works/OL2409718W) — Dedekind | 1872 | undergrad | historical-text | [Construction of the real numbers (Dedekind cuts, Cauchy sequences)](real-numbers.md) |
+| 2 | ✅ [Stetigkeit und irrationale Zahlen](https://openlibrary.org/works/OL2409718W) — Dedekind | 1872 | undergrad | historical-text | [Construction of the real numbers (Dedekind cuts, Cauchy sequences)](real-numbers.md) |
 | 3 | Über continuirliche Functionen eines reellen Arguments, die für keinen Werth des letzteren einen bestimmten Differentialquotienten besitzen — Weierstrass | 1872 | undergrad | paper | [Continuous nowhere-differentiable functions (Weierstrass function)](weierstrass-nowhere-differentiable-function.md) |
 | 4 | [Elementary Calculus: An Infinitesimal Approach](https://zbmath.org/?q=an%3A0325.26001) — Keisler | 1976 | undergrad | textbook | [Nonstandard analysis](nonstandard-analysis.md) |
 | 5 | 🔒 [Principles of Mathematical Analysis (3rd ed.)](https://zbmath.org/?q=an%3A0052.05301) — Rudin | 1976 | undergrad | textbook | [Limits and the epsilon-delta rigorization of analysis](limits-and-rigor.md), [Uniform convergence](uniform-convergence.md), [Riemann integral](riemann-integral.md) |

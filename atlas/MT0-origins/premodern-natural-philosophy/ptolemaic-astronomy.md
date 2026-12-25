@@ -34,7 +34,7 @@ It was the most successful scientific theory of antiquity and the standard astro
 
 1. ✅ **Ptolemy's Almagest (tr. G. J. Toomer)**. Ptolemy, Claudius; Toomer, G. J., 150. _Princeton University Press (orig. Duckworth/Springer 1984)_. `grad · historical-text · origin`. [link](https://openlibrary.org/works/OL25463402W) · ISBN [9780691213361](https://openlibrary.org/isbn/9780691213361)
    The definitive astronomy of antiquity: a geocentric model with epicycles, eccentrics and equants that predicted planetary positions well enough to rule for 1400 years, plus the chord tables that began trigonometry.
-2. **The Copernican Revolution: Planetary Astronomy in the Development of Western Thought**. Kuhn, Thomas S., 1957. _Harvard University Press_. `popular · book · survey`. [link](https://openlibrary.org/works/OL3259266W) · ISBN [9780674171039](https://openlibrary.org/isbn/9780674171039)
+2. ✅ **The Copernican Revolution: Planetary Astronomy in the Development of Western Thought**. Kuhn, Thomas S., 1957. _Harvard University Press_. `popular · book · survey`. [link](https://openlibrary.org/works/OL3259266W) · ISBN [9780674171039](https://openlibrary.org/isbn/9780674171039)
    Kuhn's clear account of how the earth-centred universe of Aristotle and Ptolemy gave way to Copernicus, Kepler and Galileo, and why that change reshaped physics, philosophy and religion.
 
 ## SHOULD read/watch

@@ -47,7 +47,7 @@ _Nothing listed: a starting point._
    Contains the famous 'ship' thought experiment: inside a smoothly moving ship below deck, no experiment can tell you are moving. This is the first statement of the principle of relativity that Einstein later extended to light.
 2. ✅ **The Construction of Modern Science: Mechanisms and Mechanics**. Westfall, Richard S., 1971. _Wiley / Cambridge University Press_. `intro · book · survey`. [link](https://archive.org/details/constructionofmo0000west)
    Short classic textbook on the 17th-century scientific revolution, organised around the tension between the mechanical philosophy and mathematical description.
-3. **The Copernican Revolution: Planetary Astronomy in the Development of Western Thought**. Kuhn, Thomas S., 1957. _Harvard University Press_. `popular · book · survey`. [link](https://openlibrary.org/works/OL3259266W) · ISBN [9780674171039](https://openlibrary.org/isbn/9780674171039)
+3. ✅ **The Copernican Revolution: Planetary Astronomy in the Development of Western Thought**. Kuhn, Thomas S., 1957. _Harvard University Press_. `popular · book · survey`. [link](https://openlibrary.org/works/OL3259266W) · ISBN [9780674171039](https://openlibrary.org/isbn/9780674171039)
    Kuhn's clear account of how the earth-centred universe of Aristotle and Ptolemy gave way to Copernicus, Kepler and Galileo, and why that change reshaped physics, philosophy and religion.
 4. ✅ **MacTutor History of Mathematics: Aristotle**. O'Connor, John J.; Robertson, Edmund F., 1999. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Aristotle/)
    Aristotle's logic and his views on mathematics, infinity and motion.

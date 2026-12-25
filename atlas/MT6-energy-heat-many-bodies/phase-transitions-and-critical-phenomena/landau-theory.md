@@ -8,7 +8,7 @@ _Also known as:_ mean-field theory, Landau-Ginzburg theory
 |---|---|---|---|---|
 | theory | settled | ★★★☆☆ | 1937 | Landau, Lev; Ginzburg, Vitaly |
 
-**Origin work:** On the theory of phase transitions (Landau, 1937)
+**Origin work:** ✅ On the theory of phase transitions (Landau, 1937)
 
 ## What it is
 
@@ -34,7 +34,7 @@ _Also linked, but not yet in the atlas:_ `symmetry`
 
 ## MUST read/watch
 
-1. **On the theory of phase transitions**. Landau, Lev D., 1937. _Zhurnal Eksperimental'noi i Teoreticheskoi Fiziki 7, 19; English in Collected Papers of L. D. Landau (1965)_. `research · paper · origin`
+1. ✅ **On the theory of phase transitions**. Landau, Lev D., 1937. _Zhurnal Eksperimental'noi i Teoreticheskoi Fiziki 7, 19; English in Collected Papers of L. D. Landau (1965)_. `research · paper · origin`
    Describes every continuous phase transition by an order parameter and a free energy expanded in it, with symmetry dictating the allowed terms; the universal first-pass theory of transitions.
 2. **Lectures on Phase Transitions and the Renormalization Group**. Goldenfeld, Nigel, 1992. _Addison-Wesley_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL4289742W) · ISBN [9780201554090](https://openlibrary.org/isbn/9780201554090)
    Beloved, physically intuitive lectures on why phase transitions happen and how the renormalization group explains universality.

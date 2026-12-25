@@ -8,7 +8,7 @@ _Also known as:_ squaring the circle, doubling the cube, trisecting the angle
 |---|---|---|---|---|
 | problem | settled | ★★☆☆☆ | 440 BCE | Hippocrates of Chios; Menaechmus; Archytas |
 
-**Origin work:** [A History of Greek Mathematics (2 vols)](https://openlibrary.org/works/OL1099251W) (Heath, 1921)
+**Origin work:** ✅ [A History of Greek Mathematics (2 vols)](https://openlibrary.org/works/OL1099251W) (Heath, 1921)
 
 ## What it is
 
@@ -30,7 +30,7 @@ These questions drove Greek invention of new curves (conics, quadratrix) and of 
 
 ## MUST read/watch
 
-1. **A History of Greek Mathematics (2 vols)**. Heath, Thomas Little, 1921. _Clarendon Press, Oxford (Dover reprint 1981)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL1099251W) · ISBN [9780486240732](https://openlibrary.org/isbn/9780486240732)
+1. ✅ **A History of Greek Mathematics (2 vols)**. Heath, Thomas Little, 1921. _Clarendon Press, Oxford (Dover reprint 1981)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL1099251W) · ISBN [9780486240732](https://openlibrary.org/isbn/9780486240732)
    The classic two-volume survey of Greek mathematics from Thales to the late commentators, still the standard English reference for who proved what and how.
 2. ✅ **MacTutor History of Mathematics: Squaring the circle**. O'Connor, John J.; Robertson, Edmund F., 1999. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/Squaring_the_circle/)
    History of the problem of constructing a square equal in area to a circle with ruler and compass, from Anaxagoras and Hippocrates to the proof of impossibility in 1882.

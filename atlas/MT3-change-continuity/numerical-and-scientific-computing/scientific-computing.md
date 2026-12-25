@@ -49,7 +49,7 @@ From the Fermi-Pasta-Ulam experiment and the first ENIAC weather forecast to cli
 
 1. **Studies of nonlinear problems**. Fermi, Enrico; Pasta, John; Ulam, Stanislaw, 1955. _Los Alamos Scientific Laboratory report LA-1940_. `research · paper · origin`
    One of the first scientific computer experiments: a chain of nonlinearly coupled masses did not share energy evenly as expected but almost returned to its start, a puzzle that led to solitons and fed chaos theory.
-2. **Numerical Integration of the Barotropic Vorticity Equation**. Charney, Jule G.; Fjørtoft, Ragnar; von Neumann, John, 1950. _Tellus 2_. `research · paper · milestone`
+2. ✅ **Numerical Integration of the Barotropic Vorticity Equation**. Charney, Jule G.; Fjørtoft, Ragnar; von Neumann, John, 1950. _Tellus 2_. `research · paper · milestone`
    The first successful computer weather forecast, made on ENIAC, which launched numerical weather prediction and computational science.
 3. ✅ **Array programming with NumPy**. Harris, Charles R.; Millman, K. Jarrod; van der Walt, Stéfan J., 2020. _Nature 585_. `undergrad · software · learning`. [DOI 10.1038/s41586-020-2649-2](https://doi.org/10.1038/s41586-020-2649-2)
    Describes NumPy, the array library on which nearly all scientific Python (and much modern data science and machine learning) is built.

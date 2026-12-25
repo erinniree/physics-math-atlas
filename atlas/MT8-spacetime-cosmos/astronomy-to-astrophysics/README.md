@@ -67,7 +67,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
-| 1 | [The Copernican Revolution: Planetary Astronomy in the Development of Western Thought](https://openlibrary.org/works/OL3259266W) — Kuhn | 1957 | popular | book | [Ptolemy's geocentric model](geocentric-model.md), [Copernican heliocentrism](heliocentric-model.md) |
+| 1 | ✅ [The Copernican Revolution: Planetary Astronomy in the Development of Western Thought](https://openlibrary.org/works/OL3259266W) — Kuhn | 1957 | popular | book | [Ptolemy's geocentric model](geocentric-model.md), [Copernican heliocentrism](heliocentric-model.md) |
 | 2 | [The Glass Universe: How the Ladies of the Harvard Observatory Took the Measure of the Stars](https://openlibrary.org/isbn/9780670016952) — Sobel | 2016 | popular | popular-book | [Stellar spectroscopy and spectral classification](stellar-spectroscopy.md) |
 | 3 | ✅ [Sidereus Nuncius (The Sidereal Messenger)](https://www.gutenberg.org/ebooks/46036) — Galilei and Van Helden | 1610 | intro | historical-text | [Galileo's telescopic discoveries](telescopic-astronomy.md) |
 | 4 | 🔗 [Periods of 25 Variable Stars in the Small Magellanic Cloud](https://ui.adsabs.harvard.edu/abs/1912HarCi.173....1L/abstract) — Leavitt and Pickering | 1912 | intro | paper | [Cosmic distance ladder](cosmic-distance-ladder.md) |

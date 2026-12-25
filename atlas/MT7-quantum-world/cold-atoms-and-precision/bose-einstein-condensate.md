@@ -46,7 +46,7 @@ BEC (Nobel 2001: Cornell, Wieman, Ketterle) made quantum mechanics visible on a 
 
 1. ✅ **Plancks Gesetz und Lichtquantenhypothese**. Bose, Satyendra Nath, 1924. _Zeitschrift für Physik_. `research · paper · origin`. [DOI 10.1007/bf01327326](https://doi.org/10.1007/bf01327326)
    Derives Planck's law by counting light quanta as indistinguishable particles. Einstein extended the counting to atoms and predicted that a cold gas would collapse into one state: the Bose-Einstein condensate.
-2. **Quantentheorie des einatomigen idealen Gases. Zweite Abhandlung**. Einstein, Albert, 1925. _Sitzungsberichte der Preussischen Akademie der Wissenschaften_. `research · paper · origin`
+2. ⚠️ **Quantentheorie des einatomigen idealen Gases. Zweite Abhandlung**. Einstein, Albert, 1925. _Sitzungsberichte der Preussischen Akademie der Wissenschaften_. `research · paper · origin`
    Applies Bose's counting to atoms and predicts that below a critical temperature a finite fraction gathers in the lowest state, the condensate realised in 1995.
 3. ✅ **Nobel lecture: When atoms behave as waves: Bose-Einstein condensation and the atom laser**. Ketterle, Wolfgang, 2002. _Reviews of Modern Physics_. `undergrad · survey · survey`. [DOI 10.1103/revmodphys.74.1131](https://doi.org/10.1103/revmodphys.74.1131)
    Shows condensates interfering like laser light and explains the "atom laser" idea.

@@ -30,7 +30,7 @@ It was the most successful scientific model of the ancient world and ruled astro
 
 1. 🔒 **Ptolemy's Almagest (translated and annotated by G. J. Toomer)**. Ptolemy, Claudius; Toomer, G. J. (translator), 1998. _Princeton University Press (orig. c. 150 CE; Toomer translation first Duckworth 1984)_. `undergrad · historical-text · origin`. [link](https://press.princeton.edu/isbn/9780691002606) · ISBN [9780691002606](https://openlibrary.org/isbn/9780691002606)
    The great astronomy textbook of antiquity: a complete mathematical model of the Sun, Moon, planets and stars with the Earth at the centre, used for 1,400 years. Toomer's is the standard English translation.
-2. **The Copernican Revolution: Planetary Astronomy in the Development of Western Thought**. Kuhn, Thomas S., 1957. _Harvard University Press_. `popular · book · survey`. [link](https://openlibrary.org/works/OL3259266W) · ISBN [9780674171039](https://openlibrary.org/isbn/9780674171039)
+2. ✅ **The Copernican Revolution: Planetary Astronomy in the Development of Western Thought**. Kuhn, Thomas S., 1957. _Harvard University Press_. `popular · book · survey`. [link](https://openlibrary.org/works/OL3259266W) · ISBN [9780674171039](https://openlibrary.org/isbn/9780674171039)
    Kuhn's clear account of how the earth-centred universe of Aristotle and Ptolemy gave way to Copernicus, Kepler and Galileo, and why that change reshaped physics, philosophy and religion.
 
 ## SHOULD read/watch

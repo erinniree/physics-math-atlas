@@ -47,7 +47,7 @@ Counting particles this way explains lasers, superfluids and Bose-Einstein conde
    The Hong-Ou-Mandel effect: two identical photons meeting at a beam splitter always leave together, a purely quantum two-particle interference now basic to photonic quantum technology.
 3. ✅ **Introduction to Quantum Mechanics (3rd ed.)**. Griffiths, David J.; Schroeter, Darrell F., 2018. _Cambridge University Press_. `undergrad · textbook · textbook`. [DOI 10.1017/9781316995433](https://doi.org/10.1017/9781316995433) · ISBN [9780131118928](https://openlibrary.org/isbn/9780131118928)
    The most widely used first course in quantum mechanics: clear, friendly, problem-driven, from the Schrödinger equation through spin, identical particles and approximation methods, ending with a short afterword on Bell and interpretation.
-4. **Quantentheorie des einatomigen idealen Gases. Zweite Abhandlung**. Einstein, Albert, 1925. _Sitzungsberichte der Preussischen Akademie der Wissenschaften_. `research · paper · origin`
+4. ⚠️ **Quantentheorie des einatomigen idealen Gases. Zweite Abhandlung**. Einstein, Albert, 1925. _Sitzungsberichte der Preussischen Akademie der Wissenschaften_. `research · paper · origin`
    Applies Bose's counting to atoms and predicts that below a critical temperature a finite fraction gathers in the lowest state, the condensate realised in 1995.
 
 ---

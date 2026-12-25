@@ -37,7 +37,7 @@ It explains mirror symmetry through a physical duality (T-duality) and launched 
 
 1. ✅ **Mirror Symmetry (Clay Mathematics Monographs 1)**. Hori, Kentaro; Katz, Sheldon; Klemm, Albrecht et al., 2003. _American Mathematical Society and Clay Mathematics Institute_. `research · textbook · textbook`. [link](https://www.claymath.org/resource/mirror-symmetry/) · ISBN [9780821829554](https://openlibrary.org/isbn/9780821829554)
    Written jointly by physicists and mathematicians, it explains mirror symmetry from both sides: sigma models and dualities as well as curve counting and Gromov-Witten theory. Freely available from the Clay Institute.
-2. **Enumerative Geometry and String Theory**. Katz, Sheldon, 2006. _American Mathematical Society (Student Mathematical Library 32)_. `undergrad · textbook · textbook`
+2. ✅ **Enumerative Geometry and String Theory**. Katz, Sheldon, 2006. _American Mathematical Society (Student Mathematical Library 32)_. `undergrad · textbook · textbook`
    An undergraduate-level book that starts with counting lines meeting other lines (Schubert calculus) and leads to Gromov-Witten invariants and mirror symmetry from string theory.
 
 ---

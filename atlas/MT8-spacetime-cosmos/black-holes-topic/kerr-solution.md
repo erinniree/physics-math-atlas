@@ -50,11 +50,11 @@ Because real stars spin, Kerr's solution describes the black holes we actually o
    Chandrasekhar's monumental treatment of black-hole solutions and their perturbations.
 5. 🔗 **Part 3 Black Holes lecture notes**. Reall, Harvey S., 2024. _University of Cambridge (DAMTP)_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/hsr1000/black_holes_lectures_2024.pdf)
    Free Cambridge graduate notes on black holes: collapse, causal structure, Kerr, the laws of black-hole mechanics and Hawking radiation.
-6. **How Black Holes Spin Space Time**. PBS Space Time, 2020. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=UjgGdGzDFiM)
+6. ✅ **How Black Holes Spin Space Time**. PBS Space Time, 2020. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=UjgGdGzDFiM)
    Explains the Kerr solution for rotating black holes: frame dragging, the ergosphere and the ring singularity, in plain language.
 7. ✅ **Lectures on General Relativity**. Tong, David, 2019. _University of Cambridge (DAMTP)_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/gr.html)
    Notes building GR from geometry to the Einstein-Hilbert action, gravitational waves and black holes including the rotating Kerr solution.
-8. **Sergiu Klainerman - On the Nonlinear Stability of Slowly Rotating Kerr Black Holes (Nov 20, 2023)**. Klainerman, Sergiu, 2023. _YouTube (Simons Foundation)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=GF82ARGBSWw)
+8. ✅ **Sergiu Klainerman - On the Nonlinear Stability of Slowly Rotating Kerr Black Holes (Nov 20, 2023)**. Klainerman, Sergiu, 2023. _YouTube (Simons Foundation)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=GF82ARGBSWw)
    Simons Foundation lecture by Sergiu Klainerman on the proof that slowly spinning Kerr black holes settle down after being disturbed.
 9. ✅ **Black Holes and Time Warps: Einstein's Outrageous Legacy**. Thorne, Kip S., 1994. _W. W. Norton_. `popular · popular-book · learning`. [link](https://archive.org/details/blackholestimewa0000thor_l6u6) · ISBN [9780330331623](https://openlibrary.org/isbn/9780330331623)
    Kip Thorne's story of black-hole physics: Chandrasekhar's limit, neutron stars, spinning Kerr holes, no-hair and Hawking radiation, told through the people involved.

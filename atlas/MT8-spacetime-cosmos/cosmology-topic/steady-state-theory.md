@@ -36,7 +36,7 @@ It was a serious, testable alternative that sharpened cosmology. It failed when 
 
 ## SHOULD read/watch
 
-1. **Big Bang: The Origin of the Universe**. Singh, Simon, 2004. _Fourth Estate_. `popular · popular-book · learning`. ISBN [9780007162208](https://openlibrary.org/isbn/9780007162208)
+1. ✅ **Big Bang: The Origin of the Universe**. Singh, Simon, 2004. _Fourth Estate_. `popular · popular-book · learning`. ISBN [9780007162208](https://openlibrary.org/isbn/9780007162208)
    Lively, story-driven history of cosmology from the ancient Greeks to COBE, including the Big Bang versus steady-state battle.
 
 ---

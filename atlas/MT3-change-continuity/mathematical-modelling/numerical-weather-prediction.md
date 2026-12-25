@@ -35,7 +35,7 @@ It was the first great application of scientific computing and showed the power 
 
 1. ✅ **Numerical Integration of the Barotropic Vorticity Equation**. Charney, Jule G.; Fjørtoft, Ragnar; von Neumann, John, 1950. _Tellus 2_. `research · paper · milestone`
    The first successful computer weather forecast, made on ENIAC, which launched numerical weather prediction and computational science.
-2. **Weather Prediction by Numerical Process**. Richardson, Lewis Fry, 1922. _Cambridge University Press_. `research · historical-text · origin`
+2. ✅ **Weather Prediction by Numerical Process**. Richardson, Lewis Fry, 1922. _Cambridge University Press_. `research · historical-text · origin`
    Richardson's visionary plan to forecast weather by solving the equations of the atmosphere on a grid, with a hand-computed (and failed) trial forecast and his dream of a 'forecast factory' of human computers.
 
 ## SHOULD read/watch

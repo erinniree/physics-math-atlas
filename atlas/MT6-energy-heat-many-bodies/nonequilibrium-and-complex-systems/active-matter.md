@@ -44,7 +44,7 @@ _Nothing listed yet._
    Hydrodynamic theory of flocks explaining why moving birds can align over long distances in two dimensions, something forbidden for equilibrium magnets by the Mermin-Wagner theorem.
 2. **In a Flight of Starlings: The Wonders of Complex Systems**. Parisi, Giorgio, 2023. _Penguin Press_. `popular · popular-book · learning`
    The 2021 Nobel laureate's short memoir-cum-explainer on starling flocks, spin glasses and disordered systems.
-3. **The Physics of Flocking - KITP Public Lecture by Cristina Marchetti**. Marchetti, Cristina, 2018. _YouTube (Kavli Institute for Theoretical Physics)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=TKj-9yFuyeA)
+3. ✅ **The Physics of Flocking - KITP Public Lecture by Cristina Marchetti**. Marchetti, Cristina, 2018. _YouTube (Kavli Institute for Theoretical Physics)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=TKj-9yFuyeA)
    Public lecture on active matter: how birds, bacteria and self-propelled particles form flocks and new phases.
 
 ---

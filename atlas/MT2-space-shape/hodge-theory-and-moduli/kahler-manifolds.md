@@ -40,7 +40,7 @@ They are the meeting point of complex, Riemannian and symplectic geometry; Calab
 
 1. ✅ **On Kähler Varieties of Restricted Type (An Intrinsic Characterization of Algebraic Varieties)**. Kodaira, Kunihiko, 1954. _Annals of Mathematics_. `research · paper · origin`. [DOI 10.2307/1969701](https://doi.org/10.2307/1969701)
    The Kodaira embedding theorem: a compact complex manifold is projective-algebraic exactly when it carries a suitable Kähler form, telling when analysis-defined spaces are secretly algebraic. Part of Kodaira's 1954 Fields Medal work.
-2. **Intro to Hodge Theory - Benjamin Thomas Bakker**. Bakker, Benjamin, 2025. _Institute for Advanced Study (YouTube)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=rI20Vp46JJU)
+2. ✅ **Intro to Hodge Theory - Benjamin Thomas Bakker**. Bakker, Benjamin, 2025. _Institute for Advanced Study (YouTube)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=rI20Vp46JJU)
    Introductory lectures on Hodge theory: harmonic forms on Kähler manifolds, the Hodge decomposition, and how Hodge structures vary in families.
 3. ✅ **Hodge Theory and Complex Algebraic Geometry I and II**. Voisin, Claire, 2002. _Cambridge University Press (Cambridge Studies in Advanced Mathematics 76, 77)_. `research · textbook · textbook`. [link](https://www.cambridge.org/core/books/hodge-theory-and-complex-algebraic-geometry-i/A6E52939BA107FFCB5A901D5B5D88025) · [DOI 10.1017/cbo9780511615344](https://doi.org/10.1017/cbo9780511615344) · ISBN [9780521802604](https://openlibrary.org/isbn/9780521802604)
    The standard modern textbook on Hodge theory, variations of Hodge structure and algebraic cycles, by a leading expert on the Hodge conjecture.

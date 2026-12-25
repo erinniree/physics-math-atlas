@@ -67,7 +67,7 @@ Once a philosophical puzzle, entanglement is now treated as a physical resource 
    A simple test (partial transposition) that detects entanglement in mixed states; with the Horodeckis it gives an exact test for two qubits.
 5. ✅ **Bell's theorem without inequalities**. Greenberger, Daniel M.; Horne, Michael A.; Shimony, Abner et al., 1990. _American Journal of Physics 58(12), 1131-1143_. `research · paper · milestone`. [DOI 10.1119/1.16243](https://doi.org/10.1119/1.16243)
    The GHZ argument: with three entangled particles, quantum mechanics contradicts local realism in a single run, not just statistically.
-6. **Quantum Mechanics: The Theoretical Minimum**. Susskind, Leonard; Friedman, Art, 2014. _Basic Books_. `intro · popular-book · learning`. [link](https://zbmath.org/?q=an:1327.81003) · ISBN [9780465036677](https://openlibrary.org/isbn/9780465036677)
+6. 🔒 **Quantum Mechanics: The Theoretical Minimum**. Susskind, Leonard; Friedman, Art, 2014. _Basic Books_. `intro · popular-book · learning`. [link](https://zbmath.org/?q=an:1327.81003) · ISBN [9780465036677](https://openlibrary.org/isbn/9780465036677)
    For adults who want the real thing with only basic maths: states, operators, spin, entanglement, taught step by step; with matching free Stanford video lectures.
 7. **Satellite-based entanglement distribution over 1200 kilometers**. Yin, Juan; et al., 2017. _Science 356(6343), 1140-1144_. `research · paper · experiment`. [DOI 10.1126/science.aan3211](https://doi.org/10.1126/science.aan3211) · [arXiv:1707.01339](https://arxiv.org/abs/1707.01339)
    China's Micius satellite sends entangled photons to ground stations 1200 km apart, showing entanglement survives at continental scale and opening the way to space-based quantum networks.
@@ -77,11 +77,11 @@ Once a philosophical puzzle, entanglement is now treated as a physical resource 
    Story of entanglement from EPR to Aspect told through recreated conversations among the physicists.
 10. ✅ **Measurement of subpicosecond time intervals between two photons by interference**. Hong, C. K.; Ou, Z. Y.; Mandel, L., 1987. _Physical Review Letters 59(18), 2044-2046_. `research · paper · experiment`. [DOI 10.1103/physrevlett.59.2044](https://doi.org/10.1103/physrevlett.59.2044)
    The Hong-Ou-Mandel effect: two identical photons meeting at a beam splitter always leave together, a purely quantum two-particle interference now basic to photonic quantum technology.
-11. **Bell's Theorem: The Quantum Venn Diagram Paradox**. MinutePhysics; Sanderson, Grant, 2017. _MinutePhysics (YouTube), featuring 3Blue1Brown_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=zcqZHYo7ONs)
+11. ✅ **Bell's Theorem: The Quantum Venn Diagram Paradox**. MinutePhysics; Sanderson, Grant, 2017. _MinutePhysics (YouTube), featuring 3Blue1Brown_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=zcqZHYo7ONs)
    An 18-minute animated explanation of Bell's theorem with polarising filters and Venn diagrams, showing why no 'hidden instruction set' can explain the experimental results.
 12. **Something Deeply Hidden: Quantum Worlds and the Emergence of Spacetime**. Carroll, Sean, 2019. _Dutton_. `popular · popular-book · learning`
    A clear popular case for the many-worlds interpretation and the measurement problem at the heart of quantum mechanics.
-13. ⚠️ **Lecture Notes for Physics 219/Computer Science 219: Quantum Computation**. Preskill, John, 1998. _California Institute of Technology_. `grad · lecture-notes · learning`. [link](https://www.preskill.caltech.edu/ph219/)
+13. ✅ **Lecture Notes for Physics 219/Computer Science 219: Quantum Computation**. Preskill, John, 1998. _California Institute of Technology_. `grad · lecture-notes · learning`. [link](https://www.preskill.caltech.edu/ph219/)
    Famous free lecture notes covering quantum information, entanglement, algorithms and fault tolerance, regularly updated by a leading figure in the field.
 14. ✅ **8.05 Quantum Physics II (Fall 2013)**. Zwiebach, Barton, 2013. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-05-quantum-physics-ii-fall-2013/)
    The mathematical heart of quantum mechanics: state spaces, operators, spin, angular momentum and entanglement, taught on video by Barton Zwiebach.

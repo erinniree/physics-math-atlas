@@ -87,8 +87,8 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
-| 1 | Atomic Physics — Foot | 2005 | undergrad | textbook | [Stimulated emission (Einstein A and B coefficients)](stimulated-emission.md), [Magnetic resonance (molecular-beam resonance, NMR, MRI)](magnetic-resonance.md) |
-| 2 | Quantum Optics: An Introduction — Fox | 2006 | undergrad | textbook | [Cavity quantum electrodynamics](cavity-qed.md), [Quantum optics: photons, coherence and photon statistics](quantum-optics-photon-statistics.md) |
+| 1 | ✅ Atomic Physics — Foot | 2005 | undergrad | textbook | [Stimulated emission (Einstein A and B coefficients)](stimulated-emission.md), [Magnetic resonance (molecular-beam resonance, NMR, MRI)](magnetic-resonance.md) |
+| 2 | ✅ Quantum Optics: An Introduction — Fox | 2006 | undergrad | textbook | [Cavity quantum electrodynamics](cavity-qed.md), [Quantum optics: photons, coherence and photon statistics](quantum-optics-photon-statistics.md) |
 | 3 | Principles of Lasers (5th edition) — Svelto | 2010 | undergrad | textbook | [Ultrafast and ultra-intense lasers (chirped pulse amplification)](ultrafast-intense-lasers.md) |
 | 4 | ✅ [Nobel Lecture: Controlling photons in a box and exploring the quantum to classical boundary](https://doi.org/10.1103/RevModPhys.85.1083) — Haroche | 2013 | undergrad | survey | [Cavity quantum electrodynamics](cavity-qed.md) |
 | 5 | [Lasers](https://openlibrary.org/works/OL9215354W) — Siegman | 1986 | grad | textbook | [Maser and laser](lasers.md) |

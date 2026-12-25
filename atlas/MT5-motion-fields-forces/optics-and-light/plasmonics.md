@@ -34,7 +34,7 @@ Predicted by Ritchie (1957) and explaining the colours of gold and silver nanopa
 
 1. ✅ **Plasma Losses by Fast Electrons in Thin Films**. Ritchie, Rufus H., 1957. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.106.874](https://doi.org/10.1103/physrev.106.874)
    Predicts surface plasmons: collective sloshing of electrons along a metal surface, the basis of plasmonics and nano-optics.
-2. **Plasmonics: Fundamentals and Applications**. Maier, Stefan A., 2007. _Springer_. `grad · textbook · textbook`
+2. ✅ **Plasmonics: Fundamentals and Applications**. Maier, Stefan A., 2007. _Springer_. `grad · textbook · textbook`
    The standard introductory monograph on surface plasmons and metal nano-optics.
 
 ## SHOULD read/watch
@@ -45,7 +45,7 @@ Predicted by Ritchie (1957) and explaining the colours of gold and silver nanopa
    Finds that metal films with holes smaller than the wavelength transmit far more light than expected, thanks to surface plasmons; triggered the modern plasmonics boom.
 3. **Principles of Nano-Optics (2nd ed.)**. Novotny, Lukas; Hecht, Bert, 2012. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL21404599W)
    Optics below the wavelength: near-field microscopy, plasmonics, optical forces and single emitters.
-4. **Nanophotonics & Plasmonics - Ch. 8 | Surface Plasmons (1/2)**. Large, Nicolas, 2021. _YouTube (Nicolas Large)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=cHo-dCbqWjs)
+4. ✅ **Nanophotonics & Plasmonics - Ch. 8 | Surface Plasmons (1/2)**. Large, Nicolas, 2021. _YouTube (Nicolas Large)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=cHo-dCbqWjs)
    University lecture on surface plasmons: collective electron waves on metal surfaces that squeeze light below the wavelength.
 5. **Surface Plasmons**. Tonya Coffey, 2017. _YouTube (Tonya Coffey)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=eVpxn5Cw6YM)
    Introductory lecture on surface plasmons.

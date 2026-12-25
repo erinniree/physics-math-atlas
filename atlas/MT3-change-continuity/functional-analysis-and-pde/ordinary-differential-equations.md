@@ -48,12 +48,12 @@ ODEs were born with calculus: Newton, Leibniz, the Bernoullis and Euler solved t
 
 1. 🔒 **Ordinary Differential Equations**. Arnold, Vladimir I., 1973. _MIT Press (trans. R. A. Silverman; Russian 1971)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0296.34001)
    A famously geometric introduction to ODEs: phase spaces, vector fields and flows, existence and uniqueness, linear systems and stability, all with pictures and physical intuition.
-2. **Infinite Powers: How Calculus Reveals the Secrets of the Universe**. Strogatz, Steven, 2019. _Houghton Mifflin Harcourt_. `popular · popular-book · learning`. ISBN [9781328879981](https://openlibrary.org/isbn/9781328879981)
+2. ✅ **Infinite Powers: How Calculus Reveals the Secrets of the Universe**. Strogatz, Steven, 2019. _Houghton Mifflin Harcourt_. `popular · popular-book · learning`. ISBN [9781328879981](https://openlibrary.org/isbn/9781328879981)
    A lively popular history of calculus from Archimedes to modern applications such as GPS and epidemics, built around the 'infinity principle' of slicing hard problems into infinitely many easy pieces.
 
 ## SHOULD read/watch
 
-1. **Theory of Ordinary Differential Equations**. Coddington, Earl A.; Levinson, Norman, 1955. _McGraw-Hill_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0064.33002)
+1. 🔒 **Theory of Ordinary Differential Equations**. Coddington, Earl A.; Levinson, Norman, 1955. _McGraw-Hill_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0064.33002)
    The classic rigorous graduate treatment of ODE theory: existence, uniqueness, dependence on data, linear systems, Sturm-Liouville and asymptotic behaviour.
 2. **Philosophiae Naturalis Principia Mathematica**. Newton, Isaac, 1687. _Royal Society, London; English transl. Cohen and Whitman 1999 (University of California Press)_. `undergrad · historical-text · origin`. [link](https://openlibrary.org/works/OL20715916W)
    Newton's masterpiece of mechanics; Book I opens with his 'method of first and last ratios', a geometric theory of limits that underlies all the proofs. It shows calculus-style reasoning applied to motion and gravity, even though Newton dressed it in classical geometry.

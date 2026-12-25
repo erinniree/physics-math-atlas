@@ -45,9 +45,9 @@ By keeping only what can be observed (spectral lines) and dropping unobservable 
    Independently of Born and Jordan, Dirac shows that quantum commutators play the role of classical Poisson brackets, a deep bridge between Hamilton's classical mechanics and the new quantum theory.
 3. **Über das Wasserstoffspektrum vom Standpunkte der neuen Quantenmechanik**. Pauli, Wolfgang, 1926. _Zeitschrift für Physik 36, 336-363_. `research · paper · milestone`. [link](https://zbmath.org/?q=an:52.0978.02)
    Pauli solves the hydrogen atom with matrix mechanics, using a hidden symmetry, which convinced physicists that the new theory really worked.
-4. **Sources of Quantum Mechanics**. van der Waerden, B. L., 1967. _North-Holland (Dover reprint 2007)_. `research · book · survey`. [link](https://zbmath.org/?q=an:0151.43604)
+4. 🔒 **Sources of Quantum Mechanics**. van der Waerden, B. L., 1967. _North-Holland (Dover reprint 2007)_. `research · book · survey`. [link](https://zbmath.org/?q=an:0151.43604)
    English translations of the key 1917-1926 papers that created matrix mechanics (Einstein, Bohr, Kramers, Heisenberg, Born, Jordan, Dirac, Pauli), with a historical introduction.
-5. **The Conceptual Development of Quantum Mechanics**. Jammer, Max, 1966. _McGraw-Hill_. `grad · survey · survey`. [link](https://archive.org/details/isbn_070322791)
+5. ✅ **The Conceptual Development of Quantum Mechanics**. Jammer, Max, 1966. _McGraw-Hill_. `grad · survey · survey`. [link](https://archive.org/details/isbn_070322791)
    Classic history of how quantum mechanics was built, from Planck to the Copenhagen interpretation.
 6. **The Nobel Prize in Physics 1932 (Heisenberg)**. Nobel Foundation, 1932. _NobelPrize.org_. `popular · encyclopedia · milestone`. [link](https://www.nobelprize.org/prizes/physics/1932/summary/)
    Heisenberg honoured 'for the creation of quantum mechanics'.

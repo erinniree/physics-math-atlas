@@ -43,9 +43,9 @@ SLE gave mathematicians rigorous proofs of predictions physicists had made with 
 
 1. **Fields Medal 2006 citation: Wendelin Werner**. International Mathematical Union, 2006. _IMU_. `intro · encyclopedia · survey`. [link](https://www.maths.tcd.ie/EMIS/mirror/IMU/medals/2006/WernerENG.pdf)
    Prize citation: 'for his contributions to the development of stochastic Loewner evolution, the geometry of two-dimensional Brownian motion, and conformal field theory'. The first Fields Medal for probability.
-2. **A Unified Theory of Randomness**. Kevin Hartnett, 2016. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/a-unified-theory-of-randomness-20160802/)
+2. ✅ **A Unified Theory of Randomness**. Kevin Hartnett, 2016. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/a-unified-theory-of-randomness-20160802/)
    A popular explainer of random curves and surfaces such as SLE, the random fractal curves that describe boundaries in critical physical systems.
-3. **Lecture 1 | An introduction to the Schramm-Loewner Evolution | Greg Lawler | Лекториум**. Lawler, Gregory, 2013. _Lektorium (YouTube)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=ADXS6A1m-aU)
+3. ✅ **Lecture 1 | An introduction to the Schramm-Loewner Evolution | Greg Lawler | Лекториум**. Lawler, Gregory, 2013. _Lektorium (YouTube)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=ADXS6A1m-aU)
    First lecture of a course by a co-founder of the theory on SLE, the random curves defined by Loewner's equation driven by Brownian motion that describe critical interfaces.
 4. **Schramm-Loewner Evolution**. Kemppainen, Antti, 2017. _Springer (SpringerBriefs in Mathematical Physics 24)_. `grad · textbook · textbook`
    A short graduate introduction to SLE and its use as the scaling limit of interfaces in lattice models.

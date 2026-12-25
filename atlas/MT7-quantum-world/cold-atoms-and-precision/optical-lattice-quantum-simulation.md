@@ -46,9 +46,9 @@ Feynman suggested in 1982 that quantum systems could simulate other quantum syst
    The standard tutorial on how far-detuned laser light traps atoms, the basis of optical lattices and tweezer arrays.
 2. ✅ **Probing many-body dynamics on a 51-atom quantum simulator**. Bernien, Hannes; Schwartz, Sylvain; Keesling, Alexander et al., 2017. _Nature_. `research · paper · milestone`. [DOI 10.1038/nature24622](https://doi.org/10.1038/nature24622)
    Arrays of single atoms held in optical tweezers and excited to Rydberg states act as a programmable 51-qubit quantum simulator, the start of the neutral-atom quantum computing boom.
-3. **Bose-Einstein Condensation in Dilute Gases (2nd edition)**. Pethick, C. J.; Smith, H., 2008. _Cambridge University Press_. `grad · textbook · textbook`
+3. ⚠️ **Bose-Einstein Condensation in Dilute Gases (2nd edition)**. Pethick, C. J.; Smith, H., 2008. _Cambridge University Press_. `grad · textbook · textbook`
    The standard graduate text on ultracold atomic gases, from trapping and cooling to superfluidity and Fermi gases.
-4. **Quantum Simulation using Ultracold Atoms in Optical Lattices - Immanuel Bloch**. Bloch, Immanuel, 2022. _YouTube (Università di Corsica Pasquale Paoli)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=WghKV3hRZbU)
+4. ✅ **Quantum Simulation using Ultracold Atoms in Optical Lattices - Immanuel Bloch**. Bloch, Immanuel, 2022. _YouTube (Università di Corsica Pasquale Paoli)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=WghKV3hRZbU)
    Lecture by Immanuel Bloch on atoms in crystals of light as quantum simulators, from the superfluid-Mott insulator transition to quantum gas microscopes.
 5. **Mikhail Lukin: Programmable quantum simulators based on Rydberg atom arrays**. Lukin, Mikhail, 2019. _YouTube (QuICS)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=fGF93VRAzzs)
    Talk by Mikhail Lukin on arrays of tweezer-held atoms excited to Rydberg states as programmable quantum simulators.

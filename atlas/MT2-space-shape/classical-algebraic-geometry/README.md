@@ -105,7 +105,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
-| 1 | ⚠️ Algebraic Curves: An Introduction to Algebraic Geometry — Fulton | 1969 | undergrad | textbook | [Algebraic curves](algebraic-curves.md), [Bézout's theorem](bezout-theorem.md), [Riemann-Roch theorem](riemann-roch-theorem.md) |
+| 1 | Algebraic Curves: An Introduction to Algebraic Geometry — Fulton | 1969 | undergrad | textbook | [Algebraic curves](algebraic-curves.md), [Bézout's theorem](bezout-theorem.md), [Riemann-Roch theorem](riemann-roch-theorem.md) |
 | 2 | [Undergraduate Algebraic Geometry (LMS Student Texts 12)](https://old.maa.org/node/106884) — Reid | 1988 | undergrad | textbook | [Algebraic geometry](algebraic-geometry.md), [Algebraic varieties and projective space](algebraic-varieties.md), [The 27 lines on a cubic surface](cubic-surface-27-lines.md) |
 | 3 | 🔗 [Complex Algebraic Curves (LMS Student Texts 23)](https://www.cambridge.org/core/books/complex-algebraic-curves/1DA895ACD18127789DC05F212A8330E7) — Kirwan | 1992 | undergrad | textbook | [Algebraic curves](algebraic-curves.md), [Riemann surfaces](riemann-surfaces.md) |
 | 4 | ✅ [Ideals, Varieties, and Algorithms: An Introduction to Computational Algebraic Geometry and Commutative Algebra (4th edition)](https://link.springer.com/10.1007/978-3-319-16721-3) — Cox et al. | 2015 | undergrad | textbook | [Algebraic geometry](algebraic-geometry.md), [Hilbert's Nullstellensatz and basis theorem](hilbert-nullstellensatz.md) |
@@ -116,11 +116,11 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 9 | ✅ [3264 and All That: A Second Course in Algebraic Geometry](https://www.cambridge.org/core/books/3264-and-all-that/DC062983CC5F8B7CDD37CFEBCCA5FEA4) — Eisenbud and Harris | 2016 | grad | textbook | [Intersection theory](intersection-theory.md) |
 | 10 | 🔒 [Théorie générale des équations algébriques](https://press.princeton.edu/isbn/9780691114323) — Bézout | 1779 | research | historical-text | [Bézout's theorem](bezout-theorem.md) |
 | 11 | Mémoire sur une propriété générale d'une classe très étendue de fonctions transcendantes — Abel | 1841 | research | historical-text | [Abel's theorem, Jacobians and abelian varieties](abelian-integrals-and-jacobians.md) |
-| 12 | On the triple tangent planes of surfaces of the third order — Cayley | 1849 | research | historical-text | [The 27 lines on a cubic surface](cubic-surface-27-lines.md) |
+| 12 | ✅ On the triple tangent planes of surfaces of the third order — Cayley | 1849 | research | historical-text | [The 27 lines on a cubic surface](cubic-surface-27-lines.md) |
 | 13 | 🔒 [Theorie der Abel'schen Functionen](https://eudml.org/doc/147699) — Riemann | 1857 | research | historical-text | [Riemann surfaces](riemann-surfaces.md) |
 | 14 | Ueber die Anzahl der willkürlichen Constanten in algebraischen Functionen — Roch | 1865 | research | historical-text | [Riemann-Roch theorem](riemann-roch-theorem.md) |
 | 15 | 🔒 [Über die vollen Invariantensysteme](https://eudml.org/doc/157652) — Hilbert | 1893 | research | historical-text | [Hilbert's Nullstellensatz and basis theorem](hilbert-nullstellensatz.md) |
-| 16 | The compactness of the Riemann manifold of an abstract field of algebraic functions — Zariski | 1944 | research | paper | [Zariski-Weil foundations (abstract varieties, Zariski topology)](zariski-weil-foundations.md) |
+| 16 | ✅ The compactness of the Riemann manifold of an abstract field of algebraic functions — Zariski | 1944 | research | paper | [Zariski-Weil foundations (abstract varieties, Zariski topology)](zariski-weil-foundations.md) |
 | 17 | ✅ [Foundations of Algebraic Geometry](https://en.wikipedia.org/wiki/Foundations_of_Algebraic_Geometry) — Weil | 1946 | research | book | [Zariski-Weil foundations (abstract varieties, Zariski topology)](zariski-weil-foundations.md) |
 | 18 | Le superficie algebriche — Enriques | 1949 | research | historical-text | [The Italian school and birational classification of surfaces](italian-school-birational-geometry.md) |
 | 19 | ✅ [Resolution of singularities of an algebraic variety over a field of characteristic zero I, II](https://doi.org/10.2307/1970486) — Hironaka | 1964 | research | paper | [Resolution of singularities](resolution-of-singularities.md) |

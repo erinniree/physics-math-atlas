@@ -47,11 +47,11 @@ The 1976 Four Colour proof and Hales’s 1998 Kepler proof forced mathematicians
    A September 2026 news report of a claimed resolution of the Navier-Stokes Millennium problem in the negative (solutions that blow up, found with heavy AI assistance by mathematicians at OpenAI), and of the debate over whether the claim holds. Read it as a report on a contested claim, not a settled result.
 6. **With Fifth Busy Beaver, Researchers Approach Computation's Limits**. Brubaker, Ben, 2024. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/amateur-mathematicians-find-fifth-busy-beaver-turing-machine-20240702/)
    How an online team proved BB(5) = 47,176,870 and checked the proof in the Coq proof assistant.
-7. **Software Foundations**. Pierce, Benjamin C., 2024. _University of Pennsylvania (free online)_. `undergrad · course · learning`. [link](https://softwarefoundations.cis.upenn.edu/)
+7. ✅ **Software Foundations**. Pierce, Benjamin C., 2024. _University of Pennsylvania (free online)_. `undergrad · course · learning`. [link](https://softwarefoundations.cis.upenn.edu/)
    A free series of interactive books, run inside the Coq/Rocq proof assistant, teaching logic, typed lambda calculus and machine-checked proof from scratch.
 8. **Will Computers Redefine the Roots of Math?**. Kevin Hartnett, 2015. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/will-computers-redefine-the-roots-of-math-20150519/)
    A popular account of Voevodsky's univalent foundations and the hope that proof assistants can check all of mathematics.
-9. **In Computers We Trust?**. Natalie Wolchover, 2013. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/in-computers-we-trust-20130222/)
+9. ✅ **In Computers We Trust?**. Natalie Wolchover, 2013. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/in-computers-we-trust-20130222/)
    A popular essay on proofs that rely on computers, from the four colour theorem to Hales' proof of the Kepler conjecture, and on how mathematicians come to trust them.
 10. **Proof Assistant Makes Jump to Big-League Math**. Kevin Hartnett, 2021. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/lean-computer-program-confirms-peter-scholze-proof-20210728/)
    How the Lean proof assistant community checked a hard theorem of Peter Scholze, a milestone for machine-verified research mathematics.

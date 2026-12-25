@@ -74,7 +74,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 6 | ✅ [Traite des proprietes projectives des figures](https://fr.wikisource.org/wiki/Auteur:Jean-Victor_Poncelet) — Poncelet | 1822 | undergrad | historical-text | [Projective geometry](projective-geometry.md) |
 | 7 | 🔒 [Grundlagen der Geometrie (Foundations of Geometry)](https://zbmath.org/2668448) — Hilbert | 1899 | undergrad | historical-text | [Hilbert's axioms of geometry](hilbert-axioms-geometry.md) |
 | 8 | ✅ [A History of Greek Mathematics (2 vols)](https://openlibrary.org/works/OL1099251W) — Heath | 1921 | undergrad | book | [Euclidean geometry](euclidean-geometry.md) |
-| 9 | [Introduction to Geometry](https://zbmath.org/3155900) — Coxeter | 1961 | undergrad | textbook | [Projective geometry](projective-geometry.md) |
+| 9 | 🔒 [Introduction to Geometry](https://zbmath.org/3155900) — Coxeter | 1961 | undergrad | textbook | [Projective geometry](projective-geometry.md) |
 | 10 | 🔒 [Geometry: Euclid and Beyond](https://zbmath.org/1461211) — Hartshorne | 2000 | undergrad | textbook | [Euclidean geometry](euclidean-geometry.md), [Hilbert's axioms of geometry](hilbert-axioms-geometry.md) |
 | 11 | [A History of Mathematics: An Introduction (3rd ed.)](https://openlibrary.org/works/OL1835829W) — Katz | 2009 | undergrad | textbook | [Analytic (coordinate) geometry](analytic-geometry.md) |
 | 12 | 🔒 [Sphere Packings, Lattices and Groups](https://zbmath.org/192896) — Conway and Sloane | 1988 | grad | book | [Sphere packing and the Kepler conjecture](sphere-packing.md) |

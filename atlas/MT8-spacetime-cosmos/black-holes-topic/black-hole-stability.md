@@ -42,7 +42,7 @@ _Nothing listed yet._
    Proves that non-spinning black holes are stable against small (polarized-free) perturbations, a long-sought result.
 2. **The Mathematical Theory of Black Holes**. Chandrasekhar, S., 1983. _Oxford University Press_. `research · textbook · textbook`
    Chandrasekhar's monumental treatment of black-hole solutions and their perturbations.
-3. **Sergiu Klainerman - On the Nonlinear Stability of Slowly Rotating Kerr Black Holes (Nov 20, 2023)**. Klainerman, Sergiu, 2023. _YouTube (Simons Foundation)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=GF82ARGBSWw)
+3. ✅ **Sergiu Klainerman - On the Nonlinear Stability of Slowly Rotating Kerr Black Holes (Nov 20, 2023)**. Klainerman, Sergiu, 2023. _YouTube (Simons Foundation)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=GF82ARGBSWw)
    Simons Foundation lecture by Sergiu Klainerman on the proof that slowly spinning Kerr black holes settle down after being disturbed.
 
 <details><summary>Also worth a look (COULD)</summary>

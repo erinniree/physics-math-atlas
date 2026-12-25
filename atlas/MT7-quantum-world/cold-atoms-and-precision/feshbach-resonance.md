@@ -38,9 +38,9 @@ This control knob turned cold gases into programmable quantum materials: it allo
 
 1. ✅ **Observation of Resonance Condensation of Fermionic Atom Pairs**. Regal, Cindy A.; Greiner, Markus; Jin, Deborah S., 2004. _Physical Review Letters_. `research · paper · milestone`. [DOI 10.1103/physrevlett.92.040403](https://doi.org/10.1103/physrevlett.92.040403)
    Fermionic atoms pair up and condense, connecting cold atoms to superconductivity.
-2. **Bose-Einstein Condensation in Dilute Gases (2nd edition)**. Pethick, C. J.; Smith, H., 2008. _Cambridge University Press_. `grad · textbook · textbook`
+2. ⚠️ **Bose-Einstein Condensation in Dilute Gases (2nd edition)**. Pethick, C. J.; Smith, H., 2008. _Cambridge University Press_. `grad · textbook · textbook`
    The standard graduate text on ultracold atomic gases, from trapping and cooling to superfluidity and Fermi gases.
-3. **20. Fermi gases, BEC-BCS crossover**. Ketterle, Wolfgang, 2014. _YouTube (MIT OpenCourseWare)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=O_zjGYvP4Ps)
+3. ✅ **20. Fermi gases, BEC-BCS crossover**. Ketterle, Wolfgang, 2014. _YouTube (MIT OpenCourseWare)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=O_zjGYvP4Ps)
    Wolfgang Ketterle's MIT 8.422 lecture on ultracold Fermi gases, Feshbach-tuned interactions and the crossover from molecular BEC to BCS pairing.
 
 <details><summary>Also worth a look (COULD)</summary>

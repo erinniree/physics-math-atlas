@@ -46,7 +46,7 @@ Maldacena and Susskind proposed it in 2013 to escape the firewall paradox. It jo
    Susskind's account of the information paradox, black-hole entropy and holography, the background to ER=EPR.
 4. **Something Deeply Hidden: Quantum Worlds and the Emergence of Spacetime**. Carroll, Sean, 2019. _Dutton_. `popular · popular-book · learning`
    A clear popular case for the many-worlds interpretation and the measurement problem at the heart of quantum mechanics.
-5. **Mark van Raamsdonk - Spacetime from Entanglement**. Van Raamsdonk, Mark, 2016. _YouTube (GraduatePhysics)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=Rj9SXDp8N1U)
+5. ✅ **Mark van Raamsdonk - Spacetime from Entanglement**. Van Raamsdonk, Mark, 2016. _YouTube (GraduatePhysics)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=Rj9SXDp8N1U)
    Mark Van Raamsdonk explains how the Ryu-Takayanagi formula suggests that spacetime connectivity is built from entanglement, a precursor of ER=EPR.
 
 <details><summary>Also worth a look (COULD)</summary>

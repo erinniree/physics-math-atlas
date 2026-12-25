@@ -44,7 +44,7 @@ Built by Grothendieck, Artin and Verdier in SGA 4 (1963-64) precisely to attack 
    A historical survey of the Weil conjectures from Artin and Hasse through Weil, Grothendieck and Deligne, explaining which ideas each step needed. The best map of how the problem shaped the field.
 3. **Schemes 1: Introduction**. Borcherds, Richard E., 2020. _Richard E Borcherds (YouTube)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=BX3jiLdehA4)
    First lecture of a free course on schemes, covering sheaves, coherent sheaves and their cohomology, and the comparison between algebraic and analytic geometry.
-4. **Lectures on Etale Cohomology**. Milne, J. S., 2013. _jmilne.org (free notes)_. `grad · lecture-notes · learning`. [link](https://www.jmilne.org/math/CourseNotes/LEC.pdf)
+4. 🔗 **Lectures on Etale Cohomology**. Milne, J. S., 2013. _jmilne.org (free notes)_. `grad · lecture-notes · learning`. [link](https://www.jmilne.org/math/CourseNotes/LEC.pdf)
    Free, concise notes building étale cohomology and using it to prove the Weil conjectures' Lefschetz trace formula, the standard first reading.
 5. ✅ **La conjecture de Weil: I**. Deligne, Pierre, 1974. _Publications Mathématiques de l'IHÉS 43, 273-307_. `research · paper · milestone`. [link](https://www.numdam.org/item/PMIHES_1974__43__273_0/) · [DOI 10.1007/bf02684373](https://doi.org/10.1007/bf02684373)
    Deligne proves the last and hardest Weil conjecture, the analogue of the Riemann hypothesis for varieties over finite fields, using Grothendieck's étale cohomology. Cited for his 1978 Fields Medal and 2013 Abel Prize.

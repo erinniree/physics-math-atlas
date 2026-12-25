@@ -38,7 +38,7 @@ _Nothing listed yet._
 
 1. ✅ **Electric Field Effect in Atomically Thin Carbon Films**. Novoselov, K. S.; Geim, A. K.; Morozov, S. V. et al., 2004. _Science_. `grad · paper · experiment`. [DOI 10.1126/science.1102896](https://doi.org/10.1126/science.1102896) · [arXiv:cond-mat/0410550](https://arxiv.org/abs/cond-mat/0410550)
    Isolates single layers of carbon atoms (graphene) with sticky tape and shows their electrical properties can be tuned with a gate, opening the field of 2D materials (Nobel 2010).
-2. **Magic-Angle Graphene Superlattices: Pablo Jarillo-Herrero**. Jarillo-Herrero, Pablo, 2018. _YouTube (American Physical Society)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=O2HVCjhuJlE)
+2. ✅ **Magic-Angle Graphene Superlattices: Pablo Jarillo-Herrero**. Jarillo-Herrero, Pablo, 2018. _YouTube (American Physical Society)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=O2HVCjhuJlE)
    Talk by the discoverer on how twisting two graphene sheets by about 1.1 degrees gives flat bands, correlated insulators and superconductivity.
 3. **TWISTED BILAYER GRAPHENE | Topological quantum matter**. Weizmann online, 2022. _YouTube (Weizmann online)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=LB11-exGvBQ)
    Lecture from the same Weizmann course on moiré flat bands in twisted bilayer graphene.

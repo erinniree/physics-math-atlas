@@ -39,7 +39,7 @@ It was the most successful scientific model of the ancient world and ruled astro
    Authoritative short history of astronomy from prehistory to the 20th century.
 2. **Ptolemy's Epicycles Lecture**. David Schalek, 2020. _YouTube (David Schalek)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=MThd6Jxylog)
    Classroom lecture on how Ptolemy's deferents, epicycles and equants reproduced planetary retrograde motion.
-3. **To Explain the World: The Discovery of Modern Science**. Weinberg, Steven, 2015. _Harper_. `popular · survey · survey`. [link](https://archive.org/details/toexplainworlddi0000wein) · ISBN [9780141980874](https://openlibrary.org/isbn/9780141980874)
+3. ✅ **To Explain the World: The Discovery of Modern Science**. Weinberg, Steven, 2015. _Harper_. `popular · survey · survey`. [link](https://archive.org/details/toexplainworlddi0000wein) · ISBN [9780141980874](https://openlibrary.org/isbn/9780141980874)
    A Nobel physicist's history of science from the Greeks to Newton, arguing that modern science was the discovery of how to learn about the world through mathematical laws tested by experiment.
 
 <details><summary>Also worth a look (COULD)</summary>

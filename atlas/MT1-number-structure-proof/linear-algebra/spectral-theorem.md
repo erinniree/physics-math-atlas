@@ -36,7 +36,7 @@ From the principal axes of rotating bodies (Euler, Cauchy) to Hilbert's and von 
 
 ## SHOULD read/watch
 
-1. **Finite-Dimensional Vector Spaces**. Halmos, Paul R., 1942. _Princeton University Press (2nd ed. Van Nostrand 1958; Springer UTM)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL2776846W) · ISBN [9780387900933](https://openlibrary.org/isbn/9780387900933)
+1. ✅ **Finite-Dimensional Vector Spaces**. Halmos, Paul R., 1942. _Princeton University Press (2nd ed. Van Nostrand 1958; Springer UTM)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL2776846W) · ISBN [9780387900933](https://openlibrary.org/isbn/9780387900933)
    Halmos's classic, written in the spirit of von Neumann's operator theory, taught linear algebra abstractly in a way that prepares for infinite-dimensional (Hilbert space) methods.
 2. **Matrix Analysis**. Horn, Roger A.; Johnson, Charles R., 1985. _Cambridge University Press (2nd ed. 2012)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL21367998W) · ISBN [9780521386326](https://openlibrary.org/isbn/9780521386326)
    The standard reference for the theory of matrices: canonical forms, eigenvalue inequalities, positive matrices and norms.

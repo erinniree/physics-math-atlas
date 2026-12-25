@@ -43,7 +43,7 @@ Without it, decoherence would make large quantum computers impossible. Kitaev's 
    Introduces the toric code and topological quantum computation: information stored in global, knot-like properties of a many-body system, naturally immune to local noise. Its planar version, the surface code, is the leading design for real machines (preprint 1997).
 3. ✅ **Quantum Computation and Quantum Information (10th Anniversary Edition)**. Nielsen, Michael A.; Chuang, Isaac L., 2010. _Cambridge University Press (1st ed. 2000)_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511976667](https://doi.org/10.1017/cbo9780511976667) · ISBN [9780511976667](https://openlibrary.org/isbn/9780511976667)
    'Mike and Ike', the standard textbook of the field: qubits, circuits, algorithms, noise, error correction and quantum information theory, all from scratch.
-4. **Quantum error correction below the surface code threshold**. Google Quantum AI and Collaborators, 2025. _Nature 638, 920-926_. `research · paper · experiment`. [DOI 10.1038/s41586-024-08449-y](https://doi.org/10.1038/s41586-024-08449-y) · [arXiv:2408.13687](https://arxiv.org/abs/2408.13687)
+4. ✅ **Quantum error correction below the surface code threshold**. Google Quantum AI and Collaborators, 2025. _Nature 638, 920-926_. `research · paper · experiment`. [DOI 10.1038/s41586-024-08449-y](https://doi.org/10.1038/s41586-024-08449-y) · [arXiv:2408.13687](https://arxiv.org/abs/2408.13687)
    On the 105-qubit Willow chip, each step up in code size (distance 3, 5, 7) roughly halves the logical error rate: the first convincing operation below the error-correction threshold, the long-sought proof that scalable quantum computing is physically possible.
 
 ## SHOULD read/watch
@@ -62,11 +62,11 @@ Without it, decoherence would make large quantum computers impossible. Kitaev's 
    First evidence that making a surface-code logical qubit bigger (distance 5 versus 3) reduces its error rate, the key promise of error correction.
 7. **Logical quantum processor based on reconfigurable atom arrays**. Bluvstein, Dolev; et al., 2024. _Nature 626, 58-65_. `research · paper · experiment`. [DOI 10.1038/s41586-023-06927-3](https://doi.org/10.1038/s41586-023-06927-3) · [arXiv:2312.03982](https://arxiv.org/abs/2312.03982)
    Harvard/QuEra run algorithms on up to 48 error-detected logical qubits made of neutral atoms moved around by laser tweezers, a milestone for logical-level computing.
-8. ⚠️ **Lecture Notes for Physics 219/Computer Science 219: Quantum Computation**. Preskill, John, 1998. _California Institute of Technology_. `grad · lecture-notes · learning`. [link](https://www.preskill.caltech.edu/ph219/)
+8. ✅ **Lecture Notes for Physics 219/Computer Science 219: Quantum Computation**. Preskill, John, 1998. _California Institute of Technology_. `grad · lecture-notes · learning`. [link](https://www.preskill.caltech.edu/ph219/)
    Famous free lecture notes covering quantum information, entanglement, algorithms and fault tolerance, regularly updated by a leading figure in the field.
 9. **Resilient Quantum Computation**. Knill, Emanuel; Laflamme, Raymond; Zurek, Wojciech H., 1998. _Science 279(5349), 342-345_. `research · paper · origin`. [DOI 10.1126/science.279.5349.342](https://doi.org/10.1126/science.279.5349.342)
    One of the independent proofs of the threshold theorem: below a fixed error rate per operation, quantum computation can be made arbitrarily reliable.
-10. **Correcting Quantum Errors | Understanding Quantum Information & Computation | Lesson 13**. Watrous, John, 2024. _YouTube (Qiskit)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=OoQSdcKAIZc)
+10. ✅ **Correcting Quantum Errors | Understanding Quantum Information & Computation | Lesson 13**. Watrous, John, 2024. _YouTube (Qiskit)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=OoQSdcKAIZc)
    John Watrous's course lesson on repetition and Shor codes, stabilisers and why quantum errors can be corrected at all.
 11. **Steve Girvin - Introduction to Quantum Error Correction**. Girvin, Steven, 2019. _YouTube (Yale University)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=uD69GCYF9Zg)
    Lecture by Steve Girvin introducing quantum error correction with superconducting-qubit examples.

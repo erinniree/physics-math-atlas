@@ -43,7 +43,7 @@ These are the first pictures of the region right around an event horizon, and th
    Prize page: half to Penrose for showing black holes are a robust prediction of GR, half to Genzel and Ghez for discovering a supermassive compact object at the centre of our galaxy.
 3. **Light in the Darkness: Black Holes, the Universe, and Us**. Falcke, Heino, 2021. _HarperOne_. `popular · popular-book · learning`
    The Event Horizon Telescope story by the astronomer who proposed imaging a black-hole shadow.
-4. **How did they actually take this picture? (Very Long Baseline Interferometry)**. Veritasium, 2022. _YouTube (Veritasium)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=Q1bSDnuIPbo)
+4. ✅ **How did they actually take this picture? (Very Long Baseline Interferometry)**. Veritasium, 2022. _YouTube (Veritasium)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=Q1bSDnuIPbo)
    Explains how the Event Horizon Telescope linked radio dishes around Earth into one planet-sized telescope to image M87* and Sgr A*.
 5. **How to take a picture of a black hole**. Bouman, Katie, 2017. _YouTube (TED (Katie Bouman))_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=BIvezCVcsYs)
    Katie Bouman explains the imaging algorithms needed to turn sparse radio data into a black-hole picture.

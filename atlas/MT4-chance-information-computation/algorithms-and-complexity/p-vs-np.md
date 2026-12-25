@@ -34,7 +34,7 @@ Raised in Gödel's 1956 letter to von Neumann and formalised by Cook and Levin a
 
 1. ✅ **The complexity of theorem-proving procedures**. Cook, Stephen A., 1971. _Proceedings of the 3rd ACM Symposium on Theory of Computing (STOC)_. `research · paper · origin`. [DOI 10.1145/800157.805047](https://doi.org/10.1145/800157.805047)
    Shows that checking whether a logical formula can be made true (SAT) is as hard as every problem whose solutions are easy to check: the first NP-complete problem. It framed the P versus NP question and won Cook the 1982 Turing Award.
-2. **The Golden Ticket: P, NP, and the Search for the Impossible**. Fortnow, Lance, 2013. _Princeton University Press_. `popular · popular-book · learning`
+2. ✅ **The Golden Ticket: P, NP, and the Search for the Impossible**. Fortnow, Lance, 2013. _Princeton University Press_. `popular · popular-book · learning`
    A popular book imagining a world where P = NP and explaining in plain words why most experts believe it is not so.
 3. ✅ **The P versus NP problem (Clay Millennium Prize official problem description)**. Cook, Stephen, 2000. _Clay Mathematics Institute_. `undergrad · problem-list · survey`. [link](https://www.claymath.org/millennium/p-vs-np/)
    Cook's official statement of the P vs NP Millennium Problem, with a US$1 million prize; a short, authoritative account of what is known and why it matters.
@@ -59,7 +59,7 @@ Raised in Gödel's 1956 letter to von Neumann and formalised by Cook and Levin a
    Gives the first fast, deterministic, always-correct test for whether a number is prime, answering an ancient question; Gödel Prize 2006. It showed that a problem thought to need randomness does not.
 9. **Computers and Intractability: A Guide to the Theory of NP-Completeness**. Garey, Michael R.; Johnson, David S., 1979. _W. H. Freeman_. `grad · textbook · textbook`
    The classic guide to proving problems NP-complete, with a catalogue of about 300 NP-complete problems still used as a reference.
-10. **Quantum Computing since Democritus**. Aaronson, Scott, 2013. _Cambridge University Press_. `undergrad · popular-book · learning`. [link](https://zbmath.org/?q=an:1353.68003) · ISBN [9780521199568](https://openlibrary.org/isbn/9780521199568)
+10. 🔒 **Quantum Computing since Democritus**. Aaronson, Scott, 2013. _Cambridge University Press_. `undergrad · popular-book · learning`. [link](https://zbmath.org/?q=an:1353.68003) · ISBN [9780521199568](https://openlibrary.org/isbn/9780521199568)
    A witty, opinionated tour from logic and computability through complexity to quantum computing, grown from lecture notes that are free online.
 11. ✅ **Universal sequential search problems**. Levin, Leonid A., 1973. _Problemy Peredachi Informatsii_. `research · paper · origin`. [link](https://www.mathnet.ru/eng/ppi914)
    Levin's independent discovery, in the Soviet Union, of NP-completeness for search problems, which is why the result is called the Cook-Levin theorem.

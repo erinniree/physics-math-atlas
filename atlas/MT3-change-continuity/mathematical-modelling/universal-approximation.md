@@ -37,7 +37,7 @@ Proved in 1989, it gave the theoretical licence for using neural networks as gen
 
 ## SHOULD read/watch
 
-1. **Multilayer feedforward networks are universal approximators**. Hornik, Kurt; Stinchcombe, Maxwell; White, Halbert, 1989. _Neural Networks 2_. `research · paper · origin`. [link](https://doi.org/10.1016/0893-6080%2889%2990020-8) · [DOI 10.1016/0893-6080(89)90020-8](https://doi.org/10.1016/0893-6080%2889%2990020-8)
+1. ✅ **Multilayer feedforward networks are universal approximators**. Hornik, Kurt; Stinchcombe, Maxwell; White, Halbert, 1989. _Neural Networks 2_. `research · paper · origin`. [link](https://doi.org/10.1016/0893-6080%2889%2990020-8) · [DOI 10.1016/0893-6080(89)90020-8](https://doi.org/10.1016/0893-6080%2889%2990020-8)
    Proved universal approximation for general activation functions, independently of Cybenko.
 2. ✅ **Neural Networks (video series)**. Sanderson, Grant, 2017. _3Blue1Brown (YouTube)_. `intro · video · learning`. [link](https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi)
    How neural networks learn by gradient descent and backpropagation, and how transformers work, using calculus and linear algebra.

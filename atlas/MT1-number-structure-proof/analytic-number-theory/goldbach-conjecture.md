@@ -8,7 +8,7 @@ _Also known as:_ ternary Goldbach, binary Goldbach
 |---|---|---|---|---|
 | problem | open-problem | ★★☆☆☆ | 1742 | Goldbach, Christian; Euler, Leonhard; Vinogradov, Ivan; Chen, Jingrun; Helfgott, Harald |
 
-**Origin work:** Letter to Euler, 7 June 1742 (Goldbach, 1742)
+**Origin work:** ⚠️ Letter to Euler, 7 June 1742 (Goldbach, 1742)
 
 ## What it is
 
@@ -42,9 +42,9 @@ It is a famous example of a question a child can understand but no one can prove
    Develops the circle method for Goldbach-type problems and states the precise Hardy-Littlewood conjectures for how often twin primes and other prime patterns occur.
 2. **On the representation of a larger even integer as the sum of a prime and the product of at most two primes**. Chen, Jingrun, 1973. _Scientia Sinica_. `research · paper · milestone`
    Chen's theorem: every large even number is a prime plus a number with at most two prime factors, the closest sieve methods have come to Goldbach.
-3. **Letter to Euler, 7 June 1742**. Goldbach, Christian, 1742. _Correspondence with Euler (Euler Archive OO765)_. `intro · historical-text · origin`
+3. ⚠️ **Letter to Euler, 7 June 1742**. Goldbach, Christian, 1742. _Correspondence with Euler (Euler Archive OO765)_. `intro · historical-text · origin`
    The letter in which Goldbach proposed that every integer greater than 2 is a sum of three primes; Euler's reply reformulated it as the even-number conjecture.
-4. **Goldbach Conjecture - Numberphile**. Numberphile, 2017. _Numberphile (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=MxiTG96QOxw)
+4. ✅ **Goldbach Conjecture - Numberphile**. Numberphile, 2017. _Numberphile (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=MxiTG96QOxw)
    A popular introduction to Goldbach's conjecture that every even number above 2 is a sum of two primes, why it is believed and why it is still unproved.
 5. **The Little Book of Bigger Primes**. Ribenboim, Paulo, 2004. _Springer (2nd ed.)_. `undergrad · textbook · textbook`
    A compact, readable catalogue of what is known about primes: how many there are, their gaps, twin primes, Goldbach's conjecture, primes of the form n squared plus 1 and the sieve results behind partial answers.

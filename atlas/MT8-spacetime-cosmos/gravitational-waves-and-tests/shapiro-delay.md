@@ -41,7 +41,7 @@ It was the first new test of GR proposed after Einstein, and the Cassini spacecr
    Radio signals to the Cassini spacecraft passing near the Sun measured the Shapiro delay, pinning GR's light-bending parameter to about 1 part in 100,000.
 2. ✅ **Gravity: Newtonian, Post-Newtonian, Relativistic**. Poisson, Eric; Will, Clifford M., 2014. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/cbo9781139507486](https://doi.org/10.1017/cbo9781139507486)
    Explains gravity as astronomers actually use it: Newton plus successive relativistic corrections, leading to tests and gravitational-wave sources.
-3. **Gravity: An Introduction to Einstein's General Relativity**. Hartle, James B., 2003. _Addison-Wesley_. `undergrad · textbook · textbook`. ISBN [9780805386622](https://openlibrary.org/isbn/9780805386622)
+3. ✅ **Gravity: An Introduction to Einstein's General Relativity**. Hartle, James B., 2003. _Addison-Wesley_. `undergrad · textbook · textbook`. ISBN [9780805386622](https://openlibrary.org/isbn/9780805386622)
    The 'physics first' undergraduate textbook: starts with what curved spacetime predicts (GPS, orbits, black holes) before the full mathematics.
 
 ---

@@ -38,7 +38,7 @@ Diffie and Hellman (1976) and Rivest, Shamir and Adleman (1977) solved the ancie
    Shows how two strangers can agree on a secret key over a public channel, and proposes public-key cryptography and digital signatures. It is the foundation of secure internet communication; Turing Award 2015.
 2. ✅ **A method for obtaining digital signatures and public-key cryptosystems**. Rivest, Ronald L.; Shamir, Adi; Adleman, Leonard, 1978. _Communications of the ACM_. `undergrad · paper · origin`. [DOI 10.1145/359340.359342](https://doi.org/10.1145/359340.359342)
    The RSA system: security rests on the fact that multiplying two big primes is easy but factoring the product is hard. Turned pure number theory (Fermat-Euler theorem) into the backbone of internet security; Turing Award 2002.
-3. **Introduction to Modern Cryptography**. Katz, Jonathan; Lindell, Yehuda, 2007. _Chapman and Hall/CRC_. `undergrad · textbook · textbook`
+3. ✅ **Introduction to Modern Cryptography**. Katz, Jonathan; Lindell, Yehuda, 2007. _Chapman and Hall/CRC_. `undergrad · textbook · textbook`
    The standard textbook of cryptography as a rigorous science, with precise definitions and proofs of security (3rd ed. 2020 includes post-quantum topics).
 
 ## SHOULD read/watch

@@ -38,7 +38,7 @@ Ordinary methods slowly leak energy, ruining billion-year solar-system or molecu
    A symplectic integrator tailored to planetary systems that made billion-year solar-system simulations practical.
 2. ✅ **Chaotic Evolution of the Solar System**. Sussman, Gerald Jay; Wisdom, Jack, 1992. _Science 257_. `research · paper · milestone`. [DOI 10.1126/science.257.5066.56](https://doi.org/10.1126/science.257.5066.56)
    A 100-million-year integration on a special-purpose computer confirmed that the whole planetary system is chaotic, using symplectic integrators designed for long-time accuracy.
-3. **A First Course in the Numerical Analysis of Differential Equations**. Iserles, Arieh, 2009. _Cambridge University Press (2nd ed.)_. `undergrad · textbook · textbook`
+3. ✅ **A First Course in the Numerical Analysis of Differential Equations**. Iserles, Arieh, 2009. _Cambridge University Press (2nd ed.)_. `undergrad · textbook · textbook`
    The standard undergraduate text on numerical ODEs and PDEs: Runge-Kutta and multistep methods, stiffness, finite differences, stability and the CFL condition, with a chapter on geometric numerical integration.
 4. **The Code That Revolutionized Orbital Simulation**. braintruffle, 2025. _braintruffle (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=nCg3aXn5F3M)
    An animated explanation of why ordinary integrators make simulated planets drift and how symplectic integrators fix this.

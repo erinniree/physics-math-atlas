@@ -54,7 +54,7 @@ Majoranas are the most-pursued route to topological qubits. Nanowire experiments
    A pedagogical book on anyons, braiding and topological quantum computing.
 6. ✅ **Lectures on the Quantum Hall Effect**. Tong, David, 2016. _University of Cambridge (DAMTP); arXiv_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/qhe.html) · [arXiv:1606.06687](https://arxiv.org/abs/1606.06687)
    Free, beautifully written notes covering the integer and fractional quantum Hall effects, Berry phase, Chern numbers and Chern-Simons theory.
-7. **Majorana fermions and where to find them**. QuTech Academy, 2018. _YouTube (QuTech Academy)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=_otDRv7IN28)
+7. ✅ **Majorana fermions and where to find them**. QuTech Academy, 2018. _YouTube (QuTech Academy)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=_otDRv7IN28)
    QuTech explainer on Majorana zero modes at the ends of superconducting nanowires and why they could make robust qubits.
 8. **MAJORANA ZERO MODES | Topological quantum matter**. Weizmann online, 2022. _YouTube (Weizmann online)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=B6XiNCofzug)
    Lecture from a Weizmann online course on topological quantum matter introducing Majorana zero modes and the Kitaev chain.

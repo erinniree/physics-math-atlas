@@ -98,7 +98,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 1 | [Gödel’s Proof](https://openlibrary.org/isbn/9780814758168) — Nagel and Newman | 1958 | popular | popular-book | [Gödel’s incompleteness theorems](godel-incompleteness.md) |
 | 2 | ✅ [How to Prove It: A Structured Approach (2nd ed.)](https://doi.org/10.1017/CBO9780511808234) — Velleman | 2006 | intro | textbook | [Propositional (Boolean) logic](propositional-and-boolean-logic.md) |
 | 3 | ✅ [An Investigation of the Laws of Thought](https://www.gutenberg.org/ebooks/15114) — Boole | 1854 | undergrad | historical-text | [Propositional (Boolean) logic](propositional-and-boolean-logic.md) |
-| 4 | Die Grundlagen der Arithmetik (The Foundations of Arithmetic) — Frege | 1884 | undergrad | historical-text | [Logicism](logicism.md) |
+| 4 | ✅ Die Grundlagen der Arithmetik (The Foundations of Arithmetic) — Frege | 1884 | undergrad | historical-text | [Logicism](logicism.md) |
 | 5 | ✅ [Über das Unendliche (On the Infinite)](https://doi.org/10.1007/BF01206605) — Hilbert | 1926 | undergrad | paper | [Hilbert’s programme](hilberts-program.md) |
 | 6 | ✅ [The Semantic Conception of Truth and the Foundations of Semantics](https://doi.org/10.2307/2102968) — Tarski | 1944 | undergrad | paper | [Tarski’s definition of truth and undefinability theorem](tarski-undefinability-of-truth.md) |
 | 7 | ✅ [A Mathematical Introduction to Logic](https://archive.org/details/mathematicalintr00ende) — Enderton | 1972 | undergrad | textbook | [First-order (predicate) logic](first-order-logic.md), [Mathematical logic](mathematical-logic.md), [Gödel’s completeness theorem](godel-completeness-theorem.md) |

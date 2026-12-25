@@ -39,7 +39,7 @@ These observations test how fast the first stars, galaxies and black holes forme
 
 1. ✅ **Spectroscopic confirmation of four metal-poor galaxies at z = 10.3-13.2**. Curtis-Lake, E.; et al., 2023. _Nature Astronomy_. `research · paper · milestone`. [DOI 10.1038/s41550-023-01918-w](https://doi.org/10.1038/s41550-023-01918-w)
    First spectroscopic confirmation by JWST of galaxies beyond redshift 13, showing they are young and chemically primitive.
-2. **We Found Galaxies Too Old for the Universe**. PBS Space Time, 2025. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=FMdrD_jcYgE)
+2. ✅ **We Found Galaxies Too Old for the Universe**. PBS Space Time, 2025. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=FMdrD_jcYgE)
    What JWST found about surprisingly bright, massive early galaxies and whether it strains standard cosmology.
 3. **JWST's "too massive" galaxy problem solved?! | A non-universal IMF**. Dr. Becky, 2023. _YouTube (Dr. Becky)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=W4KH1Jw6HBI)
    An astrophysicist explains one proposed resolution of the early-galaxy puzzle (a different stellar mass mix).

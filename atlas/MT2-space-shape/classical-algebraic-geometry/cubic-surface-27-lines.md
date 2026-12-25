@@ -8,7 +8,7 @@ _Also known as:_ Cayley-Salmon theorem
 |---|---|---|---|---|
 | theorem | settled | ★★★☆☆ | 1849 | Cayley, Arthur; Salmon, George |
 
-**Origin work:** On the triple tangent planes of surfaces of the third order (Cayley, 1849)
+**Origin work:** ✅ On the triple tangent planes of surfaces of the third order (Cayley, 1849)
 
 ## What it is
 
@@ -28,7 +28,7 @@ A favourite example of classical enumerative geometry and of hidden symmetry (it
 
 ## MUST read/watch
 
-1. **On the triple tangent planes of surfaces of the third order**. Cayley, Arthur, 1849. _Cambridge and Dublin Mathematical Journal 4, 118-138_. `research · historical-text · origin`
+1. ✅ **On the triple tangent planes of surfaces of the third order**. Cayley, Arthur, 1849. _Cambridge and Dublin Mathematical Journal 4, 118-138_. `research · historical-text · origin`
    Cayley and Salmon's discovery that every smooth cubic surface contains exactly 27 straight lines, a jewel of classical enumerative geometry.
 2. **Undergraduate Algebraic Geometry (LMS Student Texts 12)**. Reid, Miles, 1988. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://old.maa.org/node/106884) · ISBN [9780521356626](https://openlibrary.org/isbn/9780521356626)
    A short, witty first course: conics, cubic curves and their group law, the Nullstellensatz, and the 27 lines on a cubic surface, with a lively history of the subject's 'Grothendieck revolution'.

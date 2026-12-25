@@ -61,7 +61,7 @@ Wilson's 1971 theory (Nobel 1982) explained universality and computed critical e
    Wilson's renormalisation group recast renormalisation as a physical story about how a theory changes when you zoom out, turning infinities from a scandal into a tool and laying the foundation of effective field theory.
 3. **Lectures on Phase Transitions and the Renormalization Group**. Goldenfeld, Nigel, 1992. _Addison-Wesley_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL4289742W) · ISBN [9780201554090](https://openlibrary.org/isbn/9780201554090)
    Beloved, physically intuitive lectures on why phase transitions happen and how the renormalization group explains universality.
-4. **Statistical Physics of Fields**. Kardar, Mehran, 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL8332704W) · ISBN [9780511815881](https://openlibrary.org/isbn/9780511815881)
+4. ✅ **Statistical Physics of Fields**. Kardar, Mehran, 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL8332704W) · ISBN [9780511815881](https://openlibrary.org/isbn/9780511815881)
    The companion volume on collective behaviour: Landau-Ginzburg theory, scaling, the renormalization group, and topological transitions.
 
 ## SHOULD read/watch
@@ -94,9 +94,9 @@ Wilson's 1971 theory (Nobel 1982) explained universality and computed critical e
    The standard graduate QFT textbook for thirty years: from Feynman diagrams and QED through renormalisation, non-abelian gauge theory, QCD and the electroweak theory, with the calculations worked out.
 14. ✅ **Quantum Field Theory**. Srednicki, Mark, 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://web.physics.ucsb.edu/~mark/qft.html) · ISBN [9780521864497](https://openlibrary.org/isbn/9780521864497)
    A clear modular graduate textbook built around path integrals; a free draft has long been on the author's web page.
-15. **Quantum Field Theory and the Standard Model**. Schwartz, Matthew D., 2014. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://www.cambridge.org/us/9781107034730) · ISBN [9781107034730](https://openlibrary.org/isbn/9781107034730)
+15. 🔒 **Quantum Field Theory and the Standard Model**. Schwartz, Matthew D., 2014. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://www.cambridge.org/us/9781107034730) · ISBN [9781107034730](https://openlibrary.org/isbn/9781107034730)
    The modern successor to Peskin and Schroeder: QFT taught with the Standard Model and its experimental tests in view, up to the Higgs discovery, with a strong emphasis on effective field theory and physical intuition.
-16. **The Infinity Puzzle: Quantum Field Theory and the Hunt for an Orderly Universe**. Close, Frank, 2011. _Basic Books / Oxford University Press_. `popular · popular-book · learning`. [link](https://archive.org/details/infinitypuzzlequ0000clos) · ISBN [9780465021444](https://openlibrary.org/isbn/9780465021444)
+16. ✅ **The Infinity Puzzle: Quantum Field Theory and the Hunt for an Orderly Universe**. Close, Frank, 2011. _Basic Books / Oxford University Press_. `popular · popular-book · learning`. [link](https://archive.org/details/infinitypuzzlequ0000clos) · ISBN [9780465021444](https://openlibrary.org/isbn/9780465021444)
    A gripping popular history of how infinities in quantum field theory were tamed, leading to the electroweak theory and the Higgs mechanism and the question of who deserved credit.
 17. ✅ **Sidney Coleman's Lectures on Quantum Field Theory (Harvard Physics 253, transcribed)**. Coleman, Sidney, 2011. _arXiv (notes by Brian Hill and others)_. `grad · lecture-notes · learning`. [link](https://arxiv.org/abs/1110.5013) · [arXiv:1110.5013](https://arxiv.org/abs/1110.5013)
    Transcribed notes from Sidney Coleman's legendary Harvard QFT course, prized for physical insight and wit.

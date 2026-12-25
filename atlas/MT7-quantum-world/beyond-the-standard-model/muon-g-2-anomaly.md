@@ -30,7 +30,7 @@ The saga shows how precision measurement probes physics far beyond collider ener
 
 ## MUST read/watch
 
-1. **Measurement of the Positive Muon Anomalous Magnetic Moment to 127 ppb**. Muon g-2 Collaboration, 2025. _submitted to Physical Review Letters (arXiv June 2025)_. `research · experiment · milestone`. [link](https://muon-g-2.fnal.gov/result2025.pdf)
+1. 🔒 **Measurement of the Positive Muon Anomalous Magnetic Moment to 127 ppb**. Muon g-2 Collaboration, 2025. _submitted to Physical Review Letters (arXiv June 2025)_. `research · experiment · milestone`. [link](https://muon-g-2.fnal.gov/result2025.pdf)
    Fermilab's final muon g-2 result (June 2025) measured the muon's anomalous magnetism to 127 parts per billion, agreeing with earlier runs and beating the design goal.
 2. ✅ **The anomalous magnetic moment of the muon in the Standard Model: an update**. Muon g-2 Theory Initiative, 2025. _Physics Reports 1143_. `research · survey · critique`. [link](https://arxiv.org/abs/2505.21476) · [arXiv:2505.21476](https://arxiv.org/abs/2505.21476)
    The 2025 Theory Initiative update switched to lattice-QCD for the hardest strong-force piece; the Standard Model prediction now agrees with experiment, so the famous 'muon g-2 anomaly' essentially dissolved, though disagreements between methods remain unexplained.
@@ -49,7 +49,7 @@ The saga shows how precision measurement probes physics far beyond collider ener
    Fermilab's 2023 update measured the muon's anomalous magnetic moment to 0.20 parts per million.
 3. ✅ **On Quantum-Electrodynamics and the Magnetic Moment of the Electron**. Schwinger, Julian, 1948. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.73.416](https://doi.org/10.1103/physrev.73.416)
    A one-page letter computing the electron's extra magnetism as the fine-structure constant divided by two pi, matching Kusch and Foley: the first triumph of renormalised QED.
-4. **What does the Muon g-2 experiment tell us?**. Fermilab, 2021. _YouTube (Fermilab)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=eCCGr4BqElE)
+4. ✅ **What does the Muon g-2 experiment tell us?**. Fermilab, 2021. _YouTube (Fermilab)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=eCCGr4BqElE)
    Don Lincoln of Fermilab explains the muon magnetic moment, the 2021 Fermilab result and why it could signal new physics.
 
 <details><summary>Also worth a look (COULD)</summary>

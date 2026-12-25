@@ -43,7 +43,7 @@ It is the strongest single proof of the hot Big Bang and killed the steady-state
 
 1. ✅ **Evolution of the Universe**. Alpher, Ralph A.; Herman, Robert, 1948. _Nature_. `undergrad · paper · origin`. [DOI 10.1038/162774b0](https://doi.org/10.1038/162774b0)
    Alpher and Herman predicted that the hot early universe should have left a faint leftover glow today, at about 5 kelvin: the first prediction of the cosmic microwave background.
-2. **Big Bang: The Origin of the Universe**. Singh, Simon, 2004. _Fourth Estate_. `popular · popular-book · learning`. ISBN [9780007162208](https://openlibrary.org/isbn/9780007162208)
+2. ✅ **Big Bang: The Origin of the Universe**. Singh, Simon, 2004. _Fourth Estate_. `popular · popular-book · learning`. ISBN [9780007162208](https://openlibrary.org/isbn/9780007162208)
    Lively, story-driven history of cosmology from the ancient Greeks to COBE, including the Big Bang versus steady-state battle.
 3. **Principles of Physical Cosmology**. Peebles, P. J. E., 1993. _Princeton University Press_. `grad · textbook · textbook`. ISBN [9780691019338](https://openlibrary.org/isbn/9780691019338)
    Peebles's comprehensive text on how the universe evolved from a hot dense state to galaxies, by the theorist who turned cosmology into a precision science.

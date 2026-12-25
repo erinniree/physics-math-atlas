@@ -45,7 +45,7 @@ Shannon proved in 1948 that such codes exist but gave no practical way to build 
    Founded information theory: it defines information as reduction of uncertainty, measures it in bits (entropy), and proves that data can be compressed down to its entropy and sent reliably over a noisy channel at any rate below its capacity. Almost all of digital communication rests on it.
 3. **Modern Coding Theory**. Richardson, Tom; Urbanke, Rüdiger, 2008. _Cambridge University Press_. `grad · textbook · textbook`
    The standard text on codes on graphs (LDPC, turbo) and their iterative decoding.
-4. **Error Correction for 5G Communication (LDPC codes)**. Art of the Problem, 2018. _Art of the Problem (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=RWUxtGh-guY)
+4. ✅ **Error Correction for 5G Communication (LDPC codes)**. Art of the Problem, 2018. _Art of the Problem (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=RWUxtGh-guY)
    A popular explanation of low-density parity-check codes and how they get close to Shannon's channel capacity in modern phones.
 5. ✅ **Essential Coding Theory**. Guruswami, Venkatesan; Rudra, Atri; Sudan, Madhu, 2023. _free online book (University at Buffalo)_. `grad · textbook · textbook`. [link](https://cse.buffalo.edu/faculty/atri/courses/coding-theory/book/)
    A free modern coding theory text written from the computer-science side, including list decoding and codes in complexity.

@@ -45,7 +45,7 @@ It told engineers that reliable communication over noise is possible and exactly
    Proves the sampling theorem and the capacity formula for a band-limited channel with Gaussian noise, the Shannon-Hartley law that sets the speed limit for every modem and phone link.
 2. ✅ **Channel Polarization: A Method for Constructing Capacity-Achieving Codes for Symmetric Binary-Input Memoryless Channels**. Arıkan, Erdal, 2009. _IEEE Transactions on Information Theory_. `research · paper · milestone`. [DOI 10.1109/tit.2009.2021379](https://doi.org/10.1109/tit.2009.2021379)
    Polar codes: the first explicit codes provably reaching Shannon capacity with efficient decoding; adopted in the 5G standard (Shannon Award 2018).
-3. **Error Correction for 5G Communication (LDPC codes)**. Art of the Problem, 2018. _Art of the Problem (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=RWUxtGh-guY)
+3. ✅ **Error Correction for 5G Communication (LDPC codes)**. Art of the Problem, 2018. _Art of the Problem (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=RWUxtGh-guY)
    A popular explanation of low-density parity-check codes and how they get close to Shannon's channel capacity in modern phones.
 4. **Noisy Channel Theorem | Information Theory | Episode 6**. Simon Oz, 2024. _YouTube_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=jO2NxbKeIfk)
    An intuitive explanation of Shannon's noisy-channel coding theorem: below capacity, errors can be made as rare as you like.

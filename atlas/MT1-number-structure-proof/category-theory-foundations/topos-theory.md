@@ -45,7 +45,7 @@ Grothendieck invented topoi for geometry; Lawvere and Tierney made them a genera
    Lawvere shows that the logical quantifiers "for all" and "there exists" are adjoint functors, revealing logic itself as a piece of category theory.
 3. ✅ **Category Theory**. Stanford Encyclopedia of Philosophy, 1996. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/category-theory/)
    History and philosophy of category theory, including its role as an alternative foundation.
-4. **Sheaf Theory through Examples**. Rosiak, Daniel, 2022. _MIT Press (open access)_. `undergrad · textbook · textbook`. [link](https://mitpress.mit.edu/9780262542159/sheaf-theory-through-examples/)
+4. ✅ **Sheaf Theory through Examples**. Rosiak, Daniel, 2022. _MIT Press (open access)_. `undergrad · textbook · textbook`. [link](https://mitpress.mit.edu/9780262542159/sheaf-theory-through-examples/)
    An open-access introduction to sheaves for readers without algebraic geometry, built on many concrete examples of gluing local data into global data.
 5. ✅ **Conceptual Mathematics: A First Introduction to Categories**. Lawvere, F. William; Schanuel, Stephen H., 1997. _Cambridge University Press_. `intro · textbook · learning`. [DOI 10.1017/cbo9780511804199](https://doi.org/10.1017/cbo9780511804199)
    An introduction to categories for beginners by the founder of ETCS and elementary toposes, using sets, maps and simple dynamical systems as examples.

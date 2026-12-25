@@ -47,7 +47,7 @@ Perturbation theory explained the long-standing puzzles of the Moon's motion and
    From small unexplained wobbles in Uranus's orbit, Le Verrier calculated where an unseen planet must be; Galle found Neptune within one degree of the prediction on 23 September 1846, the greatest triumph of Newtonian mechanics.
 3. **Classical Mechanics**. Goldstein, Herbert; Poole, Charles; Safko, John, 1950. _Addison-Wesley (3rd ed. 2002 with Poole and Safko)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL6211080W) · ISBN [9780201029185](https://openlibrary.org/isbn/9780201029185)
    The standard graduate textbook of analytical mechanics for seventy years: Lagrange's and Hamilton's reformulations, rigid bodies, small oscillations, canonical transformations and Hamilton-Jacobi theory, written as a bridge to quantum mechanics.
-4. **The Stability of The Solar System - Scott Tremaine**. Tremaine, Scott, 2014. _YouTube (Serious Science)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=97Dg2sWXUiM)
+4. ✅ **The Stability of The Solar System - Scott Tremaine**. Tremaine, Scott, 2014. _YouTube (Serious Science)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=97Dg2sWXUiM)
    Scott Tremaine explains the history from Laplace's perturbation theory to computer integrations showing the solar system is chaotic but probably stable for billions of years.
 5. **Stability and Chaos in the Solar System. From Poincaré to the present**. Institut Henri Poincaré, 2013. _YouTube (Institut Henri Poincaré)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=Ycs0wHku5Cw)
    Lecture tracing celestial perturbation theory from Poincaré to modern numerical studies of solar-system chaos.

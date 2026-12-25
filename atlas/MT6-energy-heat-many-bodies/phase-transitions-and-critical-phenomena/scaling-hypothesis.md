@@ -45,11 +45,11 @@ Widom (1965) and Kadanoff (1966) explained why there are only two independent ex
    Finite-size scaling: how a phase transition in a finite sample is smeared, and how to extract infinite-system exponents from it; the key to reading computer simulations.
 3. **Scaling and Renormalization in Statistical Physics**. Cardy, John, 1996. _Cambridge University Press_. `grad · textbook · textbook`
    Compact, elegant graduate introduction to the renormalization group in real space, with conformal invariance and percolation.
-4. **Press release: The 1982 Nobel Prize in Physics (Wilson)**. Royal Swedish Academy of Sciences, 1982. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1982/press-release/)
+4. ✅ **Press release: The 1982 Nobel Prize in Physics (Wilson)**. Royal Swedish Academy of Sciences, 1982. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1982/press-release/)
    Announces Kenneth Wilson's prize for the theory of critical phenomena in phase transitions, building on Kadanoff's block-spin scaling.
 5. ✅ **Lectures on Statistical Field Theory**. Tong, David, 2017. _University of Cambridge, DAMTP (Part III course)_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/sft.html)
    Graduate-entry notes on phase transitions: Ising and Landau-Ginzburg, critical exponents, scaling, Kadanoff's coarse-graining and Wilson's renormalization group, Mermin-Wagner and a first look at conformal symmetry.
-6. **Renormalization: Why Bigger is Simpler**. Broken Symmetries, 2023. _YouTube (Broken Symmetries)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=9vFbyHNz-8g)
+6. ✅ **Renormalization: Why Bigger is Simpler**. Broken Symmetries, 2023. _YouTube (Broken Symmetries)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=9vFbyHNz-8g)
    Visual explanation of coarse-graining (Kadanoff block spins) and why critical systems look the same at every scale.
 
 ---

@@ -37,7 +37,7 @@ Open since Nisan and Szegedy's work around 1992, it resisted many experts until 
 
 1. ✅ **P =? NP**. Aaronson, Scott, 2016. _Open Problems in Mathematics (Springer)_. `grad · survey · survey`. [DOI 10.1007/978-3-319-32162-2_1](https://doi.org/10.1007/978-3-319-32162-2_1)
    A 120-page survey of what is known about P versus NP, the barriers, and the main approaches, written with unusual clarity.
-2. **Decades-Old Computer Science Conjecture Solved in Two Pages**. Erica Klarreich, 2019. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/mathematician-solves-computer-science-conjecture-in-two-pages-20190725/)
+2. ✅ **Decades-Old Computer Science Conjecture Solved in Two Pages**. Erica Klarreich, 2019. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/mathematician-solves-computer-science-conjecture-in-two-pages-20190725/)
    How Hao Huang's two-page argument about subgraphs of the cube settled the sensitivity conjecture on how Boolean functions react to flipping single input bits.
 
 ---

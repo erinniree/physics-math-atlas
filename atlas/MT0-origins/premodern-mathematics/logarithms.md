@@ -35,7 +35,7 @@ Logarithm tables and the slide rule were the main calculating aids of science fo
    Napier's announcement of logarithms with tables: a way to turn multiplication into addition. It cut the labour of astronomical and navigational calculation dramatically, and led via Briggs to base-10 logarithms and later to the number e.
 2. ✅ **MacTutor History of Mathematics: John Napier**. O'Connor, John J.; Robertson, Edmund F., 1998. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Napier/)
    Napier and the invention of logarithms.
-3. **e: The Story of a Number**. Maor, Eli, 1994. _Princeton University Press_. `popular · popular-book · learning`. [link](https://archive.org/details/estoryofnumber0000maor) · ISBN [9780691033907](https://openlibrary.org/isbn/9780691033907)
+3. ✅ **e: The Story of a Number**. Maor, Eli, 1994. _Princeton University Press_. `popular · popular-book · learning`. [link](https://archive.org/details/estoryofnumber0000maor) · ISBN [9780691033907](https://openlibrary.org/isbn/9780691033907)
    How Napier's logarithms, compound interest and the area under a hyperbola led to the number e; a gentle bridge from pre-1700 calculation to calculus.
 
 ## SHOULD read/watch

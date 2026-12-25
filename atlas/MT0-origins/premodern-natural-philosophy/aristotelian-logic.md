@@ -42,7 +42,7 @@ It was the first formal logic and remained the core of logic teaching until the 
    A comprehensive one-author history of mathematics with long chapters on the calculus, series, differential equations, complex functions and the rigorization of analysis.
 3. **Aristotelian Logic**. Farina, Dave, 2023. _Professor Dave Explains (YouTube)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=xVrSO9ThZRY)
    An introduction to Aristotle's categorical propositions and syllogisms, the first formal system of valid reasoning.
-4. **The Development of Logic**. Kneale, William; Kneale, Martha, 1962. _Clarendon Press, Oxford_. `undergrad · textbook · textbook`
+4. ✅ **The Development of Logic**. Kneale, William; Kneale, Martha, 1962. _Clarendon Press, Oxford_. `undergrad · textbook · textbook`
    The classic history of logic from Aristotle's syllogistic and Stoic logic through the medievals to Frege, explaining each system and why it was replaced.
 5. ✅ **Stanford Encyclopedia of Philosophy: Aristotle's Logic**. Smith, Robin, 2000. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/aristotle-logic/)
    Clear account of the syllogistic, its proof system and its place in Aristotle's theory of demonstrative science.

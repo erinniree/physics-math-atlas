@@ -53,7 +53,7 @@ This is the hub of the whole sub-domain: the solution of the hydrogen atom by Sc
 
 ## MUST read/watch
 
-1. **Atomic Physics**. Foot, Christopher J., 2005. _Oxford University Press (Oxford Master Series)_. `undergrad · textbook · textbook`
+1. ✅ **Atomic Physics**. Foot, Christopher J., 2005. _Oxford University Press (Oxford Master Series)_. `undergrad · textbook · textbook`
    The standard modern undergraduate text: from the hydrogen atom and fine structure through lasers, laser cooling, BEC, atomic clocks and trapped ions. The best single book for this whole sub-domain.
 2. ✅ **On the constitution of atoms and molecules (Part I)**. Bohr, Niels, 1913. _Philosophical Magazine 26(151), 1-25_. `research · paper · origin`. [DOI 10.1080/14786441308634955](https://doi.org/10.1080/14786441308634955)
    Bohr postulates stable electron orbits and quantum jumps between them, and so explains the hydrogen spectrum. It mixed classical orbits with quantum rules, worked astonishingly well for hydrogen, and launched the 'old quantum theory' (Nobel 1922).
@@ -64,9 +64,9 @@ This is the hub of the whole sub-domain: the solution of the hydrogen atom by Sc
 
 1. ✅ **The scattering of alpha and beta particles by matter and the structure of the atom**. Rutherford, Ernest, 1911. _Philosophical Magazine_. `research · paper · origin`. [DOI 10.1080/14786440508637080](https://doi.org/10.1080/14786440508637080)
    Explains why a few alpha particles bounce straight back from gold foil: almost all of an atom's mass and positive charge sits in a tiny central nucleus. It replaced the "plum pudding" picture and set up every later atomic model.
-2. **Inward Bound: Of Matter and Forces in the Physical World**. Pais, Abraham, 1986. _Oxford University Press_. `undergrad · survey · survey`. [link](https://archive.org/details/inwardboundofmat0000pais) · ISBN [9780198519713](https://openlibrary.org/isbn/9780198519713)
+2. ✅ **Inward Bound: Of Matter and Forces in the Physical World**. Pais, Abraham, 1986. _Oxford University Press_. `undergrad · survey · survey`. [link](https://archive.org/details/inwardboundofmat0000pais) · ISBN [9780198519713](https://openlibrary.org/isbn/9780198519713)
    A physicist-historian's detailed history of subatomic physics from radioactivity to the gauge theories of the 1980s.
-3. **Atomic Spectra and Atomic Structure**. Herzberg, Gerhard, 1944. _Dover_. `undergrad · textbook · textbook`
+3. ✅ **Atomic Spectra and Atomic Structure**. Herzberg, Gerhard, 1944. _Dover_. `undergrad · textbook · textbook`
    The short classic introduction to reading atomic spectra, by the later Nobel laureate in molecular spectroscopy.
 4. ✅ **8.421 Atomic and Optical Physics I (Spring 2014)**. Ketterle, Wolfgang, 2014. _MIT OpenCourseWare_. `grad · course · learning`. [link](https://ocw.mit.edu/courses/8-421-atomic-and-optical-physics-i-spring-2014/)
    Free MIT graduate course by a BEC Nobel laureate: atoms, resonance, fine and hyperfine structure, atom-light interaction.
@@ -86,13 +86,13 @@ This is the hub of the whole sub-domain: the solution of the hydrogen atom by Sc
    States the exclusion principle: no two electrons in an atom can share the same set of quantum numbers. This single rule explains how electrons fill shells and hence the whole periodic table and chemistry.
 12. ✅ **Introduction to Quantum Mechanics (3rd ed.)**. Griffiths, David J.; Schroeter, Darrell F., 2018. _Cambridge University Press_. `undergrad · textbook · textbook`. [DOI 10.1017/9781316995433](https://doi.org/10.1017/9781316995433) · ISBN [9780131118928](https://openlibrary.org/isbn/9780131118928)
    The most widely used first course in quantum mechanics: clear, friendly, problem-driven, from the Schrödinger equation through spin, identical particles and approximation methods, ending with a short afterword on Bell and interpretation.
-13. **Quantum Mechanics: Non-Relativistic Theory (Course of Theoretical Physics, Vol. 3)**. Landau, Lev D.; Lifshitz, Evgeny M., 1958. _Pergamon Press_. `grad · textbook · textbook`. [link](https://archive.org/details/quantummechanics0000land_c4s3)
+13. 🔗 **Quantum Mechanics: Non-Relativistic Theory (Course of Theoretical Physics, Vol. 3)**. Landau, Lev D.; Lifshitz, Evgeny M., 1958. _Pergamon Press_. `grad · textbook · textbook`. [link](https://archive.org/details/quantummechanics0000land_c4s3)
    The classic graduate treatment of non-relativistic quantum mechanics, rich in exactly solved problems on atoms, molecules and scattering.
 14. ✅ **The Making of the Atomic Bomb**. Rhodes, Richard, 1986. _Simon and Schuster_. `popular · survey · survey`. [link](https://archive.org/details/makingofatomicbo0000rhod) · ISBN [9780671441333](https://openlibrary.org/isbn/9780671441333)
    Pulitzer Prize-winning history from Rutherford's nucleus through Chadwick, Hahn-Meitner, Fermi's pile and the Manhattan Project. The best way into nuclear physics for a non-specialist.
 15. ✅ **8.06 Quantum Physics III (Spring 2018)**. Zwiebach, Barton, 2018. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/)
    Approximation methods that make quantum mechanics usable for real atoms and materials: perturbation theory, scattering and the adiabatic theorem.
-16. **Six Easy Pieces: Essentials of Physics Explained by Its Most Brilliant Teacher**. Feynman, Richard P., 1994. _Addison-Wesley_. `popular · popular-book · learning`. [link](https://archive.org/details/B-001-001-233-NLA)
+16. ✅ **Six Easy Pieces: Essentials of Physics Explained by Its Most Brilliant Teacher**. Feynman, Richard P., 1994. _Addison-Wesley_. `popular · popular-book · learning`. [link](https://archive.org/details/B-001-001-233-NLA)
    The six most accessible chapters of the Feynman Lectures, starting with the famous idea that everything is made of atoms.
 
 <details><summary>Also worth a look (COULD)</summary>

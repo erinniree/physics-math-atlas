@@ -65,7 +65,7 @@ The maser (1954) and laser (1960) turned a 1917 thought experiment into the most
    The first gas laser and the first continuous one, the helium-neon laser.
 2. **Principles of Lasers (5th edition)**. Svelto, Orazio, 2010. _Springer_. `undergrad · textbook · textbook`
    A clear, widely used introduction to laser physics, more approachable than Siegman.
-3. **Fundamentals of Photonics (3rd ed.)**. Saleh, Bahaa E. A.; Teich, Malvin Carl, 2019. _Wiley_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL14943409W)
+3. ✅ **Fundamentals of Photonics (3rd ed.)**. Saleh, Bahaa E. A.; Teich, Malvin Carl, 2019. _Wiley_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL14943409W)
    The standard broad textbook of modern photonics: beams, fibres, lasers, semiconductors, nonlinear and quantum optics.
 4. **How the Laser Happened: Adventures of a Scientist**. Townes, Charles H., 1999. _Oxford University Press_. `popular · popular-book · learning`
    The inventor of the maser explains, in plain language, how the idea arose and grew into the laser.
@@ -77,7 +77,7 @@ The maser (1954) and laser (1960) turned a 1917 thought experiment into the most
    Compact popular overview of what light is, from waves to photons and lasers.
 8. **Zur Quantentheorie der Strahlung**. Einstein, Albert, 1917. _Physikalische Zeitschrift 18, 121-128_. `research · paper · origin`
    Introduces spontaneous and stimulated emission (the A and B coefficients) and gives the photon momentum; the theoretical root of the laser and of quantum probabilities in emission.
-9. **Quantum Optics: An Introduction**. Fox, Mark, 2006. _Oxford University Press_. `undergrad · textbook · textbook`
+9. ✅ **Quantum Optics: An Introduction**. Fox, Mark, 2006. _Oxford University Press_. `undergrad · textbook · textbook`
    The gentlest rigorous textbook on photons, antibunching, cavity QED and quantum information with light; ideal first book.
 10. ✅ **Compression of amplified chirped optical pulses**. Strickland, Donna; Mourou, Gérard, 1985. _Optics Communications_. `research · paper · origin`. [link](https://doi.org/10.1016/0030-4018%2885%2990120-8) · [DOI 10.1016/0030-4018(85)90120-8](https://doi.org/10.1016/0030-4018%2885%2990120-8)
    Chirped pulse amplification: stretch a short laser pulse, amplify it safely, then squeeze it back. It made table-top lasers of enormous peak power possible and is used in eye surgery.

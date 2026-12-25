@@ -49,11 +49,11 @@ Introduced by von Neumann (and Landau) around 1927-1932, it is how real, noisy q
    Derives the general master equation for finite quantum systems in contact with an environment, simultaneously with Lindblad (hence GKSL equation).
 5. **Something Deeply Hidden: Quantum Worlds and the Emergence of Spacetime**. Carroll, Sean, 2019. _Dutton_. `popular · popular-book · learning`
    A clear popular case for the many-worlds interpretation and the measurement problem at the heart of quantum mechanics.
-6. **The Density Matrix - An Introduction**. QuTech Academy, 2021. _YouTube (QuTech Academy)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=xC5PvbbU-TI)
+6. ✅ **The Density Matrix - An Introduction**. QuTech Academy, 2021. _YouTube (QuTech Academy)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=xC5PvbbU-TI)
    Six-minute introduction to density matrices for mixed and partly known quantum states.
 7. **Density Matrices | Understanding Quantum Information & Computation | Lesson 09**. Watrous, John, 2024. _YouTube (Qiskit)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=CeK9ry8G8HQ)
    John Watrous's lesson on density matrices, mixed states and partial trace.
-8. **Quantum Mechanics: The Theoretical Minimum**. Susskind, Leonard; Friedman, Art, 2014. _Basic Books_. `intro · popular-book · learning`. [link](https://zbmath.org/?q=an:1327.81003) · ISBN [9780465036677](https://openlibrary.org/isbn/9780465036677)
+8. 🔒 **Quantum Mechanics: The Theoretical Minimum**. Susskind, Leonard; Friedman, Art, 2014. _Basic Books_. `intro · popular-book · learning`. [link](https://zbmath.org/?q=an:1327.81003) · ISBN [9780465036677](https://openlibrary.org/isbn/9780465036677)
    For adults who want the real thing with only basic maths: states, operators, spin, entanglement, taught step by step; with matching free Stanford video lectures.
 9. **How Quantum Entanglement Creates Entropy**. PBS Space Time, 2021. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=vgYQglmYU-8)
    Entanglement entropy explained from scratch, the bridge to the idea that entanglement builds spacetime geometry (Ryu-Takayanagi).

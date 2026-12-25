@@ -44,7 +44,7 @@ They are the leading candidates for new axioms beyond ZFC: they measure the cons
    Unites two leading candidate extensions of ZFC, both of which imply that the continuum has size aleph-two. A recent milestone in the search for new axioms that would settle the Continuum Hypothesis.
 4. ✅ **Set Theory: The Third Millennium Edition, Revised and Expanded**. Jech, Thomas, 2003. _Springer (Springer Monographs in Mathematics)_. `grad · textbook · textbook`. [DOI 10.1007/3-540-44761-x](https://doi.org/10.1007/3-540-44761-x) · ISBN [9783540440857](https://openlibrary.org/isbn/9783540440857)
    The encyclopedic reference for modern set theory: ordinals, cardinals, forcing, large cardinals, descriptive set theory and inner models.
-5. **Strong Axioms of Infinity - Numberphile**. Numberphile, 2025. _Numberphile2 (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=Efj1ZSsHVcw)
+5. ✅ **Strong Axioms of Infinity - Numberphile**. Numberphile, 2025. _Numberphile2 (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=Efj1ZSsHVcw)
    A set theorist explains large cardinal axioms, assumptions about enormous infinities that the usual axioms cannot prove exist, and why they are used to measure the strength of theories.
 6. **How To Count Past Infinity**. Michael Stevens, 2016. _Vsauce (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=SrU9YDoXE88)
    A popular tour of ordinal and cardinal numbers, from omega upward to inaccessible cardinals, the first of the large cardinals.

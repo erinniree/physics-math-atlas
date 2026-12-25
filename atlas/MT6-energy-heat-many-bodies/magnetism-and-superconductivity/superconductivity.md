@@ -54,7 +54,7 @@ Discovered by Kamerlingh Onnes in 1911, superconductivity took 46 years to expla
    The BCS theory: vibrations of the crystal make electrons pair up, and all the pairs condense into one coherent quantum state with an energy gap. It explained 46 years of puzzles and became a template for symmetry breaking in particle physics (Nobel 1972).
 3. **Introduction to Superconductivity**. Tinkham, Michael, 1975. _McGraw-Hill (2nd ed. 1996; Dover 2004)_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780070648784) · ISBN [9780070648784](https://openlibrary.org/isbn/9780070648784)
    The standard textbook on superconductivity, from London and Ginzburg-Landau to BCS, vortices and Josephson junctions.
-4. **Superconductivity, Superfluids and Condensates**. Annett, James F., 2004. _Oxford University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780198507567) · ISBN [9780198507567](https://openlibrary.org/isbn/9780198507567)
+4. ✅ **Superconductivity, Superfluids and Condensates**. Annett, James F., 2004. _Oxford University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780198507567) · ISBN [9780198507567](https://openlibrary.org/isbn/9780198507567)
    An approachable undergraduate-level book unifying superfluid helium, Bose-Einstein condensates and superconductors.
 
 ## SHOULD read/watch

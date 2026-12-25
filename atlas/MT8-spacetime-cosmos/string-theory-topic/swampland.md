@@ -43,7 +43,7 @@ Introduced by Vafa in 2005, it turns quantum gravity into a source of constraint
    States the swampland distance conjecture: moving far in the space of theories always brings down a tower of light particles.
 3. ✅ **De Sitter Space and the Swampland**. Obied, Georges; Ooguri, Hirosi; Spodyneiko, Lev et al., 2018. _arXiv_. `research · paper · critique`. [link](https://arxiv.org/abs/1806.08362) · [arXiv:1806.08362](https://arxiv.org/abs/1806.08362)
    Conjectures that stable universes with positive dark energy may be impossible in string theory, challenging KKLT and provoking a large debate.
-4. **String Theory Predictions through the Swampland! Miguel Montero Interview**. Montero, Miguel, 2025. _YouTube (International Society for Quantum Gravity)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=3trCZghXTsE)
+4. ✅ **String Theory Predictions through the Swampland! Miguel Montero Interview**. Montero, Miguel, 2025. _YouTube (International Society for Quantum Gravity)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=3trCZghXTsE)
    Interview explaining the swampland programme: which low-energy theories can or cannot come from consistent quantum gravity.
 5. ✅ **The Elegant Universe**. Greene, Brian, 1999. _W. W. Norton_. `popular · popular-book · learning`. [link](https://archive.org/details/elegantuniverses0000gree) · ISBN [9780375708114](https://openlibrary.org/isbn/9780375708114)
    The best-selling explanation of string theory as a unified theory of all forces, from relativity and quantum mechanics to extra dimensions.

@@ -38,7 +38,7 @@ It shows that the failure of completeness for arithmetic (incompleteness) is not
 
 1. ✅ **Sets, Logic, Computation: An Open Introduction to Metalogic**. Zach, Richard; Open Logic Project, 2017. _Open Logic Project (free, CC BY)_. `undergrad · textbook · learning`. [link](https://slc.openlogicproject.org)
    A free, regularly updated undergraduate textbook covering sets, first-order logic, completeness, Turing machines and incompleteness: the whole core of this sub-domain in one open book.
-2. **Grundzüge der theoretischen Logik (Principles of Mathematical Logic)**. Hilbert, David; Ackermann, Wilhelm, 1928. _Springer_. `research · book · origin`
+2. ✅ **Grundzüge der theoretischen Logik (Principles of Mathematical Logic)**. Hilbert, David; Ackermann, Wilhelm, 1928. _Springer_. `research · book · origin`
    The first modern logic textbook; it isolates first-order logic, asks whether it is complete (answered by Gödel 1930) and poses the Entscheidungsproblem (answered by Church and Turing 1936).
 
 <details><summary>Also worth a look (COULD)</summary>

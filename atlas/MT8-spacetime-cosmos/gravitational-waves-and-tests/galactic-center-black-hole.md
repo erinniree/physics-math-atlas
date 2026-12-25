@@ -43,11 +43,11 @@ This work by the Genzel and Ghez teams (Nobel Prize 2020) gave the strongest evi
    Following star S2 through its closest pass to Sagittarius A*, astronomers saw its light reddened by strong gravity exactly as GR predicts.
 3. ✅ **First Sagittarius A* Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole in the Center of the Milky Way**. Event Horizon Telescope Collaboration, 2022. _Astrophysical Journal Letters 930, L12_. `research · paper · milestone`. [DOI 10.3847/2041-8213/ac6674](https://doi.org/10.3847/2041-8213/ac6674) · [arXiv:2311.08680](https://arxiv.org/abs/2311.08680)
    Image of Sagittarius A*, the four-million-solar-mass black hole at the centre of our own galaxy; its ring size matches the GR prediction from stellar orbits.
-4. **How did they actually take this picture? (Very Long Baseline Interferometry)**. Veritasium, 2022. _YouTube (Veritasium)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=Q1bSDnuIPbo)
+4. ✅ **How did they actually take this picture? (Very Long Baseline Interferometry)**. Veritasium, 2022. _YouTube (Veritasium)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=Q1bSDnuIPbo)
    Explains how the Event Horizon Telescope linked radio dishes around Earth into one planet-sized telescope to image M87* and Sgr A*.
 5. **Simulation of the orbits of stars around the black hole at the centre of the Milky Way**. European Southern Observatory (ESO), 2018. _YouTube (European Southern Observatory (ESO))_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=wyuj7-XE8RE)
    Short ESO visualisation of the S-stars whose orbits weigh Sgr A* at about four million solar masses.
-6. **The Nobel Prize in Physics 2020 - Popular science background (black holes)**. Royal Swedish Academy of Sciences, 2020. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2020/popular-information/)
+6. ✅ **The Nobel Prize in Physics 2020 - Popular science background (black holes)**. Royal Swedish Academy of Sciences, 2020. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2020/popular-information/)
    Explains Penrose's proof that black holes form generically and Genzel and Ghez's tracking of stars around the Milky Way's central black hole.
 
 ---

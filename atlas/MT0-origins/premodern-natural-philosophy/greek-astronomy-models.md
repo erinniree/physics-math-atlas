@@ -51,7 +51,7 @@ This was the first program to predict nature with mathematical models fitted to 
    A short classic on how Aristotle's physics gave way to Galileo's laws of falling bodies and parabolic projectiles and then to Kepler and Newton, with the key arguments explained step by step.
 6. **The History and Practice of Ancient Astronomy**. Evans, James, 1998. _Oxford University Press_. `undergrad · textbook · textbook`
    Teaches ancient astronomy by doing it: measuring the Earth, building epicycle and eccentric models of the Sun, Moon and planets, and reading Ptolemy, with hands-on exercises.
-7. **Decoding the Heavens: Solving the Mystery of the World's First Computer**. Marchant, Jo, 2009. _Da Capo Press / William Heinemann_. `popular · popular-book · learning`
+7. ⚠️ **Decoding the Heavens: Solving the Mystery of the World's First Computer**. Marchant, Jo, 2009. _Da Capo Press / William Heinemann_. `popular · popular-book · learning`
    The story of the Antikythera mechanism, a Greek bronze gearwork that modelled the movements of the Sun and Moon and predicted eclipses, and of the century of research that decoded it.
 8. ✅ **MacTutor History of Mathematics: Eudoxus of Cnidus**. O'Connor, John J.; Robertson, Edmund F., 1999. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Eudoxus/)
    Eudoxus, author of the theory of proportions in Euclid Book V, the method of exhaustion and the first mathematical model of the heavens.

@@ -54,11 +54,11 @@ It turned quantum theory's strangeness into a potential technology and created t
    Proves Feynman's conjecture: a quantum computer can efficiently simulate any quantum system with local interactions, the most natural 'killer application' of quantum computers.
 3. **Quantum Computer Science: An Introduction**. Mermin, N. David, 2007. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an:1148.81001) · ISBN [9780521876582](https://openlibrary.org/isbn/9780521876582)
    Concise introduction to quantum computing written for computer scientists, assuming no physics.
-4. **Quantum Computing since Democritus**. Aaronson, Scott, 2013. _Cambridge University Press_. `undergrad · popular-book · learning`. [link](https://zbmath.org/?q=an:1353.68003) · ISBN [9780521199568](https://openlibrary.org/isbn/9780521199568)
+4. 🔒 **Quantum Computing since Democritus**. Aaronson, Scott, 2013. _Cambridge University Press_. `undergrad · popular-book · learning`. [link](https://zbmath.org/?q=an:1353.68003) · ISBN [9780521199568](https://openlibrary.org/isbn/9780521199568)
    A witty, opinionated tour from logic and computability through complexity to quantum computing, grown from lecture notes that are free online.
 5. **Quantum Computing for Everyone**. Bernhardt, Chris, 2019. _MIT Press_. `intro · popular-book · learning`
    Gentle introduction using only high-school mathematics: qubits, entanglement, Bell, teleportation, Shor and Grover.
-6. **Quantum Computing in the NISQ era and beyond**. Preskill, John, 2018. _Quantum 2, 79_. `undergrad · paper · survey`. [DOI 10.22331/q-2018-08-06-79](https://doi.org/10.22331/q-2018-08-06-79) · [arXiv:1801.00862](https://arxiv.org/abs/1801.00862)
+6. ✅ **Quantum Computing in the NISQ era and beyond**. Preskill, John, 2018. _Quantum 2, 79_. `undergrad · paper · survey`. [DOI 10.22331/q-2018-08-06-79](https://doi.org/10.22331/q-2018-08-06-79) · [arXiv:1801.00862](https://arxiv.org/abs/1801.00862)
    Names the 'NISQ' (Noisy Intermediate-Scale Quantum) era of 50 to a few hundred imperfect qubits and gives a sober, readable assessment of what such machines might and might not do.
 7. **Quantum Algorithm for Linear Systems of Equations**. Harrow, Aram W.; Hassidim, Avinatan; Lloyd, Seth, 2009. _Physical Review Letters 103(15), 150502_. `research · paper · origin`. [DOI 10.1103/physrevlett.103.150502](https://doi.org/10.1103/physrevlett.103.150502) · [arXiv:0811.3171](https://arxiv.org/abs/0811.3171)
    The HHL algorithm for solving huge linear systems, the starting point of quantum machine-learning proposals (with important caveats about input and output).
@@ -68,7 +68,7 @@ It turned quantum theory's strangeness into a potential technology and created t
    Free video course by a leading theorist: single and multiple systems, circuits, entanglement in action (teleportation, superdense coding, CHSH game), then algorithms and error correction.
 10. **Quantum Computing**. Hagar, Amit; Cuffaro, Michael, 2024. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/qt-quantcomp/)
    Philosophical and historical overview of quantum computing, including what (if anything) explains quantum speed-ups.
-11. **On the power of quantum computation**. Simon, Daniel R., 1994. _Proceedings 35th Annual Symposium on Foundations of Computer Science (FOCS), IEEE_. `research · paper · origin`. [DOI 10.1109/sfcs.1994.365701](https://doi.org/10.1109/sfcs.1994.365701)
+11. ✅ **On the power of quantum computation**. Simon, Daniel R., 1994. _Proceedings 35th Annual Symposium on Foundations of Computer Science (FOCS), IEEE_. `research · paper · origin`. [DOI 10.1109/sfcs.1994.365701](https://doi.org/10.1109/sfcs.1994.365701)
    Simon's problem: an exponential quantum speed-up for finding a hidden pattern, which directly inspired Shor's period-finding approach to factoring.
 12. ✅ **Quantum Complexity Theory**. Bernstein, Ethan; Vazirani, Umesh, 1997. _SIAM Journal on Computing_. `research · paper · origin`. [DOI 10.1137/s0097539796300921](https://doi.org/10.1137/s0097539796300921)
    Defines the quantum Turing machine and the class BQP of problems quantum computers solve efficiently, giving early evidence that quantum computers beat classical ones.

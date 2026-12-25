@@ -35,7 +35,7 @@ The comb (Nobel 2005: Hall, Hänsch) made it simple to measure light frequencies
    Locks the phase of a femtosecond laser's pulses so its frequency comb becomes an absolute ruler of light. This was the practical birth of the self-referenced frequency comb.
 2. ✅ **Optical frequency metrology**. Udem, Thomas; Holzwarth, Ronald; Hänsch, Theodor W., 2002. _Nature_. `survey · paper · milestone`. [DOI 10.1038/416233a](https://doi.org/10.1038/416233a)
    Reviews how a laser that emits a regular train of ultrashort pulses forms a "comb" of evenly spaced colours, acting as a ruler that links optical frequencies to microwave clocks. This made precise optical measurements and optical clocks practical.
-3. **Atomic Physics**. Foot, Christopher J., 2005. _Oxford University Press (Oxford Master Series)_. `undergrad · textbook · textbook`
+3. ✅ **Atomic Physics**. Foot, Christopher J., 2005. _Oxford University Press (Oxford Master Series)_. `undergrad · textbook · textbook`
    The standard modern undergraduate text: from the hydrogen atom and fine structure through lasers, laser cooling, BEC, atomic clocks and trapped ions. The best single book for this whole sub-domain.
 
 ## SHOULD read/watch

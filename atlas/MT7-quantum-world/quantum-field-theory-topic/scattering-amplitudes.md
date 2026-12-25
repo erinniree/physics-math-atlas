@@ -41,9 +41,9 @@ Starting with the Parke-Taylor formula (1986) and accelerating after 2003, the a
 
 1. ✅ **The Amplituhedron**. Arkani-Hamed, Nima; Trnka, Jaroslav, 2014. _Journal of High Energy Physics_. `research · paper · milestone`. [link](https://arxiv.org/abs/1312.2007) · [DOI 10.1007/jhep10(2014)030](https://doi.org/10.1007/jhep10%282014%29030) · [arXiv:1312.2007](https://arxiv.org/abs/1312.2007)
    Shows that particle scattering probabilities in a special theory equal the volume of a geometric object, without using space and time directly: a hint that spacetime may be emergent.
-2. **Quantum Field Theory and the Standard Model**. Schwartz, Matthew D., 2014. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://www.cambridge.org/us/9781107034730) · ISBN [9781107034730](https://openlibrary.org/isbn/9781107034730)
+2. 🔒 **Quantum Field Theory and the Standard Model**. Schwartz, Matthew D., 2014. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://www.cambridge.org/us/9781107034730) · ISBN [9781107034730](https://openlibrary.org/isbn/9781107034730)
    The modern successor to Peskin and Schroeder: QFT taught with the Standard Model and its experimental tests in view, up to the Higgs discovery, with a strong emphasis on effective field theory and physical intuition.
-3. **A Jewel at the Heart of Quantum Physics**. Wolchover, Natalie, 2013. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/physicists-discover-geometry-underlying-particle-physics-20130917/)
+3. ✅ **A Jewel at the Heart of Quantum Physics**. Wolchover, Natalie, 2013. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/physicists-discover-geometry-underlying-particle-physics-20130917/)
    Quanta explainer of the amplituhedron: a geometric object that computes particle-scattering probabilities far more simply than Feynman diagrams.
 
 ---

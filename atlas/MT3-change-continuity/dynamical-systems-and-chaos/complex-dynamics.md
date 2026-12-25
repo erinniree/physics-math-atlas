@@ -8,7 +8,7 @@ _Also known as:_ holomorphic dynamics, Julia set, Mandelbrot set
 |---|---|---|---|---|
 | structure | active-research | ★★★☆☆ | 1918 | Julia, Gaston; Fatou, Pierre; Mandelbrot, Benoit; Douady, Adrien; Hubbard, John |
 
-**Origin work:** Mémoire sur l'itération des fonctions rationnelles (Julia, 1918)
+**Origin work:** ✅ Mémoire sur l'itération des fonctions rationnelles (Julia, 1918)
 
 ## What it is
 
@@ -39,7 +39,7 @@ _Also linked, but not yet in the atlas:_ `complex-numbers`
 
 ## SHOULD read/watch
 
-1. **Mémoire sur l'itération des fonctions rationnelles**. Julia, Gaston, 1918. _Journal de Mathématiques Pures et Appliquées_. `research · historical-text · origin`
+1. ✅ **Mémoire sur l'itération des fonctions rationnelles**. Julia, Gaston, 1918. _Journal de Mathématiques Pures et Appliquées_. `research · historical-text · origin`
    Julia's prize memoir (with Fatou's parallel work) founded complex dynamics: repeating a rational function splits the plane into a calm region and a chaotic boundary, now called the Julia set.
 2. **An Introduction to Chaotic Dynamical Systems**. Devaney, Robert L., 1989. _Addison-Wesley (2nd ed.)_. `undergrad · textbook · textbook`
    An undergraduate mathematical treatment of chaos in one-dimensional and complex maps; gave a widely used definition of chaos (sensitivity, mixing, dense periodic orbits).

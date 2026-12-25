@@ -45,7 +45,7 @@ The same sound waves make the peaks in the microwave background, so BAO links th
    Description of the SDSS, the survey that mapped millions of galaxies and quasars in 3D and transformed the study of large-scale structure.
 4. ✅ **Lectures on Cosmology**. Tong, David, 2019. _University of Cambridge, DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/cosmo.html)
    Undergraduate notes on the expanding universe, hot big bang and nucleosynthesis, and structure formation: Jeans instability, inflationary fluctuations, acoustic oscillations and CMB anisotropies.
-5. **Sound Waves from the Beginning of Time**. PBS Space Time, 2019. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=PPpUxoeooZk)
+5. ✅ **Sound Waves from the Beginning of Time**. PBS Space Time, 2019. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=PPpUxoeooZk)
    How sound waves in the early plasma left a preferred scale in the CMB and in galaxy clustering, used as a cosmic ruler.
 6. **Daniel Eisenstein, "Dark Energy and Cosmic Sound"**. Eisenstein, Daniel, 2016. _YouTube (Harvard University)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=SSaj_5NXnQ0)
    Public lecture by a discoverer of the BAO signal on how cosmic sound waves measure the expansion history.

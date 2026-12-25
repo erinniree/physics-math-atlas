@@ -41,13 +41,13 @@ It reshaped how history and philosophy of science are done and gave the everyday
    Clear survey of Kuhn's ideas: paradigms, normal science, revolutions and incommensurability, with the main criticisms.
 4. **Thomas Kuhn: The Structure of Scientific Revolutions**. Then & Now, 2020. _Then & Now (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=L70T4pQv7P8)
    A video summary of Kuhn's ideas of paradigms, normal science, anomalies, crises and incommensurability, and the debates they started.
-5. **Theory and Reality: An Introduction to the Philosophy of Science**. Godfrey-Smith, Peter, 2003. _University of Chicago Press_. `intro · textbook · textbook`
+5. ✅ **Theory and Reality: An Introduction to the Philosophy of Science**. Godfrey-Smith, Peter, 2003. _University of Chicago Press_. `intro · textbook · textbook`
    The standard introductory philosophy of science text, with clear chapters on Popper, Kuhn's paradigms, Lakatos and Feyerabend, and on the debate over scientific realism.
 6. **Understanding Philosophy of Science**. Ladyman, James, 2002. _Routledge_. `intro · textbook · textbook`
    An introductory text ending in a careful treatment of scientific realism, the no-miracles argument, the pessimistic induction and structural realism, of which the author is a leading defender.
 7. **What Is This Thing Called Science?**. Chalmers, Alan F., 2013. _University of Queensland Press / Hackett (4th ed.)_. `popular · popular-book · learning`
    A short, popular introduction to how science works, covering induction, falsification, Kuhn's paradigms and realism.
-8. **To Explain the World: The Discovery of Modern Science**. Weinberg, Steven, 2015. _Harper_. `popular · survey · survey`. [link](https://archive.org/details/toexplainworlddi0000wein) · ISBN [9780141980874](https://openlibrary.org/isbn/9780141980874)
+8. ✅ **To Explain the World: The Discovery of Modern Science**. Weinberg, Steven, 2015. _Harper_. `popular · survey · survey`. [link](https://archive.org/details/toexplainworlddi0000wein) · ISBN [9780141980874](https://openlibrary.org/isbn/9780141980874)
    A Nobel physicist's history of science from the Greeks to Newton, arguing that modern science was the discovery of how to learn about the world through mathematical laws tested by experiment.
 
 ---

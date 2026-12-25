@@ -32,7 +32,7 @@ The MOT is the standard first step of almost every cold-atom experiment, atomic 
 
 1. ✅ **Trapping of Neutral Sodium Atoms with Radiation Pressure**. Raab, Eric L.; Prentiss, Mara; Cable, Alex et al., 1987. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.59.2631](https://doi.org/10.1103/physrevlett.59.2631)
    Introduces the magneto-optical trap: laser beams plus a weak magnetic field both cool and hold atoms. It is the workhorse first stage of nearly every cold-atom experiment and atomic clock.
-2. **Atomic Physics**. Foot, Christopher J., 2005. _Oxford University Press (Oxford Master Series)_. `undergrad · textbook · textbook`
+2. ✅ **Atomic Physics**. Foot, Christopher J., 2005. _Oxford University Press (Oxford Master Series)_. `undergrad · textbook · textbook`
    The standard modern undergraduate text: from the hydrogen atom and fine structure through lasers, laser cooling, BEC, atomic clocks and trapped ions. The best single book for this whole sub-domain.
 
 ## SHOULD read/watch

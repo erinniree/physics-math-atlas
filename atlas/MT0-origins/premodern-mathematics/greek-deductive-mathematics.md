@@ -49,7 +49,7 @@ This is the single most important change in the history of mathematics: it turne
    How Greek mathematical texts survived: papyri, Byzantine copies, Arabic translations and modern editions such as Heiberg's.
 4. **Mathematical Thought from Ancient to Modern Times**. Kline, Morris, 1972. _Oxford University Press_. `intro · book · survey`. [link](https://openlibrary.org/works/OL1947921W) · ISBN [9780195061352](https://openlibrary.org/isbn/9780195061352)
    A comprehensive one-author history of mathematics with long chapters on the calculus, series, differential equations, complex functions and the rigorization of analysis.
-5. **The Mathematical Experience**. Davis, Philip J.; Hersh, Reuben, 1981. _Birkhauser_. `popular · popular-book · learning`. [link](https://archive.org/details/mathematicalexpe00davi) · ISBN [9780395321317](https://openlibrary.org/isbn/9780395321317)
+5. ✅ **The Mathematical Experience**. Davis, Philip J.; Hersh, Reuben, 1981. _Birkhauser_. `popular · popular-book · learning`. [link](https://archive.org/details/mathematicalexpe00davi) · ISBN [9780395321317](https://openlibrary.org/isbn/9780395321317)
    Award-winning essays on the nature, history and philosophy of mathematics: what proof is, why mathematics feels discovered, and how mathematicians work.
 6. ✅ **A History of Mathematics**. Boyer, Carl B.; Merzbach, Uta C., 1968. _Wiley_. `undergrad · survey · survey`. [link](https://archive.org/details/historyofmathema0000boye_v7s4) · ISBN [9780471093749](https://openlibrary.org/isbn/9780471093749)
    Long-standard one-volume textbook history of mathematics, especially detailed on the ancient Greeks and early modern Europe.

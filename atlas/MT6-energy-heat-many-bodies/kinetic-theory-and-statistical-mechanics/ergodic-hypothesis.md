@@ -33,7 +33,7 @@ It was Boltzmann's attempted justification for using probabilities at all. The m
 
 1. ✅ **Proof of the ergodic theorem**. Birkhoff, George D., 1931. _Proceedings of the National Academy of Sciences 17(12)_. `research · paper · origin`. [DOI 10.1073/pnas.17.12.656](https://doi.org/10.1073/pnas.17.12.656)
    Birkhoff proved the pointwise ergodic theorem: for an ergodic system, the long-time average along almost every single trajectory equals the average over the whole space, putting Boltzmann's ergodic hypothesis of statistical mechanics on rigorous footing.
-2. **Statistical Physics of Particles**. Kardar, Mehran, 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL8332705W) · ISBN [9780511815898](https://openlibrary.org/isbn/9780511815898)
+2. ✅ **Statistical Physics of Particles**. Kardar, Mehran, 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL8332705W) · ISBN [9780511815898](https://openlibrary.org/isbn/9780511815898)
    Compact MIT graduate course book: thermodynamics, probability, kinetic theory with the H-theorem, ensembles and quantum gases.
 
 ## SHOULD read/watch
@@ -42,7 +42,7 @@ It was Boltzmann's attempted justification for using probabilities at all. The m
    A mathematician's short rigorous account of why statistical averages work, using the law of large numbers rather than ergodicity alone.
 2. ✅ **Boltzmann's Entropy and Time's Arrow**. Lebowitz, Joel L., 1993. _Physics Today 46(9), 32_. `undergrad · survey · survey`. [DOI 10.1063/1.881363](https://doi.org/10.1063/1.881363)
    Clear essay on why macroscopic irreversibility follows from reversible laws plus a low-entropy start, answering Loschmidt's and Zermelo's objections.
-3. **How statistical mechanics emerges from quantum mechanics**. Jonathon Riddell, 2021. _YouTube (Jonathon Riddell)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=p4fpzYD_WRU)
+3. ✅ **How statistical mechanics emerges from quantum mechanics**. Jonathon Riddell, 2021. _YouTube (Jonathon Riddell)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=p4fpzYD_WRU)
    Explains how isolated quantum systems thermalise, the eigenstate thermalization hypothesis, at an accessible level.
 4. **Not So Fast!! - The Ergodicity Hypothesis & why probability laws in classical physics**. The Oblivious Physicist (Fabien Paillusson), 2023. _YouTube (The Oblivious Physicist (Fabien Paillusson))_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=fLbI4mgzGgA)
    Explains Boltzmann's ergodic hypothesis and why it is shaky ground for justifying statistical mechanics.

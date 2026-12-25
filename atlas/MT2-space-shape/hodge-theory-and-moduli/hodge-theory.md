@@ -47,17 +47,17 @@ It connects topology, analysis and algebra, and is a main tool for studying how 
 
 ## SHOULD read/watch
 
-1. **L'analysis situs et la géométrie algébrique**. Lefschetz, Solomon, 1924. _Gauthier-Villars, Paris_. `research · book · origin`
+1. ✅ **L'analysis situs et la géométrie algébrique**. Lefschetz, Solomon, 1924. _Gauthier-Villars, Paris_. `research · book · origin`
    Lefschetz applies topology to algebraic varieties, proving the hyperplane theorem and the (1,1) theorem, the first case of what became the Hodge conjecture. He said he 'planted the harpoon of algebraic topology into the body of the whale of algebraic geometry'.
 2. **Complex Geometry: An Introduction**. Huybrechts, Daniel, 2005. _Springer (Universitext)_. `grad · textbook · textbook`
    The standard first-year graduate introduction to complex manifolds: Kähler geometry, Hodge theory, the Kodaira embedding theorem and Hirzebruch-Riemann-Roch.
 3. ✅ **Théorie de Hodge II**. Deligne, Pierre, 1971. _Publications Mathématiques de l'IHÉS 40, 5-57_. `research · paper · origin`. [link](https://numdam.org/item/PMIHES_1971__40__5_0/) · [DOI 10.1007/bf02684692](https://doi.org/10.1007/bf02684692)
    Introduces mixed Hodge structures on the cohomology of any complex algebraic variety, guided by the analogy with weights in the Weil conjectures.
-4. **The Hodge Conjecture (Millennium Prize Problem)**. Clay Mathematics Institute, 2000. _Clay Mathematics Institute_. `popular · survey · learning`. [link](https://www.claymath.org/millennium/hodge-conjecture/)
+4. ✅ **The Hodge Conjecture (Millennium Prize Problem)**. Clay Mathematics Institute, 2000. _Clay Mathematics Institute_. `popular · survey · learning`. [link](https://www.claymath.org/millennium/hodge-conjecture/)
    The official problem page with a short description and Deligne's official problem statement of the Hodge conjecture.
-5. **The Millennium Problems: The Seven Greatest Unsolved Mathematical Puzzles of Our Time**. Devlin, Keith, 2002. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/millenniumproble0000devl_y0h3) · ISBN [9780465017294](https://openlibrary.org/isbn/9780465017294)
+5. ✅ **The Millennium Problems: The Seven Greatest Unsolved Mathematical Puzzles of Our Time**. Devlin, Keith, 2002. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/millenniumproble0000devl_y0h3) · ISBN [9780465017294](https://openlibrary.org/isbn/9780465017294)
    Plain-language chapters on each Clay Millennium problem, including the Navier-Stokes existence problem and the Hodge conjecture, explaining what they ask and why they matter.
-6. **Intro to Hodge Theory - Benjamin Thomas Bakker**. Bakker, Benjamin, 2025. _Institute for Advanced Study (YouTube)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=rI20Vp46JJU)
+6. ✅ **Intro to Hodge Theory - Benjamin Thomas Bakker**. Bakker, Benjamin, 2025. _Institute for Advanced Study (YouTube)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=rI20Vp46JJU)
    Introductory lectures on Hodge theory: harmonic forms on Kähler manifolds, the Hodge decomposition, and how Hodge structures vary in families.
 7. ✅ **On Kähler Varieties of Restricted Type (An Intrinsic Characterization of Algebraic Varieties)**. Kodaira, Kunihiko, 1954. _Annals of Mathematics_. `research · paper · origin`. [DOI 10.2307/1969701](https://doi.org/10.2307/1969701)
    The Kodaira embedding theorem: a compact complex manifold is projective-algebraic exactly when it carries a suitable Kähler form, telling when analysis-defined spaces are secretly algebraic. Part of Kodaira's 1954 Fields Medal work.

@@ -85,22 +85,22 @@ Calculus is the language in which nearly all of physics is written, from Newton'
    Written in 1671 but published only in 1736, Newton's treatise treats quantities as flowing in time ('fluents') with rates of change ('fluxions'), and uses infinite power series as a universal tool. Together with Leibniz's papers it marks the invention of calculus and sparked the bitter priority dispute.
 3. 🔒 **Calculus**. Spivak, Michael, 1967. _W. A. Benjamin (later Publish or Perish)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0159.34302) · ISBN [9780521683852](https://openlibrary.org/isbn/9780521683852)
    The classic proof-based first course in calculus: it builds everything from the properties of numbers, so the reader learns both how to compute and why the theorems are true. The traditional bridge from school calculus to real analysis.
-4. **Essence of Calculus (video series)**. Sanderson, Grant (3Blue1Brown), 2017. _3Blue1Brown (YouTube)_. `popular · video · learning`. [link](https://3blue1brown.com/topics/calculus)
+4. 🔗 **Essence of Calculus (video series)**. Sanderson, Grant (3Blue1Brown), 2017. _3Blue1Brown (YouTube)_. `popular · video · learning`. [link](https://3blue1brown.com/topics/calculus)
    A short animated series that makes derivatives, integrals, the fundamental theorem, limits and Taylor series visual and intuitive; the best first contact with calculus for an adult learner.
 
 ## SHOULD read/watch
 
 1. **Philosophiae Naturalis Principia Mathematica**. Newton, Isaac, 1687. _Royal Society, London; English transl. Cohen and Whitman 1999 (University of California Press)_. `undergrad · historical-text · origin`. [link](https://openlibrary.org/works/OL20715916W)
    Newton's masterpiece of mechanics; Book I opens with his 'method of first and last ratios', a geometric theory of limits that underlies all the proofs. It shows calculus-style reasoning applied to motion and gravity, even though Newton dressed it in classical geometry.
-2. **Analyse des infiniment petits pour l'intelligence des lignes courbes**. L'Hospital, Guillaume de, 1696. _Imprimerie Royale, Paris_. `undergrad · historical-text · milestone`
+2. ✅ **Analyse des infiniment petits pour l'intelligence des lignes courbes**. L'Hospital, Guillaume de, 1696. _Imprimerie Royale, Paris_. `undergrad · historical-text · milestone`
    The first textbook of differential calculus, built on Johann Bernoulli's lessons; it spread Leibniz's calculus across Europe and contains the rule for limits of quotients now named after L'Hospital.
-3. **Calculus, Vol. I: One-Variable Calculus, with an Introduction to Linear Algebra (2nd ed.)**. Apostol, Tom M., 1967. _Blaisdell / Wiley_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0148.28201)
+3. 🔒 **Calculus, Vol. I: One-Variable Calculus, with an Introduction to Linear Algebra (2nd ed.)**. Apostol, Tom M., 1967. _Blaisdell / Wiley_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0148.28201)
    A rigorous two-volume calculus course that, unusually, introduces integration before differentiation, following the historical order from Archimedes; volume II covers multivariable calculus and linear algebra.
 4. **Introduction to Calculus and Analysis, Vol. I**. Courant, Richard; John, Fritz, 1965. _Interscience / Wiley (later Springer)_. `undergrad · textbook · textbook`. ISBN [9780387971513](https://openlibrary.org/isbn/9780387971513)
    A classic that balances intuition, rigour and physical applications, growing out of Courant's famous Göttingen lectures; volume II treats several variables and the integral theorems.
-5. **Infinite Powers: How Calculus Reveals the Secrets of the Universe**. Strogatz, Steven, 2019. _Houghton Mifflin Harcourt_. `popular · popular-book · learning`. ISBN [9781328879981](https://openlibrary.org/isbn/9781328879981)
+5. ✅ **Infinite Powers: How Calculus Reveals the Secrets of the Universe**. Strogatz, Steven, 2019. _Houghton Mifflin Harcourt_. `popular · popular-book · learning`. ISBN [9781328879981](https://openlibrary.org/isbn/9781328879981)
    A lively popular history of calculus from Archimedes to modern applications such as GPS and epidemics, built around the 'infinity principle' of slicing hard problems into infinitely many easy pieces.
-6. **The History of the Calculus and Its Conceptual Development**. Boyer, Carl B., 1949. _Hafner (Dover reprint 1959)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL33724247W)
+6. ✅ **The History of the Calculus and Its Conceptual Development**. Boyer, Carl B., 1949. _Hafner (Dover reprint 1959)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL33724247W)
    The standard intellectual history of calculus, tracing how the ideas of limit, derivative and integral developed from the Greeks to Weierstrass.
 7. ✅ **What Is Mathematics? An Elementary Approach to Ideas and Methods**. Courant, Richard; Robbins, Herbert, 1941. _Oxford University Press_. `intro · popular-book · learning`. [link](https://archive.org/details/whatismathematic01cour) · ISBN [9780195005172](https://openlibrary.org/isbn/9780195005172)
    A classic tour of mathematical ideas for the educated layperson; its chapters on limits, the number continuum, maxima and minima (soap films) and calculus are an ideal entry to analysis.
@@ -118,7 +118,7 @@ Calculus is the language in which nearly all of physics is written, from Newton'
    Teaches real analysis in historical order, with original figures and problems from Newton, Euler and Cauchy, so the reader sees why each rigorous definition was needed.
 14. **Mathematical Thought from Ancient to Modern Times**. Kline, Morris, 1972. _Oxford University Press_. `intro · book · survey`. [link](https://openlibrary.org/works/OL1947921W) · ISBN [9780195061352](https://openlibrary.org/isbn/9780195061352)
    A comprehensive one-author history of mathematics with long chapters on the calculus, series, differential equations, complex functions and the rigorization of analysis.
-15. **Elementary Calculus: An Infinitesimal Approach**. Keisler, H. Jerome, 1976. _Prindle, Weber and Schmidt (free online edition by the author)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0325.26001)
+15. 🔒 **Elementary Calculus: An Infinitesimal Approach**. Keisler, H. Jerome, 1976. _Prindle, Weber and Schmidt (free online edition by the author)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0325.26001)
    A first-year calculus textbook that uses Robinson's rigorous infinitesimals instead of limits, showing Leibniz's intuitive approach can be taught honestly.
 16. **De geometria recondita et analysi indivisibilium atque infinitorum**. Leibniz, Gottfried Wilhelm, 1686. _Acta Eruditorum_. `undergrad · paper · origin`
    Leibniz's first published paper on integral calculus, introducing the elongated-S integral sign and showing that integration undoes differentiation.
@@ -144,13 +144,13 @@ Calculus is the language in which nearly all of physics is written, from Newton'
    Free practice and short videos from arithmetic through multivariable calculus and linear algebra, with physics courses; the standard remedial path.
 27. **The Joy of x: A Guided Tour of Math, from One to Infinity**. Strogatz, Steven, 2012. _Houghton Mifflin Harcourt_. `popular · popular-book · learning`. [link](https://archive.org/details/joyofxguidedtour0000stro) · ISBN [9780547517650](https://openlibrary.org/isbn/9780547517650)
    Short chapters, from the author's New York Times series, walking from counting to calculus, group theory and infinity.
-28. **In Pursuit of the Unknown: 17 Equations That Changed the World**. Stewart, Ian, 2012. _Basic Books / Profile_. `popular · popular-book · learning`. [link](https://archive.org/details/inpursuitofunkno0000stew) · ISBN [9780465029730](https://openlibrary.org/isbn/9780465029730)
+28. ✅ **In Pursuit of the Unknown: 17 Equations That Changed the World**. Stewart, Ian, 2012. _Basic Books / Profile_. `popular · popular-book · learning`. [link](https://archive.org/details/inpursuitofunkno0000stew) · ISBN [9780465029730](https://openlibrary.org/isbn/9780465029730)
    Seventeen equations, from Pythagoras to Black-Scholes, each explained with its history and its consequences: a compact map of how mathematics shaped physics and society.
 29. ✅ **18.01SC Single Variable Calculus (Fall 2010, Scholar edition)**. Jerison, David, 2010. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/)
    A self-study version of MIT's calculus course organised into short sessions with recitation videos and worked problems, designed for people learning alone.
 30. ✅ **A History of Mathematics**. Boyer, Carl B.; Merzbach, Uta C., 1968. _Wiley_. `undergrad · survey · survey`. [link](https://archive.org/details/historyofmathema0000boye_v7s4) · ISBN [9780471093749](https://openlibrary.org/isbn/9780471093749)
    Long-standard one-volume textbook history of mathematics, especially detailed on the ancient Greeks and early modern Europe.
-31. **e: The Story of a Number**. Maor, Eli, 1994. _Princeton University Press_. `popular · popular-book · learning`. [link](https://archive.org/details/estoryofnumber0000maor) · ISBN [9780691033907](https://openlibrary.org/isbn/9780691033907)
+31. ✅ **e: The Story of a Number**. Maor, Eli, 1994. _Princeton University Press_. `popular · popular-book · learning`. [link](https://archive.org/details/estoryofnumber0000maor) · ISBN [9780691033907](https://openlibrary.org/isbn/9780691033907)
    How Napier's logarithms, compound interest and the area under a hyperbola led to the number e; a gentle bridge from pre-1700 calculation to calculus.
 32. ✅ **MacTutor History of Mathematics Archive**. O'Connor, John J.; Robertson, Edmund F., 1994. _University of St Andrews_. `intro · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/)
    Free biographies of thousands of mathematicians and histories of topics, the standard first stop for the history of any mathematical idea.

@@ -43,7 +43,7 @@ Riemann's geometric view of 1851 turned complex functions into maps and surfaces
    The classic graduate text by the first Fields medallist: Cauchy's theorem in its general topological form, conformal mapping, the Riemann mapping theorem and analytic continuation, written with great economy.
 2. 🔒 **Complex Analysis (Princeton Lectures in Analysis II)**. Stein, Elias M.; Shakarchi, Rami, 2003. _Princeton University Press_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A1020.30001) · ISBN [9780691113852](https://openlibrary.org/isbn/9780691113852)
    Modern undergraduate complex analysis with strong links to Fourier analysis and number theory (the zeta function, the prime number theorem, elliptic functions); volume 2 of the Princeton Lectures.
-3. **Die Idee der Riemannschen Fläche**. Weyl, Hermann, 1913. _B. G. Teubner, Leipzig_. `research · book · milestone`. [link](https://zbmath.org/?q=an%3A44.0492.01)
+3. 🔒 **Die Idee der Riemannschen Fläche**. Weyl, Hermann, 1913. _B. G. Teubner, Leipzig_. `research · book · milestone`. [link](https://zbmath.org/?q=an%3A44.0492.01)
    Weyl gives the first rigorous, modern definition of a Riemann surface as an abstract two-dimensional manifold, a founding text of both complex analysis and modern topology.
 
 ---

@@ -36,7 +36,7 @@ Proposed in 1982-85 (Peebles; Blumenthal, Faber, Primack and Rees; Davis, Efstat
    Peebles introduced cold dark matter into cosmology and predicted the size of the microwave-background ripples it would produce, part of his 2019 Nobel work.
 2. ✅ **Formation of galaxies and large-scale structure with cold dark matter**. Blumenthal, G. R.; Faber, S. M.; Primack, J. R. et al., 1984. _Nature_. `research · paper · origin`. [DOI 10.1038/311517a0](https://doi.org/10.1038/311517a0)
    The paper that laid out the cold-dark-matter picture of galaxy formation: small dark halos form first and merge into larger ones.
-3. **Galaxy Formation and Evolution**. Mo, Houjun; van den Bosch, Frank; White, Simon, 2010. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://web.physics.utah.edu/~vdbosch/book.html) · ISBN [9780521857932](https://openlibrary.org/isbn/9780521857932)
+3. ✅ **Galaxy Formation and Evolution**. Mo, Houjun; van den Bosch, Frank; White, Simon, 2010. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://web.physics.utah.edu/~vdbosch/book.html) · ISBN [9780521857932](https://openlibrary.org/isbn/9780521857932)
    Comprehensive graduate textbook on how galaxies form inside dark matter halos, from cosmological ripples to today's galaxies.
 
 ## SHOULD read/watch
@@ -51,13 +51,13 @@ Proposed in 1982-85 (Peebles; Blumenthal, Faber, Primack and Rees; Davis, Efstat
    Simulations showed that dark matter halos of all sizes share one universal density profile (the NFW profile), now a standard tool.
 5. ✅ **Simulations of the formation, evolution and clustering of galaxies and quasars**. Springel, V.; et al., 2005. _Nature_. `research · paper · milestone`. [DOI 10.1038/nature03597](https://doi.org/10.1038/nature03597)
    The Millennium Simulation: 10 billion particles following cold dark matter from early ripples to today's cosmic web.
-6. **The Nobel Prize in Physics 2019 - Popular science background (Peebles and cosmology)**. Royal Swedish Academy of Sciences, 2019. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2019/popular-information/)
+6. ✅ **The Nobel Prize in Physics 2019 - Popular science background (Peebles and cosmology)**. Royal Swedish Academy of Sciences, 2019. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2019/popular-information/)
    Explains Peebles's theoretical framework: how ripples in the cosmic microwave background and cold dark matter grew into today's galaxies.
 7. ✅ **Lectures on Cosmology**. Tong, David, 2019. _University of Cambridge, DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/cosmo.html)
    Undergraduate notes on the expanding universe, hot big bang and nucleosynthesis, and structure formation: Jeans instability, inflationary fluctuations, acoustic oscillations and CMB anisotropies.
 8. ✅ **ASTR 160: Frontiers and Controversies in Astrophysics**. Bailyn, Charles, 2007. _Open Yale Courses_. `intro · course · learning`. [link](https://oyc.yale.edu/astronomy/astr-160)
    Free 24-lecture video course for non-specialists on three fast-moving frontiers: exoplanets, black holes and dark energy, with later update lectures.
-9. **The Cosmic Cocktail: Three Parts Dark Matter**. Freese, Katherine, 2014. _Princeton University Press_. `popular · popular-book · learning`
+9. ✅ **The Cosmic Cocktail: Three Parts Dark Matter**. Freese, Katherine, 2014. _Princeton University Press_. `popular · popular-book · learning`
    A dark matter researcher's accessible account of the evidence and the hunt for WIMPs, axions and other candidates.
 10. **Principles of Physical Cosmology**. Peebles, P. J. E., 1993. _Princeton University Press_. `grad · textbook · textbook`. ISBN [9780691019338](https://openlibrary.org/isbn/9780691019338)
    Peebles's comprehensive text on how the universe evolved from a hot dense state to galaxies, by the theorist who turned cosmology into a precision science.

@@ -40,11 +40,11 @@ _Also linked, but not yet in the atlas:_ `symmetry`
 
 1. **Principles of Condensed Matter Physics**. Chaikin, Paul M.; Lubensky, Tom C., 1995. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780521794503) · ISBN [9780521794503](https://openlibrary.org/isbn/9780521794503)
    Graduate text on order, symmetry breaking, topological defects and response functions, with a statistical-mechanics viewpoint.
-2. **The Second Kind of Impossible: The Extraordinary Quest for a New Form of Matter**. Steinhardt, Paul J., 2019. _Simon & Schuster_. `popular · popular-book · learning`
+2. ✅ **The Second Kind of Impossible: The Extraordinary Quest for a New Form of Matter**. Steinhardt, Paul J., 2019. _Simon & Schuster_. `popular · popular-book · learning`
    First-hand story of the theory of quasicrystals and the hunt for natural ones in a meteorite.
 3. **Nobel Lecture: "The Discovery of Quasicrystals"**. Shechtman, Dan, 2012. _YouTube (KTHLearningLab)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=ga71v4nofVM)
    Dan Shechtman's own account of finding forbidden five-fold symmetry in 1982 and the resistance it met.
-4. **The Nobel Prize in Chemistry 2011 - Popular information (quasicrystals)**. Royal Swedish Academy of Sciences, 2011. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/chemistry/2011/popular-information/)
+4. ✅ **The Nobel Prize in Chemistry 2011 - Popular information (quasicrystals)**. Royal Swedish Academy of Sciences, 2011. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/chemistry/2011/popular-information/)
    Explains Shechtman's discovery of crystals with forbidden five-fold symmetry and their link to Penrose tilings.
 5. ✅ **The Ten Martini Problem**. Avila, Artur; Jitomirskaya, Svetlana, 2009. _Annals of Mathematics 170_. `research · paper · milestone`. [DOI 10.4007/annals.2009.170.303](https://doi.org/10.4007/annals.2009.170.303) · [arXiv:math/0503363](https://arxiv.org/abs/math/0503363)
    Proved that the almost-Mathieu operator of quasi-crystal physics has a Cantor-set spectrum, using dynamical methods; cited for Avila's 2014 Fields Medal.

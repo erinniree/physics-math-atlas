@@ -44,7 +44,7 @@ This was the first mathematical description of change, separating how things mov
    Bradwardine, leader of the Merton calculators and author of the Treatise on Proportions of Velocities.
 3. ✅ **Stanford Encyclopedia of Philosophy: Nicole Oresme**. Kirschner, Stefan, 2009. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/nicole-oresme/)
    Oresme's natural philosophy, geometry of qualities and arguments about the Earth's rotation.
-4. **The History of the Calculus and Its Conceptual Development**. Boyer, Carl B., 1949. _Hafner (Dover reprint 1959)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL33724247W)
+4. ✅ **The History of the Calculus and Its Conceptual Development**. Boyer, Carl B., 1949. _Hafner (Dover reprint 1959)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL33724247W)
    The standard intellectual history of calculus, tracing how the ideas of limit, derivative and integral developed from the Greeks to Weierstrass.
 5. **The Beginnings of Western Science (2nd ed. 2007)**. Lindberg, David C., 1992. _University of Chicago Press_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL3260733W) · ISBN [9780226482316](https://openlibrary.org/isbn/9780226482316)
    The standard introductory history of science from the Greeks to 1450: Aristotle's natural philosophy and logic, Greek geometric astronomy, Islamic science, and the medieval Oxford and Paris work on motion, impetus and the possible rotation of the Earth.
@@ -52,7 +52,7 @@ This was the first mathematical description of change, separating how things mov
    A short classic on medieval physical science: Buridan's impetus, the Merton calculators' mean speed theorem, Oresme's graphs of qualities and his arguments that a rotating Earth cannot be ruled out.
 7. **God's Philosophers: How the Medieval World Laid the Foundations of Modern Science**. Hannam, James, 2009. _Icon Books_. `popular · popular-book · learning`
    A lively popular account of medieval natural philosophy, arguing that Grosseteste, Bacon, the Merton calculators, Buridan and Oresme prepared the ground for Galileo.
-8. **Regulae solvendi sophismata (Rules for Solving Sophisms)**. Heytesbury, William, 1335. _Merton College, Oxford (text and translation in Clagett 1959)_. `research · historical-text · origin`
+8. ⚠️ **Regulae solvendi sophismata (Rules for Solving Sophisms)**. Heytesbury, William, 1335. _Merton College, Oxford (text and translation in Clagett 1959)_. `research · historical-text · origin`
    Contains the Merton rule: a body accelerating uniformly covers the same distance as one moving all the time at its middle speed, three centuries before Galileo used the same result.
 9. ✅ **The Foundations of Modern Science in the Middle Ages**. Grant, Edward, 1996. _Cambridge University Press_. `undergrad · book · critique`. [link](https://archive.org/details/foundationsofmod0000gran)
    Argues that medieval universities, translations and natural philosophy laid essential foundations for the scientific revolution, against the image of a scientifically dark Middle Ages.

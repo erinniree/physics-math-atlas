@@ -40,7 +40,7 @@ It suggests that quantizing Einstein's equations directly may be as misguided as
    Proposes that gravity is an 'entropic force' arising from information, a widely discussed but contested idea.
 2. ✅ **Building up spacetime with quantum entanglement**. Van Raamsdonk, Mark, 2010. _General Relativity and Gravitation_. `research · paper · milestone`. [link](https://arxiv.org/abs/1005.3035) · [DOI 10.1007/s10714-010-1034-0 10.1142/s0218271810018529](https://doi.org/10.1007/s10714-010-1034-0%2010.1142/s0218271810018529) · [arXiv:1005.3035](https://arxiv.org/abs/1005.3035)
    Argues that space itself is held together by entanglement: remove the entanglement and the space pulls apart. A short, influential essay behind 'it from qubit'.
-3. **What If Gravity is NOT A Fundamental Force? | Entropic Gravity**. PBS Space Time, 2024. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=qYSKEbd956M)
+3. ✅ **What If Gravity is NOT A Fundamental Force? | Entropic Gravity**. PBS Space Time, 2024. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=qYSKEbd956M)
    Explains Jacobson's derivation of Einstein's equations from thermodynamics and Verlinde's entropic gravity.
 4. **Gravity as an Emergent Entropic Force - Erik Verlinde**. Verlinde, Erik, 2025. _YouTube (ORT)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=2apVtFjU-Rk)
    Short talk by Erik Verlinde on gravity as an entropic force.

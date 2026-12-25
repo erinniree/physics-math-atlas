@@ -40,7 +40,7 @@ This transition (Berezinskii 1971, Kosterlitz-Thouless 1973) was the first in wh
    Prize page with plain-language explanation of how topology (counting holes, like in a bagel) explains strange phases of matter.
 3. **Principles of Condensed Matter Physics**. Chaikin, Paul M.; Lubensky, Tom C., 1995. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780521794503) · ISBN [9780521794503](https://openlibrary.org/isbn/9780521794503)
    Graduate text on order, symmetry breaking, topological defects and response functions, with a statistical-mechanics viewpoint.
-4. **Statistical Physics of Fields**. Kardar, Mehran, 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL8332704W) · ISBN [9780511815881](https://openlibrary.org/isbn/9780511815881)
+4. ✅ **Statistical Physics of Fields**. Kardar, Mehran, 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL8332704W) · ISBN [9780511815881](https://openlibrary.org/isbn/9780511815881)
    The companion volume on collective behaviour: Landau-Ginzburg theory, scaling, the renormalization group, and topological transitions.
 
 ## SHOULD read/watch

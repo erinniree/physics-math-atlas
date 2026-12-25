@@ -43,7 +43,7 @@ Gibbs's 1902 method made statistical mechanics general and mechanical, and survi
 
 ## SHOULD read/watch
 
-1. **Statistical Physics of Particles**. Kardar, Mehran, 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL8332705W) · ISBN [9780511815898](https://openlibrary.org/isbn/9780511815898)
+1. ✅ **Statistical Physics of Particles**. Kardar, Mehran, 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL8332705W) · ISBN [9780511815898](https://openlibrary.org/isbn/9780511815898)
    Compact MIT graduate course book: thermodynamics, probability, kinetic theory with the H-theorem, ensembles and quantum gases.
 2. ✅ **8.333 Statistical Mechanics I: Statistical Mechanics of Particles (Fall 2013)**. Kardar, Mehran, 2013. _MIT OpenCourseWare_. `grad · course · learning`. [link](https://ocw.mit.edu/courses/8-333-statistical-mechanics-i-statistical-mechanics-of-particles-fall-2013/)
    Full MIT graduate course with video lectures, notes, problem sets and exams: thermodynamics, probability, kinetic theory, classical and quantum statistical mechanics.

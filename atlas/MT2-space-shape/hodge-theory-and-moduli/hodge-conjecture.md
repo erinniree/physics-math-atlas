@@ -37,13 +37,13 @@ It is one of the seven Clay Millennium problems ($1 million). Lefschetz proved t
 
 ## SHOULD read/watch
 
-1. **L'analysis situs et la géométrie algébrique**. Lefschetz, Solomon, 1924. _Gauthier-Villars, Paris_. `research · book · origin`
+1. ✅ **L'analysis situs et la géométrie algébrique**. Lefschetz, Solomon, 1924. _Gauthier-Villars, Paris_. `research · book · origin`
    Lefschetz applies topology to algebraic varieties, proving the hyperplane theorem and the (1,1) theorem, the first case of what became the Hodge conjecture. He said he 'planted the harpoon of algebraic topology into the body of the whale of algebraic geometry'.
 2. **On the locus of Hodge classes**. Cattani, Eduardo; Deligne, Pierre; Kaplan, Aroldo, 1995. _Journal of the American Mathematical Society 8, 483-506_. `research · paper · milestone`
    Proves that Hodge classes vary in algebraic families, strong evidence for the Hodge conjecture.
-3. **The Hodge Conjecture (Millennium Prize Problem)**. Clay Mathematics Institute, 2000. _Clay Mathematics Institute_. `popular · survey · learning`. [link](https://www.claymath.org/millennium/hodge-conjecture/)
+3. ✅ **The Hodge Conjecture (Millennium Prize Problem)**. Clay Mathematics Institute, 2000. _Clay Mathematics Institute_. `popular · survey · learning`. [link](https://www.claymath.org/millennium/hodge-conjecture/)
    The official problem page with a short description and Deligne's official problem statement of the Hodge conjecture.
-4. **The Millennium Problems: The Seven Greatest Unsolved Mathematical Puzzles of Our Time**. Devlin, Keith, 2002. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/millenniumproble0000devl_y0h3) · ISBN [9780465017294](https://openlibrary.org/isbn/9780465017294)
+4. ✅ **The Millennium Problems: The Seven Greatest Unsolved Mathematical Puzzles of Our Time**. Devlin, Keith, 2002. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/millenniumproble0000devl_y0h3) · ISBN [9780465017294](https://openlibrary.org/isbn/9780465017294)
    Plain-language chapters on each Clay Millennium problem, including the Navier-Stokes existence problem and the Hodge conjecture, explaining what they ask and why they matter.
 5. **What is...the Hodge conjecture?**. VisualMath, 2024. _VisualMath (YouTube)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=FAr7v7dSGRM)
    A short visual explanation of Hodge classes and the conjecture that they all come from algebraic subvarieties.

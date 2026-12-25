@@ -40,7 +40,7 @@ It explains viscosity, heat conduction and the approach to equilibrium, and is s
 
 1. **Statistical Mechanics**. Huang, Kerson, 1963. _Wiley (2nd ed. 1987)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL1855408W) · ISBN [9780471859130](https://openlibrary.org/isbn/9780471859130)
    Classic graduate text with strong treatment of kinetic theory, the Boltzmann equation and quantum statistical mechanics.
-2. **Statistical Physics of Particles**. Kardar, Mehran, 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL8332705W) · ISBN [9780511815898](https://openlibrary.org/isbn/9780511815898)
+2. ✅ **Statistical Physics of Particles**. Kardar, Mehran, 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL8332705W) · ISBN [9780511815898](https://openlibrary.org/isbn/9780511815898)
    Compact MIT graduate course book: thermodynamics, probability, kinetic theory with the H-theorem, ensembles and quantum gases.
 3. ✅ **Time evolution of large classical systems**. Lanford, Oscar E., 1975. _Lecture Notes in Physics 38, Springer_. `research · paper · milestone`. [DOI 10.1007/3-540-07171-7_1](https://doi.org/10.1007/3-540-07171-7_1)
    First rigorous derivation of the Boltzmann equation from Newtonian hard spheres, valid for a short time; showed where irreversibility enters.

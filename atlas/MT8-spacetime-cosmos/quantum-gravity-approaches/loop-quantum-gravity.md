@@ -40,7 +40,7 @@ Built on Ashtekar's 1986 variables and Rovelli-Smolin's loops (1990), it is the 
    Uses closed loops as the basic quantum states of gravity, the founding paper of loop quantum gravity.
 3. **Quantum Gravity**. Rovelli, Carlo, 2004. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL8332051W) · ISBN [9780521715966](https://openlibrary.org/isbn/9780521715966)
    Rovelli's textbook on background-independent quantum gravity, with a strong conceptual first half on what space and time mean.
-4. **Reality Is Not What It Seems: The Journey to Quantum Gravity**. Rovelli, Carlo, 2016. _Allen Lane / Riverhead_. `popular · popular-book · learning`. [link](https://archive.org/details/realityisnotwhat0000rove) · ISBN [9780735213920](https://openlibrary.org/isbn/9780735213920)
+4. ✅ **Reality Is Not What It Seems: The Journey to Quantum Gravity**. Rovelli, Carlo, 2016. _Allen Lane / Riverhead_. `popular · popular-book · learning`. [link](https://archive.org/details/realityisnotwhat0000rove) · ISBN [9780735213920](https://openlibrary.org/isbn/9780735213920)
    From Democritus to loop quantum gravity, Rovelli's account of how space and time may be made of quanta.
 
 ## SHOULD read/watch

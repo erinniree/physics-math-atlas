@@ -41,7 +41,7 @@ From Poincare's Betti numbers, Noether's group viewpoint and the Eilenberg-Steen
 
 ## SHOULD read/watch
 
-1. **Foundations of Algebraic Topology**. Eilenberg, Samuel; Steenrod, Norman, 1952. _Princeton Mathematical Series 15, Princeton University Press_. `grad · book · milestone`. [link](https://zbmath.org/3074646)
+1. 🔒 **Foundations of Algebraic Topology**. Eilenberg, Samuel; Steenrod, Norman, 1952. _Princeton Mathematical Series 15, Princeton University Press_. `grad · book · milestone`. [link](https://zbmath.org/3074646)
    Put homology on an axiomatic footing: any theory obeying a short list of axioms gives the same answers on nice spaces. It unified competing homology theories and popularised the language of categories and functors.
 2. ✅ **Homologie singuliere des espaces fibres**. Serre, Jean-Pierre, 1951. _Annals of Mathematics 54_. `research · paper · milestone`. [DOI 10.2307/1969485](https://doi.org/10.2307/1969485)
    Serre's thesis used spectral sequences to compute topology of fibre spaces and showed homotopy groups of spheres are mostly finite. It turned the computation of homotopy groups into a systematic science; cited in his 1954 Fields Medal.

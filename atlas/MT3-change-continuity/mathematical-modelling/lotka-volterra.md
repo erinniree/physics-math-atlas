@@ -37,7 +37,7 @@ Lotka and Volterra's model founded mathematical ecology and is the classic first
 
 ## SHOULD read/watch
 
-1. **Elements of Physical Biology**. Lotka, Alfred J., 1925. _Williams & Wilkins_. `research · historical-text · origin`
+1. ✅ **Elements of Physical Biology**. Lotka, Alfred J., 1925. _Williams & Wilkins_. `research · historical-text · origin`
    Lotka's book proposing to treat living systems with the methods of physics, including the predator-prey equations found independently of Volterra.
 2. **Nonlinear Dynamics and Chaos**. Strogatz, Steven H., 1994. _Addison-Wesley / Westview_. `undergrad · textbook · textbook`. ISBN [9780201543445](https://openlibrary.org/isbn/9780201543445)
    The best first textbook on the subject: geometric, picture-driven and full of real applications, from fixed points and bifurcations to the Lorenz equations, the logistic map and fractals, needing only calculus.

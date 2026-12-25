@@ -59,7 +59,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
 | 1 | ✅ [A method for obtaining digital signatures and public-key cryptosystems](https://doi.org/10.1145/359340.359342) — Rivest et al. | 1978 | undergrad | paper | [Public-key cryptography (Diffie-Hellman, RSA)](public-key-cryptography.md) |
-| 2 | Introduction to Modern Cryptography — Katz and Lindell | 2007 | undergrad | textbook | [Public-key cryptography (Diffie-Hellman, RSA)](public-key-cryptography.md) |
+| 2 | ✅ Introduction to Modern Cryptography — Katz and Lindell | 2007 | undergrad | textbook | [Public-key cryptography (Diffie-Hellman, RSA)](public-key-cryptography.md) |
 | 3 | The Theory of Error-Correcting Codes — MacWilliams and Sloane | 1977 | grad | textbook | [Error-correcting codes](error-correcting-codes.md) |
 | 4 | ✅ [Information Theory, Inference, and Learning Algorithms](http://www.inference.phy.cam.ac.uk/mackay/itila/) — MacKay | 2003 | grad | textbook | [Error-correcting codes](error-correcting-codes.md), [Capacity-approaching codes: LDPC, turbo and polar codes](shannon-capacity-achieving-codes.md) |
 | 5 | ✅ [FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard](https://doi.org/10.6028/NIST.FIPS.203) — Technology | 2024 | grad | survey | [Lattice-based and post-quantum cryptography](lattice-cryptography.md) |

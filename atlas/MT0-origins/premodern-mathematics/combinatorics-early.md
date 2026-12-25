@@ -8,7 +8,7 @@ _Also known as:_ Pascal's triangle, Meru-prastara, Yang Hui triangle
 |---|---|---|---|---|
 | structure | settled | ★☆☆☆☆ | 200 BCE | Pingala; al-Karaji; Yang Hui; Pascal, Blaise |
 
-**Origin work:** Chandahsutra (Pingala's treatise on Sanskrit metre) (Pingala, 200 BCE)
+**Origin work:** ⚠️ Chandahsutra (Pingala's treatise on Sanskrit metre) (Pingala, 200 BCE)
 
 ## What it is
 
@@ -34,12 +34,12 @@ It is the shared root of combinatorics, the binomial theorem and probability. It
 
 1. ✅ **Traité du triangle arithmétique**. Pascal, Blaise, 1665. _Guillaume Desprez, Paris (written 1654)_. `intro · historical-text · origin`. [link](https://archive.org/details/bub_gb_UqgUAAAAQAAJ)
    Pascal's systematic study of the arithmetic triangle, its use in counting combinations and in dividing stakes of an interrupted game. It joined combinatorics with the new theory of probability (the triangle itself was known earlier in India, Persia and China).
-2. **Mathematics in India**. Plofker, Kim, 2009. _Princeton University Press_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL12710695W) · ISBN [9780691120676](https://openlibrary.org/isbn/9780691120676)
+2. ✅ **Mathematics in India**. Plofker, Kim, 2009. _Princeton University Press_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL12710695W) · ISBN [9780691120676](https://openlibrary.org/isbn/9780691120676)
    The modern scholarly-but-readable account of Indian mathematics from the Vedic period to Kerala, with the sine tables of astronomy, Aryabhata's kuttaka, Brahmagupta's rules for zero and negatives, and the chakravala method for Pell's equation.
 
 ## SHOULD read/watch
 
-1. **Chandahsutra (Pingala's treatise on Sanskrit metre)**. Pingala, 200 BCE. _Sanskrit sutra text_. `intro · historical-text · origin`
+1. ⚠️ **Chandahsutra (Pingala's treatise on Sanskrit metre)**. Pingala, 200 BCE. _Sanskrit sutra text_. `intro · historical-text · origin`
    Pingala's rules for listing all patterns of long and short syllables amount to a binary encoding and give rules equivalent to Pascal's triangle and Fibonacci-like counts, an early root of combinatorics.
 2. **Lilavati (in Colebrooke's translation)**. Bhaskara II; Colebrooke, Henry Thomas, 1150. _Sanskrit; English tr. Colebrooke 1817; reprint ed. H. C. Banerji, Asian Educational Services 1993_. `intro · historical-text · origin`. [link](https://openlibrary.org/works/OL10224481W) · ISBN [9788120608405](https://openlibrary.org/isbn/9788120608405)
    Bhaskara II's arithmetic textbook in verse, addressed in legend to his daughter; for centuries the standard Indian school text on arithmetic, geometry, permutations and indeterminate equations.

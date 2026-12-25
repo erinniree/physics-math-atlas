@@ -47,13 +47,13 @@ Neutrino masses are the first confirmed physics beyond the original Standard Mod
    KATRIN weighed the neutrino directly from tritium beta decay, showing its mass is below about 0.8 electron-volts, a million times lighter than the electron.
 3. ✅ **Review of Particle Physics**. Navas, S., 2024. _Physical Review D_. `research · encyclopedia · survey`. [DOI 10.1103/physrevd.110.030001](https://doi.org/10.1103/physrevd.110.030001)
    The Particle Data Group's Review of Particle Physics (2024 edition), the 'bible' of the field: every measured particle property plus authoritative short reviews of the Standard Model, neutrinos, the Higgs, dark matter, axions and searches for new physics. Updated every two years.
-4. **Why Do Neutrinos Have Mass? A Small Question with Huge Consequences**. SciShow, 2020. _YouTube (SciShow)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=pIq654AMHEw)
+4. ✅ **Why Do Neutrinos Have Mass? A Small Question with Huge Consequences**. SciShow, 2020. _YouTube (SciShow)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=pIq654AMHEw)
    Popular explanation of neutrino oscillation, why it implies mass, and seesaw-type ideas for why the mass is so small.
 5. **Sterile neutrinos and seesaws**. Fermilab, 2017. _YouTube (Fermilab)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=bgg32f6wl4o)
    Don Lincoln explains sterile neutrinos and the seesaw mechanism for tiny neutrino masses.
 6. **Neutrino**. Close, Frank, 2010. _Oxford University Press_. `popular · popular-book · learning`
    Short popular history of the neutrino, centred on Davis's solar-neutrino deficit and its resolution by oscillations.
-7. **The Nobel Prize in Physics 2015 - Popular information (neutrino oscillations)**. Royal Swedish Academy of Sciences, 2015. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2015/popular-information/)
+7. ✅ **The Nobel Prize in Physics 2015 - Popular information (neutrino oscillations)**. Royal Swedish Academy of Sciences, 2015. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2015/popular-information/)
    Explains how Super-Kamiokande and SNO showed neutrinos change flavour, solving the solar neutrino deficit and proving neutrinos have mass.
 8. ✅ **The Standard Model and Beyond**. Langacker, Paul, 2009. _CRC Press_. `grad · textbook · textbook`. [DOI 10.1201/b12328](https://doi.org/10.1201/b12328)
    A thorough graduate text on the Standard Model and its main extensions (grand unification, neutrino masses, supersymmetry); second edition 2017.

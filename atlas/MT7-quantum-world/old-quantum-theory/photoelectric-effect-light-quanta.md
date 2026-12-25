@@ -47,7 +47,7 @@ It was the first claim that radiation, not just its emission, is quantised, and 
    A readable historical review of Einstein's many quantum contributions (light quanta, specific heats, stimulated emission, Bose-Einstein statistics, EPR) by his biographer.
 4. **The Nobel Prize in Physics 1921 (Einstein)**. Nobel Foundation, 1921. _NobelPrize.org_. `popular · encyclopedia · milestone`. [link](https://www.nobelprize.org/prizes/physics/1921/summary/)
    Einstein's prize was awarded for 'his discovery of the law of the photoelectric effect', not for relativity; the prize pages explain the light-quantum idea simply.
-5. **Photoelectric Effect Explained**. Perimeter Institute for Theoretical Physics, 2023. _YouTube (Perimeter Institute for Theoretical Physics)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=jWbwDTPju-M)
+5. ✅ **Photoelectric Effect Explained**. Perimeter Institute for Theoretical Physics, 2023. _YouTube (Perimeter Institute for Theoretical Physics)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=jWbwDTPju-M)
    Perimeter Institute explainer of why light ejects electrons only above a threshold frequency, and Einstein's light-quantum explanation.
 6. **Why Do We ACTUALLY Believe Light Is a Particle?**. Physics Explained, 2025. _YouTube (Physics Explained)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=3uJriCSlTF8)
    Long careful look at the evidence for photons, from the photoelectric effect onward, and why the semiclassical explanation is subtler than textbooks suggest.

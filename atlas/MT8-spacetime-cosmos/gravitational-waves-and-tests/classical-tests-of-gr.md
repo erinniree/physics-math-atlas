@@ -48,7 +48,7 @@ Mercury convinced Einstein himself in 1915; the 1919 eclipse convinced the world
    Influential critique arguing Eddington selected and weighed the 1919 eclipse data in a way that favoured Einstein; later re-analyses largely defend the original result.
 4. **Was Einstein Right? Putting General Relativity to the Test**. Will, Clifford M., 1986. _Basic Books_. `popular · popular-book · learning`
    Popular account of how GR was tested from 1919 to the 1980s, by the leading expert on such tests.
-5. **Gravity: An Introduction to Einstein's General Relativity**. Hartle, James B., 2003. _Addison-Wesley_. `undergrad · textbook · textbook`. ISBN [9780805386622](https://openlibrary.org/isbn/9780805386622)
+5. ✅ **Gravity: An Introduction to Einstein's General Relativity**. Hartle, James B., 2003. _Addison-Wesley_. `undergrad · textbook · textbook`. ISBN [9780805386622](https://openlibrary.org/isbn/9780805386622)
    The 'physics first' undergraduate textbook: starts with what curved spacetime predicts (GPS, orbits, black holes) before the full mathematics.
 6. ✅ **Exploring Black Holes: Introduction to General Relativity**. Taylor, Edwin F.; Wheeler, John Archibald, 2000. _Addison Wesley Longman (2nd edition with Bertschinger, 2018, free online)_. `undergrad · textbook · textbook`. [link](https://www.eftaylor.com/exploringblackholes/)
    Teaches GR without tensors, using the Schwarzschild and Kerr metrics directly to explore orbits, light bending and black holes.

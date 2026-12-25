@@ -32,7 +32,7 @@ The CCD (Boyle and Smith 1969-1970, Nobel 2009) gave digital cameras and modern 
 
 1. ✅ **Charge Coupled Semiconductor Devices**. Boyle, W. S.; Smith, G. E., 1970. _Bell System Technical Journal_. `research · paper · origin`. [DOI 10.1002/j.1538-7305.1970.tb01790.x](https://doi.org/10.1002/j.1538-7305.1970.tb01790.x)
    Invention of the CCD, the light-sensing chip behind digital cameras and telescopes. Nobel Prize 2009, shared with Kao.
-2. **Fundamentals of Photonics (3rd ed.)**. Saleh, Bahaa E. A.; Teich, Malvin Carl, 2019. _Wiley_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL14943409W)
+2. ✅ **Fundamentals of Photonics (3rd ed.)**. Saleh, Bahaa E. A.; Teich, Malvin Carl, 2019. _Wiley_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL14943409W)
    The standard broad textbook of modern photonics: beams, fibres, lasers, semiconductors, nonlinear and quantum optics.
 
 ## SHOULD read/watch

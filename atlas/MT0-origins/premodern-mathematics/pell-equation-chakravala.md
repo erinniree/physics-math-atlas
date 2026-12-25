@@ -39,7 +39,7 @@ European mathematicians (Fermat, Brouncker, Euler, Lagrange) only matched this i
 
 1. ✅ **MacTutor History of Mathematics: Bhaskara II**. O'Connor, John J.; Robertson, Edmund F., 2000. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Bhaskara_II/)
    Bhaskara II, the Lilavati, the Bijaganita and the chakravala method.
-2. **Mathematics in India**. Plofker, Kim, 2009. _Princeton University Press_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL12710695W) · ISBN [9780691120676](https://openlibrary.org/isbn/9780691120676)
+2. ✅ **Mathematics in India**. Plofker, Kim, 2009. _Princeton University Press_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL12710695W) · ISBN [9780691120676](https://openlibrary.org/isbn/9780691120676)
    The modern scholarly-but-readable account of Indian mathematics from the Vedic period to Kerala, with the sine tables of astronomy, Aryabhata's kuttaka, Brahmagupta's rules for zero and negatives, and the chakravala method for Pell's equation.
 3. **A History of Mathematics: An Introduction (3rd ed.)**. Katz, Victor J., 2009. _Addison-Wesley / Pearson_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL1835829W) · ISBN [9780321387004](https://openlibrary.org/isbn/9780321387004)
    The standard university history of mathematics, unusually strong on Egypt, China, India and the Islamic world; it works through the actual methods (Egyptian fractions, kuttaka, chakravala, Khayyam's cubics, Fermat's tangents) so the reader can redo them.

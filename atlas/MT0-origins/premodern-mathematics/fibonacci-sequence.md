@@ -41,7 +41,7 @@ The book helped replace Roman numerals in European trade and banking. The sequen
    Translated excerpts of the key European texts from Fibonacci to Lagrange, including Cardano, Viète, Napier, Descartes, Fermat, Pascal and Cavalieri.
 3. **A History of Mathematics: An Introduction (3rd ed.)**. Katz, Victor J., 2009. _Addison-Wesley / Pearson_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL1835829W) · ISBN [9780321387004](https://openlibrary.org/isbn/9780321387004)
    The standard university history of mathematics, unusually strong on Egypt, China, India and the Islamic world; it works through the actual methods (Egyptian fractions, kuttaka, chakravala, Khayyam's cubics, Fermat's tangents) so the reader can redo them.
-4. **The Man of Numbers: Fibonacci's Arithmetic Revolution**. Devlin, Keith, 2011. _Walker & Company_. `popular · popular-book · learning`
+4. ✅ **The Man of Numbers: Fibonacci's Arithmetic Revolution**. Devlin, Keith, 2011. _Walker & Company_. `popular · popular-book · learning`
    The story of Leonardo of Pisa's Liber Abaci (1202), the book that taught Europe Hindu-Arabic numerals and practical arithmetic, and in passing gave us the rabbit problem behind the Fibonacci sequence.
 
 ---

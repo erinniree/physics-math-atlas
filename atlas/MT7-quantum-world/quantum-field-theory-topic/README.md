@@ -93,14 +93,14 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
 | 1 | ✅ [QED: The Strange Theory of Light and Matter](https://books.google.com/books/about/QED.html?id=Uv-uxB0sRKEC) — Feynman | 1985 | popular | popular-book | [Quantum field theory](quantum-field-theory.md), [Feynman diagrams and the path integral](feynman-diagrams.md), [Quantum electrodynamics](quantum-electrodynamics.md) |
-| 2 | [The Infinity Puzzle: Quantum Field Theory and the Hunt for an Orderly Universe](https://archive.org/details/infinitypuzzlequ0000clos) — Close | 2011 | popular | popular-book | [Antimatter and the positron](antimatter.md) |
+| 2 | ✅ [The Infinity Puzzle: Quantum Field Theory and the Hunt for an Orderly Universe](https://archive.org/details/infinitypuzzlequ0000clos) — Close | 2011 | popular | popular-book | [Antimatter and the positron](antimatter.md) |
 | 3 | ✅ [Introduction to Elementary Particles (2nd revised edition)](https://www.wiley-vch.de/en/areas-interest/natural-sciences/introduction-to-elementary-particles-978-3-527-40601-2) — Griffiths | 2008 | undergrad | textbook | [Dirac equation](dirac-equation.md) |
 | 4 | ✅ [Quantum Field Theory for the Gifted Amateur](https://tomlancaster.webspace.durham.ac.uk/?p=13) — Lancaster and Blundell | 2014 | undergrad | textbook | [Quantum field theory](quantum-field-theory.md) |
 | 5 | ✅ [Effective Field Theory](https://doi.org/10.1146/annurev.ns.43.120193.001233) — Georgi | 1993 | grad | survey | [Effective field theory](effective-field-theory.md) |
 | 6 | [An Introduction to Quantum Field Theory](https://openlibrary.org/isbn/9780201503975) — Peskin and Schroeder | 1995 | grad | textbook | [Quantum field theory](quantum-field-theory.md), [Renormalisation](renormalization.md), [Quantum electrodynamics](quantum-electrodynamics.md) |
 | 7 | [The Quantum Theory of Fields, Volume 1: Foundations](https://openlibrary.org/isbn/9780521550017) — Weinberg | 1995 | grad | textbook | [Spin-statistics and CPT theorems](spin-statistics-cpt.md) |
 | 8 | ✅ [Quantum Field Theory (University of Cambridge Part III lecture notes)](https://www.damtp.cam.ac.uk/user/tong/qft.html) — Tong | 2006 | grad | lecture-notes | [Quantum field theory](quantum-field-theory.md) |
-| 9 | [Quantum Field Theory and the Standard Model](https://www.cambridge.org/us/9781107034730) — Schwartz | 2014 | grad | textbook | [Effective field theory](effective-field-theory.md) |
+| 9 | 🔒 [Quantum Field Theory and the Standard Model](https://www.cambridge.org/us/9781107034730) — Schwartz | 2014 | grad | textbook | [Effective field theory](effective-field-theory.md) |
 | 10 | ✅ [Scattering Amplitudes in Gauge Theory and Gravity](https://doi.org/10.1017/cbo9781107706620) — Elvang and Huang | 2015 | grad | textbook | [Modern scattering amplitudes](scattering-amplitudes.md) |
 | 11 | ✅ [The quantum theory of the emission and absorption of radiation](https://doi.org/10.1098/rspa.1927.0039) — Dirac | 1927 | research | paper | [Quantum field theory](quantum-field-theory.md) |
 | 12 | ✅ [The quantum theory of the electron](https://doi.org/10.1098/rspa.1928.0023) — Dirac | 1928 | research | paper | [Dirac equation](dirac-equation.md) |

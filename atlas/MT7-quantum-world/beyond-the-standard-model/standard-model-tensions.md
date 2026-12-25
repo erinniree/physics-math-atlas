@@ -52,7 +52,7 @@ With no new particles found directly at the LHC, indirect precision tests are th
    The final combined analysis of millions of Z bosons made at LEP and SLC: it tests the Standard Model to a part in a thousand and shows there are exactly three light neutrino types.
 4. ✅ **The anomalous magnetic moment of the muon in the Standard Model: an update**. Muon g-2 Theory Initiative, 2025. _Physics Reports 1143_. `research · survey · critique`. [link](https://arxiv.org/abs/2505.21476) · [arXiv:2505.21476](https://arxiv.org/abs/2505.21476)
    The 2025 Theory Initiative update switched to lattice-QCD for the hardest strong-force piece; the Standard Model prediction now agrees with experiment, so the famous 'muon g-2 anomaly' essentially dissolved, though disagreements between methods remain unexplained.
-5. **What does the Muon g-2 experiment tell us?**. Fermilab, 2021. _YouTube (Fermilab)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=eCCGr4BqElE)
+5. ✅ **What does the Muon g-2 experiment tell us?**. Fermilab, 2021. _YouTube (Fermilab)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=eCCGr4BqElE)
    Don Lincoln of Fermilab explains the muon magnetic moment, the 2021 Fermilab result and why it could signal new physics.
 
 ---

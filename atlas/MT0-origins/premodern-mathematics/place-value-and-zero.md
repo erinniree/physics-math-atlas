@@ -36,7 +36,7 @@ This is perhaps the most practical invention in mathematics: it made written cal
 
 1. ✅ **MacTutor History of Mathematics: A history of zero**. O'Connor, John J.; Robertson, Edmund F., 2000. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/Zero/)
    Traces zero as a placeholder (Babylon, Maya) and as a number (Brahmagupta), and its route through the Islamic world into Europe.
-2. **Mathematics in India**. Plofker, Kim, 2009. _Princeton University Press_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL12710695W) · ISBN [9780691120676](https://openlibrary.org/isbn/9780691120676)
+2. ✅ **Mathematics in India**. Plofker, Kim, 2009. _Princeton University Press_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL12710695W) · ISBN [9780691120676](https://openlibrary.org/isbn/9780691120676)
    The modern scholarly-but-readable account of Indian mathematics from the Vedic period to Kerala, with the sine tables of astronomy, Aryabhata's kuttaka, Brahmagupta's rules for zero and negatives, and the chakravala method for Pell's equation.
 3. 🔗 **Brahmasphutasiddhanta (The Correctly Established Doctrine of Brahma)**. Brahmagupta, 628. _Sanskrit astronomical treatise (math chapters in Colebrooke 1817)_. `undergrad · historical-text · origin`. [link](https://archive.org/details/algebrawitharith00brahuoft)
    Brahmagupta's astronomy of 628 whose arithmetic chapters give, for the first time, rules for computing with zero as a number and with negative quantities (fortunes and debts), the quadratic formula in words and Brahmagupta's identity for Pell-type equations.

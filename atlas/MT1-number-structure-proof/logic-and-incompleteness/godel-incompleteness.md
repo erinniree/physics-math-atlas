@@ -84,7 +84,7 @@ The most famous result in logic. It ended Hilbert’s hope of a complete, self-c
    Peer-reviewed, free encyclopedia whose entries on the foundations of mathematics and the philosophy of physics are the best careful summaries of contested ideas.
 16. ✅ **Godel's Incompleteness Theorems (SEP entry)**. Raatikainen, Panu, 2013. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/goedel-incompleteness/)
    What Godel's incompleteness theorems actually say, how they are proved and what they do and do not imply.
-17. **Mathematics: The Loss of Certainty**. Kline, Morris, 1980. _Oxford University Press_. `popular · popular-book · critique`. [link](https://archive.org/details/mathematicslosso0000klin_z0t5) · ISBN [9780195027549](https://openlibrary.org/isbn/9780195027549)
+17. ✅ **Mathematics: The Loss of Certainty**. Kline, Morris, 1980. _Oxford University Press_. `popular · popular-book · critique`. [link](https://archive.org/details/mathematicslosso0000klin_z0t5) · ISBN [9780195027549](https://openlibrary.org/isbn/9780195027549)
    How non-Euclidean geometry, the paradoxes of set theory and Godel's theorems destroyed the belief that mathematics is absolutely certain.
 
 <details><summary>Also worth a look (COULD)</summary>

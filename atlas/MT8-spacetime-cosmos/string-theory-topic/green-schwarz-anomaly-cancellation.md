@@ -38,9 +38,9 @@ Overnight string theory became a mathematically consistent candidate for a unifi
 
 ## SHOULD read/watch
 
-1. **Heterotic String**. Gross, David; Harvey, Jeffrey; Martinec, Emil et al., 1985. _Physical Review Letters_. `research · paper · milestone`. [DOI 10.1103/physrevlett.54.502](https://doi.org/10.1103/physrevlett.54.502)
+1. ✅ **Heterotic String**. Gross, David; Harvey, Jeffrey; Martinec, Emil et al., 1985. _Physical Review Letters_. `research · paper · milestone`. [DOI 10.1103/physrevlett.54.502](https://doi.org/10.1103/physrevlett.54.502)
    Builds the heterotic string, a hybrid string theory whose built-in symmetry looked promising for reproducing the particles of the Standard Model.
-2. **John Schwarz on String Theory, Anomalies, and Aspen Summers**. Schwarz, John H., 2025. _YouTube (Aspen Physics)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=fxz1gIP18KY)
+2. ✅ **John Schwarz on String Theory, Anomalies, and Aspen Summers**. Schwarz, John H., 2025. _YouTube (Aspen Physics)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=fxz1gIP18KY)
    John Schwarz recalls the 1984 anomaly cancellation with Michael Green at Aspen that launched the first superstring revolution.
 3. ✅ **The Elegant Universe**. Greene, Brian, 1999. _W. W. Norton_. `popular · popular-book · learning`. [link](https://archive.org/details/elegantuniverses0000gree) · ISBN [9780375708114](https://openlibrary.org/isbn/9780375708114)
    The best-selling explanation of string theory as a unified theory of all forces, from relativity and quantum mechanics to extra dimensions.

@@ -45,7 +45,7 @@ Hilbert's 1890 non-constructive proof shocked invariant theorists and Noether's 
    Written from the lectures of Emmy Noether and Emil Artin, this book defined 'modern algebra' as the study of structures (groups, rings, fields) and set the template for every algebra textbook since.
 2. **Commutative Algebra with a View Toward Algebraic Geometry**. Eisenbud, David, 1995. _Springer (Graduate Texts in Mathematics 150)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL473824W) · ISBN [9780387942698](https://openlibrary.org/isbn/9780387942698)
    A large, motivated graduate text on commutative rings that keeps the geometry in view and includes Gröbner bases and homological methods.
-3. **Commutative algebra 5 (Noetherian rings)**. Borcherds, Richard E., 2020. _Richard E Borcherds (YouTube)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=ZjbfF0pyndc)
+3. ✅ **Commutative algebra 5 (Noetherian rings)**. Borcherds, Richard E., 2020. _Richard E Borcherds (YouTube)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=ZjbfF0pyndc)
    A Fields medallist's lecture on Noetherian rings and Hilbert's basis theorem, part of a free full course on commutative algebra.
 4. **Undergraduate Commutative Algebra**. Reid, Miles, 1995. _Cambridge University Press (LMS Student Texts 29)_. `undergrad · textbook · textbook`
    A short, opinionated student text on rings and modules aimed at geometry: Noetherian rings, Hilbert's basis theorem and Nullstellensatz, and how they underpin varieties and the Zariski topology.

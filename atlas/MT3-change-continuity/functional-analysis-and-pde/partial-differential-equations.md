@@ -80,7 +80,7 @@ Almost every law of physics is a PDE: Maxwell's equations, the Schrödinger equa
    Hörmander's monumental treatise on the linear theory of PDE: distributions, Fourier analysis, pseudodifferential and Fourier integral operators, and microlocal analysis.
 4. ✅ **The Princeton Companion to Mathematics**. Gowers, Timothy; Barrow-Green, June; Leader, Imre, 2008. _Princeton University Press_. `undergrad · encyclopedia · survey`. [link](https://zbmath.org/5356592) · [DOI 10.1515/9781400830398](https://doi.org/10.1515/9781400830398) · ISBN [9780691118802](https://openlibrary.org/isbn/9780691118802)
    A one-volume encyclopedia of modern mathematics by leading mathematicians, with clear articles on geometry, topology, manifolds, knots, Ricci flow and their history. The best single map of the whole subject for a serious amateur.
-5. **The Millennium Problems: The Seven Greatest Unsolved Mathematical Puzzles of Our Time**. Devlin, Keith, 2002. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/millenniumproble0000devl_y0h3) · ISBN [9780465017294](https://openlibrary.org/isbn/9780465017294)
+5. ✅ **The Millennium Problems: The Seven Greatest Unsolved Mathematical Puzzles of Our Time**. Devlin, Keith, 2002. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/millenniumproble0000devl_y0h3) · ISBN [9780465017294](https://openlibrary.org/isbn/9780465017294)
    Plain-language chapters on each Clay Millennium problem, including the Navier-Stokes existence problem and the Hodge conjecture, explaining what they ask and why they matter.
 6. ✅ **Lectures on Fluid Mechanics**. Tong, David, 2024. _University of Cambridge, DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/fluids.html)
    Tong's free notes on fluid mechanics for physicists: ideal flow, vortices, Navier-Stokes, waves, instabilities and turbulence, with historical papers such as Reynolds 1883 hosted alongside.
@@ -108,7 +108,7 @@ Almost every law of physics is a PDE: Maxwell's equations, the Schrödinger equa
    Global solutions of the Boltzmann equation of gas dynamics, part of Lions's cited work on nonlinear PDE.
 18. ✅ **Weak solutions of nonlinear hyperbolic equations and their numerical computation**. Lax, Peter D., 1954. _Communications on Pure and Applied Mathematics_. `research · paper · origin`. [DOI 10.1002/cpa.3160070112](https://doi.org/10.1002/cpa.3160070112)
    How to compute shock waves in fluids correctly; with the Lax equivalence theorem it set the foundations of numerical PDE.
-19. **On elliptic partial differential equations**. Nirenberg, L., 1959. _Annali della Scuola Normale Superiore di Pisa_. `research · paper · origin`
+19. ⚠️ **On elliptic partial differential equations**. Nirenberg, L., 1959. _Annali della Scuola Normale Superiore di Pisa_. `research · paper · origin`
    The Gagliardo-Nirenberg inequalities, everyday tools of nonlinear PDE.
 20. ✅ **The regularity of free boundaries in higher dimensions**. Caffarelli, Luis A., 1977. _Acta Mathematica_. `research · paper · origin`. [DOI 10.1007/bf02392236](https://doi.org/10.1007/bf02392236)
    How smooth is the edge of melting ice? Caffarelli's regularity theory for free boundaries.

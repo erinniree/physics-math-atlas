@@ -44,7 +44,7 @@ It answers, for quantum mechanics, the old question of why isolated systems reac
    Ultracold atoms in one dimension collide for thousands of times without thermalizing: a striking failure of equilibration in integrable systems.
 2. ✅ **Metal-insulator transition in a weakly interacting many-electron system with localized single-particle states**. Basko, D. M.; Aleiner, I. L.; Altshuler, B. L., 2006. _Annals of Physics 321, 1126_. `research · paper · origin`. [DOI 10.1016/j.aop.2005.11.014](https://doi.org/10.1016/j.aop.2005.11.014)
    Argues that interacting quantum systems with strong disorder can fail to thermalize at all (many-body localization), a key exception to eigenstate thermalization.
-3. **How statistical mechanics emerges from quantum mechanics**. Jonathon Riddell, 2021. _YouTube (Jonathon Riddell)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=p4fpzYD_WRU)
+3. ✅ **How statistical mechanics emerges from quantum mechanics**. Jonathon Riddell, 2021. _YouTube (Jonathon Riddell)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=p4fpzYD_WRU)
    Explains how isolated quantum systems thermalise, the eigenstate thermalization hypothesis, at an accessible level.
 
 <details><summary>Also worth a look (COULD)</summary>

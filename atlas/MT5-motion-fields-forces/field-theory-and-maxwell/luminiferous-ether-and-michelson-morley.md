@@ -45,9 +45,9 @@ The null result forced FitzGerald and Lorentz to propose that moving objects shr
    Larmor's prize essay: matter built from electrons in the ether, with the full Lorentz transformations written down before Einstein.
 4. ✅ **Zur Elektrodynamik bewegter Körper (On the Electrodynamics of Moving Bodies)**. Einstein, Albert, 1905. _Annalen der Physik 322(10), 891-921_. `undergrad · paper · origin`. [DOI 10.1002/andp.19053221004](https://doi.org/10.1002/andp.19053221004)
    The founding paper of special relativity. From two simple postulates (physics is the same for all steady movers; light always has the same speed) Einstein derives that time and length depend on the observer, overturning absolute time.
-5. **Feynman Lectures Vol. I, Ch. 15: The Special Theory of Relativity**. Feynman, Richard P.; Leighton, Robert B.; Sands, Matthew, 1963. _The Feynman Lectures on Physics (Caltech online edition)_. `undergrad · textbook · textbook`. [link](https://www.feynmanlectures.caltech.edu/I_15.html)
+5. 🔒 **Feynman Lectures Vol. I, Ch. 15: The Special Theory of Relativity**. Feynman, Richard P.; Leighton, Robert B.; Sands, Matthew, 1963. _The Feynman Lectures on Physics (Caltech online edition)_. `undergrad · textbook · textbook`. [link](https://www.feynmanlectures.caltech.edu/I_15.html)
    Includes a clear account of the Michelson-Morley experiment and the Lorentz contraction it inspired.
-6. **The Michelson-Morley Experiment | Special Relativity**. DeepBean, 2023. _YouTube (DeepBean)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=DFQtVFEp_3E)
+6. ✅ **The Michelson-Morley Experiment | Special Relativity**. DeepBean, 2023. _YouTube (DeepBean)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=DFQtVFEp_3E)
    Clear animated walk-through of the interferometer, the expected ether wind and the null result that paved the way to relativity.
 7. **The Greatest Failed Experiment Ever**. SciShow Space, 2016. _YouTube (SciShow Space)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=RGp3FZSi900)
    Short popular history of the Michelson-Morley null result.

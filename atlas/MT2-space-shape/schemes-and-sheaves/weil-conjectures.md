@@ -49,7 +49,7 @@ These conjectures drove the creation of schemes, étale cohomology and motives. 
 
 ## SHOULD read/watch
 
-1. **Sur les courbes algébriques et les variétés qui s'en déduisent**. Weil, André, 1948. _Hermann, Paris (Actualités scientifiques et industrielles 1041)_. `research · book · milestone`
+1. ✅ **Sur les courbes algébriques et les variétés qui s'en déduisent**. Weil, André, 1948. _Hermann, Paris (Actualités scientifiques et industrielles 1041)_. `research · book · milestone`
    Weil's proof of the Riemann hypothesis for curves over finite fields, using abstract Jacobian varieties; the success that made him conjecture the higher-dimensional version.
 2. ✅ **On the rationality of the zeta function of an algebraic variety**. Dwork, Bernard, 1960. _American Journal of Mathematics 82, 631-648_. `research · paper · milestone`. [DOI 10.2307/2372974](https://doi.org/10.2307/2372974)
    Dwork proves the first Weil conjecture (rationality of the zeta function) using p-adic analysis, before Grothendieck's cohomological proof.

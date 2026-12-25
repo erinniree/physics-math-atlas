@@ -48,9 +48,9 @@ This makes black holes the simplest objects in the universe and gives a clean te
    The loudest black-hole merger yet detected allowed a clean check that the final horizon area exceeds the initial areas (Hawking's area theorem) and that the remnant rings like a Kerr black hole.
 5. ✅ **Black Holes and Time Warps: Einstein's Outrageous Legacy**. Thorne, Kip S., 1994. _W. W. Norton_. `popular · popular-book · learning`. [link](https://archive.org/details/blackholestimewa0000thor_l6u6) · ISBN [9780330331623](https://openlibrary.org/isbn/9780330331623)
    Kip Thorne's story of black-hole physics: Chandrasekhar's limit, neutron stars, spinning Kerr holes, no-hair and Hawking radiation, told through the people involved.
-6. **What Survives Inside A Black Hole?**. PBS Space Time, 2018. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=GscfuQWZFAo)
+6. ✅ **What Survives Inside A Black Hole?**. PBS Space Time, 2018. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=GscfuQWZFAo)
    Why a black hole keeps only mass, spin and charge (the no-hair theorem) and how that clashes with information and entropy.
-7. **The Nobel Prize in Physics 2020 - Popular science background (black holes)**. Royal Swedish Academy of Sciences, 2020. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2020/popular-information/)
+7. ✅ **The Nobel Prize in Physics 2020 - Popular science background (black holes)**. Royal Swedish Academy of Sciences, 2020. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2020/popular-information/)
    Explains Penrose's proof that black holes form generically and Genzel and Ghez's tracking of stars around the Milky Way's central black hole.
 
 ---

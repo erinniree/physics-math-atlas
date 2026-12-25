@@ -44,7 +44,7 @@ Dualities let physicists solve hard, strongly interacting problems by switching 
    Shows that the five different string theories and eleven-dimensional supergravity are linked by dualities, hinting at a single underlying theory later called M-theory. It launched the 'second superstring revolution'.
 3. ✅ **Lectures on Gauge Theory**. Tong, David, 2018. _University of Cambridge, DAMTP_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/gaugetheory.html)
    Graduate notes on the non-perturbative side of gauge theory: theta angle and axions, instantons, monopoles and duality, confinement, lattice gauge theory, anomalies and large-N.
-4. **Seiberg-Witten Theory, Part 1 - Edward Witten**. Witten, Edward, 2017. _YouTube (Institute for Advanced Study)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=EC1SvnjYWsA)
+4. ✅ **Seiberg-Witten Theory, Part 1 - Edward Witten**. Witten, Edward, 2017. _YouTube (Institute for Advanced Study)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=EC1SvnjYWsA)
    Edward Witten lectures on the 1994 exact solution of N=2 gauge theory via electric-magnetic duality.
 
 ---

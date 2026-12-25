@@ -38,7 +38,7 @@ Predicted by a 22-year-old Josephson in 1962 (Nobel 1973), the effect gives the 
 
 ## SHOULD read/watch
 
-1. **Superconductivity, Superfluids and Condensates**. Annett, James F., 2004. _Oxford University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780198507567) · ISBN [9780198507567](https://openlibrary.org/isbn/9780198507567)
+1. ✅ **Superconductivity, Superfluids and Condensates**. Annett, James F., 2004. _Oxford University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780198507567) · ISBN [9780198507567](https://openlibrary.org/isbn/9780198507567)
    An approachable undergraduate-level book unifying superfluid helium, Bose-Einstein condensates and superconductors.
 2. ✅ **The Nobel Prize in Physics 2025 (Clarke, Devoret, Martinis)**. Nobel Committee for Physics, 2025. _NobelPrize.org_. `popular · encyclopedia · learning`. [link](https://www.nobelprize.org/prizes/physics/2025/summary/)
    Prize page explaining the discovery of macroscopic quantum tunnelling and energy quantization in an electric circuit, the root of superconducting quantum computers.

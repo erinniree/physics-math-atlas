@@ -47,7 +47,7 @@ These views, heirs to parts of the Copenhagen tradition and strengthened by quan
    Survey of QBism and related pragmatist readings of the quantum state.
 4. **Relational Quantum Mechanics**. Laudisa, Federico; Rovelli, Carlo, 2025. _Stanford Encyclopedia of Philosophy_. `grad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/qm-relational/)
    Overview of Rovelli's relational interpretation and its critics.
-5. **Consistent histories and the interpretation of quantum mechanics**. Griffiths, Robert B., 1984. _Journal of Statistical Physics 36, 219-272_. `research · paper · origin`. [DOI 10.1007/bf01015734](https://doi.org/10.1007/bf01015734)
+5. ✅ **Consistent histories and the interpretation of quantum mechanics**. Griffiths, Robert B., 1984. _Journal of Statistical Physics 36, 219-272_. `research · paper · origin`. [DOI 10.1007/bf01015734](https://doi.org/10.1007/bf01015734)
    Introduces the consistent-histories approach: quantum mechanics assigns probabilities to whole sequences of events, provided the alternatives do not interfere. Developed further by Omnès and by Gell-Mann and Hartle for quantum cosmology.
 
 ---

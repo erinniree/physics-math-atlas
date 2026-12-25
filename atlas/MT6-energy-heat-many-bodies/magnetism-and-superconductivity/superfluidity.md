@@ -37,7 +37,7 @@ Kapitza and Allen-Misener's 1938 discovery and Landau's explanation (phonons and
    Shows that helium-4 below 2.17 K flows with essentially no viscosity, coining the word 'superfluid' (Nobel 1978). Published back to back with Allen and Misener.
 2. ✅ **Theory of the Superfluidity of Helium II**. Landau, Lev D., 1941. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.60.356](https://doi.org/10.1103/physrev.60.356)
    Explains superfluidity through 'elementary excitations' (phonons and rotons) and the two-fluid model, introducing the quasiparticle way of thinking that dominates condensed matter (Nobel 1962).
-3. **Superconductivity, Superfluids and Condensates**. Annett, James F., 2004. _Oxford University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780198507567) · ISBN [9780198507567](https://openlibrary.org/isbn/9780198507567)
+3. ✅ **Superconductivity, Superfluids and Condensates**. Annett, James F., 2004. _Oxford University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780198507567) · ISBN [9780198507567](https://openlibrary.org/isbn/9780198507567)
    An approachable undergraduate-level book unifying superfluid helium, Bose-Einstein condensates and superconductors.
 
 ## SHOULD read/watch

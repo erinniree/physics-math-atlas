@@ -51,7 +51,7 @@ It put Boltzmann's ergodic hypothesis, the bridge between mechanics and statisti
    The comprehensive graduate reference on modern dynamics: hyperbolicity, entropy, ergodic theory, Hamiltonian systems and low-dimensional dynamics.
 4. **Introduction to Dynamical Systems**. Brin, Michael; Stuck, Garrett, 2002. _Cambridge University Press_. `undergrad · textbook · textbook`
    A clear advanced-undergraduate text covering hyperbolic dynamics and structural stability, Birkhoff and von Neumann ergodic theorems, Kolmogorov-Sinai entropy and examples from geodesic and homogeneous flows.
-5. **Invitation to Ergodic Theory**. Silva, César E., 2008. _American Mathematical Society (Student Mathematical Library 42)_. `undergrad · textbook · textbook`
+5. ✅ **Invitation to Ergodic Theory**. Silva, César E., 2008. _American Mathematical Society (Student Mathematical Library 42)_. `undergrad · textbook · textbook`
    An undergraduate introduction to measure-preserving maps, recurrence and the ergodic theorems, with many concrete examples.
 6. **Recurrence in Ergodic Theory and Combinatorial Number Theory**. Furstenberg, Hillel, 1981. _Princeton University Press_. `grad · textbook · textbook`
    Furstenberg's own lectures turning Szemerédi's theorem into a statement about recurrence in dynamical systems and proving it by ergodic theory.

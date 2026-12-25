@@ -92,7 +92,7 @@ Grown from solving simultaneous equations (Chinese 'fangcheng' method, Gauss eli
 
 ## SHOULD read/watch
 
-1. **Finite-Dimensional Vector Spaces**. Halmos, Paul R., 1942. _Princeton University Press (2nd ed. Van Nostrand 1958; Springer UTM)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL2776846W) · ISBN [9780387900933](https://openlibrary.org/isbn/9780387900933)
+1. ✅ **Finite-Dimensional Vector Spaces**. Halmos, Paul R., 1942. _Princeton University Press (2nd ed. Van Nostrand 1958; Springer UTM)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL2776846W) · ISBN [9780387900933](https://openlibrary.org/isbn/9780387900933)
    Halmos's classic, written in the spirit of von Neumann's operator theory, taught linear algebra abstractly in a way that prepares for infinite-dimensional (Hilbert space) methods.
 2. **Algebra**. Artin, Michael, 1991. _Prentice Hall / Pearson (2nd ed. 2010)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL19825343W) · ISBN [9780132413770](https://openlibrary.org/isbn/9780132413770)
    The MIT undergraduate algebra text: starts from matrices and symmetry and builds groups, rings and fields with concrete geometric examples. Basis of MIT 18.701/18.702 and Gross's Harvard lectures.
@@ -102,7 +102,7 @@ Grown from solving simultaneous equations (Chinese 'fangcheng' method, Gauss eli
    Self-study version of 18.06 with Strang's lectures plus short recitation videos and worked problems.
 5. **A History of Abstract Algebra**. Kleiner, Israel, 2007. _Birkhäuser_. `undergrad · survey · survey`. [link](https://openlibrary.org/works/OL19505518W) · ISBN [9780817646851](https://openlibrary.org/isbn/9780817646851)
    A short, readable history of how equations, number theory and geometry turned into groups, rings, fields and linear algebra; the best single map of this sub-domain's story.
-6. **Galois Theory (Notre Dame Mathematical Lectures 2)**. Artin, Emil, 1942. _University of Notre Dame (Dover reprint)_. `undergrad · textbook · milestone`. [link](https://openlibrary.org/works/OL1207126W) · ISBN [9780486623429](https://openlibrary.org/isbn/9780486623429)
+6. ✅ **Galois Theory (Notre Dame Mathematical Lectures 2)**. Artin, Emil, 1942. _University of Notre Dame (Dover reprint)_. `undergrad · textbook · milestone`. [link](https://openlibrary.org/works/OL1207126W) · ISBN [9780486623429](https://openlibrary.org/isbn/9780486623429)
    Artin's 80-page lectures recast Galois theory through linear algebra and field automorphisms; this is the form taught almost everywhere today.
 7. ✅ **18.701 Algebra I (Fall 2010)**. Artin, Michael, 2010. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/18-701-algebra-i-fall-2010/)
    Michael Artin's undergraduate abstract algebra course on groups, symmetry and linear algebra, following his textbook Algebra.

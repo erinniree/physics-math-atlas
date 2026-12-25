@@ -38,7 +38,7 @@ _Nothing listed yet._
 
 1. ✅ **Who Can Name the Bigger Number?**. Aaronson, Scott, 1999. _scottaaronson.com (essay)_. `popular · popular-book · learning`. [link](https://www.scottaaronson.com/writings/bignumbers.html)
    A famous essay that starts with Archimedes' Sand Reckoner and climbs through exponentials and Ackermann numbers to the Busy Beaver function, which grows faster than anything a computer can calculate.
-2. **Busy Beaver Turing Machines - Computerphile**. Computerphile, 2014. _Computerphile (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=CE8UhcyJS0I)
+2. ✅ **Busy Beaver Turing Machines - Computerphile**. Computerphile, 2014. _Computerphile (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=CE8UhcyJS0I)
    Explains the Busy Beaver game: the most steps a halting Turing machine with n states can take, a function that grows faster than any computable function.
 3. **Busy Beaver: The Hardest Game in Computer Science**. Quanta Magazine, 2025. _Quanta Magazine (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=rmx3FBPzDuk)
    Quanta's video on the collaborative, computer-verified determination of the fifth Busy Beaver number and what it says about the limits of computation.

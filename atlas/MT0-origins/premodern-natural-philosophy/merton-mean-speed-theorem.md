@@ -8,7 +8,7 @@ _Also known as:_ Merton rule, mean speed theorem
 |---|---|---|---|---|
 | theorem | settled | ★☆☆☆☆ | 1335 | Heytesbury, William; Oresme, Nicole |
 
-**Origin work:** Regulae solvendi sophismata (Rules for Solving Sophisms) (Heytesbury, 1335)
+**Origin work:** ⚠️ Regulae solvendi sophismata (Rules for Solving Sophisms) (Heytesbury, 1335)
 
 ## What it is
 
@@ -36,11 +36,11 @@ It is exactly what Galileo needed in 1638 to derive that falling distance grows 
 
 ## SHOULD read/watch
 
-1. **Regulae solvendi sophismata (Rules for Solving Sophisms)**. Heytesbury, William, 1335. _Merton College, Oxford (text and translation in Clagett 1959)_. `research · historical-text · origin`
+1. ⚠️ **Regulae solvendi sophismata (Rules for Solving Sophisms)**. Heytesbury, William, 1335. _Merton College, Oxford (text and translation in Clagett 1959)_. `research · historical-text · origin`
    Contains the Merton rule: a body accelerating uniformly covers the same distance as one moving all the time at its middle speed, three centuries before Galileo used the same result.
 2. **Tractatus de configurationibus qualitatum et motuum (ed. and tr. M. Clagett, Nicole Oresme and the Medieval Geometry of Qualities and Motions, 1968)**. Oresme, Nicole; Clagett, Marshall, 1360. _University of Wisconsin Press, 1968_. `research · historical-text · origin`
    Oresme pictured how a quality or a speed changes by drawing it as a figure over a base line, an early form of graphing; the area of the figure gives distance travelled, giving a geometric proof of the mean speed theorem.
-3. **The History of the Calculus and Its Conceptual Development**. Boyer, Carl B., 1949. _Hafner (Dover reprint 1959)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL33724247W)
+3. ✅ **The History of the Calculus and Its Conceptual Development**. Boyer, Carl B., 1949. _Hafner (Dover reprint 1959)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL33724247W)
    The standard intellectual history of calculus, tracing how the ideas of limit, derivative and integral developed from the Greeks to Weierstrass.
 4. **The Beginnings of Western Science (2nd ed. 2007)**. Lindberg, David C., 1992. _University of Chicago Press_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL3260733W) · ISBN [9780226482316](https://openlibrary.org/isbn/9780226482316)
    The standard introductory history of science from the Greeks to 1450: Aristotle's natural philosophy and logic, Greek geometric astronomy, Islamic science, and the medieval Oxford and Paris work on motion, impetus and the possible rotation of the Earth.

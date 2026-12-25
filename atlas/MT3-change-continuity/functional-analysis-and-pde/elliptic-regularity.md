@@ -44,11 +44,11 @@ This was the key that unlocked nonlinear elliptic and parabolic PDE, including m
 
 ## SHOULD read/watch
 
-1. **A new proof of De Giorgi's theorem concerning the regularity problem for elliptic differential equations**. Moser, Jürgen, 1960. _Communications on Pure and Applied Mathematics 13(3), 457-468_. `research · paper · milestone`. [DOI 10.1002/cpa.3160130308](https://doi.org/10.1002/cpa.3160130308)
+1. ✅ **A new proof of De Giorgi's theorem concerning the regularity problem for elliptic differential equations**. Moser, Jürgen, 1960. _Communications on Pure and Applied Mathematics 13(3), 457-468_. `research · paper · milestone`. [DOI 10.1002/cpa.3160130308](https://doi.org/10.1002/cpa.3160130308)
    Moser's iteration technique gives a new, flexible proof of the De Giorgi-Nash result, plus the Harnack inequality; it became the standard method taught today.
 2. 🔒 **Partial Differential Equations**. Evans, Lawrence C., 1998. _American Mathematical Society (Graduate Studies in Mathematics 19; 2nd ed. 2010)_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0902.35002) · ISBN [9780821807729](https://openlibrary.org/isbn/9780821807729)
    The standard graduate PDE text: explicit formulas for the classic equations, then Sobolev spaces, weak solutions and regularity, nonlinear methods and the calculus of variations.
-3. **Mathematische Probleme (Vortrag, gehalten auf dem internationalen Mathematiker-Congress zu Paris 1900)**. Hilbert, David, 1900. _Nachrichten von der Königlichen Gesellschaft der Wissenschaften zu Göttingen, 253-297_. `grad · paper · milestone`. [link](https://zbmath.org/?q=an%3A31.0068.03)
+3. 🔒 **Mathematische Probleme (Vortrag, gehalten auf dem internationalen Mathematiker-Congress zu Paris 1900)**. Hilbert, David, 1900. _Nachrichten von der Königlichen Gesellschaft der Wissenschaften zu Göttingen, 253-297_. `grad · paper · milestone`. [link](https://zbmath.org/?q=an%3A31.0068.03)
    Hilbert's famous list of 23 problems; numbers 19, 20 and 23 (regularity of variational problems, boundary-value problems, calculus of variations) set the agenda for 20th-century PDE.
 
 ---

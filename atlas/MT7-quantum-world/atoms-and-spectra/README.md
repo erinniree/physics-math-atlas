@@ -106,7 +106,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 |---|---|---|---|---|---|
 | 1 | The Discovery of Subatomic Particles — Weinberg | 1983 | popular | popular-book | [Dalton's atomic theory](atomic-theory-dalton.md), [Discovery of the electron](electron-discovery.md) |
 | 2 | Physics of Atoms and Molecules (2nd edition) — Bransden and Joachain | 2003 | undergrad | textbook | [The quantum atom (atomic structure)](atomic-structure.md), [Pauli exclusion principle and the shell structure of atoms](pauli-exclusion-periodic-table.md), [The quantum chemical bond and molecules](chemical-bond-molecules.md) |
-| 3 | Atomic Physics — Foot | 2005 | undergrad | textbook | [Spectroscopy and spectral lines](spectroscopy.md), [The hydrogen spectrum and the Rydberg formula](hydrogen-spectrum.md), [Zeeman effect](zeeman-effect.md) |
+| 3 | ✅ Atomic Physics — Foot | 2005 | undergrad | textbook | [Spectroscopy and spectral lines](spectroscopy.md), [The hydrogen spectrum and the Rydberg formula](hydrogen-spectrum.md), [Zeeman effect](zeeman-effect.md) |
 | 4 | ✅ [Wechselwirkung neutraler Atome und homoopolare Bindung nach der Quantenmechanik](https://doi.org/10.1007/BF01397394) — Heitler and London | 1927 | grad | paper | [The quantum chemical bond and molecules](chemical-bond-molecules.md) |
 | 5 | ✅ [A New System of Chemical Philosophy](https://archive.org/details/newsystemofchemi01dalt) — Dalton | 1808 | research | historical-text | [Dalton's atomic theory](atomic-theory-dalton.md) |
 | 6 | ✅ [Chemische Analyse durch Spectralbeobachtungen](https://doi.org/10.1002/andp.18601860602) — Kirchhoff and Bunsen | 1860 | research | paper | [Spectroscopy and spectral lines](spectroscopy.md) |

@@ -41,7 +41,7 @@ Grothendieck's schemes (EGA, 1960 onwards) unified algebraic geometry and number
    EGA I introduces schemes: geometric spaces built from any commutative ring, so that number theory and geometry become one subject. The EGA volumes (1960-67) rebuilt algebraic geometry from the ground up.
 2. **Algebraic Geometry (Graduate Texts in Mathematics 52)**. Hartshorne, Robin, 1977. _Springer-Verlag_. `grad · textbook · textbook`. [link](https://link.springer.com/978-0-387-90244-9) · ISBN [9780387902449](https://openlibrary.org/isbn/9780387902449)
    The classic graduate text that made Grothendieck's schemes and sheaf cohomology learnable, followed by curves and surfaces; its appendix outlines the Weil conjectures. Nearly every algebraic geometer of the last 45 years learned from it.
-3. **The Rising Sea: Foundations of Algebraic Geometry**. Vakil, Ravi, 2025. _Princeton University Press (free drafts online since 2010)_. `grad · textbook · textbook`. [link](https://press.princeton.edu/books/hardcover/9780691268668/the-rising-sea) · ISBN [9780691268668](https://openlibrary.org/isbn/9780691268668)
+3. 🔒 **The Rising Sea: Foundations of Algebraic Geometry**. Vakil, Ravi, 2025. _Princeton University Press (free drafts online since 2010)_. `grad · textbook · textbook`. [link](https://press.princeton.edu/books/hardcover/9780691268668/the-rising-sea) · ISBN [9780691268668](https://openlibrary.org/isbn/9780691268668)
    The modern standard path into schemes, starting from category theory and sheaves and reaching cohomology, with many exercises and pictures. Its title quotes Grothendieck's image of a rising sea that dissolves hard problems.
 
 ## SHOULD read/watch

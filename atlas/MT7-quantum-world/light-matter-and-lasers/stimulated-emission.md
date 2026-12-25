@@ -33,7 +33,7 @@ Stimulated emission sat unused for almost 40 years, then became the working prin
 
 1. **Zur Quantentheorie der Strahlung**. Einstein, Albert, 1917. _Physikalische Zeitschrift 18, 121-128_. `research · paper · origin`
    Introduces spontaneous and stimulated emission (the A and B coefficients) and gives the photon momentum; the theoretical root of the laser and of quantum probabilities in emission.
-2. **Atomic Physics**. Foot, Christopher J., 2005. _Oxford University Press (Oxford Master Series)_. `undergrad · textbook · textbook`
+2. ✅ **Atomic Physics**. Foot, Christopher J., 2005. _Oxford University Press (Oxford Master Series)_. `undergrad · textbook · textbook`
    The standard modern undergraduate text: from the hydrogen atom and fine structure through lasers, laser cooling, BEC, atomic clocks and trapped ions. The best single book for this whole sub-domain.
 
 ## SHOULD read/watch

@@ -54,11 +54,11 @@ It is the history of everything: when atoms, stars and galaxies formed. It beat 
 
 ## SHOULD read/watch
 
-1. **Big Bang: The Origin of the Universe**. Singh, Simon, 2004. _Fourth Estate_. `popular · popular-book · learning`. ISBN [9780007162208](https://openlibrary.org/isbn/9780007162208)
+1. ✅ **Big Bang: The Origin of the Universe**. Singh, Simon, 2004. _Fourth Estate_. `popular · popular-book · learning`. ISBN [9780007162208](https://openlibrary.org/isbn/9780007162208)
    Lively, story-driven history of cosmology from the ancient Greeks to COBE, including the Big Bang versus steady-state battle.
 2. **Principles of Physical Cosmology**. Peebles, P. J. E., 1993. _Princeton University Press_. `grad · textbook · textbook`. ISBN [9780691019338](https://openlibrary.org/isbn/9780691019338)
    Peebles's comprehensive text on how the universe evolved from a hot dense state to galaxies, by the theorist who turned cosmology into a precision science.
-3. **Introduction to Cosmology (2nd edition)**. Ryden, Barbara, 2017. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://www.cambridge.org/9781107154834) · ISBN [9781107154834](https://openlibrary.org/isbn/9781107154834)
+3. 🔒 **Introduction to Cosmology (2nd edition)**. Ryden, Barbara, 2017. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://www.cambridge.org/9781107154834) · ISBN [9781107154834](https://openlibrary.org/isbn/9781107154834)
    The friendliest undergraduate cosmology textbook: expansion, the Friedmann equations, dark matter, the microwave background and inflation with only first-year mathematics. Required text for MIT 8.286.
 4. ✅ **Lectures on Cosmology**. Tong, David, 2019. _University of Cambridge, DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/cosmo.html)
    Undergraduate notes on the expanding universe, hot big bang and nucleosynthesis, and structure formation: Jeans instability, inflationary fluctuations, acoustic oscillations and CMB anisotropies.

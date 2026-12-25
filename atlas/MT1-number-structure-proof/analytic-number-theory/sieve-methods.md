@@ -8,7 +8,7 @@ _Also known as:_ sieve of Eratosthenes, Brun sieve, Selberg sieve, large sieve
 |---|---|---|---|---|
 | technique | active-research | ★★★★☆ | 1919 | Eratosthenes; Brun, Viggo; Selberg, Atle; Bombieri, Enrico; Maynard, James |
 
-**Origin work:** La série 1/5 + 1/7 + 1/11 + 1/13 + ... où les dénominateurs sont nombres premiers jumeaux est convergente ou finie (Brun, 1919)
+**Origin work:** ⚠️ La série 1/5 + 1/7 + 1/11 + 1/13 + ... où les dénominateurs sont nombres premiers jumeaux est convergente ou finie (Brun, 1919)
 
 ## What it is
 
@@ -39,7 +39,7 @@ Sieves are the main tool for attacking famous problems such as twin primes and G
 
 ## SHOULD read/watch
 
-1. **La série 1/5 + 1/7 + 1/11 + 1/13 + ... où les dénominateurs sont nombres premiers jumeaux est convergente ou finie**. Brun, Viggo, 1919. _Bulletin des Sciences Mathématiques_. `research · paper · origin`
+1. ⚠️ **La série 1/5 + 1/7 + 1/11 + 1/13 + ... où les dénominateurs sont nombres premiers jumeaux est convergente ou finie**. Brun, Viggo, 1919. _Bulletin des Sciences Mathématiques_. `research · paper · origin`
    Founds modern sieve theory and shows the sum of reciprocals of twin primes converges (Brun's constant), so twin primes are comparatively rare.
 2. ✅ **On the large sieve**. Bombieri, Enrico, 1965. _Mathematika_. `research · paper · milestone`. [DOI 10.1112/s0025579300005313](https://doi.org/10.1112/s0025579300005313)
    Proves the Bombieri-Vinogradov theorem: primes are evenly spread among residue classes 'on average', almost as well as the generalised Riemann hypothesis would give; key input to Zhang and Maynard. Fields 1974.
@@ -49,13 +49,13 @@ Sieves are the main tool for attacking famous problems such as twin primes and G
    The encyclopedic modern graduate reference for analytic number theory: L-functions, sieves, exponential sums, automorphic forms.
 5. ✅ **Primes with restricted digits**. Maynard, James, 2019. _Inventiones mathematicae_. `research · paper · milestone`. [link](https://arxiv.org/abs/1604.01041) · [DOI 10.1007/s00222-019-00865-6](https://doi.org/10.1007/s00222-019-00865-6) · [arXiv:1604.01041](https://arxiv.org/abs/1604.01041)
    Shows there are infinitely many primes with no digit 7 (in base 10): primes are hard to avoid even in very thin sets.
-6. **Unheralded Mathematician Bridges the Prime Gap**. Erica Klarreich, 2013. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/yitang-zhang-proves-landmark-theorem-in-distribution-of-prime-numbers-20130519/)
+6. ✅ **Unheralded Mathematician Bridges the Prime Gap**. Erica Klarreich, 2013. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/yitang-zhang-proves-landmark-theorem-in-distribution-of-prime-numbers-20130519/)
    The popular account of Yitang Zhang's proof that prime gaps stay below 70 million infinitely often, built on refined sieve methods.
 7. **The Little Book of Bigger Primes**. Ribenboim, Paulo, 2004. _Springer (2nd ed.)_. `undergrad · textbook · textbook`
    A compact, readable catalogue of what is known about primes: how many there are, their gaps, twin primes, Goldbach's conjecture, primes of the form n squared plus 1 and the sieve results behind partial answers.
 8. **Additive Number Theory: The Classical Bases**. Nathanson, Melvyn B., 1996. _Springer (Graduate Texts in Mathematics 164)_. `undergrad · textbook · textbook`
    A carefully paced text that proves Waring's problem with the Hardy-Littlewood circle method, Vinogradov's three-primes theorem towards Goldbach and Chen's theorem with sieve methods.
-9. **An Introduction to Sieve Methods and Their Applications**. Cojocaru, Alina Carmen; Murty, M. Ram, 2006. _Cambridge University Press (LMS Student Texts 66)_. `undergrad · textbook · textbook`
+9. ✅ **An Introduction to Sieve Methods and Their Applications**. Cojocaru, Alina Carmen; Murty, M. Ram, 2006. _Cambridge University Press (LMS Student Texts 66)_. `undergrad · textbook · textbook`
    A student text that builds sieve methods from Eratosthenes through Brun and Selberg to the large sieve, with applications to twin primes and other Landau-type problems.
 10. **On the representation of a larger even integer as the sum of a prime and the product of at most two primes**. Chen, Jingrun, 1973. _Scientia Sinica_. `research · paper · milestone`
    Chen's theorem: every large even number is a prime plus a number with at most two prime factors, the closest sieve methods have come to Goldbach.

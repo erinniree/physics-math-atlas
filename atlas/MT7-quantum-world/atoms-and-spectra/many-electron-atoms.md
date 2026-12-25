@@ -42,9 +42,9 @@ The Hartree-Fock idea became the basis of quantum chemistry and of density-funct
    Adds the Pauli principle to Hartree's method, giving the Hartree-Fock method, still the starting point of atomic and molecular calculations.
 2. **The Theory of Atomic Spectra**. Condon, E. U.; Shortley, G. H., 1935. _Cambridge University Press_. `research · textbook · textbook`
    The definitive pre-war treatise applying quantum mechanics to complex atomic spectra.
-3. **Atomic Physics**. Foot, Christopher J., 2005. _Oxford University Press (Oxford Master Series)_. `undergrad · textbook · textbook`
+3. ✅ **Atomic Physics**. Foot, Christopher J., 2005. _Oxford University Press (Oxford Master Series)_. `undergrad · textbook · textbook`
    The standard modern undergraduate text: from the hydrogen atom and fine structure through lasers, laser cooling, BEC, atomic clocks and trapped ions. The best single book for this whole sub-domain.
-4. **Atomic Spectra and Atomic Structure**. Herzberg, Gerhard, 1944. _Dover_. `undergrad · textbook · textbook`
+4. ✅ **Atomic Spectra and Atomic Structure**. Herzberg, Gerhard, 1944. _Dover_. `undergrad · textbook · textbook`
    The short classic introduction to reading atomic spectra, by the later Nobel laureate in molecular spectroscopy.
 
 ---

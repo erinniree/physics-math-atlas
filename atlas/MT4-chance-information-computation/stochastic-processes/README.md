@@ -100,7 +100,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 7 | Brownian Motion and Stochastic Calculus (2nd edition) — Karatzas and Shreve | 1991 | grad | textbook | [Itô calculus (stochastic integration)](ito-calculus.md) |
 | 8 | Scaling and Renormalization in Statistical Physics — Cardy | 1996 | grad | textbook | [Percolation](percolation.md) |
 | 9 | Percolation (2nd edition) — Grimmett | 1999 | grad | textbook | [Percolation](percolation.md) |
-| 10 | Stochastic Differential Equations: An Introduction with Applications (6th edition) — Øksendal | 2003 | grad | textbook | [Itô calculus (stochastic integration)](ito-calculus.md), [Stochastic differential equations](stochastic-differential-equations.md) |
+| 10 | ✅ Stochastic Differential Equations: An Introduction with Applications (6th edition) — Øksendal | 2003 | grad | textbook | [Itô calculus (stochastic integration)](ito-calculus.md), [Stochastic differential equations](stochastic-differential-equations.md) |
 | 11 | Brownian Motion — Mörters and Peres | 2010 | grad | textbook | [Brownian motion (Wiener process)](brownian-motion.md) |
 | 12 | ✅ [Lectures on Kinetic Theory](https://www.damtp.cam.ac.uk/user/tong/kinetic.html) — Tong | 2012 | grad | lecture-notes | [Brownian motion (Wiener process)](brownian-motion.md) |
 | 13 | ✅ [Bayesian Data Analysis (3rd edition)](https://sites.stat.columbia.edu/gelman/book/) — Gelman et al. | 2013 | grad | textbook | [Markov chain Monte Carlo (MCMC)](markov-chain-monte-carlo.md) |

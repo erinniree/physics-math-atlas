@@ -125,7 +125,7 @@ _Also linked, but not yet in the atlas:_ `symmetry`
    Klein proposed that a geometry is defined by its group of symmetries: Euclidean geometry studies what rigid motions preserve, projective geometry what projections preserve, and so on. This organised the zoo of 19th-century geometries into one family and made symmetry groups the central idea of geometry and later of physics.
 25. **Mathematical Thought from Ancient to Modern Times**. Kline, Morris, 1972. _Oxford University Press_. `intro · book · survey`. [link](https://openlibrary.org/works/OL1947921W) · ISBN [9780195061352](https://openlibrary.org/isbn/9780195061352)
    A comprehensive one-author history of mathematics with long chapters on the calculus, series, differential equations, complex functions and the rigorization of analysis.
-26. **Gruppentheorie und ihre Anwendung auf die Quantenmechanik der Atomspektren**. Wigner, Eugene P., 1931. _Vieweg, Braunschweig (English 1959, Academic Press)_. `research · book · origin`
+26. ✅ **Gruppentheorie und ihre Anwendung auf die Quantenmechanik der Atomspektren**. Wigner, Eugene P., 1931. _Vieweg, Braunschweig (English 1959, Academic Press)_. `research · book · origin`
    Wigner's systematic use of group representations to classify atomic states; part of the work honoured by his 1963 Nobel Prize, and the source of Wigner's theorem on symmetries.
 27. ✅ **Fearful Symmetry: The Search for Beauty in Modern Physics**. Zee, Anthony, 1986. _Princeton University Press_. `popular · popular-book · learning`. [DOI 10.1515/9781400874507](https://doi.org/10.1515/9781400874507) · ISBN [9781400874507](https://openlibrary.org/isbn/9781400874507)
    A popular account of how symmetry became the guiding principle of fundamental physics, from relativity to gauge theories and grand unification.
@@ -135,7 +135,7 @@ _Also linked, but not yet in the atlas:_ `symmetry`
    Index of all 3Blue1Brown lessons grouped by topic, including standalone classics on the Fourier transform, the Riemann zeta function, group theory and quantum mechanics.
 30. ✅ **MacTutor History of Mathematics Archive**. O'Connor, John J.; Robertson, Edmund F., 1994. _University of St Andrews_. `intro · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/)
    Free biographies of thousands of mathematicians and histories of topics, the standard first stop for the history of any mathematical idea.
-31. **Concepts of Modern Mathematics**. Stewart, Ian, 1975. _Penguin; later Dover_. `intro · popular-book · learning`. [link](https://archive.org/details/conceptsofmodern0000stew_m2t9) · ISBN [9780140218497](https://openlibrary.org/isbn/9780140218497)
+31. ✅ **Concepts of Modern Mathematics**. Stewart, Ian, 1975. _Penguin; later Dover_. `intro · popular-book · learning`. [link](https://archive.org/details/conceptsofmodern0000stew_m2t9) · ISBN [9780140218497](https://openlibrary.org/isbn/9780140218497)
    A clear introduction for the general reader to the abstract ideas of modern mathematics: sets, groups, topology and axioms.
 32. **Taming the Infinite: The Story of Mathematics from the First Numbers to Chaos Theory**. Stewart, Ian, 2007. _Quercus_. `popular · popular-book · survey`. [link](https://archive.org/details/taminginfinitest0000stew_x7m0) · ISBN [9781847247681](https://openlibrary.org/isbn/9781847247681)
    A brisk popular history of mathematics from Babylonian tablets to chaos theory.

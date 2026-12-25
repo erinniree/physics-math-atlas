@@ -45,7 +45,7 @@ Veselago's 1968 idea was revived by Pendry and Smith around 2000, launching a la
    First engineered material (tiny wire and ring circuits) that behaves as if both its electric and magnetic responses are negative, at microwave frequencies.
 3. ✅ **Metamaterial Electromagnetic Cloak at Microwave Frequencies**. Schurig, David; Mock, J. J.; Justice, B. J. et al., 2006. _Science_. `research · experiment · milestone`. [DOI 10.1126/science.1133628](https://doi.org/10.1126/science.1133628)
    First demonstration of a working (microwave, two-dimensional) cloak built from metamaterials.
-4. **Meta-Materials: Invisibility Cloaks, Superlenses, And Earthquake Protection**. Sabine Hossenfelder, 2022. _YouTube (Sabine Hossenfelder)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=iNugreoNuo0)
+4. ✅ **Meta-Materials: Invisibility Cloaks, Superlenses, And Earthquake Protection**. Sabine Hossenfelder, 2022. _YouTube (Sabine Hossenfelder)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=iNugreoNuo0)
    Popular explanation of engineered materials with negative refraction, superlenses and transformation-optics cloaks.
 
 ---

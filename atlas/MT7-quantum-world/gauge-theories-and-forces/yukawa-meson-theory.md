@@ -41,7 +41,7 @@ This introduced the idea that every force is the exchange of a particle, a centr
 
 1. ✅ **Observations on the Tracks of Slow Mesons in Photographic Emulsions**. Lattes, Cesar M. G.; Muirhead, H.; Occhialini, Giuseppe P. S. et al., 1947. _Nature_. `research · experiment · milestone`. [DOI 10.1038/160453a0](https://doi.org/10.1038/160453a0)
    Photographic emulsions flown at mountain altitude revealed the pion decaying into the muon, identifying Yukawa's predicted nuclear-force carrier.
-2. **Inward Bound: Of Matter and Forces in the Physical World**. Pais, Abraham, 1986. _Oxford University Press_. `undergrad · survey · survey`. [link](https://archive.org/details/inwardboundofmat0000pais) · ISBN [9780198519713](https://openlibrary.org/isbn/9780198519713)
+2. ✅ **Inward Bound: Of Matter and Forces in the Physical World**. Pais, Abraham, 1986. _Oxford University Press_. `undergrad · survey · survey`. [link](https://archive.org/details/inwardboundofmat0000pais) · ISBN [9780198519713](https://openlibrary.org/isbn/9780198519713)
    A physicist-historian's detailed history of subatomic physics from radioactivity to the gauge theories of the 1980s.
 
 ---

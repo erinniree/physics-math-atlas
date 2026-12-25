@@ -36,7 +36,7 @@ It won the 1963 Nobel Prize and is the founding model of computational neuroscie
 
 ## SHOULD read/watch
 
-1. **Impulses and Physiological States in Theoretical Models of Nerve Membrane**. FitzHugh, Richard, 1961. _Biophysical Journal 1_. `research · paper · milestone`. [link](https://doi.org/10.1016/S0006-3495%2861%2986902-6) · [DOI 10.1016/s0006-3495(61)86902-6](https://doi.org/10.1016/s0006-3495%2861%2986902-6)
+1. ✅ **Impulses and Physiological States in Theoretical Models of Nerve Membrane**. FitzHugh, Richard, 1961. _Biophysical Journal 1_. `research · paper · milestone`. [link](https://doi.org/10.1016/S0006-3495%2861%2986902-6) · [DOI 10.1016/s0006-3495(61)86902-6](https://doi.org/10.1016/s0006-3495%2861%2986902-6)
    Reduced the four Hodgkin-Huxley equations to two that can be drawn as a phase portrait, explaining excitability and spiking geometrically (the FitzHugh-Nagumo model).
 2. **Nonlinear Dynamics and Chaos**. Strogatz, Steven H., 1994. _Addison-Wesley / Westview_. `undergrad · textbook · textbook`. ISBN [9780201543445](https://openlibrary.org/isbn/9780201543445)
    The best first textbook on the subject: geometric, picture-driven and full of real applications, from fixed points and bifurcations to the Lorenz equations, the logistic map and fractals, needing only calculus.

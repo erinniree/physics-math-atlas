@@ -36,7 +36,7 @@ Ambjorn, Jurkiewicz and Loll found in 2004 that a large-scale four-dimensional u
 
 1. **Quantum Gravity**. Kiefer, Claus, 2004. _Oxford University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL13630043W) · ISBN [9780199212521](https://openlibrary.org/isbn/9780199212521)
    A balanced survey textbook of all approaches to quantum gravity, strong on quantum cosmology and the problem of time.
-2. **The Digital Quest for Quantum Gravity**. Quanta Magazine, 2023. _YouTube (Quanta Magazine)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=A7NTNkYPr9Q)
+2. ✅ **The Digital Quest for Quantum Gravity**. Quanta Magazine, 2023. _YouTube (Quanta Magazine)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=A7NTNkYPr9Q)
    Quanta video on building spacetime from tiny triangles (causal dynamical triangulations) and seeing a 4D universe emerge.
 3. **Causal Dynamical Triangulations: a Status Report | Renate Loll**. Loll, Renate, 2021. _YouTube (International Society for Quantum Gravity)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=4o7Y_zFKBvQ)
    Renate Loll, a founder of the approach, summarises CDT results.

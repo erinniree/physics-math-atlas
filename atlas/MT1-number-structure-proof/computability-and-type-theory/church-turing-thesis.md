@@ -43,7 +43,7 @@ It lets mathematicians prove that problems are absolutely unsolvable, since all 
    Turing proves that his machines and Church’s lambda calculus compute exactly the same functions, strong evidence that both capture the intuitive notion of computation.
 3. ✅ **General Recursive Functions of Natural Numbers**. Kleene, Stephen C., 1936. _Mathematische Annalen 112_. `research · paper · origin`. [DOI 10.1007/bf01565439](https://doi.org/10.1007/bf01565439)
    Kleene develops the general recursive functions, a third equivalent definition of computability alongside Church’s and Turing’s, including the normal form theorem.
-4. **Introduction to Metamathematics**. Kleene, Stephen C., 1952. _North-Holland / Van Nostrand_. `grad · textbook · textbook`
+4. ✅ **Introduction to Metamathematics**. Kleene, Stephen C., 1952. _North-Holland / Van Nostrand_. `grad · textbook · textbook`
    The classic mid-century synthesis of recursion theory and metamathematics that trained a generation of logicians.
 5. 🔒 **Gödel, Escher, Bach: An Eternal Golden Braid**. Hofstadter, Douglas R., 1979. _Basic Books_. `popular · popular-book · learning`. [link](https://www.pulitzer.org/winners/douglas-r-hofstadter) · ISBN [9780465026562](https://openlibrary.org/isbn/9780465026562)
    Pulitzer-winning exploration of self-reference in Gödel, Escher’s art and Bach’s music, and what it might say about minds. Teaches formal systems through games and dialogues.

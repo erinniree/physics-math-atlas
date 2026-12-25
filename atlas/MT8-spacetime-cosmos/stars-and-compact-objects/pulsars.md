@@ -40,11 +40,11 @@ Pulsars proved neutron stars are real and became the most precise natural clocks
    Discovery of a pulsar orbiting another neutron star; its slowly shrinking orbit later gave the first evidence for gravitational waves (Nobel Prize 1993).
 2. ✅ **A planetary system around the millisecond pulsar PSR1257+12**. Wolszczan, A.; Frail, D. A., 1992. _Nature_. `undergrad · paper · origin`. [DOI 10.1038/355145a0](https://doi.org/10.1038/355145a0)
    The first confirmed planets beyond the Solar System, found orbiting a dead star (a pulsar) by tiny delays in its pulses.
-3. **Neutron Stars: The Most Extreme Objects in the Universe**. PBS Space Time, 2021. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=1Ou1MckZHTA)
+3. ✅ **Neutron Stars: The Most Extreme Objects in the Universe**. PBS Space Time, 2021. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=1Ou1MckZHTA)
    What neutron stars are, how degeneracy pressure holds them up, and how they show up as pulsars.
 4. **Pulsars and Neutron Stars**. ScienceClic English, 2021. _YouTube (ScienceClic English)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=oLoLey75i2k)
    Animated explanation of how a spinning magnetised neutron star becomes a cosmic lighthouse.
-5. **Press release: The 1993 Nobel Prize in Physics (binary pulsar)**. Royal Swedish Academy of Sciences, 1993. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1993/press-release/)
+5. ✅ **Press release: The 1993 Nobel Prize in Physics (binary pulsar)**. Royal Swedish Academy of Sciences, 1993. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1993/press-release/)
    Announces Hulse and Taylor's discovery of a binary pulsar, a natural laboratory whose orbital decay confirmed gravitational waves indirectly.
 6. **Black Holes, White Dwarfs, and Neutron Stars: The Physics of Compact Objects**. Shapiro, Stuart L.; Teukolsky, Saul A., 1983. _Wiley_. `grad · textbook · textbook`. ISBN [9780471873167](https://openlibrary.org/isbn/9780471873167)
    The classic graduate textbook on dead stars: the physics of degenerate matter, white dwarfs, neutron stars, pulsars and black holes.

@@ -43,7 +43,7 @@ _Nothing listed yet._
    Accessible review of how topological ideas from condensed matter were brought to light.
 3. ✅ **Quantal phase factors accompanying adiabatic changes**. Berry, M. V., 1984. _Proceedings of the Royal Society A 392, 45-57_. `research · paper · origin`. [DOI 10.1098/rspa.1984.0023](https://doi.org/10.1098/rspa.1984.0023)
    Shows that a quantum system slowly carried around a loop comes back with an extra 'geometric' phase that depends only on the shape of the loop. The Berry phase links quantum mechanics with geometry and is central to topological materials.
-4. **IAS NTU Discovery Science Seminar | Topological Photonics by Prof Chong Yidong**. Chong, Yidong, 2021. _YouTube (NTU Institute of Advanced Studies)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=Cb6H3zdj6HU)
+4. ✅ **IAS NTU Discovery Science Seminar | Topological Photonics by Prof Chong Yidong**. Chong, Yidong, 2021. _YouTube (NTU Institute of Advanced Studies)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=Cb6H3zdj6HU)
    Seminar for a broad science audience on carrying topological band ideas from electrons to light: robust one-way edge modes.
 5. 🔗 **Photonic Crystals: Molding the Flow of Light (2nd ed.)**. Joannopoulos, John D.; Johnson, Steven G.; Winn, Joshua N. et al., 2008. _Princeton University Press (free online)_. `grad · textbook · textbook`. [link](http://ab-initio.mit.edu/book/)
    The standard, freely available introduction to photonic crystals and band gaps for light.

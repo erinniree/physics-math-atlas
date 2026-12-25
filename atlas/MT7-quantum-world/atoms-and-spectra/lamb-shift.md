@@ -40,7 +40,7 @@ Measuring and explaining the Lamb shift in 1947 forced physicists to tame the in
 
 1. **Quantum Mechanics of One- and Two-Electron Atoms**. Bethe, Hans A.; Salpeter, Edwin E., 1957. _Springer_. `research · textbook · textbook`
    The definitive reference on hydrogen and helium, including relativistic and QED corrections.
-2. **Atomic Physics**. Foot, Christopher J., 2005. _Oxford University Press (Oxford Master Series)_. `undergrad · textbook · textbook`
+2. ✅ **Atomic Physics**. Foot, Christopher J., 2005. _Oxford University Press (Oxford Master Series)_. `undergrad · textbook · textbook`
    The standard modern undergraduate text: from the hydrogen atom and fine structure through lasers, laser cooling, BEC, atomic clocks and trapped ions. The best single book for this whole sub-domain.
 3. ✅ **8.421 Atomic and Optical Physics I (Spring 2014)**. Ketterle, Wolfgang, 2014. _MIT OpenCourseWare_. `grad · course · learning`. [link](https://ocw.mit.edu/courses/8-421-atomic-and-optical-physics-i-spring-2014/)
    Free MIT graduate course by a BEC Nobel laureate: atoms, resonance, fine and hyperfine structure, atom-light interaction.

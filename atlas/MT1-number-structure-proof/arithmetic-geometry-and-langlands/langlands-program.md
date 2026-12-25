@@ -59,7 +59,7 @@ Often called a 'grand unified theory of mathematics', it organises much of moder
    Proves Langlands functoriality for all symmetric powers of classical modular forms, a long-standing special case of the Langlands programme.
 4. ✅ **Automorphic Forms and Representations**. Bump, Daniel, 1997. _Cambridge University Press_. `research · textbook · textbook`. [DOI 10.1017/cbo9780511609572](https://doi.org/10.1017/cbo9780511609572)
    Graduate text that moves from classical modular forms to automorphic representations of GL(2), the language of the Langlands programme.
-5. **Fearless Symmetry: Exposing the Hidden Patterns of Numbers**. Ash, Avner; Gross, Robert, 2006. _Princeton University Press_. `popular · popular-book · learning`. ISBN [9780691124926](https://openlibrary.org/isbn/9780691124926)
+5. ✅ **Fearless Symmetry: Exposing the Hidden Patterns of Numbers**. Ash, Avner; Gross, Robert, 2006. _Princeton University Press_. `popular · popular-book · learning`. ISBN [9780691124926](https://openlibrary.org/isbn/9780691124926)
    Explains Galois groups, representations and reciprocity laws for a general reader, building up to what Wiles proved and the Langlands idea.
 6. **Fourier analysis in number fields and Hecke's zeta-functions (Tate's thesis)**. Tate, John, 1950. _Princeton PhD thesis; printed as Chapter XV of Cassels-Fröhlich, Algebraic Number Theory (1967)_. `research · paper · origin`. ISBN [9780950273426](https://openlibrary.org/isbn/9780950273426)
    Re-derives the analytic properties of zeta and L-functions by harmonic analysis on adeles; the prototype for the automorphic side of Langlands. Tate: Abel Prize 2010.

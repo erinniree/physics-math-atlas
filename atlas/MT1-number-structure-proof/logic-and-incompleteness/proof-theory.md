@@ -47,7 +47,7 @@ Born from Hilbert’s programme, it measures exactly how much each theory can pr
    Gentzen proves that ordinary arithmetic is consistent, using a principle (induction up to the ordinal epsilon-zero) that goes beyond arithmetic itself, just as Gödel said must happen. It started ordinal analysis.
 2. **Proofs and Types**. Girard, Jean-Yves; Lafont, Yves; Taylor, Paul, 1989. _Cambridge University Press_. `grad · textbook · textbook`
    Short graduate text on natural deduction, normalisation, System F and the proofs-as-programs view; freely available from Paul Taylor.
-3. **Introduction to Metamathematics**. Kleene, Stephen C., 1952. _North-Holland / Van Nostrand_. `grad · textbook · textbook`
+3. ✅ **Introduction to Metamathematics**. Kleene, Stephen C., 1952. _North-Holland / Van Nostrand_. `grad · textbook · textbook`
    The classic mid-century synthesis of recursion theory and metamathematics that trained a generation of logicians.
 4. ✅ **Über eine bisher noch nicht benützte Erweiterung des finiten Standpunktes**. Gödel, Kurt, 1958. _Dialectica 12_. `research · paper · origin`. [DOI 10.1111/j.1746-8361.1958.tb01464.x](https://doi.org/10.1111/j.1746-8361.1958.tb01464.x)
    The "Dialectica interpretation": Gödel translates arithmetic into a system of computable functionals, giving a new consistency proof and a tool later used to extract programs and bounds from proofs.

@@ -41,7 +41,7 @@ _Also linked, but not yet in the atlas:_ `complex-numbers`
 
 ## SHOULD read/watch
 
-1. **Mathematics in India**. Plofker, Kim, 2009. _Princeton University Press_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL12710695W) · ISBN [9780691120676](https://openlibrary.org/isbn/9780691120676)
+1. ✅ **Mathematics in India**. Plofker, Kim, 2009. _Princeton University Press_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL12710695W) · ISBN [9780691120676](https://openlibrary.org/isbn/9780691120676)
    The modern scholarly-but-readable account of Indian mathematics from the Vedic period to Kerala, with the sine tables of astronomy, Aryabhata's kuttaka, Brahmagupta's rules for zero and negatives, and the chakravala method for Pell's equation.
 2. ✅ **MacTutor History of Mathematics: A history of zero**. O'Connor, John J.; Robertson, Edmund F., 2000. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/Zero/)
    Traces zero as a placeholder (Babylon, Maya) and as a number (Brahmagupta), and its route through the Islamic world into Europe.

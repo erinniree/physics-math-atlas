@@ -41,7 +41,7 @@ It turned the Einstein-Bohr debate into an experiment and showed that nature is 
    The CHSH inequality: a version of Bell's inequality that can be tested with real, imperfect photon detectors. It is the form used in almost every Bell experiment since.
 3. ✅ **Is the moon there when nobody looks? Reality and the quantum theory**. Mermin, N. David, 1985. _Physics Today 38(4), 38-47_. `intro · paper · learning`. [DOI 10.1063/1.880968](https://doi.org/10.1063/1.880968)
    A famous, almost formula-free explanation of Bell's theorem with a simple imaginary device, accessible to anyone who can count; a classic of science writing.
-4. **Bell's Theorem: The Quantum Venn Diagram Paradox**. MinutePhysics; Sanderson, Grant, 2017. _MinutePhysics (YouTube), featuring 3Blue1Brown_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=zcqZHYo7ONs)
+4. ✅ **Bell's Theorem: The Quantum Venn Diagram Paradox**. MinutePhysics; Sanderson, Grant, 2017. _MinutePhysics (YouTube), featuring 3Blue1Brown_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=zcqZHYo7ONs)
    An 18-minute animated explanation of Bell's theorem with polarising filters and Venn diagrams, showing why no 'hidden instruction set' can explain the experimental results.
 
 ## SHOULD read/watch
@@ -58,7 +58,7 @@ It turned the Einstein-Bohr debate into an experiment and showed that nature is 
    History of the fight over what quantum mechanics means, from Bohr and Einstein to Bell, Bohm and Everett, critical of the Copenhagen orthodoxy.
 6. ✅ **Quantum cryptography based on Bell's theorem**. Ekert, Artur K., 1991. _Physical Review Letters 67(6), 661-663_. `research · paper · origin`. [DOI 10.1103/physrevlett.67.661](https://doi.org/10.1103/physrevlett.67.661)
    E91: uses entangled pairs and a Bell test to distribute keys, tying the security of cryptography to the violation of Bell inequalities; the root of device-independent cryptography.
-7. **Quantum Theory: Concepts and Methods**. Peres, Asher, 1993. _Kluwer Academic_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an:0820.00011)
+7. 🔒 **Quantum Theory: Concepts and Methods**. Peres, Asher, 1993. _Kluwer Academic_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an:0820.00011)
    A foundations-oriented textbook by a co-inventor of teleportation; the best single text on Bell, Kochen-Specker and measurement as operational tools.
 8. **Nonlocality for two particles without inequalities for almost all entangled states**. Hardy, Lucien, 1993. _Physical Review Letters 71(11), 1665-1668_. `research · paper · milestone`. [DOI 10.1103/physrevlett.71.1665](https://doi.org/10.1103/physrevlett.71.1665)
    Hardy's paradox: a simple logical (not statistical) contradiction between quantum mechanics and local realism with just two particles.

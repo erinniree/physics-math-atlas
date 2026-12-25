@@ -50,11 +50,11 @@ Mott's idea (1937-1949) and Hubbard's 1963 model opened the study of 'strongly c
    Advanced field-theory treatment of strongly correlated systems, spin liquids and quantum Hall physics.
 4. ✅ **Correlated insulator behaviour at half-filling in magic-angle graphene superlattices**. Cao, Yuan; Fatemi, Valla; Demir, Ahmet et al., 2018. _Nature_. `research · paper · milestone`. [DOI 10.1038/nature26154](https://doi.org/10.1038/nature26154)
    Companion paper: the same device becomes an insulator caused by electron repulsion, echoing the copper-oxide high-Tc materials.
-5. **Press release: The 1977 Nobel Prize in Physics (Anderson, Mott, van Vleck)**. Royal Swedish Academy of Sciences, 1977. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1977/press-release/)
+5. ✅ **Press release: The 1977 Nobel Prize in Physics (Anderson, Mott, van Vleck)**. Royal Swedish Academy of Sciences, 1977. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1977/press-release/)
    Announces the prize for the electronic structure of magnetic and disordered systems: Anderson localization and Mott insulators.
-6. **Quantum Simulation using Ultracold Atoms in Optical Lattices - Immanuel Bloch**. Bloch, Immanuel, 2022. _YouTube (Università di Corsica Pasquale Paoli)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=WghKV3hRZbU)
+6. ✅ **Quantum Simulation using Ultracold Atoms in Optical Lattices - Immanuel Bloch**. Bloch, Immanuel, 2022. _YouTube (Università di Corsica Pasquale Paoli)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=WghKV3hRZbU)
    Lecture by Immanuel Bloch on atoms in crystals of light as quantum simulators, from the superfluid-Mott insulator transition to quantum gas microscopes.
-7. **Introduction to Correlated Materials. Lecture 2: The Mott-Hubbard Band Structure**. Spaldin, Nicola, 2020. _YouTube (Nicola Spaldin)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=X24TofviZm4)
+7. ✅ **Introduction to Correlated Materials. Lecture 2: The Mott-Hubbard Band Structure**. Spaldin, Nicola, 2020. _YouTube (Nicola Spaldin)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=X24TofviZm4)
    Nicola Spaldin explains why strong electron repulsion turns some would-be metals into Mott insulators, using the Hubbard model.
 
 <details><summary>Also worth a look (COULD)</summary>

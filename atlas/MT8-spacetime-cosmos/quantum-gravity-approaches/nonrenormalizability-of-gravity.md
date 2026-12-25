@@ -41,9 +41,9 @@ This is why gravity cannot simply be quantized like electromagnetism and why new
 
 1. ✅ **The ultraviolet behavior of Einstein gravity**. Goroff, Marc; Sagnotti, Augusto, 1986. _Nuclear Physics B_. `research · paper · milestone`. [link](https://doi.org/10.1016/0550-3213%2886%2990193-8) · [DOI 10.1016/0550-3213(86)90193-8](https://doi.org/10.1016/0550-3213%2886%2990193-8)
    Proves by a heroic two-loop calculation that ordinary quantized general relativity produces infinities that cannot be removed: gravity is non-renormalizable.
-2. **Asymptotically Safe Gravity! with Aaron Held**. Held, Aaron, 2023. _YouTube (International Society for Quantum Gravity)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=iybnJPJm1A4)
+2. ✅ **Asymptotically Safe Gravity! with Aaron Held**. Held, Aaron, 2023. _YouTube (International Society for Quantum Gravity)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=iybnJPJm1A4)
    Introductory talk on Weinberg's idea that gravity could be a well-defined quantum field theory at a high-energy fixed point despite being non-renormalizable.
-3. **Why Quantum Gravity Doesn't Work**. Physics Explained, 2025. _YouTube (Physics Explained)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=yTEPm5d6mrI)
+3. ✅ **Why Quantum Gravity Doesn't Work**. Physics Explained, 2025. _YouTube (Physics Explained)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=yTEPm5d6mrI)
    Step-by-step explanation of why naively quantising general relativity gives uncontrollable infinities (non-renormalizability).
 
 ---

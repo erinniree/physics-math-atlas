@@ -88,7 +88,7 @@ Created by Cantor to understand infinity, set theory became the common language 
    Frederic Schuller's celebrated course building the mathematics of physics from logic and sets up to manifolds, Lie groups and fibre bundles, with complete precision.
 17. 🔗 **The Map of Mathematics / The Map of Physics**. Walliman, Dominic, 2017. _Domain of Science (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/@DomainofScience)
    Dominic Walliman's short animated maps showing how all branches of mathematics and physics fit together: exactly the big-picture view this atlas aims at.
-18. **The Mathematical Experience**. Davis, Philip J.; Hersh, Reuben, 1981. _Birkhauser_. `popular · popular-book · learning`. [link](https://archive.org/details/mathematicalexpe00davi) · ISBN [9780395321317](https://openlibrary.org/isbn/9780395321317)
+18. ✅ **The Mathematical Experience**. Davis, Philip J.; Hersh, Reuben, 1981. _Birkhauser_. `popular · popular-book · learning`. [link](https://archive.org/details/mathematicalexpe00davi) · ISBN [9780395321317](https://openlibrary.org/isbn/9780395321317)
    Award-winning essays on the nature, history and philosophy of mathematics: what proof is, why mathematics feels discovered, and how mathematicians work.
 19. ✅ **Stanford Encyclopedia of Philosophy**. Zalta, Edward N., 1995. _Stanford University_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/)
    Peer-reviewed, free encyclopedia whose entries on the foundations of mathematics and the philosophy of physics are the best careful summaries of contested ideas.
@@ -96,9 +96,9 @@ Created by Cantor to understand infinity, set theory became the common language 
    The standard free survey of logicism, formalism, intuitionism, platonism, structuralism and the applicability of mathematics.
 21. **Book of Proof**. Hammack, Richard, 2009. _Virginia Commonwealth University (free online)_. `intro · textbook · learning`. [link](https://www.people.vcu.edu/~rhammack/BookOfProof/)
    A free, gentle introduction to sets, logic and proof techniques, an alternative to Velleman.
-22. **Concepts of Modern Mathematics**. Stewart, Ian, 1975. _Penguin; later Dover_. `intro · popular-book · learning`. [link](https://archive.org/details/conceptsofmodern0000stew_m2t9) · ISBN [9780140218497](https://openlibrary.org/isbn/9780140218497)
+22. ✅ **Concepts of Modern Mathematics**. Stewart, Ian, 1975. _Penguin; later Dover_. `intro · popular-book · learning`. [link](https://archive.org/details/conceptsofmodern0000stew_m2t9) · ISBN [9780140218497](https://openlibrary.org/isbn/9780140218497)
    A clear introduction for the general reader to the abstract ideas of modern mathematics: sets, groups, topology and axioms.
-23. **Mathematics: The Loss of Certainty**. Kline, Morris, 1980. _Oxford University Press_. `popular · popular-book · critique`. [link](https://archive.org/details/mathematicslosso0000klin_z0t5) · ISBN [9780195027549](https://openlibrary.org/isbn/9780195027549)
+23. ✅ **Mathematics: The Loss of Certainty**. Kline, Morris, 1980. _Oxford University Press_. `popular · popular-book · critique`. [link](https://archive.org/details/mathematicslosso0000klin_z0t5) · ISBN [9780195027549](https://openlibrary.org/isbn/9780195027549)
    How non-Euclidean geometry, the paradoxes of set theory and Godel's theorems destroyed the belief that mathematics is absolutely certain.
 
 <details><summary>Also worth a look (COULD)</summary>

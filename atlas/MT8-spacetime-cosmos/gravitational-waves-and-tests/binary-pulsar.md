@@ -53,13 +53,13 @@ This was the first evidence that gravitational waves exist (Nobel Prize 1993) an
    Explains gravity as astronomers actually use it: Newton plus successive relativistic corrections, leading to tests and gravitational-wave sources.
 7. ✅ **The Gravitational Equations and the Problem of Motion**. Einstein, A.; Infeld, L.; Hoffmann, B., 1938. _Annals of Mathematics 39, 65-100_. `research · paper · origin`. [DOI 10.2307/1968714](https://doi.org/10.2307/1968714)
    Shows that the motion of bodies follows from the field equations themselves and derives the first post-Newtonian corrections for orbiting bodies.
-8. **The Nobel Prize in Physics 2017 - Popular Science Background: Cosmic chirps**. Royal Swedish Academy of Sciences, 2017. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2017/popular-information/)
+8. ✅ **The Nobel Prize in Physics 2017 - Popular Science Background: Cosmic chirps**. Royal Swedish Academy of Sciences, 2017. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2017/popular-information/)
    Explains LIGO's first detection of merging black holes, the decades of work behind it, and the computed waveforms used to recognise signals.
 9. **The Perfect Theory: A Century of Geniuses and the Battle over General Relativity**. Ferreira, Pedro G., 2014. _Houghton Mifflin Harcourt_. `popular · popular-book · learning`
    A lively history of general relativity from Einstein and Hilbert to Kerr, binary pulsars, numerical relativity and gravitational-wave hunting.
-10. **Exploring Binary Pulsars - Hulse/Taylor**. Anton Petrov, 2017. _YouTube (Anton Petrov)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=Z2xosx2KF0E)
+10. ✅ **Exploring Binary Pulsars - Hulse/Taylor**. Anton Petrov, 2017. _YouTube (Anton Petrov)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=Z2xosx2KF0E)
    Popular explanation of the Hulse-Taylor pulsar whose shrinking orbit matched general relativity's prediction of gravitational-wave losses.
-11. **Press release: The 1993 Nobel Prize in Physics (binary pulsar)**. Royal Swedish Academy of Sciences, 1993. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1993/press-release/)
+11. ✅ **Press release: The 1993 Nobel Prize in Physics (binary pulsar)**. Royal Swedish Academy of Sciences, 1993. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1993/press-release/)
    Announces Hulse and Taylor's discovery of a binary pulsar, a natural laboratory whose orbital decay confirmed gravitational waves indirectly.
 12. ✅ **Gravitational Waves, Volume 1: Theory and Experiments**. Maggiore, Michele, 2008. _Oxford University Press_. `grad · textbook · textbook`. [DOI 10.1093/acprof:oso/9780198570745.001.0001](https://doi.org/10.1093/acprof:oso/9780198570745.001.0001)
    The standard graduate text on gravitational waves: how they are produced, propagate and are detected.

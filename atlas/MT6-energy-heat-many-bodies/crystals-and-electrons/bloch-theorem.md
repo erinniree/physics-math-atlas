@@ -41,7 +41,7 @@ Bloch's 1928 result solved the mystery of why electrons in metals travel so far 
 
 1. ✅ **Topics in Quantum Mechanics (Applications of Quantum Mechanics)**. Tong, David, 2017. _University of Cambridge (DAMTP)_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/aqm.html)
    Free undergraduate notes whose chapter on band structure is one of the clearest introductions to electrons in a lattice.
-2. **The Oxford Solid State Basics**. Simon, Steven H., 2013. _Oxford University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780199680764) · ISBN [9780199680764](https://openlibrary.org/isbn/9780199680764)
+2. ✅ **The Oxford Solid State Basics**. Simon, Steven H., 2013. _Oxford University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780199680764) · ISBN [9780199680764](https://openlibrary.org/isbn/9780199680764)
    A short, friendly modern introduction to solid state physics, born from Oxford lectures; the best first book for a newcomer.
 3. ✅ **The Structure of Electronic Excitation Levels in Insulating Crystals**. Wannier, Gregory H., 1937. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.52.191](https://doi.org/10.1103/physrev.52.191)
    Introduces Wannier functions (localized versions of Bloch waves) and excitons, tools still central to band theory and its topology.

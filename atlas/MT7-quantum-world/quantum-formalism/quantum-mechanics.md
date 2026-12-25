@@ -113,7 +113,7 @@ _Also linked, but not yet in the atlas:_ `complex-numbers`
    The most widely used first course in quantum mechanics: clear, friendly, problem-driven, from the Schrödinger equation through spin, identical particles and approximation methods, ending with a short afterword on Bell and interpretation.
 5. 🔒 **The Feynman Lectures on Physics, Vol. III: Quantum Mechanics**. Feynman, Richard P.; Leighton, Robert B.; Sands, Matthew, 1965. _Addison-Wesley; free online edition Caltech_. `undergrad · textbook · learning`. [link](https://www.feynmanlectures.caltech.edu/III_toc.html)
    Feynman starts with the double-slit experiment ('the only mystery') and builds quantum mechanics from amplitudes and two-state systems. Free online, a uniquely insightful introduction.
-6. **Quantum Mechanics: The Theoretical Minimum**. Susskind, Leonard; Friedman, Art, 2014. _Basic Books_. `intro · popular-book · learning`. [link](https://zbmath.org/?q=an:1327.81003) · ISBN [9780465036677](https://openlibrary.org/isbn/9780465036677)
+6. 🔒 **Quantum Mechanics: The Theoretical Minimum**. Susskind, Leonard; Friedman, Art, 2014. _Basic Books_. `intro · popular-book · learning`. [link](https://zbmath.org/?q=an:1327.81003) · ISBN [9780465036677](https://openlibrary.org/isbn/9780465036677)
    For adults who want the real thing with only basic maths: states, operators, spin, entanglement, taught step by step; with matching free Stanford video lectures.
 
 ## SHOULD read/watch
@@ -124,7 +124,7 @@ _Also linked, but not yet in the atlas:_ `complex-numbers`
    Self-contained advanced undergraduate text with an excellent opening chapter on the linear algebra of Hilbert spaces and a strong treatment of path integrals.
 3. **Quantum Mechanics (2 vols; 2nd ed. 3 vols 2019-2020)**. Cohen-Tannoudji, Claude; Diu, Bernard; Laloë, Franck, 1977. _Wiley / Hermann_. `grad · textbook · textbook`
    Exhaustive, carefully structured reference textbook with many worked complements, by a future Nobel laureate.
-4. **Quantum Mechanics: Non-Relativistic Theory (Course of Theoretical Physics, Vol. 3)**. Landau, Lev D.; Lifshitz, Evgeny M., 1958. _Pergamon Press_. `grad · textbook · textbook`. [link](https://archive.org/details/quantummechanics0000land_c4s3)
+4. 🔗 **Quantum Mechanics: Non-Relativistic Theory (Course of Theoretical Physics, Vol. 3)**. Landau, Lev D.; Lifshitz, Evgeny M., 1958. _Pergamon Press_. `grad · textbook · textbook`. [link](https://archive.org/details/quantummechanics0000land_c4s3)
    The classic graduate treatment of non-relativistic quantum mechanics, rich in exactly solved problems on atoms, molecules and scattering.
 5. **Lectures on Quantum Mechanics (2nd ed.)**. Weinberg, Steven, 2015. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an:1335.81005) · ISBN [9781107111660](https://openlibrary.org/isbn/9781107111660)
    A Nobel laureate's graduate course, notable for its historical opening and a frank chapter admitting that no interpretation is fully satisfactory.
@@ -156,7 +156,7 @@ _Also linked, but not yet in the atlas:_ `complex-numbers`
    Planck derives the black-body radiation law by assuming that matter exchanges energy with light only in packets of size h times frequency. This 'act of desperation' introduced Planck's constant and is the birth certificate of quantum theory.
 19. ✅ **Subtle Is the Lord: The Science and the Life of Albert Einstein**. Pais, Abraham, 1982. _Oxford University Press_. `undergrad · survey · survey`. [link](https://archive.org/details/subtleislordscie0000pais) · ISBN [9780198539070](https://openlibrary.org/isbn/9780198539070)
    The definitive scientific biography of Einstein by a physicist who knew him, tracing exactly how special and general relativity were discovered.
-20. **The Conceptual Development of Quantum Mechanics**. Jammer, Max, 1966. _McGraw-Hill_. `grad · survey · survey`. [link](https://archive.org/details/isbn_070322791)
+20. ✅ **The Conceptual Development of Quantum Mechanics**. Jammer, Max, 1966. _McGraw-Hill_. `grad · survey · survey`. [link](https://archive.org/details/isbn_070322791)
    Classic history of how quantum mechanics was built, from Planck to the Copenhagen interpretation.
 21. ✅ **On the constitution of atoms and molecules (Part I)**. Bohr, Niels, 1913. _Philosophical Magazine 26(151), 1-25_. `research · paper · origin`. [DOI 10.1080/14786441308634955](https://doi.org/10.1080/14786441308634955)
    Bohr postulates stable electron orbits and quantum jumps between them, and so explains the hydrogen spectrum. It mixed classical orbits with quantum rules, worked astonishingly well for hydrogen, and launched the 'old quantum theory' (Nobel 1922).
@@ -172,7 +172,7 @@ _Also linked, but not yet in the atlas:_ `complex-numbers`
    In a paper on collisions Born proposes, in a footnote, that the square of the wave function gives the probability of finding a particle. This turned quantum mechanics into a theory of probabilities (Nobel 1954).
 27. ✅ **The quantum theory of the electron**. Dirac, Paul A. M., 1928. _Proceedings of the Royal Society A_. `research · paper · origin`. [DOI 10.1098/rspa.1928.0023](https://doi.org/10.1098/rspa.1928.0023)
    Dirac found a wave equation for the electron that obeys special relativity; electron spin and its magnetic moment fall out automatically. Its puzzling negative-energy solutions forced physicists toward antimatter and, eventually, field theory.
-28. **Gruppentheorie und ihre Anwendung auf die Quantenmechanik der Atomspektren**. Wigner, Eugene P., 1931. _Vieweg, Braunschweig (English 1959, Academic Press)_. `research · book · origin`
+28. ✅ **Gruppentheorie und ihre Anwendung auf die Quantenmechanik der Atomspektren**. Wigner, Eugene P., 1931. _Vieweg, Braunschweig (English 1959, Academic Press)_. `research · book · origin`
    Wigner's systematic use of group representations to classify atomic states; part of the work honoured by his 1963 Nobel Prize, and the source of Wigner's theorem on symmetries.
 29. ✅ **Space-Time Approach to Non-Relativistic Quantum Mechanics**. Feynman, R. P., 1948. _Reviews of Modern Physics 20(2), 367-387_. `research · paper · origin`. [DOI 10.1103/revmodphys.20.367](https://doi.org/10.1103/revmodphys.20.367)
    Feynman reformulates quantum mechanics as a 'sum over histories': a particle takes every possible path at once, each contributing a little wave, and the waves add up. The path integral became the main language of quantum field theory and statistical physics.
@@ -180,7 +180,7 @@ _Also linked, but not yet in the atlas:_ `complex-numbers`
    Einstein proposes that light itself consists of independent energy quanta (later called photons) and uses this to explain the photoelectric effect. It was the work cited for his 1921 Nobel Prize and the first claim that radiation, not just matter, is quantised.
 31. ✅ **The Road to Reality: A Complete Guide to the Laws of the Universe**. Penrose, Roger, 2004. _Jonathan Cape / Knopf_. `intro · popular-book · learning`. [link](https://archive.org/details/roadtorealitycom00penr_0) · ISBN [9780679454434](https://openlibrary.org/isbn/9780679454434)
    Penrose's thousand-page tour of all the mathematics behind modern physics, from numbers to spacetime and quantum theory, ending with his own critical views on string theory. Demanding but unique in scope.
-32. **Reality Is Not What It Seems: The Journey to Quantum Gravity**. Rovelli, Carlo, 2016. _Allen Lane / Riverhead_. `popular · popular-book · learning`. [link](https://archive.org/details/realityisnotwhat0000rove) · ISBN [9780735213920](https://openlibrary.org/isbn/9780735213920)
+32. ✅ **Reality Is Not What It Seems: The Journey to Quantum Gravity**. Rovelli, Carlo, 2016. _Allen Lane / Riverhead_. `popular · popular-book · learning`. [link](https://archive.org/details/realityisnotwhat0000rove) · ISBN [9780735213920](https://openlibrary.org/isbn/9780735213920)
    From Democritus to loop quantum gravity, Rovelli's account of how space and time may be made of quanta.
 33. ✅ **The Making of the Atomic Bomb**. Rhodes, Richard, 1986. _Simon and Schuster_. `popular · survey · survey`. [link](https://archive.org/details/makingofatomicbo0000rhod) · ISBN [9780671441333](https://openlibrary.org/isbn/9780671441333)
    Pulitzer Prize-winning history from Rutherford's nucleus through Chadwick, Hahn-Meitner, Fermi's pile and the Manhattan Project. The best way into nuclear physics for a non-specialist.
@@ -218,7 +218,7 @@ _Also linked, but not yet in the atlas:_ `complex-numbers`
    A popular, carefully sequenced self-study curriculum for physics from high-school mathematics to graduate topics, naming one textbook per step.
 50. ✅ **All Nobel Prizes in Physics**. Nobel Prize Outreach, 1901. _nobelprize.org_. `popular · dataset · survey`. [link](https://www.nobelprize.org/prizes/lists/all-nobel-prizes-in-physics/)
    The list of every physics Nobel with official citations and accessible background essays: a timeline of the discoveries the field regards as decisive.
-51. **Six Easy Pieces: Essentials of Physics Explained by Its Most Brilliant Teacher**. Feynman, Richard P., 1994. _Addison-Wesley_. `popular · popular-book · learning`. [link](https://archive.org/details/B-001-001-233-NLA)
+51. ✅ **Six Easy Pieces: Essentials of Physics Explained by Its Most Brilliant Teacher**. Feynman, Richard P., 1994. _Addison-Wesley_. `popular · popular-book · learning`. [link](https://archive.org/details/B-001-001-233-NLA)
    The six most accessible chapters of the Feynman Lectures, starting with the famous idea that everything is made of atoms.
 52. 🔒 **The Feynman Lectures on Physics, Volume III: Quantum Mechanics**. Feynman, Richard P.; Leighton, Robert B.; Sands, Matthew, 1965. _Addison-Wesley; free online edition, Caltech_. `undergrad · textbook · textbook`. [link](https://www.feynmanlectures.caltech.edu/III_toc.html)
    Quantum mechanics taught from probability amplitudes and two-state systems rather than wave equations, a uniquely physical first look at the quantum world.

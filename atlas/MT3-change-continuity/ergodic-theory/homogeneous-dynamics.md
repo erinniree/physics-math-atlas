@@ -45,7 +45,7 @@ Margulis used it to prove the Oppenheim conjecture, and it powered Fields Medal 
    Proved that the almost-Mathieu operator of quasi-crystal physics has a Cantor-set spectrum, using dynamical methods; cited for Avila's 2014 Fields Medal.
 4. **Introduction to Dynamical Systems**. Brin, Michael; Stuck, Garrett, 2002. _Cambridge University Press_. `undergrad · textbook · textbook`
    A clear advanced-undergraduate text covering hyperbolic dynamics and structural stability, Birkhoff and von Neumann ergodic theorems, Kolmogorov-Sinai entropy and examples from geodesic and homogeneous flows.
-5. **Ratner's Theorems on Unipotent Flows**. Morris, Dave Witte, 2003. _arXiv (University of Chicago Press 2005)_. `grad · textbook · learning`. [link](https://arxiv.org/abs/math/0310402) · [arXiv:math/0310402](https://arxiv.org/abs/math/0310402)
+5. ✅ **Ratner's Theorems on Unipotent Flows**. Morris, Dave Witte, 2003. _arXiv (University of Chicago Press 2005)_. `grad · textbook · learning`. [link](https://arxiv.org/abs/math/0310402) · [arXiv:math/0310402](https://arxiv.org/abs/math/0310402)
    An introduction for non-experts to Ratner's rigidity theorems for flows on homogeneous spaces and their use in number theory, such as the Oppenheim conjecture.
 6. **Gregory Margulis: Kolmogorov-Sinai entropy and homogeneous dynamics**. Margulis, Gregory, 2020. _The Abel Prize (YouTube)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=cuYO5NQieRA)
    An Abel laureate's lecture connecting Kolmogorov-Sinai entropy, which measures how fast a system generates new information, with rigidity in homogeneous dynamics.

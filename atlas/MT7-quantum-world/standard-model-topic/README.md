@@ -89,10 +89,10 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
-| 1 | The Theory of Almost Everything: The Standard Model, the Unsung Triumph of Modern Physics — Oerter | 2006 | popular | popular-book | [The Standard Model of particle physics](standard-model.md) |
+| 1 | ✅ The Theory of Almost Everything: The Standard Model, the Unsung Triumph of Modern Physics — Oerter | 2006 | popular | popular-book | [The Standard Model of particle physics](standard-model.md) |
 | 2 | The Particle at the End of the Universe: How the Hunt for the Higgs Boson Leads Us to the Edge of a New World — Carroll | 2012 | popular | popular-book | [Discovery of the Higgs boson](higgs-boson-discovery.md) |
 | 3 | [Quarks and Leptons: An Introductory Course in Modern Particle Physics](https://openlibrary.org/isbn/9780471887416) — Halzen and Martin | 1984 | undergrad | textbook | [Deep inelastic scattering and partons](deep-inelastic-scattering-partons.md) |
-| 4 | [Inward Bound: Of Matter and Forces in the Physical World](https://archive.org/details/inwardboundofmat0000pais) — Pais | 1986 | undergrad | survey | [The particle zoo and strangeness](particle-zoo-and-strangeness.md) |
+| 4 | ✅ [Inward Bound: Of Matter and Forces in the Physical World](https://archive.org/details/inwardboundofmat0000pais) — Pais | 1986 | undergrad | survey | [The particle zoo and strangeness](particle-zoo-and-strangeness.md) |
 | 5 | ✅ [Introduction to Elementary Particles (2nd revised edition)](https://www.wiley-vch.de/en/areas-interest/natural-sciences/introduction-to-elementary-particles-978-3-527-40601-2) — Griffiths | 2008 | undergrad | textbook | [The particle zoo and strangeness](particle-zoo-and-strangeness.md), [Eightfold way and the quark model](eightfold-way-quark-model.md), [The Standard Model of particle physics](standard-model.md) |
 | 6 | ✅ [Modern Particle Physics](https://www.cambridge.org/core/books/modern-particle-physics/CDFEBC9AE513DA60AA12DE015181A948) — Thomson | 2013 | undergrad | textbook | [The Standard Model of particle physics](standard-model.md) |
 | 7 | ✅ [Search for Neutrinos from the Sun](https://doi.org/10.1103/PhysRevLett.20.1205) — Davis et al. | 1968 | grad | paper | [Neutrino oscillations](neutrino-oscillations.md) |
@@ -103,7 +103,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 12 | ✅ [Nobel Lecture: CP violation and flavor mixing](https://doi.org/10.1103/RevModPhys.81.1019) — Kobayashi | 2009 | grad | survey | [CP violation and the CKM matrix](cp-violation-ckm.md) |
 | 13 | ✅ [Observation of a new boson at a mass of 125 GeV with the CMS experiment at the LHC](https://doi.org/10.1016/j.physletb.2012.08.021) — Collaboration | 2012 | grad | paper | [Discovery of the Higgs boson](higgs-boson-discovery.md) |
 | 14 | ✅ [Observation of a new particle in the search for the Standard Model Higgs boson with the ATLAS detector at the LHC](https://doi.org/10.1016/j.physletb.2012.08.020) — Collaboration | 2012 | grad | paper | [Discovery of the Higgs boson](higgs-boson-discovery.md) |
-| 15 | [Quantum Field Theory and the Standard Model](https://www.cambridge.org/us/9781107034730) — Schwartz | 2014 | grad | textbook | [The Standard Model of particle physics](standard-model.md) |
+| 15 | 🔒 [Quantum Field Theory and the Standard Model](https://www.cambridge.org/us/9781107034730) — Schwartz | 2014 | grad | textbook | [The Standard Model of particle physics](standard-model.md) |
 | 16 | ✅ [Nobel Lecture: Discovery of atmospheric neutrino oscillations](https://doi.org/10.1103/RevModPhys.88.030501) — Kajita | 2016 | grad | survey | [Neutrino oscillations](neutrino-oscillations.md) |
 | 17 | ✅ [Versuch einer Theorie der ?-Strahlen. I](https://doi.org/10.1007/BF01351864) — Fermi | 1934 | research | paper | [The neutrino and its flavours](neutrino-discovery.md) |
 | 18 | ✅ [Evidence for the Existence of New Unstable Elementary Particles](https://doi.org/10.1038/160855a0) — Rochester and Butler | 1947 | research | experiment | [The particle zoo and strangeness](particle-zoo-and-strangeness.md) |

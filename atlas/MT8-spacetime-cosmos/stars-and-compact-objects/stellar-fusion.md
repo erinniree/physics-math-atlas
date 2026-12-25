@@ -40,7 +40,7 @@ It solved the old puzzle of how the Sun can shine for billions of years, which c
 
 1. **Principles of Stellar Evolution and Nucleosynthesis**. Clayton, Donald D., 1983. _University of Chicago Press (orig. McGraw-Hill 1968)_. `grad · textbook · textbook`
    Classic textbook on the nuclear reactions in stars and how they build the elements.
-2. **What is the Chandrasekhar limit for White Dwarf Stars?**. Physics Explained, 2021. _YouTube (Physics Explained)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=oxYbShKkw-4)
+2. ✅ **What is the Chandrasekhar limit for White Dwarf Stars?**. Physics Explained, 2021. _YouTube (Physics Explained)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=oxYbShKkw-4)
    Long, step-by-step derivation of the maximum white-dwarf mass from electron degeneracy pressure and relativity, at first-year maths level.
 3. **The Magic Furnace: The Search for the Origins of Atoms**. Chown, Marcus, 1999. _Jonathan Cape / Oxford University Press_. `popular · popular-book · learning`
    Popular history of how stars were found to burn by nuclear fusion and to forge the elements.

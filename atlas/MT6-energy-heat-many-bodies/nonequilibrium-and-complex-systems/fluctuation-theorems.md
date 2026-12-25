@@ -52,7 +52,7 @@ Discovered 1993-1999, they turned the second law from an inequality into an exac
    Modern review tying Maxwell's demon, Szilard, Landauer and fluctuation theorems into one theory of information as a thermodynamic resource.
 6. ✅ **Equalities and Inequalities: Irreversibility and the Second Law of Thermodynamics at the Nanoscale**. Jarzynski, Christopher, 2011. _Annual Review of Condensed Matter Physics 2, 329_. `grad · survey · survey`. [DOI 10.1146/annurev-conmatphys-062910-140506](https://doi.org/10.1146/annurev-conmatphys-062910-140506)
    Pedagogical review by Jarzynski of how fluctuation theorems refine the second law for microscopic systems.
-7. **Prof Chris Jarzynski - Scaling Down the Laws of Thermodynamics**. Jarzynski, Christopher, 2021. _YouTube (CUPS - Cambridge University Physics Society)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=TKmC5GzxEgk)
+7. ✅ **Prof Chris Jarzynski - Scaling Down the Laws of Thermodynamics**. Jarzynski, Christopher, 2021. _YouTube (CUPS - Cambridge University Physics Society)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=TKmC5GzxEgk)
    Christopher Jarzynski explains how thermodynamics works for tiny fluctuating systems such as molecular machines, including his equality.
 
 ---

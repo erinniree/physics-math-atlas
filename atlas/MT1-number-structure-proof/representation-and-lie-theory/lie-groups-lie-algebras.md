@@ -54,7 +54,7 @@ Sophus Lie (1870s-1888) created them to solve differential equations by symmetry
 
 1. 🔗 **Theorie der Transformationsgruppen (3 vols., 1888-1893)**. Lie, Sophus; Engel, Friedrich, 1888. _Leipzig: Teubner_. `research · historical-text · origin`. [link](https://archive.org/details/theoriedertrans00liegoog)
    Lie's systematic theory of continuous groups of transformations, created to do for differential equations what Galois did for polynomial equations. Its infinitesimal version gives Lie algebras.
-2. **Lie Groups, Lie Algebras, and Representations: An Elementary Introduction**. Hall, Brian C., 2003. _Springer (Graduate Texts in Mathematics 222; 2nd ed. 2015)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL20671601W) · ISBN [9783319134673](https://openlibrary.org/isbn/9783319134673)
+2. ✅ **Lie Groups, Lie Algebras, and Representations: An Elementary Introduction**. Hall, Brian C., 2003. _Springer (Graduate Texts in Mathematics 222; 2nd ed. 2015)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL20671601W) · ISBN [9783319134673](https://openlibrary.org/isbn/9783319134673)
    Approaches Lie theory through matrix groups, so only linear algebra and calculus are needed; good first book on continuous symmetry.
 3. **Naive Lie Theory**. Stillwell, John, 2008. _Springer (Undergraduate Texts in Mathematics)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL890725W) · ISBN [9780387782140](https://openlibrary.org/isbn/9780387782140)
    Introduces Lie groups through matrix groups and quaternions, needing only calculus and linear algebra.

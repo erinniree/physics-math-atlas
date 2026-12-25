@@ -37,7 +37,7 @@ Ion traps (Nobel 1989 Paul and Dehmelt; 2012 Wineland) gave the first control of
    First realistic blueprint for a quantum computer: ions held in an electromagnetic trap, controlled by lasers, with logic gates mediated by their shared vibrations. Trapped ions remain one of the best qubit platforms.
 3. ✅ **Nobel Lecture: Superposition, entanglement, and raising Schrödinger's cat**. Wineland, David J., 2013. _Reviews of Modern Physics_. `undergrad · survey · survey`. [DOI 10.1103/revmodphys.85.1103](https://doi.org/10.1103/revmodphys.85.1103)
    How single trapped ions are cooled, controlled and entangled, leading to quantum logic and ion clocks.
-4. **Atomic Physics**. Foot, Christopher J., 2005. _Oxford University Press (Oxford Master Series)_. `undergrad · textbook · textbook`
+4. ✅ **Atomic Physics**. Foot, Christopher J., 2005. _Oxford University Press (Oxford Master Series)_. `undergrad · textbook · textbook`
    The standard modern undergraduate text: from the hydrogen atom and fine structure through lasers, laser cooling, BEC, atomic clocks and trapped ions. The best single book for this whole sub-domain.
 
 ## SHOULD read/watch

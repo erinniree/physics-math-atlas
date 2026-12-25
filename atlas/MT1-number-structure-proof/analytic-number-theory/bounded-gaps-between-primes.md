@@ -45,17 +45,17 @@ This was the biggest progress on twin primes in history and showed that primes, 
    Develops the circle method for Goldbach-type problems and states the precise Hardy-Littlewood conjectures for how often twin primes and other prime patterns occur.
 4. ✅ **Primes in intervals of bounded length**. Granville, Andrew, 2015. _Bulletin of the American Mathematical Society_. `grad · survey · survey`. [DOI 10.1090/s0273-0979-2015-01480-1](https://doi.org/10.1090/s0273-0979-2015-01480-1)
    Clear expository account of the Zhang, Maynard-Tao and Polymath work on bounded prime gaps and its history.
-5. **Twin Prime Conjecture - Numberphile**. Numberphile, 2017. _Numberphile (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=QKHKD8bRAro)
+5. ✅ **Twin Prime Conjecture - Numberphile**. Numberphile, 2017. _Numberphile (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=QKHKD8bRAro)
    A popular introduction to the twin prime conjecture, that there are infinitely many pairs of primes two apart, and to the progress on bounded gaps between primes.
 6. **Gaps between Primes - Numberphile**. Numberphile, 2013. _Numberphile (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=vkMXdShDdtY)
    A popular explanation of how large and small gaps between consecutive primes behave and what Zhang's bounded-gaps theorem proved.
-7. **Unheralded Mathematician Bridges the Prime Gap**. Erica Klarreich, 2013. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/yitang-zhang-proves-landmark-theorem-in-distribution-of-prime-numbers-20130519/)
+7. ✅ **Unheralded Mathematician Bridges the Prime Gap**. Erica Klarreich, 2013. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/yitang-zhang-proves-landmark-theorem-in-distribution-of-prime-numbers-20130519/)
    The popular account of Yitang Zhang's proof that prime gaps stay below 70 million infinitely often, built on refined sieve methods.
 8. **The Little Book of Bigger Primes**. Ribenboim, Paulo, 2004. _Springer (2nd ed.)_. `undergrad · textbook · textbook`
    A compact, readable catalogue of what is known about primes: how many there are, their gaps, twin primes, Goldbach's conjecture, primes of the form n squared plus 1 and the sieve results behind partial answers.
-9. **An Introduction to Sieve Methods and Their Applications**. Cojocaru, Alina Carmen; Murty, M. Ram, 2006. _Cambridge University Press (LMS Student Texts 66)_. `undergrad · textbook · textbook`
+9. ✅ **An Introduction to Sieve Methods and Their Applications**. Cojocaru, Alina Carmen; Murty, M. Ram, 2006. _Cambridge University Press (LMS Student Texts 66)_. `undergrad · textbook · textbook`
    A student text that builds sieve methods from Eratosthenes through Brun and Selberg to the large sieve, with applications to twin primes and other Landau-type problems.
-10. **La série 1/5 + 1/7 + 1/11 + 1/13 + ... où les dénominateurs sont nombres premiers jumeaux est convergente ou finie**. Brun, Viggo, 1919. _Bulletin des Sciences Mathématiques_. `research · paper · origin`
+10. ⚠️ **La série 1/5 + 1/7 + 1/11 + 1/13 + ... où les dénominateurs sont nombres premiers jumeaux est convergente ou finie**. Brun, Viggo, 1919. _Bulletin des Sciences Mathématiques_. `research · paper · origin`
    Founds modern sieve theory and shows the sum of reciprocals of twin primes converges (Brun's constant), so twin primes are comparatively rare.
 
 ---

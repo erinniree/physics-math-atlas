@@ -74,13 +74,13 @@ _Also linked, but not yet in the atlas:_ `complex-numbers`
    The standard first-year graduate text; famous for opening with the Stern-Gerlach experiment and building everything from states and operators.
 8. **Quantum Mechanics (2 vols; 2nd ed. 3 vols 2019-2020)**. Cohen-Tannoudji, Claude; Diu, Bernard; Laloë, Franck, 1977. _Wiley / Hermann_. `grad · textbook · textbook`
    Exhaustive, carefully structured reference textbook with many worked complements, by a future Nobel laureate.
-9. **Quantum Mechanics: Non-Relativistic Theory (Course of Theoretical Physics, Vol. 3)**. Landau, Lev D.; Lifshitz, Evgeny M., 1958. _Pergamon Press_. `grad · textbook · textbook`. [link](https://archive.org/details/quantummechanics0000land_c4s3)
+9. 🔗 **Quantum Mechanics: Non-Relativistic Theory (Course of Theoretical Physics, Vol. 3)**. Landau, Lev D.; Lifshitz, Evgeny M., 1958. _Pergamon Press_. `grad · textbook · textbook`. [link](https://archive.org/details/quantummechanics0000land_c4s3)
    The classic graduate treatment of non-relativistic quantum mechanics, rich in exactly solved problems on atoms, molecules and scattering.
 10. **Mastering Quantum Mechanics: Essentials, Theory, and Applications**. Zwiebach, Barton, 2022. _MIT Press_. `undergrad · textbook · textbook`
    Textbook version of Zwiebach's celebrated MIT 8.04-8.06 sequence, from foundations to applications.
 11. ✅ **8.04 Quantum Physics I (Spring 2016)**. Zwiebach, Barton, 2016. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/)
    Barton Zwiebach's careful, complete version of MIT's first quantum course with full lecture videos; a second, more systematic pass at the same material.
-12. **In Pursuit of the Unknown: 17 Equations That Changed the World**. Stewart, Ian, 2012. _Basic Books / Profile_. `popular · popular-book · learning`. [link](https://archive.org/details/inpursuitofunkno0000stew) · ISBN [9780465029730](https://openlibrary.org/isbn/9780465029730)
+12. ✅ **In Pursuit of the Unknown: 17 Equations That Changed the World**. Stewart, Ian, 2012. _Basic Books / Profile_. `popular · popular-book · learning`. [link](https://archive.org/details/inpursuitofunkno0000stew) · ISBN [9780465029730](https://openlibrary.org/isbn/9780465029730)
    Seventeen equations, from Pythagoras to Black-Scholes, each explained with its history and its consequences: a compact map of how mathematics shaped physics and society.
 
 ---

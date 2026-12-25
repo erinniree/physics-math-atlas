@@ -41,7 +41,7 @@ Without it, GR might allow spacetime to decay into ever-lower energy states; the
    A short spinor-based proof of the positive energy theorem, inspired by supersymmetry.
 2. ✅ **The Dynamics of General Relativity (republication of the 1962 ADM article)**. Arnowitt, R.; Deser, S.; Misner, C. W., 2008. _General Relativity and Gravitation 40, 1997-2027 (original 1962)_. `research · paper · origin`. [DOI 10.1007/s10714-008-0661-1](https://doi.org/10.1007/s10714-008-0661-1) · [arXiv:gr-qc/0405109](https://arxiv.org/abs/gr-qc/0405109)
    The ADM formalism splits spacetime into space evolving in time and defines total energy of a gravitating system; foundation of numerical relativity and canonical quantum gravity.
-3. **Richard Schoen - Positive Mass Theorem in All Dimensions \[2018\]**. Schoen, Richard, 2018. _YouTube (Graduate Mathematics)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=oAQjN3SwnoQ)
+3. ✅ **Richard Schoen - Positive Mass Theorem in All Dimensions \[2018\]**. Schoen, Richard, 2018. _YouTube (Graduate Mathematics)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=oAQjN3SwnoQ)
    Richard Schoen, co-prover of the 1979 theorem, explains why total mass of an isolated gravitating system cannot be negative.
 
 ---

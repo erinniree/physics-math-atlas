@@ -37,7 +37,7 @@ It is the oldest known geared calculating machine, showing that Greek astronomic
    From Thales and Eudoxus' nested spheres to Aristarchus, Hipparchus and Ptolemy.
 2. **The History and Practice of Ancient Astronomy**. Evans, James, 1998. _Oxford University Press_. `undergrad · textbook · textbook`
    Teaches ancient astronomy by doing it: measuring the Earth, building epicycle and eccentric models of the Sun, Moon and planets, and reading Ptolemy, with hands-on exercises.
-3. **Decoding the Heavens: Solving the Mystery of the World's First Computer**. Marchant, Jo, 2009. _Da Capo Press / William Heinemann_. `popular · popular-book · learning`
+3. ⚠️ **Decoding the Heavens: Solving the Mystery of the World's First Computer**. Marchant, Jo, 2009. _Da Capo Press / William Heinemann_. `popular · popular-book · learning`
    The story of the Antikythera mechanism, a Greek bronze gearwork that modelled the movements of the Sun and Moon and predicted eclipses, and of the century of research that decoded it.
 4. **The machine that changed our understanding of human history - Max G. Levy**. Levy, Max G., 2026. _TED-Ed (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=XNEHP6qFeCs)
    An animated short on what the Antikythera mechanism is, how it was recovered and X-rayed, and what its gears computed.

@@ -8,7 +8,7 @@ _Also known as:_ inapproximability, unique games conjecture, heuristics
 |---|---|---|---|---|
 | framework | active-research | ★★★★☆ | 1974 | Johnson, David; Christofides, Nicos; Goemans, Michel; Williamson, David; Khot, Subhash |
 
-**Origin work:** [The Design of Approximation Algorithms](https://www.designofapproxalgs.com/) (Williamson and Shmoys, 2011)
+**Origin work:** ✅ [The Design of Approximation Algorithms](https://www.designofapproxalgs.com/) (Williamson and Shmoys, 2011)
 
 ## What it is
 
@@ -33,7 +33,7 @@ Starting in the 1970s with Johnson's and Christofides's guarantees, the field tu
 
 ## MUST read/watch
 
-1. **The Design of Approximation Algorithms**. Williamson, David P.; Shmoys, David B., 2011. _Cambridge University Press (free electronic edition)_. `undergrad · textbook · textbook`. [link](https://www.designofapproxalgs.com/)
+1. ✅ **The Design of Approximation Algorithms**. Williamson, David P.; Shmoys, David B., 2011. _Cambridge University Press (free electronic edition)_. `undergrad · textbook · textbook`. [link](https://www.designofapproxalgs.com/)
    The standard textbook, free online, on algorithms that provably find near-optimal answers to NP-hard problems, through greedy methods, linear programming rounding and semidefinite programming.
 2. ✅ **Proof verification and the hardness of approximation problems**. Arora, Sanjeev; Lund, Carsten; Motwani, Rajeev et al., 1998. _Journal of the ACM_. `research · paper · origin`. [DOI 10.1145/278298.278306](https://doi.org/10.1145/278298.278306)
    Completes the PCP theorem: every proof can be rewritten so a checker reading only a few random bits catches any error. As a consequence many optimisation problems cannot even be approximately solved fast unless P equals NP; Gödel Prize 2001.
@@ -46,11 +46,11 @@ Starting in the 1970s with Johnson's and Christofides's guarantees, the field tu
    A concise, classic textbook on approximation algorithms and LP duality.
 3. ✅ **Optimization by Simulated Annealing**. Kirkpatrick, Scott; Gelatt, C. D.; Vecchi, Mario P., 1983. _Science_. `research · paper · origin`. [DOI 10.1126/science.220.4598.671](https://doi.org/10.1126/science.220.4598.671)
    Borrows the physics of slowly cooling metal to search huge combinatorial spaces such as chip layouts and travelling-salesman tours. A bridge between statistical mechanics and optimisation.
-4. **Mathematics and Computation: A Theory Revolutionizing Technology and Science**. Wigderson, Avi, 2019. _Princeton University Press (free draft at author's IAS page)_. `undergrad · textbook · learning`. [link](https://www.math.ias.edu/avi/book)
+4. 🔒 **Mathematics and Computation: A Theory Revolutionizing Technology and Science**. Wigderson, Avi, 2019. _Princeton University Press (free draft at author's IAS page)_. `undergrad · textbook · learning`. [link](https://www.math.ias.edu/avi/book)
    An Abel and Turing laureate's broad, mostly non-technical tour of complexity theory: P vs NP, randomness and pseudorandomness, expanders, interactive and zero-knowledge proofs, and the PCP theorem.
 5. ✅ **Computational Complexity: A Modern Approach**. Arora, Sanjeev; Barak, Boaz, 2009. _Cambridge University Press (free draft online)_. `undergrad · textbook · textbook`. [link](https://theory.cs.princeton.edu/complexity/)
    The standard complexity textbook, with full chapters on interactive proofs, randomized computation and derandomization, expanders and the PCP theorem with hardness of approximation.
-6. **The PCP theorem - Irit Dinur**. Dinur, Irit, 2019. _Institute for Advanced Study (YouTube)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=eIEWMuxt2c8)
+6. ✅ **The PCP theorem - Irit Dinur**. Dinur, Irit, 2019. _Institute for Advanced Study (YouTube)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=eIEWMuxt2c8)
    The author of the combinatorial proof of the PCP theorem explains it: any proof can be rewritten so that checking a few random bits suffices, which is why many problems are hard even to approximate.
 7. **17. Complexity: Approximation Algorithms**. MIT OpenCourseWare, 2016. _MIT OpenCourseWare 6.046J (YouTube)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=MEz1J9wY2iM)
    An MIT algorithms lecture on approximation ratios and simple approximation algorithms for vertex cover and set cover.

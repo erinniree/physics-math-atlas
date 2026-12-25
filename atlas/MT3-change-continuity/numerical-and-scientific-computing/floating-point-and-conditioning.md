@@ -43,7 +43,7 @@ Turing, von Neumann and Wilkinson's analysis of rounding errors is what makes it
 
 1. ✅ **Numerical inverting of matrices of high order**. von Neumann, John; Goldstine, Herman H., 1947. _Bulletin of the American Mathematical Society 53_. `research · paper · origin`. [DOI 10.1090/s0002-9904-1947-08909-6](https://doi.org/10.1090/s0002-9904-1947-08909-6)
    Often called the first paper of modern numerical analysis: a rigorous study of how rounding errors grow when a computer solves large linear systems, introducing ideas behind the condition number.
-2. **Rounding Errors in Algebraic Processes**. Wilkinson, James H., 1963. _Prentice-Hall / HMSO_. `research · book · origin`
+2. ✅ **Rounding Errors in Algebraic Processes**. Wilkinson, James H., 1963. _Prentice-Hall / HMSO_. `research · book · origin`
    Wilkinson's backward error analysis: instead of asking how wrong the answer is, show the computed answer is the exact answer to a slightly changed problem. Turing Award 1970.
 3. ✅ **Accuracy and Stability of Numerical Algorithms**. Higham, Nicholas J., 2002. _SIAM (2nd ed.)_. `grad · textbook · textbook`. [DOI 10.1137/1.9780898718027](https://doi.org/10.1137/1.9780898718027)
    The definitive reference on rounding error: floating point, conditioning, backward stability, and the error analysis of every major algorithm.

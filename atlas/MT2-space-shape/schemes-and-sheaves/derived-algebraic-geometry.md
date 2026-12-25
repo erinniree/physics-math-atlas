@@ -45,7 +45,7 @@ It handles intersections that are not transverse and moduli spaces that are badl
    The standard introduction to derived categories of coherent sheaves, the algebraic side of homological mirror symmetry.
 2. **Proof of the geometric Langlands conjecture (series of papers)**. Gaitsgory, Dennis; Raskin, Sam; et al., 2024. _arXiv preprints_. `research · paper · milestone`
    A nine-author series proving the (unramified, de Rham) geometric Langlands conjecture using derived algebraic geometry; Gaitsgory received the 2025 Breakthrough Prize.
-3. **Derived algebraic geometry**. Toën, Bertrand, 2014. _arXiv (EMS Surveys in Mathematical Sciences)_. `grad · survey · learning`. [link](https://arxiv.org/abs/1401.1044) · [arXiv:1401.1044](https://arxiv.org/abs/1401.1044)
+3. ✅ **Derived algebraic geometry**. Toën, Bertrand, 2014. _arXiv (EMS Surveys in Mathematical Sciences)_. `grad · survey · learning`. [link](https://arxiv.org/abs/1401.1044) · [arXiv:1401.1044](https://arxiv.org/abs/1401.1044)
    A survey for non-specialists of why derived and higher stacks were introduced, to handle intersections and moduli problems that ordinary schemes treat badly.
 
 ---

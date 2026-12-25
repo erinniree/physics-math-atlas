@@ -32,7 +32,7 @@ It is the first general method for linear Diophantine equations, equivalent to t
 
 1. 🔗 **The Aryabhatiya of Aryabhata (tr. W. E. Clark)**. Aryabhata; Clark, Walter Eugene, 499. _University of Chicago Press, 1930_. `undergrad · historical-text · origin`. [link](https://archive.org/details/TheAryabhatiyaOfAryabhata)
    A compact verse treatise of 499 AD covering place-value arithmetic, a table of sines, the kuttaka method for linear indeterminate equations, a good value of pi and a rotating-earth astronomy; the founding text of classical Indian mathematical astronomy.
-2. **Mathematics in India**. Plofker, Kim, 2009. _Princeton University Press_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL12710695W) · ISBN [9780691120676](https://openlibrary.org/isbn/9780691120676)
+2. ✅ **Mathematics in India**. Plofker, Kim, 2009. _Princeton University Press_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL12710695W) · ISBN [9780691120676](https://openlibrary.org/isbn/9780691120676)
    The modern scholarly-but-readable account of Indian mathematics from the Vedic period to Kerala, with the sine tables of astronomy, Aryabhata's kuttaka, Brahmagupta's rules for zero and negatives, and the chakravala method for Pell's equation.
 
 ## SHOULD read/watch

@@ -75,7 +75,7 @@ Von Neumann wrote collapse into the formalism in 1932, but nothing in the theory
    A Nobel laureate's graduate course, notable for its historical opening and a frank chapter admitting that no interpretation is fully satisfactory.
 12. **Philosophical Issues in Quantum Theory**. Myrvold, Wayne, 2022. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/qt-issues/)
    The best single starting point on the measurement problem and the menu of interpretations, written for non-specialists.
-13. **Consistent histories and the interpretation of quantum mechanics**. Griffiths, Robert B., 1984. _Journal of Statistical Physics 36, 219-272_. `research · paper · origin`. [DOI 10.1007/bf01015734](https://doi.org/10.1007/bf01015734)
+13. ✅ **Consistent histories and the interpretation of quantum mechanics**. Griffiths, Robert B., 1984. _Journal of Statistical Physics 36, 219-272_. `research · paper · origin`. [DOI 10.1007/bf01015734](https://doi.org/10.1007/bf01015734)
    Introduces the consistent-histories approach: quantum mechanics assigns probabilities to whole sequences of events, provided the alternatives do not interfere. Developed further by Omnès and by Gell-Mann and Hartle for quantum cosmology.
 14. **Quantum mechanical interaction-free measurements**. Elitzur, Avshalom C.; Vaidman, Lev, 1993. _Foundations of Physics 23(7), 987-997_. `research · paper · origin`. [DOI 10.1007/bf00736012](https://doi.org/10.1007/bf00736012)
    The Elitzur-Vaidman 'bomb tester': interference lets you detect an object without any particle touching it, a striking illustration of counterfactual reasoning in quantum mechanics.
@@ -83,11 +83,11 @@ Von Neumann wrote collapse into the formalism in 1932, but nothing in the theory
    A clear popular case for the many-worlds interpretation and the measurement problem at the heart of quantum mechanics.
 16. ✅ **Quantum Computation and Quantum Information (10th Anniversary Edition)**. Nielsen, Michael A.; Chuang, Isaac L., 2010. _Cambridge University Press (1st ed. 2000)_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511976667](https://doi.org/10.1017/cbo9780511976667) · ISBN [9780511976667](https://openlibrary.org/isbn/9780511976667)
    'Mike and Ike', the standard textbook of the field: qubits, circuits, algorithms, noise, error correction and quantum information theory, all from scratch.
-17. **The Conceptual Development of Quantum Mechanics**. Jammer, Max, 1966. _McGraw-Hill_. `grad · survey · survey`. [link](https://archive.org/details/isbn_070322791)
+17. ✅ **The Conceptual Development of Quantum Mechanics**. Jammer, Max, 1966. _McGraw-Hill_. `grad · survey · survey`. [link](https://archive.org/details/isbn_070322791)
    Classic history of how quantum mechanics was built, from Planck to the Copenhagen interpretation.
 18. ✅ **Der experimentelle Nachweis der Richtungsquantelung im Magnetfeld**. Gerlach, Walther; Stern, Otto, 1922. _Zeitschrift für Physik_. `research · paper · origin`. [DOI 10.1007/bf01326983](https://doi.org/10.1007/bf01326983)
    A beam of silver atoms passing through an uneven magnetic field splits into two separate spots instead of smearing out. This proved that atomic magnetism comes in discrete orientations, later understood as electron spin, and is the textbook picture of quantum measurement.
-19. **Quantum Theory: Concepts and Methods**. Peres, Asher, 1993. _Kluwer Academic_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an:0820.00011)
+19. 🔒 **Quantum Theory: Concepts and Methods**. Peres, Asher, 1993. _Kluwer Academic_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an:0820.00011)
    A foundations-oriented textbook by a co-inventor of teleportation; the best single text on Bell, Kochen-Specker and measurement as operational tools.
 20. **What Is Real? The Unfinished Quest for the Meaning of Quantum Physics**. Becker, Adam, 2018. _Basic Books_. `popular · popular-book · critique`
    History of the fight over what quantum mechanics means, from Bohr and Einstein to Bell, Bohm and Everett, critical of the Copenhagen orthodoxy.

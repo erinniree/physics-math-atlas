@@ -50,7 +50,7 @@ _Also linked, but not yet in the atlas:_ `optimization`
 
 ## SHOULD read/watch
 
-1. **Mathematische Probleme (Vortrag, gehalten auf dem internationalen Mathematiker-Congress zu Paris 1900)**. Hilbert, David, 1900. _Nachrichten von der Königlichen Gesellschaft der Wissenschaften zu Göttingen, 253-297_. `grad · paper · milestone`. [link](https://zbmath.org/?q=an%3A31.0068.03)
+1. 🔒 **Mathematische Probleme (Vortrag, gehalten auf dem internationalen Mathematiker-Congress zu Paris 1900)**. Hilbert, David, 1900. _Nachrichten von der Königlichen Gesellschaft der Wissenschaften zu Göttingen, 253-297_. `grad · paper · milestone`. [link](https://zbmath.org/?q=an%3A31.0068.03)
    Hilbert's famous list of 23 problems; numbers 19, 20 and 23 (regularity of variational problems, boundary-value problems, calculus of variations) set the agenda for 20th-century PDE.
 2. 🔒 **Methoden der mathematischen Physik (English: Methods of Mathematical Physics, 2 vols.)**. Courant, Richard; Hilbert, David, 1924. _Springer, Berlin (vol. II 1937; English Interscience 1953-1962)_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0156.23201)
    'Courant-Hilbert', the great synthesis of Göttingen analysis for physics: eigenvalue problems, integral equations, the calculus of variations and the theory of PDE. It provided the mathematics just as quantum mechanics arrived.

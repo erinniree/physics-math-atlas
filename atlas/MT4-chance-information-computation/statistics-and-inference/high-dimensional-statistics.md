@@ -47,7 +47,7 @@ _Also linked, but not yet in the atlas:_ `optimization`
    Contrasts the classical 'data model' culture with the 'algorithmic' prediction culture of machine learning and urges statisticians to embrace the latter; a much-debated manifesto.
 2. ✅ **Computer Age Statistical Inference: Algorithms, Evidence, and Data Science**. Efron, Bradley; Hastie, Trevor, 2016. _Cambridge University Press_. `grad · textbook · survey`. [link](https://www.cambridge.org/core/books/computer-age-statistical-inference/E32C1911ED937D75CE159BBD21684D37)
    A history-minded tour of how statistics evolved from Fisher and Neyman through the bootstrap, empirical Bayes and false discovery rates to machine learning; explains the big ideas behind each era.
-3. **An Introduction to Statistical Learning**. James, Gareth; Witten, Daniela; Hastie, Trevor et al., 2021. _Springer (free PDF, 2nd ed.)_. `intro · textbook · textbook`. [link](https://www.statlearning.com/)
+3. ✅ **An Introduction to Statistical Learning**. James, Gareth; Witten, Daniela; Hastie, Trevor et al., 2021. _Springer (free PDF, 2nd ed.)_. `intro · textbook · textbook`. [link](https://www.statlearning.com/)
    The standard free introduction to statistical learning: least squares regression, the lasso and ridge for many variables, cross-validation, trees and more, with code.
 
 ---

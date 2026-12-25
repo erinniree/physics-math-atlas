@@ -43,7 +43,7 @@ It shows that the shape (topology) of an equation controls how many fraction sol
    The standard graduate textbook on elliptic curves: geometry, the Mordell-Weil theorem, curves over finite, local and global fields.
 2. **Mordell Conjecture with Gerd Faltings (1986 Fields Medal)**. Tom Rocks Maths, 2024. _Tom Rocks Maths (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=FVULa2yjUe0)
    A conversation with Gerd Faltings about the Mordell conjecture, that curves of genus two or more have only finitely many rational points, which he proved in 1983.
-3. **Ana Caraiani – Diophantine equations, the Mordell conjecture, and how Faltings reshaped arithmetic**. Caraiani, Ana, 2026. _The Abel Prize (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=BXh9i7rBaiY)
+3. ✅ **Ana Caraiani – Diophantine equations, the Mordell conjecture, and how Faltings reshaped arithmetic**. Caraiani, Ana, 2026. _The Abel Prize (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=BXh9i7rBaiY)
    An Abel Prize public lecture explaining Diophantine equations, the Mordell conjecture that curves of genus two or more have only finitely many rational points, and how Faltings proved it.
 
 ---

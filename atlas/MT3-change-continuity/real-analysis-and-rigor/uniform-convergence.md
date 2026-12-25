@@ -36,7 +36,7 @@ Cauchy wrongly claimed in 1821 that any convergent series of continuous function
 
 ## SHOULD read/watch
 
-1. **Understanding Analysis (2nd ed.)**. Abbott, Stephen, 2015. _Springer (Undergraduate Texts in Mathematics)_. `undergrad · textbook · textbook`. [DOI 10.1007/978-1-4939-2712-8](https://doi.org/10.1007/978-1-4939-2712-8) · ISBN [9780387215068](https://openlibrary.org/isbn/9780387215068)
+1. ✅ **Understanding Analysis (2nd ed.)**. Abbott, Stephen, 2015. _Springer (Undergraduate Texts in Mathematics)_. `undergrad · textbook · textbook`. [DOI 10.1007/978-1-4939-2712-8](https://doi.org/10.1007/978-1-4939-2712-8) · ISBN [9780387215068](https://openlibrary.org/isbn/9780387215068)
    The friendliest rigorous introduction to real analysis: each chapter opens with a puzzle (such as rearranged series or nowhere-differentiable functions) that motivates the definitions.
 2. **Analysis I and Analysis II**. Tao, Terence, 2006. _Hindustan Book Agency (later Springer)_. `undergrad · textbook · textbook`. ISBN [9788185931630](https://openlibrary.org/isbn/9788185931630)
    Builds the number systems from scratch (natural numbers, integers, rationals, reals) and then develops analysis carefully; ideal for a reader who wants to see every foundation laid.

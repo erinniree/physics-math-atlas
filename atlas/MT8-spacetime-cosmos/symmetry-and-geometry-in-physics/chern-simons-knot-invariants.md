@@ -40,7 +40,7 @@ Jones found his polynomial in operator algebras; physics explained where it came
 
 1. ✅ **Characteristic Forms and Geometric Invariants**. Chern, Shiing-Shen; Simons, James, 1974. _Annals of Mathematics_. `research · paper · origin`. [DOI 10.2307/1971013](https://doi.org/10.2307/1971013)
    Defines the Chern-Simons form, a geometric quantity measuring twisting in three dimensions. Physicists later made it the basis of a quantum theory that computes knot invariants.
-2. **The Geometry and Physics of Knots**. Atiyah, Michael, 1990. _Cambridge University Press_. `grad · book · learning`. [link](https://archive.org/details/geometryphysicso0000atiy) · ISBN [9780521395212](https://openlibrary.org/isbn/9780521395212)
+2. ✅ **The Geometry and Physics of Knots**. Atiyah, Michael, 1990. _Cambridge University Press_. `grad · book · learning`. [link](https://archive.org/details/geometryphysicso0000atiy) · ISBN [9780521395212](https://openlibrary.org/isbn/9780521395212)
    Atiyah's short lectures explaining Jones polynomials, Witten's Chern-Simons theory and TQFT axioms to mathematicians.
 3. ✅ **Gauge Fields, Knots and Gravity**. Baez, John; Muniain, Javier, 1994. _World Scientific_. `undergrad · textbook · learning`. [link](https://archive.org/details/gaugefieldsknots0000baez) · ISBN [9789810217297](https://openlibrary.org/isbn/9789810217297)
    A friendly introduction to the geometry of gauge fields, knot invariants and the loop approach to gravity, aimed at strong undergraduates.

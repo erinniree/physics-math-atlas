@@ -65,11 +65,11 @@ Wen's concept (1989-1990) and Kitaev's toric code (1997) linked condensed matter
    Free online course with notes, code and expert video talks: Berry phase, Kitaev chain and Majoranas, Chern and Z2 insulators, Weyl semimetals.
 10. **A Different Universe: Reinventing Physics from the Bottom Down**. Laughlin, Robert B., 2005. _Basic Books_. `popular · popular-book · learning`. [link](https://openlibrary.org/isbn/9780465038282) · ISBN [9780465038282](https://openlibrary.org/isbn/9780465038282)
    A Nobel laureate argues for a non-specialist audience that the most important laws of nature emerge from collective organization, not from the smallest parts.
-11. **What in the world is topological quantum matter? - Fan Zhang**. TED-Ed, 2017. _YouTube (TED-Ed)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=GJHhnr9R_ZM)
+11. ✅ **What in the world is topological quantum matter? - Fan Zhang**. TED-Ed, 2017. _YouTube (TED-Ed)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=GJHhnr9R_ZM)
    Five-minute animated introduction to topology in materials and the 2016 Nobel Prize ideas.
-12. **Anyons: New Types of Particles in Quantum Physics**. Department of Physics University of Oxford, 2025. _YouTube (Department of Physics University of Oxford)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=y5Q5raNnVT4)
+12. ⚠️ **Anyons: New Types of Particles in Quantum Physics**. Department of Physics University of Oxford, 2025. _YouTube (Department of Physics University of Oxford)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=y5Q5raNnVT4)
    Public lecture from Oxford Physics on anyons, particles that are neither bosons nor fermions, and their use in topological quantum computing.
-13. **The Nobel Prize in Physics 2016 - Popular information (topological phase transitions)**. Royal Swedish Academy of Sciences, 2016. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2016/popular-information/)
+13. ✅ **The Nobel Prize in Physics 2016 - Popular information (topological phase transitions)**. Royal Swedish Academy of Sciences, 2016. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2016/popular-information/)
    Explains Thouless, Haldane and Kosterlitz's use of topology to understand phase transitions in flat materials (the KT transition that evades the Mermin-Wagner no-go) and quantised conductance.
 
 <details><summary>Also worth a look (COULD)</summary>

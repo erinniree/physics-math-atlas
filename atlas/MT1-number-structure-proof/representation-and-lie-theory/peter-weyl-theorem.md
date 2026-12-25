@@ -34,12 +34,12 @@ Proved by Peter and Weyl in 1927, it founded non-commutative harmonic analysis: 
 
 1. ✅ **Die Vollständigkeit der primitiven Darstellungen einer geschlossenen kontinuierlichen Gruppe**. Peter, Fritz; Weyl, Hermann, 1927. _Mathematische Annalen 97_. `research · paper · origin`. [DOI 10.1007/bf01447892](https://doi.org/10.1007/bf01447892)
    Proves that functions on a compact group can be expanded in its irreducible representations, just as periodic functions expand into sines and cosines. It generalises Fourier analysis to any compact symmetry group.
-2. **Lie Groups, Lie Algebras, and Representations: An Elementary Introduction**. Hall, Brian C., 2003. _Springer (Graduate Texts in Mathematics 222; 2nd ed. 2015)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL20671601W) · ISBN [9783319134673](https://openlibrary.org/isbn/9783319134673)
+2. ✅ **Lie Groups, Lie Algebras, and Representations: An Elementary Introduction**. Hall, Brian C., 2003. _Springer (Graduate Texts in Mathematics 222; 2nd ed. 2015)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL20671601W) · ISBN [9783319134673](https://openlibrary.org/isbn/9783319134673)
    Approaches Lie theory through matrix groups, so only linear algebra and calculus are needed; good first book on continuous symmetry.
 
 ## SHOULD read/watch
 
-1. **Gruppentheorie und Quantenmechanik (English: The Theory of Groups and Quantum Mechanics, 1931)**. Weyl, Hermann, 1928. _S. Hirzel (Dover reprint of English ed.)_. `grad · textbook · milestone`. [link](https://openlibrary.org/works/OL1136793W) · ISBN [9780486602691](https://openlibrary.org/isbn/9780486602691)
+1. ✅ **Gruppentheorie und Quantenmechanik (English: The Theory of Groups and Quantum Mechanics, 1931)**. Weyl, Hermann, 1928. _S. Hirzel (Dover reprint of English ed.)_. `grad · textbook · milestone`. [link](https://openlibrary.org/works/OL1136793W) · ISBN [9780486602691](https://openlibrary.org/isbn/9780486602691)
    Brings group theory and symmetry into quantum mechanics, showing how spectra and conservation laws follow from symmetry groups; a founding text of the symmetry-based view of modern physics.
 
 ---

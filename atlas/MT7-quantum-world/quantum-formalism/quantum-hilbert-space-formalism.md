@@ -49,9 +49,9 @@ It showed that matrix and wave mechanics are two views of the same theory, put q
 
 1. **Mathematical Foundations of Quantum Mechanics: New Edition**. von Neumann, John, 2018. _Princeton University Press (ed. N. A. Wheeler; transl. R. T. Beyer)_. `grad · textbook · learning`. ISBN [9780691178561](https://openlibrary.org/isbn/9780691178561)
    Newly typeset edition of the 1955 English translation of von Neumann's 1932 classic.
-2. **Gruppentheorie und Quantenmechanik (English: The Theory of Groups and Quantum Mechanics, 1931)**. Weyl, Hermann, 1928. _S. Hirzel (Dover reprint of English ed.)_. `grad · textbook · milestone`. [link](https://openlibrary.org/works/OL1136793W) · ISBN [9780486602691](https://openlibrary.org/isbn/9780486602691)
+2. ✅ **Gruppentheorie und Quantenmechanik (English: The Theory of Groups and Quantum Mechanics, 1931)**. Weyl, Hermann, 1928. _S. Hirzel (Dover reprint of English ed.)_. `grad · textbook · milestone`. [link](https://openlibrary.org/works/OL1136793W) · ISBN [9780486602691](https://openlibrary.org/isbn/9780486602691)
    Brings group theory and symmetry into quantum mechanics, showing how spectra and conservation laws follow from symmetry groups; a founding text of the symmetry-based view of modern physics.
-3. **Gruppentheorie und ihre Anwendung auf die Quantenmechanik der Atomspektren**. Wigner, Eugene P., 1931. _Vieweg, Braunschweig (English 1959, Academic Press)_. `research · book · origin`
+3. ✅ **Gruppentheorie und ihre Anwendung auf die Quantenmechanik der Atomspektren**. Wigner, Eugene P., 1931. _Vieweg, Braunschweig (English 1959, Academic Press)_. `research · book · origin`
    Wigner's systematic use of group representations to classify atomic states; part of the work honoured by his 1963 Nobel Prize, and the source of Wigner's theorem on symmetries.
 4. **Quantum Theory for Mathematicians**. Hall, Brian C., 2013. _Springer (Graduate Texts in Mathematics 267)_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an:1273.81001) · ISBN 978146147115
    Rigorous introduction to quantum mechanics for mathematicians: spectral theorem, unbounded operators, Lie groups and quantisation.
@@ -67,7 +67,7 @@ It showed that matrix and wave mechanics are two views of the same theory, put q
    The most widely used first course in quantum mechanics: clear, friendly, problem-driven, from the Schrödinger equation through spin, identical particles and approximation methods, ending with a short afterword on Bell and interpretation.
 10. **Quantum Mechanics (2 vols; 2nd ed. 3 vols 2019-2020)**. Cohen-Tannoudji, Claude; Diu, Bernard; Laloë, Franck, 1977. _Wiley / Hermann_. `grad · textbook · textbook`
    Exhaustive, carefully structured reference textbook with many worked complements, by a future Nobel laureate.
-11. **Quantum Mechanics: Non-Relativistic Theory (Course of Theoretical Physics, Vol. 3)**. Landau, Lev D.; Lifshitz, Evgeny M., 1958. _Pergamon Press_. `grad · textbook · textbook`. [link](https://archive.org/details/quantummechanics0000land_c4s3)
+11. 🔗 **Quantum Mechanics: Non-Relativistic Theory (Course of Theoretical Physics, Vol. 3)**. Landau, Lev D.; Lifshitz, Evgeny M., 1958. _Pergamon Press_. `grad · textbook · textbook`. [link](https://archive.org/details/quantummechanics0000land_c4s3)
    The classic graduate treatment of non-relativistic quantum mechanics, rich in exactly solved problems on atoms, molecules and scattering.
 12. **Mastering Quantum Mechanics: Essentials, Theory, and Applications**. Zwiebach, Barton, 2022. _MIT Press_. `undergrad · textbook · textbook`
    Textbook version of Zwiebach's celebrated MIT 8.04-8.06 sequence, from foundations to applications.

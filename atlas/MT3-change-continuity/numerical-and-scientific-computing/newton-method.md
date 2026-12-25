@@ -8,7 +8,7 @@ _Also known as:_ Newton-Raphson method, Newton iteration
 |---|---|---|---|---|
 | technique | settled | ★☆☆☆☆ | 1690 | Newton, Isaac; Raphson, Joseph; Simpson, Thomas; Kantorovich, Leonid V. |
 
-**Origin work:** Analysis Aequationum Universalis (Raphson, 1690)
+**Origin work:** ⚠️ Analysis Aequationum Universalis (Raphson, 1690)
 
 ## What it is
 
@@ -38,7 +38,7 @@ _Also linked, but not yet in the atlas:_ `optimization`
 
 ## SHOULD read/watch
 
-1. **Analysis Aequationum Universalis**. Raphson, Joseph, 1690. _London_. `research · historical-text · origin`
+1. ⚠️ **Analysis Aequationum Universalis**. Raphson, Joseph, 1690. _London_. `research · historical-text · origin`
    Raphson published the iterative root-finding scheme in the form used today: improve a guess by following the tangent line to where it crosses zero.
 2. **Functional analysis and applied mathematics**. Kantorovich, Leonid V., 1948. _Uspekhi Matematicheskikh Nauk 3(6)_. `research · paper · milestone`
    Kantorovich proved when Newton's method converges in infinite-dimensional spaces and argued that functional analysis is the natural language of numerical computation.

@@ -49,7 +49,7 @@ Berkeley showed in 1734 that calculus rested on shaky logic; Bolzano, Cauchy and
    Cauchy's lectures put calculus on the idea of a limit: continuity, convergence of series and the 'Cauchy criterion' are defined precisely here for the first time in a textbook. It is the founding document of rigorous analysis.
 2. 🔒 **Principles of Mathematical Analysis (3rd ed.)**. Rudin, Walter, 1976. _McGraw-Hill (1st ed. 1953)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0052.05301) · ISBN [9780070542358](https://openlibrary.org/isbn/9780070542358)
    'Baby Rudin', the terse, elegant standard of undergraduate real analysis worldwide: real numbers, metric spaces, continuity, series, the Riemann-Stieltjes integral and uniform convergence.
-3. **Understanding Analysis (2nd ed.)**. Abbott, Stephen, 2015. _Springer (Undergraduate Texts in Mathematics)_. `undergrad · textbook · textbook`. [DOI 10.1007/978-1-4939-2712-8](https://doi.org/10.1007/978-1-4939-2712-8) · ISBN [9780387215068](https://openlibrary.org/isbn/9780387215068)
+3. ✅ **Understanding Analysis (2nd ed.)**. Abbott, Stephen, 2015. _Springer (Undergraduate Texts in Mathematics)_. `undergrad · textbook · textbook`. [DOI 10.1007/978-1-4939-2712-8](https://doi.org/10.1007/978-1-4939-2712-8) · ISBN [9780387215068](https://openlibrary.org/isbn/9780387215068)
    The friendliest rigorous introduction to real analysis: each chapter opens with a puzzle (such as rearranged series or nowhere-differentiable functions) that motivates the definitions.
 
 ## SHOULD read/watch
@@ -80,11 +80,11 @@ Berkeley showed in 1734 that calculus rested on shaky logic; Bolzano, Cauchy and
    Dedekind defines each real number as a 'cut' that splits the rational numbers into a lower and an upper part, finally giving a precise meaning to the continuity of the number line. With Cantor's 1872 construction by sequences, it completed the arithmetisation of analysis.
 13. 🔒 **Calculus**. Spivak, Michael, 1967. _W. A. Benjamin (later Publish or Perish)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0159.34302) · ISBN [9780521683852](https://openlibrary.org/isbn/9780521683852)
    The classic proof-based first course in calculus: it builds everything from the properties of numbers, so the reader learns both how to compute and why the theorems are true. The traditional bridge from school calculus to real analysis.
-14. **Essence of Calculus (video series)**. Sanderson, Grant (3Blue1Brown), 2017. _3Blue1Brown (YouTube)_. `popular · video · learning`. [link](https://3blue1brown.com/topics/calculus)
+14. 🔗 **Essence of Calculus (video series)**. Sanderson, Grant (3Blue1Brown), 2017. _3Blue1Brown (YouTube)_. `popular · video · learning`. [link](https://3blue1brown.com/topics/calculus)
    A short animated series that makes derivatives, integrals, the fundamental theorem, limits and Taylor series visual and intuitive; the best first contact with calculus for an adult learner.
-15. **Infinite Powers: How Calculus Reveals the Secrets of the Universe**. Strogatz, Steven, 2019. _Houghton Mifflin Harcourt_. `popular · popular-book · learning`. ISBN [9781328879981](https://openlibrary.org/isbn/9781328879981)
+15. ✅ **Infinite Powers: How Calculus Reveals the Secrets of the Universe**. Strogatz, Steven, 2019. _Houghton Mifflin Harcourt_. `popular · popular-book · learning`. ISBN [9781328879981](https://openlibrary.org/isbn/9781328879981)
    A lively popular history of calculus from Archimedes to modern applications such as GPS and epidemics, built around the 'infinity principle' of slicing hard problems into infinitely many easy pieces.
-16. **The History of the Calculus and Its Conceptual Development**. Boyer, Carl B., 1949. _Hafner (Dover reprint 1959)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL33724247W)
+16. ✅ **The History of the Calculus and Its Conceptual Development**. Boyer, Carl B., 1949. _Hafner (Dover reprint 1959)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL33724247W)
    The standard intellectual history of calculus, tracing how the ideas of limit, derivative and integral developed from the Greeks to Weierstrass.
 17. **The Calculus Gallery: Masterpieces from Newton to Lebesgue**. Dunham, William, 2005. _Princeton University Press_. `intro · popular-book · learning`. [link](https://openlibrary.org/works/OL2040047W) · ISBN [9780691184548](https://openlibrary.org/isbn/9780691184548)
    Thirteen landmark theorems of analysis, from Newton's series to Lebesgue's integral, explained through the original arguments; an excellent guided tour for a curious reader with school calculus.

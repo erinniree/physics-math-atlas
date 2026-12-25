@@ -52,7 +52,7 @@ Table-top atomic experiments compete with giant colliders in probing new physics
    Hänsch's account of precision hydrogen spectroscopy and the invention of the frequency comb.
 5. **Atomic Physics: An Exploration Through Problems and Solutions (2nd edition)**. Budker, Dmitry; Kimball, Derek F.; DeMille, David P., 2008. _Oxford University Press_. `grad · textbook · textbook`
    Learn atomic physics by working through physically insightful problems with full solutions.
-6. **Atomic Physics**. Foot, Christopher J., 2005. _Oxford University Press (Oxford Master Series)_. `undergrad · textbook · textbook`
+6. ✅ **Atomic Physics**. Foot, Christopher J., 2005. _Oxford University Press (Oxford Master Series)_. `undergrad · textbook · textbook`
    The standard modern undergraduate text: from the hydrogen atom and fine structure through lasers, laser cooling, BEC, atomic clocks and trapped ions. The best single book for this whole sub-domain.
 
 ---

@@ -45,7 +45,7 @@ It was the crowning achievement of early 20th-century number theory and answered
 
 1. ✅ **Beweis des allgemeinen Reziprozitätsgesetzes**. Artin, Emil, 1927. _Abhandlungen aus dem Mathematischen Seminar der Universität Hamburg_. `research · paper · origin`. [DOI 10.1007/bf02952531](https://doi.org/10.1007/bf02952531)
    Proves Artin's reciprocity law, the single statement that contains quadratic and all higher reciprocity laws and completes abelian class field theory.
-2. **Über eine Theorie des relativ-Abel'schen Zahlkörpers**. Takagi, Teiji, 1920. _Journal of the College of Science, Imperial University of Tokyo_. `research · paper · origin`
+2. ⚠️ **Über eine Theorie des relativ-Abel'schen Zahlkörpers**. Takagi, Teiji, 1920. _Journal of the College of Science, Imperial University of Tokyo_. `research · paper · origin`
    Proves the existence theorem of class field theory: every abelian extension is a 'class field'.
 3. ✅ **La théorie du corps de classes**. Chevalley, Claude, 1940. _Annals of Mathematics_. `research · paper · milestone`. [DOI 10.2307/1969013](https://doi.org/10.2307/1969013)
    Recasts class field theory using ideles, which treat all completions (real and p-adic) of a number field at once; the language later used by Tate and Langlands.

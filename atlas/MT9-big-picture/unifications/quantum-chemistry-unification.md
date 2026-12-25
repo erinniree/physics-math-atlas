@@ -34,7 +34,7 @@ It joined chemistry to physics, explaining the periodic table and the chemical b
 
 1. ✅ **Wechselwirkung neutraler Atome und homoopolare Bindung nach der Quantenmechanik**. Heitler, Walter; London, Fritz, 1927. _Zeitschrift fur Physik 44_. `grad · paper · origin`. [DOI 10.1007/bf01397394](https://doi.org/10.1007/bf01397394)
    The first quantum-mechanical explanation of the chemical bond (in the hydrogen molecule), showing chemistry follows from the quantum physics of electrons: the founding paper of quantum chemistry.
-2. **The Nature of the Chemical Bond**. Pauling, Linus, 1939. _Cornell University Press_. `undergrad · textbook · textbook`
+2. ✅ **The Nature of the Chemical Bond**. Pauling, Linus, 1939. _Cornell University Press_. `undergrad · textbook · textbook`
    Turned quantum mechanics into everyday chemistry (hybrid orbitals, resonance, electronegativity), one of the most cited science books; Nobel Prize in Chemistry 1954.
 
 ## SHOULD read/watch

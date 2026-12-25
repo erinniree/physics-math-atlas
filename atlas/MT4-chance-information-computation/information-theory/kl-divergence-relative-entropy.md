@@ -43,7 +43,7 @@ It connects information theory to statistics (likelihood, hypothesis testing), l
    A free, beautifully written textbook covering Shannon's source and channel coding theorems, relative entropy, LDPC and turbo codes, and Monte Carlo methods including MCMC.
 2. **Large Deviations Techniques and Applications (2nd edition)**. Dembo, Amir; Zeitouni, Ofer, 1998. _Springer_. `grad · textbook · textbook`
    The standard reference for large deviations theory: Cramér's and Sanov's theorems, Varadhan's lemma, and applications.
-3. **Intuitively Understanding the KL Divergence**. Adian Liusie, 2021. _YouTube_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=SxGYPqCgJWM)
+3. ✅ **Intuitively Understanding the KL Divergence**. Adian Liusie, 2021. _YouTube_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=SxGYPqCgJWM)
    Derives the Kullback-Leibler divergence from the question of how surprised you are when you assume the wrong probability distribution.
 
 ---

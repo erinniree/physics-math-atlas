@@ -73,7 +73,7 @@ It is the great open problem of fundamental physics. The two leading programmes 
    Writes down the Wheeler-DeWitt equation, the quantum equation for the whole geometry of space, in which time strangely disappears ('problem of time').
 2. ✅ **The Road to Reality: A Complete Guide to the Laws of the Universe**. Penrose, Roger, 2004. _Jonathan Cape / Knopf_. `intro · popular-book · learning`. [link](https://archive.org/details/roadtorealitycom00penr_0) · ISBN [9780679454434](https://openlibrary.org/isbn/9780679454434)
    Penrose's thousand-page tour of all the mathematics behind modern physics, from numbers to spacetime and quantum theory, ending with his own critical views on string theory. Demanding but unique in scope.
-3. **Reality Is Not What It Seems: The Journey to Quantum Gravity**. Rovelli, Carlo, 2016. _Allen Lane / Riverhead_. `popular · popular-book · learning`. [link](https://archive.org/details/realityisnotwhat0000rove) · ISBN [9780735213920](https://openlibrary.org/isbn/9780735213920)
+3. ✅ **Reality Is Not What It Seems: The Journey to Quantum Gravity**. Rovelli, Carlo, 2016. _Allen Lane / Riverhead_. `popular · popular-book · learning`. [link](https://archive.org/details/realityisnotwhat0000rove) · ISBN [9780735213920](https://openlibrary.org/isbn/9780735213920)
    From Democritus to loop quantum gravity, Rovelli's account of how space and time may be made of quanta.
 4. **The Order of Time**. Rovelli, Carlo, 2018. _Allen Lane / Riverhead_. `popular · popular-book · learning`. [link](https://archive.org/details/the-order-of-time-carlo-rovelli)
    Short, lyrical popular book on the nature of time, including how quantum gravity equations lack a time variable.

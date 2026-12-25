@@ -40,7 +40,7 @@ Maxwell's theory predicted the speed of electromagnetic waves from electrical me
    While trying to measure star distances, Bradley discovered the aberration of starlight: the first direct proof that the Earth moves around the Sun, and a measurement of the speed of light.
 2. ✅ **On the Relative Motion of the Earth and the Luminiferous Ether**. Michelson, Albert A.; Morley, Edward W., 1887. _American Journal of Science_. `research · experiment · milestone`. [DOI 10.2475/ajs.s3-34.203.333](https://doi.org/10.2475/ajs.s3-34.203.333)
    The most famous null result in physics: an interferometer precise enough to feel the Earth's motion through the ether found none, setting the stage for Lorentz contraction and Einstein's relativity.
-3. **A History of Optics from Greek Antiquity to the Nineteenth Century**. Darrigol, Olivier, 2012. _Oxford University Press_. `grad · book · survey`. [link](https://openlibrary.org/works/OL16617531W)
+3. ✅ **A History of Optics from Greek Antiquity to the Nineteenth Century**. Darrigol, Olivier, 2012. _Oxford University Press_. `grad · book · survey`. [link](https://openlibrary.org/works/OL16617531W)
    Comprehensive history of optics from Euclid and Ibn al-Haytham to Fresnel and Maxwell.
 
 ---

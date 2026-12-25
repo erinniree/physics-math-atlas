@@ -42,7 +42,7 @@ Electromagnetism was the first relativistic theory, and its compact four-dimensi
 
 1. ✅ **Sur la dynamique de l'électron**. Poincaré, Henri, 1906. _Rendiconti del Circolo Matematico di Palermo 21, 129-176_. `research · paper · origin`. [DOI 10.1007/bf03013466](https://doi.org/10.1007/bf03013466)
    Poincaré showed the Lorentz transformations form a mathematical group and noticed that time can be treated like a fourth, imaginary coordinate, anticipating Minkowski's spacetime.
-2. **Die Grundgleichungen für die elektromagnetischen Vorgänge in bewegten Körpern**. Minkowski, Hermann, 1908. _Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen_. `research · paper · origin`
+2. ✅ **Die Grundgleichungen für die elektromagnetischen Vorgänge in bewegten Körpern**. Minkowski, Hermann, 1908. _Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen_. `research · paper · origin`
    Minkowski writes electrodynamics in four-dimensional spacetime with the field as a single six-component object, the form used today.
 3. **Classical Electrodynamics (3rd ed.)**. Jackson, John David, 1999. _Wiley_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL2743722W) · ISBN [9780471309321](https://openlibrary.org/isbn/9780471309321)
    The standard graduate textbook ('Jackson') since 1962: rigorous treatment of boundary-value problems, radiation, scattering, relativity and self-force. Demanding but definitive.

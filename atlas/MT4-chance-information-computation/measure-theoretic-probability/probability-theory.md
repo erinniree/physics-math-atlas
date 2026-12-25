@@ -102,7 +102,7 @@ It ended centuries of paradoxes by making probability a branch of measure theory
    Random quantities depending on many independent pieces are nearly constant: Talagrand's concentration inequalities.
 13. ✅ **6.042J Mathematics for Computer Science (Fall 2010)**. Leighton, Tom; Dijk, Marten van, 2010. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/)
    An introduction to proofs, counting, number theory, graphs and discrete probability, with a free textbook. A friendly route into proof-based mathematics for people coming from computing.
-14. **An Introduction to Probability Theory and Its Applications, Vol. 1**. Feller, William, 1950. _Wiley_. `undergrad · textbook · textbook`. [link](https://archive.org/details/introductiontopr0001fell_edi2) · ISBN [9780471257097](https://openlibrary.org/isbn/9780471257097)
+14. ✅ **An Introduction to Probability Theory and Its Applications, Vol. 1**. Feller, William, 1950. _Wiley_. `undergrad · textbook · textbook`. [link](https://archive.org/details/introductiontopr0001fell_edi2) · ISBN [9780471257097](https://openlibrary.org/isbn/9780471257097)
    The classic that made probability a mainstream mathematical subject, rich in random walks and surprising examples.
 15. ✅ **3Blue1Brown: all lesson topics (website index)**. Sanderson, Grant, 2015. _3blue1brown.com_. `intro · video · learning`. [link](https://www.3blue1brown.com/topics)
    Index of all 3Blue1Brown lessons grouped by topic, including standalone classics on the Fourier transform, the Riemann zeta function, group theory and quantum mechanics.

@@ -40,7 +40,7 @@ The Meissner effect proved superconductivity is a true thermodynamic state of ma
 
 ## SHOULD read/watch
 
-1. **Superconductivity, Superfluids and Condensates**. Annett, James F., 2004. _Oxford University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780198507567) · ISBN [9780198507567](https://openlibrary.org/isbn/9780198507567)
+1. ✅ **Superconductivity, Superfluids and Condensates**. Annett, James F., 2004. _Oxford University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780198507567) · ISBN [9780198507567](https://openlibrary.org/isbn/9780198507567)
    An approachable undergraduate-level book unifying superfluid helium, Bose-Einstein condensates and superconductors.
 
 ---

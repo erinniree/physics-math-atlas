@@ -82,7 +82,7 @@ Newton's laws unified the motion of stones, tides and planets in one mathematica
 
 ## SHOULD read/watch
 
-1. **Classical Mechanics**. Taylor, John R., 2005. _University Science Books_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL8010160W) · ISBN [9781891389221](https://openlibrary.org/isbn/9781891389221)
+1. ✅ **Classical Mechanics**. Taylor, John R., 2005. _University Science Books_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL8010160W) · ISBN [9781891389221](https://openlibrary.org/isbn/9781891389221)
    The most widely used modern undergraduate text: a friendly path from Newton's laws through Lagrange and Hamilton to chaos and continuum mechanics, with many worked examples.
 2. ✅ **8.01 Physics I: Classical Mechanics (Fall 1999 video lectures)**. Lewin, Walter, 1999. _MIT OpenCourseWare, archived at Internet Archive_. `intro · video · learning`. [link](https://archive.org/details/MIT8.01F99/)
    Walter Lewin's famously theatrical first-year MIT lectures with live demonstrations (riding a pendulum, a wrecking ball to the chin) that make Newton's laws and energy conservation unforgettable.
@@ -100,11 +100,11 @@ Newton's laws unified the motion of stones, tides and planets in one mathematica
    Euler's solution of the Königsberg bridges puzzle: a walk crossing every bridge once exists only if at most two land masses touch an odd number of bridges. Regarded as the first paper of graph theory and an early piece of topology.
 9. ✅ **The Structure of Scientific Revolutions**. Kuhn, Thomas S., 1962. _University of Chicago Press_. `popular · book · origin`. [DOI 10.7208/chicago/9780226458144.001.0001](https://doi.org/10.7208/chicago/9780226458144.001.0001) · ISBN [9780226458038](https://openlibrary.org/isbn/9780226458038)
    Kuhn's short, widely read book arguing that science alternates between normal puzzle-solving inside a paradigm and revolutions that replace it, as with Copernicus, Newton and Einstein.
-10. **To Explain the World: The Discovery of Modern Science**. Weinberg, Steven, 2015. _Harper_. `popular · survey · survey`. [link](https://archive.org/details/toexplainworlddi0000wein) · ISBN [9780141980874](https://openlibrary.org/isbn/9780141980874)
+10. ✅ **To Explain the World: The Discovery of Modern Science**. Weinberg, Steven, 2015. _Harper_. `popular · survey · survey`. [link](https://archive.org/details/toexplainworlddi0000wein) · ISBN [9780141980874](https://openlibrary.org/isbn/9780141980874)
    A Nobel physicist's history of science from the Greeks to Newton, arguing that modern science was the discovery of how to learn about the world through mathematical laws tested by experiment.
 11. 🔗 **The Theoretical Minimum: What You Need to Know to Start Doing Physics**. Susskind, Leonard; Hrabovsky, George, 2013. _Basic Books_. `intro · textbook · learning`. [link](https://theoreticalminimum.com/)
    The gentlest real introduction to analytical mechanics, written for a curious adult: what a state is, the principle of least action, symmetry and conservation, Hamilton's equations and phase space, with just enough calculus.
-12. **Infinite Powers: How Calculus Reveals the Secrets of the Universe**. Strogatz, Steven, 2019. _Houghton Mifflin Harcourt_. `popular · popular-book · learning`. ISBN [9781328879981](https://openlibrary.org/isbn/9781328879981)
+12. ✅ **Infinite Powers: How Calculus Reveals the Secrets of the Universe**. Strogatz, Steven, 2019. _Houghton Mifflin Harcourt_. `popular · popular-book · learning`. ISBN [9781328879981](https://openlibrary.org/isbn/9781328879981)
    A lively popular history of calculus from Archimedes to modern applications such as GPS and epidemics, built around the 'infinity principle' of slicing hard problems into infinitely many easy pieces.
 13. ✅ **The Construction of Modern Science: Mechanisms and Mechanics**. Westfall, Richard S., 1971. _Wiley / Cambridge University Press_. `intro · book · survey`. [link](https://archive.org/details/constructionofmo0000west)
    Short classic textbook on the 17th-century scientific revolution, organised around the tension between the mechanical philosophy and mathematical description.
@@ -128,7 +128,7 @@ Newton's laws unified the motion of stones, tides and planets in one mathematica
    Ramamurti Shankar's warm, complete video course on mechanics, relativity and thermodynamics for beginners.
 23. ✅ **So You Want to Learn Physics...**. Rigetti, Susan, 2021. _Author's website_. `intro · lecture-notes · learning`. [link](https://www.susanrigetti.com/physics)
    A popular, carefully sequenced self-study curriculum for physics from high-school mathematics to graduate topics, naming one textbook per step.
-24. **Six Easy Pieces: Essentials of Physics Explained by Its Most Brilliant Teacher**. Feynman, Richard P., 1994. _Addison-Wesley_. `popular · popular-book · learning`. [link](https://archive.org/details/B-001-001-233-NLA)
+24. ✅ **Six Easy Pieces: Essentials of Physics Explained by Its Most Brilliant Teacher**. Feynman, Richard P., 1994. _Addison-Wesley_. `popular · popular-book · learning`. [link](https://archive.org/details/B-001-001-233-NLA)
    The six most accessible chapters of the Feynman Lectures, starting with the famous idea that everything is made of atoms.
 25. 🔗 **The Theoretical Minimum lecture series (Stanford Continuing Studies)**. Susskind, Leonard, 2011. _Stanford University / theoreticalminimum.com_. `intro · video · learning`. [link](https://theoreticalminimum.com/courses)
    Susskind's full video lecture courses for adult learners, from classical mechanics through quantum theory, relativity, cosmology, particle physics and statistical mechanics. A complete self-study physics curriculum.

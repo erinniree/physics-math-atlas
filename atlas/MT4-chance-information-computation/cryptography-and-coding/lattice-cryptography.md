@@ -41,7 +41,7 @@ _Nothing listed yet._
    The LLL algorithm finds short vectors in lattices, breaking several early cryptosystems and later becoming the basic tool of lattice cryptography.
 2. ✅ **Fully homomorphic encryption using ideal lattices**. Gentry, Craig, 2009. _Proceedings of the 41st ACM STOC_. `research · paper · milestone`. [DOI 10.1145/1536414.1536440](https://doi.org/10.1145/1536414.1536440)
    The first scheme that lets anyone compute on encrypted data without decrypting it, solving a problem open since 1978.
-3. **Introduction to Modern Cryptography**. Katz, Jonathan; Lindell, Yehuda, 2007. _Chapman and Hall/CRC_. `undergrad · textbook · textbook`
+3. ✅ **Introduction to Modern Cryptography**. Katz, Jonathan; Lindell, Yehuda, 2007. _Chapman and Hall/CRC_. `undergrad · textbook · textbook`
    The standard textbook of cryptography as a rigorous science, with precise definitions and proofs of security (3rd ed. 2020 includes post-quantum topics).
 
 ---

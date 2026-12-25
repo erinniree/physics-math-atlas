@@ -40,7 +40,7 @@ The renormalization group of Kadanoff and Wilson explained universality by showi
 
 1. ✅ **Scaling, universality, and renormalization: Three pillars of modern critical phenomena**. Stanley, H. Eugene, 1999. _Reviews of Modern Physics 71, S358_. `undergrad · survey · survey`. [DOI 10.1103/revmodphys.71.s358](https://doi.org/10.1103/revmodphys.71.s358)
    Short, readable centennial review explaining the three big ideas of critical phenomena and how they fit together.
-2. **Statistical Physics of Fields**. Kardar, Mehran, 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL8332704W) · ISBN [9780511815881](https://openlibrary.org/isbn/9780511815881)
+2. ✅ **Statistical Physics of Fields**. Kardar, Mehran, 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL8332704W) · ISBN [9780511815881](https://openlibrary.org/isbn/9780511815881)
    The companion volume on collective behaviour: Landau-Ginzburg theory, scaling, the renormalization group, and topological transitions.
 3. ✅ **Renormalization Group and Critical Phenomena. I. Renormalization Group and the Kadanoff Scaling Picture**. Wilson, Kenneth G., 1971. _Physical Review B 4, 3174_. `research · paper · origin`. [DOI 10.1103/physrevb.4.3174](https://doi.org/10.1103/physrevb.4.3174)
    Turns Kadanoff's block-spin intuition into a working renormalization group: systems are described at ever larger scales, and critical behaviour is controlled by fixed points of this flow. Basis of the 1982 Nobel Prize.

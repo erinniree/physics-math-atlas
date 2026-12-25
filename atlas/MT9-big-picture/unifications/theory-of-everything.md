@@ -54,7 +54,7 @@ It is the endpoint of the unification story and the source of the field's larges
    A critique of string theory as untestable, with a history of the Standard Model and a plea for other approaches.
 6. ✅ **The Theory of Everything**. Laughlin, Robert B.; Pines, David, 2000. _Proceedings of the National Academy of Sciences 97(1)_. `intro · paper · critique`. [DOI 10.1073/pnas.97.1.28](https://doi.org/10.1073/pnas.97.1.28)
    Two condensed-matter physicists argue that the true theory of everything for everyday matter (the Schrodinger equation) is known yet useless for prediction, and that emergent "protected" behaviour is the real frontier.
-7. **Zum Unitatsproblem der Physik**. Kaluza, Theodor, 1921. _Sitzungsberichte der Preussischen Akademie der Wissenschaften_. `research · paper · origin`
+7. ✅ **Zum Unitatsproblem der Physik**. Kaluza, Theodor, 1921. _Sitzungsberichte der Preussischen Akademie der Wissenschaften_. `research · paper · origin`
    Showed that general relativity in five dimensions contains both gravity and Maxwell's electromagnetism, the first geometric unified field theory.
 8. ✅ **Effective Field Theory, Past and Future**. Weinberg, Steven, 2009. _arXiv (Proceedings of Science CD09)_. `grad · paper · survey`. [link](https://arxiv.org/abs/0908.1964) · [arXiv:0908.1964](https://arxiv.org/abs/0908.1964)
    Weinberg's personal history of effective field theory and his view that even the Standard Model and general relativity are probably effective theories of something deeper.

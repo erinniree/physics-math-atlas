@@ -41,11 +41,11 @@ The foundations crisis around 1900 (paradoxes of set theory) turned these questi
 
 1. ✅ **What Numbers Could Not Be**. Benacerraf, Paul, 1965. _The Philosophical Review 74(1)_. `undergrad · paper · origin`. [DOI 10.2307/2183530](https://doi.org/10.2307/2183530)
    Argues numbers cannot be particular sets because many set constructions work equally well; what matters is the structure, launching mathematical structuralism in philosophy.
-2. **Mathematics: The Loss of Certainty**. Kline, Morris, 1980. _Oxford University Press_. `popular · popular-book · critique`. [link](https://archive.org/details/mathematicslosso0000klin_z0t5) · ISBN [9780195027549](https://openlibrary.org/isbn/9780195027549)
+2. ✅ **Mathematics: The Loss of Certainty**. Kline, Morris, 1980. _Oxford University Press_. `popular · popular-book · critique`. [link](https://archive.org/details/mathematicslosso0000klin_z0t5) · ISBN [9780195027549](https://openlibrary.org/isbn/9780195027549)
    How non-Euclidean geometry, the paradoxes of set theory and Godel's theorems destroyed the belief that mathematics is absolutely certain.
 3. **What Is Mathematics, Really?**. Hersh, Reuben, 1997. _Oxford University Press_. `popular · book · critique`
    Argues mathematics is a social and cultural creation, neither Platonic nor mere formal game.
-4. **The Mathematical Experience**. Davis, Philip J.; Hersh, Reuben, 1981. _Birkhauser_. `popular · popular-book · learning`. [link](https://archive.org/details/mathematicalexpe00davi) · ISBN [9780395321317](https://openlibrary.org/isbn/9780395321317)
+4. ✅ **The Mathematical Experience**. Davis, Philip J.; Hersh, Reuben, 1981. _Birkhauser_. `popular · popular-book · learning`. [link](https://archive.org/details/mathematicalexpe00davi) · ISBN [9780395321317](https://openlibrary.org/isbn/9780395321317)
    Award-winning essays on the nature, history and philosophy of mathematics: what proof is, why mathematics feels discovered, and how mathematicians work.
 
 <details><summary>Also worth a look (COULD)</summary>

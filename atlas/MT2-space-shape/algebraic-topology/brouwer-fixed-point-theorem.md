@@ -40,7 +40,7 @@ _Also linked, but not yet in the atlas:_ `optimization`
 
 1. ✅ **Algebraic Topology**. Hatcher, Allen, 2002. _Cambridge University Press (free online edition)_. `grad · textbook · textbook`. [link](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
    The standard modern textbook of algebraic topology, geometric and picture-rich, covering fundamental group, covering spaces, homology, cohomology and homotopy theory. Legally free online from the author's site, it is where most students first learn the subject.
-2. **Differential Topology**. Guillemin, Victor; Pollack, Alan, 1974. _Prentice-Hall (reprinted AMS Chelsea 2010)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/3562121)
+2. 🔒 **Differential Topology**. Guillemin, Victor; Pollack, Alan, 1974. _Prentice-Hall (reprinted AMS Chelsea 2010)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/3562121)
    A friendly undergraduate text on manifolds inside Euclidean space, transversality, intersection numbers, degree and the Poincare-Hopf theorem. Expands Milnor's slim book into a full course.
 
 ---

@@ -91,7 +91,7 @@ Entropy is the bridge concept of this meta-theme: from engines (Clausius) to ato
    The friendliest undergraduate textbook: starts by counting microstates of simple systems, builds entropy and temperature from them, then covers engines, free energy and quantum gases.
 16. **Concepts in Thermal Physics**. Blundell, Stephen J.; Blundell, Katherine M., 2009. _Oxford University Press (2nd ed.)_. `undergrad · textbook · textbook`
    Modern undergraduate text with short chapters, history boxes and applications from stars to information theory.
-17. **Thermodynamics**. Fermi, Enrico, 1937. _Prentice-Hall; Dover reprint 1956_. `undergrad · textbook · textbook`
+17. ✅ **Thermodynamics**. Fermi, Enrico, 1937. _Prentice-Hall; Dover reprint 1956_. `undergrad · textbook · textbook`
    Short, crisp lectures on classical thermodynamics by Fermi; still one of the clearest compact treatments of the laws and the Carnot argument.
 18. **Thermodynamics and an Introduction to Thermostatistics**. Callen, Herbert B., 1985. _Wiley (2nd ed.)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL5476988W) · ISBN [9780471862567](https://openlibrary.org/isbn/9780471862567)
    The classic axiomatic treatment of thermodynamics: start from entropy as a function of energy, volume and particle number, and derive everything (potentials, stability, phase equilibria) cleanly.
@@ -103,7 +103,7 @@ Entropy is the bridge concept of this meta-theme: from engines (Clausius) to ato
    Kolmogorov-Sinai entropy measures how chaotic a dynamical system is; Sinai made it a usable invariant.
 22. 🔗 **The Biggest Ideas in the Universe (video series)**. Carroll, Sean M., 2020. _YouTube (Sean Carroll)_. `intro · video · learning`. [link](https://www.youtube.com/@seancarroll)
    Sean Carroll's lecture series explaining the core equations of physics to non-specialists, with real maths; later the basis of his book series.
-23. **In Pursuit of the Unknown: 17 Equations That Changed the World**. Stewart, Ian, 2012. _Basic Books / Profile_. `popular · popular-book · learning`. [link](https://archive.org/details/inpursuitofunkno0000stew) · ISBN [9780465029730](https://openlibrary.org/isbn/9780465029730)
+23. ✅ **In Pursuit of the Unknown: 17 Equations That Changed the World**. Stewart, Ian, 2012. _Basic Books / Profile_. `popular · popular-book · learning`. [link](https://archive.org/details/inpursuitofunkno0000stew) · ISBN [9780465029730](https://openlibrary.org/isbn/9780465029730)
    Seventeen equations, from Pythagoras to Black-Scholes, each explained with its history and its consequences: a compact map of how mathematics shaped physics and society.
 24. **The Emperor's New Mind**. Penrose, Roger, 1989. _Oxford University Press_. `popular · popular-book · critique`
    A tour of computation, Godel's theorem, relativity and quantum mechanics, arguing (controversially) that the mind is not an algorithm.

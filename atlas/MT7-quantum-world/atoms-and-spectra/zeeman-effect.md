@@ -31,7 +31,7 @@ Lorentz's explanation pointed to light charged particles inside atoms in the yea
 
 1. ✅ **The Effect of Magnetisation on the Nature of Light Emitted by a Substance**. Zeeman, Pieter, 1897. _Nature_. `research · paper · origin`. [DOI 10.1038/055347a0](https://doi.org/10.1038/055347a0)
    A magnetic field splits spectral lines into several close lines. Lorentz explained it with tiny charged particles inside atoms, and its puzzling "anomalous" forms later pointed to electron spin.
-2. **Atomic Physics**. Foot, Christopher J., 2005. _Oxford University Press (Oxford Master Series)_. `undergrad · textbook · textbook`
+2. ✅ **Atomic Physics**. Foot, Christopher J., 2005. _Oxford University Press (Oxford Master Series)_. `undergrad · textbook · textbook`
    The standard modern undergraduate text: from the hydrogen atom and fine structure through lasers, laser cooling, BEC, atomic clocks and trapped ions. The best single book for this whole sub-domain.
 
 ## SHOULD read/watch

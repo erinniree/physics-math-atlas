@@ -36,7 +36,7 @@ Kao and Hockham (1966) showed that removing impurities could make glass clear en
 
 1. ✅ **Dielectric-Fibre Surface Waveguides for Optical Frequencies**. Kao, Charles K.; Hockham, George A., 1966. _Proceedings of the Institution of Electrical Engineers_. `research · paper · origin`. [DOI 10.1049/piee.1966.0189](https://doi.org/10.1049/piee.1966.0189)
    Argues that glass fibres could carry light signals over long distances if impurities were removed, launching optical-fibre communication, the backbone of the internet. Nobel Prize 2009.
-2. **Fundamentals of Photonics (3rd ed.)**. Saleh, Bahaa E. A.; Teich, Malvin Carl, 2019. _Wiley_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL14943409W)
+2. ✅ **Fundamentals of Photonics (3rd ed.)**. Saleh, Bahaa E. A.; Teich, Malvin Carl, 2019. _Wiley_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL14943409W)
    The standard broad textbook of modern photonics: beams, fibres, lasers, semiconductors, nonlinear and quantum optics.
 
 ## SHOULD read/watch

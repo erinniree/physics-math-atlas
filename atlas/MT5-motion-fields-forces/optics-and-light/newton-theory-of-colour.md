@@ -45,7 +45,7 @@ Newton's 1672 paper and Opticks (1704) made colour a physical property of light,
    Popular cultural and scientific history of ideas about light, from ancient vision theories to quantum optics.
 4. 🔗 **Opticks (Project Gutenberg e-text of the 4th ed., 1730)**. Newton, Isaac, 1730. _Project Gutenberg_. `intro · historical-text · learning`. [link](https://www.gutenberg.org/ebooks/33504)
    Free readable text of Newton's Opticks including the Queries.
-5. **A History of Optics from Greek Antiquity to the Nineteenth Century**. Darrigol, Olivier, 2012. _Oxford University Press_. `grad · book · survey`. [link](https://openlibrary.org/works/OL16617531W)
+5. ✅ **A History of Optics from Greek Antiquity to the Nineteenth Century**. Darrigol, Olivier, 2012. _Oxford University Press_. `grad · book · survey`. [link](https://openlibrary.org/works/OL16617531W)
    Comprehensive history of optics from Euclid and Ibn al-Haytham to Fresnel and Maxwell.
 6. ✅ **But why would light 'slow down'? (Optics puzzles 3)**. Sanderson, Grant, 2023. _3Blue1Brown (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=KTzGBJPuJwM)
    Animated explanation, based on Feynman's lecture, of how wiggling charges in glass make light seem to slow down and why the amount depends on colour; part of a series on optics puzzles.

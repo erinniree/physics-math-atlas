@@ -39,7 +39,7 @@ It turned quantum mechanics into a theory that predicts probabilities, not certa
 
 ## SHOULD read/watch
 
-1. **Measures on the Closed Subspaces of a Hilbert Space**. Gleason, Andrew M., 1957. _Journal of Mathematics and Mechanics 6(6), 885-893_. `research · paper · origin`. [link](https://zbmath.org/?q=an:0078.28803)
+1. 🔒 **Measures on the Closed Subspaces of a Hilbert Space**. Gleason, Andrew M., 1957. _Journal of Mathematics and Mechanics 6(6), 885-893_. `research · paper · origin`. [link](https://zbmath.org/?q=an:0078.28803)
    Gleason's theorem: in three or more dimensions the only consistent way to assign probabilities to measurement outcomes is the Born rule, a deep justification of quantum probabilities that also implies contextuality.
 2. **The Emergent Multiverse: Quantum Theory according to the Everett Interpretation**. Wallace, David, 2012. _Oxford University Press_. `grad · book · survey`. [link](https://zbmath.org/?q=an:1272.81003) · ISBN [9780199546961](https://openlibrary.org/isbn/9780199546961)
    The most thorough modern defence of many worlds, using decoherence to define the branches and decision theory to explain why the Born-rule probabilities apply.

@@ -45,7 +45,7 @@ It was the first great hidden symmetry between different primes. The search for 
    The first textbook devoted to number theory; introduces the Legendre symbol, states quadratic reciprocity (with a flawed proof) and conjectures the prime number theorem's x/(ln x - 1.08) approximation.
 4. ✅ **Beweis des allgemeinen Reziprozitätsgesetzes**. Artin, Emil, 1927. _Abhandlungen aus dem Mathematischen Seminar der Universität Hamburg_. `research · paper · origin`. [DOI 10.1007/bf02952531](https://doi.org/10.1007/bf02952531)
    Proves Artin's reciprocity law, the single statement that contains quadratic and all higher reciprocity laws and completes abelian class field theory.
-5. **Fearless Symmetry: Exposing the Hidden Patterns of Numbers**. Ash, Avner; Gross, Robert, 2006. _Princeton University Press_. `popular · popular-book · learning`. ISBN [9780691124926](https://openlibrary.org/isbn/9780691124926)
+5. ✅ **Fearless Symmetry: Exposing the Hidden Patterns of Numbers**. Ash, Avner; Gross, Robert, 2006. _Princeton University Press_. `popular · popular-book · learning`. ISBN [9780691124926](https://openlibrary.org/isbn/9780691124926)
    Explains Galois groups, representations and reciprocity laws for a general reader, building up to what Wiles proved and the Langlands idea.
 6. **Number Theory Revealed: A Masterclass**. Granville, Andrew, 2019. _American Mathematical Society_. `undergrad · textbook · textbook`
    A modern undergraduate textbook by a leading analytic number theorist that links elementary topics to current research themes.

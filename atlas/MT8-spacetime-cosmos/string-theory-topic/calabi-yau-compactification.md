@@ -41,7 +41,7 @@ Candelas, Horowitz, Strominger and Witten (1985) turned particle physics into a 
 
 1. **String Theory and M-Theory: A Modern Introduction**. Becker, Katrin; Becker, Melanie; Schwarz, John, 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL16955668W) · ISBN [9780521860697](https://openlibrary.org/isbn/9780521860697)
    A modern graduate text covering dualities, M-theory, flux compactifications and black hole microstates.
-2. **Heterotic String**. Gross, David; Harvey, Jeffrey; Martinec, Emil et al., 1985. _Physical Review Letters_. `research · paper · milestone`. [DOI 10.1103/physrevlett.54.502](https://doi.org/10.1103/physrevlett.54.502)
+2. ✅ **Heterotic String**. Gross, David; Harvey, Jeffrey; Martinec, Emil et al., 1985. _Physical Review Letters_. `research · paper · milestone`. [DOI 10.1103/physrevlett.54.502](https://doi.org/10.1103/physrevlett.54.502)
    Builds the heterotic string, a hybrid string theory whose built-in symmetry looked promising for reproducing the particles of the Standard Model.
 3. ✅ **The Elegant Universe**. Greene, Brian, 1999. _W. W. Norton_. `popular · popular-book · learning`. [link](https://archive.org/details/elegantuniverses0000gree) · ISBN [9780375708114](https://openlibrary.org/isbn/9780375708114)
    The best-selling explanation of string theory as a unified theory of all forces, from relativity and quantum mechanics to extra dimensions.

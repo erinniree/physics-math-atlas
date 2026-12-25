@@ -47,11 +47,11 @@ Randomized primality tests (Solovay-Strassen, Miller-Rabin around 1977) made ran
    The Miller-Rabin test: flip coins to check primality with tiny error probability. It showed randomness as a practical computing resource and is still used to generate RSA keys.
 2. ✅ **Riemann's hypothesis and tests for primality**. Miller, Gary L., 1976. _Journal of Computer and System Sciences_. `research · paper · origin`. [link](https://doi.org/10.1016/S0022-0000%2876%2980043-8) · [DOI 10.1016/s0022-0000(76)80043-8](https://doi.org/10.1016/s0022-0000%2876%2980043-8)
    A fast primality test that is correct if the generalised Riemann hypothesis holds; Rabin turned it into the randomized Miller-Rabin test.
-3. **Mathematics and Computation: A Theory Revolutionizing Technology and Science**. Wigderson, Avi, 2019. _Princeton University Press (free draft at author's IAS page)_. `undergrad · textbook · learning`. [link](https://www.math.ias.edu/avi/book)
+3. 🔒 **Mathematics and Computation: A Theory Revolutionizing Technology and Science**. Wigderson, Avi, 2019. _Princeton University Press (free draft at author's IAS page)_. `undergrad · textbook · learning`. [link](https://www.math.ias.edu/avi/book)
    An Abel and Turing laureate's broad, mostly non-technical tour of complexity theory: P vs NP, randomness and pseudorandomness, expanders, interactive and zero-knowledge proofs, and the PCP theorem.
 4. ✅ **Computational Complexity: A Modern Approach**. Arora, Sanjeev; Barak, Boaz, 2009. _Cambridge University Press (free draft online)_. `undergrad · textbook · textbook`. [link](https://theory.cs.princeton.edu/complexity/)
    The standard complexity textbook, with full chapters on interactive proofs, randomized computation and derandomization, expanders and the PCP theorem with hardness of approximation.
-5. **Expander Graphs Overview || @ CMU || Lecture 16a of CS Theory Toolkit**. O'Donnell, Ryan, 2020. _Ryan O'Donnell (YouTube)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=4mVRXBqOJIo)
+5. ✅ **Expander Graphs Overview || @ CMU || Lecture 16a of CS Theory Toolkit**. O'Donnell, Ryan, 2020. _Ryan O'Donnell (YouTube)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=4mVRXBqOJIo)
    A lecture introducing expander graphs, sparse yet highly connected networks, their spectral definition and their uses in derandomization and error correction.
 6. **The Probabilistic Method**. Alon, Noga; Spencer, Joel H., 1992. _Wiley_. `grad · textbook · textbook`
    The standard textbook on proving existence by randomness, including the Lovász local lemma, concentration inequalities and random graphs, with short "Erdős magic" vignettes.

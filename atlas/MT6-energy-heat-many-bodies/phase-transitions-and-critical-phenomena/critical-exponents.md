@@ -32,7 +32,7 @@ Experiments (Guggenheim 1945 and later) showed the exponents differ from mean-fi
 
 ## MUST read/watch
 
-1. **Statistical Physics of Fields**. Kardar, Mehran, 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL8332704W) · ISBN [9780511815881](https://openlibrary.org/isbn/9780511815881)
+1. ✅ **Statistical Physics of Fields**. Kardar, Mehran, 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL8332704W) · ISBN [9780511815881](https://openlibrary.org/isbn/9780511815881)
    The companion volume on collective behaviour: Landau-Ginzburg theory, scaling, the renormalization group, and topological transitions.
 2. **Lectures on Phase Transitions and the Renormalization Group**. Goldenfeld, Nigel, 1992. _Addison-Wesley_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL4289742W) · ISBN [9780201554090](https://openlibrary.org/isbn/9780201554090)
    Beloved, physically intuitive lectures on why phase transitions happen and how the renormalization group explains universality.

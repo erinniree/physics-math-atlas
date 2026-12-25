@@ -95,7 +95,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 |---|---|---|---|---|---|
 | 1 | [Crystal Fire: The Birth of the Information Age](https://openlibrary.org/isbn/9780393041248) — Riordan and Hoddeson | 1997 | popular | popular-book | [Semiconductors, p-n junctions and the transistor](semiconductors-and-transistor.md) |
 | 2 | [Introduction to Solid State Physics](https://openlibrary.org/isbn/9780471415268) — Kittel | 1953 | undergrad | textbook | [Lattice vibrations and phonons](lattice-vibrations-phonons.md), [Crystal lattices and X-ray diffraction](crystal-lattices-x-ray-diffraction.md), [Semiconductors, p-n junctions and the transistor](semiconductors-and-transistor.md) |
-| 3 | [The Oxford Solid State Basics](https://openlibrary.org/isbn/9780199680764) — Simon | 2013 | undergrad | textbook | [Band theory of solids](band-theory.md) |
+| 3 | ✅ [The Oxford Solid State Basics](https://openlibrary.org/isbn/9780199680764) — Simon | 2013 | undergrad | textbook | [Band theory of solids](band-theory.md) |
 | 4 | [Solid State Physics](https://openlibrary.org/isbn/9780030839931) — Ashcroft and Mermin | 1976 | grad | textbook | [Free-electron model of metals (Drude and Sommerfeld)](free-electron-model.md), [Band theory of solids](band-theory.md), [Bloch's theorem](bloch-theorem.md) |
 | 5 | ✅ [Giant Magnetoresistance of (001)Fe/(001)Cr Magnetic Superlattices](https://doi.org/10.1103/PhysRevLett.61.2472) — Baibich et al. | 1988 | grad | paper | [Giant magnetoresistance](giant-magnetoresistance.md) |
 | 6 | ✅ [Candela-class high-brightness InGaN/AlGaN double-heterostructure blue-light-emitting diodes](https://doi.org/10.1063/1.111832) — Nakamura et al. | 1994 | grad | paper | [Efficient blue light-emitting diode](blue-led.md) |

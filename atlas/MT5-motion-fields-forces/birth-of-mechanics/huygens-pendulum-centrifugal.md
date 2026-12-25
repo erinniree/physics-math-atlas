@@ -40,7 +40,7 @@ The pendulum clock made precise timekeeping possible and gave physics an accurat
 
 ## SHOULD read/watch
 
-1. **Classical Mechanics**. Taylor, John R., 2005. _University Science Books_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL8010160W) · ISBN [9781891389221](https://openlibrary.org/isbn/9781891389221)
+1. ✅ **Classical Mechanics**. Taylor, John R., 2005. _University Science Books_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL8010160W) · ISBN [9781891389221](https://openlibrary.org/isbn/9781891389221)
    The most widely used modern undergraduate text: a friendly path from Newton's laws through Lagrange and Hamilton to chaos and continuum mechanics, with many worked examples.
 2. **Vibrations and Waves (MIT Introductory Physics Series)**. French, Anthony P., 1971. _W. W. Norton / Nelson_. `undergrad · textbook · textbook`
    The classic MIT first course on oscillators, coupled oscillations, normal modes, waves on strings and resonance, with clear physical pictures.

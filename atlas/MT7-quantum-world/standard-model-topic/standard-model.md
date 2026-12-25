@@ -69,11 +69,11 @@ Assembled between 1961 and 1974 and confirmed by every collider experiment since
    The standard undergraduate introduction to particle physics, opening with a famous historical chapter on how the particle zoo was discovered and tamed, then teaching Feynman diagrams, QED, QCD and the weak force.
 3. ✅ **Modern Particle Physics**. Thomson, Mark, 2013. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://www.cambridge.org/core/books/modern-particle-physics/CDFEBC9AE513DA60AA12DE015181A948) · ISBN [9781107034266](https://openlibrary.org/isbn/9781107034266)
    An up-to-date undergraduate textbook connecting the Standard Model's theory to the actual experiments (LEP, LHC, neutrino oscillations), by a leading experimentalist.
-4. **Quantum Field Theory and the Standard Model**. Schwartz, Matthew D., 2014. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://www.cambridge.org/us/9781107034730) · ISBN [9781107034730](https://openlibrary.org/isbn/9781107034730)
+4. 🔒 **Quantum Field Theory and the Standard Model**. Schwartz, Matthew D., 2014. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://www.cambridge.org/us/9781107034730) · ISBN [9781107034730](https://openlibrary.org/isbn/9781107034730)
    The modern successor to Peskin and Schroeder: QFT taught with the Standard Model and its experimental tests in view, up to the Higgs discovery, with a strong emphasis on effective field theory and physical intuition.
 5. ✅ **Review of Particle Physics**. Navas, S., 2024. _Physical Review D_. `research · encyclopedia · survey`. [DOI 10.1103/physrevd.110.030001](https://doi.org/10.1103/physrevd.110.030001)
    The Particle Data Group's Review of Particle Physics (2024 edition), the 'bible' of the field: every measured particle property plus authoritative short reviews of the Standard Model, neutrinos, the Higgs, dark matter, axions and searches for new physics. Updated every two years.
-6. **The Theory of Almost Everything: The Standard Model, the Unsung Triumph of Modern Physics**. Oerter, Robert, 2006. _Pi Press_. `popular · popular-book · learning`
+6. ✅ **The Theory of Almost Everything: The Standard Model, the Unsung Triumph of Modern Physics**. Oerter, Robert, 2006. _Pi Press_. `popular · popular-book · learning`
    A friendly non-mathematical guide to the whole Standard Model, its particles, forces and symmetries.
 
 ## SHOULD read/watch
@@ -88,7 +88,7 @@ Assembled between 1961 and 1974 and confirmed by every collider experiment since
    The final combined analysis of millions of Z bosons made at LEP and SLC: it tests the Standard Model to a part in a thousand and shows there are exactly three light neutrino types.
 5. ✅ **Dreams of a Final Theory**. Weinberg, Steven, 1992. _Pantheon_. `popular · popular-book · learning`. [link](https://archive.org/details/dreamsoffinalthe0000wein_k3d8) · ISBN [9780679419235](https://openlibrary.org/isbn/9780679419235)
    Weinberg's reflection on reductionism, beauty and the search for a final unified theory, written as the Superconducting Super Collider was being cancelled.
-6. **The Infinity Puzzle: Quantum Field Theory and the Hunt for an Orderly Universe**. Close, Frank, 2011. _Basic Books / Oxford University Press_. `popular · popular-book · learning`. [link](https://archive.org/details/infinitypuzzlequ0000clos) · ISBN [9780465021444](https://openlibrary.org/isbn/9780465021444)
+6. ✅ **The Infinity Puzzle: Quantum Field Theory and the Hunt for an Orderly Universe**. Close, Frank, 2011. _Basic Books / Oxford University Press_. `popular · popular-book · learning`. [link](https://archive.org/details/infinitypuzzlequ0000clos) · ISBN [9780465021444](https://openlibrary.org/isbn/9780465021444)
    A gripping popular history of how infinities in quantum field theory were tamed, leading to the electroweak theory and the Higgs mechanism and the question of who deserved credit.
 7. **Quarks and Leptons: An Introductory Course in Modern Particle Physics**. Halzen, Francis; Martin, Alan D., 1984. _Wiley_. `undergrad · textbook · textbook`. ISBN [9780471887416](https://openlibrary.org/isbn/9780471887416)
    The classic 1980s course on the newly established Standard Model, especially strong on the parton model and deep inelastic scattering.
@@ -100,7 +100,7 @@ Assembled between 1961 and 1974 and confirmed by every collider experiment since
    Humorous popular history of particle physics by the discoverer of the bottom quark, written as the top-quark hunt neared its end.
 11. **Lie Algebras in Particle Physics**. Georgi, Howard, 1982. _Benjamin/Cummings (2nd ed. Westview 1999)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL514849W) · ISBN [9780367091729](https://openlibrary.org/isbn/9780367091729)
    The physicist's standard guide to Lie algebras: SU(2), SU(3), weights, Young tableaux and grand unified theories, written for practitioners.
-12. **Inward Bound: Of Matter and Forces in the Physical World**. Pais, Abraham, 1986. _Oxford University Press_. `undergrad · survey · survey`. [link](https://archive.org/details/inwardboundofmat0000pais) · ISBN [9780198519713](https://openlibrary.org/isbn/9780198519713)
+12. ✅ **Inward Bound: Of Matter and Forces in the Physical World**. Pais, Abraham, 1986. _Oxford University Press_. `undergrad · survey · survey`. [link](https://archive.org/details/inwardboundofmat0000pais) · ISBN [9780198519713](https://openlibrary.org/isbn/9780198519713)
    A physicist-historian's detailed history of subatomic physics from radioactivity to the gauge theories of the 1980s.
 13. **An Introduction to Quantum Field Theory**. Peskin, Michael E.; Schroeder, Daniel V., 1995. _Addison-Wesley_. `grad · textbook · textbook`. ISBN [9780201503975](https://openlibrary.org/isbn/9780201503975)
    The standard graduate QFT textbook for thirty years: from Feynman diagrams and QED through renormalisation, non-abelian gauge theory, QCD and the electroweak theory, with the calculations worked out.

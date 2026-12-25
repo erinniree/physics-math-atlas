@@ -34,7 +34,7 @@ Euler's extension of Newton from point masses to extended bodies was the first s
 
 1. 🔗 **Theoria motus corporum solidorum seu rigidorum**. Euler, Leonhard, 1765. _Rostock and Greifswald (Röse); English transl. by Ian Bruce online_. `grad · historical-text · origin`. [link](https://www.17centurymaths.com/contents/mechanica3.html)
    Euler's treatise on the motion of rigid bodies, introducing moments and principal axes of inertia and the equations of rotation that bear his name; the basis of the theory of tops, gyroscopes and the Earth's precession.
-2. **Classical Mechanics**. Taylor, John R., 2005. _University Science Books_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL8010160W) · ISBN [9781891389221](https://openlibrary.org/isbn/9781891389221)
+2. ✅ **Classical Mechanics**. Taylor, John R., 2005. _University Science Books_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL8010160W) · ISBN [9781891389221](https://openlibrary.org/isbn/9781891389221)
    The most widely used modern undergraduate text: a friendly path from Newton's laws through Lagrange and Hamilton to chaos and continuum mechanics, with many worked examples.
 3. ✅ **Lectures on Classical Dynamics**. Tong, David, 2005. _University of Cambridge, DAMTP (updated 2015); expanded as book 'Classical Mechanics' (David Tong Lectures Vol. 1)_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/dynamics.htm)
    Free, clear 130-page Cambridge notes covering Newton, Lagrange, rigid bodies and Hamilton, ending with Liouville's theorem, action-angle variables and a taste of chaos; the best free modern route into analytical mechanics.

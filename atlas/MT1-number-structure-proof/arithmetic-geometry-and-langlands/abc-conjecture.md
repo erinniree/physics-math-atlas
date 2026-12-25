@@ -43,7 +43,7 @@ It would imply a large number of other results (an effective Mordell theorem, Fe
 
 1. **It's as easy as abc**. Granville, Andrew; Tucker, Thomas J., 2002. _Notices of the American Mathematical Society_. `undergrad · survey · survey`
    An accessible survey of the abc conjecture and the many famous results it would imply.
-2. **abc Conjecture - Numberphile**. Numberphile, 2012. _Numberphile (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=RkBl7WKzzRw)
+2. ✅ **abc Conjecture - Numberphile**. Numberphile, 2012. _Numberphile (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=RkBl7WKzzRw)
    A popular explanation of the abc conjecture, which says that when a + b = c the product of the distinct primes dividing them is rarely much smaller than c.
 3. **Titans of Mathematics Clash Over Epic Proof of ABC Conjecture**. Erica Klarreich, 2018. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/titans-of-mathematics-clash-over-epic-proof-of-abc-conjecture-20180920/)
    Reports Scholze and Stix's objection to Mochizuki's claimed proof of abc, and why the community does not accept it, a case study in how proofs are judged.

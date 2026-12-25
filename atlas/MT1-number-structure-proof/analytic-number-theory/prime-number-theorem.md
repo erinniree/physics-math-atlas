@@ -47,7 +47,7 @@ It was the first precise law describing how primes thin out, and its proof showe
    Proves the prime number theorem without complex analysis, overturning a belief that this was impossible; part of Selberg's 1950 Fields Medal.
 2. ✅ **Multiplicative Number Theory**. Davenport, Harold, 1980. _Springer, Graduate Texts in Mathematics 74 (2nd ed., revised by H. L. Montgomery; 1st ed. 1967; 3rd ed. 2000)_. `grad · textbook · textbook`. [DOI 10.1007/978-1-4757-5927-3](https://doi.org/10.1007/978-1-4757-5927-3)
    The classic graduate route through Dirichlet L-functions, the prime number theorem in progressions, and the large sieve, with historical notes on who proved what.
-3. **Mémoire sur les nombres premiers**. Chebyshev, Pafnuty, 1852. _Journal de mathématiques pures et appliquées_. `research · paper · milestone`
+3. ✅ **Mémoire sur les nombres premiers**. Chebyshev, Pafnuty, 1852. _Journal de mathématiques pures et appliquées_. `research · paper · milestone`
    Proves the number of primes up to x is within constant factors of x/ln x, and Bertrand's postulate; the first rigorous progress towards the prime number theorem.
 4. ✅ **Multiplicative Number Theory I: Classical Theory**. Montgomery, Hugh L.; Vaughan, Robert C., 2006. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511618314](https://doi.org/10.1017/cbo9780511618314)
    Modern, carefully written graduate text on classical prime distribution and the zeta function, with many exercises.

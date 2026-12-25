@@ -48,7 +48,7 @@ They are natural laboratories for matter at nuclear density and extreme gravity.
    First detection of two neutron stars merging, seen in gravitational waves and then by telescopes across the spectrum: proved gravitational waves travel at light speed and that such mergers forge gold and other heavy elements.
 3. ✅ **ASTR 160: Frontiers and Controversies in Astrophysics**. Bailyn, Charles, 2007. _Open Yale Courses_. `intro · course · learning`. [link](https://oyc.yale.edu/astronomy/astr-160)
    Free 24-lecture video course for non-specialists on three fast-moving frontiers: exoplanets, black holes and dark energy, with later update lectures.
-4. **Neutron Stars: The Most Extreme Objects in the Universe**. PBS Space Time, 2021. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=1Ou1MckZHTA)
+4. ✅ **Neutron Stars: The Most Extreme Objects in the Universe**. PBS Space Time, 2021. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=1Ou1MckZHTA)
    What neutron stars are, how degeneracy pressure holds them up, and how they show up as pulsars.
 5. **Pulsars and Neutron Stars**. ScienceClic English, 2021. _YouTube (ScienceClic English)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=oLoLey75i2k)
    Animated explanation of how a spinning magnetised neutron star becomes a cosmic lighthouse.

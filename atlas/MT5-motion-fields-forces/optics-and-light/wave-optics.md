@@ -62,7 +62,7 @@ The wave theory (Young 1802-1804, Fresnel 1818) overturned Newton's particle vie
    History of how Young and Fresnel's wave theory displaced Newton's rays in the early 1800s.
 4. ✅ **8.03SC Physics III: Vibrations and Waves**. MIT Physics, 2016. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/)
    MIT's course on oscillations, waves, interference and diffraction, linking mechanical waves to light.
-5. **A History of Optics from Greek Antiquity to the Nineteenth Century**. Darrigol, Olivier, 2012. _Oxford University Press_. `grad · book · survey`. [link](https://openlibrary.org/works/OL16617531W)
+5. ✅ **A History of Optics from Greek Antiquity to the Nineteenth Century**. Darrigol, Olivier, 2012. _Oxford University Press_. `grad · book · survey`. [link](https://openlibrary.org/works/OL16617531W)
    Comprehensive history of optics from Euclid and Ibn al-Haytham to Fresnel and Maxwell.
 6. ✅ **2.71 Optics**. Barbastathis, George, 2009. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/2-71-optics-spring-2009/)
    MIT optics course from geometric optics to Fourier optics, imaging and holography.

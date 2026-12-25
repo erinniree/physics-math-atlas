@@ -34,7 +34,7 @@ Feynman (1982) and Deutsch (1985) suggested that nature could compute beyond cla
    Shows a quantum computer could factor large numbers quickly, which would break RSA encryption. It turned quantum computing from a curiosity into a major field (conference version 1994; Nevanlinna Prize 1998).
 2. ✅ **Quantum Computation and Quantum Information (10th Anniversary Edition)**. Nielsen, Michael A.; Chuang, Isaac L., 2010. _Cambridge University Press (1st ed. 2000)_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511976667](https://doi.org/10.1017/cbo9780511976667) · ISBN [9780511976667](https://openlibrary.org/isbn/9780511976667)
    'Mike and Ike', the standard textbook of the field: qubits, circuits, algorithms, noise, error correction and quantum information theory, all from scratch.
-3. **Quantum Computing since Democritus**. Aaronson, Scott, 2013. _Cambridge University Press_. `undergrad · popular-book · learning`. [link](https://zbmath.org/?q=an:1353.68003) · ISBN [9780521199568](https://openlibrary.org/isbn/9780521199568)
+3. 🔒 **Quantum Computing since Democritus**. Aaronson, Scott, 2013. _Cambridge University Press_. `undergrad · popular-book · learning`. [link](https://zbmath.org/?q=an:1353.68003) · ISBN [9780521199568](https://openlibrary.org/isbn/9780521199568)
    A witty, opinionated tour from logic and computability through complexity to quantum computing, grown from lecture notes that are free online.
 
 ## SHOULD read/watch
@@ -45,7 +45,7 @@ Feynman (1982) and Deutsch (1985) suggested that nature could compute beyond cla
    Defines the quantum Turing machine and the class BQP of problems quantum computers solve efficiently, giving early evidence that quantum computers beat classical ones.
 3. ✅ **A fast quantum mechanical algorithm for database search**. Grover, Lov K., 1996. _Proceedings of the 28th Annual ACM Symposium on Theory of Computing (STOC), 212-219_. `research · paper · origin`. [DOI 10.1145/237814.237866](https://doi.org/10.1145/237814.237866) · [arXiv:quant-ph/9605043](https://arxiv.org/abs/quant-ph/9605043)
    Grover's algorithm finds a marked item among N possibilities in about the square root of N steps instead of N. The speed-up is only quadratic but applies to a huge range of search problems and is provably optimal.
-4. **Quantum supremacy using a programmable superconducting processor**. Arute, Frank; et al., 2019. _Nature 574, 505-510_. `research · paper · experiment`. [DOI 10.1038/s41586-019-1666-5](https://doi.org/10.1038/s41586-019-1666-5) · [arXiv:1910.11333](https://arxiv.org/abs/1910.11333)
+4. ✅ **Quantum supremacy using a programmable superconducting processor**. Arute, Frank; et al., 2019. _Nature 574, 505-510_. `research · paper · experiment`. [DOI 10.1038/s41586-019-1666-5](https://doi.org/10.1038/s41586-019-1666-5) · [arXiv:1910.11333](https://arxiv.org/abs/1910.11333)
    Google's 53-qubit Sycamore chip performed a sampling task claimed to be infeasible for classical supercomputers, the first experimental test of the quantum complexity advantage; classical simulations later narrowed the gap, which shows the claim depends on complexity assumptions.
 5. ✅ **Oracle separation of BQP and PH**. Raz, Ran; Tal, Avishay, 2019. _Proceedings of the 51st ACM STOC_. `research · paper · milestone`. [DOI 10.1145/3313276.3316315](https://doi.org/10.1145/3313276.3316315)
    Shows that, relative to an oracle, quantum computers can solve problems outside the whole "polynomial hierarchy", strong evidence that quantum computing reaches beyond classical complexity.

@@ -41,7 +41,7 @@ These multi-dimensional versions of the fundamental theorem of calculus are the 
 
 1. **Introduction to Calculus and Analysis, Vol. I**. Courant, Richard; John, Fritz, 1965. _Interscience / Wiley (later Springer)_. `undergrad · textbook · textbook`. ISBN [9780387971513](https://openlibrary.org/isbn/9780387971513)
    A classic that balances intuition, rigour and physical applications, growing out of Courant's famous Göttingen lectures; volume II treats several variables and the integral theorems.
-2. **Calculus, Vol. I: One-Variable Calculus, with an Introduction to Linear Algebra (2nd ed.)**. Apostol, Tom M., 1967. _Blaisdell / Wiley_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0148.28201)
+2. 🔒 **Calculus, Vol. I: One-Variable Calculus, with an Introduction to Linear Algebra (2nd ed.)**. Apostol, Tom M., 1967. _Blaisdell / Wiley_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0148.28201)
    A rigorous two-volume calculus course that, unusually, introduces integration before differentiation, following the historical order from Archimedes; volume II covers multivariable calculus and linear algebra.
 
 ---

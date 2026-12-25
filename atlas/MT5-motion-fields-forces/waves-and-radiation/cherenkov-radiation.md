@@ -36,11 +36,11 @@ It gives the blue glow of nuclear reactors and is the working principle of huge 
 
 ## SHOULD read/watch
 
-1. **Coherent Visible Radiation of Fast Electrons Passing Through Matter**. Frank, Ilya M.; Tamm, Igor E., 1937. _Comptes Rendus (Doklady) de l'Académie des Sciences de l'URSS_. `research · paper · origin`
+1. ✅ **Coherent Visible Radiation of Fast Electrons Passing Through Matter**. Frank, Ilya M.; Tamm, Igor E., 1937. _Comptes Rendus (Doklady) de l'Académie des Sciences de l'URSS_. `research · paper · origin`
    Classical electromagnetic explanation of Cherenkov light as a shock wave from a charge outrunning light in a medium. Nobel Prize 1958.
-2. **How does Cerenkov radiation work?**. Fermilab, 2018. _YouTube (Fermilab)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=Yjx0BSXa0Ks)
+2. ✅ **How does Cerenkov radiation work?**. Fermilab, 2018. _YouTube (Fermilab)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=Yjx0BSXa0Ks)
    Explains the optical shock wave made when a charged particle outruns light in a medium, and how detectors use it.
-3. **Visible luminescence of pure liquids under the influence of gamma-radiation**. Cherenkov, P. A., 1934. _Doklady Akademii Nauk SSSR_. `undergrad · paper · experiment`
+3. ⚠️ **Visible luminescence of pure liquids under the influence of gamma-radiation**. Cherenkov, P. A., 1934. _Doklady Akademii Nauk SSSR_. `undergrad · paper · experiment`
    Charged particles faster than light in a medium emit a blue glow, a sort of optical sonic boom; Frank and Tamm explained it and it became a key detector principle.
 
 <details><summary>Also worth a look (COULD)</summary>

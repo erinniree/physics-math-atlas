@@ -47,7 +47,7 @@ This is the most direct consequence of the equivalence principle and it is now e
    Optical atomic clocks measured time dilation at walking speeds and gravitational time shifts over a height change of only 33 cm: relativity at human scale.
 5. ✅ **Detection of the gravitational redshift in the orbit of the star S2 near the Galactic centre massive black hole**. GRAVITY Collaboration; Abuter, R., 2018. _Astronomy and Astrophysics 615, L15_. `research · experiment · milestone`. [DOI 10.1051/0004-6361/201833718](https://doi.org/10.1051/0004-6361/201833718) · [arXiv:1807.09409](https://arxiv.org/abs/1807.09409)
    Following star S2 through its closest pass to Sagittarius A*, astronomers saw its light reddened by strong gravity exactly as GR predicts.
-6. **Gravity: An Introduction to Einstein's General Relativity**. Hartle, James B., 2003. _Addison-Wesley_. `undergrad · textbook · textbook`. ISBN [9780805386622](https://openlibrary.org/isbn/9780805386622)
+6. ✅ **Gravity: An Introduction to Einstein's General Relativity**. Hartle, James B., 2003. _Addison-Wesley_. `undergrad · textbook · textbook`. ISBN [9780805386622](https://openlibrary.org/isbn/9780805386622)
    The 'physics first' undergraduate textbook: starts with what curved spacetime predicts (GPS, orbits, black holes) before the full mathematics.
 
 ---

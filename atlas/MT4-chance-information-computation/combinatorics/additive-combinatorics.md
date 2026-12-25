@@ -44,11 +44,11 @@ Emerging from Szemerédi's theorem, Gowers's Fourier-analytic proof and the Gree
    A huge improvement on how dense a set of numbers can be with no three evenly spaced members, coming close to the known constructions. Notable for being found by computer scientists using ideas from complexity theory.
 3. ✅ **On large subsets of F_q^n with no three-term arithmetic progression**. Ellenberg, Jordan S.; Gijswijt, Dion, 2017. _Annals of Mathematics_. `research · paper · milestone`. [DOI 10.4007/annals.2017.185.1.8](https://doi.org/10.4007/annals.2017.185.1.8) · [arXiv:1605.09223](https://arxiv.org/abs/1605.09223)
    Solves the cap set problem (the most cards in the game SET with no "set") with a short polynomial argument, showing such collections are exponentially small. A showcase of the polynomial method.
-4. **Topics in Combinatorics lecture 14.5 --- An exponentially small upper bound for the cap-set problem**. Gowers, Timothy, 2020. _Timothy Gowers (YouTube)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=beXbL3dcPF8)
+4. ✅ **Topics in Combinatorics lecture 14.5 --- An exponentially small upper bound for the cap-set problem**. Gowers, Timothy, 2020. _Timothy Gowers (YouTube)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=beXbL3dcPF8)
    A Fields medallist presents the short polynomial-method proof that sets with no three points on a line are exponentially small, the 2016 solution of the cap set problem.
 5. **Structure and Randomness: Pages from Year One of a Mathematical Blog**. Tao, Terence, 2008. _American Mathematical Society_. `grad · textbook · learning`
    Expository essays from Tao's blog on the dichotomy between structure and randomness behind Szemerédi's theorem, the Green-Tao theorem, ergodic methods and compressed sensing.
-6. **18.217 Graph Theory and Additive Combinatorics (Fall 2019)**. Zhao, Yufei, 2019. _MIT OpenCourseWare_. `grad · course · learning`
+6. ⚠️ **18.217 Graph Theory and Additive Combinatorics (Fall 2019)**. Zhao, Yufei, 2019. _MIT OpenCourseWare_. `grad · course · learning`
    A complete free course with video lectures and notes: the regularity lemma, Roth's and Szemerédi's theorems, the Green-Tao theorem, Freiman's theorem, the polynomial-method solution of the cap set problem, and links to ergodic proofs.
 7. **6. Szemerédi's graph regularity lemma I: statement and proof**. Zhao, Yufei, 2020. _MIT OpenCourseWare (YouTube)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=vcsxCFSLyP8)
    The lecture that states and proves Szemerédi's regularity lemma, the tool that splits any large graph into a bounded number of random-looking pieces.

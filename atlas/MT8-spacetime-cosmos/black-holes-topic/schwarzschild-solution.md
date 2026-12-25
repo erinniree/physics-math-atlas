@@ -33,7 +33,7 @@ It explains Mercury's orbit and light bending around the Sun, and it is the simp
 
 1. ⚠️ **Über das Gravitationsfeld eines Massenpunktes nach der Einsteinschen Theorie**. Schwarzschild, Karl, 1916. _Sitzungsberichte der Preußischen Akademie der Wissenschaften, 189-196_. `grad · paper · origin`. [link](https://articles.adsabs.harvard.edu/pdf/1916SPAW.......189S) · [arXiv:physics/9905030](https://arxiv.org/abs/physics/9905030)
    Written at the Russian front weeks after Einstein's paper: the first exact solution of GR, describing spacetime around a single round mass. It contains what we now call the black-hole horizon (arXiv entry is an English translation).
-2. **Gravity: An Introduction to Einstein's General Relativity**. Hartle, James B., 2003. _Addison-Wesley_. `undergrad · textbook · textbook`. ISBN [9780805386622](https://openlibrary.org/isbn/9780805386622)
+2. ✅ **Gravity: An Introduction to Einstein's General Relativity**. Hartle, James B., 2003. _Addison-Wesley_. `undergrad · textbook · textbook`. ISBN [9780805386622](https://openlibrary.org/isbn/9780805386622)
    The 'physics first' undergraduate textbook: starts with what curved spacetime predicts (GPS, orbits, black holes) before the full mathematics.
 3. **Spacetime and Geometry: An Introduction to General Relativity**. Carroll, Sean M., 2004. _Addison-Wesley (reissued Cambridge University Press 2019)_. `grad · textbook · textbook`. ISBN [9780805387322](https://openlibrary.org/isbn/9780805387322)
    The most popular modern graduate introduction: clear, friendly and complete, from manifolds to black holes, gravitational waves and cosmology.

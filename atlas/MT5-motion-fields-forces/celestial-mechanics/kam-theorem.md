@@ -47,7 +47,7 @@ KAM answered the centuries-old question of whether small planetary interactions 
 
 ## SHOULD read/watch
 
-1. **On invariant curves of area-preserving mappings of an annulus**. Moser, Jürgen, 1962. _Nachrichten der Akademie der Wissenschaften in Göttingen, II. Math.-Phys. Klasse 1962, 1-20_. `research · paper · origin`. [link](https://zbmath.org/?q=an:0107.29301)
+1. 🔒 **On invariant curves of area-preserving mappings of an annulus**. Moser, Jürgen, 1962. _Nachrichten der Akademie der Wissenschaften in Göttingen, II. Math.-Phys. Klasse 1962, 1-20_. `research · paper · origin`. [link](https://zbmath.org/?q=an:0107.29301)
    Moser's version of the KAM result for smooth (finitely differentiable) twist maps, the 'M' of KAM, showing the phenomenon does not need analyticity.
 2. ✅ **Celestial Encounters: The Origins of Chaos and Stability**. Diacu, Florin; Holmes, Philip, 1996. _Princeton University Press_. `popular · popular-book · learning`. [DOI 10.1515/9780691221830](https://doi.org/10.1515/9780691221830)
    A readable history of the n-body problem from Newton through Poincaré's prize memoir and KAM to modern chaos, written for non-specialists by two researchers in the field.

@@ -34,7 +34,7 @@ Cavity QED let physicists watch single photons being born and dying and see quan
    Introduces the Jaynes-Cummings model of one atom talking to one mode of light, the simplest model of light-matter interaction and the basis of cavity and circuit QED.
 2. ✅ **Nobel Lecture: Controlling photons in a box and exploring the quantum to classical boundary**. Haroche, Serge, 2013. _Reviews of Modern Physics_. `undergrad · survey · survey`. [DOI 10.1103/revmodphys.85.1083](https://doi.org/10.1103/revmodphys.85.1083)
    Photons trapped between superconducting mirrors are counted one by one by passing atoms, without destroying them, showing quantum measurement and decoherence in action.
-3. **Quantum Optics: An Introduction**. Fox, Mark, 2006. _Oxford University Press_. `undergrad · textbook · textbook`
+3. ✅ **Quantum Optics: An Introduction**. Fox, Mark, 2006. _Oxford University Press_. `undergrad · textbook · textbook`
    The gentlest rigorous textbook on photons, antibunching, cavity QED and quantum information with light; ideal first book.
 
 ## SHOULD read/watch

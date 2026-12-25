@@ -33,7 +33,7 @@ Fine structure was explained exactly by Dirac's relativistic equation, a triumph
 
 1. ✅ **The quantum theory of the electron**. Dirac, Paul A. M., 1928. _Proceedings of the Royal Society A_. `research · paper · origin`. [DOI 10.1098/rspa.1928.0023](https://doi.org/10.1098/rspa.1928.0023)
    Dirac found a wave equation for the electron that obeys special relativity; electron spin and its magnetic moment fall out automatically. Its puzzling negative-energy solutions forced physicists toward antimatter and, eventually, field theory.
-2. **Atomic Physics**. Foot, Christopher J., 2005. _Oxford University Press (Oxford Master Series)_. `undergrad · textbook · textbook`
+2. ✅ **Atomic Physics**. Foot, Christopher J., 2005. _Oxford University Press (Oxford Master Series)_. `undergrad · textbook · textbook`
    The standard modern undergraduate text: from the hydrogen atom and fine structure through lasers, laser cooling, BEC, atomic clocks and trapped ions. The best single book for this whole sub-domain.
 
 ## SHOULD read/watch

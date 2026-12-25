@@ -43,7 +43,7 @@ It turned a numerical coincidence into a structural theorem-to-be, linking algeb
    Constructs Fukaya categories, the symplectic side of homological mirror symmetry, by algebraic methods.
 3. ✅ **Derived categories for the working mathematician**. Thomas, R. P., 2000. _arXiv_. `grad · lecture-notes · learning`. [link](https://arxiv.org/abs/math/0001045) · [arXiv:math/0001045](https://arxiv.org/abs/math/0001045)
    A short, informal introduction to derived categories, from abelian categories of sheaves and chain complexes to why they appear in mirror symmetry.
-4. **Enumerative Geometry and String Theory**. Katz, Sheldon, 2006. _American Mathematical Society (Student Mathematical Library 32)_. `undergrad · textbook · textbook`
+4. ✅ **Enumerative Geometry and String Theory**. Katz, Sheldon, 2006. _American Mathematical Society (Student Mathematical Library 32)_. `undergrad · textbook · textbook`
    An undergraduate-level book that starts with counting lines meeting other lines (Schubert calculus) and leads to Gromov-Witten invariants and mirror symmetry from string theory.
 5. **Quantum Questions Inspire New Math**. Robbert Dijkgraaf, 2017. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/how-quantum-theory-is-inspiring-new-math-20170330/)
    An essay by Robbert Dijkgraaf on how quantum field theory and string theory keep inspiring new mathematics, with mirror symmetry as a central example.

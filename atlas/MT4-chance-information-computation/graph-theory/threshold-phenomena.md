@@ -40,7 +40,7 @@ This explains in one stroke dozens of hard-won threshold results, such as when a
    Gives the first big improvement since 1960 on the Erdős-Rado sunflower lemma about finding families of sets that overlap in a common core. Its ideas fed directly into the Kahn-Kalai proof.
 3. **Random Graphs (2nd ed.)**. Bollobás, Béla, 2001. _Cambridge University Press_. `grad · textbook · textbook`
    The standard monograph on random graph theory (first edition 1985), covering thresholds, the giant component and colouring.
-4. **Elegant Six-Page Proof Reveals the Emergence of Random Structure**. Jordana Cepelewicz, 2022. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/elegant-six-page-proof-reveals-the-emergence-of-random-structure-20220425/)
+4. ✅ **Elegant Six-Page Proof Reveals the Emergence of Random Structure**. Jordana Cepelewicz, 2022. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/elegant-six-page-proof-reveals-the-emergence-of-random-structure-20220425/)
    The popular account of Park and Pham's proof of the Kahn-Kalai conjecture, explaining thresholds, the point at which structures suddenly appear in random graphs.
 5. **The Probabilistic Method**. Alon, Noga; Spencer, Joel H., 1992. _Wiley_. `grad · textbook · textbook`
    The standard textbook on proving existence by randomness, including the Lovász local lemma, concentration inequalities and random graphs, with short "Erdős magic" vignettes.

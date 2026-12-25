@@ -47,7 +47,7 @@ Elliptic curves sit at the crossroads of number theory, geometry and complex ana
 
 1. ✅ **Modular curves and the Eisenstein ideal**. Mazur, Barry, 1977. _Publications mathématiques de l IHÉS_. `research · paper · milestone`. [DOI 10.1007/bf02684339](https://doi.org/10.1007/bf02684339)
    Determines exactly which finite 'torsion' groups can occur on elliptic curves over the rationals, and develops tools (Hecke algebras, Eisenstein ideal) later used in the proof of Fermat's Last Theorem.
-2. **Elliptic Tales: Curves, Counting, and Number Theory**. Ash, Avner; Gross, Robert, 2012. _Princeton University Press_. `popular · popular-book · learning`. ISBN [9780691151199](https://openlibrary.org/isbn/9780691151199)
+2. ✅ **Elliptic Tales: Curves, Counting, and Number Theory**. Ash, Avner; Gross, Robert, 2012. _Princeton University Press_. `popular · popular-book · learning`. ISBN [9780691151199](https://openlibrary.org/isbn/9780691151199)
    A popular-level route to the Birch and Swinnerton-Dyer conjecture: what elliptic curves are, how to count their points, and what L-functions measure.
 3. ✅ **Elliptic Curve Cryptosystems**. Koblitz, Neal, 1987. _Mathematics of Computation_. `undergrad · paper · origin`. [DOI 10.1090/s0025-5718-1987-0866109-5](https://doi.org/10.1090/s0025-5718-1987-0866109-5)
    Proposes (independently of Victor Miller) building cryptography on the group of points of an elliptic curve over a finite field; elliptic-curve cryptography now secures most web traffic.

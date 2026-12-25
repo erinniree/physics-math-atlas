@@ -66,7 +66,7 @@ _Also linked, but not yet in the atlas:_ `optimization`
    A free, beautifully written textbook covering Shannon's source and channel coding theorems, relative entropy, LDPC and turbo codes, and Monte Carlo methods including MCMC.
 7. **How Do Magnets Work? An Introduction to the Ising Model**. ThoughtBucket, 2026. _YouTube (ThoughtBucket)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=BHHoTagq03A)
    Introductory video on the Ising model of magnetism and its phase transition (content inferred from title).
-8. **The algorithm that (eventually) revolutionized statistics - #SoMEpi**. Very Normal, 2024. _YouTube (Very Normal)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=Jr1GdNI3Vfo)
+8. ✅ **The algorithm that (eventually) revolutionized statistics - #SoMEpi**. Very Normal, 2024. _YouTube (Very Normal)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=Jr1GdNI3Vfo)
    Explains the 1953 Metropolis algorithm and Markov chain Monte Carlo from scratch.
 
 ---

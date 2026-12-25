@@ -33,7 +33,7 @@ SDEs are the standard models of noisy dynamics, from particles in fluids to neur
 
 ## MUST read/watch
 
-1. **Stochastic Differential Equations: An Introduction with Applications (6th edition)**. Øksendal, Bernt, 2003. _Springer (Universitext)_. `grad · textbook · textbook`
+1. ✅ **Stochastic Differential Equations: An Introduction with Applications (6th edition)**. Øksendal, Bernt, 2003. _Springer (Universitext)_. `grad · textbook · textbook`
    The most popular first book on stochastic differential equations: Itô integrals, Itô's formula, SDEs, and applications to filtering, optimal stopping and finance.
 2. ✅ **Stochastic integral**. Itô, Kiyosi, 1944. _Proceedings of the Imperial Academy (Tokyo)_. `research · paper · origin`. [DOI 10.3792/pia/1195572786](https://doi.org/10.3792/pia/1195572786)
    Itô defines integration with respect to Brownian motion, creating stochastic calculus: the language of random dynamics in physics, biology and finance (Black-Scholes). Cited for his 2006 Gauss Prize.
@@ -50,7 +50,7 @@ SDEs are the standard models of noisy dynamics, from particles in fluids to neur
    Uses Itô calculus on a Brownian model of stock prices to price options (Black-Scholes formula), Nobel Memorial Prize in Economics 1997; the most famous application of stochastic calculus.
 4. **Brownian Motion and Stochastic Calculus (2nd edition)**. Karatzas, Ioannis; Shreve, Steven E., 1991. _Springer (Graduate Texts in Mathematics 113)_. `grad · textbook · textbook`
    The standard rigorous graduate text on continuous-time martingales, Brownian motion and Itô calculus.
-5. **An Introduction to Stochastic Differential Equations**. Evans, Lawrence C., 2013. _American Mathematical Society_. `undergrad · textbook · textbook`
+5. ✅ **An Introduction to Stochastic Differential Equations**. Evans, Lawrence C., 2013. _American Mathematical Society_. `undergrad · textbook · textbook`
    Short, famously clear notes that build Brownian motion, the Itô integral and Itô's formula, then solve stochastic differential equations, for readers with a probability course behind them.
 6. **21. Stochastic Differential Equations**. MIT OpenCourseWare, 2015. _MIT OpenCourseWare (YouTube), 18.S096 Topics in Mathematics with Applications in Finance_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=qdbkvD4N-us)
    An MIT lecture on stochastic differential equations and Itô calculus as used in finance.

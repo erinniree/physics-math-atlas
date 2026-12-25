@@ -99,7 +99,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
 | 1 | [Representations and Characters of Groups](https://openlibrary.org/works/OL29345970W) — James and Liebeck | 1993 | undergrad | textbook | [Character theory of finite groups](character-theory.md) |
-| 2 | [Lie Groups, Lie Algebras, and Representations: An Elementary Introduction](https://openlibrary.org/works/OL20671601W) — Hall | 2003 | undergrad | textbook | [Lie groups and Lie algebras](lie-groups-lie-algebras.md), [Peter-Weyl theorem](peter-weyl-theorem.md) |
+| 2 | ✅ [Lie Groups, Lie Algebras, and Representations: An Elementary Introduction](https://openlibrary.org/works/OL20671601W) — Hall | 2003 | undergrad | textbook | [Lie groups and Lie algebras](lie-groups-lie-algebras.md), [Peter-Weyl theorem](peter-weyl-theorem.md) |
 | 3 | [Naive Lie Theory](https://openlibrary.org/works/OL890725W) — Stillwell | 2008 | undergrad | textbook | [Lie groups and Lie algebras](lie-groups-lie-algebras.md) |
 | 4 | [Group Theory and Its Application to the Quantum Mechanics of Atomic Spectra](https://openlibrary.org/works/OL12598714W) — Wigner | 1959 | grad | textbook | [Wigner's classification of particles](wigner-classification.md) |
 | 5 | [Introduction to Lie Algebras and Representation Theory](https://openlibrary.org/works/OL1729641W) — Humphreys | 1972 | grad | textbook | [Killing-Cartan classification of simple Lie algebras](killing-cartan-classification.md) |

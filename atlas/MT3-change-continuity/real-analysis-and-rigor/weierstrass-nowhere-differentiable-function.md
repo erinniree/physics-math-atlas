@@ -33,7 +33,7 @@ It destroyed the belief that continuity implies smoothness almost everywhere and
 
 1. **Über continuirliche Functionen eines reellen Arguments, die für keinen Werth des letzteren einen bestimmten Differentialquotienten besitzen**. Weierstrass, Karl, 1872. _Lecture to the Königliche Akademie der Wissenschaften, Berlin (published in Mathematische Werke II, 1895)_. `undergrad · paper · origin`
    Weierstrass presents a function that is continuous everywhere but has a slope nowhere, destroying the belief that continuous curves are smooth except at a few points. It showed intuition could not be trusted and made epsilon-delta rigour unavoidable.
-2. **Understanding Analysis (2nd ed.)**. Abbott, Stephen, 2015. _Springer (Undergraduate Texts in Mathematics)_. `undergrad · textbook · textbook`. [DOI 10.1007/978-1-4939-2712-8](https://doi.org/10.1007/978-1-4939-2712-8) · ISBN [9780387215068](https://openlibrary.org/isbn/9780387215068)
+2. ✅ **Understanding Analysis (2nd ed.)**. Abbott, Stephen, 2015. _Springer (Undergraduate Texts in Mathematics)_. `undergrad · textbook · textbook`. [DOI 10.1007/978-1-4939-2712-8](https://doi.org/10.1007/978-1-4939-2712-8) · ISBN [9780387215068](https://openlibrary.org/isbn/9780387215068)
    The friendliest rigorous introduction to real analysis: each chapter opens with a puzzle (such as rearranged series or nowhere-differentiable functions) that motivates the definitions.
 
 ## SHOULD read/watch

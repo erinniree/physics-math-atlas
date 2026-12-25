@@ -69,7 +69,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 1 | ✅ [Quantum: Einstein, Bohr, and the Great Debate about the Nature of Reality](https://archive.org/details/quantumeinsteinb0000kuma) — Kumar | 2008 | popular | popular-book | [Planck's quantum hypothesis](planck-quantum-hypothesis.md), [Bohr model of the atom](bohr-model.md) |
 | 2 | 🔒 [The Feynman Lectures on Physics, Vol. III: Quantum Mechanics](https://www.feynmanlectures.caltech.edu/III_toc.html) — Feynman et al. | 1965 | undergrad | textbook | [Wave-particle duality and matter waves](wave-particle-duality.md) |
 | 3 | ✅ [Demonstration of single-electron buildup of an interference pattern](https://doi.org/10.1119/1.16104) — Tonomura et al. | 1989 | undergrad | paper | [Wave-particle duality and matter waves](wave-particle-duality.md) |
-| 4 | Atomic Physics — Foot | 2005 | undergrad | textbook | [Bohr model of the atom](bohr-model.md) |
+| 4 | ✅ Atomic Physics — Foot | 2005 | undergrad | textbook | [Bohr model of the atom](bohr-model.md) |
 | 5 | ✅ [Introduction to Quantum Mechanics (3rd ed.)](https://doi.org/10.1017/9781316995433) — Griffiths and Schroeter | 2018 | undergrad | textbook | [Pauli exclusion principle](pauli-exclusion-principle.md) |
 | 6 | ✅ [Modern Quantum Mechanics (3rd ed.)](https://doi.org/10.1017/9781108587280) — Sakurai and Napolitano | 2020 | grad | textbook | [Spin](spin.md) |
 | 7 | ✅ [Ueber das Gesetz der Energieverteilung im Normalspectrum](https://doi.org/10.1002/andp.19013090310) — Planck | 1901 | research | paper | [Planck's quantum hypothesis](planck-quantum-hypothesis.md) |

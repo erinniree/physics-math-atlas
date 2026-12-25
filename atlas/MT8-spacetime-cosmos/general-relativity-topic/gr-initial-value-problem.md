@@ -49,11 +49,11 @@ This made GR a predictive theory like other physics, and the 3+1 split is exactl
    Proves that flat spacetime is stable: small gravitational disturbances spread out and die away. A landmark of mathematical relativity.
 3. ✅ **A Relativist's Toolkit: The Mathematics of Black-Hole Mechanics**. Poisson, Eric, 2004. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511606601](https://doi.org/10.1017/cbo9780511606601)
    A practical toolkit of the mathematics used in black-hole research: congruences, hypersurfaces, actions and horizons.
-4. **Computational Methods for Numerical Relativity, Part 2 - Frans Pretorius**. Pretorius, Frans, 2017. _YouTube (Institute for Advanced Study)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=wOXXUJfHHpg)
+4. ✅ **Computational Methods for Numerical Relativity, Part 2 - Frans Pretorius**. Pretorius, Frans, 2017. _YouTube (Institute for Advanced Study)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=wOXXUJfHHpg)
    Lecture by the first person to simulate a full binary black-hole merger (2005) on splitting spacetime into space plus time and evolving it on computers.
 5. **Canonical Quantization of Gravity and the Wheeler-DeWitt Equation - T. Daniel**. Rutgers Graduate-Undergrad Seminar in Math-Phys, 2023. _YouTube (Rutgers Graduate-Undergrad Seminar in Math-Phys)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=5BMQCZj0ml8)
    Student seminar deriving the ADM Hamiltonian form of GR and the Wheeler-DeWitt equation.
-6. **Numerical Relativity: Starting from Scratch**. Baumgarte, Thomas W.; Shapiro, Stuart L., 2021. _Cambridge University Press_. `undergrad · textbook · textbook`
+6. ✅ **Numerical Relativity: Starting from Scratch**. Baumgarte, Thomas W.; Shapiro, Stuart L., 2021. _Cambridge University Press_. `undergrad · textbook · textbook`
    Undergraduate-level textbook introducing the 3+1 split of spacetime, initial data and evolving black holes on a computer.
 
 <details><summary>Also worth a look (COULD)</summary>

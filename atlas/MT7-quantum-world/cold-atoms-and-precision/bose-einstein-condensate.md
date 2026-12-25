@@ -39,7 +39,7 @@ BEC (Nobel 2001: Cornell, Wieman, Ketterle) made quantum mechanics visible on a 
    Makes a much larger condensate of sodium atoms months after the Boulder group, allowing the first detailed studies of condensate properties.
 3. ✅ **Nobel Lecture: Bose-Einstein condensation in a dilute gas, the first 70 years and some recent experiments**. Cornell, Eric A.; Wieman, Carl E., 2002. _Reviews of Modern Physics_. `undergrad · survey · survey`. [DOI 10.1103/revmodphys.74.875](https://doi.org/10.1103/revmodphys.74.875)
    Tells the story from Bose and Einstein's 1924-25 prediction to the 1995 experiment, explaining evaporative cooling and magnetic traps.
-4. **Bose-Einstein Condensation in Dilute Gases (2nd edition)**. Pethick, C. J.; Smith, H., 2008. _Cambridge University Press_. `grad · textbook · textbook`
+4. ⚠️ **Bose-Einstein Condensation in Dilute Gases (2nd edition)**. Pethick, C. J.; Smith, H., 2008. _Cambridge University Press_. `grad · textbook · textbook`
    The standard graduate text on ultracold atomic gases, from trapping and cooling to superfluidity and Fermi gases.
 
 ## SHOULD read/watch
@@ -54,7 +54,7 @@ BEC (Nobel 2001: Cornell, Wieman, Ketterle) made quantum mechanics visible on a 
    The standard theory review of trapped condensates (Gross-Pitaevskii equation, collective modes).
 5. **Bose-Einstein Condensation and Superfluidity**. Pitaevskii, Lev; Stringari, Sandro, 2016. _Oxford University Press_. `grad · textbook · textbook`
    The theorist's companion to Pethick-Smith, with deep treatment of superfluidity in Bose and Fermi gases.
-6. **Atomic Physics**. Foot, Christopher J., 2005. _Oxford University Press (Oxford Master Series)_. `undergrad · textbook · textbook`
+6. ✅ **Atomic Physics**. Foot, Christopher J., 2005. _Oxford University Press (Oxford Master Series)_. `undergrad · textbook · textbook`
    The standard modern undergraduate text: from the hydrogen atom and fine structure through lasers, laser cooling, BEC, atomic clocks and trapped ions. The best single book for this whole sub-domain.
 7. ✅ **Light speed reduction to 17 metres per second in an ultracold atomic gas**. Hau, Lene Vestergaard; Harris, S. E.; Dutton, Zachary et al., 1999. _Nature_. `research · paper · milestone`. [DOI 10.1038/17561](https://doi.org/10.1038/17561)
    Slows light to bicycle speed in an ultracold atomic cloud using electromagnetically induced transparency.

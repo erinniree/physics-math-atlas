@@ -41,7 +41,7 @@ This was the first great unification: it ended the ancient split between imperfe
 
 ## SHOULD read/watch
 
-1. **To Explain the World: The Discovery of Modern Science**. Weinberg, Steven, 2015. _Harper_. `popular · survey · survey`. [link](https://archive.org/details/toexplainworlddi0000wein) · ISBN [9780141980874](https://openlibrary.org/isbn/9780141980874)
+1. ✅ **To Explain the World: The Discovery of Modern Science**. Weinberg, Steven, 2015. _Harper_. `popular · survey · survey`. [link](https://archive.org/details/toexplainworlddi0000wein) · ISBN [9780141980874](https://openlibrary.org/isbn/9780141980874)
    A Nobel physicist's history of science from the Greeks to Newton, arguing that modern science was the discovery of how to learn about the world through mathematical laws tested by experiment.
 2. ✅ **The Character of Physical Law**. Feynman, Richard P., 1965. _MIT Press (from the 1964 Cornell Messenger Lectures)_. `popular · popular-book · learning`. [DOI 10.7551/mitpress/11068.001.0001](https://doi.org/10.7551/mitpress/11068.001.0001) · ISBN [9780262060165](https://openlibrary.org/isbn/9780262060165)
    Feynman's seven lectures on what physical laws have in common: gravitation as the model law, the role of mathematics, conservation, symmetry, the arrow of time and quantum behaviour.

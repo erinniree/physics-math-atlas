@@ -8,7 +8,7 @@ _Also known as:_ quantum supremacy, quantum advantage, random circuit sampling, 
 |---|---|---|---|---|
 | experiment | active-research | ★★★★☆ | 2019 | Preskill, John; Aaronson, Scott; Arkhipov, Alex; Martinis, John |
 
-**Origin work:** [Quantum supremacy using a programmable superconducting processor](https://doi.org/10.1038/s41586-019-1666-5) (Arute and al., 2019)
+**Origin work:** ✅ [Quantum supremacy using a programmable superconducting processor](https://doi.org/10.1038/s41586-019-1666-5) (Arute and al., 2019)
 
 ## What it is
 
@@ -31,9 +31,9 @@ They mark the transition from theory to machines that challenge classical comput
 
 ## MUST read/watch
 
-1. **Quantum supremacy using a programmable superconducting processor**. Arute, Frank; et al., 2019. _Nature 574, 505-510_. `research · paper · experiment`. [DOI 10.1038/s41586-019-1666-5](https://doi.org/10.1038/s41586-019-1666-5) · [arXiv:1910.11333](https://arxiv.org/abs/1910.11333)
+1. ✅ **Quantum supremacy using a programmable superconducting processor**. Arute, Frank; et al., 2019. _Nature 574, 505-510_. `research · paper · experiment`. [DOI 10.1038/s41586-019-1666-5](https://doi.org/10.1038/s41586-019-1666-5) · [arXiv:1910.11333](https://arxiv.org/abs/1910.11333)
    Google's 53-qubit Sycamore chip performed a sampling task claimed to be infeasible for classical supercomputers, the first experimental test of the quantum complexity advantage; classical simulations later narrowed the gap, which shows the claim depends on complexity assumptions.
-2. **Quantum Computing in the NISQ era and beyond**. Preskill, John, 2018. _Quantum 2, 79_. `undergrad · paper · survey`. [DOI 10.22331/q-2018-08-06-79](https://doi.org/10.22331/q-2018-08-06-79) · [arXiv:1801.00862](https://arxiv.org/abs/1801.00862)
+2. ✅ **Quantum Computing in the NISQ era and beyond**. Preskill, John, 2018. _Quantum 2, 79_. `undergrad · paper · survey`. [DOI 10.22331/q-2018-08-06-79](https://doi.org/10.22331/q-2018-08-06-79) · [arXiv:1801.00862](https://arxiv.org/abs/1801.00862)
    Names the 'NISQ' (Noisy Intermediate-Scale Quantum) era of 50 to a few hundred imperfect qubits and gives a sober, readable assessment of what such machines might and might not do.
 
 ## SHOULD read/watch
@@ -48,7 +48,7 @@ They mark the transition from theory to machines that challenge classical comput
    IBM's 127-qubit processor with error mitigation simulates a magnetic model at a scale beyond brute-force classical simulation; quickly followed by clever classical rebuttals, typical of the advantage debate.
 5. ✅ **Observation of constructive interference at the edge of quantum ergodicity**. Google Quantum AI and Collaborators, 2025. _Nature (published 22 October 2025)_. `research · paper · experiment`. [link](https://research.google/blog/a-verifiable-quantum-advantage/)
    The 'Quantum Echoes' experiment measures an out-of-time-order correlator on the 105-qubit Willow chip, claimed to be about 13,000 times faster than the best classical method and, unlike random-circuit sampling, verifiable; an independent assessment is still pending.
-6. **Quantum Computing since Democritus**. Aaronson, Scott, 2013. _Cambridge University Press_. `undergrad · popular-book · learning`. [link](https://zbmath.org/?q=an:1353.68003) · ISBN [9780521199568](https://openlibrary.org/isbn/9780521199568)
+6. 🔒 **Quantum Computing since Democritus**. Aaronson, Scott, 2013. _Cambridge University Press_. `undergrad · popular-book · learning`. [link](https://zbmath.org/?q=an:1353.68003) · ISBN [9780521199568](https://openlibrary.org/isbn/9780521199568)
    A witty, opinionated tour from logic and computability through complexity to quantum computing, grown from lecture notes that are free online.
 
 ---

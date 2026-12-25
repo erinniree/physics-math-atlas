@@ -67,7 +67,7 @@ _Also linked, but not yet in the atlas:_ `complex-numbers`
    Fourier derives the heat equation and solves it by writing any temperature profile as a sum of sines and cosines. The claim that 'arbitrary' functions have such expansions forced mathematicians to ask what a function, a limit and an integral really are, and launched Fourier analysis.
 2. 🔒 **Fourier Analysis: An Introduction (Princeton Lectures in Analysis I)**. Stein, Elias M.; Shakarchi, Rami, 2003. _Princeton University Press_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A1026.42001) · ISBN [9780691113845](https://openlibrary.org/isbn/9780691113845)
    An accessible first course on Fourier series and transforms with applications to the heat and wave equations, finite Fourier analysis and number theory; volume 1 of a four-volume series written to show analysis as one story.
-3. **But what is a Fourier series? From heat flow to drawing with circles (Differential Equations, chapter 4)**. Sanderson, Grant (3Blue1Brown), 2019. _3Blue1Brown (YouTube)_. `popular · video · learning`. [link](https://3blue1brown.com/lessons/fourier-series)
+3. ✅ **But what is a Fourier series? From heat flow to drawing with circles (Differential Equations, chapter 4)**. Sanderson, Grant (3Blue1Brown), 2019. _3Blue1Brown (YouTube)_. `popular · video · learning`. [link](https://3blue1brown.com/lessons/fourier-series)
    An animated explanation of how Fourier solved the heat equation by breaking temperature into waves, and how sums of rotating circles can draw any shape.
 
 ## SHOULD read/watch
@@ -84,7 +84,7 @@ _Also linked, but not yet in the atlas:_ `complex-numbers`
    A one-volume encyclopedia of modern mathematics by leading mathematicians, with clear articles on geometry, topology, manifolds, knots, Ricci flow and their history. The best single map of the whole subject for a serious amateur.
 6. **A Radical Approach to Real Analysis**. Bressoud, David M., 1994. _Mathematical Association of America_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL14861748W) · ISBN [9780883857014](https://openlibrary.org/isbn/9780883857014)
    Teaches real analysis through the crises that forced it, Fourier series that broke the old calculus, and shows how Cauchy, Dirichlet, Riemann and Weierstrass rebuilt calculus on precise statements about numbers.
-7. **Une série de Fourier-Lebesgue divergente presque partout**. Kolmogorov, Andrey N., 1923. _Fundamenta Mathematicae 4, 324-328_. `research · paper · critique`. [link](https://zbmath.org/?q=an%3A49.0205.02)
+7. 🔒 **Une série de Fourier-Lebesgue divergente presque partout**. Kolmogorov, Andrey N., 1923. _Fundamenta Mathematicae 4, 324-328_. `research · paper · critique`. [link](https://zbmath.org/?q=an%3A49.0205.02)
    A 19-year-old Kolmogorov builds an integrable function whose Fourier series diverges almost everywhere (later everywhere), showing that Carleson's theorem cannot extend to all integrable functions.
 8. **Über die Darstellbarkeit einer Function durch eine trigonometrische Reihe (Habilitationsschrift)**. Riemann, Bernhard, 1854. _Abhandlungen der Königlichen Gesellschaft der Wissenschaften zu Göttingen 13 (published 1867)_. `grad · paper · origin`. [link](https://www.maths.tcd.ie/pub/HistMath/People/Riemann/Papers.html)
    To decide which functions have Fourier series, Riemann first had to say exactly what an integral is: he defines the Riemann integral by sums over finer and finer partitions. This is the integral taught in every calculus course.

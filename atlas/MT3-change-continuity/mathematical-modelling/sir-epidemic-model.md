@@ -39,7 +39,7 @@ Kermack and McKendrick's 1927 model is the basis of epidemic forecasting and vac
 
 1. **Infectious Diseases of Humans: Dynamics and Control**. Anderson, Roy M.; May, Robert M., 1991. _Oxford University Press_. `grad · textbook · textbook`
    The standard reference on epidemic models used for public-health decisions: vaccination thresholds, herd immunity and control strategies.
-2. **Simulating an epidemic**. Sanderson, Grant, 2020. _3Blue1Brown (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=gxAaO2rsdIs)
+2. ✅ **Simulating an epidemic**. Sanderson, Grant, 2020. _3Blue1Brown (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=gxAaO2rsdIs)
    Simulations of the SIR model of susceptible, infected and recovered people, showing how the reproduction number and interventions shape an outbreak.
 3. **Chasing the Elusive Numbers That Define Epidemics**. Jordana Cepelewicz, 2021. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/chasing-covid-19s-r0-and-other-numbers-that-define-epidemics-20210322/)
    A popular explainer of the basic reproduction number R0 and why it is hard to measure.

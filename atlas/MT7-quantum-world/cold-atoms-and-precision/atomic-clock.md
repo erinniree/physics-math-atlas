@@ -41,7 +41,7 @@ Atomic clocks gave the world GPS, synchronised networks and the SI second. Today
    Probing atoms with two short, separated pulses instead of one long one gives much sharper resonances. Ramsey's method is the heart of every caesium clock and of many quantum-computing operations.
 3. ✅ **Optical atomic clocks**. Ludlow, Andrew D.; Boyd, Martin M.; Ye, Jun et al., 2015. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.87.637](https://doi.org/10.1103/revmodphys.87.637)
    The reference review of clocks that tick at optical frequencies (lattice clocks and ion clocks), now accurate to better than one second in the age of the universe.
-4. **Atomic Physics**. Foot, Christopher J., 2005. _Oxford University Press (Oxford Master Series)_. `undergrad · textbook · textbook`
+4. ✅ **Atomic Physics**. Foot, Christopher J., 2005. _Oxford University Press (Oxford Master Series)_. `undergrad · textbook · textbook`
    The standard modern undergraduate text: from the hydrogen atom and fine structure through lasers, laser cooling, BEC, atomic clocks and trapped ions. The best single book for this whole sub-domain.
 
 ## SHOULD read/watch

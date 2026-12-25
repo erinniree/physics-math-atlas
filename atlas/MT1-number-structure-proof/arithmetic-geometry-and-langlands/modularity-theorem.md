@@ -54,7 +54,7 @@ It was the first big piece of the Langlands programme proved for non-abelian obj
    Pushes modularity beyond elliptic curves to abelian surfaces (genus-two analogues), a major post-Wiles extension.
 5. ✅ **A Family of Calabi-Yau Varieties and Potential Automorphy II**. Barnet-Lamb, Tom; Geraghty, David; Harris, Michael et al., 2011. _Publications of the Research Institute for Mathematical Sciences_. `research · paper · milestone`. [DOI 10.2977/prims/31](https://doi.org/10.2977/prims/31)
    Completes the proof of the Sato-Tate conjecture describing the statistics of how an elliptic curve's point counts fluctuate from prime to prime; Taylor's 2015 Breakthrough Prize.
-6. **Fearless Symmetry: Exposing the Hidden Patterns of Numbers**. Ash, Avner; Gross, Robert, 2006. _Princeton University Press_. `popular · popular-book · learning`. ISBN [9780691124926](https://openlibrary.org/isbn/9780691124926)
+6. ✅ **Fearless Symmetry: Exposing the Hidden Patterns of Numbers**. Ash, Avner; Gross, Robert, 2006. _Princeton University Press_. `popular · popular-book · learning`. ISBN [9780691124926](https://openlibrary.org/isbn/9780691124926)
    Explains Galois groups, representations and reciprocity laws for a general reader, building up to what Wiles proved and the Langlands idea.
 7. **Fermat's Enigma (UK: Fermat's Last Theorem)**. Singh, Simon, 1997. _Walker (US) / Fourth Estate (UK)_. `popular · popular-book · learning`. ISBN [9780802713315](https://openlibrary.org/isbn/9780802713315)
    Best-selling story of the 358-year quest from Fermat's margin note to Wiles's proof, explaining modularity and the Frey-Ribet link in plain language.

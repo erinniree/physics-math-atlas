@@ -50,7 +50,7 @@ BCS (1957, Nobel 1972) solved one of physics' longest-standing puzzles and showe
    Analysed how superconductivity hides the symmetry of electromagnetism, the key analogy that carried symmetry breaking from solids into particle physics.
 2. ✅ **Energy Gap in Superconductors Measured by Electron Tunneling**. Giaever, Ivar, 1960. _Physical Review Letters_. `research · paper · experiment`. [DOI 10.1103/physrevlett.5.147](https://doi.org/10.1103/physrevlett.5.147)
    Measures the BCS energy gap directly by letting electrons tunnel into a superconductor (Nobel 1973).
-3. **Superconductivity, Superfluids and Condensates**. Annett, James F., 2004. _Oxford University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780198507567) · ISBN [9780198507567](https://openlibrary.org/isbn/9780198507567)
+3. ✅ **Superconductivity, Superfluids and Condensates**. Annett, James F., 2004. _Oxford University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780198507567) · ISBN [9780198507567](https://openlibrary.org/isbn/9780198507567)
    An approachable undergraduate-level book unifying superfluid helium, Bose-Einstein condensates and superconductors.
 4. ✅ **Conventional superconductivity at 203 kelvin at high pressures in the sulfur hydride system**. Drozdov, A. P.; Eremets, M. I.; Troyan, I. A. et al., 2015. _Nature_. `research · paper · milestone`. [DOI 10.1038/nature14964](https://doi.org/10.1038/nature14964)
    Under huge pressure, hydrogen sulfide superconducts at 203 K, a record for a BCS-type superconductor, starting the hydride rush toward room temperature.

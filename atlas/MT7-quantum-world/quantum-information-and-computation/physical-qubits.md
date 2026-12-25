@@ -58,7 +58,7 @@ These platforms turned quantum computing from theory into engineering, and contr
    Introduces the toric code and topological quantum computation: information stored in global, knot-like properties of a many-body system, naturally immune to local noise. Its planar version, the surface code, is the leading design for real machines (preprint 1997).
 7. ✅ **Demonstration of a Fundamental Quantum Logic Gate**. Monroe, C.; Meekhof, D. M.; King, B. E. et al., 1995. _Physical Review Letters 75(25), 4714-4717_. `research · paper · experiment`. [DOI 10.1103/physrevlett.75.4714](https://doi.org/10.1103/physrevlett.75.4714)
    Wineland's group realises the first two-qubit quantum logic gate with a trapped ion, months after the Cirac-Zoller proposal (part of the 2012 Nobel work).
-8. **The Nobel Prize in Physics 2012 - Popular information (controlling single quantum systems)**. Royal Swedish Academy of Sciences, 2012. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2012/popular-information/)
+8. ✅ **The Nobel Prize in Physics 2012 - Popular information (controlling single quantum systems)**. Royal Swedish Academy of Sciences, 2012. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2012/popular-information/)
    Explains Wineland's trapped ions and Haroche's Rydberg atoms with photons in a cavity: measuring and controlling single quantum systems, the road to quantum computers.
 9. **Mikhail Lukin: Programmable quantum simulators based on Rydberg atom arrays**. Lukin, Mikhail, 2019. _YouTube (QuICS)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=fGF93VRAzzs)
    Talk by Mikhail Lukin on arrays of tweezer-held atoms excited to Rydberg states as programmable quantum simulators.
@@ -66,7 +66,7 @@ These platforms turned quantum computing from theory into engineering, and contr
    Lecture by Steve Girvin introducing quantum error correction with superconducting-qubit examples.
 11. **Demonstrating Quantum Error Correction**. Google Quantum AI, 2023. _YouTube (Google Quantum AI)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=_ugJLuJ1_gM)
    Short video on Google's surface-code experiment where a larger code gave fewer logical errors.
-12. **Nobel Prize in Physics 2025 - Popular information (macroscopic quantum tunnelling)**. Royal Swedish Academy of Sciences, 2025. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2025/popular-information/)
+12. ✅ **Nobel Prize in Physics 2025 - Popular information (macroscopic quantum tunnelling)**. Royal Swedish Academy of Sciences, 2025. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2025/popular-information/)
    Explains Clarke, Devoret and Martinis's 1984-85 experiments showing quantum tunnelling and energy levels in a hand-sized superconducting circuit, the basis of superconducting qubits.
 
 <details><summary>Also worth a look (COULD)</summary>

@@ -52,11 +52,11 @@ Eddington's Internal Constitution of the Stars (1926) made stars a solvable phys
 
 ## SHOULD read/watch
 
-1. **An Introduction to the Study of Stellar Structure**. Chandrasekhar, Subrahmanyan, 1939. _University of Chicago Press (Dover reprint)_. `grad · textbook · textbook`
+1. ✅ **An Introduction to the Study of Stellar Structure**. Chandrasekhar, Subrahmanyan, 1939. _University of Chicago Press (Dover reprint)_. `grad · textbook · textbook`
    Chandrasekhar's rigorous classic on the mathematics of stellar interiors and white dwarfs.
 2. **Structure and Evolution of the Stars**. Schwarzschild, Martin, 1958. _Princeton University Press (Dover reprint)_. `grad · textbook · textbook`
    Classic account of how stars evolve, written as computers first made stellar evolution calculable.
-3. **An Introduction to Modern Astrophysics (2nd edition)**. Carroll, Bradley W.; Ostlie, Dale A., 2017. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://www.cambridge.org/9781108422161) · ISBN [9781108422161](https://openlibrary.org/isbn/9781108422161)
+3. 🔒 **An Introduction to Modern Astrophysics (2nd edition)**. Carroll, Bradley W.; Ostlie, Dale A., 2017. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://www.cambridge.org/9781108422161) · ISBN [9781108422161](https://openlibrary.org/isbn/9781108422161)
    "The big orange book": the standard undergraduate astrophysics text, covering everything from the history of astronomy and stars to galaxies and cosmology.
 4. ✅ **ASTR 160: Frontiers and Controversies in Astrophysics**. Bailyn, Charles, 2007. _Open Yale Courses_. `intro · course · learning`. [link](https://oyc.yale.edu/astronomy/astr-160)
    Free 24-lecture video course for non-specialists on three fast-moving frontiers: exoplanets, black holes and dark energy, with later update lectures.
@@ -66,7 +66,7 @@ Eddington's Internal Constitution of the Stars (1926) made stars a solvable phys
    Combining relativity and quantum physics, Chandrasekhar found that a white dwarf cannot exceed about 1.4 solar masses; heavier dead stars must collapse further. Basis of his 1983 Nobel Prize.
 7. ✅ **The Internal Constitution of the Stars**. Eddington, A. S., 1920. _Nature_. `intro · paper · origin`. [DOI 10.1038/106014a0](https://doi.org/10.1038/106014a0)
    Eddington's 1920 address arguing that stars are powered by turning hydrogen into helium, the first clear statement of stellar fusion.
-8. **The Luminosity Function and Stellar Evolution**. Salpeter, Edwin E., 1955. _The Astrophysical Journal_. `research · paper · origin`. [DOI 10.1086/145971](https://doi.org/10.1086/145971)
+8. ✅ **The Luminosity Function and Stellar Evolution**. Salpeter, Edwin E., 1955. _The Astrophysical Journal_. `research · paper · origin`. [DOI 10.1086/145971](https://doi.org/10.1086/145971)
    The Salpeter mass function: how many stars of each mass are born (Crafoord 1997).
 
 ---

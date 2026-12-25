@@ -35,7 +35,7 @@ It was the first direct proof that quantum numbers are real physical properties,
 
 ## SHOULD read/watch
 
-1. **Atomic Physics**. Foot, Christopher J., 2005. _Oxford University Press (Oxford Master Series)_. `undergrad · textbook · textbook`
+1. ✅ **Atomic Physics**. Foot, Christopher J., 2005. _Oxford University Press (Oxford Master Series)_. `undergrad · textbook · textbook`
    The standard modern undergraduate text: from the hydrogen atom and fine structure through lasers, laser cooling, BEC, atomic clocks and trapped ions. The best single book for this whole sub-domain.
 2. ✅ **A New Method of Measuring Nuclear Magnetic Moment**. Rabi, Isidor Isaac; Zacharias, Jerrold R.; Millman, Sidney et al., 1938. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.53.318](https://doi.org/10.1103/physrev.53.318)
    Flips the tiny magnetic moments of nuclei in a molecular beam with a radio-frequency field tuned to resonance. This molecular-beam resonance method is the ancestor of NMR, MRI and atomic clocks.

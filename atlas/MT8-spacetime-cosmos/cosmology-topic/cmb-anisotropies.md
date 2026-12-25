@@ -49,7 +49,7 @@ The pattern is a precise fingerprint that measures the universe's age, geometry 
    The first full-sky high-resolution maps of the microwave background ripples from WMAP.
 5. ✅ **Modern Cosmology (2nd edition)**. Dodelson, Scott; Schmidt, Fabian, 2020. _Academic Press (Elsevier)_. `grad · textbook · textbook`. [link](https://shop.elsevier.com/books/modern-cosmology/dodelson/978-0-12-815948-4) · ISBN [9780128159484](https://openlibrary.org/isbn/9780128159484)
    The standard graduate text on how small ripples evolve into the microwave-background pattern and galaxy clustering, and how cosmologists extract parameters from data. (A 3rd edition appeared in December 2024.)
-6. **The Nobel Prize in Physics 2019 - Popular science background (Peebles and cosmology)**. Royal Swedish Academy of Sciences, 2019. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2019/popular-information/)
+6. ✅ **The Nobel Prize in Physics 2019 - Popular science background (Peebles and cosmology)**. Royal Swedish Academy of Sciences, 2019. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2019/popular-information/)
    Explains Peebles's theoretical framework: how ripples in the cosmic microwave background and cold dark matter grew into today's galaxies.
 7. ✅ **The Nobel Prize in Physics 2006 - Popular information (COBE)**. Royal Swedish Academy of Sciences, 2006. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2006/popular-information/)
    Explains how COBE measured the black-body spectrum of the CMB and its tiny temperature ripples, the seeds of cosmic structure.
@@ -57,7 +57,7 @@ The pattern is a precise fingerprint that measures the universe's age, geometry 
    Undergraduate notes on the expanding universe, hot big bang and nucleosynthesis, and structure formation: Jeans instability, inflationary fluctuations, acoustic oscillations and CMB anisotropies.
 9. ✅ **8.286 The Early Universe (Fall 2013)**. Guth, Alan, 2013. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-286-the-early-universe-fall-2013/)
    Full video lecture course by the inventor of inflation, from Newtonian cosmology and the microwave background to inflation and the multiverse; uses Ryden as textbook.
-10. **Sound Waves from the Beginning of Time**. PBS Space Time, 2019. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=PPpUxoeooZk)
+10. ✅ **Sound Waves from the Beginning of Time**. PBS Space Time, 2019. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=PPpUxoeooZk)
    How sound waves in the early plasma left a preferred scale in the CMB and in galaxy clustering, used as a cosmic ruler.
 11. **Acoustic Peaks in the Power Spectrum**. SphericalCowCompany, 2023. _YouTube (SphericalCowCompany)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=HJPFy-TTchQ)
    Short explanation of why the CMB temperature power spectrum has peaks and what they reveal.

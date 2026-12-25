@@ -33,7 +33,7 @@ _Also linked, but not yet in the atlas:_ `complex-numbers`
 
 1. 🔒 **Théorie générale des équations algébriques**. Bézout, Étienne, 1779. _Ph.-D. Pierres, Paris_. `research · historical-text · origin`. [link](https://press.princeton.edu/isbn/9780691114323) · ISBN [9780691114323](https://openlibrary.org/isbn/9780691114323)
    Bézout's treatise on eliminating unknowns from systems of polynomial equations; it gives the count that two plane curves of degrees m and n meet in m times n points, the first great counting theorem of algebraic geometry.
-2. ⚠️ **Algebraic Curves: An Introduction to Algebraic Geometry**. Fulton, William, 1969. _W. A. Benjamin; free author edition 2008_. `undergrad · textbook · learning`
+2. **Algebraic Curves: An Introduction to Algebraic Geometry**. Fulton, William, 1969. _W. A. Benjamin; free author edition 2008_. `undergrad · textbook · learning`
    A compact, free classic proving Bézout's theorem and Riemann-Roch for plane curves using only basic algebra. Ideal first contact with how algebra and geometry meet.
 
 ## SHOULD read/watch

@@ -40,7 +40,7 @@ _Nothing listed yet._
    The famous "B2FH" paper: explains how nearly all elements heavier than helium are cooked inside stars and supernovae by a handful of nuclear processes (including slow and rapid neutron capture). We are made of star stuff, and this paper says how.
 2. **The Magic Furnace: The Search for the Origins of Atoms**. Chown, Marcus, 1999. _Jonathan Cape / Oxford University Press_. `popular · popular-book · learning`
    Popular history of how stars were found to burn by nuclear fusion and to forge the elements.
-3. **LIVE Talk - GW170817 and the Dawn of Multimessenger Astronomy**. Ajith, Parameswaran, 2021. _YouTube (LIGO-India Education & Public Outreach)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=ij_84WA9v94)
+3. ✅ **LIVE Talk - GW170817 and the Dawn of Multimessenger Astronomy**. Ajith, Parameswaran, 2021. _YouTube (LIGO-India Education & Public Outreach)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=ij_84WA9v94)
    Public talk by Parameswaran Ajith on how GW170817 opened multi-messenger astronomy and revealed a kilonova.
 4. **How a Cosmic Kilonova Can Create Gold | How the Universe Works**. Science Channel, 2020. _YouTube (Science Channel)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=o9_TArqcZ74)
    Documentary clip on how neutron-star mergers forge gold and other heavy elements by rapid neutron capture.

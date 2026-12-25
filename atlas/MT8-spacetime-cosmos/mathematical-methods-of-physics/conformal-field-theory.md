@@ -40,7 +40,7 @@ CFT is the common language of critical points in phase transitions, the vibratin
 
 ## SHOULD read/watch
 
-1. **Quantum geometry of bosonic strings**. Polyakov, Alexander, 1981. _Physics Letters B_. `research · paper · milestone`. [link](https://doi.org/10.1016/0370-2693%2881%2990743-7) · [DOI 10.1016/0370-2693(81)90743-7](https://doi.org/10.1016/0370-2693%2881%2990743-7)
+1. ✅ **Quantum geometry of bosonic strings**. Polyakov, Alexander, 1981. _Physics Letters B_. `research · paper · milestone`. [link](https://doi.org/10.1016/0370-2693%2881%2990743-7) · [DOI 10.1016/0370-2693(81)90743-7](https://doi.org/10.1016/0370-2693%2881%2990743-7)
    Reformulates string theory as a sum over all two-dimensional surfaces, explaining why the bosonic string needs 26 dimensions and making two-dimensional conformal field theory central.
 2. ✅ **Lectures on String Theory**. Tong, David, 2009. _University of Cambridge (DAMTP) / arXiv_. `grad · lecture-notes · learning`. [link](https://arxiv.org/abs/0908.0333) · [arXiv:0908.0333](https://arxiv.org/abs/0908.0333)
    Free, clear lecture notes on the bosonic string, conformal field theory and D-branes; the most popular first graduate introduction.

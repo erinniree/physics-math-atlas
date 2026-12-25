@@ -35,7 +35,7 @@ It replaced the age-old picture of an eternal, unchanging cosmos with a universe
    Friedmann showed that Einstein's equations allow a universe whose size changes with time, giving the equations that every cosmology model still uses.
 2. **Un Univers homogène de masse constante et de rayon croissant rendant compte de la vitesse radiale des nébuleuses extra-galactiques**. Lemaître, Georges, 1927. _Annales de la Société Scientifique de Bruxelles_. `grad · paper · origin`
    The original French paper in which Lemaître proposed that the universe expands and that galaxy redshifts measure that expansion; it is why the law is now called the Hubble-Lemaître law.
-3. **Introduction to Cosmology (2nd edition)**. Ryden, Barbara, 2017. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://www.cambridge.org/9781107154834) · ISBN [9781107154834](https://openlibrary.org/isbn/9781107154834)
+3. 🔒 **Introduction to Cosmology (2nd edition)**. Ryden, Barbara, 2017. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://www.cambridge.org/9781107154834) · ISBN [9781107154834](https://openlibrary.org/isbn/9781107154834)
    The friendliest undergraduate cosmology textbook: expansion, the Friedmann equations, dark matter, the microwave background and inflation with only first-year mathematics. Required text for MIT 8.286.
 
 ## SHOULD read/watch

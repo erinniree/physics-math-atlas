@@ -8,7 +8,7 @@ _Also known as:_ Frege–Russell programme
 |---|---|---|---|---|
 | framework | settled | ★★☆☆☆ | 1884 | Frege, Gottlob; Russell, Bertrand; Whitehead, Alfred North |
 
-**Origin work:** Die Grundlagen der Arithmetik (The Foundations of Arithmetic) (Frege, 1884)
+**Origin work:** ✅ Die Grundlagen der Arithmetik (The Foundations of Arithmetic) (Frege, 1884)
 
 ## What it is
 
@@ -30,7 +30,7 @@ Logicism produced modern logic itself, but Russell’s paradox wrecked Frege’s
 
 ## MUST read/watch
 
-1. **Die Grundlagen der Arithmetik (The Foundations of Arithmetic)**. Frege, Gottlob, 1884. _Wilhelm Koebner, Breslau (English tr. J. L. Austin 1950)_. `undergrad · historical-text · origin`
+1. ✅ **Die Grundlagen der Arithmetik (The Foundations of Arithmetic)**. Frege, Gottlob, 1884. _Wilhelm Koebner, Breslau (English tr. J. L. Austin 1950)_. `undergrad · historical-text · origin`
    A readable, nearly formula-free argument that numbers are logical objects, defining number via one-to-one correspondence. The philosophical charter of logicism.
 2. 🔗 **Principia Mathematica (3 vols., 1910–1913)**. Whitehead, Alfred North; Russell, Bertrand, 1910. _Cambridge University Press; vol. 1 on Project Gutenberg #78050_. `research · historical-text · origin`. [link](https://www.gutenberg.org/ebooks/78050)
    A monumental attempt to derive all of mathematics from pure logic, using ramified type theory to avoid the paradoxes (1+1=2 appears after hundreds of pages). It was the system Gödel showed must be incomplete.

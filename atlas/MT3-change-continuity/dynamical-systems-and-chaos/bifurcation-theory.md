@@ -8,7 +8,7 @@ _Also known as:_ Hopf bifurcation, catastrophe theory, structural stability
 |---|---|---|---|---|
 | theory | settled | ★★★☆☆ | 1937 | Andronov, Aleksandr A.; Pontryagin, Lev S.; Hopf, Eberhard; Thom, René |
 
-**Origin work:** Systèmes grossiers (Andronov and Pontryagin, 1937)
+**Origin work:** ✅ Systèmes grossiers (Andronov and Pontryagin, 1937)
 
 ## What it is
 
@@ -37,9 +37,9 @@ Bifurcations explain tipping points in climate, the onset of oscillations in cir
 
 ## SHOULD read/watch
 
-1. **Abzweigung einer periodischen Lösung von einer stationären Lösung eines Differentialsystems**. Hopf, Eberhard, 1942. _Berichte der Mathematisch-Physischen Klasse der Sächsischen Akademie der Wissenschaften zu Leipzig 94_. `research · paper · origin`
+1. ✅ **Abzweigung einer periodischen Lösung von einer stationären Lösung eines Differentialsystems**. Hopf, Eberhard, 1942. _Berichte der Mathematisch-Physischen Klasse der Sächsischen Akademie der Wissenschaften zu Leipzig 94_. `research · paper · origin`
    Hopf proved that when a steady state loses stability as a parameter changes, a small rhythmic oscillation can be born (the Hopf bifurcation), explaining the onset of many oscillations in physics, chemistry and biology.
-2. **Systèmes grossiers**. Andronov, Aleksandr A.; Pontryagin, Lev S., 1937. _Doklady Akademii Nauk SSSR 14_. `research · paper · origin`
+2. ✅ **Systèmes grossiers**. Andronov, Aleksandr A.; Pontryagin, Lev S., 1937. _Doklady Akademii Nauk SSSR 14_. `research · paper · origin`
    Introduced 'rough' (structurally stable) systems whose qualitative behaviour survives small changes, the concept behind both bifurcation theory and Smale's program.
 3. **Elements of Applied Bifurcation Theory**. Kuznetsov, Yuri A., 1995. _Springer (Applied Mathematical Sciences 112; 3rd ed. 2004)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL20775877W) · ISBN [9780387227108](https://openlibrary.org/isbn/9780387227108)
    The standard applied reference on bifurcations: normal forms of each type, how to compute them numerically, and worked examples.

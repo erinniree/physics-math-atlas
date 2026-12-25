@@ -47,7 +47,7 @@ This showed that infinity comes in different sizes, an idea once thought absurd.
    A classic tour of mathematical ideas for the educated layperson; its chapters on limits, the number continuum, maxima and minima (soap films) and calculus are an ideal entry to analysis.
 3. ✅ **Naive Set Theory**. Halmos, Paul R., 1960. _Van Nostrand (Springer UTM reprint)_. `undergrad · textbook · textbook`. [DOI 10.1007/978-1-4757-1645-0](https://doi.org/10.1007/978-1-4757-1645-0) · ISBN [9780442030643](https://openlibrary.org/isbn/9780442030643)
    A famously short, elegant first book on the set theory every mathematician uses, written as an informal tour of the axioms.
-4. **Ein Beitrag zur Mannigfaltigkeitslehre**. Cantor, Georg, 1878. _Journal für die reine und angewandte Mathematik 84_. `research · paper · origin`
+4. ✅ **Ein Beitrag zur Mannigfaltigkeitslehre**. Cantor, Georg, 1878. _Journal für die reine und angewandte Mathematik 84_. `research · paper · origin`
    Cantor shows that a line and a plane have the same number of points ("I see it, but I don't believe it") and first states the Continuum Hypothesis, that every infinite set of reals is either countable or as large as all the reals.
 
 ---

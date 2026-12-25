@@ -45,11 +45,11 @@ Dark matter is the clearest observational evidence that the Standard Model is in
    Classic review of the lightest supersymmetric particle as a weakly interacting massive particle (WIMP) dark-matter candidate and how to detect it.
 2. ✅ **First Dark Matter Search Results from the LUX-ZEPLIN (LZ) Experiment**. Aalbers, J., 2023. _Physical Review Letters_. `research · experiment · critique`. [DOI 10.1103/physrevlett.131.041002](https://doi.org/10.1103/physrevlett.131.041002)
    LUX-ZEPLIN, a multi-tonne liquid-xenon detector, saw no WIMP signal and excluded a large part of the favoured parameter space, part of a long series of null results.
-3. **Are Axions Dark Matter?**. PBS Space Time, 2020. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=e7yXqF32Yvw)
+3. ✅ **Are Axions Dark Matter?**. PBS Space Time, 2020. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=e7yXqF32Yvw)
    How the axion invented to fix the strong CP problem became a leading dark matter candidate.
 4. **Strongest Candidates for the Dark Matter "PARTICLE"**. Arvin Ash, 2020. _YouTube (Arvin Ash)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=915Vky7r_gk)
    Popular survey of WIMPs, axions, sterile neutrinos and other dark matter particle candidates.
-5. **The Cosmic Cocktail: Three Parts Dark Matter**. Freese, Katherine, 2014. _Princeton University Press_. `popular · popular-book · learning`
+5. ✅ **The Cosmic Cocktail: Three Parts Dark Matter**. Freese, Katherine, 2014. _Princeton University Press_. `popular · popular-book · learning`
    A dark matter researcher's accessible account of the evidence and the hunt for WIMPs, axions and other candidates.
 
 ---

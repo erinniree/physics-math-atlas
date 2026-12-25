@@ -39,7 +39,7 @@ The puzzle was solved around 2001 when neutrinos were shown to change type as th
    Kamiokande detected a burst of neutrinos from a supernova in a neighbouring galaxy, confirming the core-collapse theory and founding neutrino astronomy (Nobel 2002, Koshiba).
 2. **Neutrino**. Close, Frank, 2010. _Oxford University Press_. `popular · popular-book · learning`
    Short popular history of the neutrino, centred on Davis's solar-neutrino deficit and its resolution by oscillations.
-3. **The Nobel Prize in Physics 2015 - Popular information (neutrino oscillations)**. Royal Swedish Academy of Sciences, 2015. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2015/popular-information/)
+3. ✅ **The Nobel Prize in Physics 2015 - Popular information (neutrino oscillations)**. Royal Swedish Academy of Sciences, 2015. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2015/popular-information/)
    Explains how Super-Kamiokande and SNO showed neutrinos change flavour, solving the solar neutrino deficit and proving neutrinos have mass.
 4. ✅ **The Nobel Prize in Physics 2002 - Popular information (cosmic neutrinos and X-ray astronomy)**. Royal Swedish Academy of Sciences, 2002. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2002/popular-information/)
    Explains Davis's Homestake detection of solar neutrinos (and the deficit), Koshiba's Kamiokande and the birth of neutrino astronomy.

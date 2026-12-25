@@ -42,7 +42,7 @@ Quantum criticality is a leading explanation for 'strange metals' and the odd no
 
 1. **Introduction to Many-Body Physics**. Coleman, Piers, 2015. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9781139020916) · ISBN [9781139020916](https://openlibrary.org/isbn/9781139020916)
    A clear modern course in many-body methods with lively physical motivation, strong on Fermi liquids, magnetism and the Kondo effect.
-2. **Subir Sachdev explains "Quantum Phase Transitions"**. Sachdev, Subir, 2014. _YouTube (International Centre for Theoretical Physics)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=_LILRUprucU)
+2. ✅ **Subir Sachdev explains "Quantum Phase Transitions"**. Sachdev, Subir, 2014. _YouTube (International Centre for Theoretical Physics)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=_LILRUprucU)
    Five-minute explanation of phase transitions driven by quantum fluctuations at absolute zero.
 3. **Quantum Phase Transitions: Hidden Patterns in Space and Time with Meigan Aronson**. Aronson, Meigan, 2025. _YouTube (Aspen Physics)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=eStz5lHrkRA)
    Aspen Center for Physics public lecture on quantum critical materials.

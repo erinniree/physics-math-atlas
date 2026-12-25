@@ -47,7 +47,7 @@ Galois representations are the 'arithmetic side' of the Langlands correspondence
    Proves Serre's modularity conjecture, a sweeping generalisation of the modularity results behind Fermat's Last Theorem.
 3. ✅ **Modular Forms and Fermat's Last Theorem**. Cornell, Gary; Silverman, Joseph H.; Stevens, Glenn, 1997. _Springer_. `research · book · survey`. [DOI 10.1007/978-1-4612-1974-3](https://doi.org/10.1007/978-1-4612-1974-3)
    Proceedings of the 1995 Boston conference: expert expositions of every ingredient of the proof of Fermat's Last Theorem.
-4. **Fearless Symmetry: Exposing the Hidden Patterns of Numbers**. Ash, Avner; Gross, Robert, 2006. _Princeton University Press_. `popular · popular-book · learning`. ISBN [9780691124926](https://openlibrary.org/isbn/9780691124926)
+4. ✅ **Fearless Symmetry: Exposing the Hidden Patterns of Numbers**. Ash, Avner; Gross, Robert, 2006. _Princeton University Press_. `popular · popular-book · learning`. ISBN [9780691124926](https://openlibrary.org/isbn/9780691124926)
    Explains Galois groups, representations and reciprocity laws for a general reader, building up to what Wiles proved and the Langlands idea.
 5. ✅ **On torsion in the cohomology of locally symmetric varieties**. Scholze, Peter, 2015. _Annals of Mathematics_. `research · paper · milestone`. [DOI 10.4007/annals.2015.182.3.3](https://doi.org/10.4007/annals.2015.182.3.3)
    Uses perfectoid methods to attach Galois representations to torsion classes, a major new input into modularity beyond the classical setting.

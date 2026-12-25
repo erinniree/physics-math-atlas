@@ -102,7 +102,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 11 | Vibrations and Waves (MIT Introductory Physics Series) — French | 1971 | undergrad | textbook | [Vibrations, normal modes and the wave equation](vibrations-and-waves.md) |
 | 12 | [An Introduction to Mechanics](https://openlibrary.org/works/OL5096257W) — Kleppner and Kolenkow | 1973 | undergrad | textbook | [Newton's laws of motion](newtonian-mechanics.md) |
 | 13 | [The Beginnings of Western Science (2nd ed. 2007)](https://openlibrary.org/works/OL3260733W) — Lindberg | 1992 | undergrad | book | [Aristotelian physics](aristotelian-physics.md) |
-| 14 | [Classical Mechanics](https://openlibrary.org/works/OL8010160W) — Taylor | 2005 | undergrad | textbook | [Rigid-body dynamics (Euler's equations)](rigid-body-dynamics.md) |
+| 14 | ✅ [Classical Mechanics](https://openlibrary.org/works/OL8010160W) — Taylor | 2005 | undergrad | textbook | [Rigid-body dynamics (Euler's equations)](rigid-body-dynamics.md) |
 | 15 | ✅ [Lectures on Classical Dynamics](https://www.damtp.cam.ac.uk/user/tong/dynamics.htm) — Tong | 2005 | undergrad | lecture-notes | [Rigid-body dynamics (Euler's equations)](rigid-body-dynamics.md) |
 | 16 | 🔗 [Theoria motus corporum solidorum seu rigidorum](https://www.17centurymaths.com/contents/mechanica3.html) — Euler | 1765 | grad | historical-text | [Rigid-body dynamics (Euler's equations)](rigid-body-dynamics.md) |
 

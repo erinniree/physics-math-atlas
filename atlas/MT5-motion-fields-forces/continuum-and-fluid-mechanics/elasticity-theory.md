@@ -8,7 +8,7 @@ _Also known as:_ Hooke's law, Young's modulus, elastic waves, beam theory
 |---|---|---|---|---|
 | theory | settled | ★★★☆☆ | 1678 | Hooke, Robert; Euler, Leonhard; Navier, Claude-Louis; Cauchy, Augustin-Louis; Love, A. E. H. |
 
-**Origin work:** Lectures de Potentia Restitutiva, or of Spring Explaining the Power of Springing Bodies (Hooke, 1678)
+**Origin work:** ✅ Lectures de Potentia Restitutiva, or of Spring Explaining the Power of Springing Bodies (Hooke, 1678)
 
 ## What it is
 
@@ -36,7 +36,7 @@ Elasticity underpins structural engineering (bridges, buildings, buckling), seis
 
 ## SHOULD read/watch
 
-1. **Lectures de Potentia Restitutiva, or of Spring Explaining the Power of Springing Bodies**. Hooke, Robert, 1678. _John Martyn, London_. `intro · historical-text · origin`
+1. ✅ **Lectures de Potentia Restitutiva, or of Spring Explaining the Power of Springing Bodies**. Hooke, Robert, 1678. _John Martyn, London_. `intro · historical-text · origin`
    Hooke publishes the solution of his anagram 'ut tensio, sic vis': the stretch of a spring is proportional to the force, the starting point of elasticity theory.
 2. 🔗 **Dialogues Concerning Two New Sciences (tr. H. Crew and A. de Salvio)**. Galilei, Galileo; Crew, Henry; de Salvio, Alfonso, 1638. _Elzevir, Leiden 1638; English tr. Macmillan 1914_. `undergrad · historical-text · origin`. [link](https://archive.org/details/dialoguesconcern00galiuoft)
    Galileo's mature work founding two sciences, the strength of materials and the mathematics of motion: falling bodies speed up uniformly so distance grows as the square of time, and projectiles follow parabolas. It is the starting point of modern mechanics.
@@ -44,7 +44,7 @@ Elasticity underpins structural engineering (bridges, buildings, buckling), seis
    Stokes's careful derivation of the equations of motion of a viscous (sticky) fluid from the idea that friction depends on how fast neighbouring layers slide; together with Navier's earlier work these are the Navier-Stokes equations that govern almost all everyday flows.
 4. **An Introduction to Continuum Mechanics**. Gurtin, Morton E., 1981. _Academic Press (Mathematics in Science and Engineering 158)_. `grad · textbook · textbook`
    A clean, rigorous introduction to the modern theory of continua: kinematics, stress, balance laws and constitutive laws for fluids and elastic solids.
-5. **Feynman Lectures Vol. II, Ch. 38: Elasticity**. Feynman, Richard P.; Leighton, Robert B.; Sands, Matthew, 1964. _The Feynman Lectures on Physics (Caltech online edition)_. `undergrad · textbook · textbook`. [link](https://www.feynmanlectures.caltech.edu/II_38.html)
+5. 🔒 **Feynman Lectures Vol. II, Ch. 38: Elasticity**. Feynman, Richard P.; Leighton, Robert B.; Sands, Matthew, 1964. _The Feynman Lectures on Physics (Caltech online edition)_. `undergrad · textbook · textbook`. [link](https://www.feynmanlectures.caltech.edu/II_38.html)
    Feynman's introduction to Hooke's law in solids, bending beams and the elastic constants.
 6. **Structures: Or Why Things Don't Fall Down**. Gordon, J. E., 1978. _Penguin_. `popular · popular-book · learning`
    Classic witty popular book on stress, strain, Hooke's law and elasticity in bridges, bones and ships.

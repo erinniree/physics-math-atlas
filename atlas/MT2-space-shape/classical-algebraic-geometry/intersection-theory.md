@@ -41,7 +41,7 @@ It makes Bézout's and Schubert's counts rigorous (Hilbert's 15th problem) and i
 
 1. ✅ **Foundations of Algebraic Geometry**. Weil, André, 1946. _American Mathematical Society Colloquium Publications 29_. `research · book · origin`. [link](https://en.wikipedia.org/wiki/Foundations_of_Algebraic_Geometry)
    Weil gives algebraic geometry rigorous foundations over any field, including a theory of intersection multiplicities, as needed for his proof of the Riemann hypothesis for curves over finite fields.
-2. ⚠️ **Algebraic Curves: An Introduction to Algebraic Geometry**. Fulton, William, 1969. _W. A. Benjamin; free author edition 2008_. `undergrad · textbook · learning`
+2. **Algebraic Curves: An Introduction to Algebraic Geometry**. Fulton, William, 1969. _W. A. Benjamin; free author edition 2008_. `undergrad · textbook · learning`
    A compact, free classic proving Bézout's theorem and Riemann-Roch for plane curves using only basic algebra. Ideal first contact with how algebra and geometry meet.
 
 ---

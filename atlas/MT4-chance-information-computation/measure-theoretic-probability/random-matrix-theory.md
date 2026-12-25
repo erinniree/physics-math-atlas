@@ -52,9 +52,9 @@ Born to model energy levels of heavy nuclei, it turned out to describe the spaci
    Tao's lecture notes on random matrices, including universality results he proved with Van Vu; drafts free on his blog.
 5. ✅ **Dynamic Scaling of Growing Interfaces**. Kardar, Mehran; Parisi, Giorgio; Zhang, Yi-Cheng, 1986. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.56.889](https://doi.org/10.1103/physrevlett.56.889)
    Introduces the KPZ equation for randomly growing surfaces (bacterial colonies, burning paper); its fluctuations turned out to follow the Tracy-Widom law.
-6. **At the Far Ends of a New Universal Law**. Natalie Wolchover, 2014. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/beyond-the-bell-curve-a-new-universal-law-20141015/)
+6. ✅ **At the Far Ends of a New Universal Law**. Natalie Wolchover, 2014. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/beyond-the-bell-curve-a-new-universal-law-20141015/)
    A popular account of the Tracy-Widom distribution from random matrix theory and why it turns up in many unrelated systems, including the shape of its rare-event tails.
-7. **Introduction to Random Matrices - Theory and Practice**. Livan, Giacomo; Novaes, Marcel; Vivo, Pierpaolo, 2017. _arXiv (Springer Briefs in Mathematical Physics 2018)_. `undergrad · textbook · textbook`. [link](https://arxiv.org/abs/1712.07903) · [arXiv:1712.07903](https://arxiv.org/abs/1712.07903)
+7. ✅ **Introduction to Random Matrices - Theory and Practice**. Livan, Giacomo; Novaes, Marcel; Vivo, Pierpaolo, 2017. _arXiv (Springer Briefs in Mathematical Physics 2018)_. `undergrad · textbook · textbook`. [link](https://arxiv.org/abs/1712.07903) · [arXiv:1712.07903](https://arxiv.org/abs/1712.07903)
    A short, hands-on introduction to random matrices with code: the Wigner semicircle, eigenvalue repulsion and the Gaussian ensembles.
 8. **Random Matrices in Unexpected Places: Atomic Nuclei, Chaotic Billiards, Riemann Zeta #SoME2**. ℏistas, 2022. _YouTube_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=Y4mnlIvVJEs)
    A popular video showing how the spacing of eigenvalues of random matrices matches nuclear energy levels, chaotic billiards and the zeros of the Riemann zeta function.

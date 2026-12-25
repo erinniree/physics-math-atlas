@@ -39,7 +39,7 @@ White dwarfs were the first place where quantum mechanics was needed to explain 
 
 ## SHOULD read/watch
 
-1. **An Introduction to Modern Astrophysics (2nd edition)**. Carroll, Bradley W.; Ostlie, Dale A., 2017. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://www.cambridge.org/9781108422161) · ISBN [9781108422161](https://openlibrary.org/isbn/9781108422161)
+1. 🔒 **An Introduction to Modern Astrophysics (2nd edition)**. Carroll, Bradley W.; Ostlie, Dale A., 2017. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://www.cambridge.org/9781108422161) · ISBN [9781108422161](https://openlibrary.org/isbn/9781108422161)
    "The big orange book": the standard undergraduate astrophysics text, covering everything from the history of astronomy and stars to galaxies and cosmology.
 
 ---

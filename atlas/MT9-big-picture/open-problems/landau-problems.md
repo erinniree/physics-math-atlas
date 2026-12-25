@@ -38,15 +38,15 @@ They show how far elementary statements about primes can outrun our methods. The
 
 1. ✅ **Small gaps between primes**. Maynard, James, 2015. _Annals of Mathematics_. `research · paper · origin`. [DOI 10.4007/annals.2015.181.1.7](https://doi.org/10.4007/annals.2015.181.1.7) · [arXiv:1311.4600](https://arxiv.org/abs/1311.4600)
    A much simpler and stronger sieve method than Zhang's, cutting the gap to 600 and showing clusters of many primes close together; cited in Maynard's 2022 Fields Medal.
-2. **Twin Prime Conjecture - Numberphile**. Numberphile, 2017. _Numberphile (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=QKHKD8bRAro)
+2. ✅ **Twin Prime Conjecture - Numberphile**. Numberphile, 2017. _Numberphile (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=QKHKD8bRAro)
    A popular introduction to the twin prime conjecture, that there are infinitely many pairs of primes two apart, and to the progress on bounded gaps between primes.
-3. **Unheralded Mathematician Bridges the Prime Gap**. Erica Klarreich, 2013. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/yitang-zhang-proves-landmark-theorem-in-distribution-of-prime-numbers-20130519/)
+3. ✅ **Unheralded Mathematician Bridges the Prime Gap**. Erica Klarreich, 2013. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/yitang-zhang-proves-landmark-theorem-in-distribution-of-prime-numbers-20130519/)
    The popular account of Yitang Zhang's proof that prime gaps stay below 70 million infinitely often, built on refined sieve methods.
-4. **Goldbach Conjecture - Numberphile**. Numberphile, 2017. _Numberphile (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=MxiTG96QOxw)
+4. ✅ **Goldbach Conjecture - Numberphile**. Numberphile, 2017. _Numberphile (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=MxiTG96QOxw)
    A popular introduction to Goldbach's conjecture that every even number above 2 is a sum of two primes, why it is believed and why it is still unproved.
 5. **The Little Book of Bigger Primes**. Ribenboim, Paulo, 2004. _Springer (2nd ed.)_. `undergrad · textbook · textbook`
    A compact, readable catalogue of what is known about primes: how many there are, their gaps, twin primes, Goldbach's conjecture, primes of the form n squared plus 1 and the sieve results behind partial answers.
-6. **An Introduction to Sieve Methods and Their Applications**. Cojocaru, Alina Carmen; Murty, M. Ram, 2006. _Cambridge University Press (LMS Student Texts 66)_. `undergrad · textbook · textbook`
+6. ✅ **An Introduction to Sieve Methods and Their Applications**. Cojocaru, Alina Carmen; Murty, M. Ram, 2006. _Cambridge University Press (LMS Student Texts 66)_. `undergrad · textbook · textbook`
    A student text that builds sieve methods from Eratosthenes through Brun and Selberg to the large sieve, with applications to twin primes and other Landau-type problems.
 
 ---

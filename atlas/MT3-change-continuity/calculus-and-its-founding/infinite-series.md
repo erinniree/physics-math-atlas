@@ -51,7 +51,7 @@ Newton and Euler treated power series as 'infinite polynomials' and used them to
    Teaches real analysis through the crises that forced it, Fourier series that broke the old calculus, and shows how Cauchy, Dirichlet, Riemann and Weierstrass rebuilt calculus on precise statements about numbers.
 5. **Théorie des fonctions analytiques**. Lagrange, Joseph-Louis, 1797. _Imprimerie de la République, Paris_. `undergrad · historical-text · milestone`
    Lagrange tried to rid calculus of infinitesimals by defining derivatives through power-series expansions; the attempt failed but introduced the prime notation f'(x) and the remainder term of Taylor's theorem, and it set the problem that Cauchy later solved.
-6. **Essence of Calculus (video series)**. Sanderson, Grant (3Blue1Brown), 2017. _3Blue1Brown (YouTube)_. `popular · video · learning`. [link](https://3blue1brown.com/topics/calculus)
+6. 🔗 **Essence of Calculus (video series)**. Sanderson, Grant (3Blue1Brown), 2017. _3Blue1Brown (YouTube)_. `popular · video · learning`. [link](https://3blue1brown.com/topics/calculus)
    A short animated series that makes derivatives, integrals, the fundamental theorem, limits and Taylor series visual and intuitive; the best first contact with calculus for an adult learner.
 7. **Analysis by Its History**. Hairer, Ernst; Wanner, Gerhard, 1996. _Springer (Undergraduate Texts in Mathematics)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL3744331W) · ISBN [9780387770314](https://openlibrary.org/isbn/9780387770314)
    Teaches real analysis in historical order, with original figures and problems from Newton, Euler and Cauchy, so the reader sees why each rigorous definition was needed.

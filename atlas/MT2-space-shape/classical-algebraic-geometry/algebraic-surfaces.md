@@ -48,7 +48,7 @@ Surfaces are where new phenomena first appear (blowing up points, exceptional cu
    A short, witty student introduction to varieties and the Zariski topology, ending with an essay on the history of the subject from the Italian school to Weil, Zariski and Grothendieck.
 5. **A brief overview of the Minimal Model Program-Paolo Cascini**. Cascini, Paolo, 2021. _Geometry and TACoS (YouTube)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=Md9fyxYpqsE)
    An overview talk on the minimal model programme, starting from the classical classification of surfaces by contracting curves.
-6. ✅ **Complex Algebraic Surfaces**. Beauville, Arnaud, 1996. _Cambridge University Press (LMS Student Texts 34, 2nd ed.)_. `grad · textbook · textbook`
+6. **Complex Algebraic Surfaces**. Beauville, Arnaud, 1996. _Cambridge University Press (LMS Student Texts 34, 2nd ed.)_. `grad · textbook · textbook`
    The short standard student text on the Enriques-Castelnuovo classification of algebraic surfaces, the crowning achievement of the Italian school, in modern language.
 
 <details><summary>Also worth a look (COULD)</summary>

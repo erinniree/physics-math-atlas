@@ -90,7 +90,7 @@ Oppenheimer and Snyder (1939) showed collapse can happen; in the 1960s horizons 
    The rigorous, mathematically careful graduate standard, strongest on causal structure, singularity theorems, black holes and the initial-value problem.
 17. ✅ **Lecture Notes on General Relativity**. Carroll, Sean M., 1997. _arXiv_. `grad · lecture-notes · learning`. [link](https://arxiv.org/abs/gr-qc/9712019) · [arXiv:gr-qc/9712019](https://arxiv.org/abs/gr-qc/9712019)
    Carroll's free graduate notes on general relativity, later expanded into Spacetime and Geometry; one of the most-used free GR resources.
-18. **Gravity: An Introduction to Einstein's General Relativity**. Hartle, James B., 2003. _Addison-Wesley_. `undergrad · textbook · textbook`. ISBN [9780805386622](https://openlibrary.org/isbn/9780805386622)
+18. ✅ **Gravity: An Introduction to Einstein's General Relativity**. Hartle, James B., 2003. _Addison-Wesley_. `undergrad · textbook · textbook`. ISBN [9780805386622](https://openlibrary.org/isbn/9780805386622)
    The 'physics first' undergraduate textbook: starts with what curved spacetime predicts (GPS, orbits, black holes) before the full mathematics.
 19. **General Relativity: The Theoretical Minimum**. Susskind, Leonard; Cabannes, Andre, 2023. _Basic Books_. `intro · textbook · learning`. ISBN [9781541601772](https://openlibrary.org/isbn/9781541601772)
    Book version of Susskind's Stanford lectures: the minimum mathematics needed to really understand GR, aimed at motivated non-specialists.

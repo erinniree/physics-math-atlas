@@ -37,7 +37,7 @@ Naturalness motivated supersymmetry, technicolor and extra dimensions and set th
 
 1. ✅ **Dynamics of spontaneous symmetry breaking in the Weinberg-Salam theory**. Susskind, Leonard, 1979. _Physical Review D_. `research · paper · origin`. [DOI 10.1103/physrevd.20.2619](https://doi.org/10.1103/physrevd.20.2619)
    Pointed out that a fundamental scalar like the Higgs is unstable against quantum corrections that want to push its mass up to the highest energy scale (the hierarchy or naturalness problem) and proposed 'technicolor' as a way out.
-2. **Quantum Field Theory and the Standard Model**. Schwartz, Matthew D., 2014. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://www.cambridge.org/us/9781107034730) · ISBN [9781107034730](https://openlibrary.org/isbn/9781107034730)
+2. 🔒 **Quantum Field Theory and the Standard Model**. Schwartz, Matthew D., 2014. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://www.cambridge.org/us/9781107034730) · ISBN [9781107034730](https://openlibrary.org/isbn/9781107034730)
    The modern successor to Peskin and Schroeder: QFT taught with the Standard Model and its experimental tests in view, up to the Higgs discovery, with a strong emphasis on effective field theory and physical intuition.
 3. **Lost in Math: How Beauty Leads Physics Astray**. Hossenfelder, Sabine, 2018. _Basic Books_. `popular · popular-book · critique`. [link](https://www.hachettebookgroup.com/titles/sabine-hossenfelder/lost-in-math/9780465094264/) · ISBN [9780465094257](https://openlibrary.org/isbn/9780465094257)
    A critique arguing that particle theorists over-relied on beauty and naturalness (as in supersymmetry), which the LHC's null results have failed to support.

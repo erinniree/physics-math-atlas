@@ -44,7 +44,7 @@ Predicted in 2011 and discovered in TaAs in 2015, Weyl semimetals realized parti
    A modern graduate text that puts topology, Berry phases and quantum Hall physics alongside the classic topics.
 3. ✅ **Topology in Condensed Matter: Tying Quantum Knots (online course)**. Akhmerov, Anton; Delft University of Technology, 2015. _TU Delft / edX; topocondmat.org_. `grad · course · learning`. [link](https://topocondmat.org/)
    Free online course with notes, code and expert video talks: Berry phase, Kitaev chain and Majoranas, Chern and Z2 insulators, Weyl semimetals.
-4. **Weyl Semimetals (by Ashvin Vishvanath)**. Vishvanath, Ashvin, 2015. _YouTube (Course on topology in condensed matter)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=MAWwa4r1qIc)
+4. ✅ **Weyl Semimetals (by Ashvin Vishvanath)**. Vishvanath, Ashvin, 2015. _YouTube (Course on topology in condensed matter)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=MAWwa4r1qIc)
    Short introduction by a co-proposer of Weyl semimetals, from the TU Delft topology in condensed matter online course.
 5. **PHENOMENOLOGY OF WEYL SEMIMETALS | Topological quantum matter**. Weizmann online, 2022. _YouTube (Weizmann online)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=xqPBYd5eMS4)
    Lecture on observable signatures of Weyl semimetals: Fermi arcs and the chiral anomaly.

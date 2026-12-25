@@ -42,7 +42,7 @@ Making Schubert's rules rigorous was Hilbert's 15th problem; the answer connects
    Surveys how Hilbert's 15th problem on making Schubert calculus rigorous was addressed by intersection theory.
 2. ✅ **Intersection Theory**. Fulton, William, 1984. _Springer (Ergebnisse; 2nd ed 1998)_. `research · textbook · textbook`. [link](https://link.springer.com/book/10.1007/978-1-4612-1700-8) · [DOI 10.1007/978-3-662-02421-8](https://doi.org/10.1007/978-3-662-02421-8) · ISBN [9780387985497](https://openlibrary.org/isbn/9780387985497)
    The definitive foundation of intersection theory (with MacPherson), making classical counting rigorous and proving Riemann-Roch theorems; winner of the Steele Prize for exposition.
-3. **Enumerative Geometry and String Theory**. Katz, Sheldon, 2006. _American Mathematical Society (Student Mathematical Library 32)_. `undergrad · textbook · textbook`
+3. ✅ **Enumerative Geometry and String Theory**. Katz, Sheldon, 2006. _American Mathematical Society (Student Mathematical Library 32)_. `undergrad · textbook · textbook`
    An undergraduate-level book that starts with counting lines meeting other lines (Schubert calculus) and leads to Gromov-Witten invariants and mirror symmetry from string theory.
 4. **Schubert Calculus**. Kleiman, S. L.; Laksov, Dan, 1972. _American Mathematical Monthly 79_. `undergrad · paper · learning`
    A classic expository article making Schubert's nineteenth-century enumerative calculus rigorous using the intersection theory of Grassmannians.

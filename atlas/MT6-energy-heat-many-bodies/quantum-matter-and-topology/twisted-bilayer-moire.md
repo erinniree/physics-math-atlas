@@ -46,7 +46,7 @@ Predicted by Bistritzer-MacDonald (2011) and seen by Cao and Jarillo-Herrero (20
    Moiré crystals of MoTe2 show fractional quantum Hall-like states with no magnetic field, a new frontier for anyons.
 3. ✅ **Fractional quantum anomalous Hall effect in multilayer graphene**. Lu, Zhengguang; Han, Tonghang; Yao, Yuxuan et al., 2024. _Nature_. `research · paper · milestone`. [DOI 10.1038/s41586-023-07010-7](https://doi.org/10.1038/s41586-023-07010-7)
    Fractional quantized Hall resistance at zero magnetic field in rhombohedral pentalayer graphene on a moiré substrate.
-4. **Magic-Angle Graphene Superlattices: Pablo Jarillo-Herrero**. Jarillo-Herrero, Pablo, 2018. _YouTube (American Physical Society)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=O2HVCjhuJlE)
+4. ✅ **Magic-Angle Graphene Superlattices: Pablo Jarillo-Herrero**. Jarillo-Herrero, Pablo, 2018. _YouTube (American Physical Society)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=O2HVCjhuJlE)
    Talk by the discoverer on how twisting two graphene sheets by about 1.1 degrees gives flat bands, correlated insulators and superconductivity.
 5. **TWISTED BILAYER GRAPHENE | Topological quantum matter**. Weizmann online, 2022. _YouTube (Weizmann online)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=LB11-exGvBQ)
    Lecture from the same Weizmann course on moiré flat bands in twisted bilayer graphene.

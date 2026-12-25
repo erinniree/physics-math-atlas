@@ -62,7 +62,7 @@ Created in 1936 by Church, Turing, Kleene and Post to answer Hilbert’s questio
    The original papers of Gödel, Church, Turing, Rosser, Kleene and Post in English, the founding documents of computability.
 6. ✅ **Computability and Logic (5th ed.)**. Boolos, George S.; Burgess, John P.; Jeffrey, Richard C., 2007. _Cambridge University Press_. `undergrad · textbook · textbook`. [DOI 10.1017/cbo9780511804076](https://doi.org/10.1017/cbo9780511804076)
    Leads from Turing machines and recursive functions to the completeness and incompleteness theorems in one accessible arc.
-7. **Introduction to Metamathematics**. Kleene, Stephen C., 1952. _North-Holland / Van Nostrand_. `grad · textbook · textbook`
+7. ✅ **Introduction to Metamathematics**. Kleene, Stephen C., 1952. _North-Holland / Van Nostrand_. `grad · textbook · textbook`
    The classic mid-century synthesis of recursion theory and metamathematics that trained a generation of logicians.
 8. ✅ **Turing Computability: Theory and Applications**. Soare, Robert I., 2016. _Springer_. `grad · textbook · textbook`. [DOI 10.1007/978-3-642-31933-4](https://doi.org/10.1007/978-3-642-31933-4)
    Modern graduate text on Turing degrees, the priority method and computably enumerable sets.

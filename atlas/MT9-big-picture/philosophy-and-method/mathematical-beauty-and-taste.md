@@ -43,7 +43,7 @@ Taste decides what gets worked on, so it quietly shapes the whole graph. It also
    Gowers contrasts theory-builders with problem-solvers and defends combinatorics, showing that mathematicians value different kinds of achievement; a companion to Dyson's birds and frogs.
 3. **Mathematics: Frontiers and Perspectives**. Arnold, Vladimir; Atiyah, Michael; Lax, Peter et al., 2000. _American Mathematical Society (International Mathematical Union)_. `research · book · survey`
    The IMU's millennium volume of essays by leading mathematicians on where mathematics is heading; contains Smale's problems and Gowers's Two Cultures.
-4. **La Valeur de la Science (The Value of Science)**. Poincare, Henri, 1905. _Flammarion, Paris_. `popular · historical-text · origin`
+4. ✅ **La Valeur de la Science (The Value of Science)**. Poincare, Henri, 1905. _Flammarion, Paris_. `popular · historical-text · origin`
    Poincare on intuition and logic in mathematics, the meaning of physical laws and the objectivity of science.
 5. **A Beautiful Question: Finding Nature's Deep Design**. Wilczek, Frank, 2015. _Penguin Press_. `popular · popular-book · learning`
    Asks whether the world embodies beautiful ideas and follows symmetry from Pythagoras to the Standard Model and beyond.

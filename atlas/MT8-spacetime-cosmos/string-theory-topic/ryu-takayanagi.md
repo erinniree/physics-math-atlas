@@ -43,7 +43,7 @@ This 2006 formula made quantum information the language of quantum gravity: Van 
    Argues that space itself is held together by entanglement: remove the entanglement and the space pulls apart. A short, influential essay behind 'it from qubit'.
 2. ✅ **Jerusalem lectures on black holes and quantum information**. Harlow, Daniel, 2016. _Reviews of Modern Physics 88, 015002_. `research · survey · survey`. [DOI 10.1103/revmodphys.88.015002](https://doi.org/10.1103/revmodphys.88.015002) · [arXiv:1409.1231](https://arxiv.org/abs/1409.1231)
    A clear graduate-level review of the information paradox, firewalls and the quantum-information ideas used to attack them.
-3. **Mark van Raamsdonk - Spacetime from Entanglement**. Van Raamsdonk, Mark, 2016. _YouTube (GraduatePhysics)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=Rj9SXDp8N1U)
+3. ✅ **Mark van Raamsdonk - Spacetime from Entanglement**. Van Raamsdonk, Mark, 2016. _YouTube (GraduatePhysics)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=Rj9SXDp8N1U)
    Mark Van Raamsdonk explains how the Ryu-Takayanagi formula suggests that spacetime connectivity is built from entanglement, a precursor of ER=EPR.
 4. **Spacetime from Bits**. Mark Van Raamsdonk, 2020. _YouTube (Mark Van Raamsdonk)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=RphKbdFhMs4)
    Three-minute popular explanation of spacetime emerging from quantum entanglement.

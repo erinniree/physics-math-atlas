@@ -80,7 +80,7 @@ Einstein predicted them in 1916 but for decades physicists doubted they were rea
    The breakthrough simulation: for the first time a computer followed two black holes through orbit, merger and ringdown, solving a problem that had resisted decades of effort.
 16. **Gravitation**. Misner, Charles W.; Thorne, Kip S.; Wheeler, John Archibald, 1973. _W. H. Freeman (reissued Princeton University Press 2017)_. `grad · textbook · textbook`. ISBN [9780691177793](https://openlibrary.org/isbn/9780691177793)
    'MTW', the giant black 1,200-page bible of GR: geometric, pictorial and encyclopedic, covering everything from tensors to black holes and gravitational-wave detection.
-17. **Gravity: An Introduction to Einstein's General Relativity**. Hartle, James B., 2003. _Addison-Wesley_. `undergrad · textbook · textbook`. ISBN [9780805386622](https://openlibrary.org/isbn/9780805386622)
+17. ✅ **Gravity: An Introduction to Einstein's General Relativity**. Hartle, James B., 2003. _Addison-Wesley_. `undergrad · textbook · textbook`. ISBN [9780805386622](https://openlibrary.org/isbn/9780805386622)
    The 'physics first' undergraduate textbook: starts with what curved spacetime predicts (GPS, orbits, black holes) before the full mathematics.
 18. ✅ **Gravity: Newtonian, Post-Newtonian, Relativistic**. Poisson, Eric; Will, Clifford M., 2014. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/cbo9781139507486](https://doi.org/10.1017/cbo9781139507486)
    Explains gravity as astronomers actually use it: Newton plus successive relativistic corrections, leading to tests and gravitational-wave sources.

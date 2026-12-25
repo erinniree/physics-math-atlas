@@ -42,7 +42,7 @@ Van der Waals explained its existence in 1873 and Einstein explained critical op
    Explains critical opalescence, the milky glow of a fluid at its critical point, as light scattered by huge density fluctuations.
 2. ✅ **The Principle of Corresponding States**. Guggenheim, E. A., 1945. _Journal of Chemical Physics 13, 253_. `research · paper · milestone`. [DOI 10.1063/1.1724033](https://doi.org/10.1063/1.1724033)
    Plots the liquid-gas coexistence curves of eight different fluids on one universal curve and finds a cube-root shape, not the square root that mean-field theory predicts: early evidence for universality.
-3. **Press release: The 1982 Nobel Prize in Physics (Wilson)**. Royal Swedish Academy of Sciences, 1982. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1982/press-release/)
+3. ✅ **Press release: The 1982 Nobel Prize in Physics (Wilson)**. Royal Swedish Academy of Sciences, 1982. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1982/press-release/)
    Announces Kenneth Wilson's prize for the theory of critical phenomena in phase transitions, building on Kadanoff's block-spin scaling.
 4. ✅ **Lectures on Statistical Physics**. Tong, David, 2012. _University of Cambridge, DAMTP (Part II course)_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/statphys.html)
    Cambridge undergraduate notes: ensembles, quantum gases (with white-dwarf degeneracy pressure), the Ising model, critical points and Landau theory, written with unusual clarity.
@@ -50,7 +50,7 @@ Van der Waals explained its existence in 1873 and Einstein explained critical op
    Graduate-entry notes on phase transitions: Ising and Landau-Ginzburg, critical exponents, scaling, Kadanoff's coarse-graining and Wilson's renormalization group, Mermin-Wagner and a first look at conformal symmetry.
 6. **How Do Magnets Work? An Introduction to the Ising Model**. ThoughtBucket, 2026. _YouTube (ThoughtBucket)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=BHHoTagq03A)
    Introductory video on the Ising model of magnetism and its phase transition (content inferred from title).
-7. **Renormalization: Why Bigger is Simpler**. Broken Symmetries, 2023. _YouTube (Broken Symmetries)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=9vFbyHNz-8g)
+7. ✅ **Renormalization: Why Bigger is Simpler**. Broken Symmetries, 2023. _YouTube (Broken Symmetries)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=9vFbyHNz-8g)
    Visual explanation of coarse-graining (Kadanoff block spins) and why critical systems look the same at every scale.
 8. **The Renormalisation Group**. Douglas Ashton, 2012. _YouTube (Douglas Ashton)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=MxRddFrEnPc)
    One-minute animation of repeated block-spin coarse-graining of an Ising model at, above and below the critical temperature.

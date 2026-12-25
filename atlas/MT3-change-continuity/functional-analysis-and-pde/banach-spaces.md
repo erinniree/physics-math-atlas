@@ -35,12 +35,12 @@ _Also linked, but not yet in the atlas:_ `optimization`
 
 1. 🔒 **Théorie des opérations linéaires**. Banach, Stefan, 1932. _Monografie Matematyczne 1, Warsaw (English: Theory of Linear Operations, North-Holland 1987)_. `research · book · origin`. [link](https://zbmath.org/?q=an%3A58.0420.01) · ISBN [9780486469836](https://openlibrary.org/isbn/9780486469836)
    The founding monograph of functional analysis: complete normed spaces (Banach spaces) and the general theorems (Hahn-Banach, open mapping, uniform boundedness) that apply to all of them.
-2. **Functional Analysis, Sobolev Spaces and Partial Differential Equations**. Brezis, Haim, 2011. _Springer (Universitext); French original 1983_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A1220.46002) · ISBN [9780387709130](https://openlibrary.org/isbn/9780387709130)
+2. 🔒 **Functional Analysis, Sobolev Spaces and Partial Differential Equations**. Brezis, Haim, 2011. _Springer (Universitext); French original 1983_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A1220.46002) · ISBN [9780387709130](https://openlibrary.org/isbn/9780387709130)
    The model graduate course linking abstract functional analysis to PDE: Hahn-Banach, weak topologies, Lp, Sobolev spaces and the variational solution of elliptic and evolution equations.
 
 ## SHOULD read/watch
 
-1. **Functional Analysis**. Rudin, Walter, 1973. _McGraw-Hill_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0253.46001)
+1. 🔒 **Functional Analysis**. Rudin, Walter, 1973. _McGraw-Hill_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0253.46001)
    A rigorous graduate text covering topological vector spaces, distributions, Fourier transforms and Banach algebras.
 2. **Introductory Functional Analysis with Applications**. Kreyszig, Erwin, 1978. _Wiley_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL1400343W) · ISBN [9780471507314](https://openlibrary.org/isbn/9780471507314)
    The gentlest introduction to functional analysis, needing only linear algebra and calculus; widely used by engineers and physicists.

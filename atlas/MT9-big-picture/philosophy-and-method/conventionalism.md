@@ -34,7 +34,7 @@ It was a key step between Kant and relativity, influencing Einstein and the logi
 
 ## SHOULD read/watch
 
-1. **La Valeur de la Science (The Value of Science)**. Poincare, Henri, 1905. _Flammarion, Paris_. `popular · historical-text · origin`
+1. ✅ **La Valeur de la Science (The Value of Science)**. Poincare, Henri, 1905. _Flammarion, Paris_. `popular · historical-text · origin`
    Poincare on intuition and logic in mathematics, the meaning of physical laws and the objectivity of science.
 2. **Science et Methode (Science and Method)**. Poincare, Henri, 1908. _Flammarion, Paris_. `popular · historical-text · origin`
    Contains Poincare's famous account of mathematical discovery (the idea that came to him stepping onto a bus), a starting point for the psychology of invention.

@@ -46,11 +46,11 @@ Lebesgue's 1902 thesis solved the problems Fourier series had exposed: with his 
 
 1. **Real Analysis: Modern Techniques and Their Applications (2nd ed.)**. Folland, Gerald B., 1999. _Wiley (1st ed. 1984)_. `grad · textbook · textbook`
    The standard first-year graduate real analysis text in the US: abstract measure theory, Lp spaces, elements of functional analysis, Fourier analysis and distributions.
-2. **Real Analysis**. Royden, H. L., 1963. _Macmillan (4th ed. with Fitzpatrick, 2010)_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0121.05501)
+2. 🔒 **Real Analysis**. Royden, H. L., 1963. _Macmillan (4th ed. with Fitzpatrick, 2010)_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0121.05501)
    Long-standard graduate course in Lebesgue measure on the line, abstract measure and integration, and basic functional analysis.
-3. **An Introduction to Measure Theory**. Tao, Terence, 2011. _American Mathematical Society (Graduate Studies in Mathematics 126)_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A1231.28001) · ISBN [9780821869192](https://openlibrary.org/isbn/9780821869192)
+3. 🔒 **An Introduction to Measure Theory**. Tao, Terence, 2011. _American Mathematical Society (Graduate Studies in Mathematics 126)_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A1231.28001) · ISBN [9780821869192](https://openlibrary.org/isbn/9780821869192)
    Grown from Tao's lecture notes (free drafts on his blog), it motivates Lebesgue measure from the problem of measuring sets and proves the main convergence theorems clearly.
-4. **Real and Complex Analysis**. Rudin, Walter, 1966. _McGraw-Hill (3rd ed. 1987)_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0142.01701)
+4. 🔒 **Real and Complex Analysis**. Rudin, Walter, 1966. _McGraw-Hill (3rd ed. 1987)_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0142.01701)
    'Big Rudin', the standard graduate text that develops measure theory, Lp and Hilbert spaces, and complex analysis as one unified subject.
 5. **The Calculus Gallery: Masterpieces from Newton to Lebesgue**. Dunham, William, 2005. _Princeton University Press_. `intro · popular-book · learning`. [link](https://openlibrary.org/works/OL2040047W) · ISBN [9780691184548](https://openlibrary.org/isbn/9780691184548)
    Thirteen landmark theorems of analysis, from Newton's series to Lebesgue's integral, explained through the original arguments; an excellent guided tour for a curious reader with school calculus.

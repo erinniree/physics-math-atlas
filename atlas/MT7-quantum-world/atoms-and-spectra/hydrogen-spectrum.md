@@ -36,7 +36,7 @@ Hydrogen is the simplest atom, so its spectrum became the test-bed of every atom
    A schoolteacher finds a simple formula that gives the exact wavelengths of the four visible hydrogen lines. Nobody knew why it worked until Bohr explained it in 1913: a numerical clue to the quantum atom.
 2. ✅ **On the constitution of atoms and molecules (Part I)**. Bohr, Niels, 1913. _Philosophical Magazine 26(151), 1-25_. `research · paper · origin`. [DOI 10.1080/14786441308634955](https://doi.org/10.1080/14786441308634955)
    Bohr postulates stable electron orbits and quantum jumps between them, and so explains the hydrogen spectrum. It mixed classical orbits with quantum rules, worked astonishingly well for hydrogen, and launched the 'old quantum theory' (Nobel 1922).
-3. **Atomic Physics**. Foot, Christopher J., 2005. _Oxford University Press (Oxford Master Series)_. `undergrad · textbook · textbook`
+3. ✅ **Atomic Physics**. Foot, Christopher J., 2005. _Oxford University Press (Oxford Master Series)_. `undergrad · textbook · textbook`
    The standard modern undergraduate text: from the hydrogen atom and fine structure through lasers, laser cooling, BEC, atomic clocks and trapped ions. The best single book for this whole sub-domain.
 
 ## SHOULD read/watch
@@ -49,7 +49,7 @@ Hydrogen is the simplest atom, so its spectrum became the test-bed of every atom
    Hänsch's account of precision hydrogen spectroscopy and the invention of the frequency comb.
 4. **Physics of Atoms and Molecules (2nd edition)**. Bransden, B. H.; Joachain, C. J., 2003. _Prentice Hall / Pearson_. `undergrad · textbook · textbook`
    The comprehensive classic covering atomic structure, molecules and their spectra, and atom-light interaction, with history.
-5. **Atomic Spectra and Atomic Structure**. Herzberg, Gerhard, 1944. _Dover_. `undergrad · textbook · textbook`
+5. ✅ **Atomic Spectra and Atomic Structure**. Herzberg, Gerhard, 1944. _Dover_. `undergrad · textbook · textbook`
    The short classic introduction to reading atomic spectra, by the later Nobel laureate in molecular spectroscopy.
 
 <details><summary>Also worth a look (COULD)</summary>

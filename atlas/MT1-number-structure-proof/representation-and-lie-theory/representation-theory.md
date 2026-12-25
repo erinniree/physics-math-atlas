@@ -64,11 +64,11 @@ Started by Frobenius (1896) for finite groups and extended by Schur, Weyl and Ca
 
 1. **Representations and Characters of Groups**. James, Gordon; Liebeck, Martin, 1993. _Cambridge University Press (2nd ed. 2001)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL29345970W)
    The gentlest undergraduate route to representations and character tables of finite groups, with many worked examples.
-2. **Lie Groups, Lie Algebras, and Representations: An Elementary Introduction**. Hall, Brian C., 2003. _Springer (Graduate Texts in Mathematics 222; 2nd ed. 2015)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL20671601W) · ISBN [9783319134673](https://openlibrary.org/isbn/9783319134673)
+2. ✅ **Lie Groups, Lie Algebras, and Representations: An Elementary Introduction**. Hall, Brian C., 2003. _Springer (Graduate Texts in Mathematics 222; 2nd ed. 2015)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL20671601W) · ISBN [9783319134673](https://openlibrary.org/isbn/9783319134673)
    Approaches Lie theory through matrix groups, so only linear algebra and calculus are needed; good first book on continuous symmetry.
-3. **The Classical Groups: Their Invariants and Representations**. Weyl, Hermann, 1939. _Princeton University Press_. `research · textbook · milestone`. [link](https://openlibrary.org/works/OL15058312W)
+3. ✅ **The Classical Groups: Their Invariants and Representations**. Weyl, Hermann, 1939. _Princeton University Press_. `research · textbook · milestone`. [link](https://openlibrary.org/works/OL15058312W)
    Weyl's synthesis of invariant theory and the representation theory of the general linear, orthogonal and symplectic groups; dense but a landmark.
-4. **Gruppentheorie und Quantenmechanik (English: The Theory of Groups and Quantum Mechanics, 1931)**. Weyl, Hermann, 1928. _S. Hirzel (Dover reprint of English ed.)_. `grad · textbook · milestone`. [link](https://openlibrary.org/works/OL1136793W) · ISBN [9780486602691](https://openlibrary.org/isbn/9780486602691)
+4. ✅ **Gruppentheorie und Quantenmechanik (English: The Theory of Groups and Quantum Mechanics, 1931)**. Weyl, Hermann, 1928. _S. Hirzel (Dover reprint of English ed.)_. `grad · textbook · milestone`. [link](https://openlibrary.org/works/OL1136793W) · ISBN [9780486602691](https://openlibrary.org/isbn/9780486602691)
    Brings group theory and symmetry into quantum mechanics, showing how spectra and conservation laws follow from symmetry groups; a founding text of the symmetry-based view of modern physics.
 5. **Group Theory and Its Application to the Quantum Mechanics of Atomic Spectra**. Wigner, Eugene P., 1959. _Academic Press (German original 1931)_. `grad · textbook · milestone`. [link](https://openlibrary.org/works/OL12598714W)
    Wigner's book explained atomic spectra, angular momentum and selection rules through group representations, a key reason Wigner received the 1963 Nobel Prize.
@@ -100,7 +100,7 @@ Started by Frobenius (1896) for finite groups and extended by Schur, Weyl and Ca
    Wigner showed that elementary particles correspond to irreducible representations of the symmetry group of special relativity, labelled by mass and spin. Since then 'a particle is a representation' has been a guiding slogan of physics.
 19. ✅ **On crystal bases of the q-analogue of universal enveloping algebras**. Kashiwara, Masaki, 1991. _Duke Mathematical Journal_. `research · paper · origin`. [DOI 10.1215/s0012-7094-91-06321-0](https://doi.org/10.1215/s0012-7094-91-06321-0)
    Crystal bases: combinatorial skeletons of quantum-group representations.
-20. **Connection of the dual space of a group with the structure of its closed subgroups**. Kazhdan, D. A., 1967. _Functional Analysis and Its Applications_. `research · paper · origin`. [DOI 10.1007/bf01075866](https://doi.org/10.1007/bf01075866)
+20. ✅ **Connection of the dual space of a group with the structure of its closed subgroups**. Kazhdan, D. A., 1967. _Functional Analysis and Its Applications_. `research · paper · origin`. [DOI 10.1007/bf01075866](https://doi.org/10.1007/bf01075866)
    Kazhdan's property (T), a rigidity property of groups used from expander graphs to ergodic theory (Shaw 2020).
 
 <details><summary>Also worth a look (COULD)</summary>

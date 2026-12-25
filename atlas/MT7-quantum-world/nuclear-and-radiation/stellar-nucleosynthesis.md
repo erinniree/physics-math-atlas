@@ -57,7 +57,7 @@ Bethe (1939), Hoyle (1954) and B2FH (1957) explained the abundance of every elem
    A modern nuclear physics text with strong links to astrophysics and cosmology.
 4. ✅ **Multi-messenger Observations of a Binary Neutron Star Merger**. Abbott, B. P.; LIGO, Virgo and partner collaborations, 2017. _Astrophysical Journal Letters 848, L12_. `research · paper · milestone`. [DOI 10.3847/2041-8213/aa91c9](https://doi.org/10.3847/2041-8213/aa91c9) · [arXiv:1710.05833](https://arxiv.org/abs/1710.05833)
    The same merger seen by about 70 observatories in gamma rays, light and radio: a "kilonova" making heavy elements by the r-process, founding multi-messenger astronomy.
-5. **Big Bang: The Origin of the Universe**. Singh, Simon, 2004. _Fourth Estate_. `popular · popular-book · learning`. ISBN [9780007162208](https://openlibrary.org/isbn/9780007162208)
+5. ✅ **Big Bang: The Origin of the Universe**. Singh, Simon, 2004. _Fourth Estate_. `popular · popular-book · learning`. ISBN [9780007162208](https://openlibrary.org/isbn/9780007162208)
    Lively, story-driven history of cosmology from the ancient Greeks to COBE, including the Big Bang versus steady-state battle.
 
 ---

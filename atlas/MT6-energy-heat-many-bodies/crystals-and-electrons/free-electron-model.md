@@ -39,7 +39,7 @@ This simple model explains why metals conduct electricity and heat and, in its q
 
 ## SHOULD read/watch
 
-1. **The Oxford Solid State Basics**. Simon, Steven H., 2013. _Oxford University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780199680764) · ISBN [9780199680764](https://openlibrary.org/isbn/9780199680764)
+1. ✅ **The Oxford Solid State Basics**. Simon, Steven H., 2013. _Oxford University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780199680764) · ISBN [9780199680764](https://openlibrary.org/isbn/9780199680764)
    A short, friendly modern introduction to solid state physics, born from Oxford lectures; the best first book for a newcomer.
 2. ✅ **Topics in Quantum Mechanics (Applications of Quantum Mechanics)**. Tong, David, 2017. _University of Cambridge (DAMTP)_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/aqm.html)
    Free undergraduate notes whose chapter on band structure is one of the clearest introductions to electrons in a lattice.

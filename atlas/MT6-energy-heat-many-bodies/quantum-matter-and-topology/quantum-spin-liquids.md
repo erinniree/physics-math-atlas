@@ -48,7 +48,7 @@ Spin liquids are expected to host fractionalized excitations and topological ord
    From the inventor of topological order: a field-theory text that goes from basics to topological and string-net order.
 4. **Field Theories of Condensed Matter Physics**. Fradkin, Eduardo, 2013. _Cambridge University Press (2nd ed.)_. `research · textbook · textbook`. [link](https://openlibrary.org/isbn/9780521764445) · ISBN [9780521764445](https://openlibrary.org/isbn/9780521764445)
    Advanced field-theory treatment of strongly correlated systems, spin liquids and quantum Hall physics.
-5. **Prof. Leon Balents: "Spin Liquids" (Lecture 1 of 2)**. Balents, Leon, 2020. _YouTube (Princeton Center for Complex Materials)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=CUg-sGeuJA8)
+5. ⚠️ **Prof. Leon Balents: "Spin Liquids" (Lecture 1 of 2)**. Balents, Leon, 2020. _YouTube (Princeton Center for Complex Materials)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=CUg-sGeuJA8)
    Lecture by Leon Balents on magnets that never order even at zero temperature, with fractionalised excitations.
 6. **More and Different: Notes from a Thoughtful Curmudgeon**. Anderson, Philip W., 2011. _World Scientific_. `popular · popular-book · learning`. [link](https://openlibrary.org/isbn/9789814350143) · ISBN [9789814350143](https://openlibrary.org/isbn/9789814350143)
    Essays by P. W. Anderson on emergence, localization, spin liquids (RVB) and condensed-matter history.

@@ -57,7 +57,7 @@ A centenary echo of Hilbert's list that maps today's deepest gaps: two problems 
    Describes the conjecture linking the number of rational solutions of an elliptic curve equation to the behaviour of an associated function, a central problem of number theory.
 6. 🔗 **The Poincare Conjecture (official problem description)**. Milnor, John, 2000. _Clay Mathematics Institute_. `grad · problem-list · survey`. [link](https://www.claymath.org/wp-content/uploads/2022/06/poincare.pdf)
    Milnor's official account of the Poincare conjecture and its history, written before Perelman's proof.
-7. **The Millennium Problems: The Seven Greatest Unsolved Mathematical Puzzles of Our Time**. Devlin, Keith, 2002. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/millenniumproble0000devl_y0h3) · ISBN [9780465017294](https://openlibrary.org/isbn/9780465017294)
+7. ✅ **The Millennium Problems: The Seven Greatest Unsolved Mathematical Puzzles of Our Time**. Devlin, Keith, 2002. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/millenniumproble0000devl_y0h3) · ISBN [9780465017294](https://openlibrary.org/isbn/9780465017294)
    Plain-language chapters on each Clay Millennium problem, including the Navier-Stokes existence problem and the Hodge conjecture, explaining what they ask and why they matter.
 8. 🔗 **Prize for Resolution of the Poincare Conjecture Awarded to Dr. Grigoriy Perelman (press release)**. Clay Mathematics Institute, 2010. _Clay Mathematics Institute_. `popular · problem-list · milestone`. [link](https://www.claymath.org/wp-content/uploads/2022/06/Poincare-press-release.pdf)
    The 18 March 2010 announcement awarding the first Millennium Prize to Perelman, who later declined it.

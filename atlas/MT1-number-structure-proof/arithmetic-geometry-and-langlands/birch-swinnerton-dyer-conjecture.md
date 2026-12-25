@@ -51,7 +51,7 @@ It is a Clay Millennium Problem and the main open question about rational points
    Proves the average rank of elliptic curves over the rationals is bounded (below 1.5), via geometry-of-numbers counting; a new statistical approach to BSD.
 4. ✅ **A majority of elliptic curves over Q satisfy the Birch and Swinnerton-Dyer conjecture**. Bhargava, Manjul; Skinner, Christopher; Zhang, Wei, 2014. _arXiv_. `research · paper · milestone`. [link](https://arxiv.org/abs/1407.1826) · [arXiv:1407.1826](https://arxiv.org/abs/1407.1826)
    Combines average-rank counting with Iwasawa theory and Gross-Zagier-Kolyvagin to show more than 66% of elliptic curves satisfy (the rank part of) BSD.
-5. **Elliptic Tales: Curves, Counting, and Number Theory**. Ash, Avner; Gross, Robert, 2012. _Princeton University Press_. `popular · popular-book · learning`. ISBN [9780691151199](https://openlibrary.org/isbn/9780691151199)
+5. ✅ **Elliptic Tales: Curves, Counting, and Number Theory**. Ash, Avner; Gross, Robert, 2012. _Princeton University Press_. `popular · popular-book · learning`. ISBN [9780691151199](https://openlibrary.org/isbn/9780691151199)
    A popular-level route to the Birch and Swinnerton-Dyer conjecture: what elliptic curves are, how to count their points, and what L-functions measure.
 
 <details><summary>Also worth a look (COULD)</summary>

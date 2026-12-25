@@ -39,7 +39,7 @@ The Bednorz-Müller discovery (Nobel 1987) triggered an explosion of research an
    Reports superconductivity near 35 K in a copper-oxide ceramic, far above what BCS-type materials allowed, launching the high-temperature superconductivity rush (Nobel 1987, the fastest ever).
 2. ✅ **Doping a Mott insulator: Physics of high-temperature superconductivity**. Lee, Patrick A.; Nagaosa, Naoto; Wen, Xiao-Gang, 2006. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.78.17](https://doi.org/10.1103/revmodphys.78.17)
    Review of the leading theoretical picture of cuprate superconductors: add holes to a Mott insulator and get superconductivity.
-3. **Superconductivity, Superfluids and Condensates**. Annett, James F., 2004. _Oxford University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780198507567) · ISBN [9780198507567](https://openlibrary.org/isbn/9780198507567)
+3. ✅ **Superconductivity, Superfluids and Condensates**. Annett, James F., 2004. _Oxford University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780198507567) · ISBN [9780198507567](https://openlibrary.org/isbn/9780198507567)
    An approachable undergraduate-level book unifying superfluid helium, Bose-Einstein condensates and superconductors.
 
 ## SHOULD read/watch

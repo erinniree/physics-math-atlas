@@ -8,7 +8,7 @@ _Also known as:_ CH, Hilbert’s first problem
 |---|---|---|---|---|
 | problem | open-problem | ★★★★☆ | 1878 | Cantor, Georg; Gödel, Kurt; Cohen, Paul J.; Woodin, W. Hugh |
 
-**Origin work:** Ein Beitrag zur Mannigfaltigkeitslehre (Cantor, 1878)
+**Origin work:** ✅ Ein Beitrag zur Mannigfaltigkeitslehre (Cantor, 1878)
 
 ## What it is
 
@@ -54,7 +54,7 @@ CH was Hilbert’s first problem and became the emblem of independence: a natura
    Cohen's own short book presenting logic, set theory and his forcing proof that the continuum hypothesis is independent of the standard axioms.
 5. **The Consistency of the Axiom of Choice and of the Generalized Continuum-Hypothesis with the Axioms of Set Theory**. Gödel, Kurt, 1940. _Princeton University Press (Annals of Mathematics Studies 3)_. `research · book · origin`
    The full monograph version of Gödel’s 1938 announcement, constructing the universe L.
-6. **The unsolvable problem that launched a revolution in set theory**. Aleph 0, 2023. _Aleph 0 (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=neYulXSt7Tc)
+6. ✅ **The unsolvable problem that launched a revolution in set theory**. Aleph 0, 2023. _Aleph 0 (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=neYulXSt7Tc)
    Explains Cantor's continuum hypothesis, Gödel's proof that it cannot be disproved and Cohen's forcing method showing it cannot be proved from the usual axioms.
 7. **The Infinity Problem that BROKE Mathematics (The Continuum Hypothesis)**. Up and Atom, 2025. _Up and Atom (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=Gz6qefUi3Ho)
    A popular introduction to sizes of infinity and the question whether any infinity lies strictly between the whole numbers and the real line.
@@ -68,7 +68,7 @@ CH was Hilbert’s first problem and became the emblem of independence: a natura
    A popular classic on the mathematics and philosophy of infinity, from Cantor's transfinite numbers to large cardinals and the continuum problem.
 12. **Set Theory**. Kunen, Kenneth, 2011. _College Publications (Studies in Logic 34)_. `grad · textbook · textbook`. ISBN [9781848900509](https://openlibrary.org/isbn/9781848900509)
    The standard graduate textbook for learning forcing and independence proofs, rewritten from Kunen’s 1980 classic "Set Theory: An Introduction to Independence Proofs".
-13. **Ein Beitrag zur Mannigfaltigkeitslehre**. Cantor, Georg, 1878. _Journal für die reine und angewandte Mathematik 84_. `research · paper · origin`
+13. ✅ **Ein Beitrag zur Mannigfaltigkeitslehre**. Cantor, Georg, 1878. _Journal für die reine und angewandte Mathematik 84_. `research · paper · origin`
    Cantor shows that a line and a plane have the same number of points ("I see it, but I don't believe it") and first states the Continuum Hypothesis, that every infinite set of reals is either countable or as large as all the reals.
 
 <details><summary>Also worth a look (COULD)</summary>

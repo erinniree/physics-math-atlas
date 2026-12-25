@@ -40,7 +40,7 @@ Proposed by Bombelli, Lee, Meyer and Sorkin in 1987, it is the most minimal disc
 
 1. **Quantum Gravity**. Kiefer, Claus, 2004. _Oxford University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL13630043W) · ISBN [9780199212521](https://openlibrary.org/isbn/9780199212521)
    A balanced survey textbook of all approaches to quantum gravity, strong on quantum cosmology and the problem of time.
-2. **Causal Set Theory Explained | Fay Dowker**. Dowker, Fay, 2024. _YouTube (Curt Jaimungal)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=ef-kMKjpAEw)
+2. ✅ **Causal Set Theory Explained | Fay Dowker**. Dowker, Fay, 2024. _YouTube (Curt Jaimungal)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=ef-kMKjpAEw)
    Fay Dowker explains the idea that spacetime is a discrete set of events ordered by cause and effect.
 3. **Causal Set Theory: a Status Report | Sumati Surya**. Surya, Sumati, 2021. _YouTube (International Society for Quantum Gravity)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=0VCZVoTbFl8)
    Short status talk on causal set quantum gravity and its prediction of a fluctuating cosmological constant.

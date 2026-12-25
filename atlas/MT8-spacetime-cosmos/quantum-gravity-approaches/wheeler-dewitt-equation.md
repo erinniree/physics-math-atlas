@@ -42,7 +42,7 @@ DeWitt's 1967 work started canonical quantum gravity, the root of loop quantum g
    Proposes the 'no-boundary' quantum state for the whole universe, a famous application of quantum cosmology.
 2. **Quantum Gravity**. Rovelli, Carlo, 2004. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL8332051W) · ISBN [9780521715966](https://openlibrary.org/isbn/9780521715966)
    Rovelli's textbook on background-independent quantum gravity, with a strong conceptual first half on what space and time mean.
-3. **The Wheeler-DeWitt Equation - Renate Loll**. Loll, Renate, 2017. _YouTube (Nomen Nominandum)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=qjnA7yifOo8)
+3. ✅ **The Wheeler-DeWitt Equation - Renate Loll**. Loll, Renate, 2017. _YouTube (Nomen Nominandum)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=qjnA7yifOo8)
    Renate Loll explains the Wheeler-DeWitt equation of canonical quantum gravity and why time seems to vanish from it.
 4. **Canonical Quantization of Gravity and the Wheeler-DeWitt Equation - T. Daniel**. Rutgers Graduate-Undergrad Seminar in Math-Phys, 2023. _YouTube (Rutgers Graduate-Undergrad Seminar in Math-Phys)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=5BMQCZj0ml8)
    Student seminar deriving the ADM Hamiltonian form of GR and the Wheeler-DeWitt equation.

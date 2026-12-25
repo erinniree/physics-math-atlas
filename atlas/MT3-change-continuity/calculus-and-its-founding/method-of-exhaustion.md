@@ -43,12 +43,12 @@ It is the first rigorous handling of the infinitely small: Archimedes used it to
    Archimedes' letter to Eratosthenes (c. 250 BC, rediscovered in a palimpsest in 1906) shows how he found areas and volumes by slicing figures into infinitely thin pieces and 'weighing' them, then proved the results rigorously by exhaustion. It is the deepest ancient anticipation of integral calculus.
 3. ✅ **The Thirteen Books of Euclid's Elements (tr. T. L. Heath)**. Euclid; Heath, Thomas Little, 300 BCE. _Dover (reprint of Cambridge University Press 1908/1926)_. `undergrad · historical-text · origin`. [link](https://archive.org/details/bub_gb_UhgPAAAAIAAJ) · ISBN [9780486600888](https://openlibrary.org/isbn/9780486600888)
    The most influential mathematics book ever written: starting from a handful of definitions and five postulates, it proves 465 propositions of plane and solid geometry and number theory. It set the template of definition, axiom, theorem and proof that all later mathematics follows.
-4. **The History of the Calculus and Its Conceptual Development**. Boyer, Carl B., 1949. _Hafner (Dover reprint 1959)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL33724247W)
+4. ✅ **The History of the Calculus and Its Conceptual Development**. Boyer, Carl B., 1949. _Hafner (Dover reprint 1959)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL33724247W)
    The standard intellectual history of calculus, tracing how the ideas of limit, derivative and integral developed from the Greeks to Weierstrass.
 
 ## SHOULD read/watch
 
-1. **Infinite Powers: How Calculus Reveals the Secrets of the Universe**. Strogatz, Steven, 2019. _Houghton Mifflin Harcourt_. `popular · popular-book · learning`. ISBN [9781328879981](https://openlibrary.org/isbn/9781328879981)
+1. ✅ **Infinite Powers: How Calculus Reveals the Secrets of the Universe**. Strogatz, Steven, 2019. _Houghton Mifflin Harcourt_. `popular · popular-book · learning`. ISBN [9781328879981](https://openlibrary.org/isbn/9781328879981)
    A lively popular history of calculus from Archimedes to modern applications such as GPS and epidemics, built around the 'infinity principle' of slicing hard problems into infinitely many easy pieces.
 2. ✅ **MacTutor History of Mathematics: The rise of calculus**. O'Connor, John J.; Robertson, Edmund F., 1996. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/The_rise_of_calculus/)
    Short history of the ideas that led to calculus, from Archimedes to Cavalieri, Fermat, Wallis, Barrow, Newton and Leibniz.

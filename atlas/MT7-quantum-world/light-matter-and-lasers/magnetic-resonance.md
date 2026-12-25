@@ -38,7 +38,7 @@ Rabi's 1938 beam method became NMR in bulk matter (Bloch, Purcell 1946), one of 
    Detects nuclear magnetic resonance in ordinary bulk matter (water) by the voltage the precessing nuclei induce in a coil. With Purcell's paper it opened NMR as a universal probe of chemistry and later medicine (MRI).
 3. ✅ **Resonance Absorption by Nuclear Magnetic Moments in a Solid**. Purcell, Edward M.; Torrey, H. C.; Pound, Robert V., 1946. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.69.37](https://doi.org/10.1103/physrev.69.37)
    Detects nuclear magnetic resonance in solid paraffin by the radio energy it absorbs, independently of Bloch. Together they turned a beam technique into bench-top NMR.
-4. **Atomic Physics**. Foot, Christopher J., 2005. _Oxford University Press (Oxford Master Series)_. `undergrad · textbook · textbook`
+4. ✅ **Atomic Physics**. Foot, Christopher J., 2005. _Oxford University Press (Oxford Master Series)_. `undergrad · textbook · textbook`
    The standard modern undergraduate text: from the hydrogen atom and fine structure through lasers, laser cooling, BEC, atomic clocks and trapped ions. The best single book for this whole sub-domain.
 
 ## SHOULD read/watch

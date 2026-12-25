@@ -36,7 +36,7 @@ Spectral lines were the main clue to atomic structure: their regular patterns de
 
 1. ✅ **Chemische Analyse durch Spectralbeobachtungen**. Kirchhoff, Gustav Robert; Bunsen, Robert Wilhelm, 1860. _Annalen der Physik_. `research · paper · origin`. [DOI 10.1002/andp.18601860602](https://doi.org/10.1002/andp.18601860602)
    Shows that every chemical element gives off its own fixed pattern of coloured lines, so light can reveal what something is made of. This founded spectral analysis, found new elements (caesium, rubidium) and later revealed the chemistry of the Sun and stars.
-2. **Atomic Physics**. Foot, Christopher J., 2005. _Oxford University Press (Oxford Master Series)_. `undergrad · textbook · textbook`
+2. ✅ **Atomic Physics**. Foot, Christopher J., 2005. _Oxford University Press (Oxford Master Series)_. `undergrad · textbook · textbook`
    The standard modern undergraduate text: from the hydrogen atom and fine structure through lasers, laser cooling, BEC, atomic clocks and trapped ions. The best single book for this whole sub-domain.
 
 ## SHOULD read/watch
@@ -45,7 +45,7 @@ Spectral lines were the main clue to atomic structure: their regular patterns de
    While testing glass, Fraunhofer maps hundreds of dark lines in sunlight. Kirchhoff and Bunsen later explained them as elements in the Sun absorbing their own colours.
 2. ✅ **A New Type of Secondary Radiation**. Raman, C. V.; Krishnan, K. S., 1928. _Nature_. `research · paper · origin`. [DOI 10.1038/121501c0](https://doi.org/10.1038/121501c0)
    Light scattered by molecules comes out with slightly shifted colours that reveal molecular vibrations. Raman spectroscopy became a standard way to fingerprint molecules.
-3. **Atomic Spectra and Atomic Structure**. Herzberg, Gerhard, 1944. _Dover_. `undergrad · textbook · textbook`
+3. ✅ **Atomic Spectra and Atomic Structure**. Herzberg, Gerhard, 1944. _Dover_. `undergrad · textbook · textbook`
    The short classic introduction to reading atomic spectra, by the later Nobel laureate in molecular spectroscopy.
 4. **Physics of Atoms and Molecules (2nd edition)**. Bransden, B. H.; Joachain, C. J., 2003. _Prentice Hall / Pearson_. `undergrad · textbook · textbook`
    The comprehensive classic covering atomic structure, molecules and their spectra, and atom-light interaction, with history.

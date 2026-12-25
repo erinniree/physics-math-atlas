@@ -65,7 +65,7 @@ Primes are the atoms of arithmetic, and almost every question in number theory i
    Narrative history of the Riemann hypothesis and the people who chased it, from Gauss to quantum chaos and cryptography.
 2. **Number Theory Revealed: A Masterclass**. Granville, Andrew, 2019. _American Mathematical Society_. `undergrad · textbook · textbook`
    A modern undergraduate textbook by a leading analytic number theorist that links elementary topics to current research themes.
-3. **The Millennium Problems: The Seven Greatest Unsolved Mathematical Puzzles of Our Time**. Devlin, Keith, 2002. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/millenniumproble0000devl_y0h3) · ISBN [9780465017294](https://openlibrary.org/isbn/9780465017294)
+3. ✅ **The Millennium Problems: The Seven Greatest Unsolved Mathematical Puzzles of Our Time**. Devlin, Keith, 2002. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/millenniumproble0000devl_y0h3) · ISBN [9780465017294](https://openlibrary.org/isbn/9780465017294)
    Plain-language chapters on each Clay Millennium problem, including the Navier-Stokes existence problem and the Hodge conjecture, explaining what they ask and why they matter.
 4. ✅ **What Is Mathematics? An Elementary Approach to Ideas and Methods**. Courant, Richard; Robbins, Herbert, 1941. _Oxford University Press_. `intro · popular-book · learning`. [link](https://archive.org/details/whatismathematic01cour) · ISBN [9780195005172](https://openlibrary.org/isbn/9780195005172)
    A classic tour of mathematical ideas for the educated layperson; its chapters on limits, the number continuum, maxima and minima (soap films) and calculus are an ideal entry to analysis.

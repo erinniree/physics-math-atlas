@@ -44,7 +44,7 @@ Computation answered what three centuries of analysis could not: the solar syste
    Teaches Lagrangian and Hamiltonian mechanics by writing computer programs that compute them, by a computer scientist and the astronomer who showed Pluto's orbit is chaotic.
 3. ✅ **Solar System Dynamics**. Murray, Carl D.; Dermott, Stanley F., 1999. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/cbo9781139174817](https://doi.org/10.1017/cbo9781139174817)
    The standard modern textbook of celestial mechanics: two-body orbits, the restricted three-body problem and Lagrange points, perturbation theory, resonances, tides, rings and chaos.
-4. **The Stability of The Solar System - Scott Tremaine**. Tremaine, Scott, 2014. _YouTube (Serious Science)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=97Dg2sWXUiM)
+4. ✅ **The Stability of The Solar System - Scott Tremaine**. Tremaine, Scott, 2014. _YouTube (Serious Science)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=97Dg2sWXUiM)
    Scott Tremaine explains the history from Laplace's perturbation theory to computer integrations showing the solar system is chaotic but probably stable for billions of years.
 5. **Stability and Chaos in the Solar System. From Poincaré to the present**. Institut Henri Poincaré, 2013. _YouTube (Institut Henri Poincaré)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=Ycs0wHku5Cw)
    Lecture tracing celestial perturbation theory from Poincaré to modern numerical studies of solar-system chaos.

@@ -58,9 +58,9 @@ This was a shock: an object of pure geometry has entropy, so it must have hidden
    Kip Thorne's story of black-hole physics: Chandrasekhar's limit, neutron stars, spinning Kerr holes, no-hair and Hawking radiation, told through the people involved.
 8. **The Black Hole War: My Battle with Stephen Hawking to Make the World Safe for Quantum Mechanics**. Susskind, Leonard, 2008. _Little, Brown_. `popular · popular-book · learning`. [link](https://archive.org/details/blackholewarmyba0000suss) · ISBN [9780316016407](https://openlibrary.org/isbn/9780316016407)
    Susskind's account of the information paradox, black-hole entropy and holography, the background to ER=EPR.
-9. **What Survives Inside A Black Hole?**. PBS Space Time, 2018. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=GscfuQWZFAo)
+9. ✅ **What Survives Inside A Black Hole?**. PBS Space Time, 2018. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=GscfuQWZFAo)
    Why a black hole keeps only mass, spin and charge (the no-hair theorem) and how that clashes with information and entropy.
-10. **The Black Hole Entropy Enigma**. PBS Space Time, 2018. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=Ab8JIzckx_M)
+10. ✅ **The Black Hole Entropy Enigma**. PBS Space Time, 2018. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=Ab8JIzckx_M)
    Tells the Bekenstein-Hawking story: why black holes must carry entropy proportional to horizon area and what that hints about quantum gravity.
 11. **The Black Hole Information Paradox**. PBS Space Time, 2018. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=9XkHBmE-N34)
    Hawking radiation and the puzzle of whether information that falls into a black hole is lost.

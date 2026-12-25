@@ -74,7 +74,7 @@ Special relativity ended the idea of absolute time and merged space and time. It
    A friendly modern introduction with many solved problems and paradoxes (twins, ladders, trains), from a Harvard teacher.
 3. 🔗 **Über die spezielle und die allgemeine Relativitätstheorie, gemeinverständlich (Relativity: The Special and General Theory)**. Einstein, Albert, 1917. _Vieweg, Braunschweig (English: Methuen 1920)_. `popular · popular-book · learning`. [link](https://www.gutenberg.org/ebooks/5001)
    Einstein's own popular explanation, with trains, embankments and lightning flashes; still a clear first read on what simultaneity and curved spacetime mean.
-4. **Relativitätstheorie (Theory of Relativity)**. Pauli, Wolfgang, 1921. _Encyklopädie der mathematischen Wissenschaften V19 (English: Pergamon 1958, Dover)_. `grad · survey · survey`
+4. ✅ **Relativitätstheorie (Theory of Relativity)**. Pauli, Wolfgang, 1921. _Encyklopädie der mathematischen Wissenschaften V19 (English: Pergamon 1958, Dover)_. `grad · survey · survey`
    Written by Pauli at age 21; Einstein praised it. A complete, compact survey of both theories as they stood in 1921, still admired for clarity.
 5. **Special Relativity and Classical Field Theory: The Theoretical Minimum**. Susskind, Leonard; Friedman, Art, 2017. _Basic Books_. `intro · textbook · learning`. ISBN [9780241293324](https://openlibrary.org/isbn/9780241293324)
    For motivated non-specialists: derives Maxwell's equations from relativity and an action principle, with gauge invariance, at a gentle mathematical level.
@@ -118,7 +118,7 @@ Special relativity ended the idea of absolute time and merged space and time. It
    String theory for undergraduates who know basic quantum mechanics and relativity; the gentlest serious introduction.
 25. ✅ **PBS Space Time (YouTube channel)**. O'Dowd, Matt, 2015. _PBS Digital Studios (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/@pbsspacetime)
    Astrophysicist Matt O'Dowd's weekly episodes on relativity, quantum physics and cosmology, unusually deep for a popular channel.
-26. **In Pursuit of the Unknown: 17 Equations That Changed the World**. Stewart, Ian, 2012. _Basic Books / Profile_. `popular · popular-book · learning`. [link](https://archive.org/details/inpursuitofunkno0000stew) · ISBN [9780465029730](https://openlibrary.org/isbn/9780465029730)
+26. ✅ **In Pursuit of the Unknown: 17 Equations That Changed the World**. Stewart, Ian, 2012. _Basic Books / Profile_. `popular · popular-book · learning`. [link](https://archive.org/details/inpursuitofunkno0000stew) · ISBN [9780465029730](https://openlibrary.org/isbn/9780465029730)
    Seventeen equations, from Pythagoras to Black-Scholes, each explained with its history and its consequences: a compact map of how mathematics shaped physics and society.
 27. **The Fabric of the Cosmos: Space, Time, and the Texture of Reality**. Greene, Brian, 2004. _Knopf_. `popular · popular-book · learning`. [link](https://archive.org/details/fabricofcosmossp0000gree_i1g2) · ISBN [9780375412882](https://openlibrary.org/isbn/9780375412882)
    What space and time really are: relativity, entanglement, the arrow of time and inflationary cosmology for non-specialists.

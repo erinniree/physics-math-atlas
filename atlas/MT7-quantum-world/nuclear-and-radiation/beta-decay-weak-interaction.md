@@ -44,7 +44,7 @@ _Also linked, but not yet in the atlas:_ `symmetry`
 
 1. ✅ **Detection of the Free Neutrino: a Confirmation**. Cowan, Clyde L.; Reines, Frederick; Harrison, F. B. et al., 1956. _Science_. `research · experiment · milestone`. [DOI 10.1126/science.124.3212.103](https://doi.org/10.1126/science.124.3212.103)
    Detected antineutrinos from a nuclear reactor, proving that Pauli's 'undetectable' particle is real 26 years after it was proposed.
-2. **Inward Bound: Of Matter and Forces in the Physical World**. Pais, Abraham, 1986. _Oxford University Press_. `undergrad · survey · survey`. [link](https://archive.org/details/inwardboundofmat0000pais) · ISBN [9780198519713](https://openlibrary.org/isbn/9780198519713)
+2. ✅ **Inward Bound: Of Matter and Forces in the Physical World**. Pais, Abraham, 1986. _Oxford University Press_. `undergrad · survey · survey`. [link](https://archive.org/details/inwardboundofmat0000pais) · ISBN [9780198519713](https://openlibrary.org/isbn/9780198519713)
    A physicist-historian's detailed history of subatomic physics from radioactivity to the gauge theories of the 1980s.
 3. **Particles and Nuclei: An Introduction to the Physical Concepts**. Povh, Bogdan; Rith, Klaus; Scholz, Christoph et al., 1995. _Springer_. `undergrad · textbook · textbook`
    A concise conceptual tour of nuclei and particles, built around scattering experiments that reveal structure.

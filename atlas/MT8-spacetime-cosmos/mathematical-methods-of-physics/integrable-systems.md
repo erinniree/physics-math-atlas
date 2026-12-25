@@ -47,13 +47,13 @@ Exact solutions are precious benchmarks in a subject full of approximations. The
    Overview of a large collaboration review showing that the simplest AdS/CFT pair is exactly solvable using Bethe-ansatz techniques from 1930s spin chains.
 4. ✅ **How Algebraic Bethe Ansatz works for integrable model**. Faddeev, Ludwig, 1996. _Les Houches lectures / arXiv_. `grad · lecture-notes · learning`. [link](https://arxiv.org/abs/hep-th/9605187) · [arXiv:hep-th/9605187](https://arxiv.org/abs/hep-th/9605187)
    The classic lecture notes on the algebraic (quantum inverse scattering) Bethe ansatz by its main architect.
-5. **Basic Lectures on Bethe Ansatz (Pedagogical Lecture 01) by Fabio Franchini**. Franchini, Fabio, 2018. _YouTube (International Centre for Theoretical Sciences)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=SIP5WAZzhuE)
+5. ✅ **Basic Lectures on Bethe Ansatz (Pedagogical Lecture 01) by Fabio Franchini**. Franchini, Fabio, 2018. _YouTube (International Centre for Theoretical Sciences)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=SIP5WAZzhuE)
    Pedagogical lecture introducing exactly solvable quantum chains and Bethe's 1931 ansatz.
 6. **Mathematical Methods of Classical Mechanics**. Arnold, Vladimir I., 1978. _Springer, Graduate Texts in Mathematics 60 (transl. Vogtmann and Weinstein)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL27378785W) · ISBN [9781475716931](https://openlibrary.org/isbn/9781475716931)
    Rewrites classical mechanics in the language of modern geometry (manifolds, differential forms, symplectic structure); the book that made mechanics a living branch of mathematics again.
 7. ✅ **Integrals of nonlinear equations of evolution and solitary waves**. Lax, Peter D., 1968. _Communications on Pure and Applied Mathematics 21_. `research · paper · milestone`. [DOI 10.1002/cpa.3160210503](https://doi.org/10.1002/cpa.3160210503)
    Lax recast the inverse scattering method in terms of a 'Lax pair' of operators, the algebraic structure that identifies and explains integrable equations; cited for Lax's 2005 Abel Prize.
-8. **The Self-Duality Equations on a Riemann Surface**. Hitchin, N. J., 1987. _Proceedings of the London Mathematical Society_. `research · paper · origin`. [DOI 10.1112/plms/s3-55.1.59](https://doi.org/10.1112/plms/s3-55.1.59)
+8. ✅ **The Self-Duality Equations on a Riemann Surface**. Hitchin, N. J., 1987. _Proceedings of the London Mathematical Society_. `research · paper · origin`. [DOI 10.1112/plms/s3-55.1.59](https://doi.org/10.1112/plms/s3-55.1.59)
    Higgs bundles and the Hitchin system, a meeting point of geometry, physics and the Langlands programme (Shaw 2016).
 
 ---

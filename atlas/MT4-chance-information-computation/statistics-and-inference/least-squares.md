@@ -49,9 +49,9 @@ _Also linked, but not yet in the atlas:_ `optimization`
    The standard reference on statistical learning: regression, classification, the lasso, trees, boosting, kernels and model assessment, written by statisticians who invented several of these methods; the PDF is free from the authors.
 3. **Matrix Analysis and Applied Linear Algebra**. Meyer, Carl D., 2000. _SIAM_. `undergrad · textbook · textbook`
    A widely used applied linear algebra text whose final chapter gives a full, readable treatment of Perron-Frobenius theory, alongside least squares and matrix factorizations.
-4. **An Introduction to Statistical Learning**. James, Gareth; Witten, Daniela; Hastie, Trevor et al., 2021. _Springer (free PDF, 2nd ed.)_. `intro · textbook · textbook`. [link](https://www.statlearning.com/)
+4. ✅ **An Introduction to Statistical Learning**. James, Gareth; Witten, Daniela; Hastie, Trevor et al., 2021. _Springer (free PDF, 2nd ed.)_. `intro · textbook · textbook`. [link](https://www.statlearning.com/)
    The standard free introduction to statistical learning: least squares regression, the lasso and ridge for many variables, cross-validation, trees and more, with code.
-5. **16. Projection Matrices and Least Squares**. Strang, Gilbert, 2009. _MIT OpenCourseWare 18.06 (YouTube)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=osh80YCg_GM)
+5. ✅ **16. Projection Matrices and Least Squares**. Strang, Gilbert, 2009. _MIT OpenCourseWare 18.06 (YouTube)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=osh80YCg_GM)
    Gilbert Strang's lecture showing least squares as projecting a vector onto a subspace, the geometric heart of fitting lines to data.
 6. ✅ **Convex Optimization**. Boyd, Stephen; Vandenberghe, Lieven, 2004. _Cambridge University Press (free PDF)_. `undergrad · textbook · textbook`. [link](https://web.stanford.edu/~boyd/cvxbook/)
    The standard free textbook: convex sets and functions, duality (including minimax and saddle points), least squares, and interior-point methods that solve convex problems efficiently.

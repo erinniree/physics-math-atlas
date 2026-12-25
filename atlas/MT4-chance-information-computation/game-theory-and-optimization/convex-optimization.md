@@ -45,9 +45,9 @@ _Also linked, but not yet in the atlas:_ `optimization`
    Introduces an interior-point method that cuts through the inside of the feasible region rather than walking its edges, and is both provably fast and fast in practice. It launched the interior-point revolution in optimisation.
 2. ✅ **On the Shannon capacity of a graph**. Lovász, László, 1979. _IEEE Transactions on Information Theory_. `research · paper · milestone`. [DOI 10.1109/tit.1979.1055985](https://doi.org/10.1109/tit.1979.1055985)
    Introduces the Lovász theta function to compute how many error-free messages a confusable channel can carry; a forerunner of semidefinite programming in combinatorics (Lovász Abel Prize 2021).
-3. **The Design of Approximation Algorithms**. Williamson, David P.; Shmoys, David B., 2011. _Cambridge University Press (free electronic edition)_. `undergrad · textbook · textbook`. [link](https://www.designofapproxalgs.com/)
+3. ✅ **The Design of Approximation Algorithms**. Williamson, David P.; Shmoys, David B., 2011. _Cambridge University Press (free electronic edition)_. `undergrad · textbook · textbook`. [link](https://www.designofapproxalgs.com/)
    The standard textbook, free online, on algorithms that provably find near-optimal answers to NP-hard problems, through greedy methods, linear programming rounding and semidefinite programming.
-4. **Stanford EE364A Convex Optimization I Stephen Boyd I 2023 I Lecture 1**. Boyd, Stephen, 2024. _Stanford Online (YouTube)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=kV1ru-Inzl4)
+4. ✅ **Stanford EE364A Convex Optimization I Stephen Boyd I 2023 I Lecture 1**. Boyd, Stephen, 2024. _Stanford Online (YouTube)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=kV1ru-Inzl4)
    First lecture of Stanford's convex optimization course, which comes with a full free video series.
 5. **The Karush–Kuhn–Tucker (KKT) Conditions and the Interior Point Method for Convex Optimization**. Visually Explained, 2021. _Visually Explained (YouTube)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=uh1Dk68cfWs)
    An animated explanation of optimality conditions and how interior-point methods follow a central path through the feasible region.

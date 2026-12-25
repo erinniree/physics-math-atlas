@@ -44,7 +44,7 @@ Anosov, Smale, Sinai, Ruelle and Bowen built a complete theory of these 'ideal' 
    Bowen used ideas from statistical mechanics (Gibbs states, pressure) to describe the statistics of hyperbolic systems; with Sinai and Ruelle this gave the SRB measures that describe what chaotic systems do 'on average'.
 3. ✅ **Dynamical systems with elastic reflections**. Sinai, Yakov G., 1970. _Russian Mathematical Surveys 25(2)_. `research · paper · milestone`. [DOI 10.1070/rm1970v025n02abeh003794](https://doi.org/10.1070/rm1970v025n02abeh003794)
    Sinai proved that a billiard with convex scatterers (a model of gas molecules bouncing) is ergodic and mixing, the first rigorous step toward Boltzmann's ergodic hypothesis for a physical system.
-4. **Systèmes grossiers**. Andronov, Aleksandr A.; Pontryagin, Lev S., 1937. _Doklady Akademii Nauk SSSR 14_. `research · paper · origin`
+4. ✅ **Systèmes grossiers**. Andronov, Aleksandr A.; Pontryagin, Lev S., 1937. _Doklady Akademii Nauk SSSR 14_. `research · paper · origin`
    Introduced 'rough' (structurally stable) systems whose qualitative behaviour survives small changes, the concept behind both bifurcation theory and Smale's program.
 5. **Introduction to Dynamical Systems**. Brin, Michael; Stuck, Garrett, 2002. _Cambridge University Press_. `undergrad · textbook · textbook`
    A clear advanced-undergraduate text covering hyperbolic dynamics and structural stability, Birkhoff and von Neumann ergodic theorems, Kolmogorov-Sinai entropy and examples from geodesic and homogeneous flows.

@@ -80,7 +80,7 @@ It recast quantum mechanics as a theory of what can and cannot be done with info
 
 1. ✅ **Quantum Computation and Quantum Information (10th Anniversary Edition)**. Nielsen, Michael A.; Chuang, Isaac L., 2010. _Cambridge University Press (1st ed. 2000)_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511976667](https://doi.org/10.1017/cbo9780511976667) · ISBN [9780511976667](https://openlibrary.org/isbn/9780511976667)
    'Mike and Ike', the standard textbook of the field: qubits, circuits, algorithms, noise, error correction and quantum information theory, all from scratch.
-2. ⚠️ **Lecture Notes for Physics 219/Computer Science 219: Quantum Computation**. Preskill, John, 1998. _California Institute of Technology_. `grad · lecture-notes · learning`. [link](https://www.preskill.caltech.edu/ph219/)
+2. ✅ **Lecture Notes for Physics 219/Computer Science 219: Quantum Computation**. Preskill, John, 1998. _California Institute of Technology_. `grad · lecture-notes · learning`. [link](https://www.preskill.caltech.edu/ph219/)
    Famous free lecture notes covering quantum information, entanglement, algorithms and fault tolerance, regularly updated by a leading figure in the field.
 3. ✅ **Quantum coding**. Schumacher, Benjamin, 1995. _Physical Review A 51(4), 2738-2747_. `research · paper · origin`. [DOI 10.1103/physreva.51.2738](https://doi.org/10.1103/physreva.51.2738)
    Proves the quantum version of Shannon's data compression theorem and coins the word 'qubit' for the basic unit of quantum information.
@@ -111,7 +111,7 @@ It recast quantum mechanics as a theory of what can and cannot be done with info
    BB84: two parties share a secret key by sending single photons in randomly chosen polarisation bases; any eavesdropper unavoidably disturbs them and is detected. The first quantum cryptography protocol and today's commercial standard.
 12. ✅ **Experimental quantum teleportation**. Bouwmeester, Dik; Pan, Jian-Wei; Mattle, Klaus et al., 1997. _Nature_. `grad · paper · experiment`. [DOI 10.1038/37539](https://doi.org/10.1038/37539) · [arXiv:1901.11004](https://arxiv.org/abs/1901.11004)
    First demonstration of teleporting the polarisation state of a photon, by Zeilinger's group in Innsbruck (cited for the 2022 Nobel Prize).
-13. **Quantum Theory: Concepts and Methods**. Peres, Asher, 1993. _Kluwer Academic_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an:0820.00011)
+13. 🔒 **Quantum Theory: Concepts and Methods**. Peres, Asher, 1993. _Kluwer Academic_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an:0820.00011)
    A foundations-oriented textbook by a co-inventor of teleportation; the best single text on Bell, Kochen-Specker and measurement as operational tools.
 14. ✅ **Demonstration of a Fundamental Quantum Logic Gate**. Monroe, C.; Meekhof, D. M.; King, B. E. et al., 1995. _Physical Review Letters 75(25), 4714-4717_. `research · paper · experiment`. [DOI 10.1103/physrevlett.75.4714](https://doi.org/10.1103/physrevlett.75.4714)
    Wineland's group realises the first two-qubit quantum logic gate with a trapped ion, months after the Cirac-Zoller proposal (part of the 2012 Nobel work).

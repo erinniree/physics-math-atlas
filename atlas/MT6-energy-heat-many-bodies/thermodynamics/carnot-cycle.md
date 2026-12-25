@@ -39,7 +39,7 @@ Carnot asked a practical question about steam engines in 1824 and found a univer
 
 1. ✅ **An Account of Carnot's Theory of the Motive Power of Heat; with Numerical Results deduced from Regnault's Experiments on Steam**. Thomson, William (Lord Kelvin), 1849. _Transactions of the Royal Society of Edinburgh 16, 541_. `research · paper · milestone`. [DOI 10.1017/s0080456800022481](https://doi.org/10.1017/s0080456800022481)
    Rescues Carnot's forgotten theory and brings it to wide attention, setting up the clash with Joule that Clausius and Thomson then resolved.
-2. **Thermodynamics**. Fermi, Enrico, 1937. _Prentice-Hall; Dover reprint 1956_. `undergrad · textbook · textbook`
+2. ✅ **Thermodynamics**. Fermi, Enrico, 1937. _Prentice-Hall; Dover reprint 1956_. `undergrad · textbook · textbook`
    Short, crisp lectures on classical thermodynamics by Fermi; still one of the clearest compact treatments of the laws and the Carnot argument.
 3. ✅ **Efficiency of a Carnot engine at maximum power output**. Curzon, F. L.; Ahlborn, B., 1975. _American Journal of Physics 43, 22_. `undergrad · paper · milestone`. [DOI 10.1119/1.10023](https://doi.org/10.1119/1.10023)
    Real engines must run fast; at maximum power the efficiency is about one minus the square root of the temperature ratio, closer to real power plants than Carnot's limit.

@@ -50,7 +50,7 @@ It became the textbook orthodoxy and let physicists get on with calculating, but
    Anthology of the classic papers on measurement and interpretation (Bohr, Einstein, Schrödinger, von Neumann, Wigner, Everett, Bell, Wheeler's delayed choice) with commentary; the standard source collection.
 5. ✅ **Quantum: Einstein, Bohr, and the Great Debate about the Nature of Reality**. Kumar, Manjit, 2008. _Icon Books_. `popular · popular-book · learning`. [link](https://archive.org/details/quantumeinsteinb0000kuma) · ISBN [9780393078299](https://openlibrary.org/isbn/9780393078299)
    Narrative history of the founders of quantum theory from Planck to Bell, centred on the Bohr-Einstein debate.
-6. **The Conceptual Development of Quantum Mechanics**. Jammer, Max, 1966. _McGraw-Hill_. `grad · survey · survey`. [link](https://archive.org/details/isbn_070322791)
+6. ✅ **The Conceptual Development of Quantum Mechanics**. Jammer, Max, 1966. _McGraw-Hill_. `grad · survey · survey`. [link](https://archive.org/details/isbn_070322791)
    Classic history of how quantum mechanics was built, from Planck to the Copenhagen interpretation.
 7. ✅ **Can Quantum-Mechanical Description of Physical Reality be Considered Complete?**. Bohr, Niels, 1935. _Physical Review 48(8), 696-702_. `research · paper · critique`. [DOI 10.1103/physrev.48.696](https://doi.org/10.1103/physrev.48.696)
    Bohr's reply to EPR: in quantum physics the experimental arrangement is part of what defines a property, so EPR's notion of 'element of reality' is ambiguous. The high point of the Bohr-Einstein debate.

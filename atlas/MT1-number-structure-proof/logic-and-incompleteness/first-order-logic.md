@@ -43,7 +43,7 @@ First-order logic hits a sweet spot: it is expressive enough for all of mathemat
 
 ## SHOULD read/watch
 
-1. **Grundzüge der theoretischen Logik (Principles of Mathematical Logic)**. Hilbert, David; Ackermann, Wilhelm, 1928. _Springer_. `research · book · origin`
+1. ✅ **Grundzüge der theoretischen Logik (Principles of Mathematical Logic)**. Hilbert, David; Ackermann, Wilhelm, 1928. _Springer_. `research · book · origin`
    The first modern logic textbook; it isolates first-order logic, asks whether it is complete (answered by Gödel 1930) and poses the Entscheidungsproblem (answered by Church and Turing 1936).
 2. ✅ **Über Möglichkeiten im Relativkalkül**. Löwenheim, Leopold, 1915. _Mathematische Annalen 76_. `research · paper · origin`. [DOI 10.1007/bf01458217](https://doi.org/10.1007/bf01458217)
    The first theorem of model theory: if a first-order statement has an infinite model, it has a countable one. Skolem’s refinement leads to the "Skolem paradox" that set theory itself has countable models.

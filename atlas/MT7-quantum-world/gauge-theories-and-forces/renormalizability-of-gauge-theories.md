@@ -48,7 +48,7 @@ Before this proof the electroweak model was ignored; afterwards it was the leadi
    Showed how to write correct Feynman rules for Yang-Mills theory using the path integral, introducing the 'ghost' fields needed to keep the bookkeeping consistent.
 3. ✅ **Nobel Lecture: From weak interactions to gravitation**. Veltman, Martinus J. G., 2000. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.72.341](https://doi.org/10.1103/revmodphys.72.341)
    Veltman's Nobel lecture on the long road from weak interactions to renormalisable gauge theories.
-4. **The Infinity Puzzle: Quantum Field Theory and the Hunt for an Orderly Universe**. Close, Frank, 2011. _Basic Books / Oxford University Press_. `popular · popular-book · learning`. [link](https://archive.org/details/infinitypuzzlequ0000clos) · ISBN [9780465021444](https://openlibrary.org/isbn/9780465021444)
+4. ✅ **The Infinity Puzzle: Quantum Field Theory and the Hunt for an Orderly Universe**. Close, Frank, 2011. _Basic Books / Oxford University Press_. `popular · popular-book · learning`. [link](https://archive.org/details/infinitypuzzlequ0000clos) · ISBN [9780465021444](https://openlibrary.org/isbn/9780465021444)
    A gripping popular history of how infinities in quantum field theory were tamed, leading to the electroweak theory and the Higgs mechanism and the question of who deserved credit.
 5. **The Quantum Theory of Fields, Volume 2: Modern Applications**. Weinberg, Steven, 1996. _Cambridge University Press_. `grad · textbook · textbook`
    Covers non-abelian gauge theories, the renormalisation group, symmetry breaking and anomalies from Weinberg's distinctive viewpoint.

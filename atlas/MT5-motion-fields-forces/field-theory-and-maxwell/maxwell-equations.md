@@ -112,7 +112,7 @@ Maxwell's 1865 theory unified electricity, magnetism and optics in one framework
    First-year electricity and magnetism, building up to Maxwell's equations and light as an electromagnetic wave, with notable field-line visualisations.
 20. 🔗 **8.02 Electricity and Magnetism (Spring 2002), video lectures**. Lewin, Walter, 2002. _MIT OpenCourseWare (archived at the Internet Archive)_. `intro · video · learning`. [link](https://archive.org/details/MIT8.02S02)
    Lewin's electricity and magnetism lectures with spectacular demonstrations.
-21. **In Pursuit of the Unknown: 17 Equations That Changed the World**. Stewart, Ian, 2012. _Basic Books / Profile_. `popular · popular-book · learning`. [link](https://archive.org/details/inpursuitofunkno0000stew) · ISBN [9780465029730](https://openlibrary.org/isbn/9780465029730)
+21. ✅ **In Pursuit of the Unknown: 17 Equations That Changed the World**. Stewart, Ian, 2012. _Basic Books / Profile_. `popular · popular-book · learning`. [link](https://archive.org/details/inpursuitofunkno0000stew) · ISBN [9780465029730](https://openlibrary.org/isbn/9780465029730)
    Seventeen equations, from Pythagoras to Black-Scholes, each explained with its history and its consequences: a compact map of how mathematics shaped physics and society.
 22. 🔗 **University Physics, Volumes 1-3**. Ling, Samuel J.; Sanny, Jeff; Moebs, William, 2016. _OpenStax, Rice University_. `intro · textbook · textbook`. [link](https://openstax.org/details/books/university-physics-volume-1)
    A free, peer-reviewed calculus-based introductory physics textbook in three volumes.

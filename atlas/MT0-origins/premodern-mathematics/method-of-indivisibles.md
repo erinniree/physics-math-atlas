@@ -35,7 +35,7 @@ It was a fast, intuitive way to do integration and an important step toward calc
 
 1. ✅ **MacTutor History of Mathematics: Bonaventura Cavalieri**. O'Connor, John J.; Robertson, Edmund F., 2014. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Cavalieri/)
    Cavalieri's method of indivisibles and his principle for comparing volumes.
-2. **The History of the Calculus and Its Conceptual Development**. Boyer, Carl B., 1949. _Hafner (Dover reprint 1959)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL33724247W)
+2. ✅ **The History of the Calculus and Its Conceptual Development**. Boyer, Carl B., 1949. _Hafner (Dover reprint 1959)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL33724247W)
    The standard intellectual history of calculus, tracing how the ideas of limit, derivative and integral developed from the Greeks to Weierstrass.
 
 ## SHOULD read/watch

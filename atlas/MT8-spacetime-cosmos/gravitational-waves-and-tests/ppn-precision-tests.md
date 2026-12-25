@@ -8,7 +8,7 @@ _Also known as:_ PPN formalism, tests of GR, alternative theories of gravity
 |---|---|---|---|---|
 | framework | active-research | ★★★★☆ | 1968 | Will, Clifford M.; Nordtvedt, Kenneth; Eddington, Arthur S. |
 
-**Origin work:** [Equivalence Principle for Massive Bodies. II. Theory](https://doi.org/10.1103/PhysRev.169.1017) (Nordtvedt, 1968)
+**Origin work:** ✅ [Equivalence Principle for Massive Bodies. II. Theory](https://doi.org/10.1103/PhysRev.169.1017) (Nordtvedt, 1968)
 
 ## What it is
 
@@ -40,7 +40,7 @@ Developed from the 1960s to 1970s (Nordtvedt, Will and others), it turned 'testi
 
 ## SHOULD read/watch
 
-1. **Equivalence Principle for Massive Bodies. II. Theory**. Nordtvedt, Kenneth, 1968. _Physical Review 169, 1017-1025_. `research · paper · origin`. [DOI 10.1103/physrev.169.1017](https://doi.org/10.1103/physrev.169.1017)
+1. ✅ **Equivalence Principle for Massive Bodies. II. Theory**. Nordtvedt, Kenneth, 1968. _Physical Review 169, 1017-1025_. `research · paper · origin`. [DOI 10.1103/physrev.169.1017](https://doi.org/10.1103/physrev.169.1017)
    Asks whether a body's own gravitational energy falls like ordinary mass (the Nordtvedt effect); in GR it does, which lunar laser ranging confirms. A founding paper of systematic tests of gravity theories.
 2. **A test of general relativity using radio links with the Cassini spacecraft**. Bertotti, B.; Iess, L.; Tortora, P., 2003. _Nature 425, 374-376_. `research · experiment · milestone`. [DOI 10.1038/nature01997](https://doi.org/10.1038/nature01997)
    Radio signals to the Cassini spacecraft passing near the Sun measured the Shapiro delay, pinning GR's light-bending parameter to about 1 part in 100,000.

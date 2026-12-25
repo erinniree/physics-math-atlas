@@ -65,7 +65,7 @@ _Also linked, but not yet in the atlas:_ `symmetry`
    't Hooft's popular explanation of gauge symmetry as the principle behind all the forces between elementary particles.
 3. **Quantum Field Theory in a Nutshell**. Zee, Anthony, 2003. _Princeton University Press_. `grad · textbook · learning`. ISBN [9780691010199](https://openlibrary.org/isbn/9780691010199)
    A lively, idea-first tour of quantum field theory that favours physical insight over formal detail; the best first QFT book for many (second edition 2010).
-4. **Quantum Field Theory and the Standard Model**. Schwartz, Matthew D., 2014. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://www.cambridge.org/us/9781107034730) · ISBN [9781107034730](https://openlibrary.org/isbn/9781107034730)
+4. 🔒 **Quantum Field Theory and the Standard Model**. Schwartz, Matthew D., 2014. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://www.cambridge.org/us/9781107034730) · ISBN [9781107034730](https://openlibrary.org/isbn/9781107034730)
    The modern successor to Peskin and Schroeder: QFT taught with the Standard Model and its experimental tests in view, up to the Higgs discovery, with a strong emphasis on effective field theory and physical intuition.
 
 ## SHOULD read/watch
@@ -74,9 +74,9 @@ _Also linked, but not yet in the atlas:_ `symmetry`
    Covers non-abelian gauge theories, the renormalisation group, symmetry breaking and anomalies from Weinberg's distinctive viewpoint.
 2. ✅ **Gauge Theory of Elementary Particle Physics**. Cheng, Ta-Pei; Li, Ling-Fong, 1984. _Oxford University Press_. `grad · textbook · textbook`. [DOI 10.1093/oso/9780198506218.001.0001](https://doi.org/10.1093/oso/9780198506218.001.0001)
    A classic graduate textbook on the gauge theories of the Standard Model, valued for its clear treatment of symmetry breaking.
-3. **The Infinity Puzzle: Quantum Field Theory and the Hunt for an Orderly Universe**. Close, Frank, 2011. _Basic Books / Oxford University Press_. `popular · popular-book · learning`. [link](https://archive.org/details/infinitypuzzlequ0000clos) · ISBN [9780465021444](https://openlibrary.org/isbn/9780465021444)
+3. ✅ **The Infinity Puzzle: Quantum Field Theory and the Hunt for an Orderly Universe**. Close, Frank, 2011. _Basic Books / Oxford University Press_. `popular · popular-book · learning`. [link](https://archive.org/details/infinitypuzzlequ0000clos) · ISBN [9780465021444](https://openlibrary.org/isbn/9780465021444)
    A gripping popular history of how infinities in quantum field theory were tamed, leading to the electroweak theory and the Higgs mechanism and the question of who deserved credit.
-4. **The Millennium Problems: The Seven Greatest Unsolved Mathematical Puzzles of Our Time**. Devlin, Keith, 2002. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/millenniumproble0000devl_y0h3) · ISBN [9780465017294](https://openlibrary.org/isbn/9780465017294)
+4. ✅ **The Millennium Problems: The Seven Greatest Unsolved Mathematical Puzzles of Our Time**. Devlin, Keith, 2002. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/millenniumproble0000devl_y0h3) · ISBN [9780465017294](https://openlibrary.org/isbn/9780465017294)
    Plain-language chapters on each Clay Millennium problem, including the Navier-Stokes existence problem and the Hodge conjecture, explaining what they ask and why they matter.
 5. ✅ **Lectures on Gauge Theory**. Tong, David, 2018. _University of Cambridge, DAMTP_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/gaugetheory.html)
    Graduate notes on the non-perturbative side of gauge theory: theta angle and axions, instantons, monopoles and duality, confinement, lattice gauge theory, anomalies and large-N.
@@ -96,7 +96,7 @@ _Also linked, but not yet in the atlas:_ `symmetry`
    First-hand accounts by the physicists who built the Standard Model, with historians' commentary.
 13. ✅ **Fearful Symmetry: The Search for Beauty in Modern Physics**. Zee, Anthony, 1986. _Princeton University Press_. `popular · popular-book · learning`. [DOI 10.1515/9781400874507](https://doi.org/10.1515/9781400874507) · ISBN [9781400874507](https://openlibrary.org/isbn/9781400874507)
    A popular account of how symmetry became the guiding principle of fundamental physics, from relativity to gauge theories and grand unification.
-14. **The Theory of Almost Everything: The Standard Model, the Unsung Triumph of Modern Physics**. Oerter, Robert, 2006. _Pi Press_. `popular · popular-book · learning`
+14. ✅ **The Theory of Almost Everything: The Standard Model, the Unsung Triumph of Modern Physics**. Oerter, Robert, 2006. _Pi Press_. `popular · popular-book · learning`
    A friendly non-mathematical guide to the whole Standard Model, its particles, forces and symmetries.
 15. ⚠️ **Theoretical Minimum / Stanford Continuing Studies: New Revolutions in Particle Physics - The Standard Model**. Susskind, Leonard, 2010. _Stanford University (YouTube)_. `intro · video · learning`
    Susskind's recorded lecture series explaining the Standard Model to motivated non-specialists.

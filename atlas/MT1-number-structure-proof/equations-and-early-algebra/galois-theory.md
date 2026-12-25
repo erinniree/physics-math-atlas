@@ -42,7 +42,7 @@ Galois (1830-32, published 1846) explained once and for all which equations have
    Galois attached to each equation a group of permutations of its roots and showed the equation is solvable by radicals exactly when this group can be broken down in a special way. It explained the quintic, invented the idea of a group, and was published by Liouville 14 years after Galois died in a duel.
 2. **Galois Theory**. Stewart, Ian, 1973. _Chapman and Hall / CRC Press (5th ed. 2022)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL175884W) · ISBN [9781482245820](https://openlibrary.org/isbn/9781482245820)
    The standard friendly undergraduate Galois theory text, with history, motivation and a full proof that the quintic is unsolvable.
-3. **Galois Theory (Notre Dame Mathematical Lectures 2)**. Artin, Emil, 1942. _University of Notre Dame (Dover reprint)_. `undergrad · textbook · milestone`. [link](https://openlibrary.org/works/OL1207126W) · ISBN [9780486623429](https://openlibrary.org/isbn/9780486623429)
+3. ✅ **Galois Theory (Notre Dame Mathematical Lectures 2)**. Artin, Emil, 1942. _University of Notre Dame (Dover reprint)_. `undergrad · textbook · milestone`. [link](https://openlibrary.org/works/OL1207126W) · ISBN [9780486623429](https://openlibrary.org/isbn/9780486623429)
    Artin's 80-page lectures recast Galois theory through linear algebra and field automorphisms; this is the form taught almost everywhere today.
 
 ## SHOULD read/watch

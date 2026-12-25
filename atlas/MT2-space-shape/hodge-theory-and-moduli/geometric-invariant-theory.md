@@ -41,7 +41,7 @@ GIT, rooted in Hilbert's 19th-century invariant theory, constructs moduli spaces
    The standard guide to moduli spaces of curves, combining constructions, examples and the main open questions.
 2. 🔒 **Über die vollen Invariantensysteme**. Hilbert, David, 1893. _Mathematische Annalen 42, 313-373_. `research · historical-text · origin`. [link](https://eudml.org/doc/157652)
    Contains Hilbert's Nullstellensatz, the dictionary saying that geometric shapes cut out by polynomials correspond exactly to (radical) ideals of polynomials. It is the foundation stone linking algebra and geometry.
-3. **An Introduction to GIT Quotients | Mark Shoemaker**. Shoemaker, Mark, 2022. _CSU Algebraic Geometry (YouTube)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=3jSKVVVT6nQ)
+3. ✅ **An Introduction to GIT Quotients | Mark Shoemaker**. Shoemaker, Mark, 2022. _CSU Algebraic Geometry (YouTube)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=3jSKVVVT6nQ)
    An introductory talk on Mumford's geometric invariant theory: how to form a well-behaved quotient of a variety by a group, the tool behind many moduli spaces.
 
 ---

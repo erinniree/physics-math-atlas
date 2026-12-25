@@ -83,14 +83,14 @@ GR replaced Newton's force of gravity with geometry, using Riemann's mathematics
    'MTW', the giant black 1,200-page bible of GR: geometric, pictorial and encyclopedic, covering everything from tensors to black holes and gravitational-wave detection.
 4. **Spacetime and Geometry: An Introduction to General Relativity**. Carroll, Sean M., 2004. _Addison-Wesley (reissued Cambridge University Press 2019)_. `grad · textbook · textbook`. ISBN [9780805387322](https://openlibrary.org/isbn/9780805387322)
    The most popular modern graduate introduction: clear, friendly and complete, from manifolds to black holes, gravitational waves and cosmology.
-5. **Gravity: An Introduction to Einstein's General Relativity**. Hartle, James B., 2003. _Addison-Wesley_. `undergrad · textbook · textbook`. ISBN [9780805386622](https://openlibrary.org/isbn/9780805386622)
+5. ✅ **Gravity: An Introduction to Einstein's General Relativity**. Hartle, James B., 2003. _Addison-Wesley_. `undergrad · textbook · textbook`. ISBN [9780805386622](https://openlibrary.org/isbn/9780805386622)
    The 'physics first' undergraduate textbook: starts with what curved spacetime predicts (GPS, orbits, black holes) before the full mathematics.
 6. ✅ **Black Holes and Time Warps: Einstein's Outrageous Legacy**. Thorne, Kip S., 1994. _W. W. Norton_. `popular · popular-book · learning`. [link](https://archive.org/details/blackholestimewa0000thor_l6u6) · ISBN [9780330331623](https://openlibrary.org/isbn/9780330331623)
    Kip Thorne's story of black-hole physics: Chandrasekhar's limit, neutron stars, spinning Kerr holes, no-hair and Hawking radiation, told through the people involved.
 
 ## SHOULD read/watch
 
-1. **Entwurf einer verallgemeinerten Relativitätstheorie und einer Theorie der Gravitation**. Einstein, Albert; Grossmann, Marcel, 1913. _Zeitschrift für Mathematik und Physik 62, 225-261_. `research · paper · origin`
+1. ✅ **Entwurf einer verallgemeinerten Relativitätstheorie und einer Theorie der Gravitation**. Einstein, Albert; Grossmann, Marcel, 1913. _Zeitschrift für Mathematik und Physik 62, 225-261_. `research · paper · origin`
    The 'Outline' theory: Einstein and mathematician Grossmann bring Riemann's curved-space geometry into gravity, the decisive step, though their field equations were still wrong.
 2. **General Relativity**. Wald, Robert M., 1984. _University of Chicago Press_. `grad · textbook · textbook`. ISBN [9780226870335](https://openlibrary.org/isbn/9780226870335)
    The rigorous, mathematically careful graduate standard, strongest on causal structure, singularity theorems, black holes and the initial-value problem.
@@ -144,7 +144,7 @@ GR replaced Newton's force of gravity with geometry, using Riemann's mathematics
    Hawking's bestseller on the origin of the universe, black holes and the search for a unified theory, the most read popular physics book ever.
 27. 🔗 **Über die spezielle und die allgemeine Relativitätstheorie, gemeinverständlich (Relativity: The Special and General Theory)**. Einstein, Albert, 1917. _Vieweg, Braunschweig (English: Methuen 1920)_. `popular · popular-book · learning`. [link](https://www.gutenberg.org/ebooks/5001)
    Einstein's own popular explanation, with trains, embankments and lightning flashes; still a clear first read on what simultaneity and curved spacetime mean.
-28. **Relativitätstheorie (Theory of Relativity)**. Pauli, Wolfgang, 1921. _Encyklopädie der mathematischen Wissenschaften V19 (English: Pergamon 1958, Dover)_. `grad · survey · survey`
+28. ✅ **Relativitätstheorie (Theory of Relativity)**. Pauli, Wolfgang, 1921. _Encyklopädie der mathematischen Wissenschaften V19 (English: Pergamon 1958, Dover)_. `grad · survey · survey`
    Written by Pauli at age 21; Einstein praised it. A complete, compact survey of both theories as they stood in 1921, still admired for clarity.
 29. ✅ **Gravitational Field of a Spinning Mass as an Example of Algebraically Special Metrics**. Kerr, Roy P., 1963. _Physical Review Letters 11, 237-238_. `research · paper · origin`. [DOI 10.1103/physrevlett.11.237](https://doi.org/10.1103/physrevlett.11.237)
    Kerr found the exact solution for spacetime around a spinning mass. Since real stars spin, this is the solution that describes essentially every real black hole.
@@ -158,7 +158,7 @@ GR replaced Newton's force of gravity with geometry, using Riemann's mathematics
    Particle physics and the idea of extra dimensions explained by one of the physicists who proposed warped extra dimensions.
 34. ✅ **The Road to Reality: A Complete Guide to the Laws of the Universe**. Penrose, Roger, 2004. _Jonathan Cape / Knopf_. `intro · popular-book · learning`. [link](https://archive.org/details/roadtorealitycom00penr_0) · ISBN [9780679454434](https://openlibrary.org/isbn/9780679454434)
    Penrose's thousand-page tour of all the mathematics behind modern physics, from numbers to spacetime and quantum theory, ending with his own critical views on string theory. Demanding but unique in scope.
-35. **Reality Is Not What It Seems: The Journey to Quantum Gravity**. Rovelli, Carlo, 2016. _Allen Lane / Riverhead_. `popular · popular-book · learning`. [link](https://archive.org/details/realityisnotwhat0000rove) · ISBN [9780735213920](https://openlibrary.org/isbn/9780735213920)
+35. ✅ **Reality Is Not What It Seems: The Journey to Quantum Gravity**. Rovelli, Carlo, 2016. _Allen Lane / Riverhead_. `popular · popular-book · learning`. [link](https://archive.org/details/realityisnotwhat0000rove) · ISBN [9780735213920](https://openlibrary.org/isbn/9780735213920)
    From Democritus to loop quantum gravity, Rovelli's account of how space and time may be made of quanta.
 36. **Cosmology**. Weinberg, Steven, 2008. _Oxford University Press_. `grad · textbook · textbook`. ISBN [9780198526827](https://openlibrary.org/isbn/9780198526827)
    Weinberg's rigorous graduate treatment of modern cosmology, from expansion to microwave background and inflation.

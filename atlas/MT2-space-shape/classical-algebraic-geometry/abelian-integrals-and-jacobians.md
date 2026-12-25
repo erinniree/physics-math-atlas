@@ -39,9 +39,9 @@ Integrals of algebraic functions, studied by Abel and Jacobi, were the original 
 
 1. 🔒 **Theorie der Abel'schen Functionen**. Riemann, Bernhard, 1857. _Journal für die reine und angewandte Mathematik 54, 115-155_. `research · historical-text · origin`. [link](https://eudml.org/doc/147699)
    Riemann treats algebraic functions as living on surfaces (Riemann surfaces), introduces the genus as the key invariant and proves the inequality half of Riemann-Roch. It is the birth of the geometric view of algebraic curves.
-2. **Sur les courbes algébriques et les variétés qui s'en déduisent**. Weil, André, 1948. _Hermann, Paris (Actualités scientifiques et industrielles 1041)_. `research · book · milestone`
+2. ✅ **Sur les courbes algébriques et les variétés qui s'en déduisent**. Weil, André, 1948. _Hermann, Paris (Actualités scientifiques et industrielles 1041)_. `research · book · milestone`
    Weil's proof of the Riemann hypothesis for curves over finite fields, using abstract Jacobian varieties; the success that made him conjecture the higher-dimensional version.
-3. 🔗 **Complex Algebraic Curves**. Kirwan, Frances, 1992. _Cambridge University Press (LMS Student Texts 23)_. `undergrad · textbook · textbook`
+3. **Complex Algebraic Curves**. Kirwan, Frances, 1992. _Cambridge University Press (LMS Student Texts 23)_. `undergrad · textbook · textbook`
    An undergraduate introduction to algebraic curves as Riemann surfaces, covering genus, elliptic functions, abelian integrals and the Riemann-Roch and Abel-Jacobi ideas.
 4. ✅ **Mathematics and Its History**. Stillwell, John, 1989. _Springer, Undergraduate Texts in Mathematics (2nd ed. 2002, 3rd ed. 2010)_. `undergrad · book · learning`. [link](https://zbmath.org/1683527) · [DOI 10.1007/978-1-4419-6053-5](https://doi.org/10.1007/978-1-4419-6053-5) · ISBN [9780387953366](https://openlibrary.org/isbn/9780387953366)
    A history told through the mathematics itself: Greek exhaustion and Eudoxus, Pell's equation in Greece and India, cubic equations, the birth of calculus from tangent and area problems, elliptic and abelian integrals, and the later push for rigour.

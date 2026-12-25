@@ -63,7 +63,7 @@ Berry's 1984 paper unified many puzzles and gave the language for topological ba
    Undergraduate notes on applied quantum mechanics: particles in magnetic fields and Berry phase, atoms, band structure, scattering and quantum foundations (Bell and Kochen-Specker).
 8. ✅ **Topology in Condensed Matter: Tying Quantum Knots (online course)**. Akhmerov, Anton; Delft University of Technology, 2015. _TU Delft / edX; topocondmat.org_. `grad · course · learning`. [link](https://topocondmat.org/)
    Free online course with notes, code and expert video talks: Berry phase, Kitaev chain and Majoranas, Chern and Z2 insulators, Weyl semimetals.
-9. **L17.2 Berry's phase and Berry's connection**. Zwiebach, Barton, 2019. _YouTube (MIT OpenCourseWare)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=iGG9EG3SNz0)
+9. ✅ **L17.2 Berry's phase and Berry's connection**. Zwiebach, Barton, 2019. _YouTube (MIT OpenCourseWare)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=iGG9EG3SNz0)
    Barton Zwiebach (MIT 8.06) derives the geometric phase a quantum state picks up when its surroundings change slowly round a loop.
 10. ✅ **Quantized Hall Conductance in a Two-Dimensional Periodic Potential**. Thouless, David J.; Kohmoto, Mahito; Nightingale, M. P. et al., 1982. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.49.405](https://doi.org/10.1103/physrevlett.49.405)
    The TKNN paper shows the Hall conductance is a topological integer (a Chern number) of the electron bands, which is why it is so exact. It is the birth of topological band theory (Nobel 2016).

@@ -45,7 +45,7 @@ It showed that a quantum computer would break the RSA and elliptic-curve cryptog
    Concise introduction to quantum computing written for computer scientists, assuming no physics.
 3. **Quantum Computing for Everyone**. Bernhardt, Chris, 2019. _MIT Press_. `intro · popular-book · learning`
    Gentle introduction using only high-school mathematics: qubits, entanglement, Bell, teleportation, Shor and Grover.
-4. **On the power of quantum computation**. Simon, Daniel R., 1994. _Proceedings 35th Annual Symposium on Foundations of Computer Science (FOCS), IEEE_. `research · paper · origin`. [DOI 10.1109/sfcs.1994.365701](https://doi.org/10.1109/sfcs.1994.365701)
+4. ✅ **On the power of quantum computation**. Simon, Daniel R., 1994. _Proceedings 35th Annual Symposium on Foundations of Computer Science (FOCS), IEEE_. `research · paper · origin`. [DOI 10.1109/sfcs.1994.365701](https://doi.org/10.1109/sfcs.1994.365701)
    Simon's problem: an exponential quantum speed-up for finding a hidden pattern, which directly inspired Shor's period-finding approach to factoring.
 
 ---

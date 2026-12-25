@@ -42,7 +42,7 @@ This one rule explains why the periodic table repeats, why matter is solid and d
 
 ## SHOULD read/watch
 
-1. **Atomic Physics**. Foot, Christopher J., 2005. _Oxford University Press (Oxford Master Series)_. `undergrad · textbook · textbook`
+1. ✅ **Atomic Physics**. Foot, Christopher J., 2005. _Oxford University Press (Oxford Master Series)_. `undergrad · textbook · textbook`
    The standard modern undergraduate text: from the hydrogen atom and fine structure through lasers, laser cooling, BEC, atomic clocks and trapped ions. The best single book for this whole sub-domain.
 2. ✅ **The high-frequency spectra of the elements**. Moseley, Henry G. J., 1913. _Philosophical Magazine_. `research · paper · origin`. [DOI 10.1080/14786441308635052](https://doi.org/10.1080/14786441308635052)
    X-ray lines of the elements shift in a perfectly regular way with the element's position in the periodic table. This showed that the table is ordered by nuclear charge (atomic number), not by weight, and predicted missing elements.

@@ -31,7 +31,7 @@ These results came about 250 years before Gregory, Newton and Leibniz found the 
 
 ## MUST read/watch
 
-1. **Mathematics in India**. Plofker, Kim, 2009. _Princeton University Press_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL12710695W) · ISBN [9780691120676](https://openlibrary.org/isbn/9780691120676)
+1. ✅ **Mathematics in India**. Plofker, Kim, 2009. _Princeton University Press_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL12710695W) · ISBN [9780691120676](https://openlibrary.org/isbn/9780691120676)
    The modern scholarly-but-readable account of Indian mathematics from the Vedic period to Kerala, with the sine tables of astronomy, Aryabhata's kuttaka, Brahmagupta's rules for zero and negatives, and the chakravala method for Pell's equation.
 2. ✅ **MacTutor History of Mathematics: Madhava of Sangamagrama**. O'Connor, John J.; Robertson, Edmund F., 2000. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Madhava/)
    Madhava, founder of the Kerala school, who found infinite series for pi, sine and cosine about 250 years before Europe.
@@ -42,7 +42,7 @@ These results came about 250 years before Gregory, Newton and Leibniz found the 
 
 1. **The Crest of the Peacock: Non-European Roots of Mathematics**. Joseph, George Gheverghese, 1991. _I. B. Tauris / Penguin (3rd ed. Princeton 2011)_. `popular · popular-book · survey`. [link](https://openlibrary.org/works/OL4212351W) · ISBN [9781400836369](https://openlibrary.org/isbn/9781400836369)
    A readable survey of Egyptian, Mesopotamian, Chinese, Indian and Islamic mathematics that shows how place value, zero and negatives, indeterminate equations, sine tables and numerical root-finding grew outside Europe.
-2. **On the Hindu Quadrature of the Circle, and the infinite series of the proportion of the circumference to the diameter exhibited in the four Sastras**. Whish, Charles M., 1834. _Transactions of the Royal Asiatic Society of Great Britain and Ireland 3_. `research · paper · milestone`
+2. ⚠️ **On the Hindu Quadrature of the Circle, and the infinite series of the proportion of the circumference to the diameter exhibited in the four Sastras**. Whish, Charles M., 1834. _Transactions of the Royal Asiatic Society of Great Britain and Ireland 3_. `research · paper · milestone`
    The paper that first told European scholars that Kerala astronomers had infinite series for pi long before Gregory and Leibniz.
 3. ✅ **MacTutor History of Mathematics: An overview of Indian mathematics**. O'Connor, John J.; Robertson, Edmund F., 2000. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_mathematics/)
    Overview of Indian mathematics from the Indus civilisation and the Vedic period to the Kerala school, including the debate about its transmission.

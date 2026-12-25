@@ -43,7 +43,7 @@ These ideas (2006 onward) question when statistical mechanics applies to quantum
    Trapped-ion chain under periodic kicks responds at twice the drive period, a discrete time crystal.
 3. ✅ **Observation of discrete time-crystalline order in a disordered dipolar many-body system**. Choi, Soonwon; Choi, Joonhee; Landig, Renate et al., 2017. _Nature_. `research · paper · milestone`. [DOI 10.1038/nature21426](https://doi.org/10.1038/nature21426)
    Independent time-crystal observation in diamond defect spins.
-4. **Time Crystals!**. PBS Space Time, 2017. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=5l1KxgHH2Ek)
+4. ✅ **Time Crystals!**. PBS Space Time, 2017. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=5l1KxgHH2Ek)
    Explains Wilczek's time-crystal idea and the 2016-17 driven experiments that realised discrete time crystals.
 
 <details><summary>Also worth a look (COULD)</summary>

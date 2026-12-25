@@ -41,7 +41,7 @@ Laser cooling (Nobel 1997: Chu, Cohen-Tannoudji, Phillips) opened a new temperat
    Six crossed laser beams slow atoms as if they were moving through thick syrup ("optical molasses"), cooling them to about 240 millionths of a degree above absolute zero. This made laser cooling of neutral atoms real.
 3. ✅ **Nobel Lecture: Laser cooling and trapping of neutral atoms**. Phillips, William D., 1998. _Reviews of Modern Physics_. `undergrad · survey · survey`. [DOI 10.1103/revmodphys.70.721](https://doi.org/10.1103/revmodphys.70.721)
    The clearest overview of laser cooling: Zeeman slowing, optical molasses, the surprise of sub-Doppler temperatures and the road to atomic clocks.
-4. **Atomic Physics**. Foot, Christopher J., 2005. _Oxford University Press (Oxford Master Series)_. `undergrad · textbook · textbook`
+4. ✅ **Atomic Physics**. Foot, Christopher J., 2005. _Oxford University Press (Oxford Master Series)_. `undergrad · textbook · textbook`
    The standard modern undergraduate text: from the hydrogen atom and fine structure through lasers, laser cooling, BEC, atomic clocks and trapped ions. The best single book for this whole sub-domain.
 5. **Laser Cooling and Trapping**. Metcalf, Harold J.; van der Straten, Peter, 1999. _Springer_. `grad · textbook · textbook`
    The standard monograph on the mechanisms of laser cooling and atom trapping.

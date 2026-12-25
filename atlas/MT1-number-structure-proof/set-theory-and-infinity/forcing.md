@@ -48,7 +48,7 @@ Cohen invented it to prove the Continuum Hypothesis unprovable (Fields Medal 196
    Uses forcing to show that without full Choice it is consistent that every set of reals has a well-defined size, so the Banach–Tarski kind of paradox disappears.
 5. ✅ **The Set-Theoretic Multiverse**. Hamkins, Joel David, 2012. _Review of Symbolic Logic 5_. `research · paper · critique`. [DOI 10.1017/s1755020311000359](https://doi.org/10.1017/s1755020311000359)
    Hamkins argues that there is no single "true" universe of sets but many, related by forcing, so questions like the Continuum Hypothesis have no single answer. A central position in today’s philosophy of set theory.
-6. **The unsolvable problem that launched a revolution in set theory**. Aleph 0, 2023. _Aleph 0 (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=neYulXSt7Tc)
+6. ✅ **The unsolvable problem that launched a revolution in set theory**. Aleph 0, 2023. _Aleph 0 (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=neYulXSt7Tc)
    Explains Cantor's continuum hypothesis, Gödel's proof that it cannot be disproved and Cohen's forcing method showing it cannot be proved from the usual axioms.
 7. **To Settle Infinity Dispute, a New Law of Logic**. Wolchover, Natalie, 2013. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/to-settle-infinity-question-a-new-law-of-mathematics-20131126/)
    A popular report on the debate among set theorists over which new axioms, such as large cardinals or forcing axioms, should decide the continuum hypothesis.

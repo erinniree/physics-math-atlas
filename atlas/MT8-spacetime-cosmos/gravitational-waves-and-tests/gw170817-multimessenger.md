@@ -46,7 +46,7 @@ One event showed that gravitational waves travel at the speed of light (ruling o
    Wide-ranging review of what gravitational waves can teach us about physics, astrophysics and cosmology, written just before the first detection.
 4. **GW170817 Timeline of Binary Neutron Star Merger Discovery**. OzGrav ARC Centre of Excellence, 2017. _YouTube (OzGrav ARC Centre of Excellence)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=xBvz5ilc8rE)
    Two-minute timeline of the 2017 neutron-star merger seen in gravitational waves, gamma rays and light.
-5. **LIVE Talk - GW170817 and the Dawn of Multimessenger Astronomy**. Ajith, Parameswaran, 2021. _YouTube (LIGO-India Education & Public Outreach)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=ij_84WA9v94)
+5. ✅ **LIVE Talk - GW170817 and the Dawn of Multimessenger Astronomy**. Ajith, Parameswaran, 2021. _YouTube (LIGO-India Education & Public Outreach)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=ij_84WA9v94)
    Public talk by Parameswaran Ajith on how GW170817 opened multi-messenger astronomy and revealed a kilonova.
 
 ---

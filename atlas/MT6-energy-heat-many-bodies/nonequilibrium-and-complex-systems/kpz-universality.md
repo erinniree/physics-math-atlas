@@ -35,13 +35,13 @@ Introduced in 1986, KPZ became the central example of universality out of equili
 
 ## SHOULD read/watch
 
-1. **Statistical Physics of Fields**. Kardar, Mehran, 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL8332704W) · ISBN [9780511815881](https://openlibrary.org/isbn/9780511815881)
+1. ✅ **Statistical Physics of Fields**. Kardar, Mehran, 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL8332704W) · ISBN [9780511815881](https://openlibrary.org/isbn/9780511815881)
    The companion volume on collective behaviour: Landau-Ginzburg theory, scaling, the renormalization group, and topological transitions.
 2. ✅ **Solving the KPZ equation**. Hairer, Martin, 2013. _Annals of Mathematics 178, 559_. `research · paper · milestone`. [DOI 10.4007/annals.2013.178.2.4](https://doi.org/10.4007/annals.2013.178.2.4)
    Gives the KPZ equation a rigorous meaning, a step toward Hairer's theory of regularity structures and his 2014 Fields Medal.
 3. **1D KPZ equation: basics by Tomohiro Sasamoto**. Sasamoto, Tomohiro, 2015. _YouTube (International Centre for Theoretical Sciences)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=ZkHd3TE5bI8)
    Lecture on the basics of the one-dimensional KPZ equation and its exact solutions.
-4. **The KPZ Universality Class and Equation - Ivan Corwin**. Corwin, Ivan, 2016. _YouTube (Institute for Advanced Study)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=T_KBG1mtdug)
+4. ✅ **The KPZ Universality Class and Equation - Ivan Corwin**. Corwin, Ivan, 2016. _YouTube (Institute for Advanced Study)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=T_KBG1mtdug)
    Lecture on the Kardar-Parisi-Zhang equation for growing interfaces and its universal fluctuations.
 
 ---

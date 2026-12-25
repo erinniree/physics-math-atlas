@@ -49,7 +49,7 @@ It is one of the sharpest unexplained fine-tunings in the Standard Model. The ax
    Short explainer of why the strong force should violate CP but does not, and how the Peccei-Quinn axion would fix it.
 5. ✅ **Lectures on Gauge Theory**. Tong, David, 2018. _University of Cambridge, DAMTP_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/gaugetheory.html)
    Graduate notes on the non-perturbative side of gauge theory: theta angle and axions, instantons, monopoles and duality, confinement, lattice gauge theory, anomalies and large-N.
-6. **Are Axions Dark Matter?**. PBS Space Time, 2020. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=e7yXqF32Yvw)
+6. ✅ **Are Axions Dark Matter?**. PBS Space Time, 2020. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=e7yXqF32Yvw)
    How the axion invented to fix the strong CP problem became a leading dark matter candidate.
 
 ---

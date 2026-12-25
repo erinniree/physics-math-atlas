@@ -47,7 +47,7 @@ It showed diffusion, normally a smoothing process, can create structure, a key i
    The Fisher-KPP equation for a favourable gene spreading as a travelling wave, the prototype of reaction-diffusion invasion fronts in ecology and epidemics.
 5. **Mathematical Biology**. Murray, J. D., 2002. _Springer (3rd ed., 2 vols)_. `undergrad · textbook · textbook`
    The standard textbook of mathematical biology; volume I covers epidemic models and volume II gives the full treatment of Turing's reaction-diffusion patterns, such as animal coat markings.
-6. **Prof. Philip Maini: Turing's Theory of Developmental Pattern Formation**. Maini, Philip, 2012. _The University of Edinburgh (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=pN8tVldm6QY)
+6. ✅ **Prof. Philip Maini: Turing's Theory of Developmental Pattern Formation**. Maini, Philip, 2012. _The University of Edinburgh (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=pN8tVldm6QY)
    A public lecture explaining Turing's 1952 idea that two diffusing chemicals that react can spontaneously form spots and stripes.
 
 ---

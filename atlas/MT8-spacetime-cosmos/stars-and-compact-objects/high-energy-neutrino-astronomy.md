@@ -38,7 +38,7 @@ _Nothing listed yet._
 
 1. ✅ **Observation of a neutrino burst from the supernova SN1987A**. Hirata, K.; et al., 1987. _Physical Review Letters_. `undergrad · paper · milestone`. [DOI 10.1103/physrevlett.58.1490](https://doi.org/10.1103/physrevlett.58.1490)
    Kamiokande detected a burst of neutrinos from a supernova in a neighbouring galaxy, confirming the core-collapse theory and founding neutrino astronomy (Nobel 2002, Koshiba).
-2. **How does Cerenkov radiation work?**. Fermilab, 2018. _YouTube (Fermilab)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=Yjx0BSXa0Ks)
+2. ✅ **How does Cerenkov radiation work?**. Fermilab, 2018. _YouTube (Fermilab)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=Yjx0BSXa0Ks)
    Explains the optical shock wave made when a charged particle outruns light in a medium, and how detectors use it.
 3. ✅ **The Nobel Prize in Physics 2002 - Popular information (cosmic neutrinos and X-ray astronomy)**. Royal Swedish Academy of Sciences, 2002. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2002/popular-information/)
    Explains Davis's Homestake detection of solar neutrinos (and the deficit), Koshiba's Kamiokande and the birth of neutrino astronomy.

@@ -50,18 +50,18 @@ It converts problems about differential and integral equations into questions ab
    The founding monograph of functional analysis: complete normed spaces (Banach spaces) and the general theorems (Hahn-Banach, open mapping, uniform boundedness) that apply to all of them.
 2. **Introductory Functional Analysis with Applications**. Kreyszig, Erwin, 1978. _Wiley_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL1400343W) · ISBN [9780471507314](https://openlibrary.org/isbn/9780471507314)
    The gentlest introduction to functional analysis, needing only linear algebra and calculus; widely used by engineers and physicists.
-3. **Functional Analysis, Sobolev Spaces and Partial Differential Equations**. Brezis, Haim, 2011. _Springer (Universitext); French original 1983_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A1220.46002) · ISBN [9780387709130](https://openlibrary.org/isbn/9780387709130)
+3. 🔒 **Functional Analysis, Sobolev Spaces and Partial Differential Equations**. Brezis, Haim, 2011. _Springer (Universitext); French original 1983_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A1220.46002) · ISBN [9780387709130](https://openlibrary.org/isbn/9780387709130)
    The model graduate course linking abstract functional analysis to PDE: Hahn-Banach, weak topologies, Lp, Sobolev spaces and the variational solution of elliptic and evolution equations.
 
 ## SHOULD read/watch
 
-1. **Functional Analysis**. Rudin, Walter, 1973. _McGraw-Hill_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0253.46001)
+1. 🔒 **Functional Analysis**. Rudin, Walter, 1973. _McGraw-Hill_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0253.46001)
    A rigorous graduate text covering topological vector spaces, distributions, Fourier transforms and Banach algebras.
 2. **Functional Analysis**. Lax, Peter D., 2002. _Wiley-Interscience_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL3299034W) · ISBN [9780471556046](https://openlibrary.org/isbn/9780471556046)
    A broad, applications-minded graduate text by an Abel laureate, with historical notes and many links to PDE and mathematical physics.
-3. **Functional Analysis: Introduction to Further Topics in Analysis (Princeton Lectures in Analysis IV)**. Stein, Elias M.; Shakarchi, Rami, 2011. _Princeton University Press_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A1235.46001) · ISBN [9780691113876](https://openlibrary.org/isbn/9780691113876)
+3. 🔒 **Functional Analysis: Introduction to Further Topics in Analysis (Princeton Lectures in Analysis IV)**. Stein, Elias M.; Shakarchi, Rami, 2011. _Princeton University Press_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A1235.46001) · ISBN [9780691113876](https://openlibrary.org/isbn/9780691113876)
    Lp spaces, distributions, Baire category, oscillatory integrals and an introduction to probability, all framed by applications in Fourier analysis and PDE.
-4. **Methods of Modern Mathematical Physics (4 vols.), Vol. 1: Functional Analysis**. Reed, Michael; Simon, Barry, 1972. _Academic Press_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0242.46001)
+4. 🔒 **Methods of Modern Mathematical Physics (4 vols.), Vol. 1: Functional Analysis**. Reed, Michael; Simon, Barry, 1972. _Academic Press_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0242.46001)
    The standard reference for functional analysis as used in quantum mechanics: self-adjoint operators, spectral theory, Fourier analysis and scattering, across four volumes.
 5. ✅ **The Princeton Companion to Mathematics**. Gowers, Timothy; Barrow-Green, June; Leader, Imre, 2008. _Princeton University Press_. `undergrad · encyclopedia · survey`. [link](https://zbmath.org/5356592) · [DOI 10.1515/9781400830398](https://doi.org/10.1515/9781400830398) · ISBN [9780691118802](https://openlibrary.org/isbn/9780691118802)
    A one-volume encyclopedia of modern mathematics by leading mathematicians, with clear articles on geometry, topology, manifolds, knots, Ricci flow and their history. The best single map of the whole subject for a serious amateur.
@@ -71,7 +71,7 @@ It converts problems about differential and integral equations into questions ab
    A motivated introduction to Lebesgue measure and integration and Hilbert spaces, always tied back to the Fourier-analysis problems that created them.
 8. **Théorie des distributions**. Schwartz, Laurent, 1950. _Hermann_. `grad · book · origin`
    Distributions ("generalised functions") make sense of objects like the Dirac delta and let one differentiate anything, giving PDE theory its modern language.
-9. **On the imbedding of normed rings into the ring of operators in Hilbert space**. Gelfand, I.; Naimark, M., 1943. _Matematicheskii Sbornik_. `research · paper · origin`
+9. ✅ **On the imbedding of normed rings into the ring of operators in Hilbert space**. Gelfand, I.; Naimark, M., 1943. _Matematicheskii Sbornik_. `research · paper · origin`
    The Gelfand-Naimark theorem characterising C*-algebras, the algebraic language of quantum observables (Wolf 1978).
 10. **Encyclopedia of Mathematics (online edition)**. Hazewinkel, Michiel, 2002. _Springer / European Mathematical Society_. `grad · encyclopedia · survey`. [link](https://encyclopediaofmath.org/)
    An open wiki version of the 10-volume Encyclopaedia of Mathematics (Soviet original, English edition ed. Hazewinkel), with over 8,000 entries checked by experts.

@@ -39,7 +39,7 @@ It offers one answer to why mathematics works in physics: physics tracks structu
    Founding text of constructive empiricism: science aims only at theories that fit observations, not at literal truth about unobservable things.
 2. ✅ **Structural Realism**. Ladyman, James, 2007. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/structural-realism/)
    Survey of epistemic and ontic structural realism, the view that science discovers structure rather than the nature of things.
-3. **Theory and Reality: An Introduction to the Philosophy of Science**. Godfrey-Smith, Peter, 2003. _University of Chicago Press_. `intro · textbook · textbook`
+3. ✅ **Theory and Reality: An Introduction to the Philosophy of Science**. Godfrey-Smith, Peter, 2003. _University of Chicago Press_. `intro · textbook · textbook`
    The standard introductory philosophy of science text, with clear chapters on Popper, Kuhn's paradigms, Lakatos and Feyerabend, and on the debate over scientific realism.
 4. **Understanding Philosophy of Science**. Ladyman, James, 2002. _Routledge_. `intro · textbook · textbook`
    An introductory text ending in a careful treatment of scientific realism, the no-miracles argument, the pessimistic induction and structural realism, of which the author is a leading defender.

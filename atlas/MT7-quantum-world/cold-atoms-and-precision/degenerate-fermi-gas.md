@@ -44,9 +44,9 @@ Ultracold fermions (Jin 1999, 2004; Ketterle 2005) gave a clean, tunable model o
    A lattice of quantised whirlpools in a rotating Fermi gas: direct proof of fermion superfluidity.
 3. ✅ **Theory of ultracold atomic Fermi gases**. Giorgini, Stefano; Pitaevskii, Lev P.; Stringari, Sandro, 2008. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.80.1215](https://doi.org/10.1103/revmodphys.80.1215)
    Theory review of ultracold fermions and the crossover between BEC and BCS superfluidity.
-4. **Bose-Einstein Condensation in Dilute Gases (2nd edition)**. Pethick, C. J.; Smith, H., 2008. _Cambridge University Press_. `grad · textbook · textbook`
+4. ⚠️ **Bose-Einstein Condensation in Dilute Gases (2nd edition)**. Pethick, C. J.; Smith, H., 2008. _Cambridge University Press_. `grad · textbook · textbook`
    The standard graduate text on ultracold atomic gases, from trapping and cooling to superfluidity and Fermi gases.
-5. **20. Fermi gases, BEC-BCS crossover**. Ketterle, Wolfgang, 2014. _YouTube (MIT OpenCourseWare)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=O_zjGYvP4Ps)
+5. ✅ **20. Fermi gases, BEC-BCS crossover**. Ketterle, Wolfgang, 2014. _YouTube (MIT OpenCourseWare)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=O_zjGYvP4Ps)
    Wolfgang Ketterle's MIT 8.422 lecture on ultracold Fermi gases, Feshbach-tuned interactions and the crossover from molecular BEC to BCS pairing.
 6. **Bose-Einstein Condensation and Superfluidity**. Pitaevskii, Lev; Stringari, Sandro, 2016. _Oxford University Press_. `grad · textbook · textbook`
    The theorist's companion to Pethick-Smith, with deep treatment of superfluidity in Bose and Fermi gases.

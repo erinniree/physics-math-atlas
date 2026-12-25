@@ -68,11 +68,11 @@ Predicted by Kane-Mele (2005) and Bernevig-Hughes-Zhang (2006), and seen in HgTe
    Free online course with notes, code and expert video talks: Berry phase, Kitaev chain and Majoranas, Chern and Z2 insulators, Weyl semimetals.
 10. ✅ **Lectures on the Quantum Hall Effect**. Tong, David, 2016. _University of Cambridge (DAMTP); arXiv_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/qhe.html) · [arXiv:1606.06687](https://arxiv.org/abs/1606.06687)
    Free, beautifully written notes covering the integer and fractional quantum Hall effects, Berry phase, Chern numbers and Chern-Simons theory.
-11. **What in the world is topological quantum matter? - Fan Zhang**. TED-Ed, 2017. _YouTube (TED-Ed)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=GJHhnr9R_ZM)
+11. ✅ **What in the world is topological quantum matter? - Fan Zhang**. TED-Ed, 2017. _YouTube (TED-Ed)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=GJHhnr9R_ZM)
    Five-minute animated introduction to topology in materials and the 2016 Nobel Prize ideas.
 12. **Topological insulators and how they might change the world**. Fuhrer, Michael, 2017. _YouTube (Monash Education (Michael Fuhrer))_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=jQ_ihxXcqpg)
    Accessible talk on materials that insulate inside but conduct on the surface, protected by topology.
-13. **The Nobel Prize in Physics 2016 - Popular information (topological phase transitions)**. Royal Swedish Academy of Sciences, 2016. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2016/popular-information/)
+13. ✅ **The Nobel Prize in Physics 2016 - Popular information (topological phase transitions)**. Royal Swedish Academy of Sciences, 2016. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2016/popular-information/)
    Explains Thouless, Haldane and Kosterlitz's use of topology to understand phase transitions in flat materials (the KT transition that evades the Mermin-Wagner no-go) and quantised conductance.
 14. **Modern Condensed Matter Physics**. Girvin, Steven M.; Yang, Kun, 2019. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9781107137394) · ISBN [9781107137394](https://openlibrary.org/isbn/9781107137394)
    A modern graduate text that puts topology, Berry phases and quantum Hall physics alongside the classic topics.

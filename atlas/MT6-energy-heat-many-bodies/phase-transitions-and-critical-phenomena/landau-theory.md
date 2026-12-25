@@ -38,12 +38,12 @@ _Also linked, but not yet in the atlas:_ `symmetry`
    Describes every continuous phase transition by an order parameter and a free energy expanded in it, with symmetry dictating the allowed terms; the universal first-pass theory of transitions.
 2. **Lectures on Phase Transitions and the Renormalization Group**. Goldenfeld, Nigel, 1992. _Addison-Wesley_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL4289742W) · ISBN [9780201554090](https://openlibrary.org/isbn/9780201554090)
    Beloved, physically intuitive lectures on why phase transitions happen and how the renormalization group explains universality.
-3. **Statistical Physics of Fields**. Kardar, Mehran, 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL8332704W) · ISBN [9780511815881](https://openlibrary.org/isbn/9780511815881)
+3. ✅ **Statistical Physics of Fields**. Kardar, Mehran, 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL8332704W) · ISBN [9780511815881](https://openlibrary.org/isbn/9780511815881)
    The companion volume on collective behaviour: Landau-Ginzburg theory, scaling, the renormalization group, and topological transitions.
 
 ## SHOULD read/watch
 
-1. **Statistical Physics (Course of Theoretical Physics, Vol. 5)**. Landau, L. D.; Lifshitz, E. M., 1958. _Pergamon (English ed.; Russian original 1951)_. `grad · textbook · textbook`
+1. ✅ **Statistical Physics (Course of Theoretical Physics, Vol. 5)**. Landau, L. D.; Lifshitz, E. M., 1958. _Pergamon (English ed.; Russian original 1951)_. `grad · textbook · textbook`
    The terse, authoritative Landau-Lifshitz volume; contains Landau's own account of phase transitions and the order parameter.
 2. ✅ **More is the Same; Phase Transitions and Mean Field Theories**. Kadanoff, Leo P., 2009. _Journal of Statistical Physics 137, 777_. `grad · survey · survey`. [DOI 10.1007/s10955-009-9814-1](https://doi.org/10.1007/s10955-009-9814-1)
    Kadanoff's historical tour of mean-field theories from van der Waals to Landau and why phase transitions need infinitely many parts.

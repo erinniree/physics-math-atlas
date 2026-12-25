@@ -33,7 +33,7 @@ Working over arbitrary fields made it possible to do geometry with number-theore
 
 1. ✅ **Foundations of Algebraic Geometry**. Weil, André, 1946. _American Mathematical Society Colloquium Publications 29_. `research · book · origin`. [link](https://en.wikipedia.org/wiki/Foundations_of_Algebraic_Geometry)
    Weil gives algebraic geometry rigorous foundations over any field, including a theory of intersection multiplicities, as needed for his proof of the Riemann hypothesis for curves over finite fields.
-2. **The compactness of the Riemann manifold of an abstract field of algebraic functions**. Zariski, Oscar, 1944. _Bulletin of the American Mathematical Society 50, 683-691_. `research · paper · origin`
+2. ✅ **The compactness of the Riemann manifold of an abstract field of algebraic functions**. Zariski, Oscar, 1944. _Bulletin of the American Mathematical Society 50, 683-691_. `research · paper · origin`
    Introduces what is now called the Zariski topology and uses valuation theory to put birational geometry on an algebraic footing, part of Zariski's programme to make the Italian school rigorous.
 
 ## SHOULD read/watch
@@ -46,7 +46,7 @@ Working over arbitrary fields made it possible to do geometry with number-theore
    A short, opinionated student text on rings and modules aimed at geometry: Noetherian rings, Hilbert's basis theorem and Nullstellensatz, and how they underpin varieties and the Zariski topology.
 4. 🔗 **Algebraic geometry 1 Introduction**. Borcherds, Richard E., 2020. _Richard E Borcherds (YouTube)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=JZKDmTIFR7A)
    First lecture of a free undergraduate-level course on classical algebraic geometry: varieties, the Zariski topology, curves, surfaces and singularities.
-5. **What is algebraic geometry?**. Aleph 0, 2023. _Aleph 0 (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=MflpyJwhMhQ)
+5. ✅ **What is algebraic geometry?**. Aleph 0, 2023. _Aleph 0 (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=MflpyJwhMhQ)
    A popular overview of algebraic geometry from curves defined by equations to Grothendieck's idea of studying spaces through the functions on them.
 6. **Undergraduate Algebraic Geometry**. Reid, Miles, 1988. _Cambridge University Press (LMS Student Texts 12)_. `undergrad · textbook · textbook`
    A short, witty student introduction to varieties and the Zariski topology, ending with an essay on the history of the subject from the Italian school to Weil, Zariski and Grothendieck.

@@ -35,7 +35,7 @@ Posed by Burnside in 1902, the general question was answered 'no' (Novikov and A
 
 ## SHOULD read/watch
 
-1. **What is...the Burnside problem?**. VisualMath, 2021. _VisualMath (YouTube)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=46iOECyjjwM)
+1. ✅ **What is...the Burnside problem?**. VisualMath, 2021. _VisualMath (YouTube)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=46iOECyjjwM)
    A short explanation of Burnside's 1902 question whether a finitely generated group in which every element has finite order must be finite, and the Golod-Shafarevich and Adian-Novikov counterexamples.
 
 ---

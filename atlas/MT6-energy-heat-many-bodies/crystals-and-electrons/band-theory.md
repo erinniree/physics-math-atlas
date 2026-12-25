@@ -62,7 +62,7 @@ Band theory (Bloch 1928, Wilson 1931) explained at last why copper conducts and 
    Uses band theory to explain the difference between metals, insulators and semiconductors: what matters is whether the energy bands are full, empty or partly filled. It is the conceptual birth of semiconductor physics.
 3. **Solid State Physics**. Ashcroft, Neil W.; Mermin, N. David, 1976. _Holt, Rinehart and Winston_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780030839931) · ISBN [9780030839931](https://openlibrary.org/isbn/9780030839931)
    The classic graduate text on electrons and atoms in crystals, famous for its clarity and problems; the reference point every later solid-state book is compared with.
-4. **The Oxford Solid State Basics**. Simon, Steven H., 2013. _Oxford University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780199680764) · ISBN [9780199680764](https://openlibrary.org/isbn/9780199680764)
+4. ✅ **The Oxford Solid State Basics**. Simon, Steven H., 2013. _Oxford University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780199680764) · ISBN [9780199680764](https://openlibrary.org/isbn/9780199680764)
    A short, friendly modern introduction to solid state physics, born from Oxford lectures; the best first book for a newcomer.
 
 ## SHOULD read/watch

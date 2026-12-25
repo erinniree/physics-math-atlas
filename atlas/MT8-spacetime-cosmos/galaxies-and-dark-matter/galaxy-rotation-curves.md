@@ -43,11 +43,11 @@ Rubin and Ford's measurements in 1970-1980 made the case for dark matter convinc
    Computer simulations showed that a spinning disk galaxy would quickly become unstable unless embedded in a massive, roughly spherical halo: an early theoretical argument for dark matter halos.
 3. ✅ **ASTR 160: Frontiers and Controversies in Astrophysics**. Bailyn, Charles, 2007. _Open Yale Courses_. `intro · course · learning`. [link](https://oyc.yale.edu/astronomy/astr-160)
    Free 24-lecture video course for non-specialists on three fast-moving frontiers: exoplanets, black holes and dark energy, with later update lectures.
-4. **The Cosmic Cocktail: Three Parts Dark Matter**. Freese, Katherine, 2014. _Princeton University Press_. `popular · popular-book · learning`
+4. ✅ **The Cosmic Cocktail: Three Parts Dark Matter**. Freese, Katherine, 2014. _Princeton University Press_. `popular · popular-book · learning`
    A dark matter researcher's accessible account of the evidence and the hunt for WIMPs, axions and other candidates.
-5. **Why Dark Matter may NOT exist at all! The Case for MOND.**. Arvin Ash, 2020. _YouTube (Arvin Ash)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=zZYHPSONxqI)
+5. ✅ **Why Dark Matter may NOT exist at all! The Case for MOND.**. Arvin Ash, 2020. _YouTube (Arvin Ash)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=zZYHPSONxqI)
    Popular explanation of Milgrom's modified Newtonian dynamics and the rotation-curve evidence it was built to explain.
-6. **How Vera Rubin Found the First Direct Evidence for Dark Matter | Great Minds**. SciShow Space, 2017. _YouTube (SciShow Space)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=ywppy_2M03I)
+6. ✅ **How Vera Rubin Found the First Direct Evidence for Dark Matter | Great Minds**. SciShow Space, 2017. _YouTube (SciShow Space)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=ywppy_2M03I)
    The story of Vera Rubin's flat rotation curves and why they point to unseen mass in galaxies.
 7. ✅ **History of dark matter**. Bertone, G.; Hooper, D., 2018. _Reviews of Modern Physics_. `undergrad · survey · survey`. [DOI 10.1103/revmodphys.90.045002](https://doi.org/10.1103/revmodphys.90.045002)
    Readable history of the dark matter idea from 19th-century "dark bodies" through Zwicky, Rubin and the particle searches: the best map of how the evidence accumulated.

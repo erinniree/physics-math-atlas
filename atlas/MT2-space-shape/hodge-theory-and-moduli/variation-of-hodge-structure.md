@@ -40,7 +40,7 @@ These tools let geometers read off moduli and degenerations from integrals (peri
    The standard modern textbook on Hodge theory, variations of Hodge structure and algebraic cycles, by a leading expert on the Hodge conjecture.
 2. **On the locus of Hodge classes**. Cattani, Eduardo; Deligne, Pierre; Kaplan, Aroldo, 1995. _Journal of the American Mathematical Society 8, 483-506_. `research · paper · milestone`
    Proves that Hodge classes vary in algebraic families, strong evidence for the Hodge conjecture.
-3. **Intro to Hodge Theory - Benjamin Thomas Bakker**. Bakker, Benjamin, 2025. _Institute for Advanced Study (YouTube)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=rI20Vp46JJU)
+3. ✅ **Intro to Hodge Theory - Benjamin Thomas Bakker**. Bakker, Benjamin, 2025. _Institute for Advanced Study (YouTube)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=rI20Vp46JJU)
    Introductory lectures on Hodge theory: harmonic forms on Kähler manifolds, the Hodge decomposition, and how Hodge structures vary in families.
 
 ---

@@ -48,7 +48,7 @@ Working over arbitrary fields made it possible to do geometry with number-theore
    First lecture of a free undergraduate-level course on classical algebraic geometry: varieties, the Zariski topology, curves, surfaces and singularities.
 5. **What is algebraic geometry?**. Aleph 0, 2023. _Aleph 0 (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=MflpyJwhMhQ)
    A popular overview of algebraic geometry from curves defined by equations to Grothendieck's idea of studying spaces through the functions on them.
-6. ⚠️ **Undergraduate Algebraic Geometry**. Reid, Miles, 1988. _Cambridge University Press (LMS Student Texts 12)_. `undergrad · textbook · textbook`
+6. **Undergraduate Algebraic Geometry**. Reid, Miles, 1988. _Cambridge University Press (LMS Student Texts 12)_. `undergrad · textbook · textbook`
    A short, witty student introduction to varieties and the Zariski topology, ending with an essay on the history of the subject from the Italian school to Weil, Zariski and Grothendieck.
 
 ---

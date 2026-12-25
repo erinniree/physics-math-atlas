@@ -85,7 +85,7 @@ Calculus is the language in which nearly all of physics is written, from Newton'
    Written in 1671 but published only in 1736, Newton's treatise treats quantities as flowing in time ('fluents') with rates of change ('fluxions'), and uses infinite power series as a universal tool. Together with Leibniz's papers it marks the invention of calculus and sparked the bitter priority dispute.
 3. 🔒 **Calculus**. Spivak, Michael, 1967. _W. A. Benjamin (later Publish or Perish)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0159.34302) · ISBN [9780521683852](https://openlibrary.org/isbn/9780521683852)
    The classic proof-based first course in calculus: it builds everything from the properties of numbers, so the reader learns both how to compute and why the theorems are true. The traditional bridge from school calculus to real analysis.
-4. ⚠️ **Essence of Calculus (video series)**. Sanderson, Grant (3Blue1Brown), 2017. _3Blue1Brown (YouTube)_. `popular · video · learning`. [link](https://3blue1brown.com/topics/calculus)
+4. **Essence of Calculus (video series)**. Sanderson, Grant (3Blue1Brown), 2017. _3Blue1Brown (YouTube)_. `popular · video · learning`. [link](https://3blue1brown.com/topics/calculus)
    A short animated series that makes derivatives, integrals, the fundamental theorem, limits and Taylor series visual and intuitive; the best first contact with calculus for an adult learner.
 
 ## SHOULD read/watch
@@ -94,13 +94,13 @@ Calculus is the language in which nearly all of physics is written, from Newton'
    Newton's masterpiece of mechanics; Book I opens with his 'method of first and last ratios', a geometric theory of limits that underlies all the proofs. It shows calculus-style reasoning applied to motion and gravity, even though Newton dressed it in classical geometry.
 2. **Analyse des infiniment petits pour l'intelligence des lignes courbes**. L'Hospital, Guillaume de, 1696. _Imprimerie Royale, Paris_. `undergrad · historical-text · milestone`
    The first textbook of differential calculus, built on Johann Bernoulli's lessons; it spread Leibniz's calculus across Europe and contains the rule for limits of quotients now named after L'Hospital.
-3. ⚠️ **Calculus, Vol. I: One-Variable Calculus, with an Introduction to Linear Algebra (2nd ed.)**. Apostol, Tom M., 1967. _Blaisdell / Wiley_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0148.28201)
+3. **Calculus, Vol. I: One-Variable Calculus, with an Introduction to Linear Algebra (2nd ed.)**. Apostol, Tom M., 1967. _Blaisdell / Wiley_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0148.28201)
    A rigorous two-volume calculus course that, unusually, introduces integration before differentiation, following the historical order from Archimedes; volume II covers multivariable calculus and linear algebra.
 4. **Introduction to Calculus and Analysis, Vol. I**. Courant, Richard; John, Fritz, 1965. _Interscience / Wiley (later Springer)_. `undergrad · textbook · textbook`. ISBN [9780387971513](https://openlibrary.org/isbn/9780387971513)
    A classic that balances intuition, rigour and physical applications, growing out of Courant's famous Göttingen lectures; volume II treats several variables and the integral theorems.
 5. **Infinite Powers: How Calculus Reveals the Secrets of the Universe**. Strogatz, Steven, 2019. _Houghton Mifflin Harcourt_. `popular · popular-book · learning`. ISBN [9781328879981](https://openlibrary.org/isbn/9781328879981)
    A lively popular history of calculus from Archimedes to modern applications such as GPS and epidemics, built around the 'infinity principle' of slicing hard problems into infinitely many easy pieces.
-6. ⚠️ **The History of the Calculus and Its Conceptual Development**. Boyer, Carl B., 1949. _Hafner (Dover reprint 1959)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL33724247W)
+6. **The History of the Calculus and Its Conceptual Development**. Boyer, Carl B., 1949. _Hafner (Dover reprint 1959)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL33724247W)
    The standard intellectual history of calculus, tracing how the ideas of limit, derivative and integral developed from the Greeks to Weierstrass.
 7. ✅ **What Is Mathematics? An Elementary Approach to Ideas and Methods**. Courant, Richard; Robbins, Herbert, 1941. _Oxford University Press_. `intro · popular-book · learning`. [link](https://archive.org/details/whatismathematic01cour) · ISBN [9780195005172](https://openlibrary.org/isbn/9780195005172)
    A classic tour of mathematical ideas for the educated layperson; its chapters on limits, the number continuum, maxima and minima (soap films) and calculus are an ideal entry to analysis.
@@ -112,13 +112,13 @@ Calculus is the language in which nearly all of physics is written, from Newton'
    Archimedes' letter to Eratosthenes (c. 250 BC, rediscovered in a palimpsest in 1906) shows how he found areas and volumes by slicing figures into infinitely thin pieces and 'weighing' them, then proved the results rigorously by exhaustion. It is the deepest ancient anticipation of integral calculus.
 11. **The Analyst; or, A Discourse Addressed to an Infidel Mathematician**. Berkeley, George, 1734. _J. Tonson, London_. `popular · historical-text · critique`
    Bishop Berkeley's famous attack on the logic of calculus: infinitesimals that are sometimes zero and sometimes not are 'ghosts of departed quantities'. The critique was right and drove a century-long search for rigorous foundations.
-12. ⚠️ **The Calculus Gallery: Masterpieces from Newton to Lebesgue**. Dunham, William, 2005. _Princeton University Press_. `intro · popular-book · learning`. [link](https://openlibrary.org/works/OL2040047W) · ISBN [9780691184548](https://openlibrary.org/isbn/9780691184548)
+12. **The Calculus Gallery: Masterpieces from Newton to Lebesgue**. Dunham, William, 2005. _Princeton University Press_. `intro · popular-book · learning`. [link](https://openlibrary.org/works/OL2040047W) · ISBN [9780691184548](https://openlibrary.org/isbn/9780691184548)
    Thirteen landmark theorems of analysis, from Newton's series to Lebesgue's integral, explained through the original arguments; an excellent guided tour for a curious reader with school calculus.
-13. ⚠️ **Analysis by Its History**. Hairer, Ernst; Wanner, Gerhard, 1996. _Springer (Undergraduate Texts in Mathematics)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL3744331W) · ISBN [9780387770314](https://openlibrary.org/isbn/9780387770314)
+13. **Analysis by Its History**. Hairer, Ernst; Wanner, Gerhard, 1996. _Springer (Undergraduate Texts in Mathematics)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL3744331W) · ISBN [9780387770314](https://openlibrary.org/isbn/9780387770314)
    Teaches real analysis in historical order, with original figures and problems from Newton, Euler and Cauchy, so the reader sees why each rigorous definition was needed.
 14. **Mathematical Thought from Ancient to Modern Times**. Kline, Morris, 1972. _Oxford University Press_. `intro · book · survey`. [link](https://openlibrary.org/works/OL1947921W) · ISBN [9780195061352](https://openlibrary.org/isbn/9780195061352)
    A comprehensive one-author history of mathematics with long chapters on the calculus, series, differential equations, complex functions and the rigorization of analysis.
-15. ⚠️ **Elementary Calculus: An Infinitesimal Approach**. Keisler, H. Jerome, 1976. _Prindle, Weber and Schmidt (free online edition by the author)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0325.26001)
+15. **Elementary Calculus: An Infinitesimal Approach**. Keisler, H. Jerome, 1976. _Prindle, Weber and Schmidt (free online edition by the author)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0325.26001)
    A first-year calculus textbook that uses Robinson's rigorous infinitesimals instead of limits, showing Leibniz's intuitive approach can be taught honestly.
 16. **De geometria recondita et analysi indivisibilium atque infinitorum**. Leibniz, Gottfried Wilhelm, 1686. _Acta Eruditorum_. `undergrad · paper · origin`
    Leibniz's first published paper on integral calculus, introducing the elongated-S integral sign and showing that integration undoes differentiation.
@@ -128,7 +128,7 @@ Calculus is the language in which nearly all of physics is written, from Newton'
    Euler's systematic treatment of differential calculus, with a famous chapter on summing series; with his integral-calculus volumes (1768-70) it fixed the shape of calculus for a century.
 19. ✅ **Neural Networks (video series)**. Sanderson, Grant, 2017. _3Blue1Brown (YouTube)_. `intro · video · learning`. [link](https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi)
    How neural networks learn by gradient descent and backpropagation, and how transformers work, using calculus and linear algebra.
-20. ⚠️ **Never at Rest: A Biography of Isaac Newton**. Westfall, Richard S., 1980. _Cambridge University Press_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL2940690W) · ISBN [9780521231435](https://openlibrary.org/isbn/9780521231435)
+20. **Never at Rest: A Biography of Isaac Newton**. Westfall, Richard S., 1980. _Cambridge University Press_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL2940690W) · ISBN [9780521231435](https://openlibrary.org/isbn/9780521231435)
    The definitive scholarly biography of Newton; shows how the Principia grew out of his work on calculus, optics, alchemy and theology and his rivalry with Hooke and Leibniz.
 21. ✅ **Lectures on Vector Calculus**. Tong, David, 2022. _University of Cambridge, DAMTP_. `intro · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/vc.html)
    Free notes on grad, div, curl, line and surface integrals and the integral theorems used everywhere in physics.
@@ -142,21 +142,21 @@ Calculus is the language in which nearly all of physics is written, from Newton'
    Dominic Walliman's short animated maps showing how all branches of mathematics and physics fit together: exactly the big-picture view this atlas aims at.
 26. 🔗 **Khan Academy: Math and Physics**. Khan, Salman, 2008. _Khan Academy_. `intro · course · learning`. [link](https://www.khanacademy.org/math)
    Free practice and short videos from arithmetic through multivariable calculus and linear algebra, with physics courses; the standard remedial path.
-27. ⚠️ **The Joy of x: A Guided Tour of Math, from One to Infinity**. Strogatz, Steven, 2012. _Houghton Mifflin Harcourt_. `popular · popular-book · learning`. [link](https://archive.org/details/joyofxguidedtour0000stro) · ISBN [9780547517650](https://openlibrary.org/isbn/9780547517650)
+27. **The Joy of x: A Guided Tour of Math, from One to Infinity**. Strogatz, Steven, 2012. _Houghton Mifflin Harcourt_. `popular · popular-book · learning`. [link](https://archive.org/details/joyofxguidedtour0000stro) · ISBN [9780547517650](https://openlibrary.org/isbn/9780547517650)
    Short chapters, from the author's New York Times series, walking from counting to calculus, group theory and infinity.
-28. ⚠️ **In Pursuit of the Unknown: 17 Equations That Changed the World**. Stewart, Ian, 2012. _Basic Books / Profile_. `popular · popular-book · learning`. [link](https://archive.org/details/inpursuitofunkno0000stew) · ISBN [9780465029730](https://openlibrary.org/isbn/9780465029730)
+28. **In Pursuit of the Unknown: 17 Equations That Changed the World**. Stewart, Ian, 2012. _Basic Books / Profile_. `popular · popular-book · learning`. [link](https://archive.org/details/inpursuitofunkno0000stew) · ISBN [9780465029730](https://openlibrary.org/isbn/9780465029730)
    Seventeen equations, from Pythagoras to Black-Scholes, each explained with its history and its consequences: a compact map of how mathematics shaped physics and society.
 29. ✅ **18.01SC Single Variable Calculus (Fall 2010, Scholar edition)**. Jerison, David, 2010. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/)
    A self-study version of MIT's calculus course organised into short sessions with recitation videos and worked problems, designed for people learning alone.
 30. ✅ **A History of Mathematics**. Boyer, Carl B.; Merzbach, Uta C., 1968. _Wiley_. `undergrad · survey · survey`. [link](https://archive.org/details/historyofmathema0000boye_v7s4) · ISBN [9780471093749](https://openlibrary.org/isbn/9780471093749)
    Long-standard one-volume textbook history of mathematics, especially detailed on the ancient Greeks and early modern Europe.
-31. ⚠️ **e: The Story of a Number**. Maor, Eli, 1994. _Princeton University Press_. `popular · popular-book · learning`. [link](https://archive.org/details/estoryofnumber0000maor) · ISBN [9780691033907](https://openlibrary.org/isbn/9780691033907)
+31. **e: The Story of a Number**. Maor, Eli, 1994. _Princeton University Press_. `popular · popular-book · learning`. [link](https://archive.org/details/estoryofnumber0000maor) · ISBN [9780691033907](https://openlibrary.org/isbn/9780691033907)
    How Napier's logarithms, compound interest and the area under a hyperbola led to the number e; a gentle bridge from pre-1700 calculation to calculus.
 32. ✅ **MacTutor History of Mathematics Archive**. O'Connor, John J.; Robertson, Edmund F., 1994. _University of St Andrews_. `intro · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/)
    Free biographies of thousands of mathematicians and histories of topics, the standard first stop for the history of any mathematical idea.
 33. 🔗 **Calculus, Volumes 1-3**. Strang, Gilbert; Herman, Edwin, 2016. _OpenStax, Rice University_. `intro · textbook · textbook`. [link](https://openstax.org/details/books/calculus-volume-1)
    A free three-volume calculus textbook covering single and multivariable calculus.
-34. ⚠️ **Taming the Infinite: The Story of Mathematics from the First Numbers to Chaos Theory**. Stewart, Ian, 2007. _Quercus_. `popular · popular-book · survey`. [link](https://archive.org/details/taminginfinitest0000stew_x7m0) · ISBN [9781847247681](https://openlibrary.org/isbn/9781847247681)
+34. **Taming the Infinite: The Story of Mathematics from the First Numbers to Chaos Theory**. Stewart, Ian, 2007. _Quercus_. `popular · popular-book · survey`. [link](https://archive.org/details/taminginfinitest0000stew_x7m0) · ISBN [9781847247681](https://openlibrary.org/isbn/9781847247681)
    A brisk popular history of mathematics from Babylonian tablets to chaos theory.
 35. ✅ **18.02 Multivariable Calculus (Fall 2007)**. Auroux, Denis, 2007. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/18-02-multivariable-calculus-fall-2007/)
    Calculus in several dimensions: vectors, partial derivatives, multiple integrals and the theorems of Green, Gauss and Stokes. These are exactly the tools needed to read Maxwell's equations and fluid flow.
@@ -177,9 +177,9 @@ Calculus is the language in which nearly all of physics is written, from Newton'
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- ⚠️ **Men of Mathematics**. Bell, E. T., 1937. _Simon and Schuster_. `popular · popular-book · survey`. [link](https://archive.org/details/menofmathematics0000bell_l0m1) · ISBN [9780671464011](https://openlibrary.org/isbn/9780671464011)
+- **Men of Mathematics**. Bell, E. T., 1937. _Simon and Schuster_. `popular · popular-book · survey`. [link](https://archive.org/details/menofmathematics0000bell_l0m1) · ISBN [9780671464011](https://openlibrary.org/isbn/9780671464011)
 - 🔗 **BetterExplained**. Azad, Kalid, 2007. _betterexplained.com_. `popular · lecture-notes · learning`. [link](https://betterexplained.com/)
-- ⚠️ **A Concise History of Mathematics**. Struik, Dirk J., 1948. _Dover_. `intro · survey · survey`. [link](https://archive.org/details/concisehistoryof0000dirk_w5g3)
+- **A Concise History of Mathematics**. Struik, Dirk J., 1948. _Dover_. `intro · survey · survey`. [link](https://archive.org/details/concisehistoryof0000dirk_w5g3)
 - ✅ **Wolfram MathWorld**. Weisstein, Eric W., 1999. _Wolfram Research_. `intro · encyclopedia · survey`. [link](https://mathworld.wolfram.com/)
 - ✅ **Paul's Online Math Notes**. Dawkins, Paul, 2003. _Lamar University_. `intro · lecture-notes · learning`. [link](https://tutorial.math.lamar.edu/)
 - 🔗 **Professor Leonard (YouTube channel: full calculus and differential equations lectures)**. Leonard, Professor, 2015. _YouTube_. `intro · video · learning`. [link](https://www.youtube.com/@ProfessorLeonard)

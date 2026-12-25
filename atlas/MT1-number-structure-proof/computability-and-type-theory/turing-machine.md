@@ -42,7 +42,7 @@ It captures exactly what can be computed by any step-by-step procedure and is th
 
 1. ✅ **Turing Machines**. Stanford Encyclopedia of Philosophy, 2018. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/turing-machine/)
    Turing’s machine model, the universal machine and the halting problem, with history.
-2. ⚠️ **Alan Turing: The Enigma**. Hodges, Andrew, 1983. _Burnett Books / Simon and Schuster_. `popular · popular-book · survey`. [link](https://archive.org/details/alanturingenigma00hodg) · ISBN [9780671492076](https://openlibrary.org/isbn/9780671492076)
+2. **Alan Turing: The Enigma**. Hodges, Andrew, 1983. _Burnett Books / Simon and Schuster_. `popular · popular-book · survey`. [link](https://archive.org/details/alanturingenigma00hodg) · ISBN [9780671492076](https://openlibrary.org/isbn/9780671492076)
    The definitive biography of Turing, explaining his work on computability, codebreaking and the foundations of computer science.
 3. **The Universal Computer: The Road from Leibniz to Turing (Engines of Logic)**. Davis, Martin, 2000. _W. W. Norton_. `popular · popular-book · learning`
    A logician tells the story from Leibniz’s dream of a calculus of reasoning through Boole, Frege, Cantor, Hilbert and Gödel to Turing and the computer.

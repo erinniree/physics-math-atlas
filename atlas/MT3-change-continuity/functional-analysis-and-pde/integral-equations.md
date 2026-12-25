@@ -40,7 +40,7 @@ Fredholm's theory, extended by Hilbert's work on eigenfunction expansions, solve
 
 1. **Grundzüge einer allgemeinen Theorie der linearen Integralgleichungen**. Hilbert, David, 1912. _B. G. Teubner, Leipzig_. `research · book · origin`
    Collects Hilbert's six papers (1904-1910) on integral equations, where he treats functions through their infinite sequences of coefficients and develops the spectral theory of symmetric operators; the birthplace of 'Hilbert space'.
-2. ⚠️ **Functional Analysis**. Lax, Peter D., 2002. _Wiley-Interscience_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL3299034W) · ISBN [9780471556046](https://openlibrary.org/isbn/9780471556046)
+2. **Functional Analysis**. Lax, Peter D., 2002. _Wiley-Interscience_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL3299034W) · ISBN [9780471556046](https://openlibrary.org/isbn/9780471556046)
    A broad, applications-minded graduate text by an Abel laureate, with historical notes and many links to PDE and mathematical physics.
 3. **Integral Equations: A Practical Treatment, from Spectral Theory to Applications**. Porter, David; Stirling, David S. G., 1990. _Cambridge University Press_. `undergrad · textbook · textbook`
    An undergraduate text on Fredholm and Volterra integral equations, compact operators and the spectral theory Hilbert developed from them.

@@ -40,7 +40,7 @@ Berry's 1984 paper unified many puzzles and gave the language for topological ba
 
 1. ✅ **Quantal phase factors accompanying adiabatic changes**. Berry, M. V., 1984. _Proceedings of the Royal Society A 392, 45-57_. `research · paper · origin`. [DOI 10.1098/rspa.1984.0023](https://doi.org/10.1098/rspa.1984.0023)
    Shows that a quantum system slowly carried around a loop comes back with an extra 'geometric' phase that depends only on the shape of the loop. The Berry phase links quantum mechanics with geometry and is central to topological materials.
-2. ⚠️ **Topological Insulators and Topological Superconductors**. Bernevig, B. Andrei; Hughes, Taylor L., 2013. _Princeton University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780691151755) · ISBN [9780691151755](https://openlibrary.org/isbn/9780691151755)
+2. **Topological Insulators and Topological Superconductors**. Bernevig, B. Andrei; Hughes, Taylor L., 2013. _Princeton University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780691151755) · ISBN [9780691151755](https://openlibrary.org/isbn/9780691151755)
    The standard graduate textbook on topological band theory, built step by step from Berry phases to Chern and Z2 insulators.
 3. ✅ **Modern Quantum Mechanics (3rd ed.)**. Sakurai, J. J.; Napolitano, Jim, 2020. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/9781108587280](https://doi.org/10.1017/9781108587280) · ISBN [9780201539295](https://openlibrary.org/isbn/9780201539295)
    The standard first-year graduate text; famous for opening with the Stern-Gerlach experiment and building everything from states and operators.
@@ -49,7 +49,7 @@ Berry's 1984 paper unified many puzzles and gave the language for topological ba
 
 1. ✅ **Lectures on the Quantum Hall Effect**. Tong, David, 2016. _University of Cambridge (DAMTP); arXiv_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/qhe.html) · [arXiv:1606.06687](https://arxiv.org/abs/1606.06687)
    Free, beautifully written notes covering the integer and fractional quantum Hall effects, Berry phase, Chern numbers and Chern-Simons theory.
-2. ⚠️ **Modern Condensed Matter Physics**. Girvin, Steven M.; Yang, Kun, 2019. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9781107137394) · ISBN [9781107137394](https://openlibrary.org/isbn/9781107137394)
+2. **Modern Condensed Matter Physics**. Girvin, Steven M.; Yang, Kun, 2019. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9781107137394) · ISBN [9781107137394](https://openlibrary.org/isbn/9781107137394)
    A modern graduate text that puts topology, Berry phases and quantum Hall physics alongside the classic topics.
 3. ✅ **A Short Course on Topological Insulators: Band-structure topology and edge states in one and two dimensions**. Asbóth, János K.; Oroszlány, László; Pályi, András, 2016. _Springer Lecture Notes in Physics; arXiv_. `grad · lecture-notes · learning`. [link](https://arxiv.org/abs/1509.02295) · [arXiv:1509.02295](https://arxiv.org/abs/1509.02295)
    Free, gentle notes building topological band theory from the simplest 1D chain (SSH model) upward.

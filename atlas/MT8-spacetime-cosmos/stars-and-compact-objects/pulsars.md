@@ -44,14 +44,14 @@ Pulsars proved neutron stars are real and became the most precise natural clocks
    What neutron stars are, how degeneracy pressure holds them up, and how they show up as pulsars.
 4. **Pulsars and Neutron Stars**. ScienceClic English, 2021. _YouTube (ScienceClic English)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=oLoLey75i2k)
    Animated explanation of how a spinning magnetised neutron star becomes a cosmic lighthouse.
-5. ⚠️ **Press release: The 1993 Nobel Prize in Physics (binary pulsar)**. Royal Swedish Academy of Sciences, 1993. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1993/press-release/)
+5. **Press release: The 1993 Nobel Prize in Physics (binary pulsar)**. Royal Swedish Academy of Sciences, 1993. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1993/press-release/)
    Announces Hulse and Taylor's discovery of a binary pulsar, a natural laboratory whose orbital decay confirmed gravitational waves indirectly.
 6. **Black Holes, White Dwarfs, and Neutron Stars: The Physics of Compact Objects**. Shapiro, Stuart L.; Teukolsky, Saul A., 1983. _Wiley_. `grad · textbook · textbook`. ISBN [9780471873167](https://openlibrary.org/isbn/9780471873167)
    The classic graduate textbook on dead stars: the physics of degenerate matter, white dwarfs, neutron stars, pulsars and black holes.
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- ⚠️ **The Nobel Prize in Physics 1974 (Ryle and Hewish)**. Royal Swedish Academy of Sciences, 1974. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1974/summary/)
+- **The Nobel Prize in Physics 1974 (Ryle and Hewish)**. Royal Swedish Academy of Sciences, 1974. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1974/summary/)
 - **DGRAV Seminar Series: The Dawn of Pulsar Timing Array Gravitational-wave Astronomy**. American Physical Society, 2023. _YouTube (American Physical Society)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=rkCN2xDrhCA)
 
 </details>

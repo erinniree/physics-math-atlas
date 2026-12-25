@@ -40,7 +40,7 @@ The most famous counter-intuitive consequence of Choice. It explains why measure
    The axiom, its equivalents (Zorn’s lemma, well-ordering) and its controversial consequences.
 3. **The Banach–Tarski Paradox**. Michael Stevens, 2015. _Vsauce (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=s86-Z-CbaHA)
    A celebrated popular walk-through of how, using the axiom of choice, a ball can be cut into finitely many pieces and reassembled into two balls of the same size, and why this does not contradict physics.
-4. ⚠️ **Banach-Tarski and the Paradox of Infinite Cloning**. Quanta Magazine, 2021. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/how-a-mathematical-paradox-allows-infinite-cloning-20210826/)
+4. **Banach-Tarski and the Paradox of Infinite Cloning**. Quanta Magazine, 2021. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/how-a-mathematical-paradox-allows-infinite-cloning-20210826/)
    A popular explainer of the Banach-Tarski paradox, the axiom of choice behind it and what it says about volume.
 
 ---

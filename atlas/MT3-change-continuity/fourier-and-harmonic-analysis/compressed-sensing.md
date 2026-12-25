@@ -42,15 +42,15 @@ _Also linked, but not yet in the atlas:_ `optimization`
 
 ## SHOULD read/watch
 
-1. ⚠️ **A Mathematical Introduction to Compressive Sensing**. Foucart, Simon; Rauhut, Holger, 2013. _Birkhäuser_. `grad · textbook · textbook`. [DOI 10.1007/978-0-8176-4948-7](https://doi.org/10.1007/978-0-8176-4948-7)
+1. **A Mathematical Introduction to Compressive Sensing**. Foucart, Simon; Rauhut, Holger, 2013. _Birkhäuser_. `grad · textbook · textbook`. [DOI 10.1007/978-0-8176-4948-7](https://doi.org/10.1007/978-0-8176-4948-7)
    The standard textbook on the mathematics of compressed sensing: sparsity, the restricted isometry property, random matrices and recovery algorithms.
-2. ⚠️ **Data-Driven Science and Engineering: Machine Learning, Dynamical Systems, and Control**. Brunton, Steven L.; Kutz, J. Nathan, 2019. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/9781108380690](https://doi.org/10.1017/9781108380690)
+2. **Data-Driven Science and Engineering: Machine Learning, Dynamical Systems, and Control**. Brunton, Steven L.; Kutz, J. Nathan, 2019. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/9781108380690](https://doi.org/10.1017/9781108380690)
    A textbook with free lecture videos on SVD, randomized linear algebra, compressed sensing, dynamic mode decomposition and SINDy, the toolbox for learning dynamics from data.
 3. **Compressed Sensing: Overview**. Brunton, Steve, 2020. _Steve Brunton (YouTube)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=SbU1pahbbkc)
    Explains compressed sensing: a signal that is sparse in some basis can be recovered from far fewer random measurements than classical sampling theory demands, by L1 minimization.
 4. **Structure and Randomness: Pages from Year One of a Mathematical Blog**. Tao, Terence, 2008. _American Mathematical Society_. `grad · textbook · learning`
    Expository essays from Tao's blog on the dichotomy between structure and randomness behind Szemerédi's theorem, the Green-Tao theorem, ergodic methods and compressed sensing.
-5. ⚠️ **A Wavelet Tour of Signal Processing**. Mallat, Stéphane, 1998. _Academic Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL515584W) · ISBN [9780124666061](https://openlibrary.org/isbn/9780124666061)
+5. **A Wavelet Tour of Signal Processing**. Mallat, Stéphane, 1998. _Academic Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL515584W) · ISBN [9780124666061](https://openlibrary.org/isbn/9780124666061)
    The standard engineering-and-mathematics treatment of wavelets and time-frequency analysis, by the inventor of multiresolution analysis; later editions cover sparse representations.
 
 ---

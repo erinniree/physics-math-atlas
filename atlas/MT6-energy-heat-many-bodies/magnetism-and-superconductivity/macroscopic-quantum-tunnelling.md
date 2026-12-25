@@ -38,7 +38,7 @@ These 1985 experiments showed quantum mechanics is not limited to tiny things, a
 
 1. ✅ **Possible new effects in superconductive tunnelling**. Josephson, Brian D., 1962. _Physics Letters_. `research · paper · origin`. [link](https://doi.org/10.1016/0031-9163%2862%2991369-0) · [DOI 10.1016/0031-9163(62)91369-0](https://doi.org/10.1016/0031-9163%2862%2991369-0)
    A graduate student predicts that Cooper pairs can tunnel through a thin insulating barrier, giving a supercurrent with no voltage and an oscillating current under a voltage. Basis of SQUID magnetometers, the voltage standard and superconducting qubits (Nobel 1973).
-2. ⚠️ **Nobel Prize in Physics 2025 - Popular information (macroscopic quantum tunnelling)**. Royal Swedish Academy of Sciences, 2025. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2025/popular-information/)
+2. **Nobel Prize in Physics 2025 - Popular information (macroscopic quantum tunnelling)**. Royal Swedish Academy of Sciences, 2025. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2025/popular-information/)
    Explains Clarke, Devoret and Martinis's 1984-85 experiments showing quantum tunnelling and energy levels in a hand-sized superconducting circuit, the basis of superconducting qubits.
 
 ---

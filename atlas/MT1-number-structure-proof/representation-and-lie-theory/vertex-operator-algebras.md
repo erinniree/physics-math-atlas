@@ -31,7 +31,7 @@ Introduced by Borcherds (1986) and Frenkel-Lepowsky-Meurman (1988) to build the 
 
 ## MUST read/watch
 
-1. ⚠️ **Vertex Operator Algebras and the Monster**. Frenkel, Igor; Lepowsky, James; Meurman, Arne, 1988. _Academic Press_. `research · textbook · milestone`. [link](https://openlibrary.org/works/OL3922298W) · ISBN [9780122670657](https://openlibrary.org/isbn/9780122670657)
+1. **Vertex Operator Algebras and the Monster**. Frenkel, Igor; Lepowsky, James; Meurman, Arne, 1988. _Academic Press_. `research · textbook · milestone`. [link](https://openlibrary.org/works/OL3922298W) · ISBN [9780122670657](https://openlibrary.org/isbn/9780122670657)
    Constructs the moonshine module as a vertex operator algebra, the algebraic form of a 2D quantum field theory, with the Monster as its symmetry group.
 2. ✅ **Monstrous moonshine and monstrous Lie superalgebras**. Borcherds, Richard E., 1992. _Inventiones Mathematicae 109_. `research · paper · milestone`. [DOI 10.1007/bf01232032](https://doi.org/10.1007/bf01232032)
    Borcherds proved the Conway-Norton moonshine conjecture, linking the Monster group to a classical function from number theory, using ideas taken from string theory. Cited for his 1998 Fields Medal.
@@ -40,7 +40,7 @@ Introduced by Borcherds (1986) and Frenkel-Lepowsky-Meurman (1988) to build the 
 
 1. ✅ **A natural representation of the Fischer-Griess Monster with the modular function J as character**. Frenkel, Igor B.; Lepowsky, James; Meurman, Arne, 1984. _Proceedings of the National Academy of Sciences 81_. `research · paper · milestone`. [DOI 10.1073/pnas.81.10.3256](https://doi.org/10.1073/pnas.81.10.3256)
    Announced the 'moonshine module', an infinite-dimensional space on which the Monster acts and whose graded dimensions are the coefficients of the j-function: the object Borcherds later used to prove moonshine.
-2. ⚠️ **Moonshine beyond the Monster: The Bridge Connecting Algebra, Modular Forms and Physics**. Gannon, Terry, 2006. _Cambridge University Press_. `research · textbook · survey`. [link](https://openlibrary.org/works/OL8332008W) · ISBN [9780521835312](https://openlibrary.org/isbn/9780521835312)
+2. **Moonshine beyond the Monster: The Bridge Connecting Algebra, Modular Forms and Physics**. Gannon, Terry, 2006. _Cambridge University Press_. `research · textbook · survey`. [link](https://openlibrary.org/works/OL8332008W) · ISBN [9780521835312](https://openlibrary.org/isbn/9780521835312)
    The standard survey of moonshine, explaining how the Monster, modular functions and conformal field theory fit together.
 3. **The Genesis of Vertex Algebras**. Penn, Michael, 2020. _Michael Penn (YouTube)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=ZAXiht8UK5I)
    Explains where vertex algebras came from: Borcherds' axioms abstracting the vertex operators of string theory and their role in monstrous moonshine.

@@ -35,20 +35,20 @@ His 1939 paper made 'a particle is a representation of the symmetry group' preci
 
 1. ✅ **On Unitary Representations of the Inhomogeneous Lorentz Group**. Wigner, Eugene, 1939. _Annals of Mathematics 40_. `research · paper · origin`. [DOI 10.2307/1968551](https://doi.org/10.2307/1968551)
    Wigner showed that elementary particles correspond to irreducible representations of the symmetry group of special relativity, labelled by mass and spin. Since then 'a particle is a representation' has been a guiding slogan of physics.
-2. ⚠️ **Group Theory and Its Application to the Quantum Mechanics of Atomic Spectra**. Wigner, Eugene P., 1959. _Academic Press (German original 1931)_. `grad · textbook · milestone`. [link](https://openlibrary.org/works/OL12598714W)
+2. **Group Theory and Its Application to the Quantum Mechanics of Atomic Spectra**. Wigner, Eugene P., 1959. _Academic Press (German original 1931)_. `grad · textbook · milestone`. [link](https://openlibrary.org/works/OL12598714W)
    Wigner's book explained atomic spectra, angular momentum and selection rules through group representations, a key reason Wigner received the 1963 Nobel Prize.
 3. **The Quantum Theory of Fields, Volume 1: Foundations**. Weinberg, Steven, 1995. _Cambridge University Press_. `grad · textbook · textbook`. ISBN [9780521550017](https://openlibrary.org/isbn/9780521550017)
    A Nobel laureate's deep account of why quantum field theory is the inevitable result of combining quantum mechanics with relativity, starting from symmetry and particles rather than from fields; includes an excellent historical introduction.
 
 ## SHOULD read/watch
 
-1. ⚠️ **Gruppentheorie und Quantenmechanik (English: The Theory of Groups and Quantum Mechanics, 1931)**. Weyl, Hermann, 1928. _S. Hirzel (Dover reprint of English ed.)_. `grad · textbook · milestone`. [link](https://openlibrary.org/works/OL1136793W) · ISBN [9780486602691](https://openlibrary.org/isbn/9780486602691)
+1. **Gruppentheorie und Quantenmechanik (English: The Theory of Groups and Quantum Mechanics, 1931)**. Weyl, Hermann, 1928. _S. Hirzel (Dover reprint of English ed.)_. `grad · textbook · milestone`. [link](https://openlibrary.org/works/OL1136793W) · ISBN [9780486602691](https://openlibrary.org/isbn/9780486602691)
    Brings group theory and symmetry into quantum mechanics, showing how spectra and conservation laws follow from symmetry groups; a founding text of the symmetry-based view of modern physics.
-2. ⚠️ **Group Theory and Physics**. Sternberg, Shlomo, 1994. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL3572146W) · ISBN [9780521558853](https://openlibrary.org/isbn/9780521558853)
+2. **Group Theory and Physics**. Sternberg, Shlomo, 1994. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL3572146W) · ISBN [9780521558853](https://openlibrary.org/isbn/9780521558853)
    A mathematician's account of how group theory organises crystals, atoms and elementary particles.
-3. ⚠️ **Quantum Field Theory and the Standard Model**. Schwartz, Matthew D., 2014. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://www.cambridge.org/us/9781107034730) · ISBN [9781107034730](https://openlibrary.org/isbn/9781107034730)
+3. **Quantum Field Theory and the Standard Model**. Schwartz, Matthew D., 2014. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://www.cambridge.org/us/9781107034730) · ISBN [9781107034730](https://openlibrary.org/isbn/9781107034730)
    The modern successor to Peskin and Schroeder: QFT taught with the Standard Model and its experimental tests in view, up to the Higgs discovery, with a strong emphasis on effective field theory and physical intuition.
-4. ⚠️ **Quantum Theory, Groups and Representations: An Introduction**. Woit, Peter, 2017. _Springer (free author draft)_. `undergrad · textbook · textbook`. [link](https://www.math.columbia.edu/~woit/QM/qmbook.pdf)
+4. **Quantum Theory, Groups and Representations: An Introduction**. Woit, Peter, 2017. _Springer (free author draft)_. `undergrad · textbook · textbook`. [link](https://www.math.columbia.edu/~woit/QM/qmbook.pdf)
    A free textbook that teaches quantum mechanics through symmetry groups and their representations, ending with the Poincaré group and Wigner's classification of particles by mass and spin; it also covers Clifford algebras and spinors.
 
 ---

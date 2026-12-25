@@ -65,7 +65,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
-| 1 | ⚠️ [But what is a Fourier series? From heat flow to drawing with circles (Differential Equations, chapter 4)](https://3blue1brown.com/lessons/fourier-series) — Sanderson | 2019 | popular | video | [Fourier analysis (series and transform)](fourier-analysis.md) |
+| 1 | [But what is a Fourier series? From heat flow to drawing with circles (Differential Equations, chapter 4)](https://3blue1brown.com/lessons/fourier-series) — Sanderson | 2019 | popular | video | [Fourier analysis (series and transform)](fourier-analysis.md) |
 | 2 | ✅ [Théorie analytique de la chaleur](https://archive.org/details/thorieanalytiqu00fourgoog) — Fourier | 1822 | undergrad | historical-text | [Fourier analysis (series and transform)](fourier-analysis.md) |
 | 3 | 🔒 [Fourier Analysis: An Introduction (Princeton Lectures in Analysis I)](https://zbmath.org/?q=an%3A1026.42001) — Stein and Shakarchi | 2003 | undergrad | textbook | [Fourier analysis (series and transform)](fourier-analysis.md) |
 | 4 | [Ten Lectures on Wavelets](https://openlibrary.org/works/OL4285930W) — Daubechies | 1992 | grad | textbook | [Wavelets](wavelets.md) |

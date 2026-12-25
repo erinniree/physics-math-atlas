@@ -48,7 +48,7 @@ CH was Hilbert’s first problem and became the emblem of independence: a natura
    Hilbert's 1900 list of 23 problems, given at the Paris International Congress, set the research agenda of 20th-century mathematics: some were solved (e.g. the 7th, 10th, 18th), some shown undecidable (the 1st), and some, like the Riemann hypothesis (8th), remain open.
 2. ✅ **The Set-Theoretic Multiverse**. Hamkins, Joel David, 2012. _Review of Symbolic Logic 5_. `research · paper · critique`. [DOI 10.1017/s1755020311000359](https://doi.org/10.1017/s1755020311000359)
    Hamkins argues that there is no single "true" universe of sets but many, related by forcing, so questions like the Continuum Hypothesis have no single answer. A central position in today’s philosophy of set theory.
-3. ⚠️ **Martin’s Maximum++ implies Woodin’s axiom (*)**. Asperó, David; Schindler, Ralf, 2021. _Annals of Mathematics 193_. `research · paper · milestone`. [DOI 10.4007/annals.2021.193.3.3](https://doi.org/10.4007/annals.2021.193.3.3)
+3. **Martin’s Maximum++ implies Woodin’s axiom (*)**. Asperó, David; Schindler, Ralf, 2021. _Annals of Mathematics 193_. `research · paper · milestone`. [DOI 10.4007/annals.2021.193.3.3](https://doi.org/10.4007/annals.2021.193.3.3)
    Unites two leading candidate extensions of ZFC, both of which imply that the continuum has size aleph-two. A recent milestone in the search for new axioms that would settle the Continuum Hypothesis.
 4. **Set Theory and the Continuum Hypothesis**. Cohen, Paul J., 1966. _W. A. Benjamin (Dover reprint 2008)_. `undergrad · textbook · textbook`
    Cohen's own short book presenting logic, set theory and his forcing proof that the continuum hypothesis is independent of the standard axioms.
@@ -60,7 +60,7 @@ CH was Hilbert’s first problem and became the emblem of independence: a natura
    A popular introduction to sizes of infinity and the question whether any infinity lies strictly between the whole numbers and the real line.
 8. **How To Count Past Infinity**. Michael Stevens, 2016. _Vsauce (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=SrU9YDoXE88)
    A popular tour of ordinal and cardinal numbers, from omega upward to inaccessible cardinals, the first of the large cardinals.
-9. ⚠️ **To Settle Infinity Dispute, a New Law of Logic**. Wolchover, Natalie, 2013. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/to-settle-infinity-question-a-new-law-of-mathematics-20131126/)
+9. **To Settle Infinity Dispute, a New Law of Logic**. Wolchover, Natalie, 2013. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/to-settle-infinity-question-a-new-law-of-mathematics-20131126/)
    A popular report on the debate among set theorists over which new axioms, such as large cardinals or forcing axioms, should decide the continuum hypothesis.
 10. ✅ **A beginner's guide to forcing**. Chow, Timothy Y., 2007. _arXiv (later in Communicating Mathematics, Contemp. Math. 479)_. `undergrad · lecture-notes · learning`. [link](https://arxiv.org/abs/0712.1320) · [arXiv:0712.1320](https://arxiv.org/abs/0712.1320)
    A short, widely recommended exposition of the idea behind Cohen's forcing for readers who know basic logic, explaining how one adds a new set to a model of set theory to make the continuum hypothesis fail.

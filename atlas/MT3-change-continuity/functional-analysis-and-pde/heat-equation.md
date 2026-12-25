@@ -40,11 +40,11 @@ Fourier wrote it down and solved it in 1807-1822, inventing Fourier series to do
 
 1. 🔒 **Partial Differential Equations**. Evans, Lawrence C., 1998. _American Mathematical Society (Graduate Studies in Mathematics 19; 2nd ed. 2010)_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0902.35002) · ISBN [9780821807729](https://openlibrary.org/isbn/9780821807729)
    The standard graduate PDE text: explicit formulas for the classic equations, then Sobolev spaces, weak solutions and regularity, nonlinear methods and the calculus of variations.
-2. ⚠️ **Introduction to Partial Differential Equations**. Olver, Peter J., 2014. _Springer (Undergraduate Texts in Mathematics)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL26500425W) · ISBN [9783319347448](https://openlibrary.org/isbn/9783319347448)
+2. **Introduction to Partial Differential Equations**. Olver, Peter J., 2014. _Springer (Undergraduate Texts in Mathematics)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL26500425W) · ISBN [9783319347448](https://openlibrary.org/isbn/9783319347448)
    A modern undergraduate PDE text that combines classical analytical methods with numerical approximation and nonlinear waves.
 3. 🔒 **Fourier Analysis: An Introduction (Princeton Lectures in Analysis I)**. Stein, Elias M.; Shakarchi, Rami, 2003. _Princeton University Press_. `undergrad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A1026.42001) · ISBN [9780691113845](https://openlibrary.org/isbn/9780691113845)
    An accessible first course on Fourier series and transforms with applications to the heat and wave equations, finite Fourier analysis and number theory; volume 1 of a four-volume series written to show analysis as one story.
-4. ⚠️ **But what is a Fourier series? From heat flow to drawing with circles (Differential Equations, chapter 4)**. Sanderson, Grant (3Blue1Brown), 2019. _3Blue1Brown (YouTube)_. `popular · video · learning`. [link](https://3blue1brown.com/lessons/fourier-series)
+4. **But what is a Fourier series? From heat flow to drawing with circles (Differential Equations, chapter 4)**. Sanderson, Grant (3Blue1Brown), 2019. _3Blue1Brown (YouTube)_. `popular · video · learning`. [link](https://3blue1brown.com/lessons/fourier-series)
    An animated explanation of how Fourier solved the heat equation by breaking temperature into waves, and how sums of rotating circles can draw any shape.
 
 ---

@@ -38,9 +38,9 @@ Anderson argued that knowing the fundamental equations is not enough to build up
 
 ## SHOULD read/watch
 
-1. ⚠️ **Basic Notions of Condensed Matter Physics**. Anderson, Philip W., 1984. _Benjamin/Cummings_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780805302202) · ISBN [9780805302202](https://openlibrary.org/isbn/9780805302202)
+1. **Basic Notions of Condensed Matter Physics**. Anderson, Philip W., 1984. _Benjamin/Cummings_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780805302202) · ISBN [9780805302202](https://openlibrary.org/isbn/9780805302202)
    Anderson's deep, idiosyncratic book on the big organizing ideas: broken symmetry, adiabatic continuity and the renormalization group, with reprints of key papers.
-2. ⚠️ **More and Different: Notes from a Thoughtful Curmudgeon**. Anderson, Philip W., 2011. _World Scientific_. `popular · popular-book · learning`. [link](https://openlibrary.org/isbn/9789814350143) · ISBN [9789814350143](https://openlibrary.org/isbn/9789814350143)
+2. **More and Different: Notes from a Thoughtful Curmudgeon**. Anderson, Philip W., 2011. _World Scientific_. `popular · popular-book · learning`. [link](https://openlibrary.org/isbn/9789814350143) · ISBN [9789814350143](https://openlibrary.org/isbn/9789814350143)
    Essays by P. W. Anderson on emergence, localization, spin liquids (RVB) and condensed-matter history.
 
 ---

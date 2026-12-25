@@ -41,7 +41,7 @@ _Also linked, but not yet in the atlas:_ `optimization`
 
 1. ✅ **Finding Structure with Randomness: Probabilistic Algorithms for Constructing Approximate Matrix Decompositions**. Halko, Nathan; Martinsson, Per-Gunnar; Tropp, Joel A., 2011. _SIAM Review 53_. `research · paper · survey`. [DOI 10.1137/090771806](https://doi.org/10.1137/090771806)
    Showed random sampling gives fast, reliable approximate matrix factorizations for huge data, the start of randomized numerical linear algebra.
-2. ⚠️ **Data-Driven Science and Engineering: Machine Learning, Dynamical Systems, and Control**. Brunton, Steven L.; Kutz, J. Nathan, 2019. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/9781108380690](https://doi.org/10.1017/9781108380690)
+2. **Data-Driven Science and Engineering: Machine Learning, Dynamical Systems, and Control**. Brunton, Steven L.; Kutz, J. Nathan, 2019. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/9781108380690](https://doi.org/10.1017/9781108380690)
    A textbook with free lecture videos on SVD, randomized linear algebra, compressed sensing, dynamic mode decomposition and SINDy, the toolbox for learning dynamics from data.
 3. **Compressed Sensing: Overview**. Brunton, Steve, 2020. _Steve Brunton (YouTube)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=SbU1pahbbkc)
    Explains compressed sensing: a signal that is sparse in some basis can be recovered from far fewer random measurements than classical sampling theory demands, by L1 minimization.

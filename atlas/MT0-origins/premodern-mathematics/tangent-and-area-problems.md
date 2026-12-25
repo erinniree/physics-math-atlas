@@ -34,7 +34,7 @@ Recognising and systematising this inverse relation, the fundamental theorem of 
    Barrow's lectures contain, in geometric form, the inverse relation between finding tangents and finding areas: essentially the fundamental theorem of calculus, which his student Newton turned into an algorithm.
 2. ✅ **MacTutor History of Mathematics: The rise of calculus**. O'Connor, John J.; Robertson, Edmund F., 1996. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/The_rise_of_calculus/)
    Short history of the ideas that led to calculus, from Archimedes to Cavalieri, Fermat, Wallis, Barrow, Newton and Leibniz.
-3. ⚠️ **The History of the Calculus and Its Conceptual Development**. Boyer, Carl B., 1949. _Hafner (Dover reprint 1959)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL33724247W)
+3. **The History of the Calculus and Its Conceptual Development**. Boyer, Carl B., 1949. _Hafner (Dover reprint 1959)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL33724247W)
    The standard intellectual history of calculus, tracing how the ideas of limit, derivative and integral developed from the Greeks to Weierstrass.
 
 ## SHOULD read/watch

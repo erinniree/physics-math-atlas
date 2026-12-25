@@ -51,7 +51,7 @@ It proved that heavy dead stars must collapse further, into neutron stars or bla
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- ⚠️ **Subrahmanyan Chandrasekhar - Facts**. Royal Swedish Academy of Sciences, 1983. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1983/chandrasekhar/facts/)
+- **Subrahmanyan Chandrasekhar - Facts**. Royal Swedish Academy of Sciences, 1983. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1983/chandrasekhar/facts/)
 
 </details>
 

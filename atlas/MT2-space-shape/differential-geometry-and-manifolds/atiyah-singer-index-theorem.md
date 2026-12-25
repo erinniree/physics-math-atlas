@@ -49,7 +49,7 @@ It is one of the great unifying results of 20th-century mathematics, joining ana
 
 ## SHOULD read/watch
 
-1. ⚠️ **Neue topologische Methoden in der algebraischen Geometrie (Topological Methods in Algebraic Geometry)**. Hirzebruch, Friedrich, 1956. _Ergebnisse der Mathematik 9, Springer_. `research · book · milestone`. [link](https://zbmath.org/3117161)
+1. **Neue topologische Methoden in der algebraischen Geometrie (Topological Methods in Algebraic Geometry)**. Hirzebruch, Friedrich, 1956. _Ergebnisse der Mathematik 9, Springer_. `research · book · milestone`. [link](https://zbmath.org/3117161)
    Contains the Hirzebruch signature theorem and Hirzebruch-Riemann-Roch theorem, expressing algebraic counts through characteristic classes. These were the direct forerunners of the Atiyah-Singer index theorem.
 2. ✅ **Gravitation, gauge theories and differential geometry**. Eguchi, Tohru; Gilkey, Peter B.; Hanson, Andrew J., 1980. _Physics Reports 66_. `grad · survey · survey`. [link](https://doi.org/10.1016/0370-1573%2880%2990130-1) · [DOI 10.1016/0370-1573(80)90130-1](https://doi.org/10.1016/0370-1573%2880%2990130-1)
    The classic review that taught a generation of physicists the mathematics of bundles, connections, characteristic classes and index theorems, with gravitational and gauge instantons as examples. A key bridge text between geometry and physics.

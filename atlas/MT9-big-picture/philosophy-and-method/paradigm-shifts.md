@@ -47,7 +47,7 @@ It reshaped how history and philosophy of science are done and gave the everyday
    An introductory text ending in a careful treatment of scientific realism, the no-miracles argument, the pessimistic induction and structural realism, of which the author is a leading defender.
 7. **What Is This Thing Called Science?**. Chalmers, Alan F., 2013. _University of Queensland Press / Hackett (4th ed.)_. `popular · popular-book · learning`
    A short, popular introduction to how science works, covering induction, falsification, Kuhn's paradigms and realism.
-8. ⚠️ **To Explain the World: The Discovery of Modern Science**. Weinberg, Steven, 2015. _Harper_. `popular · survey · survey`. [link](https://archive.org/details/toexplainworlddi0000wein) · ISBN [9780141980874](https://openlibrary.org/isbn/9780141980874)
+8. **To Explain the World: The Discovery of Modern Science**. Weinberg, Steven, 2015. _Harper_. `popular · survey · survey`. [link](https://archive.org/details/toexplainworlddi0000wein) · ISBN [9780141980874](https://openlibrary.org/isbn/9780141980874)
    A Nobel physicist's history of science from the Greeks to Newton, arguing that modern science was the discovery of how to learn about the world through mathematical laws tested by experiment.
 
 ---

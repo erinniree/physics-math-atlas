@@ -46,7 +46,7 @@ It was the first precise law of terrestrial dynamics and its independence of wei
    A short classic on how Aristotle's physics gave way to Galileo's laws of falling bodies and parabolic projectiles and then to Kepler and Newton, with the key arguments explained step by step.
 4. **Galileo's Measure Of Gravity Explained By Jim Al-Khalili | The Amazing World Of Gravity**. Al-Khalili, Jim, 2019. _BBC clip (Spark, YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=ZBr8Q2ROX9s)
    A reconstruction of Galileo's inclined-plane experiment, showing that distance fallen grows as the square of time.
-5. ⚠️ **University Physics Volume 1, 4.3 Projectile Motion**. Ling, Samuel J.; Sanny, Jeff; Moebs, William, 2016. _OpenStax_. `intro · textbook · textbook`. [link](https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion)
+5. **University Physics Volume 1, 4.3 Projectile Motion**. Ling, Samuel J.; Sanny, Jeff; Moebs, William, 2016. _OpenStax_. `intro · textbook · textbook`. [link](https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion)
    A free textbook section treating projectile motion Galileo's way, as independent uniform horizontal motion and uniformly accelerated vertical fall, which gives a parabola.
 
 ---

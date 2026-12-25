@@ -67,8 +67,8 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 3 | ✅ [The Physics of Liquid Crystals](https://openlibrary.org/isbn/9780198520047) — de Gennes | 1974 | grad | book | [Liquid crystals](liquid-crystals.md) |
 | 4 | ✅ [Scaling Concepts in Polymer Physics](https://openlibrary.org/isbn/9780801412035) — de Gennes | 1979 | grad | book | [Polymer physics and scaling](polymer-physics.md) |
 | 5 | [Principles of Condensed Matter Physics](https://openlibrary.org/isbn/9780521794503) — Chaikin and Lubensky | 1995 | grad | textbook | [Liquid crystals](liquid-crystals.md) |
-| 6 | ⚠️ [Polymer Physics](https://openlibrary.org/isbn/9780198520597) — Rubinstein and Colby | 2003 | grad | textbook | [Polymer physics and scaling](polymer-physics.md) |
-| 7 | ⚠️ [Electronic Structure: Basic Theory and Practical Methods](https://openlibrary.org/isbn/9780521782852) — Martin | 2004 | grad | textbook | [Computational and data-driven materials discovery](computational-materials-discovery.md) |
+| 6 | [Polymer Physics](https://openlibrary.org/isbn/9780198520597) — Rubinstein and Colby | 2003 | grad | textbook | [Polymer physics and scaling](polymer-physics.md) |
+| 7 | [Electronic Structure: Basic Theory and Practical Methods](https://openlibrary.org/isbn/9780521782852) — Martin | 2004 | grad | textbook | [Computational and data-driven materials discovery](computational-materials-discovery.md) |
 | 8 | ✅ [Beiträge zur Kenntniss des Cholesterins](https://doi.org/10.1007/BF01516710) — Reinitzer | 1888 | research | historical-text | [Liquid crystals](liquid-crystals.md) |
 | 9 | ✅ [Reptation of a Polymer Chain in the Presence of Fixed Obstacles](https://doi.org/10.1063/1.1675789) — de Gennes | 1971 | research | paper | [Polymer physics and scaling](polymer-physics.md) |
 | 10 | ✅ [Metallic Phase with Long-Range Orientational Order and No Translational Symmetry](https://doi.org/10.1103/PhysRevLett.53.1951) — Shechtman et al. | 1984 | research | paper | [Quasicrystals](quasicrystals.md) |

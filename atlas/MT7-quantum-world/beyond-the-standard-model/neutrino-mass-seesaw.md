@@ -53,7 +53,7 @@ Neutrino masses are the first confirmed physics beyond the original Standard Mod
    Don Lincoln explains sterile neutrinos and the seesaw mechanism for tiny neutrino masses.
 6. **Neutrino**. Close, Frank, 2010. _Oxford University Press_. `popular · popular-book · learning`
    Short popular history of the neutrino, centred on Davis's solar-neutrino deficit and its resolution by oscillations.
-7. ⚠️ **The Nobel Prize in Physics 2015 - Popular information (neutrino oscillations)**. Royal Swedish Academy of Sciences, 2015. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2015/popular-information/)
+7. **The Nobel Prize in Physics 2015 - Popular information (neutrino oscillations)**. Royal Swedish Academy of Sciences, 2015. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2015/popular-information/)
    Explains how Super-Kamiokande and SNO showed neutrinos change flavour, solving the solar neutrino deficit and proving neutrinos have mass.
 8. ✅ **The Standard Model and Beyond**. Langacker, Paul, 2009. _CRC Press_. `grad · textbook · textbook`. [DOI 10.1201/b12328](https://doi.org/10.1201/b12328)
    A thorough graduate text on the Standard Model and its main extensions (grand unification, neutrino masses, supersymmetry); second edition 2017.

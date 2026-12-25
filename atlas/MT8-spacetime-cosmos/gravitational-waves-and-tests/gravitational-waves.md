@@ -64,7 +64,7 @@ Einstein predicted them in 1916 but for decades physicists doubted they were rea
    Wide-ranging review of what gravitational waves can teach us about physics, astrophysics and cosmology, written just before the first detection.
 8. **Gravity's Shadow: The Search for Gravitational Waves**. Collins, Harry, 2004. _University of Chicago Press_. `popular · book · critique`
    A sociologist's inside account of the gravitational-wave community, from Weber's disputed claims to LIGO.
-9. ⚠️ **Black Hole Blues and Other Songs from Outer Space**. Levin, Janna, 2016. _Knopf_. `popular · popular-book · learning`. [link](https://archive.org/details/blackholebluesot0000levi) · ISBN [9780307958204](https://openlibrary.org/isbn/9780307958204)
+9. **Black Hole Blues and Other Songs from Outer Space**. Levin, Janna, 2016. _Knopf_. `popular · popular-book · learning`. [link](https://archive.org/details/blackholebluesot0000levi) · ISBN [9780307958204](https://openlibrary.org/isbn/9780307958204)
    The human story of LIGO's decades-long hunt for gravitational waves, ending with the 2015 detection.
 10. ✅ **Lectures on General Relativity**. Tong, David, 2019. _University of Cambridge (DAMTP)_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/gr.html)
    Notes building GR from geometry to the Einstein-Hilbert action, gravitational waves and black holes including the rotating Kerr solution.

@@ -51,7 +51,7 @@ Conservation laws let you solve problems without following every detail of the m
 
 ## SHOULD read/watch
 
-1. ⚠️ **An Introduction to Mechanics**. Kleppner, Daniel; Kolenkow, Robert, 1973. _McGraw-Hill (2nd ed. Cambridge University Press 2014)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL5096257W) · ISBN [9780521198110](https://openlibrary.org/isbn/9780521198110)
+1. **An Introduction to Mechanics**. Kleppner, Daniel; Kolenkow, Robert, 1973. _McGraw-Hill (2nd ed. Cambridge University Press 2014)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL5096257W) · ISBN [9780521198110](https://openlibrary.org/isbn/9780521198110)
    The demanding first-year text used at MIT and Harvard honours courses: Newtonian mechanics done carefully with calculus, a rite of passage for physics students.
 2. 🔗 **Mechanics (Course of Theoretical Physics, Vol. 1)**. Landau, Lev D.; Lifshitz, Evgeny M., 1960. _Pergamon Press_. `grad · textbook · textbook`. [link](https://archive.org/details/mechanicsland)
    A famously compact derivation of all of classical mechanics from the principle of least action and the symmetries of space and time. Volume 1 of the Landau-Lifshitz course, the 20th century's most influential physics textbook series.
@@ -77,7 +77,7 @@ Conservation laws let you solve problems without following every detail of the m
    Feynman's seven lectures on what physical laws have in common: gravitation as the model law, the role of mathematics, conservation, symmetry, the arrow of time and quantum behaviour.
 13. ✅ **Lectures on Dynamics and Relativity**. Tong, David, 2013. _University of Cambridge, DAMTP_. `intro · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/relativity.html)
    Tong's first-year Cambridge notes on Newtonian mechanics and special relativity.
-14. ⚠️ **Six Easy Pieces: Essentials of Physics Explained by Its Most Brilliant Teacher**. Feynman, Richard P., 1994. _Addison-Wesley_. `popular · popular-book · learning`. [link](https://archive.org/details/B-001-001-233-NLA)
+14. **Six Easy Pieces: Essentials of Physics Explained by Its Most Brilliant Teacher**. Feynman, Richard P., 1994. _Addison-Wesley_. `popular · popular-book · learning`. [link](https://archive.org/details/B-001-001-233-NLA)
    The six most accessible chapters of the Feynman Lectures, starting with the famous idea that everything is made of atoms.
 
 ---

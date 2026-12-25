@@ -42,7 +42,7 @@ Answered yes in 2016 by Ellenberg and Gijswijt in three pages, adapting a polyno
    Introduces the polynomial trick that Ellenberg and Gijswijt adapted days later to crack the cap set problem.
 2. **Topics in Combinatorics lecture 14.5 --- An exponentially small upper bound for the cap-set problem**. Gowers, Timothy, 2020. _Timothy Gowers (YouTube)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=beXbL3dcPF8)
    A Fields medallist presents the short polynomial-method proof that sets with no three points on a line are exponentially small, the 2016 solution of the cap set problem.
-3. ⚠️ **18.217 Graph Theory and Additive Combinatorics (Fall 2019)**. Zhao, Yufei, 2019. _MIT OpenCourseWare_. `grad · course · learning`
+3. **18.217 Graph Theory and Additive Combinatorics (Fall 2019)**. Zhao, Yufei, 2019. _MIT OpenCourseWare_. `grad · course · learning`
    A complete free course with video lectures and notes: the regularity lemma, Roth's and Szemerédi's theorems, the Green-Tao theorem, Freiman's theorem, the polynomial-method solution of the cap set problem, and links to ergodic proofs.
 
 ---

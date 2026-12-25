@@ -32,14 +32,14 @@ It shows the separation of discovery from proof and a working use of infinitesim
 
 1. ✅ **The Method of Archimedes, recently discovered by Heiberg (tr. T. L. Heath)**. Archimedes; Heath, Thomas Little, 1912. _Cambridge University Press_. `undergrad · historical-text · origin`. [link](https://archive.org/details/methodofarchimed00arch)
    Archimedes' letter to Eratosthenes, rediscovered in a palimpsest in 1906, revealing how he found results by imagining figures sliced into thin strips and balanced on a lever: a heuristic close to integral calculus, later checked by rigorous exhaustion proofs.
-2. ⚠️ **The Archimedes Codex**. Netz, Reviel; Noel, William, 2007. _Weidenfeld & Nicolson / Da Capo_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL1886645W) · ISBN [9780297645474](https://openlibrary.org/isbn/9780297645474)
+2. **The Archimedes Codex**. Netz, Reviel; Noel, William, 2007. _Weidenfeld & Nicolson / Da Capo_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL1886645W) · ISBN [9780297645474](https://openlibrary.org/isbn/9780297645474)
    How a reused prayer-book revealed Archimedes' lost Method, in which he weighs slices of solids on an imaginary lever, an early use of indivisibles and infinity; also explains the floating-bodies and lever work.
 
 ## SHOULD read/watch
 
 1. ✅ **MacTutor History of Mathematics: Archimedes of Syracuse**. O'Connor, John J.; Robertson, Edmund F., 1999. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Archimedes/)
    Archimedes' life and the content of all his surviving works.
-2. ⚠️ **The History of the Calculus and Its Conceptual Development**. Boyer, Carl B., 1949. _Hafner (Dover reprint 1959)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL33724247W)
+2. **The History of the Calculus and Its Conceptual Development**. Boyer, Carl B., 1949. _Hafner (Dover reprint 1959)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL33724247W)
    The standard intellectual history of calculus, tracing how the ideas of limit, derivative and integral developed from the Greeks to Weierstrass.
 
 ---

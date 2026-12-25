@@ -32,14 +32,14 @@ It extends the Italian classification of surfaces to all dimensions, giving a ro
 
 1. ✅ **Threefolds Whose Canonical Bundles Are Not Numerically Effective**. Mori, Shigefumi, 1982. _Annals of Mathematics_. `research · paper · origin`. [DOI 10.2307/2007050](https://doi.org/10.2307/2007050)
    Mori's cone theorem and extremal rays give a way to simplify a variety step by step by contracting curves, the start of the minimal model programme for 3-dimensional varieties. Fields Medal 1990.
-2. ⚠️ **Birational Geometry of Algebraic Varieties (Cambridge Tracts in Mathematics 134)**. Kollár, János; Mori, Shigefumi, 1998. _Cambridge University Press_. `research · textbook · textbook`. [link](https://search.worldcat.org/oclc/39147883)
+2. **Birational Geometry of Algebraic Varieties (Cambridge Tracts in Mathematics 134)**. Kollár, János; Mori, Shigefumi, 1998. _Cambridge University Press_. `research · textbook · textbook`. [link](https://search.worldcat.org/oclc/39147883)
    The standard textbook of the minimal model programme: cone theorem, singularities, flips.
 3. ✅ **Existence of minimal models for varieties of log general type**. Birkar, Caucher; Cascini, Paolo; Hacon, Christopher D. et al., 2010. _Journal of the American Mathematical Society 23, 405-468_. `research · paper · milestone`. [link](https://arxiv.org/abs/math/0610203) · [DOI 10.1090/s0894-0347-09-00649-3](https://doi.org/10.1090/s0894-0347-09-00649-3) · [arXiv:math/0610203](https://arxiv.org/abs/math/0610203)
    'BCHM' proves that varieties of general type have minimal models and that their canonical ring is finitely generated, a central step of the minimal model programme in every dimension.
 
 ## SHOULD read/watch
 
-1. ⚠️ **The structure of algebraic threefolds: an introduction to Mori's program**. Kollár, János, 1987. _Bulletin of the American Mathematical Society 17, 211-273_. `grad · survey · survey`. [link](https://www.ams.org/journals/bull/1987-17-02/S0273-0979-1987-15548-0)
+1. **The structure of algebraic threefolds: an introduction to Mori's program**. Kollár, János, 1987. _Bulletin of the American Mathematical Society 17, 211-273_. `grad · survey · survey`. [link](https://www.ams.org/journals/bull/1987-17-02/S0273-0979-1987-15548-0)
    An influential expository survey of Mori's programme for classifying 3-dimensional varieties, written soon after the main breakthroughs.
 2. **Singularities of linear systems and boundedness of Fano varieties**. Birkar, Caucher, 2021. _Annals of Mathematics 193, 347-405_. `research · paper · milestone`. [arXiv:1609.05543](https://arxiv.org/abs/1609.05543)
    Proves the BAB conjecture that Fano varieties of given dimension form a bounded family, a result cited for Birkar's 2018 Fields Medal.

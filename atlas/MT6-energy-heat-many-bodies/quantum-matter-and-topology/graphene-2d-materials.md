@@ -51,7 +51,7 @@ Geim and Novoselov's work (Nobel 2010) created the field of 2D materials, follow
    Discovers the football-shaped C60 molecule, the first of the carbon nanomaterials that led to nanotubes and graphene (Nobel Chemistry 1996).
 5. ✅ **Helical microtubules of graphitic carbon**. Iijima, Sumio, 1991. _Nature_. `research · paper · origin`. [DOI 10.1038/354056a0](https://doi.org/10.1038/354056a0)
    Reports carbon nanotubes, rolled-up sheets of graphene with remarkable strength and electronic properties.
-6. ⚠️ **Stuff Matters: Exploring the Marvelous Materials That Shape Our Man-Made World**. Miodownik, Mark, 2013. _Viking / Houghton Mifflin_. `popular · popular-book · learning`. [link](https://openlibrary.org/isbn/9780544237049) · ISBN [9780544237049](https://openlibrary.org/isbn/9780544237049)
+6. **Stuff Matters: Exploring the Marvelous Materials That Shape Our Man-Made World**. Miodownik, Mark, 2013. _Viking / Houghton Mifflin_. `popular · popular-book · learning`. [link](https://openlibrary.org/isbn/9780544237049) · ISBN [9780544237049](https://openlibrary.org/isbn/9780544237049)
    A materials scientist explains, through everyday objects like steel, glass, concrete and graphite, why materials behave as they do.
 
 ---

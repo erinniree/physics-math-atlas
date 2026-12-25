@@ -33,7 +33,7 @@ Born from Renaissance perspective drawing (Desargues) and made systematic by Pon
 
 1. ✅ **Traite des proprietes projectives des figures**. Poncelet, Jean-Victor, 1822. _Bachelier, Paris_. `undergrad · historical-text · origin`. [link](https://fr.wikisource.org/wiki/Auteur:Jean-Victor_Poncelet)
    Conceived while Poncelet was a prisoner of war in Russia, this treatise founded projective geometry as a subject: properties of figures preserved by projection, points at infinity, and the principle of continuity and duality.
-2. ⚠️ **Introduction to Geometry**. Coxeter, H. S. M., 1961. _John Wiley and Sons (2nd ed. 1969)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/3155900)
+2. **Introduction to Geometry**. Coxeter, H. S. M., 1961. _John Wiley and Sons (2nd ed. 1969)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/3155900)
    A wide-ranging tour of classical geometry (triangles, symmetry groups, tilings, polyhedra, projective, affine and hyperbolic geometry) by the 20th century's great classical geometer. A rich source of beautiful geometry beyond school.
 
 ## SHOULD read/watch

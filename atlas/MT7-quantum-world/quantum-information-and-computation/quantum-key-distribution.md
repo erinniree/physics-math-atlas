@@ -45,9 +45,9 @@ It was the first practical quantum technology for information: commercial system
 
 1. **Conjugate coding**. Wiesner, Stephen, 1983. _ACM SIGACT News 15(1), 78-88_. `research · paper · origin`
    Written around 1970 but published only in 1983, it proposes quantum money that cannot be forged, the seed idea of quantum cryptography.
-2. ⚠️ **Quantum cryptography**. Gisin, Nicolas; Ribordy, Grégoire; Tittel, Wolfgang et al., 2002. _Reviews of Modern Physics 74(1), 145-195_. `research · survey · survey`. [DOI 10.1103/revmodphys.74.145](https://doi.org/10.1103/revmodphys.74.145) · [arXiv:quant-ph/0101098](https://arxiv.org/abs/quant-ph/0101098)
+2. **Quantum cryptography**. Gisin, Nicolas; Ribordy, Grégoire; Tittel, Wolfgang et al., 2002. _Reviews of Modern Physics 74(1), 145-195_. `research · survey · survey`. [DOI 10.1103/revmodphys.74.145](https://doi.org/10.1103/revmodphys.74.145) · [arXiv:quant-ph/0101098](https://arxiv.org/abs/quant-ph/0101098)
    The standard review of quantum key distribution: protocols, security and photonic implementations.
-3. ⚠️ **Satellite-based entanglement distribution over 1200 kilometers**. Yin, Juan; et al., 2017. _Science 356(6343), 1140-1144_. `research · paper · experiment`. [DOI 10.1126/science.aan3211](https://doi.org/10.1126/science.aan3211) · [arXiv:1707.01339](https://arxiv.org/abs/1707.01339)
+3. **Satellite-based entanglement distribution over 1200 kilometers**. Yin, Juan; et al., 2017. _Science 356(6343), 1140-1144_. `research · paper · experiment`. [DOI 10.1126/science.aan3211](https://doi.org/10.1126/science.aan3211) · [arXiv:1707.01339](https://arxiv.org/abs/1707.01339)
    China's Micius satellite sends entangled photons to ground stations 1200 km apart, showing entanglement survives at continental scale and opening the way to space-based quantum networks.
 4. **Quantum Computing for Everyone**. Bernhardt, Chris, 2019. _MIT Press_. `intro · popular-book · learning`
    Gentle introduction using only high-school mathematics: qubits, entanglement, Bell, teleportation, Shor and Grover.

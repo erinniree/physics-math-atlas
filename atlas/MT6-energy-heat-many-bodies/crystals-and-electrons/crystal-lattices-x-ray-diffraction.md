@@ -44,9 +44,9 @@ The 1912-1913 experiments of Laue and the Braggs proved that atoms are real and 
 
 1. **Solid State Physics**. Ashcroft, Neil W.; Mermin, N. David, 1976. _Holt, Rinehart and Winston_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780030839931) · ISBN [9780030839931](https://openlibrary.org/isbn/9780030839931)
    The classic graduate text on electrons and atoms in crystals, famous for its clarity and problems; the reference point every later solid-state book is compared with.
-2. ⚠️ **The Oxford Solid State Basics**. Simon, Steven H., 2013. _Oxford University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780199680764) · ISBN [9780199680764](https://openlibrary.org/isbn/9780199680764)
+2. **The Oxford Solid State Basics**. Simon, Steven H., 2013. _Oxford University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780199680764) · ISBN [9780199680764](https://openlibrary.org/isbn/9780199680764)
    A short, friendly modern introduction to solid state physics, born from Oxford lectures; the best first book for a newcomer.
-3. ⚠️ **Out of the Crystal Maze: Chapters from the History of Solid-State Physics**. Hoddeson, Lillian; Braun, Ernest; Teichmann, Jürgen et al., 1992. _Oxford University Press_. `undergrad · book · survey`. [link](https://openlibrary.org/isbn/9780195053296) · ISBN [9780195053296](https://openlibrary.org/isbn/9780195053296)
+3. **Out of the Crystal Maze: Chapters from the History of Solid-State Physics**. Hoddeson, Lillian; Braun, Ernest; Teichmann, Jürgen et al., 1992. _Oxford University Press_. `undergrad · book · survey`. [link](https://openlibrary.org/isbn/9780195053296) · ISBN [9780195053296](https://openlibrary.org/isbn/9780195053296)
    The standard scholarly history of solid-state physics from X-ray diffraction to the 1960s.
 
 ---

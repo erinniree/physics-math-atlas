@@ -32,7 +32,7 @@ Mac Lane said adjoints arise everywhere; they explain why so many constructions 
    Kan defines adjoint functors, the pattern behind "free" and "forgetful" constructions everywhere in mathematics. Mac Lane later called adjoints the central idea of category theory.
 2. ✅ **Basic Category Theory**. Leinster, Tom, 2014. _Cambridge University Press (Cambridge Studies in Advanced Mathematics 143); free on arXiv_. `undergrad · textbook · textbook`. [link](https://arxiv.org/abs/1612.09375) · [arXiv:1612.09375](https://arxiv.org/abs/1612.09375)
    The gentlest rigorous introduction, built around one idea, the universal property, seen three ways: adjoint functors, representable functors and limits. Free under a Creative Commons licence.
-3. ⚠️ **Category Theory in Context**. Riehl, Emily, 2016. _Dover Publications_. `grad · textbook · textbook`. [link](https://math.jhu.edu/~eriehl/context) · ISBN [9780486809038](https://openlibrary.org/isbn/9780486809038)
+3. **Category Theory in Context**. Riehl, Emily, 2016. _Dover Publications_. `grad · textbook · textbook`. [link](https://math.jhu.edu/~eriehl/context) · ISBN [9780486809038](https://openlibrary.org/isbn/9780486809038)
    A modern graduate introduction to categories, universal properties, limits, adjunctions and the Yoneda lemma, with examples drawn from all of mathematics. Free PDF from the author.
 
 ## SHOULD read/watch

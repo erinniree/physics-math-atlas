@@ -61,7 +61,7 @@ Dark energy decides the long-term fate of the universe. Quantum theory predicts 
    Full video lecture course by the inventor of inflation, from Newtonian cosmology and the microwave background to inflation and the multiverse; uses Ryden as textbook.
 6. ✅ **ASTR 160: Frontiers and Controversies in Astrophysics**. Bailyn, Charles, 2007. _Open Yale Courses_. `intro · course · learning`. [link](https://oyc.yale.edu/astronomy/astr-160)
    Free 24-lecture video course for non-specialists on three fast-moving frontiers: exoplanets, black holes and dark energy, with later update lectures.
-7. ⚠️ **Introduction to Cosmology (2nd edition)**. Ryden, Barbara, 2017. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://www.cambridge.org/9781107154834) · ISBN [9781107154834](https://openlibrary.org/isbn/9781107154834)
+7. **Introduction to Cosmology (2nd edition)**. Ryden, Barbara, 2017. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://www.cambridge.org/9781107154834) · ISBN [9781107154834](https://openlibrary.org/isbn/9781107154834)
    The friendliest undergraduate cosmology textbook: expansion, the Friedmann equations, dark matter, the microwave background and inflation with only first-year mathematics. Required text for MIT 8.286.
 8. ✅ **PBS Space Time (video series)**. O'Dowd, Matt, 2015. _PBS Digital Studios / YouTube_. `popular · video · learning`. [link](https://www.pbs.org/show/pbs-space-time/)
    Weekly video series by astrophysicist Matt O'Dowd explaining cosmology and astrophysics in depth for non-specialists, including current debates such as the Hubble tension and fading dark energy.
@@ -69,7 +69,7 @@ Dark energy decides the long-term fate of the universe. Quantum theory predicts 
    First detection of the baryon acoustic "standard ruler" in the distribution of galaxies, confirming that early-universe sound waves imprinted cosmic structure.
 10. ✅ **DESI 2024 VI: cosmological constraints from the measurements of baryon acoustic oscillations**. DESI Collaboration; Adame, A. G.; et al., 2025. _Journal of Cosmology and Astroparticle Physics_. `research · paper · milestone`. [DOI 10.48550/arxiv.2404.03002](https://doi.org/10.48550/arxiv.2404.03002) · [arXiv:2404.03002](https://arxiv.org/abs/2404.03002)
    DESI's first-year galaxy map measured the expansion history with baryon acoustic oscillations and, combined with other data, hinted that dark energy may be weakening over time. (Released on arXiv in 2024; DOI registered via arXiv.)
-11. ⚠️ **The cosmological constant and cold dark matter**. Efstathiou, G.; Sutherland, W. J.; Maddox, S. J., 1990. _Nature_. `research · paper · milestone`. [DOI 10.1038/348705a0](https://doi.org/10.1038/348705a0)
+11. **The cosmological constant and cold dark matter**. Efstathiou, G.; Sutherland, W. J.; Maddox, S. J., 1990. _Nature_. `research · paper · milestone`. [DOI 10.1038/348705a0](https://doi.org/10.1038/348705a0)
    Galaxy clustering pointed to a cosmological constant years before supernovae confirmed it (Shaw 2025).
 12. ✅ **PBS Space Time (YouTube channel)**. O'Dowd, Matt, 2015. _PBS Digital Studios (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/@pbsspacetime)
    Astrophysicist Matt O'Dowd's weekly episodes on relativity, quantum physics and cosmology, unusually deep for a popular channel.

@@ -40,7 +40,7 @@ Bousso-Polchinski (2000) and KKLT (2003) showed how a tiny positive dark energy 
 
 1. ✅ **The Anthropic Landscape of String Theory**. Susskind, Leonard, 2003. _arXiv / Universe or Multiverse?_. `research · paper · milestone`. [link](https://arxiv.org/abs/hep-th/0302219) · [arXiv:hep-th/0302219](https://arxiv.org/abs/hep-th/0302219)
    Names the 'landscape' and argues that our universe's constants may be environmental accidents selected by our own existence, a controversial anthropic stance.
-2. ⚠️ **The Cosmic Landscape: String Theory and the Illusion of Intelligent Design**. Susskind, Leonard, 2005. _Little, Brown_. `popular · popular-book · learning`. [link](https://archive.org/details/cosmiclandscapes0000leon) · ISBN [9780739473115](https://openlibrary.org/isbn/9780739473115)
+2. **The Cosmic Landscape: String Theory and the Illusion of Intelligent Design**. Susskind, Leonard, 2005. _Little, Brown_. `popular · popular-book · learning`. [link](https://archive.org/details/cosmiclandscapes0000leon) · ISBN [9780739473115](https://openlibrary.org/isbn/9780739473115)
    Popular defence of the string landscape and anthropic reasoning.
 3. ✅ **De Sitter Space and the Swampland**. Obied, Georges; Ooguri, Hirosi; Spodyneiko, Lev et al., 2018. _arXiv_. `research · paper · critique`. [link](https://arxiv.org/abs/1806.08362) · [arXiv:1806.08362](https://arxiv.org/abs/1806.08362)
    Conjectures that stable universes with positive dark energy may be impossible in string theory, challenging KKLT and provoking a large debate.

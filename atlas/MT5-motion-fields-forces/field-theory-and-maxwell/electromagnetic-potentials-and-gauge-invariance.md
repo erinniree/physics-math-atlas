@@ -40,9 +40,9 @@ At first a mathematical convenience, gauge invariance turned out to be the deep 
 
 1. ✅ **A Treatise on Electricity and Magnetism**. Maxwell, James Clerk, 1873. _Clarendon Press, Oxford_. `research · historical-text · origin`. [link](https://archive.org/details/electricandmagne01maxwrich)
    Maxwell's two-volume synthesis of all electricity and magnetism as a field theory; predicts the pressure of light and became the bible of the 'Maxwellians' who reshaped it into today's equations.
-2. ⚠️ **Introduction to Electrodynamics (4th ed.)**. Griffiths, David J., 2017. _Cambridge University Press (earlier Pearson)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL1999763W) · ISBN [9780321856562](https://openlibrary.org/isbn/9780321856562)
+2. **Introduction to Electrodynamics (4th ed.)**. Griffiths, David J., 2017. _Cambridge University Press (earlier Pearson)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL1999763W) · ISBN [9780321856562](https://openlibrary.org/isbn/9780321856562)
    The most popular undergraduate electromagnetism textbook, famous for its clear, friendly explanations from vector calculus to radiation and relativity. The best first serious book.
-3. ⚠️ **Modern Electrodynamics**. Zangwill, Andrew, 2013. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL19888811W) · ISBN [9780521896979](https://openlibrary.org/isbn/9780521896979)
+3. **Modern Electrodynamics**. Zangwill, Andrew, 2013. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL19888811W) · ISBN [9780521896979](https://openlibrary.org/isbn/9780521896979)
    A modern graduate alternative to Jackson, with excellent physical explanations and historical notes.
 4. ✅ **Significance of Electromagnetic Potentials in the Quantum Theory**. Aharonov, Y.; Bohm, D., 1959. _Physical Review 115(3), 485-491_. `research · paper · origin`. [DOI 10.1103/physrev.115.485](https://doi.org/10.1103/physrev.115.485)
    Predicts that electrons passing around a shielded magnetic field are affected by it even though they never touch the field: in quantum theory the electromagnetic potential, not only the field, is physically real. A key step toward the gauge-theory and geometric view of physics.

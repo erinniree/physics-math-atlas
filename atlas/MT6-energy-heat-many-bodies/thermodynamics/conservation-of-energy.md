@@ -42,7 +42,7 @@ Discovered around 1842-1850 almost simultaneously by Mayer, Joule and Helmholtz,
    A physician's early statement that "force" (energy) is indestructible and convertible, with an estimate of the mechanical equivalent of heat.
 2. **On the existence of an equivalent relation between heat and the ordinary forms of mechanical power**. Joule, James Prescott, 1845. _Philosophical Magazine 27, 205_. `research · paper · origin`
    Joule's first report of the paddle-wheel method for measuring how much work makes a given amount of heat.
-3. ⚠️ **The Laws of Thermodynamics: A Very Short Introduction**. Atkins, Peter, 2010. _Oxford University Press_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL15588367W) · ISBN [9780199572199](https://openlibrary.org/isbn/9780199572199)
+3. **The Laws of Thermodynamics: A Very Short Introduction**. Atkins, Peter, 2010. _Oxford University Press_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL15588367W) · ISBN [9780199572199](https://openlibrary.org/isbn/9780199572199)
    Short, elegant tour of the zeroth to third laws for a lay reader: temperature, energy, entropy, free energy and absolute zero.
 
 ---

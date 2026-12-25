@@ -41,7 +41,7 @@ The MOT is the standard first step of almost every cold-atom experiment, atomic 
    The clearest overview of laser cooling: Zeeman slowing, optical molasses, the surprise of sub-Doppler temperatures and the road to atomic clocks.
 2. **Laser Cooling and Trapping**. Metcalf, Harold J.; van der Straten, Peter, 1999. _Springer_. `grad · textbook · textbook`
    The standard monograph on the mechanisms of laser cooling and atom trapping.
-3. ⚠️ **The Nobel Prize in Physics 1997: Popular information (laser cooling and trapping)**. Royal Swedish Academy of Sciences, 1997. _NobelPrize.org_. `popular · popular-book · learning`. [link](https://www.nobelprize.org/prizes/physics/1997/summary/)
+3. **The Nobel Prize in Physics 1997: Popular information (laser cooling and trapping)**. Royal Swedish Academy of Sciences, 1997. _NobelPrize.org_. `popular · popular-book · learning`. [link](https://www.nobelprize.org/prizes/physics/1997/summary/)
    Short non-technical explanation of how laser light cools and traps atoms.
 
 ---

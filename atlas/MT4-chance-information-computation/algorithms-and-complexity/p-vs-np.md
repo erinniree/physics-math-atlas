@@ -59,7 +59,7 @@ Raised in Gödel's 1956 letter to von Neumann and formalised by Cook and Levin a
    Gives the first fast, deterministic, always-correct test for whether a number is prime, answering an ancient question; Gödel Prize 2006. It showed that a problem thought to need randomness does not.
 9. **Computers and Intractability: A Guide to the Theory of NP-Completeness**. Garey, Michael R.; Johnson, David S., 1979. _W. H. Freeman_. `grad · textbook · textbook`
    The classic guide to proving problems NP-complete, with a catalogue of about 300 NP-complete problems still used as a reference.
-10. ⚠️ **Quantum Computing since Democritus**. Aaronson, Scott, 2013. _Cambridge University Press_. `undergrad · popular-book · learning`. [link](https://zbmath.org/?q=an:1353.68003) · ISBN [9780521199568](https://openlibrary.org/isbn/9780521199568)
+10. **Quantum Computing since Democritus**. Aaronson, Scott, 2013. _Cambridge University Press_. `undergrad · popular-book · learning`. [link](https://zbmath.org/?q=an:1353.68003) · ISBN [9780521199568](https://openlibrary.org/isbn/9780521199568)
    A witty, opinionated tour from logic and computability through complexity to quantum computing, grown from lecture notes that are free online.
 11. ✅ **Universal sequential search problems**. Levin, Leonid A., 1973. _Problemy Peredachi Informatsii_. `research · paper · origin`. [link](https://www.mathnet.ru/eng/ppi914)
    Levin's independent discovery, in the Soviet Union, of NP-completeness for search problems, which is why the result is called the Cook-Levin theorem.

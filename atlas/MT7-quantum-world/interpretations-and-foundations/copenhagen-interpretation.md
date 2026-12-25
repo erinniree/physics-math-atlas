@@ -44,23 +44,23 @@ It became the textbook orthodoxy and let physicists get on with calculating, but
    Clear survey of what Bohr, Heisenberg and others actually claimed, and why 'the Copenhagen interpretation' is less a single doctrine than a family of views.
 2. **Physics and Philosophy: The Revolution in Modern Science**. Heisenberg, Werner, 1958. _Harper & Brothers_. `popular · popular-book · learning`
    Heisenberg's own accessible account of quantum theory and of the 'Copenhagen interpretation', a name he helped popularise in these lectures.
-3. ⚠️ **Quantum Theory at the Crossroads: Reconsidering the 1927 Solvay Conference**. Bacciagaluppi, Guido; Valentini, Antony, 2009. _Cambridge University Press_. `grad · book · survey`. [link](https://arxiv.org/abs/quant-ph/0609184) · [arXiv:quant-ph/0609184](https://arxiv.org/abs/quant-ph/0609184) · ISBN [9780521814218](https://openlibrary.org/isbn/9780521814218)
+3. **Quantum Theory at the Crossroads: Reconsidering the 1927 Solvay Conference**. Bacciagaluppi, Guido; Valentini, Antony, 2009. _Cambridge University Press_. `grad · book · survey`. [link](https://arxiv.org/abs/quant-ph/0609184) · [arXiv:quant-ph/0609184](https://arxiv.org/abs/quant-ph/0609184) · ISBN [9780521814218](https://openlibrary.org/isbn/9780521814218)
    Translates and analyses the famous 1927 Solvay conference, showing that de Broglie's pilot-wave theory and Schrödinger's wave view were serious rivals to the Copenhagen view, not cranks.
 4. **Quantum Theory and Measurement**. Wheeler, John Archibald; Zurek, Wojciech Hubert, 1983. _Princeton University Press_. `research · book · survey`
    Anthology of the classic papers on measurement and interpretation (Bohr, Einstein, Schrödinger, von Neumann, Wigner, Everett, Bell, Wheeler's delayed choice) with commentary; the standard source collection.
 5. ✅ **Quantum: Einstein, Bohr, and the Great Debate about the Nature of Reality**. Kumar, Manjit, 2008. _Icon Books_. `popular · popular-book · learning`. [link](https://archive.org/details/quantumeinsteinb0000kuma) · ISBN [9780393078299](https://openlibrary.org/isbn/9780393078299)
    Narrative history of the founders of quantum theory from Planck to Bell, centred on the Bohr-Einstein debate.
-6. ⚠️ **The Conceptual Development of Quantum Mechanics**. Jammer, Max, 1966. _McGraw-Hill_. `grad · survey · survey`. [link](https://archive.org/details/isbn_070322791)
+6. **The Conceptual Development of Quantum Mechanics**. Jammer, Max, 1966. _McGraw-Hill_. `grad · survey · survey`. [link](https://archive.org/details/isbn_070322791)
    Classic history of how quantum mechanics was built, from Planck to the Copenhagen interpretation.
 7. ✅ **Can Quantum-Mechanical Description of Physical Reality be Considered Complete?**. Bohr, Niels, 1935. _Physical Review 48(8), 696-702_. `research · paper · critique`. [DOI 10.1103/physrev.48.696](https://doi.org/10.1103/physrev.48.696)
    Bohr's reply to EPR: in quantum physics the experimental arrangement is part of what defines a property, so EPR's notion of 'element of reality' is ambiguous. The high point of the Bohr-Einstein debate.
-8. ⚠️ **Philosophical Issues in Quantum Theory**. Myrvold, Wayne, 2022. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/qt-issues/)
+8. **Philosophical Issues in Quantum Theory**. Myrvold, Wayne, 2022. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/qt-issues/)
    The best single starting point on the measurement problem and the menu of interpretations, written for non-specialists.
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- ⚠️ **Quantum eraser: A proposed photon correlation experiment concerning observation and "delayed choice" in quantum mechanics**. Scully, Marlan O.; Drühl, Kai, 1982. _Physical Review A 25(4), 2208-2213_. `research · paper · origin`. [DOI 10.1103/physreva.25.2208](https://doi.org/10.1103/physreva.25.2208)
-- ⚠️ **Experimental Realization of Wheeler's Delayed-Choice Gedanken Experiment**. Jacques, Vincent; et al., 2007. _Science 315(5814), 966-968_. `research · paper · experiment`. [DOI 10.1126/science.1136303](https://doi.org/10.1126/science.1136303)
+- **Quantum eraser: A proposed photon correlation experiment concerning observation and "delayed choice" in quantum mechanics**. Scully, Marlan O.; Drühl, Kai, 1982. _Physical Review A 25(4), 2208-2213_. `research · paper · origin`. [DOI 10.1103/physreva.25.2208](https://doi.org/10.1103/physreva.25.2208)
+- **Experimental Realization of Wheeler's Delayed-Choice Gedanken Experiment**. Jacques, Vincent; et al., 2007. _Science 315(5814), 966-968_. `research · paper · experiment`. [DOI 10.1126/science.1136303](https://doi.org/10.1126/science.1136303)
 
 </details>
 

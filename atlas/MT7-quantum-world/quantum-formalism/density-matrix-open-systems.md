@@ -43,9 +43,9 @@ Introduced by von Neumann (and Landau) around 1927-1932, it is how real, noisy q
    Gives the general form of the equation for a quantum system that leaks information to its environment (the Lindblad or GKSL master equation), found alongside Gorini, Kossakowski and Sudarshan. It is the workhorse of open quantum systems and noisy qubits.
 2. **Decoherence and the Quantum-to-Classical Transition**. Schlosshauer, Maximilian, 2007. _Springer_. `grad · textbook · textbook`
    The standard textbook on decoherence, covering theory, models, experiments and implications for interpretations.
-3. ⚠️ **Quantum Information Theory (2nd ed.)**. Wilde, Mark M., 2017. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an:1379.81005) · ISBN [9781107176164](https://openlibrary.org/isbn/9781107176164)
+3. **Quantum Information Theory (2nd ed.)**. Wilde, Mark M., 2017. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an:1379.81005) · ISBN [9781107176164](https://openlibrary.org/isbn/9781107176164)
    Comprehensive textbook on quantum Shannon theory: how much classical and quantum information can be sent through noisy quantum channels.
-4. ⚠️ **Completely positive dynamical semigroups of N-level systems**. Gorini, Vittorio; Kossakowski, Andrzej; Sudarshan, E. C. G., 1976. _Journal of Mathematical Physics 17(5), 821-825_. `research · paper · origin`. [DOI 10.1063/1.522979](https://doi.org/10.1063/1.522979)
+4. **Completely positive dynamical semigroups of N-level systems**. Gorini, Vittorio; Kossakowski, Andrzej; Sudarshan, E. C. G., 1976. _Journal of Mathematical Physics 17(5), 821-825_. `research · paper · origin`. [DOI 10.1063/1.522979](https://doi.org/10.1063/1.522979)
    Derives the general master equation for finite quantum systems in contact with an environment, simultaneously with Lindblad (hence GKSL equation).
 5. **Something Deeply Hidden: Quantum Worlds and the Emergence of Spacetime**. Carroll, Sean, 2019. _Dutton_. `popular · popular-book · learning`
    A clear popular case for the many-worlds interpretation and the measurement problem at the heart of quantum mechanics.
@@ -53,7 +53,7 @@ Introduced by von Neumann (and Landau) around 1927-1932, it is how real, noisy q
    Six-minute introduction to density matrices for mixed and partly known quantum states.
 7. **Density Matrices | Understanding Quantum Information & Computation | Lesson 09**. Watrous, John, 2024. _YouTube (Qiskit)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=CeK9ry8G8HQ)
    John Watrous's lesson on density matrices, mixed states and partial trace.
-8. ⚠️ **Quantum Mechanics: The Theoretical Minimum**. Susskind, Leonard; Friedman, Art, 2014. _Basic Books_. `intro · popular-book · learning`. [link](https://zbmath.org/?q=an:1327.81003) · ISBN [9780465036677](https://openlibrary.org/isbn/9780465036677)
+8. **Quantum Mechanics: The Theoretical Minimum**. Susskind, Leonard; Friedman, Art, 2014. _Basic Books_. `intro · popular-book · learning`. [link](https://zbmath.org/?q=an:1327.81003) · ISBN [9780465036677](https://openlibrary.org/isbn/9780465036677)
    For adults who want the real thing with only basic maths: states, operators, spin, entanglement, taught step by step; with matching free Stanford video lectures.
 9. **How Quantum Entanglement Creates Entropy**. PBS Space Time, 2021. _YouTube (PBS Space Time)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=vgYQglmYU-8)
    Entanglement entropy explained from scratch, the bridge to the idea that entanglement builds spacetime geometry (Ryu-Takayanagi).

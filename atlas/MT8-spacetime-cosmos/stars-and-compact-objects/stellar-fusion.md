@@ -49,7 +49,7 @@ It solved the old puzzle of how the Sun can shine for billions of years, which c
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- ⚠️ **Hans Bethe - Facts**. Royal Swedish Academy of Sciences, 1967. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1967/bethe/facts/)
+- **Hans Bethe - Facts**. Royal Swedish Academy of Sciences, 1967. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1967/bethe/facts/)
 
 </details>
 

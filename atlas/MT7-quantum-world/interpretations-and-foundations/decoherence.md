@@ -50,7 +50,7 @@ It explains why everyday objects look classical and why some states (pointer sta
    Interference of buckyballs, 60-atom carbon molecules, showing that quantum superposition extends to large objects; a starting point for tests of where the quantum-classical boundary lies.
 5. ✅ **The Nobel Prize in Physics 2012 (Haroche, Wineland)**. Nobel Foundation, 2012. _NobelPrize.org_. `popular · encyclopedia · milestone`. [link](https://www.nobelprize.org/prizes/physics/2012/summary/)
    Prize 'for ground-breaking experimental methods that enable measuring and manipulation of individual quantum systems': trapping single ions and single photons, and watching decoherence happen.
-6. ⚠️ **The Emergent Multiverse: Quantum Theory according to the Everett Interpretation**. Wallace, David, 2012. _Oxford University Press_. `grad · book · survey`. [link](https://zbmath.org/?q=an:1272.81003) · ISBN [9780199546961](https://openlibrary.org/isbn/9780199546961)
+6. **The Emergent Multiverse: Quantum Theory according to the Everett Interpretation**. Wallace, David, 2012. _Oxford University Press_. `grad · book · survey`. [link](https://zbmath.org/?q=an:1272.81003) · ISBN [9780199546961](https://openlibrary.org/isbn/9780199546961)
    The most thorough modern defence of many worlds, using decoherence to define the branches and decision theory to explain why the Born-rule probabilities apply.
 7. **Something Deeply Hidden: Quantum Worlds and the Emergence of Spacetime**. Carroll, Sean, 2019. _Dutton_. `popular · popular-book · learning`
    A clear popular case for the many-worlds interpretation and the measurement problem at the heart of quantum mechanics.

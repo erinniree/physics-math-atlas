@@ -44,7 +44,7 @@ Abbe's limit set the rules for a century of optical design; Zernike's phase cont
    PALM: light up a few molecules at a time and locate each very precisely, building a super-resolved image. Nobel Prize in Chemistry 2014.
 3. ✅ **Sub-Diffraction-Limit Imaging by Stochastic Optical Reconstruction Microscopy (STORM)**. Rust, Michael J.; Bates, Mark; Zhuang, Xiaowei, 2006. _Nature Methods_. `research · paper · milestone`. [DOI 10.1038/nmeth929](https://doi.org/10.1038/nmeth929)
    STORM, a sister technique to PALM, that beats the diffraction limit by switching single molecules on and off.
-4. ⚠️ **Principles of Nano-Optics (2nd ed.)**. Novotny, Lukas; Hecht, Bert, 2012. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL21404599W)
+4. **Principles of Nano-Optics (2nd ed.)**. Novotny, Lukas; Hecht, Bert, 2012. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL21404599W)
    Optics below the wavelength: near-field microscopy, plasmonics, optical forces and single emitters.
 5. ✅ **2.71 Optics**. Barbastathis, George, 2009. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/2-71-optics-spring-2009/)
    MIT optics course from geometric optics to Fourier optics, imaging and holography.

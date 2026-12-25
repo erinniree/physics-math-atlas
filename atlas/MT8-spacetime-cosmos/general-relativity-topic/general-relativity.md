@@ -128,11 +128,11 @@ GR replaced Newton's force of gravity with geometry, using Riemann's mathematics
    Free Cambridge masters-level GR notes, a rigorous companion to Reall's black-holes course.
 19. ✅ **8.286 The Early Universe (Fall 2013)**. Guth, Alan, 2013. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-286-the-early-universe-fall-2013/)
    Full video lecture course by the inventor of inflation, from Newtonian cosmology and the microwave background to inflation and the multiverse; uses Ryden as textbook.
-20. ⚠️ **The Order of Time**. Rovelli, Carlo, 2018. _Allen Lane / Riverhead_. `popular · popular-book · learning`. [link](https://archive.org/details/the-order-of-time-carlo-rovelli)
+20. **The Order of Time**. Rovelli, Carlo, 2018. _Allen Lane / Riverhead_. `popular · popular-book · learning`. [link](https://archive.org/details/the-order-of-time-carlo-rovelli)
    Short, lyrical popular book on the nature of time, including how quantum gravity equations lack a time variable.
 21. ✅ **The Elegant Universe**. Greene, Brian, 1999. _W. W. Norton_. `popular · popular-book · learning`. [link](https://archive.org/details/elegantuniverses0000gree) · ISBN [9780375708114](https://openlibrary.org/isbn/9780375708114)
    The best-selling explanation of string theory as a unified theory of all forces, from relativity and quantum mechanics to extra dimensions.
-22. ⚠️ **Lectures on the Geometric Anatomy of Theoretical Physics**. Schuller, Frederic P., 2014. _Friedrich-Alexander University Erlangen-Nuremberg (YouTube, 28 lectures, 2013/2014)_. `grad · video · learning`. [link](https://www.classcentral.com/course/youtube-lectures-on-geometrical-anatomy-of-theoretical-physics-53127)
+22. **Lectures on the Geometric Anatomy of Theoretical Physics**. Schuller, Frederic P., 2014. _Friedrich-Alexander University Erlangen-Nuremberg (YouTube, 28 lectures, 2013/2014)_. `grad · video · learning`. [link](https://www.classcentral.com/course/youtube-lectures-on-geometrical-anatomy-of-theoretical-physics-53127)
    A celebrated recorded lecture course building, from logic and sets up, topology, manifolds, tensors, Lie groups, bundles and connections, aimed at physicists. Exceptionally clear and complete, often recommended as the best video route to modern geometry.
 23. ✅ **Visual Differential Geometry and Forms: A Mathematical Drama in Five Acts**. Needham, Tristan, 2021. _Princeton University Press_. `undergrad · textbook · learning`. [DOI 10.1515/9780691219899](https://doi.org/10.1515/9780691219899) · ISBN [9780691203706](https://openlibrary.org/isbn/9780691203706)
    Explains curvature, parallel transport, the Theorema Egregium, Gauss-Bonnet, Einstein's curved spacetime and differential forms through hundreds of geometric pictures instead of computations. The most intuitive route into differential geometry for a non-specialist willing to think hard.
@@ -154,11 +154,11 @@ GR replaced Newton's force of gravity with geometry, using Riemann's mathematics
    Proves that flat spacetime is stable: small gravitational disturbances spread out and die away. A landmark of mathematical relativity.
 32. ✅ **Discovery of a pulsar in a binary system**. Hulse, R. A.; Taylor, J. H., 1975. _The Astrophysical Journal Letters_. `undergrad · paper · milestone`. [DOI 10.1086/181708](https://doi.org/10.1086/181708)
    Discovery of a pulsar orbiting another neutron star; its slowly shrinking orbit later gave the first evidence for gravitational waves (Nobel Prize 1993).
-33. ⚠️ **Warped Passages: Unraveling the Mysteries of the Universe's Hidden Dimensions**. Randall, Lisa, 2005. _Ecco_. `popular · popular-book · learning`. [link](https://archive.org/details/warpedpassagesun00rand_1) · ISBN [9780060531089](https://openlibrary.org/isbn/9780060531089)
+33. **Warped Passages: Unraveling the Mysteries of the Universe's Hidden Dimensions**. Randall, Lisa, 2005. _Ecco_. `popular · popular-book · learning`. [link](https://archive.org/details/warpedpassagesun00rand_1) · ISBN [9780060531089](https://openlibrary.org/isbn/9780060531089)
    Particle physics and the idea of extra dimensions explained by one of the physicists who proposed warped extra dimensions.
 34. ✅ **The Road to Reality: A Complete Guide to the Laws of the Universe**. Penrose, Roger, 2004. _Jonathan Cape / Knopf_. `intro · popular-book · learning`. [link](https://archive.org/details/roadtorealitycom00penr_0) · ISBN [9780679454434](https://openlibrary.org/isbn/9780679454434)
    Penrose's thousand-page tour of all the mathematics behind modern physics, from numbers to spacetime and quantum theory, ending with his own critical views on string theory. Demanding but unique in scope.
-35. ⚠️ **Reality Is Not What It Seems: The Journey to Quantum Gravity**. Rovelli, Carlo, 2016. _Allen Lane / Riverhead_. `popular · popular-book · learning`. [link](https://archive.org/details/realityisnotwhat0000rove) · ISBN [9780735213920](https://openlibrary.org/isbn/9780735213920)
+35. **Reality Is Not What It Seems: The Journey to Quantum Gravity**. Rovelli, Carlo, 2016. _Allen Lane / Riverhead_. `popular · popular-book · learning`. [link](https://archive.org/details/realityisnotwhat0000rove) · ISBN [9780735213920](https://openlibrary.org/isbn/9780735213920)
    From Democritus to loop quantum gravity, Rovelli's account of how space and time may be made of quanta.
 36. **Cosmology**. Weinberg, Steven, 2008. _Oxford University Press_. `grad · textbook · textbook`. ISBN [9780198526827](https://openlibrary.org/isbn/9780198526827)
    Weinberg's rigorous graduate treatment of modern cosmology, from expansion to microwave background and inflation.
@@ -174,7 +174,7 @@ GR replaced Newton's force of gravity with geometry, using Riemann's mathematics
    Sean Carroll's lecture series explaining the core equations of physics to non-specialists, with real maths; later the basis of his book series.
 42. **The Biggest Ideas in the Universe: Space, Time, and Motion**. Carroll, Sean, 2022. _Dutton_. `intro · popular-book · learning`
    First volume of Carroll's series that teaches the real equations of physics to non-specialists, from conservation laws to Einstein's equation.
-43. ⚠️ **Seven Brief Lessons on Physics**. Rovelli, Carlo, 2014. _Adelphi (Italian); Allen Lane / Riverhead (English 2015)_. `popular · popular-book · learning`. [link](https://archive.org/details/sevenbrieflesson0000rove_d3x5) · ISBN [9780141981727](https://openlibrary.org/isbn/9780141981727)
+43. **Seven Brief Lessons on Physics**. Rovelli, Carlo, 2014. _Adelphi (Italian); Allen Lane / Riverhead (English 2015)_. `popular · popular-book · learning`. [link](https://archive.org/details/sevenbrieflesson0000rove_d3x5) · ISBN [9780141981727](https://openlibrary.org/isbn/9780141981727)
    Seven short essays on relativity, quanta, particles, gravity and heat, a poetic overview of modern physics in under 100 pages.
 44. ✅ **So You Want to Learn Physics...**. Rigetti, Susan, 2021. _Author's website_. `intro · lecture-notes · learning`. [link](https://www.susanrigetti.com/physics)
    A popular, carefully sequenced self-study curriculum for physics from high-school mathematics to graduate topics, naming one textbook per step.
@@ -194,10 +194,10 @@ GR replaced Newton's force of gravity with geometry, using Riemann's mathematics
 <details><summary>Also worth a look (COULD)</summary>
 
 - **Euclid's Window: The Story of Geometry from Parallel Lines to Hyperspace**. Mlodinow, Leonard, 2001. _Free Press_. `popular · popular-book · learning`
-- ⚠️ **Einstein: His Life and Universe**. Isaacson, Walter, 2007. _Simon and Schuster_. `popular · popular-book · survey`. [link](https://archive.org/details/einsteinhislifeu0000isaa_m3x1) · ISBN [9780743264730](https://openlibrary.org/isbn/9780743264730)
+- **Einstein: His Life and Universe**. Isaacson, Walter, 2007. _Simon and Schuster_. `popular · popular-book · survey`. [link](https://archive.org/details/einsteinhislifeu0000isaa_m3x1) · ISBN [9780743264730](https://openlibrary.org/isbn/9780743264730)
 - 🔗 **World Science Festival (YouTube channel)**. Greene, Brian, 2008. _YouTube_. `popular · video · learning`. [link](https://www.youtube.com/@WorldScienceFestival)
 - 🔗 **ScienceClic English (YouTube channel)**. ScienceClic, 2018. _YouTube_. `popular · video · learning`. [link](https://www.youtube.com/@ScienceClicEN)
-- ⚠️ **World Science U (free online courses)**. Greene, Brian, 2014. _World Science Festival_. `intro · course · learning`. [link](https://www.worldscienceu.com/)
+- **World Science U (free online courses)**. Greene, Brian, 2014. _World Science Festival_. `intro · course · learning`. [link](https://www.worldscienceu.com/)
 - 🔗 **Physics Explained (YouTube channel)**. Physics Explained, 2019. _YouTube_. `intro · video · learning`. [link](https://www.youtube.com/@PhysicsExplainedVideos)
 - ✅ **8.033 Relativity, Fall 2006 (MIT OpenCourseWare)**. Tegmark, Max, 2006. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-033-relativity-fall-2006/)
 - **Modern Classical Physics: Optics, Fluids, Plasmas, Elasticity, Relativity, and Statistical Physics**. Thorne, Kip S.; Blandford, Roger D., 2017. _Princeton University Press_. `grad · textbook · textbook`. ISBN [9780691159027](https://openlibrary.org/isbn/9780691159027)

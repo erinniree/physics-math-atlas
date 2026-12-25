@@ -37,7 +37,7 @@ It was the first new test of GR proposed after Einstein, and the Cassini spacecr
 
 ## SHOULD read/watch
 
-1. ⚠️ **A test of general relativity using radio links with the Cassini spacecraft**. Bertotti, B.; Iess, L.; Tortora, P., 2003. _Nature 425, 374-376_. `research · experiment · milestone`. [DOI 10.1038/nature01997](https://doi.org/10.1038/nature01997)
+1. **A test of general relativity using radio links with the Cassini spacecraft**. Bertotti, B.; Iess, L.; Tortora, P., 2003. _Nature 425, 374-376_. `research · experiment · milestone`. [DOI 10.1038/nature01997](https://doi.org/10.1038/nature01997)
    Radio signals to the Cassini spacecraft passing near the Sun measured the Shapiro delay, pinning GR's light-bending parameter to about 1 part in 100,000.
 2. ✅ **Gravity: Newtonian, Post-Newtonian, Relativistic**. Poisson, Eric; Will, Clifford M., 2014. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/cbo9781139507486](https://doi.org/10.1017/cbo9781139507486)
    Explains gravity as astronomers actually use it: Newton plus successive relativistic corrections, leading to tests and gravitational-wave sources.

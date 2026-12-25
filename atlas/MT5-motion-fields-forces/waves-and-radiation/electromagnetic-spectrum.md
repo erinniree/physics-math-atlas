@@ -33,7 +33,7 @@ Seeing all these as one family let astronomers, doctors and engineers use the wh
 
 1. ✅ **On a New Kind of Rays**. Röntgen, Wilhelm Conrad, 1896. _Nature (English translation of the 1895 Würzburg report)_. `research · paper · origin`. [DOI 10.1038/053274b0](https://doi.org/10.1038/053274b0)
    Announces X-rays, an invisible radiation that passes through flesh but not bone. The discovery triggered Becquerel's search that found radioactivity months later, and gave medicine its first look inside the body.
-2. ⚠️ **Optics (5th ed.)**. Hecht, Eugene, 2017. _Pearson_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL29783W) · ISBN [9780201028355](https://openlibrary.org/isbn/9780201028355)
+2. **Optics (5th ed.)**. Hecht, Eugene, 2017. _Pearson_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL29783W) · ISBN [9780201028355](https://openlibrary.org/isbn/9780201028355)
    The standard undergraduate optics textbook: rays, lenses, waves, interference, diffraction, polarisation and lasers, richly illustrated with history.
 
 ## SHOULD read/watch

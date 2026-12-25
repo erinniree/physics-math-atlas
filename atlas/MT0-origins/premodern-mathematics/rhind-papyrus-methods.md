@@ -31,7 +31,7 @@ They are our best window onto the oldest surviving mathematics written as teachi
 
 1. ⚠️ **The Rhind Mathematical Papyrus (British Museum 10057 and 10058), ed. A. B. Chace**. Ahmes; Chace, Arnold Buffum, 1550 BCE. _Mathematical Association of America 1927-29 (NCTM reprint 1979)_. `intro · historical-text · origin`. [link](https://openlibrary.org/works/OL19297653W) · ISBN [9780873531337](https://openlibrary.org/isbn/9780873531337)
    Copied by the scribe Ahmes around 1550 BC from an older text, it is the richest Egyptian mathematical source: unit-fraction tables, the method of false position, areas, volumes and an approximation of the circle.
-2. ⚠️ **Mathematics in Ancient Egypt: A Contextual History**. Imhausen, Annette, 2016. _Princeton University Press_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL20041666W) · ISBN [9780691117133](https://openlibrary.org/isbn/9780691117133)
+2. **Mathematics in Ancient Egypt: A Contextual History**. Imhausen, Annette, 2016. _Princeton University Press_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL20041666W) · ISBN [9780691117133](https://openlibrary.org/isbn/9780691117133)
    The current standard history of Egyptian mathematics, reading the Rhind and Moscow papyri as tools of scribes who ran an administrative state.
 
 ## SHOULD read/watch

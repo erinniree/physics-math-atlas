@@ -33,18 +33,18 @@ Surfaces are where new phenomena first appear (blowing up points, exceptional cu
 
 1. **Complex Algebraic Surfaces (2nd edition, LMS Student Texts 34)**. Beauville, Arnaud, 1996. _Cambridge University Press (French original 1978)_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511623936](https://doi.org/10.1017/cbo9780511623936) · ISBN [9780521498425](https://openlibrary.org/isbn/9780521498425)
    A short, clear account of the Enriques-Kodaira classification of complex surfaces, the best route to the Italian school's results in modern form.
-2. ⚠️ **Algebraic Geometry (Graduate Texts in Mathematics 52)**. Hartshorne, Robin, 1977. _Springer-Verlag_. `grad · textbook · textbook`. [link](https://link.springer.com/978-0-387-90244-9) · ISBN [9780387902449](https://openlibrary.org/isbn/9780387902449)
+2. **Algebraic Geometry (Graduate Texts in Mathematics 52)**. Hartshorne, Robin, 1977. _Springer-Verlag_. `grad · textbook · textbook`. [link](https://link.springer.com/978-0-387-90244-9) · ISBN [9780387902449](https://openlibrary.org/isbn/9780387902449)
    The classic graduate text that made Grothendieck's schemes and sheaf cohomology learnable, followed by curves and surfaces; its appendix outlines the Weil conjectures. Nearly every algebraic geometer of the last 45 years learned from it.
 
 ## SHOULD read/watch
 
-1. ⚠️ **Principles of Algebraic Geometry**. Griffiths, Phillip; Harris, Joseph, 1978. _Wiley (Wiley Classics Library reprint 1994)_. `grad · textbook · textbook`. [link](https://search.worldcat.org/oclc/3843444) · ISBN [9780471050599](https://openlibrary.org/isbn/9780471050599)
+1. **Principles of Algebraic Geometry**. Griffiths, Phillip; Harris, Joseph, 1978. _Wiley (Wiley Classics Library reprint 1994)_. `grad · textbook · textbook`. [link](https://search.worldcat.org/oclc/3843444) · ISBN [9780471050599](https://openlibrary.org/isbn/9780471050599)
    The complex-analytic approach to algebraic geometry: Kähler manifolds, Hodge theory, Riemann surfaces and Jacobians, algebraic surfaces, residues. The standard reference for the transcendental side of the subject.
 2. **Le superficie algebriche**. Enriques, Federigo, 1949. _Zanichelli, Bologna_. `research · historical-text · milestone`
    Enriques' summing-up of the Italian school's classification of algebraic surfaces, brilliant in intuition but criticised for gaps in rigour, which prompted Zariski's and Weil's rebuilding of foundations.
 3. 🔗 **Algebraic geometry 1 Introduction**. Borcherds, Richard E., 2020. _Richard E Borcherds (YouTube)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=JZKDmTIFR7A)
    First lecture of a free undergraduate-level course on classical algebraic geometry: varieties, the Zariski topology, curves, surfaces and singularities.
-4. ⚠️ **Undergraduate Algebraic Geometry**. Reid, Miles, 1988. _Cambridge University Press (LMS Student Texts 12)_. `undergrad · textbook · textbook`
+4. **Undergraduate Algebraic Geometry**. Reid, Miles, 1988. _Cambridge University Press (LMS Student Texts 12)_. `undergrad · textbook · textbook`
    A short, witty student introduction to varieties and the Zariski topology, ending with an essay on the history of the subject from the Italian school to Weil, Zariski and Grothendieck.
 5. **A brief overview of the Minimal Model Program-Paolo Cascini**. Cascini, Paolo, 2021. _Geometry and TACoS (YouTube)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=Md9fyxYpqsE)
    An overview talk on the minimal model programme, starting from the classical classification of surfaces by contracting curves.

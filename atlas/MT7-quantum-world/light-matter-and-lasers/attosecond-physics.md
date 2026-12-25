@@ -47,7 +47,7 @@ Just as fast photography revealed galloping horses, attosecond pulses let physic
    The "three-step model": a strong laser field rips an electron out, swings it back and it crashes into its parent ion, emitting a flash of high-energy light. This simple picture explains high-harmonic generation.
 2. ✅ **Attosecond physics**. Krausz, Ferenc; Ivanov, Misha, 2009. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.81.163](https://doi.org/10.1103/revmodphys.81.163)
    The standard review of how attosecond pulses are made and used to watch electrons move.
-3. ⚠️ **The Nobel Prize in Physics 2023 - Popular science background (attosecond pulses)**. Royal Swedish Academy of Sciences, 2023. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2023/popular-information/)
+3. **The Nobel Prize in Physics 2023 - Popular science background (attosecond pulses)**. Royal Swedish Academy of Sciences, 2023. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2023/popular-information/)
    Explains how high-harmonic generation in gases yields attosecond light pulses that can film electron motion (Agostini, Krausz, L'Huillier).
 
 ---

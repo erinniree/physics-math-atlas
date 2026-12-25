@@ -35,7 +35,7 @@ Frobenius invented characters in 1896 answering a question of Dedekind; Maschke 
 
 1. **Linear Representations of Finite Groups**. Serre, Jean-Pierre, 1977. _Springer (Graduate Texts in Mathematics 42; French 1967)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL37609132W) · ISBN [9781468494594](https://openlibrary.org/isbn/9781468494594)
    A short masterpiece: the complete character theory of finite groups in its first part, readable by any strong undergraduate.
-2. ⚠️ **Representations and Characters of Groups**. James, Gordon; Liebeck, Martin, 1993. _Cambridge University Press (2nd ed. 2001)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL29345970W)
+2. **Representations and Characters of Groups**. James, Gordon; Liebeck, Martin, 1993. _Cambridge University Press (2nd ed. 2001)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL29345970W)
    The gentlest undergraduate route to representations and character tables of finite groups, with many worked examples.
 3. **Über Gruppencharaktere**. Frobenius, Georg, 1896. _Sitzungsberichte der Königlich Preußischen Akademie der Wissenschaften zu Berlin_. `research · paper · origin`
    Frobenius defined group characters, answering Dedekind's question about factoring the 'group determinant'; with his follow-ups it created the representation theory of finite groups.

@@ -31,7 +31,7 @@ Plasma physics (Langmuir, 1928) is electromagnetism applied to huge numbers of f
 
 ## MUST read/watch
 
-1. ⚠️ **Introduction to Plasma Physics and Controlled Fusion (3rd ed.)**. Chen, Francis F., 2016. _Springer_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL5600643W)
+1. **Introduction to Plasma Physics and Controlled Fusion (3rd ed.)**. Chen, Francis F., 2016. _Springer_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL5600643W)
    The classic friendly first textbook on plasmas: particle motion, waves, MHD and fusion confinement.
 2. ✅ **Oscillations in Ionized Gases**. Langmuir, Irving, 1928. _Proceedings of the National Academy of Sciences_. `research · paper · origin`. [DOI 10.1073/pnas.14.8.627](https://doi.org/10.1073/pnas.14.8.627)
    Langmuir names the 'plasma' and describes its natural electron oscillations, founding plasma physics.

@@ -39,7 +39,7 @@ _Also linked, but not yet in the atlas:_ `semiconductors`
 
 1. **Why It Was Almost Impossible to Make the Blue LED**. Veritasium, 2024. _YouTube (Veritasium)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=AF8d72mA41M)
    The story and physics of Nakamura, Akasaki and Amano's gallium-nitride blue LED: band gaps, p-type doping and why it took decades.
-2. ⚠️ **The Nobel Prize in Physics 2014 - Popular information (blue LEDs)**. Royal Swedish Academy of Sciences, 2014. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2014/popular-information/)
+2. **The Nobel Prize in Physics 2014 - Popular information (blue LEDs)**. Royal Swedish Academy of Sciences, 2014. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2014/popular-information/)
    Nobel Committee explainer of how Akasaki, Amano and Nakamura made efficient blue light-emitting diodes from gallium nitride, enabling white LED lighting.
 
 ---

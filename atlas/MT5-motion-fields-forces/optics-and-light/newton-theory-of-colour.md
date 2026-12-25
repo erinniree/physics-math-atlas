@@ -37,15 +37,15 @@ Newton's 1672 paper and Opticks (1704) made colour a physical property of light,
 
 ## SHOULD read/watch
 
-1. ⚠️ **Theories of Light from Descartes to Newton**. Sabra, A. I., 1967. _Oldbourne / Cambridge University Press_. `grad · book · survey`. [link](https://openlibrary.org/works/OL3457364W)
+1. **Theories of Light from Descartes to Newton**. Sabra, A. I., 1967. _Oldbourne / Cambridge University Press_. `grad · book · survey`. [link](https://openlibrary.org/works/OL3457364W)
    Classic history of seventeenth-century theories of light: Descartes, Fermat, Huygens, Hooke and Newton.
-2. ⚠️ **Optics (5th ed.)**. Hecht, Eugene, 2017. _Pearson_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL29783W) · ISBN [9780201028355](https://openlibrary.org/isbn/9780201028355)
+2. **Optics (5th ed.)**. Hecht, Eugene, 2017. _Pearson_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL29783W) · ISBN [9780201028355](https://openlibrary.org/isbn/9780201028355)
    The standard undergraduate optics textbook: rays, lenses, waves, interference, diffraction, polarisation and lasers, richly illustrated with history.
 3. **Catching the Light: The Entwined History of Light and Mind**. Zajonc, Arthur, 1993. _Bantam_. `popular · popular-book · learning`
    Popular cultural and scientific history of ideas about light, from ancient vision theories to quantum optics.
 4. 🔗 **Opticks (Project Gutenberg e-text of the 4th ed., 1730)**. Newton, Isaac, 1730. _Project Gutenberg_. `intro · historical-text · learning`. [link](https://www.gutenberg.org/ebooks/33504)
    Free readable text of Newton's Opticks including the Queries.
-5. ⚠️ **A History of Optics from Greek Antiquity to the Nineteenth Century**. Darrigol, Olivier, 2012. _Oxford University Press_. `grad · book · survey`. [link](https://openlibrary.org/works/OL16617531W)
+5. **A History of Optics from Greek Antiquity to the Nineteenth Century**. Darrigol, Olivier, 2012. _Oxford University Press_. `grad · book · survey`. [link](https://openlibrary.org/works/OL16617531W)
    Comprehensive history of optics from Euclid and Ibn al-Haytham to Fresnel and Maxwell.
 6. ✅ **But why would light 'slow down'? (Optics puzzles 3)**. Sanderson, Grant, 2023. _3Blue1Brown (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=KTzGBJPuJwM)
    Animated explanation, based on Feynman's lecture, of how wiggling charges in glass make light seem to slow down and why the amount depends on colour; part of a series on optics puzzles.

@@ -44,7 +44,7 @@ Ashkin's tweezers (Nobel 2018) let biologists grab and stretch single cells, mol
    A first-hand, readable history of optical molasses, atom traps and optical tweezers by one of their inventors.
 2. **Laser Cooling and Trapping**. Metcalf, Harold J.; van der Straten, Peter, 1999. _Springer_. `grad · textbook · textbook`
    The standard monograph on the mechanisms of laser cooling and atom trapping.
-3. ⚠️ **The Nobel Prize in Physics 2018 - Popular science background: Tools made of light**. Royal Swedish Academy of Sciences, 2018. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2018/popular-information/)
+3. **The Nobel Prize in Physics 2018 - Popular science background: Tools made of light**. Royal Swedish Academy of Sciences, 2018. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2018/popular-information/)
    Explains Strickland and Mourou's chirped pulse amplification (stretch, amplify, compress) for ultra-short intense laser pulses, plus Ashkin's optical tweezers.
 4. ✅ **Three-dimensional viscous confinement and cooling of atoms by resonance radiation pressure**. Chu, Steven; Hollberg, Leo; Bjorkholm, John E. et al., 1985. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.55.48](https://doi.org/10.1103/physrevlett.55.48)
    Six crossed laser beams slow atoms as if they were moving through thick syrup ("optical molasses"), cooling them to about 240 millionths of a degree above absolute zero. This made laser cooling of neutral atoms real.

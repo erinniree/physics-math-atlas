@@ -40,7 +40,7 @@ His wave picture lost out to Newton's particles for a century but was revived by
    Huygens' pendulum clock, wave theory of light and probability.
 2. ✅ **Opticks: or, A Treatise of the Reflexions, Refractions, Inflexions and Colours of Light**. Newton, Isaac, 1704. _Sam. Smith and Benj. Walford, London_. `intro · historical-text · origin`. [link](https://archive.org/details/optickstreatise00newta)
    Newton's experiments showing white light is a mixture of colours separated by a prism, plus Newton's rings and the famous 'Queries' speculating on light as particles; dominated optics for a century.
-3. ⚠️ **University Physics Volume 3, 1.6 Huygens’s Principle**. Ling, Samuel J.; Sanny, Jeff; Moebs, William, 2016. _OpenStax_. `intro · textbook · textbook`. [link](https://openstax.org/books/university-physics-volume-3/pages/1-6-huygenss-principle)
+3. **University Physics Volume 3, 1.6 Huygens’s Principle**. Ling, Samuel J.; Sanny, Jeff; Moebs, William, 2016. _OpenStax_. `intro · textbook · textbook`. [link](https://openstax.org/books/university-physics-volume-3/pages/1-6-huygenss-principle)
    A free textbook section showing how Huygens' rule, every point of a wavefront acts as a new source of wavelets, explains reflection, refraction and diffraction.
 
 ---

@@ -37,7 +37,7 @@ It is the modeller's first tool: it predicted the energy of the first atomic bla
 
 ## SHOULD read/watch
 
-1. ⚠️ **Scaling, Self-similarity, and Intermediate Asymptotics**. Barenblatt, Grigory I., 1996. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://doi.org/10.1017/CBO9780511814921.005)
+1. **Scaling, Self-similarity, and Intermediate Asymptotics**. Barenblatt, Grigory I., 1996. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://doi.org/10.1017/CBO9780511814921.005)
    The deep account of dimensional analysis and self-similar solutions, from blast waves to turbulence.
 
 ---

@@ -34,7 +34,7 @@ These ideas offered a geometric answer to the hierarchy problem and brought stri
    Suggested gravity is weak because it leaks into extra, millimetre-sized dimensions, so the true scale of quantum gravity could be within reach of colliders.
 2. ✅ **Large Mass Hierarchy from a Small Extra Dimension**. Randall, Lisa; Sundrum, Raman, 1999. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.83.3370](https://doi.org/10.1103/physrevlett.83.3370)
    Showed that a single warped extra dimension can generate the huge ratio between the gravity scale and the weak scale.
-3. ⚠️ **Warped Passages: Unraveling the Mysteries of the Universe's Hidden Dimensions**. Randall, Lisa, 2005. _Ecco_. `popular · popular-book · learning`. [link](https://archive.org/details/warpedpassagesun00rand_1) · ISBN [9780060531089](https://openlibrary.org/isbn/9780060531089)
+3. **Warped Passages: Unraveling the Mysteries of the Universe's Hidden Dimensions**. Randall, Lisa, 2005. _Ecco_. `popular · popular-book · learning`. [link](https://archive.org/details/warpedpassagesun00rand_1) · ISBN [9780060531089](https://openlibrary.org/isbn/9780060531089)
    Particle physics and the idea of extra dimensions explained by one of the physicists who proposed warped extra dimensions.
 
 ## SHOULD read/watch

@@ -53,7 +53,7 @@ Dirac's equation was the first successful marriage of quantum mechanics and rela
    Dirac's book presents quantum mechanics as one abstract theory of states and operators (with his bra-ket notation), unifying the matrix and wave versions. It is still read as a model of clarity.
 5. ✅ **Modern Quantum Mechanics (3rd ed.)**. Sakurai, J. J.; Napolitano, Jim, 2020. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/9781108587280](https://doi.org/10.1017/9781108587280) · ISBN [9780201539295](https://openlibrary.org/isbn/9780201539295)
    The standard first-year graduate text; famous for opening with the Stern-Gerlach experiment and building everything from states and operators.
-6. ⚠️ **The Nobel Prize in Physics 1933 (Schrödinger, Dirac)**. Nobel Foundation, 1933. _NobelPrize.org_. `popular · encyclopedia · milestone`. [link](https://www.nobelprize.org/prizes/physics/1933/summary/)
+6. **The Nobel Prize in Physics 1933 (Schrödinger, Dirac)**. Nobel Foundation, 1933. _NobelPrize.org_. `popular · encyclopedia · milestone`. [link](https://www.nobelprize.org/prizes/physics/1933/summary/)
    Schrödinger and Dirac honoured 'for the discovery of new productive forms of atomic theory'.
 7. ✅ **The Positive Electron**. Anderson, Carl D., 1933. _Physical Review_. `research · experiment · origin`. [DOI 10.1103/physrev.43.491](https://doi.org/10.1103/physrev.43.491)
    Cloud-chamber photographs of cosmic rays showed a particle bending like an electron but with positive charge: the positron, the first antimatter particle, confirming Dirac's prediction.

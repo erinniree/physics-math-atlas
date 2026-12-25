@@ -47,7 +47,7 @@ Since about 2005 it has unified fluctuation theorems, information thermodynamics
    Defines heat and work for a single trajectory of a Langevin particle ("stochastic energetics"), a founding step of stochastic thermodynamics.
 4. **Prof Chris Jarzynski - Scaling Down the Laws of Thermodynamics**. Jarzynski, Christopher, 2021. _YouTube (CUPS - Cambridge University Physics Society)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=TKmC5GzxEgk)
    Christopher Jarzynski explains how thermodynamics works for tiny fluctuating systems such as molecular machines, including his equality.
-5. ⚠️ **The Nobel Prize in Physics 2021 - Popular science background (complex physical systems)**. Royal Swedish Academy of Sciences, 2021. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2021/popular-information/)
+5. **The Nobel Prize in Physics 2021 - Popular science background (complex physical systems)**. Royal Swedish Academy of Sciences, 2021. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2021/popular-information/)
    Explains Parisi's theory of hidden order in disordered systems such as spin glasses, alongside Manabe and Hasselmann's climate physics.
 
 ---

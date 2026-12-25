@@ -57,7 +57,7 @@ Once a philosophical puzzle, entanglement is now treated as a physical resource 
 
 ## SHOULD read/watch
 
-1. ⚠️ **Quantum entanglement**. Horodecki, Ryszard; Horodecki, Paweł; Horodecki, Michał et al., 2009. _Reviews of Modern Physics 81(2), 865-942_. `research · survey · survey`. [DOI 10.1103/revmodphys.81.865](https://doi.org/10.1103/revmodphys.81.865) · [arXiv:quant-ph/0702225](https://arxiv.org/abs/quant-ph/0702225)
+1. **Quantum entanglement**. Horodecki, Ryszard; Horodecki, Paweł; Horodecki, Michał et al., 2009. _Reviews of Modern Physics 81(2), 865-942_. `research · survey · survey`. [DOI 10.1103/revmodphys.81.865](https://doi.org/10.1103/revmodphys.81.865) · [arXiv:quant-ph/0702225](https://arxiv.org/abs/quant-ph/0702225)
    The encyclopedic review of entanglement as a resource: how to detect, measure, manipulate and use it.
 2. ✅ **Quantum Entanglement and Information**. Bub, Jeffrey, 2023. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/qt-entangle/)
    Readable overview of entanglement and how quantum information theory has reshaped thinking about it.
@@ -67,9 +67,9 @@ Once a philosophical puzzle, entanglement is now treated as a physical resource 
    A simple test (partial transposition) that detects entanglement in mixed states; with the Horodeckis it gives an exact test for two qubits.
 5. ✅ **Bell's theorem without inequalities**. Greenberger, Daniel M.; Horne, Michael A.; Shimony, Abner et al., 1990. _American Journal of Physics 58(12), 1131-1143_. `research · paper · milestone`. [DOI 10.1119/1.16243](https://doi.org/10.1119/1.16243)
    The GHZ argument: with three entangled particles, quantum mechanics contradicts local realism in a single run, not just statistically.
-6. ⚠️ **Quantum Mechanics: The Theoretical Minimum**. Susskind, Leonard; Friedman, Art, 2014. _Basic Books_. `intro · popular-book · learning`. [link](https://zbmath.org/?q=an:1327.81003) · ISBN [9780465036677](https://openlibrary.org/isbn/9780465036677)
+6. **Quantum Mechanics: The Theoretical Minimum**. Susskind, Leonard; Friedman, Art, 2014. _Basic Books_. `intro · popular-book · learning`. [link](https://zbmath.org/?q=an:1327.81003) · ISBN [9780465036677](https://openlibrary.org/isbn/9780465036677)
    For adults who want the real thing with only basic maths: states, operators, spin, entanglement, taught step by step; with matching free Stanford video lectures.
-7. ⚠️ **Satellite-based entanglement distribution over 1200 kilometers**. Yin, Juan; et al., 2017. _Science 356(6343), 1140-1144_. `research · paper · experiment`. [DOI 10.1126/science.aan3211](https://doi.org/10.1126/science.aan3211) · [arXiv:1707.01339](https://arxiv.org/abs/1707.01339)
+7. **Satellite-based entanglement distribution over 1200 kilometers**. Yin, Juan; et al., 2017. _Science 356(6343), 1140-1144_. `research · paper · experiment`. [DOI 10.1126/science.aan3211](https://doi.org/10.1126/science.aan3211) · [arXiv:1707.01339](https://arxiv.org/abs/1707.01339)
    China's Micius satellite sends entangled photons to ground stations 1200 km apart, showing entanglement survives at continental scale and opening the way to space-based quantum networks.
 8. ✅ **The Nobel Prize in Physics 2022 (Aspect, Clauser, Zeilinger)**. Nobel Foundation, 2022. _NobelPrize.org_. `popular · encyclopedia · milestone`. [link](https://www.nobelprize.org/prizes/physics/2022/summary/)
    Prize 'for experiments with entangled photons, establishing the violation of Bell inequalities and pioneering quantum information science'. The popular and scientific background documents are an excellent map of the whole story from EPR to quantum technology.
@@ -101,15 +101,15 @@ Once a philosophical puzzle, entanglement is now treated as a physical resource 
    Pairs of photons from calcium atoms violate Bell's inequality even when the measurement settings change during flight, a landmark test of quantum entanglement made with atomic-physics tools.
 22. ✅ **Holographic Derivation of Entanglement Entropy from AdS/CFT**. Ryu, Shinsei; Takayanagi, Tadashi, 2006. _Physical Review Letters_. `research · paper · origin`. [link](https://arxiv.org/abs/hep-th/0603001) · [DOI 10.1103/physrevlett.96.181602](https://doi.org/10.1103/physrevlett.96.181602) · [arXiv:hep-th/0603001](https://arxiv.org/abs/hep-th/0603001)
    Shows that the amount of quantum entanglement in a region of the boundary theory equals the area of a minimal surface in the gravitational interior. This tied geometry directly to entanglement.
-23. ⚠️ **The Fabric of the Cosmos: Space, Time, and the Texture of Reality**. Greene, Brian, 2004. _Knopf_. `popular · popular-book · learning`. [link](https://archive.org/details/fabricofcosmossp0000gree_i1g2) · ISBN [9780375412882](https://openlibrary.org/isbn/9780375412882)
+23. **The Fabric of the Cosmos: Space, Time, and the Texture of Reality**. Greene, Brian, 2004. _Knopf_. `popular · popular-book · learning`. [link](https://archive.org/details/fabricofcosmossp0000gree_i1g2) · ISBN [9780375412882](https://openlibrary.org/isbn/9780375412882)
    What space and time really are: relativity, entanglement, the arrow of time and inflationary cosmology for non-specialists.
 24. ✅ **Lecture Notes for Physics 219/229: Quantum Information and Computation**. Preskill, John, 1998. _California Institute of Technology_. `grad · lecture-notes · learning`. [link](https://www.preskill.caltech.edu/ph229/)
    John Preskill's free Caltech notes on quantum information, entanglement, quantum algorithms and error correction, a foundational course for the field.
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- ⚠️ **Dance of the Photons: From Einstein to Quantum Teleportation**. Zeilinger, Anton, 2010. _Farrar, Straus and Giroux_. `popular · popular-book · learning`. [link](https://archive.org/details/danceofphotonsfr0000zeil) · ISBN [9780374239664](https://openlibrary.org/isbn/9780374239664)
-- ⚠️ **New High-Intensity Source of Polarization-Entangled Photon Pairs**. Kwiat, Paul G.; et al., 1995. _Physical Review Letters 75(24), 4337-4341_. `research · paper · technique`. [DOI 10.1103/physrevlett.75.4337](https://doi.org/10.1103/physrevlett.75.4337)
+- **Dance of the Photons: From Einstein to Quantum Teleportation**. Zeilinger, Anton, 2010. _Farrar, Straus and Giroux_. `popular · popular-book · learning`. [link](https://archive.org/details/danceofphotonsfr0000zeil) · ISBN [9780374239664](https://openlibrary.org/isbn/9780374239664)
+- **New High-Intensity Source of Polarization-Entangled Photon Pairs**. Kwiat, Paul G.; et al., 1995. _Physical Review Letters 75(24), 4337-4341_. `research · paper · technique`. [DOI 10.1103/physrevlett.75.4337](https://doi.org/10.1103/physrevlett.75.4337)
 
 </details>
 

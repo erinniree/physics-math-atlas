@@ -8,7 +8,7 @@ _Also known as:_ geometry of curved spaces, metric geometry of manifolds
 |---|---|---|---|---|
 | theory | settled | ★★★★☆ | 1854 | Riemann, Bernhard; Ricci-Curbastro, Gregorio; Levi-Civita, Tullio; Nash, John |
 
-**Origin work:** ⚠️ [Uber die Hypothesen, welche der Geometrie zu Grunde liegen (On the Hypotheses which lie at the Bases of Geometry)](https://emis.univie.ac.at/classics/Riemann/WKCGeom.pdf) (Riemann, 1854)
+**Origin work:** [Uber die Hypothesen, welche der Geometrie zu Grunde liegen (On the Hypotheses which lie at the Bases of Geometry)](https://emis.univie.ac.at/classics/Riemann/WKCGeom.pdf) (Riemann, 1854)
 
 ## What it is
 
@@ -39,7 +39,7 @@ It generalised Gauss's surfaces and the non-Euclidean geometries into one framew
 
 ## MUST read/watch
 
-1. ⚠️ **Uber die Hypothesen, welche der Geometrie zu Grunde liegen (On the Hypotheses which lie at the Bases of Geometry)**. Riemann, Bernhard, 1854. _Habilitation lecture, Gottingen 1854; published Abh. Ges. Wiss. Gottingen 13 (1868); English trans. W. K. Clifford, Nature 8 (1873)_. `undergrad · historical-text · origin`. [link](https://emis.univie.ac.at/classics/Riemann/WKCGeom.pdf)
+1. **Uber die Hypothesen, welche der Geometrie zu Grunde liegen (On the Hypotheses which lie at the Bases of Geometry)**. Riemann, Bernhard, 1854. _Habilitation lecture, Gottingen 1854; published Abh. Ges. Wiss. Gottingen 13 (1868); English trans. W. K. Clifford, Nature 8 (1873)_. `undergrad · historical-text · origin`. [link](https://emis.univie.ac.at/classics/Riemann/WKCGeom.pdf)
    In one lecture with almost no formulas Riemann invented the idea of a space of any number of dimensions whose curvature can vary from point to point, and suggested that the geometry of physical space is a question for experiment. Sixty years later this became the mathematical stage of Einstein's general relativity.
 2. 🔒 **Riemannian Geometry**. do Carmo, Manfredo P., 1992. _Birkhauser (Portuguese original 1979)_. `grad · textbook · textbook`. [link](https://zbmath.org/52737) · ISBN [9780817634902](https://openlibrary.org/isbn/9780817634902)
    The standard first graduate text in Riemannian geometry: connections, geodesics, curvature, Jacobi fields and comparison theorems. Concise and widely used.
@@ -54,7 +54,7 @@ It generalised Gauss's surfaces and the non-Euclidean geometries into one framew
    Nash proved every abstract curved space can be realised as a surface inside some ordinary Euclidean space with distances preserved, so Riemann's abstract view and the 'surface in space' view are equivalent. Cited in his 2015 Abel Prize.
 3. ✅ **Visual Differential Geometry and Forms: A Mathematical Drama in Five Acts**. Needham, Tristan, 2021. _Princeton University Press_. `undergrad · textbook · learning`. [DOI 10.1515/9780691219899](https://doi.org/10.1515/9780691219899) · ISBN [9780691203706](https://openlibrary.org/isbn/9780691203706)
    Explains curvature, parallel transport, the Theorema Egregium, Gauss-Bonnet, Einstein's curved spacetime and differential forms through hundreds of geometric pictures instead of computations. The most intuitive route into differential geometry for a non-specialist willing to think hard.
-4. ⚠️ **A Comprehensive Introduction to Differential Geometry (5 volumes)**. Spivak, Michael, 1975. _Publish or Perish_. `grad · textbook · textbook`. [link](https://zbmath.org/3479702)
+4. **A Comprehensive Introduction to Differential Geometry (5 volumes)**. Spivak, Michael, 1975. _Publish or Perish_. `grad · textbook · textbook`. [link](https://zbmath.org/3479702)
    A leisurely five-volume course from manifolds to the classical theory of surfaces, including annotated translations of Gauss and Riemann. Famous for its wit and for explaining how the old and new languages of geometry connect.
 5. ✅ **The Princeton Companion to Mathematics**. Gowers, Timothy; Barrow-Green, June; Leader, Imre, 2008. _Princeton University Press_. `undergrad · encyclopedia · survey`. [link](https://zbmath.org/5356592) · [DOI 10.1515/9781400830398](https://doi.org/10.1515/9781400830398) · ISBN [9780691118802](https://openlibrary.org/isbn/9780691118802)
    A one-volume encyclopedia of modern mathematics by leading mathematicians, with clear articles on geometry, topology, manifolds, knots, Ricci flow and their history. The best single map of the whole subject for a serious amateur.

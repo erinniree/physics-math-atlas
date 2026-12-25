@@ -38,7 +38,7 @@ It explains viscosity, heat conduction and the approach to equilibrium, and is s
 
 ## SHOULD read/watch
 
-1. ⚠️ **Statistical Mechanics**. Huang, Kerson, 1963. _Wiley (2nd ed. 1987)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL1855408W) · ISBN [9780471859130](https://openlibrary.org/isbn/9780471859130)
+1. **Statistical Mechanics**. Huang, Kerson, 1963. _Wiley (2nd ed. 1987)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL1855408W) · ISBN [9780471859130](https://openlibrary.org/isbn/9780471859130)
    Classic graduate text with strong treatment of kinetic theory, the Boltzmann equation and quantum statistical mechanics.
 2. **Statistical Physics of Particles**. Kardar, Mehran, 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL8332705W) · ISBN [9780511815898](https://openlibrary.org/isbn/9780511815898)
    Compact MIT graduate course book: thermodynamics, probability, kinetic theory with the H-theorem, ensembles and quantum gases.

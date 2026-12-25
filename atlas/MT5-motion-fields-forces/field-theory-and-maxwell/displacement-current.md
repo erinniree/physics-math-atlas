@@ -31,7 +31,7 @@ This one addition is what lets electric and magnetic fields keep regenerating ea
 
 1. ✅ **On Physical Lines of Force (Parts I-IV)**. Maxwell, James Clerk, 1861. _Philosophical Magazine_. `research · paper · origin`. [DOI 10.1080/14786446108643033](https://doi.org/10.1080/14786446108643033)
    Maxwell's mechanical model of the ether as spinning vortices and idle wheels; along the way he invents the displacement current and first notices that the waves of his model move at the speed of light.
-2. ⚠️ **Introduction to Electrodynamics (4th ed.)**. Griffiths, David J., 2017. _Cambridge University Press (earlier Pearson)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL1999763W) · ISBN [9780321856562](https://openlibrary.org/isbn/9780321856562)
+2. **Introduction to Electrodynamics (4th ed.)**. Griffiths, David J., 2017. _Cambridge University Press (earlier Pearson)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL1999763W) · ISBN [9780321856562](https://openlibrary.org/isbn/9780321856562)
    The most popular undergraduate electromagnetism textbook, famous for its clear, friendly explanations from vector calculus to radiation and relativity. The best first serious book.
 
 ## SHOULD read/watch

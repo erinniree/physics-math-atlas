@@ -91,9 +91,9 @@ It recast quantum mechanics as a theory of what can and cannot be done with info
    The Holevo bound: n qubits can carry at most n classical bits of retrievable information, despite needing exponentially many numbers to describe. A founding result of quantum information theory.
 2. ✅ **Communication via one- and two-particle operators on Einstein-Podolsky-Rosen states**. Bennett, Charles H.; Wiesner, Stephen J., 1992. _Physical Review Letters 69(20), 2881-2884_. `research · paper · origin`. [DOI 10.1103/physrevlett.69.2881](https://doi.org/10.1103/physrevlett.69.2881)
    Superdense coding: with shared entanglement, sending one qubit can carry two classical bits, the mirror image of teleportation.
-3. ⚠️ **Quantum Information Theory (2nd ed.)**. Wilde, Mark M., 2017. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an:1379.81005) · ISBN [9781107176164](https://openlibrary.org/isbn/9781107176164)
+3. **Quantum Information Theory (2nd ed.)**. Wilde, Mark M., 2017. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an:1379.81005) · ISBN [9781107176164](https://openlibrary.org/isbn/9781107176164)
    Comprehensive textbook on quantum Shannon theory: how much classical and quantum information can be sent through noisy quantum channels.
-4. ⚠️ **The Theory of Quantum Information**. Watrous, John, 2018. _Cambridge University Press_. `research · textbook · textbook`. [link](https://zbmath.org/?q=an:1393.81004) · ISBN [9781107180567](https://openlibrary.org/isbn/9781107180567)
+4. **The Theory of Quantum Information**. Watrous, John, 2018. _Cambridge University Press_. `research · textbook · textbook`. [link](https://zbmath.org/?q=an:1393.81004) · ISBN [9781107180567](https://openlibrary.org/isbn/9781107180567)
    Rigorous mathematical treatment of quantum states, channels, measurements and entropies.
 5. ✅ **Quantum Entanglement and Information**. Bub, Jeffrey, 2023. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/qt-entangle/)
    Readable overview of entanglement and how quantum information theory has reshaped thinking about it.
@@ -101,9 +101,9 @@ It recast quantum mechanics as a theory of what can and cannot be done with info
    Prize 'for experiments with entangled photons, establishing the violation of Bell inequalities and pioneering quantum information science'. The popular and scientific background documents are an excellent map of the whole story from EPR to quantum technology.
 7. **Beyond Weird**. Ball, Philip, 2018. _Bodley Head / University of Chicago Press_. `popular · popular-book · learning`
    Science writer's clear account of what quantum mechanics really says, emphasising information and contextuality over popular myths.
-8. ⚠️ **Understanding Quantum Information and Computation (Basics of Quantum Information and following courses)**. Watrous, John, 2023. _IBM Quantum Learning / Qiskit YouTube_. `undergrad · course · learning`. [link](https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information)
+8. **Understanding Quantum Information and Computation (Basics of Quantum Information and following courses)**. Watrous, John, 2023. _IBM Quantum Learning / Qiskit YouTube_. `undergrad · course · learning`. [link](https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information)
    Free video course by a leading theorist: single and multiple systems, circuits, entanglement in action (teleportation, superdense coding, CHSH game), then algorithms and error correction.
-9. ⚠️ **The Black Hole War: My Battle with Stephen Hawking to Make the World Safe for Quantum Mechanics**. Susskind, Leonard, 2008. _Little, Brown_. `popular · popular-book · learning`. [link](https://archive.org/details/blackholewarmyba0000suss) · ISBN [9780316016407](https://openlibrary.org/isbn/9780316016407)
+9. **The Black Hole War: My Battle with Stephen Hawking to Make the World Safe for Quantum Mechanics**. Susskind, Leonard, 2008. _Little, Brown_. `popular · popular-book · learning`. [link](https://archive.org/details/blackholewarmyba0000suss) · ISBN [9780316016407](https://openlibrary.org/isbn/9780316016407)
    Susskind's account of the information paradox, black-hole entropy and holography, the background to ER=EPR.
 10. ✅ **Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms on a Quantum Computer**. Shor, Peter W., 1997. _SIAM Journal on Computing_. `research · paper · origin`. [DOI 10.1137/s0097539795293172](https://doi.org/10.1137/s0097539795293172) · [arXiv:quant-ph/9508027](https://arxiv.org/abs/quant-ph/9508027)
    Shows a quantum computer could factor large numbers quickly, which would break RSA encryption. It turned quantum computing from a curiosity into a major field (conference version 1994; Nevanlinna Prize 1998).
@@ -111,7 +111,7 @@ It recast quantum mechanics as a theory of what can and cannot be done with info
    BB84: two parties share a secret key by sending single photons in randomly chosen polarisation bases; any eavesdropper unavoidably disturbs them and is detected. The first quantum cryptography protocol and today's commercial standard.
 12. ✅ **Experimental quantum teleportation**. Bouwmeester, Dik; Pan, Jian-Wei; Mattle, Klaus et al., 1997. _Nature_. `grad · paper · experiment`. [DOI 10.1038/37539](https://doi.org/10.1038/37539) · [arXiv:1901.11004](https://arxiv.org/abs/1901.11004)
    First demonstration of teleporting the polarisation state of a photon, by Zeilinger's group in Innsbruck (cited for the 2022 Nobel Prize).
-13. ⚠️ **Quantum Theory: Concepts and Methods**. Peres, Asher, 1993. _Kluwer Academic_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an:0820.00011)
+13. **Quantum Theory: Concepts and Methods**. Peres, Asher, 1993. _Kluwer Academic_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an:0820.00011)
    A foundations-oriented textbook by a co-inventor of teleportation; the best single text on Bell, Kochen-Specker and measurement as operational tools.
 14. ✅ **Demonstration of a Fundamental Quantum Logic Gate**. Monroe, C.; Meekhof, D. M.; King, B. E. et al., 1995. _Physical Review Letters 75(25), 4714-4717_. `research · paper · experiment`. [DOI 10.1103/physrevlett.75.4714](https://doi.org/10.1103/physrevlett.75.4714)
    Wineland's group realises the first two-qubit quantum logic gate with a trapped ion, months after the Cirac-Zoller proposal (part of the 2012 Nobel work).
@@ -124,9 +124,9 @@ It recast quantum mechanics as a theory of what can and cannot be done with info
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- ⚠️ **Dance of the Photons: From Einstein to Quantum Teleportation**. Zeilinger, Anton, 2010. _Farrar, Straus and Giroux_. `popular · popular-book · learning`. [link](https://archive.org/details/danceofphotonsfr0000zeil) · ISBN [9780374239664](https://openlibrary.org/isbn/9780374239664)
+- **Dance of the Photons: From Einstein to Quantum Teleportation**. Zeilinger, Anton, 2010. _Farrar, Straus and Giroux_. `popular · popular-book · learning`. [link](https://archive.org/details/danceofphotonsfr0000zeil) · ISBN [9780374239664](https://openlibrary.org/isbn/9780374239664)
 - 🔗 **Looking Glass Universe (YouTube channel)**. Yoganathan, Mithuna, 2014. _YouTube_. `popular · video · learning`. [link](https://www.youtube.com/@LookingGlassUniverse)
-- ⚠️ **Informational derivation of quantum theory**. Chiribella, Giulio; D'Ariano, Giacomo Mauro; Perinotti, Paolo, 2011. _Physical Review A 84, 012311_. `research · paper · milestone`. [DOI 10.1103/physreva.84.012311](https://doi.org/10.1103/physreva.84.012311)
+- **Informational derivation of quantum theory**. Chiribella, Giulio; D'Ariano, Giacomo Mauro; Perinotti, Paolo, 2011. _Physical Review A 84, 012311_. `research · paper · milestone`. [DOI 10.1103/physreva.84.012311](https://doi.org/10.1103/physreva.84.012311)
 
 </details>
 

@@ -40,7 +40,7 @@ Riemann's 1857 idea turned algebraic functions into geometry and topology, intro
 
 ## SHOULD read/watch
 
-1. ⚠️ **Principles of Algebraic Geometry**. Griffiths, Phillip; Harris, Joseph, 1978. _Wiley (Wiley Classics Library reprint 1994)_. `grad · textbook · textbook`. [link](https://search.worldcat.org/oclc/3843444) · ISBN [9780471050599](https://openlibrary.org/isbn/9780471050599)
+1. **Principles of Algebraic Geometry**. Griffiths, Phillip; Harris, Joseph, 1978. _Wiley (Wiley Classics Library reprint 1994)_. `grad · textbook · textbook`. [link](https://search.worldcat.org/oclc/3843444) · ISBN [9780471050599](https://openlibrary.org/isbn/9780471050599)
    The complex-analytic approach to algebraic geometry: Kähler manifolds, Hodge theory, Riemann surfaces and Jacobians, algebraic surfaces, residues. The standard reference for the transcendental side of the subject.
 2. **Riemann Surfaces**. Donaldson, Simon, 2011. _Oxford University Press (Oxford Graduate Texts in Mathematics 22)_. `grad · textbook · textbook`
    A Fields medallist's concise modern course on Riemann surfaces, emphasising analysis and the uniformisation theorem.

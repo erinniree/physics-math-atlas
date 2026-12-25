@@ -64,7 +64,7 @@ Random processes are how probability models change: from the diffusion of molecu
    Einstein explains the jittering of pollen grains (Brownian motion) as kicks from invisible molecules and predicts how far they drift, linking diffusion to random walks. Perrin's experiments confirming it convinced the world that atoms exist.
 6. ✅ **Stochastic climate models Part I. Theory**. Hasselmann, K., 1976. _Tellus_. `research · paper · origin`. [DOI 10.1111/j.2153-3490.1976.tb00696.x](https://doi.org/10.1111/j.2153-3490.1976.tb00696.x)
    Hasselmann showed how fast random weather drives slow climate changes, and how to separate human fingerprints from natural noise.
-7. ⚠️ **An Introduction to Probability Theory and Its Applications, Vol. 1**. Feller, William, 1950. _Wiley_. `undergrad · textbook · textbook`. [link](https://archive.org/details/introductiontopr0001fell_edi2) · ISBN [9780471257097](https://openlibrary.org/isbn/9780471257097)
+7. **An Introduction to Probability Theory and Its Applications, Vol. 1**. Feller, William, 1950. _Wiley_. `undergrad · textbook · textbook`. [link](https://archive.org/details/introductiontopr0001fell_edi2) · ISBN [9780471257097](https://openlibrary.org/isbn/9780471257097)
    The classic that made probability a mainstream mathematical subject, rich in random walks and surprising examples.
 8. ✅ **6.041 Probabilistic Systems Analysis and Applied Probability (Fall 2010)**. Tsitsiklis, John, 2010. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/)
    John Tsitsiklis's clear video lectures on probability, random processes and inference, following the Bertsekas-Tsitsiklis textbook.

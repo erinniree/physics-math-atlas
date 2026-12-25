@@ -64,7 +64,7 @@ Laser cooling (Nobel 1997: Chu, Cohen-Tannoudji, Phillips) opened a new temperat
    Explains, with simple pictures, how light pushes atoms and why Sisyphus and sub-recoil cooling work.
 8. **Atom-Photon Interactions: Basic Processes and Applications**. Cohen-Tannoudji, Claude; Dupont-Roc, Jacques; Grynberg, Gilbert, 1992. _Wiley_. `grad · textbook · textbook`
    The advanced theory of how atoms absorb, emit and scatter light, including the dressed-atom picture used in laser cooling.
-9. ⚠️ **The Nobel Prize in Physics 1997: Popular information (laser cooling and trapping)**. Royal Swedish Academy of Sciences, 1997. _NobelPrize.org_. `popular · popular-book · learning`. [link](https://www.nobelprize.org/prizes/physics/1997/summary/)
+9. **The Nobel Prize in Physics 1997: Popular information (laser cooling and trapping)**. Royal Swedish Academy of Sciences, 1997. _NobelPrize.org_. `popular · popular-book · learning`. [link](https://www.nobelprize.org/prizes/physics/1997/summary/)
    Short non-technical explanation of how laser light cools and traps atoms.
 10. ✅ **8.422 Atomic and Optical Physics II (Spring 2013)**. Ketterle, Wolfgang, 2013. _MIT OpenCourseWare_. `grad · course · learning`. [link](https://ocw.mit.edu/courses/8-422-atomic-and-optical-physics-ii-spring-2013/)
    Free follow-on course: light forces, laser cooling, cold atoms and quantum optics.

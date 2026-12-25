@@ -95,10 +95,10 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
 | 1 | ✅ [But what is quantum computing? (Grover's Algorithm)](https://www.3blue1brown.com/lessons/grover) — Sanderson | 2025 | intro | video | [Quantum computing](quantum-computation.md), [Grover's search algorithm](grover-algorithm.md) |
-| 2 | ⚠️ [Quantum Computing in the NISQ era and beyond](https://doi.org/10.22331/q-2018-08-06-79) — Preskill | 2018 | undergrad | paper | [Quantum supremacy and advantage experiments](quantum-advantage-experiments.md) |
+| 2 | [Quantum Computing in the NISQ era and beyond](https://doi.org/10.22331/q-2018-08-06-79) — Preskill | 2018 | undergrad | paper | [Quantum supremacy and advantage experiments](quantum-advantage-experiments.md) |
 | 3 | ✅ [Experimental quantum teleportation](https://doi.org/10.1038/37539) — Bouwmeester et al. | 1997 | grad | paper | [Quantum teleportation and superdense coding](quantum-teleportation.md) |
 | 4 | ⚠️ [Lecture Notes for Physics 219/Computer Science 219: Quantum Computation](https://www.preskill.caltech.edu/ph219/) — Preskill | 1998 | grad | lecture-notes | [Quantum information theory](quantum-information.md) |
-| 5 | ⚠️ [The Physical Implementation of Quantum Computation](https://arxiv.org/abs/quant-ph/0002077) — DiVincenzo | 2000 | grad | paper | [Physical qubit platforms](physical-qubits.md) |
+| 5 | [The Physical Implementation of Quantum Computation](https://arxiv.org/abs/quant-ph/0002077) — DiVincenzo | 2000 | grad | paper | [Physical qubit platforms](physical-qubits.md) |
 | 6 | ✅ [Quantum Computation and Quantum Information (10th Anniversary Edition)](https://doi.org/10.1017/CBO9780511976667) — Nielsen and Chuang | 2010 | grad | textbook | [Quantum information theory](quantum-information.md), [No-cloning theorem](no-cloning-theorem.md), [Quantum computing](quantum-computation.md) |
 | 7 | ✅ [Quantum cryptography: Public key distribution and coin tossing](https://doi.org/10.1016/j.tcs.2014.05.025) — Bennett and Brassard | 2014 | grad | paper | [Quantum key distribution (quantum cryptography)](quantum-key-distribution.md) |
 | 8 | ✅ [A single quantum cannot be cloned](https://doi.org/10.1038/299802a0) — Wootters and Zurek | 1982 | research | paper | [No-cloning theorem](no-cloning-theorem.md) |
@@ -113,8 +113,8 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 17 | ✅ [Scheme for reducing decoherence in quantum computer memory](https://doi.org/10.1103/PhysRevA.52.R2493) — Shor | 1995 | research | paper | [Quantum error correction and fault tolerance](quantum-error-correction.md) |
 | 18 | ✅ [A fast quantum mechanical algorithm for database search](https://doi.org/10.1145/237814.237866) — Grover | 1996 | research | paper | [Grover's search algorithm](grover-algorithm.md) |
 | 19 | ✅ [Fault-tolerant quantum computation by anyons](https://doi.org/10.1016/S0003-4916%2802%2900018-0) — Kitaev | 2003 | research | paper | [Quantum error correction and fault tolerance](quantum-error-correction.md) |
-| 20 | ⚠️ [Quantum supremacy using a programmable superconducting processor](https://doi.org/10.1038/s41586-019-1666-5) — Arute and al. | 2019 | research | paper | [Quantum supremacy and advantage experiments](quantum-advantage-experiments.md) |
-| 21 | ⚠️ [Quantum error correction below the surface code threshold](https://doi.org/10.1038/s41586-024-08449-y) — Collaborators | 2025 | research | paper | [Quantum error correction and fault tolerance](quantum-error-correction.md) |
+| 20 | [Quantum supremacy using a programmable superconducting processor](https://doi.org/10.1038/s41586-019-1666-5) — Arute and al. | 2019 | research | paper | [Quantum supremacy and advantage experiments](quantum-advantage-experiments.md) |
+| 21 | [Quantum error correction below the surface code threshold](https://doi.org/10.1038/s41586-024-08449-y) — Collaborators | 2025 | research | paper | [Quantum error correction and fault tolerance](quantum-error-correction.md) |
 
 ## Concepts
 

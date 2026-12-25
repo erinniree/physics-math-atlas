@@ -62,7 +62,7 @@ This unified optics with electricity and magnetism and gave the whole of modern 
    Maxwell's complete set of field equations, derived without mechanical models; shows that electric and magnetic disturbances travel as waves at the measured speed of light, so light itself is an electromagnetic wave.
 2. ✅ **Electric Waves: Being Researches on the Propagation of Electric Action with Finite Velocity through Space**. Hertz, Heinrich, 1893. _Macmillan, London (transl. D. E. Jones)_. `research · book · origin`. [link](https://archive.org/details/electricwavesbe00hertgoog)
    Hertz's collected papers (1887-1892) proving Maxwell right: sparks generate electromagnetic waves that reflect, refract and polarise like light, at the speed of light; the birth of radio.
-3. ⚠️ **Introduction to Electrodynamics (4th ed.)**. Griffiths, David J., 2017. _Cambridge University Press (earlier Pearson)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL1999763W) · ISBN [9780321856562](https://openlibrary.org/isbn/9780321856562)
+3. **Introduction to Electrodynamics (4th ed.)**. Griffiths, David J., 2017. _Cambridge University Press (earlier Pearson)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL1999763W) · ISBN [9780321856562](https://openlibrary.org/isbn/9780321856562)
    The most popular undergraduate electromagnetism textbook, famous for its clear, friendly explanations from vector calculus to radiation and relativity. The best first serious book.
 
 ## SHOULD read/watch
@@ -75,7 +75,7 @@ This unified optics with electricity and magnetism and gave the whole of modern 
    Electromagnetism from vector calculus to Maxwell's equations, plus elasticity, fluids and the principle of least action. Includes Feynman's celebrated lecture on least action.
 4. 🔗 **8.02 Physics II: Electricity and Magnetism (Walter Lewin video lectures, recorded 2002)**. Lewin, Walter, 2007. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/8-02-physics-ii-electricity-and-magnetism-spring-2007/)
    MIT's first-year electricity and magnetism course; Lewin's 36 lectures (also at videolectures.net) are famous for spectacular demonstrations.
-5. ⚠️ **Faraday, Maxwell, and the Electromagnetic Field: How Two Men Revolutionized Physics**. Forbes, Nancy; Mahon, Basil, 2014. _Prometheus Books_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL19709660W) · ISBN [9781616149420](https://openlibrary.org/isbn/9781616149420)
+5. **Faraday, Maxwell, and the Electromagnetic Field: How Two Men Revolutionized Physics**. Forbes, Nancy; Mahon, Basil, 2014. _Prometheus Books_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL19709660W) · ISBN [9781616149420](https://openlibrary.org/isbn/9781616149420)
    The best popular account of how Faraday's experiments and Maxwell's mathematics created the field concept and the theory of light.
 6. ✅ **But why would light 'slow down'? (Optics puzzles 3)**. Sanderson, Grant, 2023. _3Blue1Brown (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=KTzGBJPuJwM)
    Animated explanation, based on Feynman's lecture, of how wiggling charges in glass make light seem to slow down and why the amount depends on colour; part of a series on optics puzzles.
@@ -87,7 +87,7 @@ This unified optics with electricity and magnetism and gave the whole of modern 
    The standard graduate textbook ('Jackson') since 1962: rigorous treatment of boundary-value problems, radiation, scattering, relativity and self-force. Demanding but definitive.
 10. **The Classical Theory of Fields (Course of Theoretical Physics vol. 2, 4th ed.)**. Landau, Lev D.; Lifshitz, Evgeny M., 1975. _Pergamon / Butterworth-Heinemann_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL15017288W) · ISBN [9780750627689](https://openlibrary.org/isbn/9780750627689)
    Relativity, electromagnetic fields and radiation, and general relativity in one tight volume; still a standard reference for field theory and gravitation.
-11. ⚠️ **Optics (5th ed.)**. Hecht, Eugene, 2017. _Pearson_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL29783W) · ISBN [9780201028355](https://openlibrary.org/isbn/9780201028355)
+11. **Optics (5th ed.)**. Hecht, Eugene, 2017. _Pearson_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL29783W) · ISBN [9780201028355](https://openlibrary.org/isbn/9780201028355)
    The standard undergraduate optics textbook: rays, lenses, waves, interference, diffraction, polarisation and lasers, richly illustrated with history.
 12. **A History of the Theories of Aether and Electricity**. Whittaker, Edmund T., 1910. _Longmans, Green (enlarged 2 vols. 1951-1953)_. `grad · book · survey`. [link](https://openlibrary.org/works/OL1317804W)
    The classic, detailed history of electricity, magnetism and optics from Descartes to the electron and relativity; still the standard reference (its later volume's treatment of Einstein is famously controversial).
@@ -106,7 +106,7 @@ This unified optics with electricity and magnetism and gave the whole of modern 
 - ✅ **8.03 Physics III: Vibrations and Waves (Fall 2004), video lectures**. Lewin, Walter, 2004. _MIT OpenCourseWare (archived at the Internet Archive)_. `intro · video · learning`. [link](https://archive.org/details/MIT8.03F04)
 - ✅ **6.013 Electromagnetics and Applications**. MIT EECS, 2009. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/6-013-electromagnetics-and-applications-spring-2009/)
 - ✅ **8.07 Electromagnetism II (Fall 2012)**. Liu, Hong, 2012. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-07-electromagnetism-ii-fall-2012/)
-- ⚠️ **Electromagnetic Theory**. Stratton, Julius Adams, 1941. _McGraw-Hill_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL10446190W)
+- **Electromagnetic Theory**. Stratton, Julius Adams, 1941. _McGraw-Hill_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL10446190W)
 
 </details>
 

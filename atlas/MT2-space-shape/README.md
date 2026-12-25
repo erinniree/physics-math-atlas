@@ -55,10 +55,10 @@ flowchart TD
   style x_MT3_change_continuity fill:#f6f6f6,stroke:#d62728,stroke-dasharray:4 3
   x_MT8_spacetime_cosmos(["Spacetime and the cosmos"])
   style x_MT8_spacetime_cosmos fill:#f6f6f6,stroke:#bcbd22,stroke-dasharray:4 3
-  x_MT9_big_picture(["The big picture unifications, open prob…"])
-  style x_MT9_big_picture fill:#f6f6f6,stroke:#7f7f7f,stroke-dasharray:4 3
   x_MT0_origins(["Origins ancient to early-modern"])
   style x_MT0_origins fill:#f6f6f6,stroke:#8c6d31,stroke-dasharray:4 3
+  x_MT9_big_picture(["The big picture unifications, open prob…"])
+  style x_MT9_big_picture fill:#f6f6f6,stroke:#7f7f7f,stroke-dasharray:4 3
   x_MT7_quantum_world(["The quantum world"])
   style x_MT7_quantum_world fill:#f6f6f6,stroke:#17becf,stroke-dasharray:4 3
   x_MT1_number_structure_proof -.->|16| t_classical_algebraic_geometry
@@ -123,8 +123,8 @@ flowchart TD
 | [Number, structure and proof](../MT1-number-structure-proof/README.md) | 42 | 23 |
 | [Change and continuity](../MT3-change-continuity/README.md) | 23 | 6 |
 | [Spacetime and the cosmos](../MT8-spacetime-cosmos/README.md) | 6 | 21 |
-| [The big picture: unifications, open problems and method](../MT9-big-picture/README.md) | 5 | 13 |
 | [Origins: ancient to early-modern](../MT0-origins/README.md) | 9 | 9 |
+| [The big picture: unifications, open problems and method](../MT9-big-picture/README.md) | 5 | 13 |
 | [The quantum world](../MT7-quantum-world/README.md) | 5 | 9 |
 | [Energy, heat and many bodies](../MT6-energy-heat-many-bodies/README.md) | 1 | 10 |
 | [Motion, fields and forces (classical physics)](../MT5-motion-fields-forces/README.md) | 5 | 6 |

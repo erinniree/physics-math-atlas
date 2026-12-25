@@ -96,7 +96,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
 | 1 | ✅ [Disquisitiones generales circa superficies curvas (General Investigations of Curved Surfaces)](https://www.gutenberg.org/ebooks/36856) — Gauss | 1827 | undergrad | historical-text | [Gauss's Theorema Egregium](theorema-egregium.md) |
-| 2 | ⚠️ [Uber die Hypothesen, welche der Geometrie zu Grunde liegen (On the Hypotheses which lie at the Bases of Geometry)](https://emis.univie.ac.at/classics/Riemann/WKCGeom.pdf) — Riemann | 1854 | undergrad | historical-text | [Manifolds](manifolds.md) |
+| 2 | [Uber die Hypothesen, welche der Geometrie zu Grunde liegen (On the Hypotheses which lie at the Bases of Geometry)](https://emis.univie.ac.at/classics/Riemann/WKCGeom.pdf) — Riemann | 1854 | undergrad | historical-text | [Manifolds](manifolds.md) |
 | 3 | ✅ [Topology from the Differentiable Viewpoint](https://zbmath.org/1950480) — Milnor | 1965 | undergrad | textbook | [Manifolds](manifolds.md) |
 | 4 | 🔒 [Differential Geometry of Curves and Surfaces](https://www.biblio.com/9780486806990) — do Carmo | 1976 | undergrad | textbook | [Differential geometry of curves and surfaces](differential-geometry.md), [Gauss-Bonnet theorem](gauss-bonnet-theorem.md) |
 | 5 | ✅ [Visual Differential Geometry and Forms: A Mathematical Drama in Five Acts](https://doi.org/10.1515/9780691219899) — Needham | 2021 | undergrad | textbook | [Differential geometry of curves and surfaces](differential-geometry.md), [Gauss's Theorema Egregium](theorema-egregium.md) |

@@ -37,9 +37,9 @@ Books by Smolin and Woit (2006) and Hossenfelder (2018) brought the debate to th
 
 ## SHOULD read/watch
 
-1. ⚠️ **Lost in Math: How Beauty Leads Physics Astray**. Hossenfelder, Sabine, 2018. _Basic Books_. `popular · popular-book · critique`. [link](https://www.hachettebookgroup.com/titles/sabine-hossenfelder/lost-in-math/9780465094264/) · ISBN [9780465094257](https://openlibrary.org/isbn/9780465094257)
+1. **Lost in Math: How Beauty Leads Physics Astray**. Hossenfelder, Sabine, 2018. _Basic Books_. `popular · popular-book · critique`. [link](https://www.hachettebookgroup.com/titles/sabine-hossenfelder/lost-in-math/9780465094264/) · ISBN [9780465094257](https://openlibrary.org/isbn/9780465094257)
    A critique arguing that particle theorists over-relied on beauty and naturalness (as in supersymmetry), which the LHC's null results have failed to support.
-2. ⚠️ **The Cosmic Landscape: String Theory and the Illusion of Intelligent Design**. Susskind, Leonard, 2005. _Little, Brown_. `popular · popular-book · learning`. [link](https://archive.org/details/cosmiclandscapes0000leon) · ISBN [9780739473115](https://openlibrary.org/isbn/9780739473115)
+2. **The Cosmic Landscape: String Theory and the Illusion of Intelligent Design**. Susskind, Leonard, 2005. _Little, Brown_. `popular · popular-book · learning`. [link](https://archive.org/details/cosmiclandscapes0000leon) · ISBN [9780739473115](https://openlibrary.org/isbn/9780739473115)
    Popular defence of the string landscape and anthropic reasoning.
 
 ---

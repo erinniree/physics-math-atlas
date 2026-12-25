@@ -41,7 +41,7 @@ Watts and Strogatz (1998) explained the "six degrees" phenomenon and found it in
    The founding review of network science from a statistical-physics viewpoint.
 3. **Networks: An Introduction**. Newman, M. E. J., 2010. _Oxford University Press_. `grad · textbook · textbook`
    Standard graduate textbook of network science: measures, models, and processes such as percolation and epidemics on networks.
-4. ⚠️ **Sync: The Emerging Science of Spontaneous Order**. Strogatz, Steven H., 2003. _Hyperion_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL3907582W) · ISBN [9780141007632](https://openlibrary.org/isbn/9780141007632)
+4. **Sync: The Emerging Science of Spontaneous Order**. Strogatz, Steven H., 2003. _Hyperion_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL3907582W) · ISBN [9780141007632](https://openlibrary.org/isbn/9780141007632)
    A popular book on how fireflies, neurons, pendulum clocks and power grids fall into step, and the mathematics behind it.
 5. **Linked: The New Science of Networks**. Barabasi, Albert-Laszlo, 2002. _Perseus_. `popular · popular-book · learning`
    Popular introduction to hubs, small worlds and why networks from the web to cells share structure.

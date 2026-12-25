@@ -53,7 +53,7 @@ Landauer's 1961 result tied computation to thermodynamics, explained Maxwell's d
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- ⚠️ **Reversing Entropy with Maxwell's Demon**. PBS Space Time (O'Dowd, Matt), 2018. _PBS Space Time_. `popular · video · learning`. [link](https://www.pbs.org/video/reversing-entropy-with-maxwells-demon-fpqnz3)
+- **Reversing Entropy with Maxwell's Demon**. PBS Space Time (O'Dowd, Matt), 2018. _PBS Space Time_. `popular · video · learning`. [link](https://www.pbs.org/video/reversing-entropy-with-maxwells-demon-fpqnz3)
 
 </details>
 

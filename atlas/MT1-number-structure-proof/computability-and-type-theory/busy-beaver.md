@@ -42,9 +42,9 @@ _Nothing listed yet._
    Explains the Busy Beaver game: the most steps a halting Turing machine with n states can take, a function that grows faster than any computable function.
 3. **Busy Beaver: The Hardest Game in Computer Science**. Quanta Magazine, 2025. _Quanta Magazine (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=rmx3FBPzDuk)
    Quanta's video on the collaborative, computer-verified determination of the fifth Busy Beaver number and what it says about the limits of computation.
-4. ⚠️ **With Fifth Busy Beaver, Researchers Approach Computation's Limits**. Brubaker, Ben, 2024. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/amateur-mathematicians-find-fifth-busy-beaver-turing-machine-20240702/)
+4. **With Fifth Busy Beaver, Researchers Approach Computation's Limits**. Brubaker, Ben, 2024. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/amateur-mathematicians-find-fifth-busy-beaver-turing-machine-20240702/)
    How an online team proved BB(5) = 47,176,870 and checked the proof in the Coq proof assistant.
-5. ⚠️ **The Busy Beaver Frontier**. Aaronson, Scott, 2020. _SIGACT News (author's PDF)_. `undergrad · survey · learning`. [link](https://www.scottaaronson.com/papers/bb.pdf)
+5. **The Busy Beaver Frontier**. Aaronson, Scott, 2020. _SIGACT News (author's PDF)_. `undergrad · survey · learning`. [link](https://www.scottaaronson.com/papers/bb.pdf)
    An accessible survey of what is known and conjectured about the Busy Beaver function and its links to unprovability.
 
 ---

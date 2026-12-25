@@ -33,7 +33,7 @@ _Also linked, but not yet in the atlas:_ `complex-numbers`
 
 1. ✅ **Ars Magna, or The Rules of Algebra**. Cardano, Gerolamo, 1545. _Nuremberg: Petreius (English tr. T. R. Witmer, MIT Press 1968; Dover 1993)_. `popular · historical-text · origin`. [link](https://openlibrary.org/works/OL784254W) · ISBN [9780486678115](https://openlibrary.org/isbn/9780486678115)
    Cardano published the general solutions of cubic equations (from del Ferro and Tartaglia) and quartic equations (from his student Ferrari); the first big advance on ancient algebra, and the place where square roots of negative numbers first forced their way in.
-2. ⚠️ **Galois' Theory of Algebraic Equations**. Tignol, Jean-Pierre, 1988. _World Scientific (2nd ed. 2016; first ed. Longman 1988)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL22321543W) · ISBN [9789812384904](https://openlibrary.org/isbn/9789812384904)
+2. **Galois' Theory of Algebraic Equations**. Tignol, Jean-Pierre, 1988. _World Scientific (2nd ed. 2016; first ed. Longman 1988)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL22321543W) · ISBN [9789812384904](https://openlibrary.org/isbn/9789812384904)
    Retells the history from Babylonian quadratics through Cardano, Lagrange and Abel to Galois, proving everything with the original ideas.
 
 ## SHOULD read/watch

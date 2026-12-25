@@ -97,11 +97,11 @@ QFT is the language of all of particle physics and much of condensed-matter phys
    A Nobel laureate's deep account of why quantum field theory is the inevitable result of combining quantum mechanics with relativity, starting from symmetry and particles rather than from fields; includes an excellent historical introduction.
 2. **Quantum Field Theory in a Nutshell**. Zee, Anthony, 2003. _Princeton University Press_. `grad · textbook · learning`. ISBN [9780691010199](https://openlibrary.org/isbn/9780691010199)
    A lively, idea-first tour of quantum field theory that favours physical insight over formal detail; the best first QFT book for many (second edition 2010).
-3. ⚠️ **Quantum Field Theory and the Standard Model**. Schwartz, Matthew D., 2014. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://www.cambridge.org/us/9781107034730) · ISBN [9781107034730](https://openlibrary.org/isbn/9781107034730)
+3. **Quantum Field Theory and the Standard Model**. Schwartz, Matthew D., 2014. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://www.cambridge.org/us/9781107034730) · ISBN [9781107034730](https://openlibrary.org/isbn/9781107034730)
    The modern successor to Peskin and Schroeder: QFT taught with the Standard Model and its experimental tests in view, up to the Higgs discovery, with a strong emphasis on effective field theory and physical intuition.
 4. ✅ **Quantum Field Theory**. Srednicki, Mark, 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://web.physics.ucsb.edu/~mark/qft.html) · ISBN [9780521864497](https://openlibrary.org/isbn/9780521864497)
    A clear modular graduate textbook built around path integrals; a free draft has long been on the author's web page.
-5. ⚠️ **Lectures of Sidney Coleman on Quantum Field Theory**. Coleman, Sidney; Chen, Bryan Gin-ge (ed.); Derbes, David (ed.), 2018. _World Scientific_. `grad · textbook · textbook`. [link](https://worldscientific.com/worldscibooks/10.1142/9371) · ISBN [9789814632539](https://openlibrary.org/isbn/9789814632539)
+5. **Lectures of Sidney Coleman on Quantum Field Theory**. Coleman, Sidney; Chen, Bryan Gin-ge (ed.); Derbes, David (ed.), 2018. _World Scientific_. `grad · textbook · textbook`. [link](https://worldscientific.com/worldscibooks/10.1142/9371) · ISBN [9789814632539](https://openlibrary.org/isbn/9789814632539)
    Sidney Coleman's legendary Harvard QFT course (1975-76), edited from video and notes; famous for its clarity and wit.
 6. ✅ **Space-Time Approach to Non-Relativistic Quantum Mechanics**. Feynman, R. P., 1948. _Reviews of Modern Physics 20(2), 367-387_. `research · paper · origin`. [DOI 10.1103/revmodphys.20.367](https://doi.org/10.1103/revmodphys.20.367)
    Feynman reformulates quantum mechanics as a 'sum over histories': a particle takes every possible path at once, each contributing a little wave, and the waves add up. The path integral became the main language of quantum field theory and statistical physics.
@@ -111,13 +111,13 @@ QFT is the language of all of particle physics and much of condensed-matter phys
    A Nobel laureate explains QCD, why most of the mass of ordinary matter is pure energy of quarks and gluons, and the hope of unifying the forces.
 9. ✅ **Quantum field theory and the Jones polynomial**. Witten, Edward, 1989. _Communications in Mathematical Physics 121_. `research · paper · origin`. [DOI 10.1007/bf01217730](https://doi.org/10.1007/bf01217730)
    Witten explained the Jones polynomial as an expectation value in a 3-dimensional quantum field theory (Chern-Simons theory), giving it a natural home and extending it to invariants of 3-manifolds. A landmark of physics feeding pure mathematics; Fields Medal 1990.
-10. ⚠️ **Inward Bound: Of Matter and Forces in the Physical World**. Pais, Abraham, 1986. _Oxford University Press_. `undergrad · survey · survey`. [link](https://archive.org/details/inwardboundofmat0000pais) · ISBN [9780198519713](https://openlibrary.org/isbn/9780198519713)
+10. **Inward Bound: Of Matter and Forces in the Physical World**. Pais, Abraham, 1986. _Oxford University Press_. `undergrad · survey · survey`. [link](https://archive.org/details/inwardboundofmat0000pais) · ISBN [9780198519713](https://openlibrary.org/isbn/9780198519713)
    A physicist-historian's detailed history of subatomic physics from radioactivity to the gauge theories of the 1980s.
 11. ✅ **Video Lectures on Quantum Field Theory**. Tong, David. _DAMTP, University of Cambridge_. `grad · video · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/qftvids.html)
    Recorded lectures that follow Tong's QFT notes page by page.
 12. ✅ **The Rise of the Standard Model: Particle Physics in the 1960s and 1970s**. Hoddeson, Lillian (ed.); Brown, Laurie (ed.); Riordan, Michael (ed.) et al., 1997. _Cambridge University Press_. `undergrad · book · survey`. [DOI 10.1017/cbo9780511471094](https://doi.org/10.1017/cbo9780511471094) · ISBN [9780521570824](https://openlibrary.org/isbn/9780521570824)
    First-hand accounts by the physicists who built the Standard Model, with historians' commentary.
-13. ⚠️ **The Infinity Puzzle: Quantum Field Theory and the Hunt for an Orderly Universe**. Close, Frank, 2011. _Basic Books / Oxford University Press_. `popular · popular-book · learning`. [link](https://archive.org/details/infinitypuzzlequ0000clos) · ISBN [9780465021444](https://openlibrary.org/isbn/9780465021444)
+13. **The Infinity Puzzle: Quantum Field Theory and the Hunt for an Orderly Universe**. Close, Frank, 2011. _Basic Books / Oxford University Press_. `popular · popular-book · learning`. [link](https://archive.org/details/infinitypuzzlequ0000clos) · ISBN [9780465021444](https://openlibrary.org/isbn/9780465021444)
    A gripping popular history of how infinities in quantum field theory were tamed, leading to the electroweak theory and the Higgs mechanism and the question of who deserved credit.
 14. **The Particle at the End of the Universe: How the Hunt for the Higgs Boson Leads Us to the Edge of a New World**. Carroll, Sean, 2012. _Dutton_. `popular · popular-book · learning`
    A clear popular account of what the Higgs field is, why it matters and how the LHC found the boson.
@@ -159,7 +159,7 @@ QFT is the language of all of particle physics and much of condensed-matter phys
 <details><summary>Also worth a look (COULD)</summary>
 
 - **Genius: The Life and Science of Richard Feynman**. Gleick, James, 1992. _Pantheon_. `popular · popular-book · survey`
-- ⚠️ **The Strangest Man: The Hidden Life of Paul Dirac, Quantum Genius**. Farmelo, Graham, 2009. _Faber and Faber_. `popular · popular-book · survey`. [link](https://archive.org/details/strangestmanhidd0000farm) · ISBN [9780465018277](https://openlibrary.org/isbn/9780465018277)
+- **The Strangest Man: The Hidden Life of Paul Dirac, Quantum Genius**. Farmelo, Graham, 2009. _Faber and Faber_. `popular · popular-book · survey`. [link](https://archive.org/details/strangestmanhidd0000farm) · ISBN [9780465018277](https://openlibrary.org/isbn/9780465018277)
 - 🔗 **Fermilab (YouTube channel, with Don Lincoln)**. Lincoln, Don, 2012. _Fermi National Accelerator Laboratory_. `popular · video · learning`. [link](https://www.youtube.com/@fermilab)
 - 🔗 **Kevin Zhou: physics handouts and textbook reviews**. Zhou, Kevin, 2020. _Author's website_. `undergrad · lecture-notes · learning`. [link](https://knzhou.github.io/)
 - **Quantum Electrodynamics (Course of Theoretical Physics, Vol. 4)**. Berestetskii, Vladimir B.; Lifshitz, Evgeny M.; Pitaevskii, Lev P., 1971. _Pergamon Press_. `grad · textbook · textbook`. ISBN [9780750633710](https://openlibrary.org/isbn/9780750633710)

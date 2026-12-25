@@ -40,14 +40,14 @@ Nonlinear optics lets us make laser light of almost any colour (green laser poin
 
 1. ✅ **Generation of Optical Harmonics**. Franken, P. A.; Hill, A. E.; Peters, C. W. et al., 1961. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.7.118](https://doi.org/10.1103/physrevlett.7.118)
    Red ruby-laser light passing through quartz produces a weak ultraviolet beam at exactly double the frequency: the birth of nonlinear optics, where intense light changes the material it travels through.
-2. ⚠️ **Nonlinear Optics (4th ed.)**. Boyd, Robert W., 2020. _Academic Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL4079855W)
+2. **Nonlinear Optics (4th ed.)**. Boyd, Robert W., 2020. _Academic Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL4079855W)
    The standard textbook of nonlinear optics: harmonic generation, frequency mixing, Kerr effects.
 
 ## SHOULD read/watch
 
 1. ✅ **Stimulated Optical Radiation in Ruby**. Maiman, Theodore H., 1960. _Nature_. `research · paper · origin`. [DOI 10.1038/187493a0](https://doi.org/10.1038/187493a0)
    Reports the first working laser: a flash-lamp-pumped ruby crystal emitting an intense red beam. It began the laser age that now runs from barcode readers to gravitational-wave detectors.
-2. ⚠️ **Fundamentals of Photonics (3rd ed.)**. Saleh, Bahaa E. A.; Teich, Malvin Carl, 2019. _Wiley_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL14943409W)
+2. **Fundamentals of Photonics (3rd ed.)**. Saleh, Bahaa E. A.; Teich, Malvin Carl, 2019. _Wiley_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL14943409W)
    The standard broad textbook of modern photonics: beams, fibres, lasers, semiconductors, nonlinear and quantum optics.
 3. **Lasers**. Siegman, Anthony E., 1986. _University Science Books_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL9215354W)
    The encyclopaedic engineering-physics reference on how lasers work: gain, resonators, beams, pulses.

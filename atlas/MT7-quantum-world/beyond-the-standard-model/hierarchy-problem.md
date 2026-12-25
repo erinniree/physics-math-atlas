@@ -37,9 +37,9 @@ Naturalness motivated supersymmetry, technicolor and extra dimensions and set th
 
 1. ✅ **Dynamics of spontaneous symmetry breaking in the Weinberg-Salam theory**. Susskind, Leonard, 1979. _Physical Review D_. `research · paper · origin`. [DOI 10.1103/physrevd.20.2619](https://doi.org/10.1103/physrevd.20.2619)
    Pointed out that a fundamental scalar like the Higgs is unstable against quantum corrections that want to push its mass up to the highest energy scale (the hierarchy or naturalness problem) and proposed 'technicolor' as a way out.
-2. ⚠️ **Quantum Field Theory and the Standard Model**. Schwartz, Matthew D., 2014. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://www.cambridge.org/us/9781107034730) · ISBN [9781107034730](https://openlibrary.org/isbn/9781107034730)
+2. **Quantum Field Theory and the Standard Model**. Schwartz, Matthew D., 2014. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://www.cambridge.org/us/9781107034730) · ISBN [9781107034730](https://openlibrary.org/isbn/9781107034730)
    The modern successor to Peskin and Schroeder: QFT taught with the Standard Model and its experimental tests in view, up to the Higgs discovery, with a strong emphasis on effective field theory and physical intuition.
-3. ⚠️ **Lost in Math: How Beauty Leads Physics Astray**. Hossenfelder, Sabine, 2018. _Basic Books_. `popular · popular-book · critique`. [link](https://www.hachettebookgroup.com/titles/sabine-hossenfelder/lost-in-math/9780465094264/) · ISBN [9780465094257](https://openlibrary.org/isbn/9780465094257)
+3. **Lost in Math: How Beauty Leads Physics Astray**. Hossenfelder, Sabine, 2018. _Basic Books_. `popular · popular-book · critique`. [link](https://www.hachettebookgroup.com/titles/sabine-hossenfelder/lost-in-math/9780465094264/) · ISBN [9780465094257](https://openlibrary.org/isbn/9780465094257)
    A critique arguing that particle theorists over-relied on beauty and naturalness (as in supersymmetry), which the LHC's null results have failed to support.
 
 ## SHOULD read/watch
@@ -52,7 +52,7 @@ Naturalness motivated supersymmetry, technicolor and extra dimensions and set th
    Showed that a single warped extra dimension can generate the huge ratio between the gravity scale and the weak scale.
 4. ✅ **A Supersymmetry Primer**. Martin, Stephen P., 1997. _arXiv (updated to v7, 2016)_. `grad · lecture-notes · survey`. [link](https://arxiv.org/abs/hep-ph/9709356) · [arXiv:hep-ph/9709356](https://arxiv.org/abs/hep-ph/9709356)
    The standard free introduction to supersymmetry and the minimal supersymmetric Standard Model, updated after the Higgs discovery.
-5. ⚠️ **Warped Passages: Unraveling the Mysteries of the Universe's Hidden Dimensions**. Randall, Lisa, 2005. _Ecco_. `popular · popular-book · learning`. [link](https://archive.org/details/warpedpassagesun00rand_1) · ISBN [9780060531089](https://openlibrary.org/isbn/9780060531089)
+5. **Warped Passages: Unraveling the Mysteries of the Universe's Hidden Dimensions**. Randall, Lisa, 2005. _Ecco_. `popular · popular-book · learning`. [link](https://archive.org/details/warpedpassagesun00rand_1) · ISBN [9780060531089](https://openlibrary.org/isbn/9780060531089)
    Particle physics and the idea of extra dimensions explained by one of the physicists who proposed warped extra dimensions.
 6. ⚠️ **Particle Fever**. Levinson, Mark (director), 2013. _documentary film_. `popular · video · learning`
    A documentary following physicists through the LHC start-up and the Higgs discovery, including the debate over what new physics would follow.

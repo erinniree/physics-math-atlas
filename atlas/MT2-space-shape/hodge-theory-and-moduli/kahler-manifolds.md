@@ -33,7 +33,7 @@ They are the meeting point of complex, Riemannian and symplectic geometry; Calab
 
 1. **Complex Geometry: An Introduction**. Huybrechts, Daniel, 2005. _Springer (Universitext)_. `grad · textbook · textbook`
    The standard first-year graduate introduction to complex manifolds: Kähler geometry, Hodge theory, the Kodaira embedding theorem and Hirzebruch-Riemann-Roch.
-2. ⚠️ **Principles of Algebraic Geometry**. Griffiths, Phillip; Harris, Joseph, 1978. _Wiley (Wiley Classics Library reprint 1994)_. `grad · textbook · textbook`. [link](https://search.worldcat.org/oclc/3843444) · ISBN [9780471050599](https://openlibrary.org/isbn/9780471050599)
+2. **Principles of Algebraic Geometry**. Griffiths, Phillip; Harris, Joseph, 1978. _Wiley (Wiley Classics Library reprint 1994)_. `grad · textbook · textbook`. [link](https://search.worldcat.org/oclc/3843444) · ISBN [9780471050599](https://openlibrary.org/isbn/9780471050599)
    The complex-analytic approach to algebraic geometry: Kähler manifolds, Hodge theory, Riemann surfaces and Jacobians, algebraic surfaces, residues. The standard reference for the transcendental side of the subject.
 
 ## SHOULD read/watch

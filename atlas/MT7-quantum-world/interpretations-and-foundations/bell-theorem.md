@@ -50,7 +50,7 @@ It turned the Einstein-Bohr debate into an experiment and showed that nature is 
    Bell's collected papers on foundations, including the original theorem, 'Bertlmann's socks', and sharp critiques of vague talk about measurement. Essential reading for anyone serious about foundations.
 2. ✅ **Bell's Theorem**. Myrvold, Wayne; Genovese, Marco; Shimony, Abner, 2024. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/bell-theorem/)
    Careful survey of the theorem, its assumptions (locality, settings independence), the experiments and their loopholes.
-3. ⚠️ **Bell nonlocality**. Brunner, Nicolas; Cavalcanti, Daniel; Pironio, Stefano et al., 2014. _Reviews of Modern Physics 86(2), 419-478_. `research · survey · survey`. [DOI 10.1103/revmodphys.86.419](https://doi.org/10.1103/revmodphys.86.419) · [arXiv:1303.2849](https://arxiv.org/abs/1303.2849)
+3. **Bell nonlocality**. Brunner, Nicolas; Cavalcanti, Daniel; Pironio, Stefano et al., 2014. _Reviews of Modern Physics 86(2), 419-478_. `research · survey · survey`. [DOI 10.1103/revmodphys.86.419](https://doi.org/10.1103/revmodphys.86.419) · [arXiv:1303.2849](https://arxiv.org/abs/1303.2849)
    Comprehensive modern review of Bell non-locality, its mathematics, experiments and uses such as device-independent cryptography.
 4. ✅ **Bell's theorem without inequalities**. Greenberger, Daniel M.; Horne, Michael A.; Shimony, Abner et al., 1990. _American Journal of Physics 58(12), 1131-1143_. `research · paper · milestone`. [DOI 10.1119/1.16243](https://doi.org/10.1119/1.16243)
    The GHZ argument: with three entangled particles, quantum mechanics contradicts local realism in a single run, not just statistically.
@@ -58,9 +58,9 @@ It turned the Einstein-Bohr debate into an experiment and showed that nature is 
    History of the fight over what quantum mechanics means, from Bohr and Einstein to Bell, Bohm and Everett, critical of the Copenhagen orthodoxy.
 6. ✅ **Quantum cryptography based on Bell's theorem**. Ekert, Artur K., 1991. _Physical Review Letters 67(6), 661-663_. `research · paper · origin`. [DOI 10.1103/physrevlett.67.661](https://doi.org/10.1103/physrevlett.67.661)
    E91: uses entangled pairs and a Bell test to distribute keys, tying the security of cryptography to the violation of Bell inequalities; the root of device-independent cryptography.
-7. ⚠️ **Quantum Theory: Concepts and Methods**. Peres, Asher, 1993. _Kluwer Academic_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an:0820.00011)
+7. **Quantum Theory: Concepts and Methods**. Peres, Asher, 1993. _Kluwer Academic_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an:0820.00011)
    A foundations-oriented textbook by a co-inventor of teleportation; the best single text on Bell, Kochen-Specker and measurement as operational tools.
-8. ⚠️ **Nonlocality for two particles without inequalities for almost all entangled states**. Hardy, Lucien, 1993. _Physical Review Letters 71(11), 1665-1668_. `research · paper · milestone`. [DOI 10.1103/physrevlett.71.1665](https://doi.org/10.1103/physrevlett.71.1665)
+8. **Nonlocality for two particles without inequalities for almost all entangled states**. Hardy, Lucien, 1993. _Physical Review Letters 71(11), 1665-1668_. `research · paper · milestone`. [DOI 10.1103/physrevlett.71.1665](https://doi.org/10.1103/physrevlett.71.1665)
    Hardy's paradox: a simple logical (not statistical) contradiction between quantum mechanics and local realism with just two particles.
 9. ✅ **Introduction to Quantum Mechanics (3rd ed.)**. Griffiths, David J.; Schroeter, Darrell F., 2018. _Cambridge University Press_. `undergrad · textbook · textbook`. [DOI 10.1017/9781316995433](https://doi.org/10.1017/9781316995433) · ISBN [9780131118928](https://openlibrary.org/isbn/9780131118928)
    The most widely used first course in quantum mechanics: clear, friendly, problem-driven, from the Schrödinger equation through spin, identical particles and approximation methods, ending with a short afterword on Bell and interpretation.

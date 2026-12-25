@@ -35,7 +35,7 @@ It is the crowning example of exact measurement of curved shapes in antiquity an
 
 ## SHOULD read/watch
 
-1. ⚠️ **The Archimedes Codex**. Netz, Reviel; Noel, William, 2007. _Weidenfeld & Nicolson / Da Capo_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL1886645W) · ISBN [9780297645474](https://openlibrary.org/isbn/9780297645474)
+1. **The Archimedes Codex**. Netz, Reviel; Noel, William, 2007. _Weidenfeld & Nicolson / Da Capo_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL1886645W) · ISBN [9780297645474](https://openlibrary.org/isbn/9780297645474)
    How a reused prayer-book revealed Archimedes' lost Method, in which he weighs slices of solids on an imaginary lever, an early use of indivisibles and infinity; also explains the floating-bodies and lever work.
 2. **A History of Greek Mathematics (2 vols)**. Heath, Thomas Little, 1921. _Clarendon Press, Oxford (Dover reprint 1981)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL1099251W) · ISBN [9780486240732](https://openlibrary.org/isbn/9780486240732)
    The classic two-volume survey of Greek mathematics from Thales to the late commentators, still the standard English reference for who proved what and how.

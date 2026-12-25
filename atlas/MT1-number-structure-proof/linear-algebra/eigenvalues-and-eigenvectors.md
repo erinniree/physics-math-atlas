@@ -40,7 +40,7 @@ They arose from Euler's and Lagrange's study of rotating bodies and vibrations a
 
 ## SHOULD read/watch
 
-1. ⚠️ **Matrix Analysis**. Horn, Roger A.; Johnson, Charles R., 1985. _Cambridge University Press (2nd ed. 2012)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL21367998W) · ISBN [9780521386326](https://openlibrary.org/isbn/9780521386326)
+1. **Matrix Analysis**. Horn, Roger A.; Johnson, Charles R., 1985. _Cambridge University Press (2nd ed. 2012)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL21367998W) · ISBN [9780521386326](https://openlibrary.org/isbn/9780521386326)
    The standard reference for the theory of matrices: canonical forms, eigenvalue inequalities, positive matrices and norms.
 2. **Matrix Computations**. Golub, Gene H.; Van Loan, Charles F., 1983. _Johns Hopkins University Press (4th ed. 2013)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL3261782W) · ISBN [9780801854132](https://openlibrary.org/isbn/9780801854132)
    The bible of numerical linear algebra: how computers actually solve linear systems, least squares and eigenvalue problems accurately and fast.

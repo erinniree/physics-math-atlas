@@ -31,14 +31,14 @@ Invented by Leray (1946) and developed by Cartan and Serre, sheaves became the b
 
 ## MUST read/watch
 
-1. ⚠️ **The Rising Sea: Foundations of Algebraic Geometry**. Vakil, Ravi, 2025. _Princeton University Press (free drafts online since 2010)_. `grad · textbook · textbook`. [link](https://press.princeton.edu/books/hardcover/9780691268668/the-rising-sea) · ISBN [9780691268668](https://openlibrary.org/isbn/9780691268668)
+1. **The Rising Sea: Foundations of Algebraic Geometry**. Vakil, Ravi, 2025. _Princeton University Press (free drafts online since 2010)_. `grad · textbook · textbook`. [link](https://press.princeton.edu/books/hardcover/9780691268668/the-rising-sea) · ISBN [9780691268668](https://openlibrary.org/isbn/9780691268668)
    The modern standard path into schemes, starting from category theory and sheaves and reaching cohomology, with many exercises and pictures. Its title quotes Grothendieck's image of a rising sea that dissolves hard problems.
 2. **L'anneau d'homologie d'une représentation**. Leray, Jean, 1946. _Comptes Rendus de l'Académie des Sciences 222, 1366-1368_. `research · paper · origin`
    Leray, working as a prisoner of war, introduces sheaves and spectral sequences to study how the topology of a space relates to that of a map, tools later adopted throughout geometry.
 
 ## SHOULD read/watch
 
-1. ⚠️ **Algebraic Geometry (Graduate Texts in Mathematics 52)**. Hartshorne, Robin, 1977. _Springer-Verlag_. `grad · textbook · textbook`. [link](https://link.springer.com/978-0-387-90244-9) · ISBN [9780387902449](https://openlibrary.org/isbn/9780387902449)
+1. **Algebraic Geometry (Graduate Texts in Mathematics 52)**. Hartshorne, Robin, 1977. _Springer-Verlag_. `grad · textbook · textbook`. [link](https://link.springer.com/978-0-387-90244-9) · ISBN [9780387902449](https://openlibrary.org/isbn/9780387902449)
    The classic graduate text that made Grothendieck's schemes and sheaf cohomology learnable, followed by curves and surfaces; its appendix outlines the Weil conjectures. Nearly every algebraic geometer of the last 45 years learned from it.
 2. ✅ **Faisceaux algébriques cohérents**. Serre, Jean-Pierre, 1955. _Annals of Mathematics 61, 197-278_. `research · paper · origin`. [DOI 10.2307/1969915](https://doi.org/10.2307/1969915)
    'FAC' brought sheaves and their cohomology from complex analysis into abstract algebraic geometry, giving a uniform algebraic tool for counting and comparing functions on varieties. It is the direct ancestor of Grothendieck's schemes.

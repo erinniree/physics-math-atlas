@@ -72,7 +72,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
 | 1 | 🔗 [Recherches sur les mouvements d'Uranus (and subsequent notes on the position of the new planet)](https://academie-sciences.fr/pdf/dossiers/ama/images/CR_LeVerrier_P38.pdf) — Le Verrier | 1846 | undergrad | paper | [Discovery of Neptune by calculation](discovery-of-neptune.md) |
-| 2 | ⚠️ [From Le Verrier's first works to the discovery of Neptune](https://comptes-rendus.academie-sciences.fr/physique/item/10.1016/j.crhy.2017.10.011.pdf) — Laskar | 2017 | undergrad | paper | [Discovery of Neptune by calculation](discovery-of-neptune.md) |
+| 2 | [From Le Verrier's first works to the discovery of Neptune](https://comptes-rendus.academie-sciences.fr/physique/item/10.1016/j.crhy.2017.10.011.pdf) — Laskar | 2017 | undergrad | paper | [Discovery of Neptune by calculation](discovery-of-neptune.md) |
 | 3 | [Mathematical Methods of Classical Mechanics](https://openlibrary.org/works/OL27378785W) — Arnold | 1978 | grad | textbook | [KAM theorem (Kolmogorov-Arnold-Moser)](kam-theorem.md) |
 | 4 | ✅ [Solar System Dynamics](https://doi.org/10.1017/cbo9781139174817) — Murray and Dermott | 1999 | grad | textbook | [Perturbation theory in celestial mechanics](celestial-perturbation-theory.md), [Orbital resonances and Kirkwood gaps](orbital-resonances.md) |
 | 5 | 🔗 [Traité de mécanique céleste (5 vols.)](https://lillonum.univ-lille.fr/s/lillonum/ark:/72505/bi6SV8) — Laplace | 1799 | research | historical-text | [Perturbation theory in celestial mechanics](celestial-perturbation-theory.md) |

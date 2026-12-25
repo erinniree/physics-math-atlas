@@ -35,12 +35,12 @@ CFT is the common language of critical points in phase transitions, the vibratin
 
 1. ✅ **Infinite conformal symmetry in two-dimensional quantum field theory**. Belavin, Alexander; Polyakov, Alexander; Zamolodchikov, Alexander, 1984. _Nuclear Physics B_. `research · paper · origin`. [link](https://doi.org/10.1016/0550-3213%2884%2990052-X) · [DOI 10.1016/0550-3213(84)90052-x](https://doi.org/10.1016/0550-3213%2884%2990052-x)
    Shows that in two dimensions, symmetry under angle-preserving maps is so powerful that whole quantum theories can be solved exactly. Founds modern conformal field theory, used for strings and for phase transitions.
-2. ⚠️ **Conformal Field Theory**. Di Francesco, Philippe; Mathieu, Pierre; Sénéchal, David, 1997. _Springer_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL3276255W) · ISBN [9780387947853](https://openlibrary.org/isbn/9780387947853)
+2. **Conformal Field Theory**. Di Francesco, Philippe; Mathieu, Pierre; Sénéchal, David, 1997. _Springer_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL3276255W) · ISBN [9780387947853](https://openlibrary.org/isbn/9780387947853)
    The 'yellow book', the standard comprehensive textbook of two-dimensional conformal field theory.
 
 ## SHOULD read/watch
 
-1. ⚠️ **Quantum geometry of bosonic strings**. Polyakov, Alexander, 1981. _Physics Letters B_. `research · paper · milestone`. [link](https://doi.org/10.1016/0370-2693%2881%2990743-7) · [DOI 10.1016/0370-2693(81)90743-7](https://doi.org/10.1016/0370-2693%2881%2990743-7)
+1. **Quantum geometry of bosonic strings**. Polyakov, Alexander, 1981. _Physics Letters B_. `research · paper · milestone`. [link](https://doi.org/10.1016/0370-2693%2881%2990743-7) · [DOI 10.1016/0370-2693(81)90743-7](https://doi.org/10.1016/0370-2693%2881%2990743-7)
    Reformulates string theory as a sum over all two-dimensional surfaces, explaining why the bosonic string needs 26 dimensions and making two-dimensional conformal field theory central.
 2. ✅ **Lectures on String Theory**. Tong, David, 2009. _University of Cambridge (DAMTP) / arXiv_. `grad · lecture-notes · learning`. [link](https://arxiv.org/abs/0908.0333) · [arXiv:0908.0333](https://arxiv.org/abs/0908.0333)
    Free, clear lecture notes on the bosonic string, conformal field theory and D-branes; the most popular first graduate introduction.

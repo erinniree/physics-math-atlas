@@ -72,7 +72,7 @@ Almost every law of physics is a PDE: Maxwell's equations, the Schrödinger equa
 
 ## SHOULD read/watch
 
-1. ⚠️ **Introduction to Partial Differential Equations**. Olver, Peter J., 2014. _Springer (Undergraduate Texts in Mathematics)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL26500425W) · ISBN [9783319347448](https://openlibrary.org/isbn/9783319347448)
+1. **Introduction to Partial Differential Equations**. Olver, Peter J., 2014. _Springer (Undergraduate Texts in Mathematics)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL26500425W) · ISBN [9783319347448](https://openlibrary.org/isbn/9783319347448)
    A modern undergraduate PDE text that combines classical analytical methods with numerical approximation and nonlinear waves.
 2. ✅ **Théorie analytique de la chaleur**. Fourier, Joseph, 1822. _Firmin Didot, Paris_. `undergrad · historical-text · origin`. [link](https://archive.org/details/thorieanalytiqu00fourgoog)
    Fourier derives the heat equation and solves it by writing any temperature profile as a sum of sines and cosines. The claim that 'arbitrary' functions have such expansions forced mathematicians to ask what a function, a limit and an integral really are, and launched Fourier analysis.
@@ -80,7 +80,7 @@ Almost every law of physics is a PDE: Maxwell's equations, the Schrödinger equa
    Hörmander's monumental treatise on the linear theory of PDE: distributions, Fourier analysis, pseudodifferential and Fourier integral operators, and microlocal analysis.
 4. ✅ **The Princeton Companion to Mathematics**. Gowers, Timothy; Barrow-Green, June; Leader, Imre, 2008. _Princeton University Press_. `undergrad · encyclopedia · survey`. [link](https://zbmath.org/5356592) · [DOI 10.1515/9781400830398](https://doi.org/10.1515/9781400830398) · ISBN [9780691118802](https://openlibrary.org/isbn/9780691118802)
    A one-volume encyclopedia of modern mathematics by leading mathematicians, with clear articles on geometry, topology, manifolds, knots, Ricci flow and their history. The best single map of the whole subject for a serious amateur.
-5. ⚠️ **The Millennium Problems: The Seven Greatest Unsolved Mathematical Puzzles of Our Time**. Devlin, Keith, 2002. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/millenniumproble0000devl_y0h3) · ISBN [9780465017294](https://openlibrary.org/isbn/9780465017294)
+5. **The Millennium Problems: The Seven Greatest Unsolved Mathematical Puzzles of Our Time**. Devlin, Keith, 2002. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/millenniumproble0000devl_y0h3) · ISBN [9780465017294](https://openlibrary.org/isbn/9780465017294)
    Plain-language chapters on each Clay Millennium problem, including the Navier-Stokes existence problem and the Hodge conjecture, explaining what they ask and why they matter.
 6. ✅ **Lectures on Fluid Mechanics**. Tong, David, 2024. _University of Cambridge, DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/fluids.html)
    Tong's free notes on fluid mechanics for physicists: ideal flow, vortices, Navier-Stokes, waves, instabilities and turbulence, with historical papers such as Reynolds 1883 hosted alongside.
@@ -94,9 +94,9 @@ Almost every law of physics is a PDE: Maxwell's equations, the Schrödinger equa
    Nash proves that solutions of parabolic and elliptic equations with merely bounded measurable coefficients are Hölder continuous, solving Hilbert's 19th problem independently of De Giorgi; cited in his 2015 Abel Prize.
 11. ✅ **The Princeton Companion to Applied Mathematics**. Higham, Nicholas J.; Dennis, Mark R., 2015. _Princeton University Press_. `undergrad · encyclopedia · survey`. [DOI 10.1515/9781400874477](https://doi.org/10.1515/9781400874477) · ISBN [9780691150390](https://openlibrary.org/isbn/9780691150390)
    A one-volume encyclopedia of applied mathematics: core ideas, equations, algorithms and applications from biology to finance, written by leading experts for a broad audience.
-12. ⚠️ **18.085 Computational Science and Engineering I (MIT OpenCourseWare)**. Strang, Gilbert, 2008. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/18-085-computational-science-and-engineering-i-fall-2008/)
+12. **18.085 Computational Science and Engineering I (MIT OpenCourseWare)**. Strang, Gilbert, 2008. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/18-085-computational-science-and-engineering-i-fall-2008/)
    Strang's video course on the core of applied maths: matrices from physics, differential equations, finite elements and Fourier methods.
-13. ⚠️ **Fluid Mechanics (Course of Theoretical Physics, Vol. 6)**. Landau, Lev; Lifshitz, Evgeny, 1959. _Pergamon (2nd ed. 1987, Butterworth-Heinemann)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL15017291W) · ISBN [9780750627672](https://openlibrary.org/isbn/9780750627672)
+13. **Fluid Mechanics (Course of Theoretical Physics, Vol. 6)**. Landau, Lev; Lifshitz, Evgeny, 1959. _Pergamon (2nd ed. 1987, Butterworth-Heinemann)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL15017291W) · ISBN [9780750627672](https://openlibrary.org/isbn/9780750627672)
    A physicist's compact tour of fluids: ideal and viscous flow, turbulence with Kolmogorov's scaling ideas, shock waves and sound; dense but deep.
 14. **Classical Electrodynamics (3rd ed.)**. Jackson, John David, 1999. _Wiley_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL2743722W) · ISBN [9780471309321](https://openlibrary.org/isbn/9780471309321)
    The standard graduate textbook ('Jackson') since 1962: rigorous treatment of boundary-value problems, radiation, scattering, relativity and self-force. Demanding but definitive.
@@ -124,7 +124,7 @@ Almost every law of physics is a PDE: Maxwell's equations, the Schrödinger equa
 <details><summary>Also worth a look (COULD)</summary>
 
 - 🔗 **The Abel Prize (laureates and prize citations)**. Norwegian Academy of Science and Letters, 2003. _abelprize.no_. `popular · dataset · survey`. [link](https://abelprize.no/)
-- ⚠️ **Theory of Elasticity (Course of Theoretical Physics, Vol. 7)**. Landau, Lev; Lifshitz, Evgeny, 1959. _Pergamon (3rd ed. 1986)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL26482177W) · ISBN [9780750626330](https://openlibrary.org/isbn/9780750626330)
+- **Theory of Elasticity (Course of Theoretical Physics, Vol. 7)**. Landau, Lev; Lifshitz, Evgeny, 1959. _Pergamon (3rd ed. 1986)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL26482177W) · ISBN [9780750626330](https://openlibrary.org/isbn/9780750626330)
 - ✅ **What's new (Terence Tao's research blog)**. Tao, Terence, 2007. _WordPress_. `research · lecture-notes · learning`. [link](https://terrytao.wordpress.com/)
 
 </details>

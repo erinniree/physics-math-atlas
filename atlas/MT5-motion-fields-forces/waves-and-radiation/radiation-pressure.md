@@ -41,7 +41,7 @@ Radiation pressure shapes comet tails, holds up massive stars, drives solar sail
    Independent confirmation of light pressure in the same year as Lebedev.
 2. ✅ **Colloquium: Momentum of an Electromagnetic Wave in Dielectric Media**. Pfeifer, Robert N. C.; Nieminen, Timo A.; Heckenberg, Norman R. et al., 2007. _Reviews of Modern Physics_. `grad · survey · critique`. [DOI 10.1103/revmodphys.79.1197](https://doi.org/10.1103/revmodphys.79.1197)
    Review of the century-old Abraham-Minkowski controversy: how much momentum light carries inside glass or water, and how the two answers are reconciled.
-3. ⚠️ **Introduction to Electrodynamics (4th ed.)**. Griffiths, David J., 2017. _Cambridge University Press (earlier Pearson)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL1999763W) · ISBN [9780321856562](https://openlibrary.org/isbn/9780321856562)
+3. **Introduction to Electrodynamics (4th ed.)**. Griffiths, David J., 2017. _Cambridge University Press (earlier Pearson)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL1999763W) · ISBN [9780321856562](https://openlibrary.org/isbn/9780321856562)
    The most popular undergraduate electromagnetism textbook, famous for its clear, friendly explanations from vector calculus to radiation and relativity. The best first serious book.
 4. ✅ **Acceleration and Trapping of Particles by Radiation Pressure**. Ashkin, Arthur, 1970. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.24.156](https://doi.org/10.1103/physrevlett.24.156)
    First demonstration that laser light can push and trap micron-sized particles, turning radiation pressure into a laboratory tool.

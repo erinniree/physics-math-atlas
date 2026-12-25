@@ -48,7 +48,7 @@ Emerging from Szemerédi's theorem, Gowers's Fourier-analytic proof and the Gree
    A Fields medallist presents the short polynomial-method proof that sets with no three points on a line are exponentially small, the 2016 solution of the cap set problem.
 5. **Structure and Randomness: Pages from Year One of a Mathematical Blog**. Tao, Terence, 2008. _American Mathematical Society_. `grad · textbook · learning`
    Expository essays from Tao's blog on the dichotomy between structure and randomness behind Szemerédi's theorem, the Green-Tao theorem, ergodic methods and compressed sensing.
-6. ⚠️ **18.217 Graph Theory and Additive Combinatorics (Fall 2019)**. Zhao, Yufei, 2019. _MIT OpenCourseWare_. `grad · course · learning`
+6. **18.217 Graph Theory and Additive Combinatorics (Fall 2019)**. Zhao, Yufei, 2019. _MIT OpenCourseWare_. `grad · course · learning`
    A complete free course with video lectures and notes: the regularity lemma, Roth's and Szemerédi's theorems, the Green-Tao theorem, Freiman's theorem, the polynomial-method solution of the cap set problem, and links to ergodic proofs.
 7. **6. Szemerédi's graph regularity lemma I: statement and proof**. Zhao, Yufei, 2020. _MIT OpenCourseWare (YouTube)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=vcsxCFSLyP8)
    The lecture that states and proves Szemerédi's regularity lemma, the tool that splits any large graph into a bounded number of random-looking pieces.

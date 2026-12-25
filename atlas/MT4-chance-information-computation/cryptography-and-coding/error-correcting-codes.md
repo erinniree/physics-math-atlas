@@ -46,7 +46,7 @@ Hamming (1950), Golay (1949) and Reed-Solomon (1960) answered Shannon's 1948 pro
 
 ## SHOULD read/watch
 
-1. ⚠️ **Notes on digital coding**. Golay, Marcel J. E., 1949. _Proceedings of the IRE (Correspondence)_. `research · paper · origin`. [DOI 10.1109/jrproc.1949.233620](https://doi.org/10.1109/jrproc.1949.233620)
+1. **Notes on digital coding**. Golay, Marcel J. E., 1949. _Proceedings of the IRE (Correspondence)_. `research · paper · origin`. [DOI 10.1109/jrproc.1949.233620](https://doi.org/10.1109/jrproc.1949.233620)
    A half-page note introducing the perfect Golay codes, later used on the Voyager probes and tied to remarkable symmetric structures (the Leech lattice, sporadic groups).
 2. ✅ **A Mathematical Theory of Communication**. Shannon, Claude E., 1948. _Bell System Technical Journal_. `undergrad · paper · origin`. [DOI 10.1002/j.1538-7305.1948.tb01338.x](https://doi.org/10.1002/j.1538-7305.1948.tb01338.x)
    Founded information theory: it defines information as reduction of uncertainty, measures it in bits (entropy), and proves that data can be compressed down to its entropy and sent reliably over a noisy channel at any rate below its capacity. Almost all of digital communication rests on it.

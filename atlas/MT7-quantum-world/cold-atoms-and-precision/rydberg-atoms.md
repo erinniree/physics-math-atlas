@@ -42,7 +42,7 @@ Rydberg atoms link the 1890 Rydberg formula to 21st-century quantum computing: a
    Uses moving optical tweezers to arrange single atoms into any chosen pattern, the hardware basis of neutral-atom quantum processors.
 2. **Exploring the Quantum: Atoms, Cavities, and Photons**. Haroche, Serge; Raimond, Jean-Michel, 2006. _Oxford University Press_. `grad · textbook · textbook`
    How single atoms and photons in cavities (and ions in traps) reveal entanglement and decoherence, by a Nobel laureate.
-3. ⚠️ **The Nobel Prize in Physics 2012 - Popular information (controlling single quantum systems)**. Royal Swedish Academy of Sciences, 2012. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2012/popular-information/)
+3. **The Nobel Prize in Physics 2012 - Popular information (controlling single quantum systems)**. Royal Swedish Academy of Sciences, 2012. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2012/popular-information/)
    Explains Wineland's trapped ions and Haroche's Rydberg atoms with photons in a cavity: measuring and controlling single quantum systems, the road to quantum computers.
 4. **Mikhail Lukin: Programmable quantum simulators based on Rydberg atom arrays**. Lukin, Mikhail, 2019. _YouTube (QuICS)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=fGF93VRAzzs)
    Talk by Mikhail Lukin on arrays of tweezer-held atoms excited to Rydberg states as programmable quantum simulators.

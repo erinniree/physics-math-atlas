@@ -60,7 +60,7 @@ Lorenz's 1963 weather model overturned the Laplacian dream that knowing the laws
 
 1. ✅ **Period Three Implies Chaos**. Li, Tien-Yien; Yorke, James A., 1975. _American Mathematical Monthly 82(10)_. `undergrad · paper · origin`. [DOI 10.1080/00029890.1975.11994008](https://doi.org/10.1080/00029890.1975.11994008)
    Li and Yorke proved that a continuous map of an interval with a cycle of period three has cycles of every period and irregular orbits, and in doing so gave the field its name, 'chaos'.
-2. ⚠️ **Does God Play Dice? The Mathematics of Chaos**. Stewart, Ian, 1989. _Blackwell_. `popular · popular-book · learning`. [link](https://archive.org/details/doesgodplaydicem0000stew) · ISBN [9780631168478](https://openlibrary.org/isbn/9780631168478)
+2. **Does God Play Dice? The Mathematics of Chaos**. Stewart, Ian, 1989. _Blackwell_. `popular · popular-book · learning`. [link](https://archive.org/details/doesgodplaydicem0000stew) · ISBN [9780631168478](https://openlibrary.org/isbn/9780631168478)
    A mathematician's popular explanation of chaos theory, more about the mathematics than Gleick's book: phase space, attractors, period doubling and what chaos means for prediction.
 3. ✅ **Chaos: A Mathematical Adventure**. Ghys, Étienne; Leys, Jos; Alvarez, Aurélien, 2013. _chaos-math.org (free film, 9 chapters)_. `popular · video · learning`. [link](https://www.chaos-math.org/en.html)
    A free animated film by a leading dynamicist walking from Newton through Poincaré, Smale and Lorenz to statistical views of chaos; beautiful and accurate.
@@ -86,7 +86,7 @@ Lorenz's 1963 weather model overturned the Laplacian dream that knowing the laws
    Sinai proved that a billiard with convex scatterers (a model of gas molecules bouncing) is ergodic and mixing, the first rigorous step toward Boltzmann's ergodic hypothesis for a physical system.
 14. ✅ **Celestial Encounters: The Origins of Chaos and Stability**. Diacu, Florin; Holmes, Philip, 1996. _Princeton University Press_. `popular · popular-book · learning`. [DOI 10.1515/9780691221830](https://doi.org/10.1515/9780691221830)
    A readable history of the n-body problem from Newton through Poincaré's prize memoir and KAM to modern chaos, written for non-specialists by two researchers in the field.
-15. ⚠️ **Sync: The Emerging Science of Spontaneous Order**. Strogatz, Steven H., 2003. _Hyperion_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL3907582W) · ISBN [9780141007632](https://openlibrary.org/isbn/9780141007632)
+15. **Sync: The Emerging Science of Spontaneous Order**. Strogatz, Steven H., 2003. _Hyperion_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL3907582W) · ISBN [9780141007632](https://openlibrary.org/isbn/9780141007632)
    A popular book on how fireflies, neurons, pendulum clocks and power grids fall into step, and the mathematics behind it.
 16. **Classical Mechanics**. Taylor, John R., 2005. _University Science Books_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL8010160W) · ISBN [9781891389221](https://openlibrary.org/isbn/9781891389221)
    The most widely used modern undergraduate text: a friendly path from Newton's laws through Lagrange and Hamilton to chaos and continuum mechanics, with many worked examples.
@@ -100,15 +100,15 @@ Lorenz's 1963 weather model overturned the Laplacian dream that knowing the laws
    Statistical physics of random neural networks reveals a transition to chaos (Dirac 2026).
 21. ✅ **Veritasium (YouTube channel)**. Muller, Derek, 2010. _YouTube_. `popular · video · learning`. [link](https://www.youtube.com/@veritasium)
    Derek Muller's science channel, with classic videos on misconceptions in physics, chaos, Godel's incompleteness and the history of mathematics.
-22. ⚠️ **In Pursuit of the Unknown: 17 Equations That Changed the World**. Stewart, Ian, 2012. _Basic Books / Profile_. `popular · popular-book · learning`. [link](https://archive.org/details/inpursuitofunkno0000stew) · ISBN [9780465029730](https://openlibrary.org/isbn/9780465029730)
+22. **In Pursuit of the Unknown: 17 Equations That Changed the World**. Stewart, Ian, 2012. _Basic Books / Profile_. `popular · popular-book · learning`. [link](https://archive.org/details/inpursuitofunkno0000stew) · ISBN [9780465029730](https://openlibrary.org/isbn/9780465029730)
    Seventeen equations, from Pythagoras to Black-Scholes, each explained with its history and its consequences: a compact map of how mathematics shaped physics and society.
-23. ⚠️ **Taming the Infinite: The Story of Mathematics from the First Numbers to Chaos Theory**. Stewart, Ian, 2007. _Quercus_. `popular · popular-book · survey`. [link](https://archive.org/details/taminginfinitest0000stew_x7m0) · ISBN [9781847247681](https://openlibrary.org/isbn/9781847247681)
+23. **Taming the Infinite: The Story of Mathematics from the First Numbers to Chaos Theory**. Stewart, Ian, 2007. _Quercus_. `popular · popular-book · survey`. [link](https://archive.org/details/taminginfinitest0000stew_x7m0) · ISBN [9781847247681](https://openlibrary.org/isbn/9781847247681)
    A brisk popular history of mathematics from Babylonian tablets to chaos theory.
 
 <details><summary>Also worth a look (COULD)</summary>
 
 - **Chaos: An Introduction to Dynamical Systems**. Alligood, Kathleen T.; Sauer, Tim D.; Yorke, James A., 1996. _Springer_. `undergrad · textbook · textbook`
-- ⚠️ **Structure and Interpretation of Classical Mechanics**. Sussman, Gerald Jay; Wisdom, Jack, 2001. _MIT Press (free online)_. `grad · textbook · learning`. [link](https://openlibrary.org/works/OL16797774W) · ISBN [9780262194556](https://openlibrary.org/isbn/9780262194556)
+- **Structure and Interpretation of Classical Mechanics**. Sussman, Gerald Jay; Wisdom, Jack, 2001. _MIT Press (free online)_. `grad · textbook · learning`. [link](https://openlibrary.org/works/OL16797774W) · ISBN [9780262194556](https://openlibrary.org/isbn/9780262194556)
 - ✅ **Controlling chaos**. Ott, Edward; Grebogi, Celso; Yorke, James A., 1990. _Physical Review Letters 64_. `research · paper · milestone`. [DOI 10.1103/physrevlett.64.1196](https://doi.org/10.1103/physrevlett.64.1196)
 - ✅ **Synchronization in chaotic systems**. Pecora, Louis M.; Carroll, Thomas L., 1990. _Physical Review Letters 64_. `research · paper · milestone`. [DOI 10.1103/physrevlett.64.821](https://doi.org/10.1103/physrevlett.64.821)
 - ✅ **Chaotic Evolution of the Solar System**. Sussman, Gerald Jay; Wisdom, Jack, 1992. _Science 257_. `research · paper · milestone`. [DOI 10.1126/science.257.5066.56](https://doi.org/10.1126/science.257.5066.56)

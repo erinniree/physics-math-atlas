@@ -76,7 +76,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 |---|---|---|---|---|---|
 | 1 | [Abstract Algebra](https://openlibrary.org/works/OL1968605W) — Dummit and Foote | 1991 | undergrad | textbook | [Modules](modules.md), [Rings and fields](rings-and-fields.md) |
 | 2 | [Algebra](https://openlibrary.org/works/OL19825343W) — Artin | 1991 | undergrad | textbook | [Rings and fields](rings-and-fields.md) |
-| 3 | ⚠️ [Naive Lie Theory](https://openlibrary.org/works/OL890725W) — Stillwell | 2008 | undergrad | textbook | [Quaternions and division algebras](quaternions-and-division-algebras.md) |
+| 3 | [Naive Lie Theory](https://openlibrary.org/works/OL890725W) — Stillwell | 2008 | undergrad | textbook | [Quaternions and division algebras](quaternions-and-division-algebras.md) |
 | 4 | ✅ [Ideals, Varieties, and Algorithms: An Introduction to Computational Algebraic Geometry and Commutative Algebra (4th edition)](https://link.springer.com/10.1007/978-3-319-16721-3) — Cox et al. | 2015 | undergrad | textbook | [Gröbner bases](grobner-bases.md) |
 | 5 | [Moderne Algebra (English: Algebra)](https://openlibrary.org/works/OL1304732W) — van der Waerden | 1930 | grad | textbook | [Rings and fields](rings-and-fields.md) |
 | 6 | [Introduction to Commutative Algebra](https://openlibrary.org/works/OL4475224W) — Atiyah and Macdonald | 1969 | grad | textbook | [Ideals](ideals.md), [Modules](modules.md), [Noetherian rings and Hilbert's basis theorem](noetherian-rings.md) |

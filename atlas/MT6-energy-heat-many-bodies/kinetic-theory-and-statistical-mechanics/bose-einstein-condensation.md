@@ -45,7 +45,7 @@ A phase transition caused purely by quantum statistics, with no forces needed. I
    Makes a much larger condensate of sodium atoms months after the Boulder group, allowing the first detailed studies of condensate properties.
 2. **Statistical Mechanics**. Pathria, R. K., 1972. _Pergamon; later editions with Beale (Academic Press)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL1624664W) · ISBN [9780080189949](https://openlibrary.org/isbn/9780080189949)
    Standard graduate textbook: ensembles, quantum gases, phase transitions and fluctuations, widely used for problem sets and qualifying exams.
-3. ⚠️ **Statistical Mechanics**. Huang, Kerson, 1963. _Wiley (2nd ed. 1987)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL1855408W) · ISBN [9780471859130](https://openlibrary.org/isbn/9780471859130)
+3. **Statistical Mechanics**. Huang, Kerson, 1963. _Wiley (2nd ed. 1987)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL1855408W) · ISBN [9780471859130](https://openlibrary.org/isbn/9780471859130)
    Classic graduate text with strong treatment of kinetic theory, the Boltzmann equation and quantum statistical mechanics.
 
 ---

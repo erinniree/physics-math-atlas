@@ -57,7 +57,7 @@ Beginning with the KT transition, the quantum Hall effect and Haldane's spin cha
    Prize page with plain-language explanation of how topology (counting holes, like in a bagel) explains strange phases of matter.
 3. ✅ **Colloquium: Topological insulators**. Hasan, M. Zahid; Kane, Charles L., 2010. _Reviews of Modern Physics_. `grad · survey · survey`. [DOI 10.1103/revmodphys.82.3045](https://doi.org/10.1103/revmodphys.82.3045) · [arXiv:1002.3895](https://arxiv.org/abs/1002.3895)
    The standard review of topological insulators: band topology, edge and surface states, materials and experiments.
-4. ⚠️ **Topological Insulators and Topological Superconductors**. Bernevig, B. Andrei; Hughes, Taylor L., 2013. _Princeton University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780691151755) · ISBN [9780691151755](https://openlibrary.org/isbn/9780691151755)
+4. **Topological Insulators and Topological Superconductors**. Bernevig, B. Andrei; Hughes, Taylor L., 2013. _Princeton University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780691151755) · ISBN [9780691151755](https://openlibrary.org/isbn/9780691151755)
    The standard graduate textbook on topological band theory, built step by step from Berry phases to Chern and Z2 insulators.
 
 ## SHOULD read/watch

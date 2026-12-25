@@ -61,11 +61,11 @@ Primes are the atoms of arithmetic, and almost every question in number theory i
 
 ## SHOULD read/watch
 
-1. ⚠️ **The Music of the Primes**. du Sautoy, Marcus, 2003. _Fourth Estate / HarperCollins_. `popular · popular-book · learning`. [link](https://archive.org/details/musicofprimes00marc) · ISBN [9780060935580](https://openlibrary.org/isbn/9780060935580)
+1. **The Music of the Primes**. du Sautoy, Marcus, 2003. _Fourth Estate / HarperCollins_. `popular · popular-book · learning`. [link](https://archive.org/details/musicofprimes00marc) · ISBN [9780060935580](https://openlibrary.org/isbn/9780060935580)
    Narrative history of the Riemann hypothesis and the people who chased it, from Gauss to quantum chaos and cryptography.
 2. **Number Theory Revealed: A Masterclass**. Granville, Andrew, 2019. _American Mathematical Society_. `undergrad · textbook · textbook`
    A modern undergraduate textbook by a leading analytic number theorist that links elementary topics to current research themes.
-3. ⚠️ **The Millennium Problems: The Seven Greatest Unsolved Mathematical Puzzles of Our Time**. Devlin, Keith, 2002. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/millenniumproble0000devl_y0h3) · ISBN [9780465017294](https://openlibrary.org/isbn/9780465017294)
+3. **The Millennium Problems: The Seven Greatest Unsolved Mathematical Puzzles of Our Time**. Devlin, Keith, 2002. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/millenniumproble0000devl_y0h3) · ISBN [9780465017294](https://openlibrary.org/isbn/9780465017294)
    Plain-language chapters on each Clay Millennium problem, including the Navier-Stokes existence problem and the Hodge conjecture, explaining what they ask and why they matter.
 4. ✅ **What Is Mathematics? An Elementary Approach to Ideas and Methods**. Courant, Richard; Robbins, Herbert, 1941. _Oxford University Press_. `intro · popular-book · learning`. [link](https://archive.org/details/whatismathematic01cour) · ISBN [9780195005172](https://openlibrary.org/isbn/9780195005172)
    A classic tour of mathematical ideas for the educated layperson; its chapters on limits, the number continuum, maxima and minima (soap films) and calculus are an ideal entry to analysis.
@@ -105,7 +105,7 @@ Primes are the atoms of arithmetic, and almost every question in number theory i
    Brady Haran's interviews with mathematicians on numbers, primes and famous problems; a gateway to the culture of mathematics.
 22. 🔗 **Quanta Magazine (YouTube channel and magazine)**. Quanta Magazine, 2012. _Simons Foundation_. `popular · video · learning`. [link](https://www.quantamagazine.org/)
    Editorially independent magazine and video channel reporting new results in mathematics and physics accurately for a general audience; the best way to follow 2010 to 2026 breakthroughs.
-23. ⚠️ **The Joy of x: A Guided Tour of Math, from One to Infinity**. Strogatz, Steven, 2012. _Houghton Mifflin Harcourt_. `popular · popular-book · learning`. [link](https://archive.org/details/joyofxguidedtour0000stro) · ISBN [9780547517650](https://openlibrary.org/isbn/9780547517650)
+23. **The Joy of x: A Guided Tour of Math, from One to Infinity**. Strogatz, Steven, 2012. _Houghton Mifflin Harcourt_. `popular · popular-book · learning`. [link](https://archive.org/details/joyofxguidedtour0000stro) · ISBN [9780547517650](https://openlibrary.org/isbn/9780547517650)
    Short chapters, from the author's New York Times series, walking from counting to calculus, group theory and infinity.
 24. ✅ **A History of Mathematics**. Boyer, Carl B.; Merzbach, Uta C., 1968. _Wiley_. `undergrad · survey · survey`. [link](https://archive.org/details/historyofmathema0000boye_v7s4) · ISBN [9780471093749](https://openlibrary.org/isbn/9780471093749)
    Long-standard one-volume textbook history of mathematics, especially detailed on the ancient Greeks and early modern Europe.
@@ -120,11 +120,11 @@ Primes are the atoms of arithmetic, and almost every question in number theory i
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- ⚠️ **Men of Mathematics**. Bell, E. T., 1937. _Simon and Schuster_. `popular · popular-book · survey`. [link](https://archive.org/details/menofmathematics0000bell_l0m1) · ISBN [9780671464011](https://openlibrary.org/isbn/9780671464011)
+- **Men of Mathematics**. Bell, E. T., 1937. _Simon and Schuster_. `popular · popular-book · survey`. [link](https://archive.org/details/menofmathematics0000bell_l0m1) · ISBN [9780671464011](https://openlibrary.org/isbn/9780671464011)
 - 🔗 **The Royal Institution (YouTube channel; Christmas Lectures)**. Royal Institution of Great Britain, 2009. _YouTube_. `popular · video · learning`. [link](https://www.youtube.com/@TheRoyalInstitution)
 - 🔗 **Stand-up Maths (YouTube channel)**. Parker, Matt, 2011. _YouTube_. `popular · video · learning`. [link](https://www.youtube.com/@standupmaths)
 - ✅ **Wolfram MathWorld**. Weisstein, Eric W., 1999. _Wolfram Research_. `intro · encyclopedia · survey`. [link](https://mathworld.wolfram.com/)
-- ⚠️ **A History of Greek Mathematics**. Heath, Thomas L., 1921. _Clarendon Press, Oxford_. `undergrad · survey · survey`. [link](https://archive.org/details/in.ernet.dli.2015.212283)
+- **A History of Greek Mathematics**. Heath, Thomas L., 1921. _Clarendon Press, Oxford_. `undergrad · survey · survey`. [link](https://archive.org/details/in.ernet.dli.2015.212283)
 - ✅ **What's new (Terence Tao's research blog)**. Tao, Terence, 2007. _WordPress_. `research · lecture-notes · learning`. [link](https://terrytao.wordpress.com/)
 - 🔗 **Institute for Advanced Study (YouTube channel: lectures)**. Institute for Advanced Study, 2012. _YouTube_. `research · video · learning`. [link](https://www.youtube.com/@videosfromIAS)
 

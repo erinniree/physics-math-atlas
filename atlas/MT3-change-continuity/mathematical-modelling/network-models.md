@@ -39,7 +39,7 @@ Network science (1998-1999 onward) changed how epidemics, synchronisation, the i
 
 ## SHOULD read/watch
 
-1. ⚠️ **Sync: The Emerging Science of Spontaneous Order**. Strogatz, Steven H., 2003. _Hyperion_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL3907582W) · ISBN [9780141007632](https://openlibrary.org/isbn/9780141007632)
+1. **Sync: The Emerging Science of Spontaneous Order**. Strogatz, Steven H., 2003. _Hyperion_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL3907582W) · ISBN [9780141007632](https://openlibrary.org/isbn/9780141007632)
    A popular book on how fireflies, neurons, pendulum clocks and power grids fall into step, and the mathematics behind it.
 
 ---

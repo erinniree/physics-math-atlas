@@ -34,7 +34,7 @@ Predicted by Dirac in 1931 and found by Anderson in 1932-33, antimatter was the 
    Dirac predicted a new particle, the 'anti-electron', with the electron's mass and opposite charge, and in the same paper showed that a magnetic monopole would force electric charge to come in whole-number units.
 2. ✅ **The Positive Electron**. Anderson, Carl D., 1933. _Physical Review_. `research · experiment · origin`. [DOI 10.1103/physrev.43.491](https://doi.org/10.1103/physrev.43.491)
    Cloud-chamber photographs of cosmic rays showed a particle bending like an electron but with positive charge: the positron, the first antimatter particle, confirming Dirac's prediction.
-3. ⚠️ **The Infinity Puzzle: Quantum Field Theory and the Hunt for an Orderly Universe**. Close, Frank, 2011. _Basic Books / Oxford University Press_. `popular · popular-book · learning`. [link](https://archive.org/details/infinitypuzzlequ0000clos) · ISBN [9780465021444](https://openlibrary.org/isbn/9780465021444)
+3. **The Infinity Puzzle: Quantum Field Theory and the Hunt for an Orderly Universe**. Close, Frank, 2011. _Basic Books / Oxford University Press_. `popular · popular-book · learning`. [link](https://archive.org/details/infinitypuzzlequ0000clos) · ISBN [9780465021444](https://openlibrary.org/isbn/9780465021444)
    A gripping popular history of how infinities in quantum field theory were tamed, leading to the electroweak theory and the Higgs mechanism and the question of who deserved credit.
 
 ## SHOULD read/watch

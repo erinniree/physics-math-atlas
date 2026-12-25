@@ -43,7 +43,7 @@ It is the first rigorous handling of the infinitely small: Archimedes used it to
    Archimedes' letter to Eratosthenes (c. 250 BC, rediscovered in a palimpsest in 1906) shows how he found areas and volumes by slicing figures into infinitely thin pieces and 'weighing' them, then proved the results rigorously by exhaustion. It is the deepest ancient anticipation of integral calculus.
 3. ✅ **The Thirteen Books of Euclid's Elements (tr. T. L. Heath)**. Euclid; Heath, Thomas Little, 300 BCE. _Dover (reprint of Cambridge University Press 1908/1926)_. `undergrad · historical-text · origin`. [link](https://archive.org/details/bub_gb_UhgPAAAAIAAJ) · ISBN [9780486600888](https://openlibrary.org/isbn/9780486600888)
    The most influential mathematics book ever written: starting from a handful of definitions and five postulates, it proves 465 propositions of plane and solid geometry and number theory. It set the template of definition, axiom, theorem and proof that all later mathematics follows.
-4. ⚠️ **The History of the Calculus and Its Conceptual Development**. Boyer, Carl B., 1949. _Hafner (Dover reprint 1959)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL33724247W)
+4. **The History of the Calculus and Its Conceptual Development**. Boyer, Carl B., 1949. _Hafner (Dover reprint 1959)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL33724247W)
    The standard intellectual history of calculus, tracing how the ideas of limit, derivative and integral developed from the Greeks to Weierstrass.
 
 ## SHOULD read/watch
@@ -56,7 +56,7 @@ It is the first rigorous handling of the infinitely small: Archimedes used it to
    The classic two-volume survey of Greek mathematics from Thales to the late commentators, still the standard English reference for who proved what and how.
 4. ✅ **MacTutor History of Mathematics: Archimedes of Syracuse**. O'Connor, John J.; Robertson, Edmund F., 1999. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Archimedes/)
    Archimedes' life and the content of all his surviving works.
-5. ⚠️ **The Archimedes Codex**. Netz, Reviel; Noel, William, 2007. _Weidenfeld & Nicolson / Da Capo_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL1886645W) · ISBN [9780297645474](https://openlibrary.org/isbn/9780297645474)
+5. **The Archimedes Codex**. Netz, Reviel; Noel, William, 2007. _Weidenfeld & Nicolson / Da Capo_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL1886645W) · ISBN [9780297645474](https://openlibrary.org/isbn/9780297645474)
    How a reused prayer-book revealed Archimedes' lost Method, in which he weighs slices of solids on an imaginary lever, an early use of indivisibles and infinity; also explains the floating-bodies and lever work.
 6. ✅ **MacTutor History of Mathematics: Infinity**. O'Connor, John J.; Robertson, Edmund F., 2002. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/HistTopics/Infinity/)
    History of the concept of infinity from Zeno, Aristotle's potential infinity and Archimedes to the modern theory.

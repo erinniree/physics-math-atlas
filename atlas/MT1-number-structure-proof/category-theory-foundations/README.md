@@ -65,7 +65,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 3 | ✅ [General Theory of Natural Equivalences](https://doi.org/10.1090/S0002-9947-1945-0013131-6) — Eilenberg and Mac Lane | 1945 | grad | paper | [Category theory](category-theory.md) |
 | 4 | ✅ [Categories for the Working Mathematician](https://doi.org/10.1007/978-1-4757-4721-8) — Mac Lane | 1971 | grad | textbook | [Category theory](category-theory.md) |
 | 5 | ✅ [Sheaves in Geometry and Logic: A First Introduction to Topos Theory](https://doi.org/10.1007/978-1-4612-0927-0) — Mac Lane and Moerdijk | 1992 | grad | textbook | [Topos theory](topos-theory.md) |
-| 6 | ⚠️ [Category Theory in Context](https://math.jhu.edu/~eriehl/context) — Riehl | 2016 | grad | textbook | [Category theory](category-theory.md), [Adjoint functors and universal properties](adjoint-functors.md) |
+| 6 | [Category Theory in Context](https://math.jhu.edu/~eriehl/context) — Riehl | 2016 | grad | textbook | [Category theory](category-theory.md), [Adjoint functors and universal properties](adjoint-functors.md) |
 | 7 | ✅ [Adjoint Functors](https://doi.org/10.1090/S0002-9947-1958-0131451-0) — Kan | 1958 | research | paper | [Adjoint functors and universal properties](adjoint-functors.md) |
 | 8 | ✅ [An Elementary Theory of the Category of Sets](https://doi.org/10.1073/pnas.52.6.1506) — Lawvere | 1964 | research | paper | [Elementary Theory of the Category of Sets (ETCS) and structural foundations](etcs-structural-set-theory.md) |
 | 9 | Quantifiers and Sheaves — Lawvere | 1970 | research | paper | [Topos theory](topos-theory.md) |

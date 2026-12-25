@@ -44,7 +44,7 @@ This was the first mathematical description of change, separating how things mov
    Bradwardine, leader of the Merton calculators and author of the Treatise on Proportions of Velocities.
 3. ✅ **Stanford Encyclopedia of Philosophy: Nicole Oresme**. Kirschner, Stefan, 2009. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/nicole-oresme/)
    Oresme's natural philosophy, geometry of qualities and arguments about the Earth's rotation.
-4. ⚠️ **The History of the Calculus and Its Conceptual Development**. Boyer, Carl B., 1949. _Hafner (Dover reprint 1959)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL33724247W)
+4. **The History of the Calculus and Its Conceptual Development**. Boyer, Carl B., 1949. _Hafner (Dover reprint 1959)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL33724247W)
    The standard intellectual history of calculus, tracing how the ideas of limit, derivative and integral developed from the Greeks to Weierstrass.
 5. **The Beginnings of Western Science (2nd ed. 2007)**. Lindberg, David C., 1992. _University of Chicago Press_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL3260733W) · ISBN [9780226482316](https://openlibrary.org/isbn/9780226482316)
    The standard introductory history of science from the Greeks to 1450: Aristotle's natural philosophy and logic, Greek geometric astronomy, Islamic science, and the medieval Oxford and Paris work on motion, impetus and the possible rotation of the Earth.

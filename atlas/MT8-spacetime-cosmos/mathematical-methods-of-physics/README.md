@@ -62,7 +62,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 4 | ✅ [Mathematical Methods for Physicists](https://archive.org/details/mathematicalmeth0000arfk) — Arfken et al. | 1966 | undergrad | textbook | [Mathematical methods of physics (the classic toolkit)](mathematical-methods-classics.md) |
 | 5 | ✅ [Methods of Mathematical Physics](https://archive.org/details/methodsofmathema0002cour) — Courant and Hilbert | 1924 | grad | textbook | [Mathematical methods of physics (the classic toolkit)](mathematical-methods-classics.md) |
 | 6 | ✅ [Exactly Solved Models in Statistical Mechanics](https://archive.org/details/exactlysolvedmod0000baxt) — Baxter | 1982 | grad | textbook | [Integrable systems and the Bethe ansatz](integrable-systems.md) |
-| 7 | ⚠️ [Conformal Field Theory](https://openlibrary.org/works/OL3276255W) — Di Francesco et al. | 1997 | grad | textbook | [Conformal field theory](conformal-field-theory.md) |
+| 7 | [Conformal Field Theory](https://openlibrary.org/works/OL3276255W) — Di Francesco et al. | 1997 | grad | textbook | [Conformal field theory](conformal-field-theory.md) |
 | 8 | ✅ [Zur Theorie der Metalle I. Eigenwerte und Eigenfunktionen der linearen Atomkette](https://doi.org/10.1007/BF01341708) — Bethe | 1931 | research | paper | [Integrable systems and the Bethe ansatz](integrable-systems.md) |
 | 9 | ✅ [Infinite conformal symmetry in two-dimensional quantum field theory](https://doi.org/10.1016/0550-3213%2884%2990052-X) — Belavin et al. | 1984 | research | paper | [Conformal field theory](conformal-field-theory.md) |
 

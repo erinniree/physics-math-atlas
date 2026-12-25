@@ -36,7 +36,7 @@ These puzzles showed the Big Bang theory was incomplete about its own beginning 
 
 ## SHOULD read/watch
 
-1. ⚠️ **Introduction to Cosmology (2nd edition)**. Ryden, Barbara, 2017. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://www.cambridge.org/9781107154834) · ISBN [9781107154834](https://openlibrary.org/isbn/9781107154834)
+1. **Introduction to Cosmology (2nd edition)**. Ryden, Barbara, 2017. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://www.cambridge.org/9781107154834) · ISBN [9781107154834](https://openlibrary.org/isbn/9781107154834)
    The friendliest undergraduate cosmology textbook: expansion, the Friedmann equations, dark matter, the microwave background and inflation with only first-year mathematics. Required text for MIT 8.286.
 
 ---

@@ -64,7 +64,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
 | 1 | [K-Theory](https://openlibrary.org/works/OL4475226W) — Atiyah | 1967 | grad | textbook | [K-theory](algebraic-k-theory.md) |
-| 2 | ⚠️ [Algebraic K-Theory and Its Applications](https://openlibrary.org/works/OL27347488W) — Rosenberg | 1994 | grad | textbook | [K-theory](algebraic-k-theory.md) |
+| 2 | [Algebraic K-Theory and Its Applications](https://openlibrary.org/works/OL27347488W) — Rosenberg | 1994 | grad | textbook | [K-theory](algebraic-k-theory.md) |
 | 3 | [An Introduction to Homological Algebra](https://openlibrary.org/works/OL3919724W) — Weibel | 1994 | grad | textbook | [Homological algebra](homological-algebra.md), [Abelian categories](abelian-categories.md), [Derived and triangulated categories](derived-categories.md) |
 | 4 | ✅ [Methods of Homological Algebra](https://doi.org/10.1007/978-3-662-12492-5) — Gelfand and Manin | 2003 | grad | textbook | [Derived and triangulated categories](derived-categories.md) |
 | 5 | ✅ [On the Structure of Abstract Algebras](https://doi.org/10.1017/S0305004100013463) — Birkhoff | 1935 | research | paper | [Universal algebra](universal-algebra.md) |

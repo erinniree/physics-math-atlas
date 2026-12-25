@@ -49,9 +49,9 @@ Killing (1888) found the list and Cartan (1894) made it rigorous; Weyl and Dynki
    Chevalley built finite analogues of Lie groups over finite fields in one uniform way, producing most of the known finite simple groups. It linked Lie theory and finite group theory.
 4. ✅ **MIT 18.755 Lie Groups and Lie Algebras II (Spring 2024)**. Etingof, Pavel, 2024. _MIT OpenCourseWare_. `grad · course · learning`. [link](https://ocw.mit.edu/courses/18-755-lie-groups-and-lie-algebras-ii-spring-2024/)
    Graduate course notes on structure and representation theory of Lie groups and Lie algebras.
-5. ⚠️ **The Character Table for E8**. Vogan, David, 2007. _Notices of the American Mathematical Society 54_. `undergrad · survey · milestone`. [link](https://klein.mit.edu/~dav/notices07.pdf)
+5. **The Character Table for E8**. Vogan, David, 2007. _Notices of the American Mathematical Society 54_. `undergrad · survey · milestone`. [link](https://klein.mit.edu/~dav/notices07.pdf)
    Explains how the Atlas of Lie Groups team computed the Kazhdan-Lusztig data for the exceptional group E8, a 453,060 by 453,060 matrix, and why it matters for understanding all representations of Lie groups.
-6. ⚠️ **Emergence of the Theory of Lie Groups: An Essay in the History of Mathematics 1869-1926**. Hawkins, Thomas, 2000. _Springer (Sources and Studies in the History of Mathematics and Physical Sciences)_. `research · survey · survey`. [link](https://link.springer.com/book/9780387989631) · ISBN [9780387989631](https://openlibrary.org/isbn/9780387989631)
+6. **Emergence of the Theory of Lie Groups: An Essay in the History of Mathematics 1869-1926**. Hawkins, Thomas, 2000. _Springer (Sources and Studies in the History of Mathematics and Physical Sciences)_. `research · survey · survey`. [link](https://link.springer.com/book/9780387989631) · ISBN [9780387989631](https://openlibrary.org/isbn/9780387989631)
    The definitive history of how Lie, Killing, Cartan and Weyl created Lie theory and its representations.
 
 ---

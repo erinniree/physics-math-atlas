@@ -62,7 +62,7 @@ They are natural laboratories for matter at nuclear density and extreme gravity.
    Companion paper containing the famous suggestion that a supernova marks the transition of an ordinary star into a "neutron star" and that supernovae produce cosmic rays.
 10. ✅ **Rotating Neutron Stars as the Origin of the Pulsating Radio Sources**. Gold, T., 1968. _Nature_. `undergrad · paper · origin`. [DOI 10.1038/218731a0](https://doi.org/10.1038/218731a0)
    Gold explained pulsars as rapidly spinning, magnetised neutron stars, predicting their slow spin-down, soon confirmed.
-11. ⚠️ **An X-ray pulsar with a superstrong magnetic field in the soft γ-ray repeater SGR 1806-20**. Kouveliotou, C., 1998. _Nature_. `grad · paper · experiment`. [DOI 10.1038/30410](https://doi.org/10.1038/30410)
+11. **An X-ray pulsar with a superstrong magnetic field in the soft γ-ray repeater SGR 1806-20**. Kouveliotou, C., 1998. _Nature_. `grad · paper · experiment`. [DOI 10.1038/30410](https://doi.org/10.1038/30410)
    Proof of magnetars, neutron stars with the strongest magnetic fields in the universe (Shaw 2021).
 
 ---

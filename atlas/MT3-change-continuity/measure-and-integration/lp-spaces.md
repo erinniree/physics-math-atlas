@@ -44,15 +44,15 @@ This showed that functions can be treated like vectors in an infinite-dimensiona
 
 1. **Real Analysis: Modern Techniques and Their Applications (2nd ed.)**. Folland, Gerald B., 1999. _Wiley (1st ed. 1984)_. `grad · textbook · textbook`
    The standard first-year graduate real analysis text in the US: abstract measure theory, Lp spaces, elements of functional analysis, Fourier analysis and distributions.
-2. ⚠️ **Analysis**. Lieb, Elliott H.; Loss, Michael, 1997. _American Mathematical Society (Graduate Studies in Mathematics 14)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL3290089W) · ISBN [9780821827833](https://openlibrary.org/isbn/9780821827833)
+2. **Analysis**. Lieb, Elliott H.; Loss, Michael, 1997. _American Mathematical Society (Graduate Studies in Mathematics 14)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL3290089W) · ISBN [9780821827833](https://openlibrary.org/isbn/9780821827833)
    A physicist-friendly graduate analysis text focused on sharp inequalities, Lp and Sobolev spaces, rearrangements and their use in quantum mechanics.
-3. ⚠️ **Real and Complex Analysis**. Rudin, Walter, 1966. _McGraw-Hill (3rd ed. 1987)_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0142.01701)
+3. **Real and Complex Analysis**. Rudin, Walter, 1966. _McGraw-Hill (3rd ed. 1987)_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0142.01701)
    'Big Rudin', the standard graduate text that develops measure theory, Lp and Hilbert spaces, and complex analysis as one unified subject.
 4. **Lecture 13: Lp Space Theory**. MIT OpenCourseWare, 2022. _MIT OpenCourseWare (YouTube)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=BYR1fXW95zY)
    A lecture from MIT's introductory functional analysis course defining Lp spaces of Lebesgue-integrable functions and proving they are complete, the Riesz-Fischer theorem.
 5. 🔒 **Real Analysis: Measure Theory, Integration, and Hilbert Spaces**. Stein, Elias M.; Shakarchi, Rami, 2005. _Princeton University Press (Princeton Lectures in Analysis III)_. `undergrad · textbook · textbook`
    The standard readable course on Lebesgue integration, L1 and L2 spaces with Riesz-Fischer, and the differentiation and Hilbert-transform ideas that lead to singular integrals.
-6. ⚠️ **A Radical Approach to Lebesgue's Theory of Integration**. Bressoud, David M., 2008. _Cambridge University Press / MAA_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL14861746W) · ISBN [9780521711838](https://openlibrary.org/isbn/9780521711838)
+6. **A Radical Approach to Lebesgue's Theory of Integration**. Bressoud, David M., 2008. _Cambridge University Press / MAA_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL14861746W) · ISBN [9780521711838](https://openlibrary.org/isbn/9780521711838)
    A historically motivated introduction to measure and the Lebesgue integral, following the problems from Riemann to Lebesgue that forced the new theory.
 
 ---

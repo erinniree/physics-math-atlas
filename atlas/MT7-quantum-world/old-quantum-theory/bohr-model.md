@@ -52,13 +52,13 @@ Rutherford's nuclear atom should have collapsed in a split second according to c
    Explains why a few alpha particles bounce straight back from gold foil: almost all of an atom's mass and positive charge sits in a tiny central nucleus. It replaced the "plum pudding" picture and set up every later atomic model.
 2. ✅ **Zur Quantentheorie der Spektrallinien**. Sommerfeld, Arnold, 1916. _Annalen der Physik 356(17), 1-94_. `research · paper · milestone`. [DOI 10.1002/andp.19163561702](https://doi.org/10.1002/andp.19163561702)
    Generalises Bohr's orbits to ellipses with relativistic corrections, explaining the fine structure of hydrogen lines; the high point of the old quantum theory and the origin of the fine-structure constant.
-3. ⚠️ **The Conceptual Development of Quantum Mechanics**. Jammer, Max, 1966. _McGraw-Hill_. `grad · survey · survey`. [link](https://archive.org/details/isbn_070322791)
+3. **The Conceptual Development of Quantum Mechanics**. Jammer, Max, 1966. _McGraw-Hill_. `grad · survey · survey`. [link](https://archive.org/details/isbn_070322791)
    Classic history of how quantum mechanics was built, from Planck to the Copenhagen interpretation.
-4. ⚠️ **Sources of Quantum Mechanics**. van der Waerden, B. L., 1967. _North-Holland (Dover reprint 2007)_. `research · book · survey`. [link](https://zbmath.org/?q=an:0151.43604)
+4. **Sources of Quantum Mechanics**. van der Waerden, B. L., 1967. _North-Holland (Dover reprint 2007)_. `research · book · survey`. [link](https://zbmath.org/?q=an:0151.43604)
    English translations of the key 1917-1926 papers that created matrix mechanics (Einstein, Bohr, Kramers, Heisenberg, Born, Jordan, Dirac, Pauli), with a historical introduction.
-5. ⚠️ **Inward Bound: Of Matter and Forces in the Physical World**. Pais, Abraham, 1986. _Oxford University Press_. `undergrad · survey · survey`. [link](https://archive.org/details/inwardboundofmat0000pais) · ISBN [9780198519713](https://openlibrary.org/isbn/9780198519713)
+5. **Inward Bound: Of Matter and Forces in the Physical World**. Pais, Abraham, 1986. _Oxford University Press_. `undergrad · survey · survey`. [link](https://archive.org/details/inwardboundofmat0000pais) · ISBN [9780198519713](https://openlibrary.org/isbn/9780198519713)
    A physicist-historian's detailed history of subatomic physics from radioactivity to the gauge theories of the 1980s.
-6. ⚠️ **The Nobel Prize in Physics 1922 (Bohr)**. Nobel Foundation, 1922. _NobelPrize.org_. `popular · encyclopedia · milestone`. [link](https://www.nobelprize.org/prizes/physics/1922/summary/)
+6. **The Nobel Prize in Physics 1922 (Bohr)**. Nobel Foundation, 1922. _NobelPrize.org_. `popular · encyclopedia · milestone`. [link](https://www.nobelprize.org/prizes/physics/1922/summary/)
    Bohr honoured 'for his services in the investigation of the structure of atoms and of the radiation emanating from them'.
 7. **Physics of Atoms and Molecules (2nd edition)**. Bransden, B. H.; Joachain, C. J., 2003. _Prentice Hall / Pearson_. `undergrad · textbook · textbook`
    The comprehensive classic covering atomic structure, molecules and their spectra, and atom-light interaction, with history.

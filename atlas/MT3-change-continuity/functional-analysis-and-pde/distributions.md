@@ -34,18 +34,18 @@ Laurent Schwartz's 1950-51 theory, which won him the 1950 Fields Medal, gave rig
 
 1. **Théorie des distributions (2 vols., 1950-1951)**. Schwartz, Laurent, 1950. _Hermann, Paris (Actualités scientifiques et industrielles)_. `research · book · origin`
    Schwartz's systematic theory of generalized functions, making the Dirac delta and derivatives of non-smooth functions rigorous and extending the Fourier transform to them; it earned him the 1950 Fields Medal.
-2. ⚠️ **Functional Analysis: Introduction to Further Topics in Analysis (Princeton Lectures in Analysis IV)**. Stein, Elias M.; Shakarchi, Rami, 2011. _Princeton University Press_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A1235.46001) · ISBN [9780691113876](https://openlibrary.org/isbn/9780691113876)
+2. **Functional Analysis: Introduction to Further Topics in Analysis (Princeton Lectures in Analysis IV)**. Stein, Elias M.; Shakarchi, Rami, 2011. _Princeton University Press_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A1235.46001) · ISBN [9780691113876](https://openlibrary.org/isbn/9780691113876)
    Lp spaces, distributions, Baire category, oscillatory integrals and an introduction to probability, all framed by applications in Fourier analysis and PDE.
 
 ## SHOULD read/watch
 
 1. **The Analysis of Linear Partial Differential Operators (4 vols.)**. Hörmander, Lars, 1983. _Springer (Grundlehren)_. `research · textbook · survey`. [link](https://openlibrary.org/works/OL3505069W) · ISBN [9783540006626](https://openlibrary.org/isbn/9783540006626)
    Hörmander's monumental treatise on the linear theory of PDE: distributions, Fourier analysis, pseudodifferential and Fourier integral operators, and microlocal analysis.
-2. ⚠️ **Functional Analysis**. Rudin, Walter, 1973. _McGraw-Hill_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0253.46001)
+2. **Functional Analysis**. Rudin, Walter, 1973. _McGraw-Hill_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0253.46001)
    A rigorous graduate text covering topological vector spaces, distributions, Fourier transforms and Banach algebras.
-3. ⚠️ **Analysis**. Lieb, Elliott H.; Loss, Michael, 1997. _American Mathematical Society (Graduate Studies in Mathematics 14)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL3290089W) · ISBN [9780821827833](https://openlibrary.org/isbn/9780821827833)
+3. **Analysis**. Lieb, Elliott H.; Loss, Michael, 1997. _American Mathematical Society (Graduate Studies in Mathematics 14)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL3290089W) · ISBN [9780821827833](https://openlibrary.org/isbn/9780821827833)
    A physicist-friendly graduate analysis text focused on sharp inequalities, Lp and Sobolev spaces, rearrangements and their use in quantum mechanics.
-4. ⚠️ **Fourier Analysis**. Körner, T. W., 1988. _Cambridge University Press_. `undergrad · textbook · learning`. [link](https://openlibrary.org/works/OL25683645W) · ISBN [9781009230056](https://openlibrary.org/isbn/9781009230056)
+4. **Fourier Analysis**. Körner, T. W., 1988. _Cambridge University Press_. `undergrad · textbook · learning`. [link](https://openlibrary.org/works/OL25683645W) · ISBN [9781009230056](https://openlibrary.org/isbn/9781009230056)
    A famously readable collection of short chapters on Fourier series and their uses, including the long story of pointwise convergence that ended with Carleson's 1966 theorem and an introduction to distributions.
 5. **A Guide to Distribution Theory and Fourier Transforms**. Strichartz, Robert S., 2003. _World Scientific (reprint of 1994 CRC ed.)_. `undergrad · textbook · textbook`
    A friendly undergraduate guide to generalized functions like the Dirac delta, their Fourier transforms and uses in solving PDEs, with a first look at Sobolev spaces and singularities.

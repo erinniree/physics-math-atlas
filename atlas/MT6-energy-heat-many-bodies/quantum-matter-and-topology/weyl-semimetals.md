@@ -40,7 +40,7 @@ Predicted in 2011 and discovered in TaAs in 2015, Weyl semimetals realized parti
 
 1. ✅ **Experimental Discovery of Weyl Semimetal TaAs**. Lv, B. Q.; Weng, H. M.; Fu, B. B. et al., 2015. _Physical Review X_. `research · paper · milestone`. [DOI 10.1103/physrevx.5.031013](https://doi.org/10.1103/physrevx.5.031013)
    Simultaneous independent discovery of Weyl fermions in TaAs.
-2. ⚠️ **Modern Condensed Matter Physics**. Girvin, Steven M.; Yang, Kun, 2019. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9781107137394) · ISBN [9781107137394](https://openlibrary.org/isbn/9781107137394)
+2. **Modern Condensed Matter Physics**. Girvin, Steven M.; Yang, Kun, 2019. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9781107137394) · ISBN [9781107137394](https://openlibrary.org/isbn/9781107137394)
    A modern graduate text that puts topology, Berry phases and quantum Hall physics alongside the classic topics.
 3. ✅ **Topology in Condensed Matter: Tying Quantum Knots (online course)**. Akhmerov, Anton; Delft University of Technology, 2015. _TU Delft / edX; topocondmat.org_. `grad · course · learning`. [link](https://topocondmat.org/)
    Free online course with notes, code and expert video talks: Berry phase, Kitaev chain and Majoranas, Chern and Z2 insulators, Weyl semimetals.

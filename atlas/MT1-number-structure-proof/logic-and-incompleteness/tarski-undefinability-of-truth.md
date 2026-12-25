@@ -38,7 +38,7 @@ It separated the language being studied from the language used to study it, whic
 
 1. ✅ **Tarski’s Truth Definitions**. Stanford Encyclopedia of Philosophy. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/tarski-truth/)
    Tarski’s definition of truth for formal languages and the undefinability theorem.
-2. ⚠️ **Gödel Without (Too Many) Tears**. Smith, Peter, 2020. _Logic Matters (free notes)_. `undergrad · lecture-notes · learning`
+2. **Gödel Without (Too Many) Tears**. Smith, Peter, 2020. _Logic Matters (free notes)_. `undergrad · lecture-notes · learning`
    Free, gentle lecture notes on the incompleteness theorems that also prove Tarski's theorem that arithmetic truth cannot be defined inside arithmetic.
 3. ✅ **An Introduction to Gödel’s Theorems (2nd ed.)**. Smith, Peter, 2013. _Cambridge University Press_. `undergrad · textbook · textbook`. [DOI 10.1017/cbo9781139149105](https://doi.org/10.1017/cbo9781139149105)
    The standard undergraduate textbook on incompleteness, including a clear treatment of Tarski's definition of truth and his undefinability theorem.

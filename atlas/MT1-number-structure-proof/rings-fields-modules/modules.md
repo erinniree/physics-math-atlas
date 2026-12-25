@@ -46,12 +46,12 @@ Introduced by Dedekind and made central by Noether, modules unify linear algebra
    A graduate algebra course that uses the language of categories from the start and ends with homological algebra; a modern bridge between classical algebra and categorical thinking.
 3. ✅ **MIT 18.702 Algebra II (Spring 2011)**. Artin, Michael, 2011. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/18-702-algebra-ii-spring-2011/)
    Second half of Artin's course: representations, rings, modules, fields and Galois theory.
-4. ⚠️ **Commutative Algebra with a View Toward Algebraic Geometry**. Eisenbud, David, 1995. _Springer (Graduate Texts in Mathematics 150)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL473824W) · ISBN [9780387942698](https://openlibrary.org/isbn/9780387942698)
+4. **Commutative Algebra with a View Toward Algebraic Geometry**. Eisenbud, David, 1995. _Springer (Graduate Texts in Mathematics 150)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL473824W) · ISBN [9780387942698](https://openlibrary.org/isbn/9780387942698)
    A large, motivated graduate text on commutative rings that keeps the geometry in view and includes Gröbner bases and homological methods.
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- ⚠️ **Basic Algebra I and II**. Jacobson, Nathan, 1974. _W. H. Freeman (Dover reprint)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL3290144W) · ISBN [9780716714804](https://openlibrary.org/isbn/9780716714804)
+- **Basic Algebra I and II**. Jacobson, Nathan, 1974. _W. H. Freeman (Dover reprint)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL3290144W) · ISBN [9780716714804](https://openlibrary.org/isbn/9780716714804)
 
 </details>
 

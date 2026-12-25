@@ -65,13 +65,13 @@ The maser (1954) and laser (1960) turned a 1917 thought experiment into the most
    The first gas laser and the first continuous one, the helium-neon laser.
 2. **Principles of Lasers (5th edition)**. Svelto, Orazio, 2010. _Springer_. `undergrad · textbook · textbook`
    A clear, widely used introduction to laser physics, more approachable than Siegman.
-3. ⚠️ **Fundamentals of Photonics (3rd ed.)**. Saleh, Bahaa E. A.; Teich, Malvin Carl, 2019. _Wiley_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL14943409W)
+3. **Fundamentals of Photonics (3rd ed.)**. Saleh, Bahaa E. A.; Teich, Malvin Carl, 2019. _Wiley_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL14943409W)
    The standard broad textbook of modern photonics: beams, fibres, lasers, semiconductors, nonlinear and quantum optics.
 4. **How the Laser Happened: Adventures of a Scientist**. Townes, Charles H., 1999. _Oxford University Press_. `popular · popular-book · learning`
    The inventor of the maser explains, in plain language, how the idea arose and grew into the laser.
 5. **Beam: The Race to Make the Laser**. Hecht, Jeff, 2005. _Oxford University Press_. `popular · popular-book · learning`
    The story of the competition between Townes, Gould, Maiman and others to build the first laser.
-6. ⚠️ **Optics (5th ed.)**. Hecht, Eugene, 2017. _Pearson_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL29783W) · ISBN [9780201028355](https://openlibrary.org/isbn/9780201028355)
+6. **Optics (5th ed.)**. Hecht, Eugene, 2017. _Pearson_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL29783W) · ISBN [9780201028355](https://openlibrary.org/isbn/9780201028355)
    The standard undergraduate optics textbook: rays, lenses, waves, interference, diffraction, polarisation and lasers, richly illustrated with history.
 7. **Light: A Very Short Introduction**. Walmsley, Ian A., 2015. _Oxford University Press_. `popular · popular-book · learning`
    Compact popular overview of what light is, from waves to photons and lasers.

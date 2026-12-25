@@ -8,7 +8,7 @@ _Also known as:_ quantum critical point, strange metal, heavy-fermion criticalit
 |---|---|---|---|---|
 | theory | active-research | ★★★★★ | 1999 | Sachdev, Subir; Coleman, Piers; Hertz, John |
 
-**Origin work:** ⚠️ [Quantum Phase Transitions](https://openlibrary.org/isbn/9781139079464) (Sachdev, 1999)
+**Origin work:** [Quantum Phase Transitions](https://openlibrary.org/isbn/9781139079464) (Sachdev, 1999)
 
 ## What it is
 
@@ -33,14 +33,14 @@ Quantum criticality is a leading explanation for 'strange metals' and the odd no
 
 ## MUST read/watch
 
-1. ⚠️ **Quantum Phase Transitions**. Sachdev, Subir, 1999. _Cambridge University Press (2nd ed. 2011)_. `research · textbook · textbook`. [link](https://openlibrary.org/isbn/9781139079464) · ISBN [9781139079464](https://openlibrary.org/isbn/9781139079464)
+1. **Quantum Phase Transitions**. Sachdev, Subir, 1999. _Cambridge University Press (2nd ed. 2011)_. `research · textbook · textbook`. [link](https://openlibrary.org/isbn/9781139079464) · ISBN [9781139079464](https://openlibrary.org/isbn/9781139079464)
    The defining monograph on phase transitions at zero temperature driven by quantum fluctuations.
 2. ✅ **Quantum criticality**. Coleman, Piers; Schofield, Andrew J., 2005. _Nature_. `undergrad · survey · survey`. [DOI 10.1038/nature03279](https://doi.org/10.1038/nature03279)
    Readable review of quantum phase transitions at absolute zero and the 'strange metals' found near them.
 
 ## SHOULD read/watch
 
-1. ⚠️ **Introduction to Many-Body Physics**. Coleman, Piers, 2015. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9781139020916) · ISBN [9781139020916](https://openlibrary.org/isbn/9781139020916)
+1. **Introduction to Many-Body Physics**. Coleman, Piers, 2015. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9781139020916) · ISBN [9781139020916](https://openlibrary.org/isbn/9781139020916)
    A clear modern course in many-body methods with lively physical motivation, strong on Fermi liquids, magnetism and the Kondo effect.
 2. **Subir Sachdev explains "Quantum Phase Transitions"**. Sachdev, Subir, 2014. _YouTube (International Centre for Theoretical Physics)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=_LILRUprucU)
    Five-minute explanation of phase transitions driven by quantum fluctuations at absolute zero.

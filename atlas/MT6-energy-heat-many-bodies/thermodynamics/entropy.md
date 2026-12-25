@@ -59,7 +59,7 @@ Entropy is the bridge concept of this meta-theme: from engines (Clausius) to ato
 
 ## SHOULD read/watch
 
-1. ⚠️ **The Laws of Thermodynamics: A Very Short Introduction**. Atkins, Peter, 2010. _Oxford University Press_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL15588367W) · ISBN [9780199572199](https://openlibrary.org/isbn/9780199572199)
+1. **The Laws of Thermodynamics: A Very Short Introduction**. Atkins, Peter, 2010. _Oxford University Press_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL15588367W) · ISBN [9780199572199](https://openlibrary.org/isbn/9780199572199)
    Short, elegant tour of the zeroth to third laws for a lay reader: temperature, energy, entropy, free energy and absolute zero.
 2. ✅ **The physics and mathematics of the second law of thermodynamics**. Lieb, Elliott H.; Yngvason, Jakob, 1999. _Physics Reports 310, 1_. `research · survey · milestone`. [link](https://doi.org/10.1016/S0370-1573%2898%2900082-9) · [DOI 10.1016/s0370-1573(98)00082-9](https://doi.org/10.1016/s0370-1573%2898%2900082-9)
    Rebuilds entropy from a few axioms about which states can be reached from which (adiabatic accessibility), without heat engines or statistics.
@@ -67,7 +67,7 @@ Entropy is the bridge concept of this meta-theme: from engines (Clausius) to ato
    Argues a black hole has real entropy proportional to its horizon area, otherwise throwing hot gas into one would break the second law of thermodynamics.
 4. ✅ **Modern Physics: Statistical Mechanics (The Theoretical Minimum, Spring 2013)**. Susskind, Leonard, 2013. _Stanford Continuing Studies_. `intro · video · learning`. [link](https://theoreticalminimum.com/node/505)
    Ten informal recorded lectures for adults with some calculus: entropy as conservation of information, the Boltzmann distribution, and phase transitions.
-5. ⚠️ **The Misunderstood Nature of Entropy**. PBS Space Time (O'Dowd, Matt), 2018. _PBS Space Time_. `popular · video · learning`. [link](https://www.pbs.org/video/the-misunderstood-nature-of-entropy-nyv9bu)
+5. **The Misunderstood Nature of Entropy**. PBS Space Time (O'Dowd, Matt), 2018. _PBS Space Time_. `popular · video · learning`. [link](https://www.pbs.org/video/the-misunderstood-nature-of-entropy-nyv9bu)
    Why entropy is better thought of as how evenly energy is spread among microstates than as "disorder".
 6. **Elements of Information Theory**. Cover, Thomas M.; Thomas, Joy A., 1991. _Wiley_. `grad · textbook · textbook`. [link](https://archive.org/details/elementsofinform0000cove) · ISBN [9780471062592](https://openlibrary.org/isbn/9780471062592)
    The standard textbook of information theory: entropy, data compression, channel capacity, rate-distortion, network information theory and links to statistics and gambling.
@@ -75,7 +75,7 @@ Entropy is the bridge concept of this meta-theme: from engines (Clausius) to ato
    Cambridge undergraduate notes: ensembles, quantum gases (with white-dwarf degeneracy pressure), the Ising model, critical points and Landau theory, written with unusual clarity.
 8. ✅ **Lectures on Kinetic Theory**. Tong, David, 2012. _University of Cambridge, DAMTP_. `grad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/kinetic.html)
    Notes on how macroscopic irreversible behaviour emerges: Brownian motion and the Langevin and Fokker-Planck equations, the Boltzmann equation and H-theorem, and the derivation of fluid equations.
-9. ⚠️ **The Order of Time**. Rovelli, Carlo, 2018. _Allen Lane / Riverhead_. `popular · popular-book · learning`. [link](https://archive.org/details/the-order-of-time-carlo-rovelli)
+9. **The Order of Time**. Rovelli, Carlo, 2018. _Allen Lane / Riverhead_. `popular · popular-book · learning`. [link](https://archive.org/details/the-order-of-time-carlo-rovelli)
    Short, lyrical popular book on the nature of time, including how quantum gravity equations lack a time variable.
 10. ✅ **Probability Theory: The Logic of Science**. Jaynes, Edwin T., 2003. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/cbo9780511790423](https://doi.org/10.1017/cbo9780511790423) · ISBN [9780521592710](https://openlibrary.org/isbn/9780521592710)
    Jaynes's passionate case that probability is extended logic: derives the rules from Cox's theorem and develops Bayesian inference and maximum entropy; famous and opinionated.
@@ -95,7 +95,7 @@ Entropy is the bridge concept of this meta-theme: from engines (Clausius) to ato
    Short, crisp lectures on classical thermodynamics by Fermi; still one of the clearest compact treatments of the laws and the Carnot argument.
 18. **Thermodynamics and an Introduction to Thermostatistics**. Callen, Herbert B., 1985. _Wiley (2nd ed.)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL5476988W) · ISBN [9780471862567](https://openlibrary.org/isbn/9780471862567)
    The classic axiomatic treatment of thermodynamics: start from entropy as a function of energy, volume and particle number, and derive everything (potentials, stability, phase equilibria) cleanly.
-19. ⚠️ **From Eternity to Here: The Quest for the Ultimate Theory of Time**. Carroll, Sean, 2010. _Dutton_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL5752308W) · ISBN [9780452296541](https://openlibrary.org/isbn/9780452296541)
+19. **From Eternity to Here: The Quest for the Ultimate Theory of Time**. Carroll, Sean, 2010. _Dutton_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL5752308W) · ISBN [9780452296541](https://openlibrary.org/isbn/9780452296541)
    Popular book on why time has a direction: Boltzmann's entropy, the low-entropy Big Bang, and the open cosmological puzzle behind the second law.
 20. ✅ **Translation of Ludwig Boltzmann's 1877 paper "On the Relationship between the Second Fundamental Theorem of the Mechanical Theory of Heat and Probability Calculations Regarding the Conditions for Thermal Equilibrium"**. Sharp, Kim; Matschinsky, Franz, 2015. _Entropy 17(4)_. `grad · historical-text · origin`. [DOI 10.3390/e17041971](https://doi.org/10.3390/e17041971)
    English translation of Boltzmann's 1877 paper linking entropy to counting microscopic arrangements, the bridge between heat and the mechanics of atoms.
@@ -103,13 +103,13 @@ Entropy is the bridge concept of this meta-theme: from engines (Clausius) to ato
    Kolmogorov-Sinai entropy measures how chaotic a dynamical system is; Sinai made it a usable invariant.
 22. 🔗 **The Biggest Ideas in the Universe (video series)**. Carroll, Sean M., 2020. _YouTube (Sean Carroll)_. `intro · video · learning`. [link](https://www.youtube.com/@seancarroll)
    Sean Carroll's lecture series explaining the core equations of physics to non-specialists, with real maths; later the basis of his book series.
-23. ⚠️ **In Pursuit of the Unknown: 17 Equations That Changed the World**. Stewart, Ian, 2012. _Basic Books / Profile_. `popular · popular-book · learning`. [link](https://archive.org/details/inpursuitofunkno0000stew) · ISBN [9780465029730](https://openlibrary.org/isbn/9780465029730)
+23. **In Pursuit of the Unknown: 17 Equations That Changed the World**. Stewart, Ian, 2012. _Basic Books / Profile_. `popular · popular-book · learning`. [link](https://archive.org/details/inpursuitofunkno0000stew) · ISBN [9780465029730](https://openlibrary.org/isbn/9780465029730)
    Seventeen equations, from Pythagoras to Black-Scholes, each explained with its history and its consequences: a compact map of how mathematics shaped physics and society.
 24. **The Emperor's New Mind**. Penrose, Roger, 1989. _Oxford University Press_. `popular · popular-book · critique`
    A tour of computation, Godel's theorem, relativity and quantum mechanics, arguing (controversially) that the mind is not an algorithm.
-25. ⚠️ **The Fabric of the Cosmos: Space, Time, and the Texture of Reality**. Greene, Brian, 2004. _Knopf_. `popular · popular-book · learning`. [link](https://archive.org/details/fabricofcosmossp0000gree_i1g2) · ISBN [9780375412882](https://openlibrary.org/isbn/9780375412882)
+25. **The Fabric of the Cosmos: Space, Time, and the Texture of Reality**. Greene, Brian, 2004. _Knopf_. `popular · popular-book · learning`. [link](https://archive.org/details/fabricofcosmossp0000gree_i1g2) · ISBN [9780375412882](https://openlibrary.org/isbn/9780375412882)
    What space and time really are: relativity, entanglement, the arrow of time and inflationary cosmology for non-specialists.
-26. ⚠️ **Seven Brief Lessons on Physics**. Rovelli, Carlo, 2014. _Adelphi (Italian); Allen Lane / Riverhead (English 2015)_. `popular · popular-book · learning`. [link](https://archive.org/details/sevenbrieflesson0000rove_d3x5) · ISBN [9780141981727](https://openlibrary.org/isbn/9780141981727)
+26. **Seven Brief Lessons on Physics**. Rovelli, Carlo, 2014. _Adelphi (Italian); Allen Lane / Riverhead (English 2015)_. `popular · popular-book · learning`. [link](https://archive.org/details/sevenbrieflesson0000rove_d3x5) · ISBN [9780141981727](https://openlibrary.org/isbn/9780141981727)
    Seven short essays on relativity, quanta, particles, gravity and heat, a poetic overview of modern physics in under 100 pages.
 27. ✅ **8.044 Statistical Physics I (Spring 2013)**. Greytak, Thomas, 2013. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-044-statistical-physics-i-spring-2013/)
    MIT's undergraduate course on heat, entropy and the probabilistic view of matter.
@@ -120,8 +120,8 @@ Entropy is the bridge concept of this meta-theme: from engines (Clausius) to ato
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- ⚠️ **The Great Equations: Breakthroughs in Science from Pythagoras to Heisenberg**. Crease, Robert P., 2008. _W. W. Norton_. `popular · popular-book · learning`. [link](https://archive.org/details/greatequationsbr0000crea) · ISBN [9780393062045](https://openlibrary.org/isbn/9780393062045)
-- ⚠️ **Ludwig Boltzmann: The Man Who Trusted Atoms**. Cercignani, Carlo, 1998. _Oxford University Press_. `undergrad · popular-book · survey`. [link](https://archive.org/details/ludwigboltzmannm0000cerc) · ISBN [9780198501541](https://openlibrary.org/isbn/9780198501541)
+- **The Great Equations: Breakthroughs in Science from Pythagoras to Heisenberg**. Crease, Robert P., 2008. _W. W. Norton_. `popular · popular-book · learning`. [link](https://archive.org/details/greatequationsbr0000crea) · ISBN [9780393062045](https://openlibrary.org/isbn/9780393062045)
+- **Ludwig Boltzmann: The Man Who Trusted Atoms**. Cercignani, Carlo, 1998. _Oxford University Press_. `undergrad · popular-book · survey`. [link](https://archive.org/details/ludwigboltzmannm0000cerc) · ISBN [9780198501541](https://openlibrary.org/isbn/9780198501541)
 
 </details>
 

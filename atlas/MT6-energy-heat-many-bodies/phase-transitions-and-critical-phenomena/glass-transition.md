@@ -38,7 +38,7 @@ Anderson called it perhaps the deepest unsolved problem in solid-state theory. I
    The reference collection on replica-symmetry breaking with reprints of the key papers and applications to optimisation and neural networks.
 2. **In a Flight of Starlings: The Wonders of Complex Systems**. Parisi, Giorgio, 2023. _Penguin Press_. `popular · popular-book · learning`
    The 2021 Nobel laureate's short memoir-cum-explainer on starling flocks, spin glasses and disordered systems.
-3. ⚠️ **The Nobel Prize in Physics 2021 - Popular science background (complex physical systems)**. Royal Swedish Academy of Sciences, 2021. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2021/popular-information/)
+3. **The Nobel Prize in Physics 2021 - Popular science background (complex physical systems)**. Royal Swedish Academy of Sciences, 2021. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2021/popular-information/)
    Explains Parisi's theory of hidden order in disordered systems such as spin glasses, alongside Manabe and Hasselmann's climate physics.
 
 ---

@@ -37,7 +37,7 @@ Instead of five rival theories there was one web of descriptions, each valid in 
 
 1. ✅ **String Theory Dynamics In Various Dimensions**. Witten, Edward, 1995. _Nuclear Physics B_. `research · paper · origin`. [link](https://arxiv.org/abs/hep-th/9503124) · [DOI 10.1016/0550-3213(95)00158-o](https://doi.org/10.1016/0550-3213%2895%2900158-o) · [arXiv:hep-th/9503124](https://arxiv.org/abs/hep-th/9503124)
    Shows that the five different string theories and eleven-dimensional supergravity are linked by dualities, hinting at a single underlying theory later called M-theory. It launched the 'second superstring revolution'.
-2. ⚠️ **String Theory and M-Theory: A Modern Introduction**. Becker, Katrin; Becker, Melanie; Schwarz, John, 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL16955668W) · ISBN [9780521860697](https://openlibrary.org/isbn/9780521860697)
+2. **String Theory and M-Theory: A Modern Introduction**. Becker, Katrin; Becker, Melanie; Schwarz, John, 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL16955668W) · ISBN [9780521860697](https://openlibrary.org/isbn/9780521860697)
    A modern graduate text covering dualities, M-theory, flux compactifications and black hole microstates.
 
 ## SHOULD read/watch

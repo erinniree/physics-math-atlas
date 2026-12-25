@@ -66,10 +66,10 @@ flowchart TD
   style x_MT5_motion_fields_forces fill:#f6f6f6,stroke:#ff7f0e,stroke-dasharray:4 3
   x_MT0_origins(["Origins ancient to early-modern"])
   style x_MT0_origins fill:#f6f6f6,stroke:#8c6d31,stroke-dasharray:4 3
-  x_MT2_space_shape(["Space and shape"])
-  style x_MT2_space_shape fill:#f6f6f6,stroke:#2ca02c,stroke-dasharray:4 3
   x_MT4_chance_information_computation(["Chance, information and computation"])
   style x_MT4_chance_information_computation fill:#f6f6f6,stroke:#9467bd,stroke-dasharray:4 3
+  x_MT2_space_shape(["Space and shape"])
+  style x_MT2_space_shape fill:#f6f6f6,stroke:#2ca02c,stroke-dasharray:4 3
   x_MT6_energy_heat_many_bodies(["Energy, heat and many bodies"])
   style x_MT6_energy_heat_many_bodies fill:#f6f6f6,stroke:#e377c2,stroke-dasharray:4 3
   x_MT0_origins -.->|15| t_calculus_and_its_founding
@@ -136,8 +136,8 @@ flowchart TD
 | [Number, structure and proof](../MT1-number-structure-proof/README.md) | 31 | 17 |
 | [Motion, fields and forces (classical physics)](../MT5-motion-fields-forces/README.md) | 21 | 24 |
 | [Origins: ancient to early-modern](../MT0-origins/README.md) | 31 | 4 |
-| [Space and shape](../MT2-space-shape/README.md) | 6 | 23 |
 | [Chance, information and computation](../MT4-chance-information-computation/README.md) | 13 | 16 |
+| [Space and shape](../MT2-space-shape/README.md) | 6 | 23 |
 | [Energy, heat and many bodies](../MT6-energy-heat-many-bodies/README.md) | 5 | 14 |
 | [The quantum world](../MT7-quantum-world/README.md) | 0 | 16 |
 | [Spacetime and the cosmos](../MT8-spacetime-cosmos/README.md) | 4 | 10 |

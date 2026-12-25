@@ -59,8 +59,8 @@ flowchart TD
   style x_MT8_spacetime_cosmos fill:#f6f6f6,stroke:#bcbd22,stroke-dasharray:4 3
   x_MT3_change_continuity(["Change and continuity"])
   style x_MT3_change_continuity fill:#f6f6f6,stroke:#d62728,stroke-dasharray:4 3
-  x_MT2_space_shape(["Space and shape"])
-  style x_MT2_space_shape fill:#f6f6f6,stroke:#2ca02c,stroke-dasharray:4 3
+  x_MT9_big_picture(["The big picture unifications, open prob…"])
+  style x_MT9_big_picture fill:#f6f6f6,stroke:#7f7f7f,stroke-dasharray:4 3
   x_MT4_chance_information_computation -.->|18| t_kinetic_theory_and_statistical_mechanics
   x_MT7_quantum_world -.->|16| t_crystals_and_electrons
   x_MT7_quantum_world -.->|12| t_quantum_matter_and_topology
@@ -68,7 +68,6 @@ flowchart TD
   t_magnetism_and_superconductivity -.->|11| x_MT7_quantum_world
   x_MT7_quantum_world -.->|10| t_magnetism_and_superconductivity
   t_thermodynamics -.->|10| x_MT8_spacetime_cosmos
-  x_MT2_space_shape -.->|9| t_quantum_matter_and_topology
   x_MT4_chance_information_computation -.->|8| t_nonequilibrium_and_complex_systems
   t_kinetic_theory_and_statistical_mechanics -.->|8| x_MT4_chance_information_computation
   x_MT4_chance_information_computation -.->|7| t_phase_transitions_and_critical_phenomena
@@ -89,6 +88,7 @@ flowchart TD
   t_thermodynamics -.->|3| x_MT4_chance_information_computation
   t_nonequilibrium_and_complex_systems -.->|3| x_MT7_quantum_world
   t_phase_transitions_and_critical_phenomena -.->|3| x_MT8_spacetime_cosmos
+  t_phase_transitions_and_critical_phenomena -.->|3| x_MT9_big_picture
   x_MT3_change_continuity -.->|2| t_crystals_and_electrons
   x_MT3_change_continuity -.->|2| t_nonequilibrium_and_complex_systems
   style t_thermodynamics fill:#fbe9f5,stroke:#e377c2
@@ -123,9 +123,9 @@ flowchart TD
 | [Motion, fields and forces (classical physics)](../MT5-motion-fields-forces/README.md) | 17 | 7 |
 | [Spacetime and the cosmos](../MT8-spacetime-cosmos/README.md) | 3 | 19 |
 | [Change and continuity](../MT3-change-continuity/README.md) | 14 | 5 |
-| [Space and shape](../MT2-space-shape/README.md) | 10 | 1 |
 | [The big picture: unifications, open problems and method](../MT9-big-picture/README.md) | 5 | 6 |
-| [Number, structure and proof](../MT1-number-structure-proof/README.md) | 2 | 0 |
+| [Space and shape](../MT2-space-shape/README.md) | 10 | 1 |
 | [Origins: ancient to early-modern](../MT0-origins/README.md) | 2 | 0 |
+| [Number, structure and proof](../MT1-number-structure-proof/README.md) | 2 | 0 |
 
 **Badges.** ✅ verified: an outside database (Crossref, OpenAlex, arXiv, Open Library, YouTube) or the page itself confirmed the title · 🔗 reachable: the link opens but the title was not machine-confirmed · 🔒 the site refuses automated checks, open it yourself · ⚠️ unverified: treat as a lead, not a citation · no badge: not checked yet (or the check services did not answer; rerun `tools/verify.py --retry-failed`).

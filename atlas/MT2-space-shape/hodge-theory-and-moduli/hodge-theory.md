@@ -42,7 +42,7 @@ It connects topology, analysis and algebra, and is a main tool for studying how 
    Hodge shows that the topology of a smooth projective variety is split into finer pieces by its complex structure (the Hodge decomposition), using harmonic forms. The starting point of Hodge theory.
 2. ✅ **Hodge Theory and Complex Algebraic Geometry I and II**. Voisin, Claire, 2002. _Cambridge University Press (Cambridge Studies in Advanced Mathematics 76, 77)_. `research · textbook · textbook`. [link](https://www.cambridge.org/core/books/hodge-theory-and-complex-algebraic-geometry-i/A6E52939BA107FFCB5A901D5B5D88025) · [DOI 10.1017/cbo9780511615344](https://doi.org/10.1017/cbo9780511615344) · ISBN [9780521802604](https://openlibrary.org/isbn/9780521802604)
    The standard modern textbook on Hodge theory, variations of Hodge structure and algebraic cycles, by a leading expert on the Hodge conjecture.
-3. ⚠️ **Principles of Algebraic Geometry**. Griffiths, Phillip; Harris, Joseph, 1978. _Wiley (Wiley Classics Library reprint 1994)_. `grad · textbook · textbook`. [link](https://search.worldcat.org/oclc/3843444) · ISBN [9780471050599](https://openlibrary.org/isbn/9780471050599)
+3. **Principles of Algebraic Geometry**. Griffiths, Phillip; Harris, Joseph, 1978. _Wiley (Wiley Classics Library reprint 1994)_. `grad · textbook · textbook`. [link](https://search.worldcat.org/oclc/3843444) · ISBN [9780471050599](https://openlibrary.org/isbn/9780471050599)
    The complex-analytic approach to algebraic geometry: Kähler manifolds, Hodge theory, Riemann surfaces and Jacobians, algebraic surfaces, residues. The standard reference for the transcendental side of the subject.
 
 ## SHOULD read/watch
@@ -55,7 +55,7 @@ It connects topology, analysis and algebra, and is a main tool for studying how 
    Introduces mixed Hodge structures on the cohomology of any complex algebraic variety, guided by the analogy with weights in the Weil conjectures.
 4. **The Hodge Conjecture (Millennium Prize Problem)**. Clay Mathematics Institute, 2000. _Clay Mathematics Institute_. `popular · survey · learning`. [link](https://www.claymath.org/millennium/hodge-conjecture/)
    The official problem page with a short description and Deligne's official problem statement of the Hodge conjecture.
-5. ⚠️ **The Millennium Problems: The Seven Greatest Unsolved Mathematical Puzzles of Our Time**. Devlin, Keith, 2002. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/millenniumproble0000devl_y0h3) · ISBN [9780465017294](https://openlibrary.org/isbn/9780465017294)
+5. **The Millennium Problems: The Seven Greatest Unsolved Mathematical Puzzles of Our Time**. Devlin, Keith, 2002. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/millenniumproble0000devl_y0h3) · ISBN [9780465017294](https://openlibrary.org/isbn/9780465017294)
    Plain-language chapters on each Clay Millennium problem, including the Navier-Stokes existence problem and the Hodge conjecture, explaining what they ask and why they matter.
 6. **Intro to Hodge Theory - Benjamin Thomas Bakker**. Bakker, Benjamin, 2025. _Institute for Advanced Study (YouTube)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=rI20Vp46JJU)
    Introductory lectures on Hodge theory: harmonic forms on Kähler manifolds, the Hodge decomposition, and how Hodge structures vary in families.

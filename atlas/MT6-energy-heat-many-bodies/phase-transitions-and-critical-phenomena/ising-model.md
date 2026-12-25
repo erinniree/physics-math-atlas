@@ -55,7 +55,7 @@ Dismissed in 1925 when Ising found no transition in one dimension, it became the
    Introductory video on the Ising model of magnetism and its phase transition (content inferred from title).
 7. **The Renormalisation Group**. Douglas Ashton, 2012. _YouTube (Douglas Ashton)_. `intro · video · learning`. [link](https://www.youtube.com/watch?v=MxRddFrEnPc)
    One-minute animation of repeated block-spin coarse-graining of an Ising model at, above and below the critical temperature.
-8. ⚠️ **The Nobel Prize in Physics 2024 - Popular science background (machine learning with artificial neural networks)**. Royal Swedish Academy of Sciences, 2024. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2024/popular-information/)
+8. **The Nobel Prize in Physics 2024 - Popular science background (machine learning with artificial neural networks)**. Royal Swedish Academy of Sciences, 2024. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2024/popular-information/)
    Explains Hopfield's associative-memory network built like a spin system and Hinton's Boltzmann machine, the physics roots of modern machine learning.
 9. ✅ **Crystal Statistics. I. A Two-Dimensional Model with an Order-Disorder Transition**. Onsager, Lars, 1944. _Physical Review 65, 117_. `research · paper · origin`. [DOI 10.1103/physrev.65.117](https://doi.org/10.1103/physrev.65.117)
    Exact solution of the two-dimensional Ising magnet, proving that a simple model with only neighbour interactions really has a sharp phase transition, with critical behaviour different from the crude mean-field picture.

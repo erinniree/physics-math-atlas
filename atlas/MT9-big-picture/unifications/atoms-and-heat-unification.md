@@ -48,7 +48,7 @@ This joined the science of heat engines to Newtonian mechanics through probabili
    Claims a full derivation of the equations of fluid flow from colliding hard spheres via the Boltzmann equation over long times, a major step on Hilbert's 1900 problem of axiomatising physics; scope disputed in a 2025 comment.
 2. **Warmth Disperses and Time Passes: The History of Heat**. von Baeyer, Hans Christian, 1998. _Modern Library_. `popular · popular-book · learning`
    A popular history of how heat went from an invisible fluid to the motion of atoms, via Carnot, Joule, Clausius, Maxwell and Boltzmann, ending in the statistical meaning of entropy.
-3. ⚠️ **The Feynman Lectures on Physics, Vol. I, Ch. 39: The Kinetic Theory of Gases**. Feynman, Richard P.; Leighton, Robert B.; Sands, Matthew, 1963. _Caltech (free online edition)_. `undergrad · textbook · textbook`. [link](https://www.feynmanlectures.caltech.edu/I_39.html)
+3. **The Feynman Lectures on Physics, Vol. I, Ch. 39: The Kinetic Theory of Gases**. Feynman, Richard P.; Leighton, Robert B.; Sands, Matthew, 1963. _Caltech (free online edition)_. `undergrad · textbook · textbook`. [link](https://www.feynmanlectures.caltech.edu/I_39.html)
    Feynman derives gas pressure and temperature from molecules bouncing around, showing directly that heat is the mechanical motion of atoms.
 4. **Les Atomes**. Perrin, Jean, 1913. _Felix Alcan, Paris_. `popular · historical-text · experiment`
    Perrin's account of thirteen independent measurements of Avogadro's number, including his Brownian-motion experiments, which convinced nearly everyone that atoms are real; Nobel Prize 1926.

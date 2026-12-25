@@ -38,7 +38,7 @@ Weierstrass built complex analysis on power series and continuation. Continuatio
 
 1. 🔒 **Visual Complex Analysis**. Needham, Tristan, 1997. _Clarendon Press, Oxford_. `undergrad · textbook · learning`. [link](https://zbmath.org/?q=an%3A0893.30001) · ISBN [9780198534471](https://openlibrary.org/isbn/9780198534471)
    Explains complex analysis almost entirely through pictures and geometric arguments in the spirit of Newton; the best book for building intuition about why complex functions behave as they do.
-2. ⚠️ **Functions of One Complex Variable**. Conway, John B., 1973. _Springer (Graduate Texts in Mathematics 11)_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0277.30001)
+2. **Functions of One Complex Variable**. Conway, John B., 1973. _Springer (Graduate Texts in Mathematics 11)_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0277.30001)
    A thorough graduate reference for complex analysis, covering analytic continuation, the Riemann mapping theorem, harmonic functions and entire functions.
 
 ---

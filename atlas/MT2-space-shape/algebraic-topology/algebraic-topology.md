@@ -52,11 +52,11 @@ Founded by Poincare's Analysis Situs (1895) and made rigorous through the 20th c
 
 ## SHOULD read/watch
 
-1. ⚠️ **Foundations of Algebraic Topology**. Eilenberg, Samuel; Steenrod, Norman, 1952. _Princeton Mathematical Series 15, Princeton University Press_. `grad · book · milestone`. [link](https://zbmath.org/3074646)
+1. **Foundations of Algebraic Topology**. Eilenberg, Samuel; Steenrod, Norman, 1952. _Princeton Mathematical Series 15, Princeton University Press_. `grad · book · milestone`. [link](https://zbmath.org/3074646)
    Put homology on an axiomatic footing: any theory obeying a short list of axioms gives the same answers on nice spaces. It unified competing homology theories and popularised the language of categories and functors.
 2. 🔒 **Differential Forms in Algebraic Topology**. Bott, Raoul; Tu, Loring W., 1982. _Springer, Graduate Texts in Mathematics 82_. `grad · textbook · textbook`. [link](https://zbmath.org/3782042)
    Teaches algebraic topology through calculus: de Rham cohomology, Poincare duality, spectral sequences and characteristic classes, all built from differential forms. Loved by physicists and geometers as the friendliest route to the topology they actually use.
-3. ⚠️ **Papers on Topology: Analysis Situs and Its Five Supplements (trans. John Stillwell)**. Poincare, Henri; Stillwell, John, 2010. _American Mathematical Society, History of Mathematics 37_. `grad · book · learning`. [link](https://zbmath.org/5796329) · ISBN [9780821852347](https://openlibrary.org/isbn/9780821852347)
+3. **Papers on Topology: Analysis Situs and Its Five Supplements (trans. John Stillwell)**. Poincare, Henri; Stillwell, John, 2010. _American Mathematical Society, History of Mathematics 37_. `grad · book · learning`. [link](https://zbmath.org/5796329) · ISBN [9780821852347](https://openlibrary.org/isbn/9780821852347)
    English translation of Poincare's founding topology papers, including the 1904 fifth supplement that poses the Poincare conjecture, with Stillwell's commentary. The way to read the origin of algebraic topology in the original.
 4. 🔗 **Topology and Geometry (lecture course, AIMS South Africa)**. Tokieda, Tadashi, 2014. _AIMS South Africa; TIB AV-Portal and YouTube_. `intro · video · learning`. [link](https://av.tib.eu/series/549)
    A playful, picture-driven lecture course that teaches the most useful ideas of topology and geometry with almost no machinery and many physical demonstrations. Ideal for a non-specialist who wants intuition first.
@@ -70,7 +70,7 @@ Founded by Poincare's Analysis Situs (1895) and made rigorous through the 20th c
    The standard physicist's textbook of modern geometry and topology: homotopy, homology, manifolds, bundles, connections, characteristic classes and index theorems, with gauge theory, monopoles and anomalies as examples.
 9. ✅ **Infinitesimal computations in topology**. Sullivan, Dennis, 1977. _Publications Mathématiques de l'IHÉS_. `research · paper · origin`. [DOI 10.1007/bf02684341](https://doi.org/10.1007/bf02684341)
    Rational homotopy theory: a computable algebraic model of shape using differential forms.
-10. ⚠️ **Topology: A First Course**. Munkres, James R., 1975. _Prentice Hall_. `undergrad · textbook · textbook`. [link](https://archive.org/details/isbn_9788177585797) · ISBN [9788177585797](https://openlibrary.org/isbn/9788177585797)
+10. **Topology: A First Course**. Munkres, James R., 1975. _Prentice Hall_. `undergrad · textbook · textbook`. [link](https://archive.org/details/isbn_9788177585797) · ISBN [9788177585797](https://openlibrary.org/isbn/9788177585797)
    The standard first text on topology: open sets, continuity, compactness and the fundamental group.
 
 <details><summary>Also worth a look (COULD)</summary>

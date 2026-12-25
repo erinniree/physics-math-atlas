@@ -45,7 +45,7 @@ Yukawa's idea (Nobel 1949) set the template "forces are carried by particles". T
    The classic post-war theory text that trained a generation of nuclear physicists.
 4. **Particles and Nuclei: An Introduction to the Physical Concepts**. Povh, Bogdan; Rith, Klaus; Scholz, Christoph et al., 1995. _Springer_. `undergrad · textbook · textbook`
    A concise conceptual tour of nuclei and particles, built around scattering experiments that reveal structure.
-5. ⚠️ **Inward Bound: Of Matter and Forces in the Physical World**. Pais, Abraham, 1986. _Oxford University Press_. `undergrad · survey · survey`. [link](https://archive.org/details/inwardboundofmat0000pais) · ISBN [9780198519713](https://openlibrary.org/isbn/9780198519713)
+5. **Inward Bound: Of Matter and Forces in the Physical World**. Pais, Abraham, 1986. _Oxford University Press_. `undergrad · survey · survey`. [link](https://archive.org/details/inwardboundofmat0000pais) · ISBN [9780198519713](https://openlibrary.org/isbn/9780198519713)
    A physicist-historian's detailed history of subatomic physics from radioactivity to the gauge theories of the 1980s.
 
 ---

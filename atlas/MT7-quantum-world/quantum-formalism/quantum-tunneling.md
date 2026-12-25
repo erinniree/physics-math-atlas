@@ -42,7 +42,7 @@ Tunnelling explains radioactive decay and nuclear fusion in the Sun, and powers 
 
 1. ✅ **The Nobel Prize in Physics 2025 (Clarke, Devoret, Martinis)**. Nobel Foundation, 2025. _NobelPrize.org_. `popular · encyclopedia · milestone`. [link](https://www.nobelprize.org/prizes/physics/2025/summary/)
    Prize 'for the discovery of macroscopic quantum mechanical tunnelling and energy quantisation in an electric circuit'; the popular and advanced background documents explain how this led to superconducting quantum computers.
-2. ⚠️ **Quantum Mechanics: Non-Relativistic Theory (Course of Theoretical Physics, Vol. 3)**. Landau, Lev D.; Lifshitz, Evgeny M., 1958. _Pergamon Press_. `grad · textbook · textbook`. [link](https://archive.org/details/quantummechanics0000land_c4s3)
+2. **Quantum Mechanics: Non-Relativistic Theory (Course of Theoretical Physics, Vol. 3)**. Landau, Lev D.; Lifshitz, Evgeny M., 1958. _Pergamon Press_. `grad · textbook · textbook`. [link](https://archive.org/details/quantummechanics0000land_c4s3)
    The classic graduate treatment of non-relativistic quantum mechanics, rich in exactly solved problems on atoms, molecules and scattering.
 3. ✅ **Surface Studies by Scanning Tunneling Microscopy**. Binnig, Gerd; Rohrer, Heinrich; Gerber, Ch. et al., 1982. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.49.57](https://doi.org/10.1103/physrevlett.49.57)
    Introduces the scanning tunnelling microscope, which uses quantum tunnelling of electrons from a sharp tip to image individual atoms on a surface (Nobel 1986).

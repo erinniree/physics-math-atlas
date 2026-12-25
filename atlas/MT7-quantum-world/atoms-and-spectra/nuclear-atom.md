@@ -47,7 +47,7 @@ It replaced Thomson's "plum pudding" atom and split physics in two: the electron
    Pulitzer Prize-winning history from Rutherford's nucleus through Chadwick, Hahn-Meitner, Fermi's pile and the Manhattan Project. The best way into nuclear physics for a non-specialist.
 3. **The Discovery of Subatomic Particles**. Weinberg, Steven, 1983. _Scientific American Library / W. H. Freeman_. `popular · popular-book · learning`
    A Nobel laureate retells the discoveries of the electron, proton and neutron, with the simple physics behind each.
-4. ⚠️ **Inward Bound: Of Matter and Forces in the Physical World**. Pais, Abraham, 1986. _Oxford University Press_. `undergrad · survey · survey`. [link](https://archive.org/details/inwardboundofmat0000pais) · ISBN [9780198519713](https://openlibrary.org/isbn/9780198519713)
+4. **Inward Bound: Of Matter and Forces in the Physical World**. Pais, Abraham, 1986. _Oxford University Press_. `undergrad · survey · survey`. [link](https://archive.org/details/inwardboundofmat0000pais) · ISBN [9780198519713](https://openlibrary.org/isbn/9780198519713)
    A physicist-historian's detailed history of subatomic physics from radioactivity to the gauge theories of the 1980s.
 5. **From X-rays to Quarks: Modern Physicists and Their Discoveries**. Segrè, Emilio, 1980. _W. H. Freeman_. `popular · popular-book · learning`
    A participant's history of twentieth-century atomic and nuclear physics.

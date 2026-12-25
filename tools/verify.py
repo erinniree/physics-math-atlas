@@ -188,11 +188,14 @@ def check_url(rec):
     except urllib.error.HTTPError as e:
         if e.code in (401, 403, 405, 406, 418, 429, 999):
             return {"status": "blocked", "via": "http", "note": f"HTTP {e.code} (site refuses automated clients)"}
-        return {"status": "dead", "via": "http", "note": f"HTTP {e.code}"}
+        # only "not found" / "gone" prove a link is dead; server errors and odd redirects are worth a retry
+        if e.code in (404, 410):
+            return {"status": "dead", "via": "http", "note": f"HTTP {e.code}"}
+        return {"status": "error", "via": "http", "note": f"HTTP {e.code} (server-side, retry later)"}
     except Exception as e:
         note = type(e).__name__ + ": " + str(e)[:80]
-        # our side of the network (refused, reset, timed out) proves nothing about the link: retry later
-        transient = re.search(r"timed out|refused|reset|temporar|Errno 5[0-9]|Errno 6[0-5]", str(e), re.I)
+        # our side of the network (DNS failure, refused, reset, timed out, TLS quirks) proves nothing about the link: retry later
+        transient = re.search(r"timed out|refused|reset|temporar|nodename|name or service|Errno [5-9]\b|Errno 5[0-9]|Errno 6[0-5]|SSL|CERTIFICATE", str(e), re.I)
         return {"status": "error" if transient else "dead", "via": "http", "note": note}
     text = body.decode("utf-8", "replace")
     tm = re.search(r"<title[^>]*>(.*?)</title>", text, re.S | re.I)

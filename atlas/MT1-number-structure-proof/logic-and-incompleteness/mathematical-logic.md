@@ -78,14 +78,14 @@ Logic turned the question "what is a proof?" into mathematics, which made it pos
    Peer-reviewed, free encyclopedia whose entries on the foundations of mathematics and the philosophy of physics are the best careful summaries of contested ideas.
 12. ✅ **Godel's Incompleteness Theorems (SEP entry)**. Raatikainen, Panu, 2013. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/goedel-incompleteness/)
    What Godel's incompleteness theorems actually say, how they are proved and what they do and do not imply.
-13. ⚠️ **Book of Proof**. Hammack, Richard, 2009. _Virginia Commonwealth University (free online)_. `intro · textbook · learning`. [link](https://www.people.vcu.edu/~rhammack/BookOfProof/)
+13. **Book of Proof**. Hammack, Richard, 2009. _Virginia Commonwealth University (free online)_. `intro · textbook · learning`. [link](https://www.people.vcu.edu/~rhammack/BookOfProof/)
    A free, gentle introduction to sets, logic and proof techniques, an alternative to Velleman.
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- ⚠️ **Alan Turing: The Enigma**. Hodges, Andrew, 1983. _Burnett Books / Simon and Schuster_. `popular · popular-book · survey`. [link](https://archive.org/details/alanturingenigma00hodg) · ISBN [9780671492076](https://openlibrary.org/isbn/9780671492076)
-- ⚠️ **Roads to Infinity: The Mathematics of Truth and Proof**. Stillwell, John, 2010. _A K Peters_. `intro · popular-book · learning`. [link](https://archive.org/details/roadstoinfinitym0000stil) · ISBN [9781568814667](https://openlibrary.org/isbn/9781568814667)
-- ⚠️ **Introduction to Mathematical Thinking (Coursera)**. Devlin, Keith, 2012. _Stanford University / Coursera_. `intro · course · learning`. [link](https://www.coursera.org/learn/mathematical-thinking)
+- **Alan Turing: The Enigma**. Hodges, Andrew, 1983. _Burnett Books / Simon and Schuster_. `popular · popular-book · survey`. [link](https://archive.org/details/alanturingenigma00hodg) · ISBN [9780671492076](https://openlibrary.org/isbn/9780671492076)
+- **Roads to Infinity: The Mathematics of Truth and Proof**. Stillwell, John, 2010. _A K Peters_. `intro · popular-book · learning`. [link](https://archive.org/details/roadstoinfinitym0000stil) · ISBN [9781568814667](https://openlibrary.org/isbn/9781568814667)
+- **Introduction to Mathematical Thinking (Coursera)**. Devlin, Keith, 2012. _Stanford University / Coursera_. `intro · course · learning`. [link](https://www.coursera.org/learn/mathematical-thinking)
 - ✅ **Lean prover and Mathlib (Lean community)**. Lean community, 2017. _leanprover-community_. `undergrad · software · learning`. [link](https://leanprover-community.github.io/)
 
 </details>

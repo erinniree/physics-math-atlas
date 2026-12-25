@@ -29,7 +29,7 @@ Perron (1907) and Frobenius (1912) gave the maths behind long-run behaviour of M
 
 ## MUST read/watch
 
-1. ⚠️ **Matrix Analysis**. Horn, Roger A.; Johnson, Charles R., 1985. _Cambridge University Press (2nd ed. 2012)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL21367998W) · ISBN [9780521386326](https://openlibrary.org/isbn/9780521386326)
+1. **Matrix Analysis**. Horn, Roger A.; Johnson, Charles R., 1985. _Cambridge University Press (2nd ed. 2012)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL21367998W) · ISBN [9780521386326](https://openlibrary.org/isbn/9780521386326)
    The standard reference for the theory of matrices: canonical forms, eigenvalue inequalities, positive matrices and norms.
 2. ✅ **Zur Theorie der Matrices**. Perron, Oskar, 1907. _Mathematische Annalen 64_. `research · paper · origin`. [DOI 10.1007/bf01449896](https://doi.org/10.1007/bf01449896)
    Perron proved that a matrix with all positive entries has a unique largest positive eigenvalue with a positive eigenvector; extended by Frobenius, this underlies Markov chains, population models and Google's PageRank.

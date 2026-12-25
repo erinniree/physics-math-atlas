@@ -40,7 +40,7 @@ Proposed by Yablonovitch and John in 1987 by analogy with electrons in semicondu
 
 1. ✅ **Strong Localization of Photons in Certain Disordered Dielectric Superlattices**. John, Sajeev, 1987. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.58.2486](https://doi.org/10.1103/physrevlett.58.2486)
    Independent co-founding paper of photonic crystals, showing how structured materials can trap and localise light.
-2. ⚠️ **Fundamentals of Photonics (3rd ed.)**. Saleh, Bahaa E. A.; Teich, Malvin Carl, 2019. _Wiley_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL14943409W)
+2. **Fundamentals of Photonics (3rd ed.)**. Saleh, Bahaa E. A.; Teich, Malvin Carl, 2019. _Wiley_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL14943409W)
    The standard broad textbook of modern photonics: beams, fibres, lasers, semiconductors, nonlinear and quantum optics.
 
 ---

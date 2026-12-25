@@ -67,7 +67,7 @@ flowchart TD
 | [Space and shape](../MT2-space-shape/README.md) | 9 | 9 |
 | [Spacetime and the cosmos](../MT8-spacetime-cosmos/README.md) | 1 | 5 |
 | [Chance, information and computation](../MT4-chance-information-computation/README.md) | 0 | 4 |
-| [The quantum world](../MT7-quantum-world/README.md) | 0 | 2 |
 | [Energy, heat and many bodies](../MT6-energy-heat-many-bodies/README.md) | 0 | 2 |
+| [The quantum world](../MT7-quantum-world/README.md) | 0 | 2 |
 
 **Badges.** ✅ verified: an outside database (Crossref, OpenAlex, arXiv, Open Library, YouTube) or the page itself confirmed the title · 🔗 reachable: the link opens but the title was not machine-confirmed · 🔒 the site refuses automated checks, open it yourself · ⚠️ unverified: treat as a lead, not a citation · no badge: not checked yet (or the check services did not answer; rerun `tools/verify.py --retry-failed`).

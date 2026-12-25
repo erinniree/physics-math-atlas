@@ -83,7 +83,7 @@ Statistics is how every empirical science turns data into knowledge, from clinic
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- ⚠️ **How Not to Be Wrong: The Power of Mathematical Thinking**. Ellenberg, Jordan, 2014. _Penguin Press_. `popular · popular-book · learning`. [link](https://archive.org/details/hownottobewrongp0000elle_e9m3) · ISBN [9780143127536](https://openlibrary.org/isbn/9780143127536)
+- **How Not to Be Wrong: The Power of Mathematical Thinking**. Ellenberg, Jordan, 2014. _Penguin Press_. `popular · popular-book · learning`. [link](https://archive.org/details/hownottobewrongp0000elle_e9m3) · ISBN [9780143127536](https://openlibrary.org/isbn/9780143127536)
 
 </details>
 

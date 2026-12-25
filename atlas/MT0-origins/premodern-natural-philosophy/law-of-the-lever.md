@@ -42,9 +42,9 @@ It is the first law of physics derived mathematically from axioms, the beginning
    Source book with translations and commentary on medieval statics and kinematics: the Merton calculators, Oresme's graphs, Buridan's impetus and their relation to Galileo.
 2. ✅ **MacTutor History of Mathematics: Simon Stevin**. O'Connor, John J.; Robertson, Edmund F., 2004. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Stevin/)
    Stevin, decimals, statics and hydrostatics.
-3. ⚠️ **The Archimedes Codex**. Netz, Reviel; Noel, William, 2007. _Weidenfeld & Nicolson / Da Capo_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL1886645W) · ISBN [9780297645474](https://openlibrary.org/isbn/9780297645474)
+3. **The Archimedes Codex**. Netz, Reviel; Noel, William, 2007. _Weidenfeld & Nicolson / Da Capo_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL1886645W) · ISBN [9780297645474](https://openlibrary.org/isbn/9780297645474)
    How a reused prayer-book revealed Archimedes' lost Method, in which he weighs slices of solids on an imaginary lever, an early use of indivisibles and infinity; also explains the floating-bodies and lever work.
-4. ⚠️ **University Physics Volume 1, 12.1 Conditions for Static Equilibrium**. Ling, Samuel J.; Sanny, Jeff; Moebs, William, 2016. _OpenStax_. `intro · textbook · textbook`. [link](https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium)
+4. **University Physics Volume 1, 12.1 Conditions for Static Equilibrium**. Ling, Samuel J.; Sanny, Jeff; Moebs, William, 2016. _OpenStax_. `intro · textbook · textbook`. [link](https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium)
    A free textbook section on torque and balance, the modern form of Archimedes' law of the lever and of the centre of gravity.
 5. **Archimedes**. Dijksterhuis, E. J., 1987. _Princeton University Press (with a bibliographic essay by Wilbur R. Knorr)_. `undergrad · textbook · textbook`
    The standard guide to all of Archimedes' works, paraphrasing and explaining the proofs of the law of the lever, centres of gravity, floating bodies, the Method and the Sand Reckoner.

@@ -33,7 +33,7 @@ Winfree and Kuramoto turned a biological curiosity into a mathematical theory re
 
 1. ✅ **Self-entrainment of a population of coupled non-linear oscillators**. Kuramoto, Yoshiki, 1975. _Lecture Notes in Physics 39 (International Symposium on Mathematical Problems in Theoretical Physics)_. `research · paper · origin`. [DOI 10.1007/bfb0013365](https://doi.org/10.1007/bfb0013365)
    The Kuramoto model: a solvable simplification of Winfree's oscillators showing that synchrony appears like a phase transition once coupling exceeds a critical strength.
-2. ⚠️ **Sync: The Emerging Science of Spontaneous Order**. Strogatz, Steven H., 2003. _Hyperion_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL3907582W) · ISBN [9780141007632](https://openlibrary.org/isbn/9780141007632)
+2. **Sync: The Emerging Science of Spontaneous Order**. Strogatz, Steven H., 2003. _Hyperion_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL3907582W) · ISBN [9780141007632](https://openlibrary.org/isbn/9780141007632)
    A popular book on how fireflies, neurons, pendulum clocks and power grids fall into step, and the mathematics behind it.
 
 ## SHOULD read/watch
@@ -51,7 +51,7 @@ Winfree and Kuramoto turned a biological curiosity into a mathematical theory re
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- ⚠️ **Concentration Wave Propagation in Two-dimensional Liquid-phase Self-oscillating System**. Zaikin, A. N.; Zhabotinsky, A. M., 1970. _Nature 225_. `research · experiment · milestone`. [DOI 10.1038/225535b0](https://doi.org/10.1038/225535b0)
+- **Concentration Wave Propagation in Two-dimensional Liquid-phase Self-oscillating System**. Zaikin, A. N.; Zhabotinsky, A. M., 1970. _Nature 225_. `research · experiment · milestone`. [DOI 10.1038/225535b0](https://doi.org/10.1038/225535b0)
 
 </details>
 

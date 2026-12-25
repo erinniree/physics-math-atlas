@@ -45,7 +45,7 @@ These ripples are the seeds of every galaxy and of the hot and cold spots in the
    Graduate text by a co-discoverer of inflation's quantum origin of structure; excellent on cosmological perturbations.
 4. ✅ **Cosmology**. Baumann, Daniel, 2022. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/9781108937092](https://doi.org/10.1017/9781108937092) · ISBN [9781108838078](https://openlibrary.org/isbn/9781108838078)
    Modern, self-contained textbook grown from Baumann's celebrated Cambridge Part III lectures; especially strong on inflation and the physics of the early universe.
-5. ⚠️ **The Nobel Prize in Physics 2019 - Popular science background (Peebles and cosmology)**. Royal Swedish Academy of Sciences, 2019. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2019/popular-information/)
+5. **The Nobel Prize in Physics 2019 - Popular science background (Peebles and cosmology)**. Royal Swedish Academy of Sciences, 2019. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2019/popular-information/)
    Explains Peebles's theoretical framework: how ripples in the cosmic microwave background and cold dark matter grew into today's galaxies.
 6. ✅ **The Nobel Prize in Physics 2006 - Popular information (COBE)**. Royal Swedish Academy of Sciences, 2006. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2006/popular-information/)
    Explains how COBE measured the black-body spectrum of the CMB and its tiny temperature ripples, the seeds of cosmic structure.

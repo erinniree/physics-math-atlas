@@ -33,7 +33,7 @@ Raised against Boltzmann by Loschmidt (1876) and Zermelo (1896), it pushed the s
 
 1. ✅ **Boltzmann's Entropy and Time's Arrow**. Lebowitz, Joel L., 1993. _Physics Today 46(9), 32_. `undergrad · survey · survey`. [DOI 10.1063/1.881363](https://doi.org/10.1063/1.881363)
    Clear essay on why macroscopic irreversibility follows from reversible laws plus a low-entropy start, answering Loschmidt's and Zermelo's objections.
-2. ⚠️ **From Eternity to Here: The Quest for the Ultimate Theory of Time**. Carroll, Sean, 2010. _Dutton_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL5752308W) · ISBN [9780452296541](https://openlibrary.org/isbn/9780452296541)
+2. **From Eternity to Here: The Quest for the Ultimate Theory of Time**. Carroll, Sean, 2010. _Dutton_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL5752308W) · ISBN [9780452296541](https://openlibrary.org/isbn/9780452296541)
    Popular book on why time has a direction: Boltzmann's entropy, the low-entropy Big Bang, and the open cosmological puzzle behind the second law.
 
 ## SHOULD read/watch
@@ -48,7 +48,7 @@ Raised against Boltzmann by Loschmidt (1876) and Zermelo (1896), it pushed the s
    Philosopher's critique showing that the classical formulations of the second law (Carnot, Clausius, Kelvin, Caratheodory) say different things and none clearly delivers an arrow of time.
 5. **Order Out of Chaos: Man's New Dialogue with Nature**. Prigogine, Ilya; Stengers, Isabelle, 1984. _Bantam_. `popular · popular-book · learning`
    Prigogine's popular argument that systems driven far from equilibrium create order (dissipative structures) and that irreversibility is creative; influential and also criticised as overreaching.
-6. ⚠️ **The Arrow of Time and How to Reverse It**. PBS Space Time (O'Dowd, Matt), 2020. _PBS Space Time_. `popular · video · learning`. [link](https://www.pbs.org/video/the-arrow-of-time-and-how-to-reverse-it-mnqgfq)
+6. **The Arrow of Time and How to Reverse It**. PBS Space Time (O'Dowd, Matt), 2020. _PBS Space Time_. `popular · video · learning`. [link](https://www.pbs.org/video/the-arrow-of-time-and-how-to-reverse-it-mnqgfq)
    Explains how reversible microscopic laws give an arrow of time once you zoom out, tracing it back to the low-entropy Big Bang.
 7. ✅ **The Most Misunderstood Concept in Physics**. Veritasium (Muller, Derek), 2023. _Veritasium (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=DxL2HoqLbyA)
    27-minute video on entropy as energy spreading out, from Carnot's engine to why the low-entropy Sun makes life possible; a strong first contact for non-specialists.

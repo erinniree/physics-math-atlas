@@ -47,7 +47,7 @@ For a century it was unclear what saves the second law; the answer (Landauer, Be
    Philosophers question whether the standard exorcisms of Maxwell's demon really work or quietly assume the second law they claim to defend.
 4. ✅ **Experimental realization of a Szilard engine with a single electron**. Koski, J. V.; Maisi, V. F.; Pekola, J. P. et al., 2014. _PNAS 111, 13786_. `research · experiment · milestone`. [DOI 10.1073/pnas.1406966111](https://doi.org/10.1073/pnas.1406966111)
    Builds Szilard's one-particle information engine with a single electron in a circuit, extracting close to k T ln 2 of work per bit.
-5. ⚠️ **Reversing Entropy with Maxwell's Demon**. PBS Space Time (O'Dowd, Matt), 2018. _PBS Space Time_. `popular · video · learning`. [link](https://www.pbs.org/video/reversing-entropy-with-maxwells-demon-fpqnz3)
+5. **Reversing Entropy with Maxwell's Demon**. PBS Space Time (O'Dowd, Matt), 2018. _PBS Space Time_. `popular · video · learning`. [link](https://www.pbs.org/video/reversing-entropy-with-maxwells-demon-fpqnz3)
    Popular explanation of Maxwell's demon and why erasing information saves the second law.
 6. ✅ **Eaters of the lotus: Landauer's principle and the return of Maxwell's demon**. Norton, John D., 2005. _Studies in History and Philosophy of Modern Physics 36, 375_. `grad · paper · critique`. [DOI 10.1016/j.shpsb.2004.12.002](https://doi.org/10.1016/j.shpsb.2004.12.002)
    The best-known critique of Landauer's principle, arguing that its usual proofs are circular or rely on questionable assumptions.

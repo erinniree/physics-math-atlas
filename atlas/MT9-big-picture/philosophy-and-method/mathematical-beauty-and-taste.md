@@ -37,7 +37,7 @@ Taste decides what gets worked on, so it quietly shapes the whole graph. It also
 
 ## SHOULD read/watch
 
-1. ⚠️ **Lost in Math: How Beauty Leads Physics Astray**. Hossenfelder, Sabine, 2018. _Basic Books_. `popular · popular-book · critique`. [link](https://www.hachettebookgroup.com/titles/sabine-hossenfelder/lost-in-math/9780465094264/) · ISBN [9780465094257](https://openlibrary.org/isbn/9780465094257)
+1. **Lost in Math: How Beauty Leads Physics Astray**. Hossenfelder, Sabine, 2018. _Basic Books_. `popular · popular-book · critique`. [link](https://www.hachettebookgroup.com/titles/sabine-hossenfelder/lost-in-math/9780465094264/) · ISBN [9780465094257](https://openlibrary.org/isbn/9780465094257)
    A critique arguing that particle theorists over-relied on beauty and naturalness (as in supersymmetry), which the LHC's null results have failed to support.
 2. 🔗 **The Two Cultures of Mathematics**. Gowers, W. T., 2000. _in Mathematics: Frontiers and Perspectives (AMS); author page PDF_. `intro · paper · survey`. [link](https://www.dpmms.cam.ac.uk/~wtg10/2cultures.pdf)
    Gowers contrasts theory-builders with problem-solvers and defends combinatorics, showing that mathematicians value different kinds of achievement; a companion to Dyson's birds and frogs.

@@ -71,8 +71,8 @@ flowchart TD
   style x_MT7_quantum_world fill:#f6f6f6,stroke:#17becf,stroke-dasharray:4 3
   x_MT9_big_picture(["The big picture unifications, open prob…"])
   style x_MT9_big_picture fill:#f6f6f6,stroke:#7f7f7f,stroke-dasharray:4 3
-  x_MT2_space_shape(["Space and shape"])
-  style x_MT2_space_shape fill:#f6f6f6,stroke:#2ca02c,stroke-dasharray:4 3
+  x_MT0_origins(["Origins ancient to early-modern"])
+  style x_MT0_origins fill:#f6f6f6,stroke:#8c6d31,stroke-dasharray:4 3
   t_stochastic_processes -.->|14| x_MT6_energy_heat_many_bodies
   x_MT1_number_structure_proof -.->|10| t_algorithms_and_complexity
   t_measure_theoretic_probability -.->|8| x_MT6_energy_heat_many_bodies
@@ -95,6 +95,7 @@ flowchart TD
   x_MT7_quantum_world -.->|3| t_algorithms_and_complexity
   t_classical_probability -.->|3| x_MT6_energy_heat_many_bodies
   t_information_theory -.->|3| x_MT7_quantum_world
+  x_MT0_origins -.->|2| t_measure_theoretic_probability
   x_MT1_number_structure_proof -.->|2| t_measure_theoretic_probability
   x_MT1_number_structure_proof -.->|2| t_stochastic_processes
   x_MT3_change_continuity -.->|2| t_classical_probability
@@ -102,7 +103,6 @@ flowchart TD
   x_MT3_change_continuity -.->|2| t_game_theory_and_optimization
   x_MT3_change_continuity -.->|2| t_measure_theoretic_probability
   x_MT6_energy_heat_many_bodies -.->|2| t_algorithms_and_complexity
-  x_MT6_energy_heat_many_bodies -.->|2| t_statistics_and_inference
   style t_classical_probability fill:#eee7f4,stroke:#9467bd
   style t_measure_theoretic_probability fill:#eee7f4,stroke:#9467bd
   style t_stochastic_processes fill:#eee7f4,stroke:#9467bd
@@ -139,8 +139,8 @@ flowchart TD
 | [Change and continuity](../MT3-change-continuity/README.md) | 16 | 13 |
 | [The quantum world](../MT7-quantum-world/README.md) | 3 | 16 |
 | [The big picture: unifications, open problems and method](../MT9-big-picture/README.md) | 0 | 5 |
-| [Space and shape](../MT2-space-shape/README.md) | 2 | 2 |
 | [Origins: ancient to early-modern](../MT0-origins/README.md) | 4 | 0 |
+| [Space and shape](../MT2-space-shape/README.md) | 2 | 2 |
 | [Motion, fields and forces (classical physics)](../MT5-motion-fields-forces/README.md) | 1 | 2 |
 
 **Badges.** ✅ verified: an outside database (Crossref, OpenAlex, arXiv, Open Library, YouTube) or the page itself confirmed the title · 🔗 reachable: the link opens but the title was not machine-confirmed · 🔒 the site refuses automated checks, open it yourself · ⚠️ unverified: treat as a lead, not a citation · no badge: not checked yet (or the check services did not answer; rerun `tools/verify.py --retry-failed`).

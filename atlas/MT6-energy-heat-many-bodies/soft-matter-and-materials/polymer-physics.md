@@ -35,7 +35,7 @@ De Gennes (1971-1979) and Edwards showed that ideas from critical phenomena appl
    De Gennes's classic showing how simple scaling ideas, borrowed from critical phenomena, explain the size and flow of long chain molecules (Nobel 1991).
 2. ✅ **Reptation of a Polymer Chain in the Presence of Fixed Obstacles**. de Gennes, Pierre-Gilles, 1971. _Journal of Chemical Physics_. `research · paper · origin`. [DOI 10.1063/1.1675789](https://doi.org/10.1063/1.1675789)
    Pictures a long polymer in a tangle as a snake sliding through a tube, explaining how molten plastics flow (reptation), part of de Gennes's Nobel 1991 work.
-3. ⚠️ **Polymer Physics**. Rubinstein, Michael; Colby, Ralph H., 2003. _Oxford University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780198520597) · ISBN [9780198520597](https://openlibrary.org/isbn/9780198520597)
+3. **Polymer Physics**. Rubinstein, Michael; Colby, Ralph H., 2003. _Oxford University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780198520597) · ISBN [9780198520597](https://openlibrary.org/isbn/9780198520597)
    The standard modern textbook on polymer physics, built around scaling arguments.
 
 ## SHOULD read/watch
@@ -44,7 +44,7 @@ De Gennes (1971-1979) and Edwards showed that ideas from critical phenomena appl
    De Gennes's Nobel lecture names and defines soft matter (liquid crystals, polymers, gels, foams) as matter where small forces cause big responses.
 2. **Soft Condensed Matter**. Jones, Richard A. L., 2002. _Oxford University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780198505891) · ISBN [9780198505891](https://openlibrary.org/isbn/9780198505891)
    A short, clear undergraduate introduction to colloids, polymers, liquid crystals and self-assembly.
-3. ⚠️ **Soft Matter Physics**. Doi, Masao, 2013. _Oxford University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780199652952) · ISBN [9780199652952](https://openlibrary.org/isbn/9780199652952)
+3. **Soft Matter Physics**. Doi, Masao, 2013. _Oxford University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780199652952) · ISBN [9780199652952](https://openlibrary.org/isbn/9780199652952)
    A compact modern textbook on soft matter built on free energy and dynamics.
 
 ---

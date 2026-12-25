@@ -54,7 +54,7 @@ Scattering explains the colours of the natural world, is used to measure particl
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- ⚠️ **Sir Venkata Raman - Facts**. Royal Swedish Academy of Sciences, 1930. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1930/raman/facts/)
+- **Sir Venkata Raman - Facts**. Royal Swedish Academy of Sciences, 1930. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/1930/raman/facts/)
 
 </details>
 

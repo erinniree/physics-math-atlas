@@ -33,7 +33,7 @@ DeWitt's 1967 work started canonical quantum gravity, the root of loop quantum g
 
 1. ✅ **Quantum Theory of Gravity. I. The Canonical Theory**. DeWitt, Bryce, 1967. _Physical Review_. `research · paper · origin`. [DOI 10.1103/physrev.160.1113](https://doi.org/10.1103/physrev.160.1113)
    Writes down the Wheeler-DeWitt equation, the quantum equation for the whole geometry of space, in which time strangely disappears ('problem of time').
-2. ⚠️ **Quantum Gravity**. Kiefer, Claus, 2004. _Oxford University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL13630043W) · ISBN [9780199212521](https://openlibrary.org/isbn/9780199212521)
+2. **Quantum Gravity**. Kiefer, Claus, 2004. _Oxford University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL13630043W) · ISBN [9780199212521](https://openlibrary.org/isbn/9780199212521)
    A balanced survey textbook of all approaches to quantum gravity, strong on quantum cosmology and the problem of time.
 
 ## SHOULD read/watch
@@ -48,7 +48,7 @@ DeWitt's 1967 work started canonical quantum gravity, the root of loop quantum g
    Student seminar deriving the ADM Hamiltonian form of GR and the Wheeler-DeWitt equation.
 5. **The End of Time: The Next Revolution in Physics**. Barbour, Julian, 1999. _Weidenfeld & Nicolson / Oxford University Press_. `popular · popular-book · learning`
    Argues from Mach's principle and the timeless Wheeler-DeWitt equation that time is not fundamental.
-6. ⚠️ **The Order of Time**. Rovelli, Carlo, 2018. _Allen Lane / Riverhead_. `popular · popular-book · learning`. [link](https://archive.org/details/the-order-of-time-carlo-rovelli)
+6. **The Order of Time**. Rovelli, Carlo, 2018. _Allen Lane / Riverhead_. `popular · popular-book · learning`. [link](https://archive.org/details/the-order-of-time-carlo-rovelli)
    Short, lyrical popular book on the nature of time, including how quantum gravity equations lack a time variable.
 
 ---

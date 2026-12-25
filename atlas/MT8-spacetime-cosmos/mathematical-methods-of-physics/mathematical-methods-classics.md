@@ -41,9 +41,9 @@ Courant and Hilbert's 1924 book was ready just as quantum mechanics arrived and 
 
 ## SHOULD read/watch
 
-1. ⚠️ **Methods of Theoretical Physics**. Morse, Philip; Feshbach, Herman, 1953. _McGraw-Hill_. `grad · textbook · textbook`. [link](https://archive.org/details/methodsoftheoret0000phil)
+1. **Methods of Theoretical Physics**. Morse, Philip; Feshbach, Herman, 1953. _McGraw-Hill_. `grad · textbook · textbook`. [link](https://archive.org/details/methodsoftheoret0000phil)
    The encyclopedic mid-century reference on solving the equations of physics: special functions, Green's functions, coordinate systems.
-2. ⚠️ **Methods of Modern Mathematical Physics (4 volumes)**. Reed, Michael; Simon, Barry, 1972. _Academic Press_. `grad · textbook · textbook`. [link](https://archive.org/details/methodsofmodernm0000reed_b5n6) · ISBN [9780125850018](https://openlibrary.org/isbn/9780125850018)
+2. **Methods of Modern Mathematical Physics (4 volumes)**. Reed, Michael; Simon, Barry, 1972. _Academic Press_. `grad · textbook · textbook`. [link](https://archive.org/details/methodsofmodernm0000reed_b5n6) · ISBN [9780125850018](https://openlibrary.org/isbn/9780125850018)
    The rigorous functional-analysis toolkit behind quantum mechanics: operators, spectra, scattering.
 
 ---

@@ -40,7 +40,7 @@ _Nothing listed: a starting point._
    The first work to use abbreviations for unknowns and powers while solving equations in whole and fractional numbers; it inspired Fermat and gave its name to 'Diophantine' equations. Boundary with number theory.
 2. ✅ **Mathematics and Its History**. Stillwell, John, 1989. _Springer, Undergraduate Texts in Mathematics (2nd ed. 2002, 3rd ed. 2010)_. `undergrad · book · learning`. [link](https://zbmath.org/1683527) · [DOI 10.1007/978-1-4419-6053-5](https://doi.org/10.1007/978-1-4419-6053-5) · ISBN [9780387953366](https://openlibrary.org/isbn/9780387953366)
    A history told through the mathematics itself: Greek exhaustion and Eudoxus, Pell's equation in Greece and India, cubic equations, the birth of calculus from tangent and area problems, elliptic and abelian integrals, and the later push for rigour.
-3. ⚠️ **Galois' Theory of Algebraic Equations**. Tignol, Jean-Pierre, 1988. _World Scientific (2nd ed. 2016; first ed. Longman 1988)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL22321543W) · ISBN [9789812384904](https://openlibrary.org/isbn/9789812384904)
+3. **Galois' Theory of Algebraic Equations**. Tignol, Jean-Pierre, 1988. _World Scientific (2nd ed. 2016; first ed. Longman 1988)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL22321543W) · ISBN [9789812384904](https://openlibrary.org/isbn/9789812384904)
    Retells the history from Babylonian quadratics through Cardano, Lagrange and Abel to Galois, proving everything with the original ideas.
 
 ---

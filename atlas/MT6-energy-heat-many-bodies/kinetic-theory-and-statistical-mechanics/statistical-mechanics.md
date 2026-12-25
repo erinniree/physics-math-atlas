@@ -89,9 +89,9 @@ Founded by Maxwell, Boltzmann and Gibbs, it explained thermodynamics from atoms,
 
 1. **Statistical Physics of Particles**. Kardar, Mehran, 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL8332705W) · ISBN [9780511815898](https://openlibrary.org/isbn/9780511815898)
    Compact MIT graduate course book: thermodynamics, probability, kinetic theory with the H-theorem, ensembles and quantum gases.
-2. ⚠️ **Fundamentals of Statistical and Thermal Physics**. Reif, F., 1965. _McGraw-Hill_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL3523481W) · ISBN [9780070518001](https://openlibrary.org/isbn/9780070518001)
+2. **Fundamentals of Statistical and Thermal Physics**. Reif, F., 1965. _McGraw-Hill_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL3523481W) · ISBN [9780070518001](https://openlibrary.org/isbn/9780070518001)
    Long-standard undergraduate text building thermodynamics from probability and the counting of microscopic states, with transport theory.
-3. ⚠️ **Statistical Mechanics**. Huang, Kerson, 1963. _Wiley (2nd ed. 1987)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL1855408W) · ISBN [9780471859130](https://openlibrary.org/isbn/9780471859130)
+3. **Statistical Mechanics**. Huang, Kerson, 1963. _Wiley (2nd ed. 1987)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL1855408W) · ISBN [9780471859130](https://openlibrary.org/isbn/9780471859130)
    Classic graduate text with strong treatment of kinetic theory, the Boltzmann equation and quantum statistical mechanics.
 4. **Statistical Physics (Course of Theoretical Physics, Vol. 5)**. Landau, L. D.; Lifshitz, E. M., 1958. _Pergamon (English ed.; Russian original 1951)_. `grad · textbook · textbook`
    The terse, authoritative Landau-Lifshitz volume; contains Landau's own account of phase transitions and the order parameter.
@@ -107,7 +107,7 @@ Founded by Maxwell, Boltzmann and Gibbs, it explained thermodynamics from atoms,
    The friendliest undergraduate textbook: starts by counting microstates of simple systems, builds entropy and temperature from them, then covers engines, free energy and quantum gases.
 10. ✅ **Neural networks and physical systems with emergent collective computational abilities**. Hopfield, J. J., 1982. _PNAS 79, 2554_. `research · paper · origin`. [DOI 10.1073/pnas.79.8.2554](https://doi.org/10.1073/pnas.79.8.2554)
    A memory network built like a spin system, whose stored memories are low-energy states; a bridge from statistical physics to neural networks, cited for the 2024 Nobel Prize.
-11. ⚠️ **Thermal Physics**. Kittel, Charles; Kroemer, Herbert, 1980. _W. H. Freeman (2nd ed.)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL2922153W) · ISBN [9780716710882](https://openlibrary.org/isbn/9780716710882)
+11. **Thermal Physics**. Kittel, Charles; Kroemer, Herbert, 1980. _W. H. Freeman (2nd ed.)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL2922153W) · ISBN [9780716710882](https://openlibrary.org/isbn/9780716710882)
    Friendly undergraduate text that starts from quantum states and counting, reaching Fermi and Bose gases and applications quickly.
 12. **Statistical Physics of Fields**. Kardar, Mehran, 2007. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL8332704W) · ISBN [9780511815881](https://openlibrary.org/isbn/9780511815881)
    The companion volume on collective behaviour: Landau-Ginzburg theory, scaling, the renormalization group, and topological transitions.
@@ -132,7 +132,7 @@ Founded by Maxwell, Boltzmann and Gibbs, it explained thermodynamics from atoms,
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- ⚠️ **Ludwig Boltzmann: The Man Who Trusted Atoms**. Cercignani, Carlo, 1998. _Oxford University Press_. `undergrad · popular-book · survey`. [link](https://archive.org/details/ludwigboltzmannm0000cerc) · ISBN [9780198501541](https://openlibrary.org/isbn/9780198501541)
+- **Ludwig Boltzmann: The Man Who Trusted Atoms**. Cercignani, Carlo, 1998. _Oxford University Press_. `undergrad · popular-book · survey`. [link](https://archive.org/details/ludwigboltzmannm0000cerc) · ISBN [9780198501541](https://openlibrary.org/isbn/9780198501541)
 - **Mathematical Foundations of Statistical Mechanics**. Khinchin, A. I., 1949. _Dover_. `grad · book · textbook`
 - **Physical Kinetics (Course of Theoretical Physics, Vol. 10)**. Lifshitz, Evgeny M.; Pitaevskii, Lev P., 1981. _Pergamon Press_. `grad · textbook · textbook`. ISBN [9788181477958](https://openlibrary.org/isbn/9788181477958)
 - **Modern Classical Physics: Optics, Fluids, Plasmas, Elasticity, Relativity, and Statistical Physics**. Thorne, Kip S.; Blandford, Roger D., 2017. _Princeton University Press_. `grad · textbook · textbook`. ISBN [9780691159027](https://openlibrary.org/isbn/9780691159027)

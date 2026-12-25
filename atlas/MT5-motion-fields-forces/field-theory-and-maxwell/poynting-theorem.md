@@ -33,7 +33,7 @@ Poynting (1884) showed energy reaches a light bulb through the space around the 
 
 1. ✅ **On the Transfer of Energy in the Electromagnetic Field**. Poynting, John Henry, 1884. _Philosophical Transactions of the Royal Society of London_. `research · paper · origin`. [DOI 10.1098/rstl.1884.0016](https://doi.org/10.1098/rstl.1884.0016)
    Shows that electromagnetic energy flows through empty space around wires, not inside them, with a flow given by the 'Poynting vector'; makes the field a real carrier of energy.
-2. ⚠️ **Introduction to Electrodynamics (4th ed.)**. Griffiths, David J., 2017. _Cambridge University Press (earlier Pearson)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL1999763W) · ISBN [9780321856562](https://openlibrary.org/isbn/9780321856562)
+2. **Introduction to Electrodynamics (4th ed.)**. Griffiths, David J., 2017. _Cambridge University Press (earlier Pearson)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL1999763W) · ISBN [9780321856562](https://openlibrary.org/isbn/9780321856562)
    The most popular undergraduate electromagnetism textbook, famous for its clear, friendly explanations from vector calculus to radiation and relativity. The best first serious book.
 
 ## SHOULD read/watch

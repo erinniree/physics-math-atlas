@@ -77,7 +77,7 @@ Newton's laws unified the motion of stones, tides and planets in one mathematica
    Newton's masterpiece of mechanics; Book I opens with his 'method of first and last ratios', a geometric theory of limits that underlies all the proofs. It shows calculus-style reasoning applied to motion and gravity, even though Newton dressed it in classical geometry.
 2. 🔒 **The Feynman Lectures on Physics, Vol. I: Mainly Mechanics, Radiation, and Heat**. Feynman, Richard P.; Leighton, Robert B.; Sands, Matthew, 1963. _Addison-Wesley; free online edition at Caltech_. `intro · textbook · learning`. [link](https://www.feynmanlectures.caltech.edu/I_toc.html) · ISBN [9780805390490](https://openlibrary.org/isbn/9780805390490)
    Feynman's legendary first-year Caltech lectures, free online; volume I explains motion, energy, gravitation and oscillation with unmatched physical intuition, and volume II chapter 19 is a classic talk on the principle of least action.
-3. ⚠️ **An Introduction to Mechanics**. Kleppner, Daniel; Kolenkow, Robert, 1973. _McGraw-Hill (2nd ed. Cambridge University Press 2014)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL5096257W) · ISBN [9780521198110](https://openlibrary.org/isbn/9780521198110)
+3. **An Introduction to Mechanics**. Kleppner, Daniel; Kolenkow, Robert, 1973. _McGraw-Hill (2nd ed. Cambridge University Press 2014)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL5096257W) · ISBN [9780521198110](https://openlibrary.org/isbn/9780521198110)
    The demanding first-year text used at MIT and Harvard honours courses: Newtonian mechanics done carefully with calculus, a rite of passage for physics students.
 
 ## SHOULD read/watch
@@ -88,7 +88,7 @@ Newton's laws unified the motion of stones, tides and planets in one mathematica
    Walter Lewin's famously theatrical first-year MIT lectures with live demonstrations (riding a pendulum, a wrecking ball to the chin) that make Newton's laws and energy conservation unforgettable.
 3. ✅ **8.01SC Classical Mechanics (Fall 2016)**. Chakrabarty, Deepto; Dourmashkin, Peter, 2016. _MIT OpenCourseWare_. `intro · course · learning`. [link](https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/)
    MIT's self-paced first-year mechanics course with short videos, worked problems and Dourmashkin's free course notes; a structured way to learn Newtonian mechanics from scratch.
-4. ⚠️ **Never at Rest: A Biography of Isaac Newton**. Westfall, Richard S., 1980. _Cambridge University Press_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL2940690W) · ISBN [9780521231435](https://openlibrary.org/isbn/9780521231435)
+4. **Never at Rest: A Biography of Isaac Newton**. Westfall, Richard S., 1980. _Cambridge University Press_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL2940690W) · ISBN [9780521231435](https://openlibrary.org/isbn/9780521231435)
    The definitive scholarly biography of Newton; shows how the Principia grew out of his work on calculus, optics, alchemy and theology and his rivalry with Hooke and Leibniz.
 5. ✅ **The Principia: Mathematical Principles of Natural Philosophy, a new translation, preceded by A Guide to Newton's Principia**. Cohen, I. Bernard; Whitman, Anne; Newton, Isaac, 1999. _University of California Press_. `undergrad · book · learning`. [DOI 10.1525/9780520964785](https://doi.org/10.1525/9780520964785)
    The authoritative modern English Principia, opened by Cohen's long guide that explains in plain terms what Newton actually proved, how, and why it mattered.
@@ -100,7 +100,7 @@ Newton's laws unified the motion of stones, tides and planets in one mathematica
    Euler's solution of the Königsberg bridges puzzle: a walk crossing every bridge once exists only if at most two land masses touch an odd number of bridges. Regarded as the first paper of graph theory and an early piece of topology.
 9. ✅ **The Structure of Scientific Revolutions**. Kuhn, Thomas S., 1962. _University of Chicago Press_. `popular · book · origin`. [DOI 10.7208/chicago/9780226458144.001.0001](https://doi.org/10.7208/chicago/9780226458144.001.0001) · ISBN [9780226458038](https://openlibrary.org/isbn/9780226458038)
    Kuhn's short, widely read book arguing that science alternates between normal puzzle-solving inside a paradigm and revolutions that replace it, as with Copernicus, Newton and Einstein.
-10. ⚠️ **To Explain the World: The Discovery of Modern Science**. Weinberg, Steven, 2015. _Harper_. `popular · survey · survey`. [link](https://archive.org/details/toexplainworlddi0000wein) · ISBN [9780141980874](https://openlibrary.org/isbn/9780141980874)
+10. **To Explain the World: The Discovery of Modern Science**. Weinberg, Steven, 2015. _Harper_. `popular · survey · survey`. [link](https://archive.org/details/toexplainworlddi0000wein) · ISBN [9780141980874](https://openlibrary.org/isbn/9780141980874)
    A Nobel physicist's history of science from the Greeks to Newton, arguing that modern science was the discovery of how to learn about the world through mathematical laws tested by experiment.
 11. 🔗 **The Theoretical Minimum: What You Need to Know to Start Doing Physics**. Susskind, Leonard; Hrabovsky, George, 2013. _Basic Books_. `intro · textbook · learning`. [link](https://theoreticalminimum.com/)
    The gentlest real introduction to analytical mechanics, written for a curious adult: what a state is, the principle of least action, symmetry and conservation, Hamilton's equations and phase space, with just enough calculus.
@@ -128,7 +128,7 @@ Newton's laws unified the motion of stones, tides and planets in one mathematica
    Ramamurti Shankar's warm, complete video course on mechanics, relativity and thermodynamics for beginners.
 23. ✅ **So You Want to Learn Physics...**. Rigetti, Susan, 2021. _Author's website_. `intro · lecture-notes · learning`. [link](https://www.susanrigetti.com/physics)
    A popular, carefully sequenced self-study curriculum for physics from high-school mathematics to graduate topics, naming one textbook per step.
-24. ⚠️ **Six Easy Pieces: Essentials of Physics Explained by Its Most Brilliant Teacher**. Feynman, Richard P., 1994. _Addison-Wesley_. `popular · popular-book · learning`. [link](https://archive.org/details/B-001-001-233-NLA)
+24. **Six Easy Pieces: Essentials of Physics Explained by Its Most Brilliant Teacher**. Feynman, Richard P., 1994. _Addison-Wesley_. `popular · popular-book · learning`. [link](https://archive.org/details/B-001-001-233-NLA)
    The six most accessible chapters of the Feynman Lectures, starting with the famous idea that everything is made of atoms.
 25. 🔗 **The Theoretical Minimum lecture series (Stanford Continuing Studies)**. Susskind, Leonard, 2011. _Stanford University / theoreticalminimum.com_. `intro · video · learning`. [link](https://theoreticalminimum.com/courses)
    Susskind's full video lecture courses for adult learners, from classical mechanics through quantum theory, relativity, cosmology, particle physics and statistical mechanics. A complete self-study physics curriculum.
@@ -141,11 +141,11 @@ Newton's laws unified the motion of stones, tides and planets in one mathematica
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- ⚠️ **The Great Equations: Breakthroughs in Science from Pythagoras to Heisenberg**. Crease, Robert P., 2008. _W. W. Norton_. `popular · popular-book · learning`. [link](https://archive.org/details/greatequationsbr0000crea) · ISBN [9780393062045](https://openlibrary.org/isbn/9780393062045)
+- **The Great Equations: Breakthroughs in Science from Pythagoras to Heisenberg**. Crease, Robert P., 2008. _W. W. Norton_. `popular · popular-book · learning`. [link](https://archive.org/details/greatequationsbr0000crea) · ISBN [9780393062045](https://openlibrary.org/isbn/9780393062045)
 - 🔗 **The Royal Institution (YouTube channel; Christmas Lectures)**. Royal Institution of Great Britain, 2009. _YouTube_. `popular · video · learning`. [link](https://www.youtube.com/@TheRoyalInstitution)
 - 🔗 **HyperPhysics**. Nave, Carl R., 1998. _Georgia State University_. `intro · encyclopedia · learning`. [link](http://hyperphysics.phy-astr.gsu.edu/hbase/hframe.html)
 - 🔗 **Kevin Zhou: physics handouts and textbook reviews**. Zhou, Kevin, 2020. _Author's website_. `undergrad · lecture-notes · learning`. [link](https://knzhou.github.io/)
-- ⚠️ **Theory of Elasticity (Course of Theoretical Physics, Vol. 7)**. Landau, Lev; Lifshitz, Evgeny, 1959. _Pergamon (3rd ed. 1986)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL26482177W) · ISBN [9780750626330](https://openlibrary.org/isbn/9780750626330)
+- **Theory of Elasticity (Course of Theoretical Physics, Vol. 7)**. Landau, Lev; Lifshitz, Evgeny, 1959. _Pergamon (3rd ed. 1986)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL26482177W) · ISBN [9780750626330](https://openlibrary.org/isbn/9780750626330)
 
 </details>
 

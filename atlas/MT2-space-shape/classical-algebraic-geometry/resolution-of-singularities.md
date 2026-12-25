@@ -39,7 +39,7 @@ It lets geometers reduce questions about any variety to smooth ones, and it is u
 
 1. **The compactness of the Riemann manifold of an abstract field of algebraic functions**. Zariski, Oscar, 1944. _Bulletin of the American Mathematical Society 50, 683-691_. `research · paper · origin`
    Introduces what is now called the Zariski topology and uses valuation theory to put birational geometry on an algebraic footing, part of Zariski's programme to make the Italian school rigorous.
-2. ⚠️ **The Hironaka theorem on resolution of singularities (Or: A proof we always wanted to understand)**. Hauser, Herwig, 2003. _Bulletin of the American Mathematical Society 40, 323-403_. `grad · survey · survey`. [link](https://www.ams.org/journals/bull/2003-40-03/S0273-0979-03-00982-0)
+2. **The Hironaka theorem on resolution of singularities (Or: A proof we always wanted to understand)**. Hauser, Herwig, 2003. _Bulletin of the American Mathematical Society 40, 323-403_. `grad · survey · survey`. [link](https://www.ams.org/journals/bull/2003-40-03/S0273-0979-03-00982-0)
    A well-known expository survey that explains with pictures how repeated blow-ups smooth out singular varieties and how the induction in Hironaka's proof works.
 3. 🔗 **Algebraic geometry 1 Introduction**. Borcherds, Richard E., 2020. _Richard E Borcherds (YouTube)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=JZKDmTIFR7A)
    First lecture of a free undergraduate-level course on classical algebraic geometry: varieties, the Zariski topology, curves, surfaces and singularities.

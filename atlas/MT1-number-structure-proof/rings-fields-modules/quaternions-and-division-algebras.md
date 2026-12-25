@@ -34,7 +34,7 @@ _Also linked, but not yet in the atlas:_ `complex-numbers`
 
 1. ✅ **On quaternions; or on a new system of imaginaries in algebra**. Hamilton, William Rowan, 1844. _Philosophical Magazine 25_. `research · paper · origin`. [DOI 10.1080/14786444408644923](https://doi.org/10.1080/14786444408644923)
    Hamilton's quaternions were the first number system whose multiplication is not commutative (ij is not ji). They showed algebra could break old rules and are still used to describe 3D rotations.
-2. ⚠️ **Naive Lie Theory**. Stillwell, John, 2008. _Springer (Undergraduate Texts in Mathematics)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL890725W) · ISBN [9780387782140](https://openlibrary.org/isbn/9780387782140)
+2. **Naive Lie Theory**. Stillwell, John, 2008. _Springer (Undergraduate Texts in Mathematics)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL890725W) · ISBN [9780387782140](https://openlibrary.org/isbn/9780387782140)
    Introduces Lie groups through matrix groups and quaternions, needing only calculus and linear algebra.
 
 ## SHOULD read/watch

@@ -32,14 +32,14 @@ The rewriting made the field (not the potentials or the ether) the centre of the
 
 1. 🔗 **Electromagnetic Theory (3 vols.)**. Heaviside, Oliver, 1893. _The Electrician Printing and Publishing Co., London_. `research · historical-text · origin`. [link](https://archive.org/details/electromagnetict01heavrich)
    Heaviside rewrites Maxwell's twenty equations as the four compact vector equations we use today and develops transmission-line and operational calculus methods.
-2. ⚠️ **The Maxwellians**. Hunt, Bruce J., 1991. _Cornell University Press_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL4084239W) · ISBN [9780801426414](https://openlibrary.org/isbn/9780801426414)
+2. **The Maxwellians**. Hunt, Bruce J., 1991. _Cornell University Press_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL4084239W) · ISBN [9780801426414](https://openlibrary.org/isbn/9780801426414)
    How FitzGerald, Lodge, Heaviside and Hertz turned Maxwell's difficult treatise into modern electromagnetic theory.
 
 ## SHOULD read/watch
 
 1. ✅ **Lectures on Vector Calculus**. Tong, David, 2022. _University of Cambridge, DAMTP_. `intro · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/vc.html)
    Free notes on grad, div, curl, line and surface integrals and the integral theorems used everywhere in physics.
-2. ⚠️ **Introduction to Electrodynamics (4th ed.)**. Griffiths, David J., 2017. _Cambridge University Press (earlier Pearson)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL1999763W) · ISBN [9780321856562](https://openlibrary.org/isbn/9780321856562)
+2. **Introduction to Electrodynamics (4th ed.)**. Griffiths, David J., 2017. _Cambridge University Press (earlier Pearson)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL1999763W) · ISBN [9780321856562](https://openlibrary.org/isbn/9780321856562)
    The most popular undergraduate electromagnetism textbook, famous for its clear, friendly explanations from vector calculus to radiation and relativity. The best first serious book.
 3. **Oliver Heaviside: The Life, Work, and Times of an Electrical Genius of the Victorian Age**. Nahin, Paul J., 2002. _Johns Hopkins University Press_. `undergrad · book · survey`
    Biography of Heaviside explaining his vector form of Maxwell's equations and telegraph theory (first ed. 1988).

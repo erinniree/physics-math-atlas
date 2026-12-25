@@ -39,7 +39,7 @@ Known in China around 200 BCE and named after Gauss, it became the first algorit
 
 ## SHOULD read/watch
 
-1. ⚠️ **Mathematicians of Gaussian Elimination**. Grcar, Joseph F., 2011. _Notices of the American Mathematical Society 58(6)_. `undergrad · survey · survey`. [link](https://www.ams.org/notices/201106/rtx110600782p.pdf)
+1. **Mathematicians of Gaussian Elimination**. Grcar, Joseph F., 2011. _Notices of the American Mathematical Society 58(6)_. `undergrad · survey · survey`. [link](https://www.ams.org/notices/201106/rtx110600782p.pdf)
    A readable history of solving linear equations from the Chinese Nine Chapters (about 200 BCE) through Newton, Gauss and the computer age.
 2. ✅ **How ordinary elimination became Gaussian elimination**. Grcar, Joseph F., 2011. _Historia Mathematica 38_. `research · paper · survey`. [DOI 10.1016/j.hm.2010.06.003](https://doi.org/10.1016/j.hm.2010.06.003)
    The scholarly history of how a schoolbook method acquired Gauss's name and became the basis of matrix computation.

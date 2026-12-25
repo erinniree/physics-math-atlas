@@ -40,9 +40,9 @@ It explains why classical physics works (paths near the classical one reinforce,
 
 ## SHOULD read/watch
 
-1. ⚠️ **The Lagrangian in Quantum Mechanics**. Dirac, P. A. M., 1933. _Physikalische Zeitschrift der Sowjetunion 3, 64-72_. `research · paper · origin`. [link](https://zbmath.org/?q=an:59.1527.03)
+1. **The Lagrangian in Quantum Mechanics**. Dirac, P. A. M., 1933. _Physikalische Zeitschrift der Sowjetunion 3, 64-72_. `research · paper · origin`. [link](https://zbmath.org/?q=an:59.1527.03)
    Dirac notices that the quantum amplitude to move between two points is related to the classical action, the hint that Feynman turned into the path integral.
-2. ⚠️ **Quantum Mechanics and Path Integrals**. Feynman, R. P.; Hibbs, A. R., 1965. _McGraw-Hill (emended edition Dover 2010, ed. D. F. Styer)_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an:0176.54902)
+2. **Quantum Mechanics and Path Integrals**. Feynman, R. P.; Hibbs, A. R., 1965. _McGraw-Hill (emended edition Dover 2010, ed. D. F. Styer)_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an:0176.54902)
    Feynman's own textbook development of quantum mechanics from the path integral, with applications to statistical mechanics and perturbation theory.
 3. ✅ **Modern Quantum Mechanics (3rd ed.)**. Sakurai, J. J.; Napolitano, Jim, 2020. _Cambridge University Press_. `grad · textbook · textbook`. [DOI 10.1017/9781108587280](https://doi.org/10.1017/9781108587280) · ISBN [9780201539295](https://openlibrary.org/isbn/9780201539295)
    The standard first-year graduate text; famous for opening with the Stern-Gerlach experiment and building everything from states and operators.

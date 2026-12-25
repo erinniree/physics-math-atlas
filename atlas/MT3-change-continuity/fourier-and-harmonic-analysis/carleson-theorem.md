@@ -35,17 +35,17 @@ It settled the oldest question in Fourier analysis, asked since Fourier's time, 
 
 ## SHOULD read/watch
 
-1. ⚠️ **On the convergence of Fourier series**. Hunt, Richard A., 1968. _Orthogonal Expansions and their Continuous Analogues (Proc. Conf. Edwardsville 1967), Southern Illinois University Press, 235-255_. `research · paper · milestone`. [link](https://zbmath.org/?q=an%3A0159.35701)
+1. **On the convergence of Fourier series**. Hunt, Richard A., 1968. _Orthogonal Expansions and their Continuous Analogues (Proc. Conf. Edwardsville 1967), Southern Illinois University Press, 235-255_. `research · paper · milestone`. [link](https://zbmath.org/?q=an%3A0159.35701)
    Extends Carleson's theorem from square-integrable functions to all Lp functions with p greater than 1.
-2. ⚠️ **A proof of boundedness of the Carleson operator**. Lacey, Michael; Thiele, Christoph, 2000. _Mathematical Research Letters 7(4), 361-370_. `research · paper · milestone`. [DOI 10.4310/mrl.2000.v7.n4.a1](https://doi.org/10.4310/mrl.2000.v7.n4.a1)
+2. **A proof of boundedness of the Carleson operator**. Lacey, Michael; Thiele, Christoph, 2000. _Mathematical Research Letters 7(4), 361-370_. `research · paper · milestone`. [DOI 10.4310/mrl.2000.v7.n4.a1](https://doi.org/10.4310/mrl.2000.v7.n4.a1)
    A short new proof of Carleson's theorem using time-frequency 'tile' decompositions developed for the bilinear Hilbert transform; the modern way the theorem is taught.
-3. ⚠️ **Classical Fourier Analysis (2nd ed.)**. Grafakos, Loukas, 2008. _Springer (Graduate Texts in Mathematics 249)_. `research · textbook · textbook`. [link](https://openlibrary.org/works/OL7945288W) · ISBN [9780387094311](https://openlibrary.org/isbn/9780387094311)
+3. **Classical Fourier Analysis (2nd ed.)**. Grafakos, Loukas, 2008. _Springer (Graduate Texts in Mathematics 249)_. `research · textbook · textbook`. [link](https://openlibrary.org/works/OL7945288W) · ISBN [9780387094311](https://openlibrary.org/isbn/9780387094311)
    Comprehensive modern graduate text on real-variable harmonic analysis, including singular integrals, Littlewood-Paley theory and a full proof of Carleson's theorem.
-4. ⚠️ **Une série de Fourier-Lebesgue divergente presque partout**. Kolmogorov, Andrey N., 1923. _Fundamenta Mathematicae 4, 324-328_. `research · paper · critique`. [link](https://zbmath.org/?q=an%3A49.0205.02)
+4. **Une série de Fourier-Lebesgue divergente presque partout**. Kolmogorov, Andrey N., 1923. _Fundamenta Mathematicae 4, 324-328_. `research · paper · critique`. [link](https://zbmath.org/?q=an%3A49.0205.02)
    A 19-year-old Kolmogorov builds an integrable function whose Fourier series diverges almost everywhere (later everywhere), showing that Carleson's theorem cannot extend to all integrable functions.
 5. 🔒 **Real Analysis: Measure Theory, Integration, and Hilbert Spaces**. Stein, Elias M.; Shakarchi, Rami, 2005. _Princeton University Press (Princeton Lectures in Analysis III)_. `undergrad · textbook · textbook`
    The standard readable course on Lebesgue integration, L1 and L2 spaces with Riesz-Fischer, and the differentiation and Hilbert-transform ideas that lead to singular integrals.
-6. ⚠️ **Fourier Analysis**. Körner, T. W., 1988. _Cambridge University Press_. `undergrad · textbook · learning`. [link](https://openlibrary.org/works/OL25683645W) · ISBN [9781009230056](https://openlibrary.org/isbn/9781009230056)
+6. **Fourier Analysis**. Körner, T. W., 1988. _Cambridge University Press_. `undergrad · textbook · learning`. [link](https://openlibrary.org/works/OL25683645W) · ISBN [9781009230056](https://openlibrary.org/isbn/9781009230056)
    A famously readable collection of short chapters on Fourier series and their uses, including the long story of pointwise convergence that ended with Carleson's 1966 theorem and an introduction to distributions.
 
 <details><summary>Also worth a look (COULD)</summary>

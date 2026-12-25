@@ -50,7 +50,7 @@ Grassmann's 1844 exterior algebra and Clifford's 1878 algebra became the languag
    Explains how exterior (Grassmann) and Clifford algebras are built and how they differ.
 6. **Geometric Algebra for Physicists**. Doran, Chris; Lasenby, Anthony, 2003. _Cambridge University Press_. `undergrad · textbook · textbook`
    A textbook that teaches Clifford algebra as a single language for vectors, rotations, spinors, electromagnetism and relativity.
-7. ⚠️ **Quantum Theory, Groups and Representations: An Introduction**. Woit, Peter, 2017. _Springer (free author draft)_. `undergrad · textbook · textbook`. [link](https://www.math.columbia.edu/~woit/QM/qmbook.pdf)
+7. **Quantum Theory, Groups and Representations: An Introduction**. Woit, Peter, 2017. _Springer (free author draft)_. `undergrad · textbook · textbook`. [link](https://www.math.columbia.edu/~woit/QM/qmbook.pdf)
    A free textbook that teaches quantum mechanics through symmetry groups and their representations, ending with the Poincaré group and Wigner's classification of particles by mass and spin; it also covers Clifford algebras and spinors.
 
 ---

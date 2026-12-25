@@ -104,7 +104,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 |---|---|---|---|---|---|
 | 1 | 🔗 [Chaos: Making a New Science](https://archive.org/details/ChaosMakingaNewScienceGleick1988) — Gleick | 1987 | popular | popular-book | [Deterministic chaos and the butterfly effect](chaos.md), [Feigenbaum universality](feigenbaum-universality.md) |
 | 2 | ✅ [Celestial Encounters: The Origins of Chaos and Stability](https://doi.org/10.1515/9780691221830) — Diacu and Holmes | 1996 | popular | popular-book | [The three-body problem](three-body-problem.md) |
-| 3 | ⚠️ [Sync: The Emerging Science of Spontaneous Order](https://openlibrary.org/works/OL3907582W) — Strogatz | 2003 | popular | popular-book | [Synchronization of coupled oscillators](synchronization.md) |
+| 3 | [Sync: The Emerging Science of Spontaneous Order](https://openlibrary.org/works/OL3907582W) — Strogatz | 2003 | popular | popular-book | [Synchronization of coupled oscillators](synchronization.md) |
 | 4 | ✅ [How Long Is the Coast of Britain? Statistical Self-Similarity and Fractional Dimension](https://doi.org/10.1126/science.156.3775.636) — Mandelbrot | 1967 | intro | paper | [Fractals and fractal dimension](fractals.md) |
 | 5 | [The Fractal Geometry of Nature](https://openlibrary.org/works/OL1808391W) — Mandelbrot | 1982 | intro | book | [Fractals and fractal dimension](fractals.md) |
 | 6 | ✅ [Period Three Implies Chaos](https://doi.org/10.1080/00029890.1975.11994008) — Li and Yorke | 1975 | undergrad | paper | [Logistic map and the period-doubling route to chaos](logistic-map.md) |
@@ -114,7 +114,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 10 | Poincaré and the Three Body Problem — Barrow-Green | 1997 | undergrad | book | [The three-body problem](three-body-problem.md) |
 | 11 | Nonlinear Oscillations, Dynamical Systems, and Bifurcations of Vector Fields — Guckenheimer and Holmes | 1983 | grad | textbook | [Bifurcation theory](bifurcation-theory.md), [Smale horseshoe](smale-horseshoe.md) |
 | 12 | ✅ [Chaos in Dynamical Systems](https://doi.org/10.1017/CBO9780511803260) — Ott | 1993 | grad | textbook | [Lyapunov exponents](lyapunov-exponents.md) |
-| 13 | ⚠️ [Dynamics in One Complex Variable](https://openlibrary.org/works/OL8328207W) — Milnor | 2006 | grad | textbook | [Complex dynamics: Julia and Mandelbrot sets](complex-dynamics.md) |
+| 13 | [Dynamics in One Complex Variable](https://openlibrary.org/works/OL8328207W) — Milnor | 2006 | grad | textbook | [Complex dynamics: Julia and Mandelbrot sets](complex-dynamics.md) |
 | 14 | Mémoire sur les courbes définies par une équation différentielle — Poincaré | 1881 | research | paper | [Qualitative theory of differential equations (phase portraits)](phase-space-qualitative-theory.md) |
 | 15 | 🔒 [Sur le problème des trois corps et les équations de la dynamique](https://zbmath.org/?q=an:22.0907.01) — Poincaré | 1890 | research | paper | [The three-body problem](three-body-problem.md) |
 | 16 | [Les méthodes nouvelles de la mécanique céleste](https://openlibrary.org/works/OL708904W) — Poincaré | 1892 | research | historical-text | [Dynamical systems](dynamical-systems.md) |

@@ -46,7 +46,7 @@ Proved in 1992 by Arora, Lund, Motwani, Sudan, Szegedy and Arora-Safra after wor
    A much simpler, combinatorial proof of the PCP theorem using expander graphs to amplify errors step by step. Gödel Prize 2019.
 3. ✅ **Some optimal inapproximability results**. Håstad, Johan, 2001. _Journal of the ACM_. `research · paper · milestone`. [DOI 10.1145/502090.502098](https://doi.org/10.1145/502090.502098)
    Uses the PCP theorem to prove exactly how well problems like MAX-3SAT can be approximated: a random guess is essentially the best possible. Gödel Prize 2011.
-4. ⚠️ **Mathematics and Computation: A Theory Revolutionizing Technology and Science**. Wigderson, Avi, 2019. _Princeton University Press (free draft at author's IAS page)_. `undergrad · textbook · learning`. [link](https://www.math.ias.edu/avi/book)
+4. **Mathematics and Computation: A Theory Revolutionizing Technology and Science**. Wigderson, Avi, 2019. _Princeton University Press (free draft at author's IAS page)_. `undergrad · textbook · learning`. [link](https://www.math.ias.edu/avi/book)
    An Abel and Turing laureate's broad, mostly non-technical tour of complexity theory: P vs NP, randomness and pseudorandomness, expanders, interactive and zero-knowledge proofs, and the PCP theorem.
 5. **The PCP theorem - Irit Dinur**. Dinur, Irit, 2019. _Institute for Advanced Study (YouTube)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=eIEWMuxt2c8)
    The author of the combinatorial proof of the PCP theorem explains it: any proof can be rewritten so that checking a few random bits suffices, which is why many problems are hard even to approximate.

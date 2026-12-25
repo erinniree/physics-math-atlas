@@ -37,7 +37,7 @@ These maps are the outer skeleton of this atlas and a way to check its coverage:
 
 ## SHOULD read/watch
 
-1. ⚠️ **Encyclopedia of Mathematics (online edition)**. Hazewinkel, Michiel, 2002. _Springer / European Mathematical Society_. `grad · encyclopedia · survey`. [link](https://encyclopediaofmath.org/)
+1. **Encyclopedia of Mathematics (online edition)**. Hazewinkel, Michiel, 2002. _Springer / European Mathematical Society_. `grad · encyclopedia · survey`. [link](https://encyclopediaofmath.org/)
    An open wiki version of the 10-volume Encyclopaedia of Mathematics (Soviet original, English edition ed. Hazewinkel), with over 8,000 entries checked by experts.
 2. 🔗 **Physics and Astronomy Classification Scheme (PACS) 2010**. American Institute of Physics, 2010. _American Institute of Physics_. `intro · encyclopedia · survey`. [link](https://www.aip.org/publishing/pacs)
    The hierarchical code system that classified physics papers from 1970 to 2016, useful for seeing how the field was carved up historically.

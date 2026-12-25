@@ -61,9 +61,9 @@ Discovered by Kamerlingh Onnes in 1911, superconductivity took 46 years to expla
 
 1. **Introduction to Solid State Physics**. Kittel, Charles, 1953. _Wiley (8th ed. 2005)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780471415268) · ISBN [9780471415268](https://openlibrary.org/isbn/9780471415268)
    The standard undergraduate textbook since 1953: a broad, practical tour of crystals, phonons, bands, magnetism and superconductivity.
-2. ⚠️ **Quantum Liquids: Bose Condensation and Cooper Pairing in Condensed-Matter Systems**. Leggett, Anthony J., 2006. _Oxford University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780198526438) · ISBN [9780198526438](https://openlibrary.org/isbn/9780198526438)
+2. **Quantum Liquids: Bose Condensation and Cooper Pairing in Condensed-Matter Systems**. Leggett, Anthony J., 2006. _Oxford University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780198526438) · ISBN [9780198526438](https://openlibrary.org/isbn/9780198526438)
    Nobel laureate Leggett's unified account of superfluid helium and superconductors as macroscopic quantum states.
-3. ⚠️ **Introduction to Many-Body Physics**. Coleman, Piers, 2015. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9781139020916) · ISBN [9781139020916](https://openlibrary.org/isbn/9781139020916)
+3. **Introduction to Many-Body Physics**. Coleman, Piers, 2015. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9781139020916) · ISBN [9781139020916](https://openlibrary.org/isbn/9781139020916)
    A clear modern course in many-body methods with lively physical motivation, strong on Fermi liquids, magnetism and the Kondo effect.
 4. ✅ **The Nobel Prize in Physics 1972 (Bardeen, Cooper, Schrieffer)**. Nobel Committee for Physics, 1972. _NobelPrize.org_. `popular · encyclopedia · learning`. [link](https://www.nobelprize.org/prizes/physics/1972/summary/)
    Prize page and Nobel lectures for the BCS theory of superconductivity.
@@ -71,11 +71,11 @@ Discovered by Kamerlingh Onnes in 1911, superconductivity took 46 years to expla
    Shows that any weak attraction lets two electrons above the Fermi sea form a bound pair (a Cooper pair). This was the key insight that unlocked the BCS theory a year later.
 6. **Solid State Physics**. Ashcroft, Neil W.; Mermin, N. David, 1976. _Holt, Rinehart and Winston_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9780030839931) · ISBN [9780030839931](https://openlibrary.org/isbn/9780030839931)
    The classic graduate text on electrons and atoms in crystals, famous for its clarity and problems; the reference point every later solid-state book is compared with.
-7. ⚠️ **Modern Condensed Matter Physics**. Girvin, Steven M.; Yang, Kun, 2019. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9781107137394) · ISBN [9781107137394](https://openlibrary.org/isbn/9781107137394)
+7. **Modern Condensed Matter Physics**. Girvin, Steven M.; Yang, Kun, 2019. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9781107137394) · ISBN [9781107137394](https://openlibrary.org/isbn/9781107137394)
    A modern graduate text that puts topology, Berry phases and quantum Hall physics alongside the classic topics.
 8. ✅ **Possible new effects in superconductive tunnelling**. Josephson, Brian D., 1962. _Physics Letters_. `research · paper · origin`. [link](https://doi.org/10.1016/0031-9163%2862%2991369-0) · [DOI 10.1016/0031-9163(62)91369-0](https://doi.org/10.1016/0031-9163%2862%2991369-0)
    A graduate student predicts that Cooper pairs can tunnel through a thin insulating barrier, giving a supercurrent with no voltage and an oscillating current under a voltage. Basis of SQUID magnetometers, the voltage standard and superconducting qubits (Nobel 1973).
-9. ⚠️ **Condensed Matter Field Theory**. Altland, Alexander; Simons, Ben D., 2006. _Cambridge University Press (2nd ed. 2010)_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9781108494601) · ISBN [9781108494601](https://openlibrary.org/isbn/9781108494601)
+9. **Condensed Matter Field Theory**. Altland, Alexander; Simons, Ben D., 2006. _Cambridge University Press (2nd ed. 2010)_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9781108494601) · ISBN [9781108494601](https://openlibrary.org/isbn/9781108494601)
    The standard course in quantum field theory methods for many-electron systems: path integrals, broken symmetry, renormalization and topology.
 10. ✅ **Possible high Tc superconductivity in the Ba-La-Cu-O system**. Bednorz, J. Georg; Müller, K. Alex, 1986. _Zeitschrift für Physik B_. `research · paper · origin`. [DOI 10.1007/bf01303701](https://doi.org/10.1007/bf01303701)
    Reports superconductivity near 35 K in a copper-oxide ceramic, far above what BCS-type materials allowed, launching the high-temperature superconductivity rush (Nobel 1987, the fastest ever).
@@ -97,9 +97,9 @@ Discovered by Kamerlingh Onnes in 1911, superconductivity took 46 years to expla
 <details><summary>Also worth a look (COULD)</summary>
 
 - **Statistical Physics, Part 2: Theory of the Condensed State (Course of Theoretical Physics, Vol. 9)**. Lifshitz, Evgeny M.; Pitaevskii, Lev P., 1980. _Pergamon Press_. `grad · textbook · textbook`
-- ⚠️ **Electrodynamics of Continuous Media (Course of Theoretical Physics vol. 8)**. Landau, Lev D.; Lifshitz, Evgeny M.; Pitaevskii, Lev P., 1984. _Pergamon_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL29386466W) · ISBN [9780080570600](https://openlibrary.org/isbn/9780080570600)
+- **Electrodynamics of Continuous Media (Course of Theoretical Physics vol. 8)**. Landau, Lev D.; Lifshitz, Evgeny M.; Pitaevskii, Lev P., 1984. _Pergamon_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL29386466W) · ISBN [9780080570600](https://openlibrary.org/isbn/9780080570600)
 - ✅ **8.511 Theory of Solids I (MIT OpenCourseWare)**. MIT OpenCourseWare, 2004. _MIT OpenCourseWare_. `grad · course · learning`. [link](https://ocw.mit.edu/courses/8-511-theory-of-solids-i-fall-2004/)
-- ⚠️ **Methods of Quantum Field Theory in Statistical Physics**. Abrikosov, A. A.; Gorkov, L. P.; Dzyaloshinski, I. E., 1963. _Prentice-Hall (Dover reprint)_. `research · textbook · textbook`. [link](https://openlibrary.org/isbn/9780486632285) · ISBN [9780486632285](https://openlibrary.org/isbn/9780486632285)
+- **Methods of Quantum Field Theory in Statistical Physics**. Abrikosov, A. A.; Gorkov, L. P.; Dzyaloshinski, I. E., 1963. _Prentice-Hall (Dover reprint)_. `research · textbook · textbook`. [link](https://openlibrary.org/isbn/9780486632285) · ISBN [9780486632285](https://openlibrary.org/isbn/9780486632285)
 
 </details>
 

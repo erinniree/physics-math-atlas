@@ -36,7 +36,7 @@ _Also linked, but not yet in the atlas:_ `complex-numbers`
    Bombelli faced cubics whose real roots Cardano's formula expresses through square roots of negatives, and wrote the first rules for computing with such "impossible" numbers, showing they cancel to give the real answer: the birth certificate of complex numbers.
 2. ✅ **MacTutor History of Mathematics: Rafael Bombelli**. O'Connor, John J.; Robertson, Edmund F., 2000. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Bombelli/)
    Bombelli, who first wrote down rules for calculating with square roots of negative numbers.
-3. ⚠️ **An Imaginary Tale: The Story of the Square Root of Minus One**. Nahin, Paul J., 1998. _Princeton University Press_. `popular · popular-book · learning`. [link](https://archive.org/details/imaginarytalesto0000nahi) · ISBN [9780691027951](https://openlibrary.org/isbn/9780691027951)
+3. **An Imaginary Tale: The Story of the Square Root of Minus One**. Nahin, Paul J., 1998. _Princeton University Press_. `popular · popular-book · learning`. [link](https://archive.org/details/imaginarytalesto0000nahi) · ISBN [9780691027951](https://openlibrary.org/isbn/9780691027951)
    Story of imaginary numbers from Cardano's and Bombelli's cubic puzzles to Euler and modern physics, at the level of a good undergraduate.
 
 ## SHOULD read/watch

@@ -91,15 +91,15 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
 | 1 | ✅ [A Classical Introduction to Modern Number Theory](https://doi.org/10.1007/978-1-4757-2103-4) — Ireland and Rosen | 1990 | undergrad | textbook | [Weil conjectures](weil-conjectures.md) |
-| 2 | ⚠️ [Algebraic Geometry (Graduate Texts in Mathematics 52)](https://link.springer.com/978-0-387-90244-9) — Hartshorne | 1977 | grad | textbook | [Sheaf cohomology and coherent sheaves](sheaf-cohomology.md), [Schemes](schemes.md) |
+| 2 | [Algebraic Geometry (Graduate Texts in Mathematics 52)](https://link.springer.com/978-0-387-90244-9) — Hartshorne | 1977 | grad | textbook | [Sheaf cohomology and coherent sheaves](sheaf-cohomology.md), [Schemes](schemes.md) |
 | 3 | ✅ [Sheaves in Geometry and Logic: A First Introduction to Topos Theory](https://doi.org/10.1007/978-1-4612-0927-0) — Mac Lane and Moerdijk | 1992 | grad | textbook | [Grothendieck topos](grothendieck-topos.md) |
 | 4 | ✅ [The Riemann Hypothesis over Finite Fields: From Weil to the Present Day](https://arxiv.org/abs/1509.00797) — Milne | 2015 | grad | survey | [Weil conjectures](weil-conjectures.md), [Motives and the standard conjectures](motives.md) |
-| 5 | ⚠️ [The Rising Sea: Foundations of Algebraic Geometry](https://press.princeton.edu/books/hardcover/9780691268668/the-rising-sea) — Vakil | 2025 | grad | textbook | [Sheaves](sheaves.md), [Schemes](schemes.md) |
+| 5 | [The Rising Sea: Foundations of Algebraic Geometry](https://press.princeton.edu/books/hardcover/9780691268668/the-rising-sea) — Vakil | 2025 | grad | textbook | [Sheaves](sheaves.md), [Schemes](schemes.md) |
 | 6 | L'anneau d'homologie d'une représentation — Leray | 1946 | research | paper | [Sheaves](sheaves.md) |
 | 7 | ✅ [Numbers of solutions of equations in finite fields](https://projecteuclid.org/download/pdf_1/euclid.bams/1183513798) — Weil | 1949 | research | paper | [Weil conjectures](weil-conjectures.md) |
 | 8 | ✅ [Faisceaux algébriques cohérents](https://doi.org/10.2307/1969915) — Serre | 1955 | research | paper | [Sheaf cohomology and coherent sheaves](sheaf-cohomology.md) |
 | 9 | ✅ [Géométrie algébrique et géométrie analytique](https://www.numdam.org/articles/10.5802/aif.59/) — Serre | 1956 | research | paper | [GAGA (algebraic = analytic for projective varieties)](gaga.md) |
-| 10 | ⚠️ [Neue topologische Methoden in der algebraischen Geometrie (Topological Methods in Algebraic Geometry)](https://zbmath.org/3117161) — Hirzebruch | 1956 | research | book | [Hirzebruch-Riemann-Roch and Grothendieck-Riemann-Roch](grothendieck-riemann-roch.md) |
+| 10 | [Neue topologische Methoden in der algebraischen Geometrie (Topological Methods in Algebraic Geometry)](https://zbmath.org/3117161) — Hirzebruch | 1956 | research | book | [Hirzebruch-Riemann-Roch and Grothendieck-Riemann-Roch](grothendieck-riemann-roch.md) |
 | 11 | ✅ [Sur quelques points d'algèbre homologique](https://www.jstage.jst.go.jp/article/tmj1949/9/2/9_2_119/_article) — Grothendieck | 1957 | research | paper | [Sheaf cohomology and coherent sheaves](sheaf-cohomology.md) |
 | 12 | ✅ [Le théorème de Riemann-Roch](https://doi.org/10.24033/bsmf.1500) — Borel and Serre | 1958 | research | paper | [Hirzebruch-Riemann-Roch and Grothendieck-Riemann-Roch](grothendieck-riemann-roch.md) |
 | 13 | ✅ [Éléments de géométrie algébrique I: Le langage des schémas (EGA I)](https://www.numdam.org/item/PMIHES_1960__4__5_0) — Grothendieck and Dieudonné | 1960 | research | historical-text | [Schemes](schemes.md) |

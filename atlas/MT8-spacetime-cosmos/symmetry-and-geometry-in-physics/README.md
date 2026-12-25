@@ -77,7 +77,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
-| 1 | ⚠️ [Group Theory in a Nutshell for Physicists](https://openlibrary.org/works/OL17929814W) — Zee | 2016 | undergrad | textbook | [Group theory and representations in quantum mechanics](group-theory-in-quantum-mechanics.md) |
+| 1 | [Group Theory in a Nutshell for Physicists](https://openlibrary.org/works/OL17929814W) — Zee | 2016 | undergrad | textbook | [Group theory and representations in quantum mechanics](group-theory-in-quantum-mechanics.md) |
 | 2 | 🔗 [The Theory of Groups and Quantum Mechanics (Gruppentheorie und Quantenmechanik, 1928)](https://archive.org/details/theoryofgroupsqu0000herm_z6t8) — Weyl | 1928 | grad | historical-text | [Group theory and representations in quantum mechanics](group-theory-in-quantum-mechanics.md) |
 | 3 | ✅ [Aspects of Symmetry: Selected Erice Lectures](https://doi.org/10.1017/cbo9780511565045) — Coleman | 1985 | grad | book | [Magnetic monopoles and charge quantization](magnetic-monopole.md), [Instantons](instantons.md) |
 | 4 | [Classical Electrodynamics (3rd ed.)](https://openlibrary.org/works/OL2743722W) — Jackson | 1999 | grad | textbook | [Magnetic monopoles and charge quantization](magnetic-monopole.md) |

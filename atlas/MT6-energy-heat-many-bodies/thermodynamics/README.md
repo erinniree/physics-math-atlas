@@ -85,7 +85,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
-| 1 | ⚠️ [The Laws of Thermodynamics: A Very Short Introduction](https://openlibrary.org/works/OL15588367W) — Atkins | 2010 | popular | popular-book | [The laws of thermodynamics](thermodynamics-laws.md), [Third law of thermodynamics (Nernst heat theorem)](third-law-of-thermodynamics.md) |
+| 1 | [The Laws of Thermodynamics: A Very Short Introduction](https://openlibrary.org/works/OL15588367W) — Atkins | 2010 | popular | popular-book | [The laws of thermodynamics](thermodynamics-laws.md), [Third law of thermodynamics (Nernst heat theorem)](third-law-of-thermodynamics.md) |
 | 2 | ✅ [The Most Misunderstood Concept in Physics](https://www.youtube.com/watch?v=DxL2HoqLbyA) — Veritasium (Muller | 2023 | popular | video | [Carnot cycle and the Carnot limit on efficiency](carnot-cycle.md), [Second law of thermodynamics](second-law-of-thermodynamics.md), [Entropy](entropy.md) |
 | 3 | ✅ [On the mechanical equivalent of heat](https://doi.org/10.1098/rstl.1850.0004) — Joule | 1850 | undergrad | historical-text | [Conservation of energy and the mechanical equivalent of heat](conservation-of-energy.md) |
 | 4 | [Thermodynamics and an Introduction to Thermostatistics](https://openlibrary.org/works/OL5476988W) — Callen | 1985 | undergrad | textbook | [Second law of thermodynamics](second-law-of-thermodynamics.md), [The laws of thermodynamics](thermodynamics-laws.md), [Free energy and thermodynamic potentials](thermodynamic-potentials.md) |

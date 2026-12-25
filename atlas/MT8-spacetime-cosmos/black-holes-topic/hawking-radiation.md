@@ -51,7 +51,7 @@ It was the first solid result combining quantum mechanics with gravity, and it m
    Long-running video series with accurate, intuition-building episodes on spacetime, black holes, Hawking radiation and gravitational waves.
 6. ✅ **A Brief History of Time**. Hawking, Stephen, 1988. _Bantam_. `popular · popular-book · learning`. [link](https://archive.org/details/briefhistoryofti0000hawk_i0i2) · ISBN [9780553052435](https://openlibrary.org/isbn/9780553052435)
    Hawking's bestseller on the origin of the universe, black holes and the search for a unified theory, the most read popular physics book ever.
-7. ⚠️ **The Black Hole War: My Battle with Stephen Hawking to Make the World Safe for Quantum Mechanics**. Susskind, Leonard, 2008. _Little, Brown_. `popular · popular-book · learning`. [link](https://archive.org/details/blackholewarmyba0000suss) · ISBN [9780316016407](https://openlibrary.org/isbn/9780316016407)
+7. **The Black Hole War: My Battle with Stephen Hawking to Make the World Safe for Quantum Mechanics**. Susskind, Leonard, 2008. _Little, Brown_. `popular · popular-book · learning`. [link](https://archive.org/details/blackholewarmyba0000suss) · ISBN [9780316016407](https://openlibrary.org/isbn/9780316016407)
    Susskind's account of the information paradox, black-hole entropy and holography, the background to ER=EPR.
 8. **Spacetime and Geometry: An Introduction to General Relativity**. Carroll, Sean M., 2004. _Addison-Wesley (reissued Cambridge University Press 2019)_. `grad · textbook · textbook`. ISBN [9780805387322](https://openlibrary.org/isbn/9780805387322)
    The most popular modern graduate introduction: clear, friendly and complete, from manifolds to black holes, gravitational waves and cosmology.

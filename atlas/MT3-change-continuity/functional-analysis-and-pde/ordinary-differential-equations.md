@@ -53,7 +53,7 @@ ODEs were born with calculus: Newton, Leibniz, the Bernoullis and Euler solved t
 
 ## SHOULD read/watch
 
-1. ⚠️ **Theory of Ordinary Differential Equations**. Coddington, Earl A.; Levinson, Norman, 1955. _McGraw-Hill_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0064.33002)
+1. **Theory of Ordinary Differential Equations**. Coddington, Earl A.; Levinson, Norman, 1955. _McGraw-Hill_. `grad · textbook · textbook`. [link](https://zbmath.org/?q=an%3A0064.33002)
    The classic rigorous graduate treatment of ODE theory: existence, uniqueness, dependence on data, linear systems, Sturm-Liouville and asymptotic behaviour.
 2. **Philosophiae Naturalis Principia Mathematica**. Newton, Isaac, 1687. _Royal Society, London; English transl. Cohen and Whitman 1999 (University of California Press)_. `undergrad · historical-text · origin`. [link](https://openlibrary.org/works/OL20715916W)
    Newton's masterpiece of mechanics; Book I opens with his 'method of first and last ratios', a geometric theory of limits that underlies all the proofs. It shows calculus-style reasoning applied to motion and gravity, even though Newton dressed it in classical geometry.

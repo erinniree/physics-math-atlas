@@ -51,7 +51,7 @@ Proposed in 1982-85 (Peebles; Blumenthal, Faber, Primack and Rees; Davis, Efstat
    Simulations showed that dark matter halos of all sizes share one universal density profile (the NFW profile), now a standard tool.
 5. ✅ **Simulations of the formation, evolution and clustering of galaxies and quasars**. Springel, V.; et al., 2005. _Nature_. `research · paper · milestone`. [DOI 10.1038/nature03597](https://doi.org/10.1038/nature03597)
    The Millennium Simulation: 10 billion particles following cold dark matter from early ripples to today's cosmic web.
-6. ⚠️ **The Nobel Prize in Physics 2019 - Popular science background (Peebles and cosmology)**. Royal Swedish Academy of Sciences, 2019. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2019/popular-information/)
+6. **The Nobel Prize in Physics 2019 - Popular science background (Peebles and cosmology)**. Royal Swedish Academy of Sciences, 2019. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2019/popular-information/)
    Explains Peebles's theoretical framework: how ripples in the cosmic microwave background and cold dark matter grew into today's galaxies.
 7. ✅ **Lectures on Cosmology**. Tong, David, 2019. _University of Cambridge, DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/cosmo.html)
    Undergraduate notes on the expanding universe, hot big bang and nucleosynthesis, and structure formation: Jeans instability, inflationary fluctuations, acoustic oscillations and CMB anisotropies.

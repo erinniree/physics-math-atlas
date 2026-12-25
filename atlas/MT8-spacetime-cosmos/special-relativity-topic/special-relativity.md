@@ -82,7 +82,7 @@ Special relativity ended the idea of absolute time and merged space and time. It
    A careful, physically insightful textbook covering all of relativity, by the physicist who coined 'event horizon'.
 7. ✅ **8.033 Relativity, Fall 2006 (MIT OpenCourseWare)**. Tegmark, Max, 2006. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-033-relativity-fall-2006/)
    MIT's sophomore relativity course (notes, problem sets, exams): special relativity in depth plus a first look at the equivalence principle, Schwarzschild black holes and cosmology.
-8. ⚠️ **Einstein: His Life and Universe**. Isaacson, Walter, 2007. _Simon and Schuster_. `popular · popular-book · survey`. [link](https://archive.org/details/einsteinhislifeu0000isaa_m3x1) · ISBN [9780743264730](https://openlibrary.org/isbn/9780743264730)
+8. **Einstein: His Life and Universe**. Isaacson, Walter, 2007. _Simon and Schuster_. `popular · popular-book · survey`. [link](https://archive.org/details/einsteinhislifeu0000isaa_m3x1) · ISBN [9780743264730](https://openlibrary.org/isbn/9780743264730)
    A widely read biography of Einstein that explains the 1905 and 1915 breakthroughs in plain language.
 9. ✅ **The Structure of Scientific Revolutions**. Kuhn, Thomas S., 1962. _University of Chicago Press_. `popular · book · origin`. [DOI 10.7208/chicago/9780226458144.001.0001](https://doi.org/10.7208/chicago/9780226458144.001.0001) · ISBN [9780226458038](https://openlibrary.org/isbn/9780226458038)
    Kuhn's short, widely read book arguing that science alternates between normal puzzle-solving inside a paradigm and revolutions that replace it, as with Copernicus, Newton and Einstein.
@@ -94,7 +94,7 @@ Special relativity ended the idea of absolute time and merged space and time. It
    Wigner showed that elementary particles correspond to irreducible representations of the symmetry group of special relativity, labelled by mass and spin. Since then 'a particle is a representation' has been a guiding slogan of physics.
 13. 🔒 **The Feynman Lectures on Physics, Vol. I: Mainly Mechanics, Radiation, and Heat**. Feynman, Richard P.; Leighton, Robert B.; Sands, Matthew, 1963. _Addison-Wesley; free online edition at Caltech_. `intro · textbook · learning`. [link](https://www.feynmanlectures.caltech.edu/I_toc.html) · ISBN [9780805390490](https://openlibrary.org/isbn/9780805390490)
    Feynman's legendary first-year Caltech lectures, free online; volume I explains motion, energy, gravitation and oscillation with unmatched physical intuition, and volume II chapter 19 is a classic talk on the principle of least action.
-14. ⚠️ **Introduction to Electrodynamics (4th ed.)**. Griffiths, David J., 2017. _Cambridge University Press (earlier Pearson)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL1999763W) · ISBN [9780321856562](https://openlibrary.org/isbn/9780321856562)
+14. **Introduction to Electrodynamics (4th ed.)**. Griffiths, David J., 2017. _Cambridge University Press (earlier Pearson)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL1999763W) · ISBN [9780321856562](https://openlibrary.org/isbn/9780321856562)
    The most popular undergraduate electromagnetism textbook, famous for its clear, friendly explanations from vector calculus to radiation and relativity. The best first serious book.
 15. **The Classical Theory of Fields (Course of Theoretical Physics vol. 2, 4th ed.)**. Landau, Lev D.; Lifshitz, Evgeny M., 1975. _Pergamon / Butterworth-Heinemann_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL15017288W) · ISBN [9780750627689](https://openlibrary.org/isbn/9780750627689)
    Relativity, electromagnetic fields and radiation, and general relativity in one tight volume; still a standard reference for field theory and gravitation.
@@ -118,9 +118,9 @@ Special relativity ended the idea of absolute time and merged space and time. It
    String theory for undergraduates who know basic quantum mechanics and relativity; the gentlest serious introduction.
 25. ✅ **PBS Space Time (YouTube channel)**. O'Dowd, Matt, 2015. _PBS Digital Studios (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/@pbsspacetime)
    Astrophysicist Matt O'Dowd's weekly episodes on relativity, quantum physics and cosmology, unusually deep for a popular channel.
-26. ⚠️ **In Pursuit of the Unknown: 17 Equations That Changed the World**. Stewart, Ian, 2012. _Basic Books / Profile_. `popular · popular-book · learning`. [link](https://archive.org/details/inpursuitofunkno0000stew) · ISBN [9780465029730](https://openlibrary.org/isbn/9780465029730)
+26. **In Pursuit of the Unknown: 17 Equations That Changed the World**. Stewart, Ian, 2012. _Basic Books / Profile_. `popular · popular-book · learning`. [link](https://archive.org/details/inpursuitofunkno0000stew) · ISBN [9780465029730](https://openlibrary.org/isbn/9780465029730)
    Seventeen equations, from Pythagoras to Black-Scholes, each explained with its history and its consequences: a compact map of how mathematics shaped physics and society.
-27. ⚠️ **The Fabric of the Cosmos: Space, Time, and the Texture of Reality**. Greene, Brian, 2004. _Knopf_. `popular · popular-book · learning`. [link](https://archive.org/details/fabricofcosmossp0000gree_i1g2) · ISBN [9780375412882](https://openlibrary.org/isbn/9780375412882)
+27. **The Fabric of the Cosmos: Space, Time, and the Texture of Reality**. Greene, Brian, 2004. _Knopf_. `popular · popular-book · learning`. [link](https://archive.org/details/fabricofcosmossp0000gree_i1g2) · ISBN [9780375412882](https://openlibrary.org/isbn/9780375412882)
    What space and time really are: relativity, entanglement, the arrow of time and inflationary cosmology for non-specialists.
 28. **The Biggest Ideas in the Universe: Space, Time, and Motion**. Carroll, Sean, 2022. _Dutton_. `intro · popular-book · learning`
    First volume of Carroll's series that teaches the real equations of physics to non-specialists, from conservation laws to Einstein's equation.
@@ -143,12 +143,12 @@ Special relativity ended the idea of absolute time and merged space and time. It
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- ⚠️ **Mr Tompkins in Wonderland**. Gamow, George, 1940. _Cambridge University Press_. `popular · popular-book · learning`. [link](https://archive.org/details/mrtompkinsinwond0000gamo_d8o3)
-- ⚠️ **One Two Three... Infinity: Facts and Speculations of Science**. Gamow, George, 1947. _Viking Press_. `popular · popular-book · learning`. [link](https://archive.org/details/bwb_W9-CTS-648)
+- **Mr Tompkins in Wonderland**. Gamow, George, 1940. _Cambridge University Press_. `popular · popular-book · learning`. [link](https://archive.org/details/mrtompkinsinwond0000gamo_d8o3)
+- **One Two Three... Infinity: Facts and Speculations of Science**. Gamow, George, 1947. _Viking Press_. `popular · popular-book · learning`. [link](https://archive.org/details/bwb_W9-CTS-648)
 - 🔗 **Sixty Symbols (YouTube channel)**. Haran, Brady, 2009. _University of Nottingham (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/@sixtysymbols)
 - ✅ **minutephysics (YouTube channel)**. Reich, Henry, 2011. _YouTube_. `popular · video · learning`. [link](https://www.youtube.com/@minutephysics)
 - 🔗 **ScienceClic English (YouTube channel)**. ScienceClic, 2018. _YouTube_. `popular · video · learning`. [link](https://www.youtube.com/@ScienceClicEN)
-- ⚠️ **World Science U (free online courses)**. Greene, Brian, 2014. _World Science Festival_. `intro · course · learning`. [link](https://www.worldscienceu.com/)
+- **World Science U (free online courses)**. Greene, Brian, 2014. _World Science Festival_. `intro · course · learning`. [link](https://www.worldscienceu.com/)
 - 🔗 **Physics Explained (YouTube channel)**. Physics Explained, 2019. _YouTube_. `intro · video · learning`. [link](https://www.youtube.com/@PhysicsExplainedVideos)
 - ✅ **The Meaning of Relativity**. Einstein, Albert, 1922. _Princeton University Press_. `undergrad · textbook · learning`. [link](https://www.gutenberg.org/ebooks/36276)
 - ✅ **8.07 Electromagnetism II (Fall 2012)**. Liu, Hong, 2012. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-07-electromagnetism-ii-fall-2012/)

@@ -42,7 +42,7 @@ Maldacena and Susskind proposed it in 2013 to escape the firewall paradox. It jo
    Argues that space itself is held together by entanglement: remove the entanglement and the space pulls apart. A short, influential essay behind 'it from qubit'.
 2. ✅ **Jerusalem lectures on black holes and quantum information**. Harlow, Daniel, 2016. _Reviews of Modern Physics 88, 015002_. `research · survey · survey`. [DOI 10.1103/revmodphys.88.015002](https://doi.org/10.1103/revmodphys.88.015002) · [arXiv:1409.1231](https://arxiv.org/abs/1409.1231)
    A clear graduate-level review of the information paradox, firewalls and the quantum-information ideas used to attack them.
-3. ⚠️ **The Black Hole War: My Battle with Stephen Hawking to Make the World Safe for Quantum Mechanics**. Susskind, Leonard, 2008. _Little, Brown_. `popular · popular-book · learning`. [link](https://archive.org/details/blackholewarmyba0000suss) · ISBN [9780316016407](https://openlibrary.org/isbn/9780316016407)
+3. **The Black Hole War: My Battle with Stephen Hawking to Make the World Safe for Quantum Mechanics**. Susskind, Leonard, 2008. _Little, Brown_. `popular · popular-book · learning`. [link](https://archive.org/details/blackholewarmyba0000suss) · ISBN [9780316016407](https://openlibrary.org/isbn/9780316016407)
    Susskind's account of the information paradox, black-hole entropy and holography, the background to ER=EPR.
 4. **Something Deeply Hidden: Quantum Worlds and the Emergence of Spacetime**. Carroll, Sean, 2019. _Dutton_. `popular · popular-book · learning`
    A clear popular case for the many-worlds interpretation and the measurement problem at the heart of quantum mechanics.

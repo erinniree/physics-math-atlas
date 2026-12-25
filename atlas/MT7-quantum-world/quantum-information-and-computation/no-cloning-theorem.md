@@ -42,7 +42,7 @@ It explains why entanglement cannot be used to send signals faster than light, w
    Independent proof of the no-cloning theorem in the same year.
 2. **How the Hippies Saved Physics: Science, Counterculture, and the Quantum Revival**. Kaiser, David, 2011. _W. W. Norton_. `popular · popular-book · critique`
    How a fringe group interested in Bell's theorem and faster-than-light signalling indirectly provoked the no-cloning theorem and revived quantum foundations.
-3. ⚠️ **Understanding Quantum Information and Computation (Basics of Quantum Information and following courses)**. Watrous, John, 2023. _IBM Quantum Learning / Qiskit YouTube_. `undergrad · course · learning`. [link](https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information)
+3. **Understanding Quantum Information and Computation (Basics of Quantum Information and following courses)**. Watrous, John, 2023. _IBM Quantum Learning / Qiskit YouTube_. `undergrad · course · learning`. [link](https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information)
    Free video course by a leading theorist: single and multiple systems, circuits, entanglement in action (teleportation, superdense coding, CHSH game), then algorithms and error correction.
 
 ---

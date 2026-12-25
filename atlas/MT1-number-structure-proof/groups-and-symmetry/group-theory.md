@@ -77,9 +77,9 @@ _Also linked, but not yet in the atlas:_ `symmetry`
 
 1. **Abstract Algebra**. Dummit, David S.; Foote, Richard M., 1991. _Wiley (3rd ed. 2004)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL1968605W) · ISBN [9780471433347](https://openlibrary.org/isbn/9780471433347)
    The most widely used comprehensive undergraduate/first-year graduate algebra book, with thousands of exercises, from groups to Galois theory and an introduction to homological algebra.
-2. ⚠️ **Groups and Symmetry**. Armstrong, M. A., 1988. _Springer (Undergraduate Texts in Mathematics)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL4986638W)
+2. **Groups and Symmetry**. Armstrong, M. A., 1988. _Springer (Undergraduate Texts in Mathematics)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL4986638W)
    Introduces groups through the symmetries of geometric objects (polyhedra, wallpaper patterns), ending with Sylow theorems and finite rotation groups.
-3. ⚠️ **A Book of Abstract Algebra**. Pinter, Charles C., 1982. _McGraw-Hill (Dover 2nd ed. 2010)_. `intro · textbook · learning`. [link](https://openlibrary.org/works/OL283950W) · ISBN [9780486474175](https://openlibrary.org/isbn/9780486474175)
+3. **A Book of Abstract Algebra**. Pinter, Charles C., 1982. _McGraw-Hill (Dover 2nd ed. 2010)_. `intro · textbook · learning`. [link](https://openlibrary.org/works/OL283950W) · ISBN [9780486474175](https://openlibrary.org/isbn/9780486474175)
    A cheap, conversational first course in abstract algebra, popular for self-study.
 4. ✅ **Why Beauty Is Truth: A History of Symmetry**. Stewart, Ian, 2007. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/whybeautyistruth00stew_0) · ISBN [9780465082360](https://openlibrary.org/isbn/9780465082360)
    The history of the mathematics of symmetry, from Babylonian equations through Galois to the Lie groups of particle physics.
@@ -97,9 +97,9 @@ _Also linked, but not yet in the atlas:_ `symmetry`
    A 255-page proof that every finite group of odd order can be built from cyclic pieces, so every non-abelian simple group has even order. It launched the classification of finite simple groups and helped win Thompson the 1970 Fields Medal.
 11. **Galois Theory**. Stewart, Ian, 1973. _Chapman and Hall / CRC Press (5th ed. 2022)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL175884W) · ISBN [9781482245820](https://openlibrary.org/isbn/9781482245820)
    The standard friendly undergraduate Galois theory text, with history, motivation and a full proof that the quintic is unsolvable.
-12. ⚠️ **Finding Moonshine: A Mathematician's Journey Through Symmetry (US: Symmetry: A Journey into the Patterns of Nature)**. du Sautoy, Marcus, 2008. _Fourth Estate_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL17450296W) · ISBN [9780007214624](https://openlibrary.org/isbn/9780007214624)
+12. **Finding Moonshine: A Mathematician's Journey Through Symmetry (US: Symmetry: A Journey into the Patterns of Nature)**. du Sautoy, Marcus, 2008. _Fourth Estate_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL17450296W) · ISBN [9780007214624](https://openlibrary.org/isbn/9780007214624)
    A personal, popular account of symmetry and groups, from Alhambra tilings to the Monster.
-13. ⚠️ **The Equation That Couldn't Be Solved: How Mathematical Genius Discovered the Language of Symmetry**. Livio, Mario, 2005. _Simon & Schuster_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL8227995W) · ISBN [9780743274623](https://openlibrary.org/isbn/9780743274623)
+13. **The Equation That Couldn't Be Solved: How Mathematical Genius Discovered the Language of Symmetry**. Livio, Mario, 2005. _Simon & Schuster_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL8227995W) · ISBN [9780743274623](https://openlibrary.org/isbn/9780743274623)
    The story of the quintic, Abel and Galois, and how group theory became the language of symmetry in science.
 14. ✅ **18.701 Algebra I (Fall 2010)**. Artin, Michael, 2010. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/18-701-algebra-i-fall-2010/)
    Michael Artin's undergraduate abstract algebra course on groups, symmetry and linear algebra, following his textbook Algebra.
@@ -113,11 +113,11 @@ _Also linked, but not yet in the atlas:_ `symmetry`
    A graduate algebra course that uses the language of categories from the start and ends with homological algebra; a modern bridge between classical algebra and categorical thinking.
 19. ✅ **Algebra (revised third edition)**. Lang, Serge, 2002. _Springer (Graduate Texts in Mathematics 211)_. `grad · textbook · textbook`. [DOI 10.1007/978-1-4613-0041-0](https://doi.org/10.1007/978-1-4613-0041-0)
    The encyclopedic graduate reference for algebra (first edition 1965): groups, rings, modules, fields, Galois theory, representations and homological algebra, written in the Bourbaki-era abstract style.
-20. ⚠️ **Topics in Algebra**. Herstein, I. N., 1964. _Blaisdell / Wiley (2nd ed. 1975)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL2929167W) · ISBN [9780471010906](https://openlibrary.org/isbn/9780471010906)
+20. **Topics in Algebra**. Herstein, I. N., 1964. _Blaisdell / Wiley (2nd ed. 1975)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL2929167W) · ISBN [9780471010906](https://openlibrary.org/isbn/9780471010906)
    A classic, elegant undergraduate algebra text that trained generations of mathematicians.
 21. **Moderne Algebra (English: Algebra)**. van der Waerden, B. L., 1930. _Springer_. `grad · textbook · milestone`. [link](https://openlibrary.org/works/OL1304732W) · ISBN [9780387974248](https://openlibrary.org/isbn/9780387974248)
    Written from the lectures of Emmy Noether and Emil Artin, this book defined 'modern algebra' as the study of structures (groups, rings, fields) and set the template for every algebra textbook since.
-22. ⚠️ **Group Theory in a Nutshell for Physicists**. Zee, A., 2016. _Princeton University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL17929814W) · ISBN [9780691162690](https://openlibrary.org/isbn/9780691162690)
+22. **Group Theory in a Nutshell for Physicists**. Zee, A., 2016. _Princeton University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL17929814W) · ISBN [9780691162690](https://openlibrary.org/isbn/9780691162690)
    A lively, intuitive physics-first tour of finite and Lie groups and their representations, ending with the Standard Model and grand unification.
 23. 🔗 **Œuvres mathématiques d'Évariste Galois (incl. 'Mémoire sur les conditions de résolubilité des équations par radicaux', written 1830-1832)**. Galois, Évariste, 1846. _Journal de mathématiques pures et appliquées 11 (ed. Liouville); Picard edition 1897_. `research · historical-text · origin`. [link](https://archive.org/details/oeuvresmathmatiq40213gut)
    Galois attached to each equation a group of permutations of its roots and showed the equation is solvable by radicals exactly when this group can be broken down in a special way. It explained the quintic, invented the idea of a group, and was published by Liouville 14 years after Galois died in a duel.
@@ -135,19 +135,19 @@ _Also linked, but not yet in the atlas:_ `symmetry`
    Index of all 3Blue1Brown lessons grouped by topic, including standalone classics on the Fourier transform, the Riemann zeta function, group theory and quantum mechanics.
 30. ✅ **MacTutor History of Mathematics Archive**. O'Connor, John J.; Robertson, Edmund F., 1994. _University of St Andrews_. `intro · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/)
    Free biographies of thousands of mathematicians and histories of topics, the standard first stop for the history of any mathematical idea.
-31. ⚠️ **Concepts of Modern Mathematics**. Stewart, Ian, 1975. _Penguin; later Dover_. `intro · popular-book · learning`. [link](https://archive.org/details/conceptsofmodern0000stew_m2t9) · ISBN [9780140218497](https://openlibrary.org/isbn/9780140218497)
+31. **Concepts of Modern Mathematics**. Stewart, Ian, 1975. _Penguin; later Dover_. `intro · popular-book · learning`. [link](https://archive.org/details/conceptsofmodern0000stew_m2t9) · ISBN [9780140218497](https://openlibrary.org/isbn/9780140218497)
    A clear introduction for the general reader to the abstract ideas of modern mathematics: sets, groups, topology and axioms.
-32. ⚠️ **Taming the Infinite: The Story of Mathematics from the First Numbers to Chaos Theory**. Stewart, Ian, 2007. _Quercus_. `popular · popular-book · survey`. [link](https://archive.org/details/taminginfinitest0000stew_x7m0) · ISBN [9781847247681](https://openlibrary.org/isbn/9781847247681)
+32. **Taming the Infinite: The Story of Mathematics from the First Numbers to Chaos Theory**. Stewart, Ian, 2007. _Quercus_. `popular · popular-book · survey`. [link](https://archive.org/details/taminginfinitest0000stew_x7m0) · ISBN [9781847247681](https://openlibrary.org/isbn/9781847247681)
    A brisk popular history of mathematics from Babylonian tablets to chaos theory.
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- ⚠️ **Men of Mathematics**. Bell, E. T., 1937. _Simon and Schuster_. `popular · popular-book · survey`. [link](https://archive.org/details/menofmathematics0000bell_l0m1) · ISBN [9780671464011](https://openlibrary.org/isbn/9780671464011)
+- **Men of Mathematics**. Bell, E. T., 1937. _Simon and Schuster_. `popular · popular-book · survey`. [link](https://archive.org/details/menofmathematics0000bell_l0m1) · ISBN [9780671464011](https://openlibrary.org/isbn/9780671464011)
 - ⚠️ **Abstract Algebra (video series)**. Socratica, 2017. _Socratica (YouTube)_. `intro · video · learning`
 - ✅ **Summer of Math Exposition (SoME)**. Sanderson, Grant, 2021. _3Blue1Brown community contest_. `intro · video · learning`. [link](https://some.3b1b.co/)
 - ✅ **The Chicago Undergraduate Mathematics Bibliography**. University of Chicago students, 1998. _mirror at OCF Berkeley_. `undergrad · lecture-notes · learning`. [link](https://www.ocf.berkeley.edu/~abhishek/chicmath.htm)
-- ⚠️ **Algebra**. Lang, Serge, 1965. _Addison-Wesley; later Springer GTM 211_. `grad · textbook · textbook`. [link](https://archive.org/details/algebrarevptgadd00serg) · ISBN [9780201041774](https://openlibrary.org/isbn/9780201041774)
-- ⚠️ **Basic Algebra I and II**. Jacobson, Nathan, 1974. _W. H. Freeman (Dover reprint)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL3290144W) · ISBN [9780716714804](https://openlibrary.org/isbn/9780716714804)
+- **Algebra**. Lang, Serge, 1965. _Addison-Wesley; later Springer GTM 211_. `grad · textbook · textbook`. [link](https://archive.org/details/algebrarevptgadd00serg) · ISBN [9780201041774](https://openlibrary.org/isbn/9780201041774)
+- **Basic Algebra I and II**. Jacobson, Nathan, 1974. _W. H. Freeman (Dover reprint)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL3290144W) · ISBN [9780716714804](https://openlibrary.org/isbn/9780716714804)
 - ✅ **GAP: Groups, Algorithms, Programming**. The GAP Group, 1986. _gap-system.org_. `grad · software · learning`. [link](https://www.gap-system.org/)
 - 🔗 **Richard E. Borcherds (YouTube channel: lecture courses in algebra, number theory, Lie groups)**. Borcherds, Richard E., 2020. _YouTube_. `grad · video · learning`. [link](https://www.youtube.com/@richarde.borcherds7998)
 - 🔗 **Vorlesungen über das Ikosaeder und die Auflösung der Gleichungen vom fünften Grade (English: Lectures on the Icosahedron, 1888/1913)**. Klein, Felix, 1884. _Leipzig: Teubner_. `research · historical-text · milestone`. [link](https://archive.org/details/lecturesonicosah00klei)

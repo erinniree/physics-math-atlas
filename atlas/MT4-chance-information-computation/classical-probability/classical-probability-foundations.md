@@ -51,7 +51,7 @@ This is where the mathematics of uncertainty was born: for the first time people
    Philosophical history of why probability appeared around 1660 and why it has two faces from the start: chance in the world (frequencies) and degrees of belief.
 3. **An Introduction to Probability Theory and Its Applications, Vol. 1 (3rd ed. 1968) and Vol. 2 (1966)**. Feller, William, 1950. _Wiley_. `undergrad · textbook · textbook`. ISBN [9780471257080](https://openlibrary.org/isbn/9780471257080)
    The classic that made probability a mainstream mathematical subject after the war: volume 1 does discrete probability, random walks and Markov chains with unmatched intuition; volume 2 the continuous theory.
-4. ⚠️ **Cardano: The Gambling Scholar**. Ore, Øystein, 1953. _Princeton University Press_. `popular · book · survey`. [link](https://press.princeton.edu/isbn/9780691607085) · ISBN [9780691607085](https://openlibrary.org/isbn/9780691607085)
+4. **Cardano: The Gambling Scholar**. Ore, Øystein, 1953. _Princeton University Press_. `popular · book · survey`. [link](https://press.princeton.edu/isbn/9780691607085) · ISBN [9780691607085](https://openlibrary.org/isbn/9780691607085)
    Biography of Cardano that deciphers his work on gambling and includes the English translation of Liber de ludo aleae.
 5. ✅ **Statistics 110: Probability (Harvard), lecture videos and handouts**. Blitzstein, Joseph K., 2013. _Harvard University / YouTube_. `undergrad · course · learning`. [link](https://stat110.hsites.harvard.edu/)
    A famous free course of 34 recorded lectures covering counting, conditioning, random variables, the main distributions, limit theorems and Markov chains, with strong stories and problem-solving.

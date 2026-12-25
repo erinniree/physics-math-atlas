@@ -46,7 +46,7 @@ Dispersion explains rainbows, prisms and the spreading of pulses in fibres; the 
    Lorentz's Columbia lectures: matter is made of charged electrons moving in a still ether, which explains dispersion, the Zeeman effect and (with contraction) the ether-drift null results; the bridge to relativity.
 3. **Principles of Optics (7th ed.)**. Born, Max; Wolf, Emil, 1999. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL717864W)
    The classic comprehensive reference on optics derived from Maxwell's equations: interference, diffraction, coherence, crystal optics and imaging.
-4. ⚠️ **Electrodynamics of Continuous Media (Course of Theoretical Physics vol. 8)**. Landau, Lev D.; Lifshitz, Evgeny M.; Pitaevskii, Lev P., 1984. _Pergamon_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL29386466W) · ISBN [9780080570600](https://openlibrary.org/isbn/9780080570600)
+4. **Electrodynamics of Continuous Media (Course of Theoretical Physics vol. 8)**. Landau, Lev D.; Lifshitz, Evgeny M.; Pitaevskii, Lev P., 1984. _Pergamon_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL29386466W) · ISBN [9780080570600](https://openlibrary.org/isbn/9780080570600)
    Fields in matter: dielectrics, magnets, conductors, dispersion, MHD and crystal optics at advanced level.
 5. ✅ **But why would light 'slow down'? (Optics puzzles 3)**. Sanderson, Grant, 2023. _3Blue1Brown (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=KTzGBJPuJwM)
    Animated explanation, based on Feynman's lecture, of how wiggling charges in glass make light seem to slow down and why the amount depends on colour; part of a series on optics puzzles.

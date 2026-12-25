@@ -41,13 +41,13 @@ Proved by about a hundred mathematicians in tens of thousands of journal pages (
 
 ## SHOULD read/watch
 
-1. ⚠️ **Finite Simple Groups: An Introduction to Their Classification**. Gorenstein, Daniel, 1982. _Plenum Press_. `research · textbook · survey`. [link](https://openlibrary.org/works/OL3489860W) · ISBN [9781468484991](https://openlibrary.org/isbn/9781468484991)
+1. **Finite Simple Groups: An Introduction to Their Classification**. Gorenstein, Daniel, 1982. _Plenum Press_. `research · textbook · survey`. [link](https://openlibrary.org/works/OL3489860W) · ISBN [9781468484991](https://openlibrary.org/isbn/9781468484991)
    The leader of the classification project's own overview of the strategy and the list of all finite simple groups.
 2. **ATLAS of Finite Groups**. Conway, J. H.; Curtis, R. T.; Norton, S. P. et al., 1985. _Oxford University Press_. `research · dataset · survey`. [link](https://openlibrary.org/works/OL1914183W) · ISBN [9780198531999](https://openlibrary.org/isbn/9780198531999)
    The famous large-format atlas of the sporadic and other simple groups with their subgroups and character tables; the reference everyone uses to look up a finite simple group.
 3. ✅ **Sur certains groupes simples**. Chevalley, Claude, 1955. _Tohoku Mathematical Journal 7_. `research · paper · origin`. [DOI 10.2748/tmj/1178245104](https://doi.org/10.2748/tmj/1178245104)
    Chevalley built finite analogues of Lie groups over finite fields in one uniform way, producing most of the known finite simple groups. It linked Lie theory and finite group theory.
-4. ⚠️ **The Classification of Quasithin Groups (2 vols.)**. Aschbacher, Michael; Smith, Stephen D., 2004. _American Mathematical Society (Mathematical Surveys and Monographs 111-112)_. `research · textbook · milestone`. [link](https://openlibrary.org/works/OL502588W) · ISBN [9780821834107](https://openlibrary.org/isbn/9780821834107)
+4. **The Classification of Quasithin Groups (2 vols.)**. Aschbacher, Michael; Smith, Stephen D., 2004. _American Mathematical Society (Mathematical Surveys and Monographs 111-112)_. `research · textbook · milestone`. [link](https://openlibrary.org/works/OL502588W) · ISBN [9780821834107](https://openlibrary.org/isbn/9780821834107)
    Filled the last major gap in the classification proof; with it the theorem is regarded as complete (Aschbacher won the 2012 Wolf Prize).
 5. ✅ **A new finite simple group with abelian Sylow 2-subgroups and its characterization**. Janko, Zvonimir, 1966. _Journal of Algebra 3_. `research · paper · milestone`. [link](https://doi.org/10.1016/0021-8693%2866%2990010-X) · [DOI 10.1016/0021-8693(66)90010-x](https://doi.org/10.1016/0021-8693%2866%2990010-x)
    Discovery of J1, the first new sporadic simple group in a century after Mathieu's, which triggered the hunt that found the remaining sporadic groups.

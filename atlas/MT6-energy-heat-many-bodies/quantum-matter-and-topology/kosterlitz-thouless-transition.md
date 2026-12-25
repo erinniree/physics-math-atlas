@@ -53,7 +53,7 @@ This transition (Berezinskii 1971, Kosterlitz-Thouless 1973) was the first in wh
    Kosterlitz's own account of how vortices drive 2D phase transitions.
 4. ✅ **Theory of Two-Dimensional Melting**. Halperin, Bertrand I.; Nelson, David R., 1978. _Physical Review Letters_. `research · paper · origin`. [DOI 10.1103/physrevlett.41.121](https://doi.org/10.1103/physrevlett.41.121)
    Applies Kosterlitz-Thouless ideas to 2D crystals, predicting melting in two steps through an intermediate 'hexatic' phase.
-5. ⚠️ **Condensed Matter Field Theory**. Altland, Alexander; Simons, Ben D., 2006. _Cambridge University Press (2nd ed. 2010)_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9781108494601) · ISBN [9781108494601](https://openlibrary.org/isbn/9781108494601)
+5. **Condensed Matter Field Theory**. Altland, Alexander; Simons, Ben D., 2006. _Cambridge University Press (2nd ed. 2010)_. `grad · textbook · textbook`. [link](https://openlibrary.org/isbn/9781108494601) · ISBN [9781108494601](https://openlibrary.org/isbn/9781108494601)
    The standard course in quantum field theory methods for many-electron systems: path integrals, broken symmetry, renormalization and topology.
 
 ---

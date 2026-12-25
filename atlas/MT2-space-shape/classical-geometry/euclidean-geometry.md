@@ -66,11 +66,11 @@ For two thousand years the Elements was the model of what certain knowledge look
 
 ## SHOULD read/watch
 
-1. ⚠️ **The Thirteen Books of Euclid's Elements (translated from the text of Heiberg, with introduction and commentary)**. Heath, Thomas L.; Euclid, 1908. _Cambridge University Press (Dover 2nd ed. 1956, 3 vols)_. `undergrad · book · learning`. [link](https://zbmath.org/2639571)
+1. **The Thirteen Books of Euclid's Elements (translated from the text of Heiberg, with introduction and commentary)**. Heath, Thomas L.; Euclid, 1908. _Cambridge University Press (Dover 2nd ed. 1956, 3 vols)_. `undergrad · book · learning`. [link](https://zbmath.org/2639571)
    The standard scholarly English translation of the Elements, with extensive commentary on each proposition and its history. The reference edition behind most modern readings of Euclid.
-2. ⚠️ **Introduction to Geometry**. Coxeter, H. S. M., 1961. _John Wiley and Sons (2nd ed. 1969)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/3155900)
+2. **Introduction to Geometry**. Coxeter, H. S. M., 1961. _John Wiley and Sons (2nd ed. 1969)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/3155900)
    A wide-ranging tour of classical geometry (triangles, symmetry groups, tilings, polyhedra, projective, affine and hyperbolic geometry) by the 20th century's great classical geometer. A rich source of beautiful geometry beyond school.
-3. ⚠️ **Geometry and the Imagination (Anschauliche Geometrie)**. Hilbert, David; Cohn-Vossen, Stephan, 1932. _Springer; English translation Chelsea 1952_. `undergrad · book · learning`. [link](https://archive.org/details/geometryimaginat00davi_0) · ISBN [9780828400879](https://openlibrary.org/isbn/9780828400879)
+3. **Geometry and the Imagination (Anschauliche Geometrie)**. Hilbert, David; Cohn-Vossen, Stephan, 1932. _Springer; English translation Chelsea 1952_. `undergrad · book · learning`. [link](https://archive.org/details/geometryimaginat00davi_0) · ISBN [9780828400879](https://openlibrary.org/isbn/9780828400879)
    Hilbert's tour of geometry through pictures and intuition rather than formulas: conics, lattices, crystal symmetry, curvature, polyhedra and topology of surfaces. A classic invitation to geometry for any curious reader.
 4. ✅ **The First Six Books of the Elements of Euclid, in which Coloured Diagrams and Symbols are Used**. Byrne, Oliver; Euclid, 1847. _William Pickering, London_. `intro · historical-text · learning`. [link](https://archive.org/details/firstsixbooksel00byrn)
    A famous visual edition that replaces letters with coloured shapes; a beautiful way for a beginner to follow Euclid's proofs.
@@ -82,11 +82,11 @@ For two thousand years the Elements was the model of what certain knowledge look
    The standard university history of mathematics, unusually strong on Egypt, China, India and the Islamic world; it works through the actual methods (Egyptian fractions, kuttaka, chakravala, Khayyam's cubics, Fermat's tangents) so the reader can redo them.
 8. ✅ **Mathematics and Its History**. Stillwell, John, 1989. _Springer, Undergraduate Texts in Mathematics (2nd ed. 2002, 3rd ed. 2010)_. `undergrad · book · learning`. [link](https://zbmath.org/1683527) · [DOI 10.1007/978-1-4419-6053-5](https://doi.org/10.1007/978-1-4419-6053-5) · ISBN [9780387953366](https://openlibrary.org/isbn/9780387953366)
    A history told through the mathematics itself: Greek exhaustion and Eudoxus, Pell's equation in Greece and India, cubic equations, the birth of calculus from tangent and area problems, elliptic and abelian integrals, and the later push for rigour.
-9. ⚠️ **To Explain the World: The Discovery of Modern Science**. Weinberg, Steven, 2015. _Harper_. `popular · survey · survey`. [link](https://archive.org/details/toexplainworlddi0000wein) · ISBN [9780141980874](https://openlibrary.org/isbn/9780141980874)
+9. **To Explain the World: The Discovery of Modern Science**. Weinberg, Steven, 2015. _Harper_. `popular · survey · survey`. [link](https://archive.org/details/toexplainworlddi0000wein) · ISBN [9780141980874](https://openlibrary.org/isbn/9780141980874)
    A Nobel physicist's history of science from the Greeks to Newton, arguing that modern science was the discovery of how to learn about the world through mathematical laws tested by experiment.
 10. ✅ **What Is Mathematics? An Elementary Approach to Ideas and Methods**. Courant, Richard; Robbins, Herbert, 1941. _Oxford University Press_. `intro · popular-book · learning`. [link](https://archive.org/details/whatismathematic01cour) · ISBN [9780195005172](https://openlibrary.org/isbn/9780195005172)
    A classic tour of mathematical ideas for the educated layperson; its chapters on limits, the number continuum, maxima and minima (soap films) and calculus are an ideal entry to analysis.
-11. ⚠️ **Flatland: A Romance of Many Dimensions**. Abbott, Edwin A., 1884. _Seeley and Co., London (annotated ed. by Ian Stewart, Perseus 2002)_. `popular · popular-book · learning`. [link](https://zbmath.org/1706432) · ISBN [9780738205410](https://openlibrary.org/isbn/9780738205410)
+11. **Flatland: A Romance of Many Dimensions**. Abbott, Edwin A., 1884. _Seeley and Co., London (annotated ed. by Ian Stewart, Perseus 2002)_. `popular · popular-book · learning`. [link](https://zbmath.org/1706432) · ISBN [9780738205410](https://openlibrary.org/isbn/9780738205410)
    A Victorian satire narrated by a square living in a 2-dimensional world who is visited by a sphere; the classic way to imagine higher dimensions by analogy. Stewart's annotated edition adds the modern mathematics.
 12. 🔒 **Euclidean and Non-Euclidean Geometries: Development and History**. Greenberg, Marvin Jay, 1974. _W. H. Freeman (4th ed. 2008)_. `undergrad · textbook · textbook`. [link](https://zbmath.org/3461018)
    The classic undergraduate book that walks through Euclid's axioms, Hilbert's repairs, the 2000-year story of the parallel postulate and the discovery and models of hyperbolic geometry. History and rigorous mathematics together, ideal for the big picture.
@@ -94,13 +94,13 @@ For two thousand years the Elements was the model of what certain knowledge look
    A comprehensive one-author history of mathematics with long chapters on the calculus, series, differential equations, complex functions and the rigorization of analysis.
 14. ✅ **Mathologer (YouTube channel)**. Polster, Burkard, 2015. _YouTube_. `popular · video · learning`. [link](https://www.youtube.com/@Mathologer)
    Mathematician Burkard Polster's videos on beautiful proofs, infinite series and number theory, pitched above the usual popular level.
-15. ⚠️ **In Pursuit of the Unknown: 17 Equations That Changed the World**. Stewart, Ian, 2012. _Basic Books / Profile_. `popular · popular-book · learning`. [link](https://archive.org/details/inpursuitofunkno0000stew) · ISBN [9780465029730](https://openlibrary.org/isbn/9780465029730)
+15. **In Pursuit of the Unknown: 17 Equations That Changed the World**. Stewart, Ian, 2012. _Basic Books / Profile_. `popular · popular-book · learning`. [link](https://archive.org/details/inpursuitofunkno0000stew) · ISBN [9780465029730](https://openlibrary.org/isbn/9780465029730)
    Seventeen equations, from Pythagoras to Black-Scholes, each explained with its history and its consequences: a compact map of how mathematics shaped physics and society.
 16. ✅ **A History of Mathematics**. Boyer, Carl B.; Merzbach, Uta C., 1968. _Wiley_. `undergrad · survey · survey`. [link](https://archive.org/details/historyofmathema0000boye_v7s4) · ISBN [9780471093749](https://openlibrary.org/isbn/9780471093749)
    Long-standard one-volume textbook history of mathematics, especially detailed on the ancient Greeks and early modern Europe.
 17. ✅ **MacTutor History of Mathematics Archive**. O'Connor, John J.; Robertson, Edmund F., 1994. _University of St Andrews_. `intro · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/)
    Free biographies of thousands of mathematicians and histories of topics, the standard first stop for the history of any mathematical idea.
-18. ⚠️ **Taming the Infinite: The Story of Mathematics from the First Numbers to Chaos Theory**. Stewart, Ian, 2007. _Quercus_. `popular · popular-book · survey`. [link](https://archive.org/details/taminginfinitest0000stew_x7m0) · ISBN [9781847247681](https://openlibrary.org/isbn/9781847247681)
+18. **Taming the Infinite: The Story of Mathematics from the First Numbers to Chaos Theory**. Stewart, Ian, 2007. _Quercus_. `popular · popular-book · survey`. [link](https://archive.org/details/taminginfinitest0000stew_x7m0) · ISBN [9781847247681](https://openlibrary.org/isbn/9781847247681)
    A brisk popular history of mathematics from Babylonian tablets to chaos theory.
 19. **The Exact Sciences in Antiquity**. Neugebauer, Otto, 1951. _Princeton University Press / Brown University Press (Dover reprint 1969)_. `undergrad · book · survey`. [link](https://openlibrary.org/works/OL10469316W) · ISBN [9780486223322](https://openlibrary.org/isbn/9780486223322)
    Short classic by the founder of the history of ancient exact science, showing how Babylonian arithmetic and astronomy fed into Greek science.
@@ -109,9 +109,9 @@ For two thousand years the Elements was the model of what certain knowledge look
 
 - **Euclid's Window: The Story of Geometry from Parallel Lines to Hyperspace**. Mlodinow, Leonard, 2001. _Free Press_. `popular · popular-book · learning`
 - **A Mathematician's Lament**. Lockhart, Paul, 2009. _Bellevue Literary Press_. `popular · popular-book · critique`
-- ⚠️ **A Concise History of Mathematics**. Struik, Dirk J., 1948. _Dover_. `intro · survey · survey`. [link](https://archive.org/details/concisehistoryof0000dirk_w5g3)
+- **A Concise History of Mathematics**. Struik, Dirk J., 1948. _Dover_. `intro · survey · survey`. [link](https://archive.org/details/concisehistoryof0000dirk_w5g3)
 - ✅ **Wolfram MathWorld**. Weisstein, Eric W., 1999. _Wolfram Research_. `intro · encyclopedia · survey`. [link](https://mathworld.wolfram.com/)
-- ⚠️ **A History of Greek Mathematics**. Heath, Thomas L., 1921. _Clarendon Press, Oxford_. `undergrad · survey · survey`. [link](https://archive.org/details/in.ernet.dli.2015.212283)
+- **A History of Greek Mathematics**. Heath, Thomas L., 1921. _Clarendon Press, Oxford_. `undergrad · survey · survey`. [link](https://archive.org/details/in.ernet.dli.2015.212283)
 
 </details>
 

@@ -38,7 +38,7 @@ Wedderburn (1908) and Artin (1927) brought order to the zoo of 'hypercomplex num
 
 ## SHOULD read/watch
 
-1. ⚠️ **Basic Algebra I and II**. Jacobson, Nathan, 1974. _W. H. Freeman (Dover reprint)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL3290144W) · ISBN [9780716714804](https://openlibrary.org/isbn/9780716714804)
+1. **Basic Algebra I and II**. Jacobson, Nathan, 1974. _W. H. Freeman (Dover reprint)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL3290144W) · ISBN [9780716714804](https://openlibrary.org/isbn/9780716714804)
    Jacobson's two-volume graduate course, strong on rings, modules and non-commutative algebra.
 2. **Abstract Algebra**. Dummit, David S.; Foote, Richard M., 1991. _Wiley (3rd ed. 2004)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL1968605W) · ISBN [9780471433347](https://openlibrary.org/isbn/9780471433347)
    The most widely used comprehensive undergraduate/first-year graduate algebra book, with thousands of exercises, from groups to Galois theory and an introduction to homological algebra.

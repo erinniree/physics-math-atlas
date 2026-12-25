@@ -88,7 +88,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
-| 1 | ⚠️ [Black Hole Blues and Other Songs from Outer Space](https://archive.org/details/blackholebluesot0000levi) — Levin | 2016 | popular | popular-book | [First direct detection of gravitational waves (LIGO, GW150914)](gw150914-ligo-detection.md) |
+| 1 | [Black Hole Blues and Other Songs from Outer Space](https://archive.org/details/blackholebluesot0000levi) — Levin | 2016 | popular | popular-book | [First direct detection of gravitational waves (LIGO, GW150914)](gw150914-ligo-detection.md) |
 | 2 | ✅ [The Nobel Prize in Physics 2017 (Weiss, Barish, Thorne)](https://www.nobelprize.org/prizes/physics/2017/summary/) — Foundation | 2017 | popular | encyclopedia | [First direct detection of gravitational waves (LIGO, GW150914)](gw150914-ligo-detection.md) |
 | 3 | ✅ [The Nobel Prize in Physics 2020 (Penrose; Genzel and Ghez)](https://www.nobelprize.org/prizes/physics/2020/summary/) — Foundation | 2020 | popular | encyclopedia | [The supermassive black hole at the Milky Way's centre (Sgr A*)](galactic-center-black-hole.md) |
 | 4 | ✅ [A Determination of the Deflection of Light by the Sun's Gravitational Field, from Observations Made at the Total Eclipse of May 29, 1919](https://doi.org/10.1098/rsta.1920.0009) — Dyson et al. | 1920 | intro | experiment | [Classical tests of general relativity (Mercury, light bending, 1919 eclipse)](classical-tests-of-gr.md) |

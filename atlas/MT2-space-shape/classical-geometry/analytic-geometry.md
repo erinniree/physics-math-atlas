@@ -79,7 +79,7 @@ Descartes and Fermat fused algebra and geometry in the 1630s, which made calculu
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- ⚠️ **Men of Mathematics**. Bell, E. T., 1937. _Simon and Schuster_. `popular · popular-book · survey`. [link](https://archive.org/details/menofmathematics0000bell_l0m1) · ISBN [9780671464011](https://openlibrary.org/isbn/9780671464011)
+- **Men of Mathematics**. Bell, E. T., 1937. _Simon and Schuster_. `popular · popular-book · survey`. [link](https://archive.org/details/menofmathematics0000bell_l0m1) · ISBN [9780671464011](https://openlibrary.org/isbn/9780671464011)
 - **Euclid's Window: The Story of Geometry from Parallel Lines to Hyperspace**. Mlodinow, Leonard, 2001. _Free Press_. `popular · popular-book · learning`
 - ✅ **A Source Book in Mathematics**. Smith, David Eugene, 1929. _McGraw-Hill (Dover reprint 1959)_. `undergrad · book · survey`. [link](https://archive.org/details/sourcebookinmath0000unse_s1g5)
 

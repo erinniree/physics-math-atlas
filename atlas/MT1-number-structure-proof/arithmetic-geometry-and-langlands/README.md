@@ -121,7 +121,7 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 | 22 | ✅ [Lectures on the Langlands Program and Conformal Field Theory](https://arxiv.org/abs/hep-th/0512172) — Frenkel | 2007 | research | lecture-notes | [Geometric Langlands correspondence](geometric-langlands.md) |
 | 23 | ✅ [Perfectoid Spaces](https://doi.org/10.1007/s10240-012-0042-x) — Scholze | 2012 | research | paper | [Perfectoid spaces and p-adic geometry](perfectoid-spaces.md) |
 | 24 | ✅ [Etale cohomology of diamonds](https://arxiv.org/abs/1709.07343) — Scholze | 2017 | research | paper | [Perfectoid spaces and p-adic geometry](perfectoid-spaces.md) |
-| 25 | ⚠️ [Why abc is still a conjecture](https://www.math.uni-bonn.de/people/scholze/WhyABCisStillaConjecture.pdf) — Scholze and Stix | 2018 | research | critique | [abc conjecture](abc-conjecture.md) |
+| 25 | [Why abc is still a conjecture](https://www.math.uni-bonn.de/people/scholze/WhyABCisStillaConjecture.pdf) — Scholze and Stix | 2018 | research | critique | [abc conjecture](abc-conjecture.md) |
 | 26 | ✅ [Inter-universal Teichmüller Theory I: Construction of Hodge Theaters](https://doi.org/10.4171/PRIMS/57-1-1) — Mochizuki | 2021 | research | paper | [abc conjecture](abc-conjecture.md) |
 | 27 | ✅ [Proof of the geometric Langlands conjecture I: construction of the functor](https://arxiv.org/abs/2405.03599) — Gaitsgory and Raskin | 2024 | research | paper | [Geometric Langlands correspondence](geometric-langlands.md) |
 

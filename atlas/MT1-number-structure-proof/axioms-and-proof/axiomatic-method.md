@@ -54,7 +54,7 @@ Euclid made it the model of certain knowledge; Hilbert (1899) made it modern, st
    A collective of French mathematicians rewrites mathematics as a hierarchy of axiomatic "structures" built on sets; this style shaped mid-20th-century mathematics and teaching.
 3. **From Kant to Hilbert: A Source Book in the Foundations of Mathematics (2 vols.)**. Ewald, William B., 1996. _Oxford University Press_. `research · book · survey`
    Primary sources on the 18th–20th century foundations of mathematics, including Bolzano, Cauchy, Dedekind, Cantor and Hilbert.
-4. ⚠️ **To Explain the World: The Discovery of Modern Science**. Weinberg, Steven, 2015. _Harper_. `popular · survey · survey`. [link](https://archive.org/details/toexplainworlddi0000wein) · ISBN [9780141980874](https://openlibrary.org/isbn/9780141980874)
+4. **To Explain the World: The Discovery of Modern Science**. Weinberg, Steven, 2015. _Harper_. `popular · survey · survey`. [link](https://archive.org/details/toexplainworlddi0000wein) · ISBN [9780141980874](https://openlibrary.org/isbn/9780141980874)
    A Nobel physicist's history of science from the Greeks to Newton, arguing that modern science was the discovery of how to learn about the world through mathematical laws tested by experiment.
 5. ✅ **Physics (in The Complete Works of Aristotle, Revised Oxford Translation, ed. J. Barnes)**. Aristotle; Barnes, Jonathan, 350 BCE. _Princeton University Press, 1984_. `undergrad · historical-text · origin`. [link](https://openlibrary.org/works/OL17572307W) · ISBN [9780691016511](https://openlibrary.org/isbn/9780691016511)
    The first systematic theory of nature and motion: natural motions toward natural places, violent motions needing a mover, and no void; it dominated thought for almost 2000 years and was the theory Galileo and Newton overturned.
@@ -68,24 +68,24 @@ Euclid made it the model of certain knowledge; Hilbert (1899) made it modern, st
    A free, complete web edition of all 13 books of the Elements, close to Heath's translation but more readable, with every figure interactive and short guides to each proposition. The easiest way for a modern reader to actually read Euclid.
 10. 🔒 **Mathematics: A Very Short Introduction**. Gowers, Timothy, 2002. _Oxford University Press_. `popular · popular-book · learning`. [link](https://academic.oup.com/book/473/chapter/135248948) · ISBN [9780192853615](https://openlibrary.org/isbn/9780192853615)
    Fields medallist Tim Gowers explains in 150 pages what mathematicians actually do: abstraction, proof, infinity and dimension.
-11. ⚠️ **The Mathematical Experience**. Davis, Philip J.; Hersh, Reuben, 1981. _Birkhauser_. `popular · popular-book · learning`. [link](https://archive.org/details/mathematicalexpe00davi) · ISBN [9780395321317](https://openlibrary.org/isbn/9780395321317)
+11. **The Mathematical Experience**. Davis, Philip J.; Hersh, Reuben, 1981. _Birkhauser_. `popular · popular-book · learning`. [link](https://archive.org/details/mathematicalexpe00davi) · ISBN [9780395321317](https://openlibrary.org/isbn/9780395321317)
    Award-winning essays on the nature, history and philosophy of mathematics: what proof is, why mathematics feels discovered, and how mathematicians work.
 12. ✅ **Philosophy of Mathematics (SEP entry)**. Horsten, Leon, 2007. _Stanford Encyclopedia of Philosophy_. `undergrad · encyclopedia · survey`. [link](https://plato.stanford.edu/entries/philosophy-mathematics/)
    The standard free survey of logicism, formalism, intuitionism, platonism, structuralism and the applicability of mathematics.
-13. ⚠️ **Concepts of Modern Mathematics**. Stewart, Ian, 1975. _Penguin; later Dover_. `intro · popular-book · learning`. [link](https://archive.org/details/conceptsofmodern0000stew_m2t9) · ISBN [9780140218497](https://openlibrary.org/isbn/9780140218497)
+13. **Concepts of Modern Mathematics**. Stewart, Ian, 1975. _Penguin; later Dover_. `intro · popular-book · learning`. [link](https://archive.org/details/conceptsofmodern0000stew_m2t9) · ISBN [9780140218497](https://openlibrary.org/isbn/9780140218497)
    A clear introduction for the general reader to the abstract ideas of modern mathematics: sets, groups, topology and axioms.
-14. ⚠️ **Mathematics: The Loss of Certainty**. Kline, Morris, 1980. _Oxford University Press_. `popular · popular-book · critique`. [link](https://archive.org/details/mathematicslosso0000klin_z0t5) · ISBN [9780195027549](https://openlibrary.org/isbn/9780195027549)
+14. **Mathematics: The Loss of Certainty**. Kline, Morris, 1980. _Oxford University Press_. `popular · popular-book · critique`. [link](https://archive.org/details/mathematicslosso0000klin_z0t5) · ISBN [9780195027549](https://openlibrary.org/isbn/9780195027549)
    How non-Euclidean geometry, the paradoxes of set theory and Godel's theorems destroyed the belief that mathematics is absolutely certain.
 15. ✅ **MacTutor History of Mathematics: Euclid of Alexandria**. O'Connor, John J.; Robertson, Edmund F., 1999. _MacTutor History of Mathematics Archive, University of St Andrews_. `popular · encyclopedia · survey`. [link](https://mathshistory.st-andrews.ac.uk/Biographies/Euclid/)
    What is known of Euclid and his works, and the history of the Elements.
-16. ⚠️ **The Shaping of Deduction in Greek Mathematics: A Study in Cognitive History**. Netz, Reviel, 1999. _Cambridge University Press_. `research · book · survey`. [link](https://openlibrary.org/works/OL1886648W) · ISBN [9780521541206](https://openlibrary.org/isbn/9780521541206)
+16. **The Shaping of Deduction in Greek Mathematics: A Study in Cognitive History**. Netz, Reviel, 1999. _Cambridge University Press_. `research · book · survey`. [link](https://openlibrary.org/works/OL1886648W) · ISBN [9780521541206](https://openlibrary.org/isbn/9780521541206)
    Explains how Greek mathematicians made deductive proof work in practice, through lettered diagrams and a fixed formulaic language; the key modern study of how the idea of proof was born.
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- ⚠️ **Is God a Mathematician?**. Livio, Mario, 2009. _Simon and Schuster_. `popular · popular-book · learning`. [link](https://archive.org/details/isgodmathematici0000livi) · ISBN [9780743294058](https://openlibrary.org/isbn/9780743294058)
-- ⚠️ **How to Bake Pi: An Edible Exploration of the Mathematics of Mathematics**. Cheng, Eugenia, 2015. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/howtobakepiedibl0000chen) · ISBN [9780465051717](https://openlibrary.org/isbn/9780465051717)
-- ⚠️ **A History of Greek Mathematics**. Heath, Thomas L., 1921. _Clarendon Press, Oxford_. `undergrad · survey · survey`. [link](https://archive.org/details/in.ernet.dli.2015.212283)
+- **Is God a Mathematician?**. Livio, Mario, 2009. _Simon and Schuster_. `popular · popular-book · learning`. [link](https://archive.org/details/isgodmathematici0000livi) · ISBN [9780743294058](https://openlibrary.org/isbn/9780743294058)
+- **How to Bake Pi: An Edible Exploration of the Mathematics of Mathematics**. Cheng, Eugenia, 2015. _Basic Books_. `popular · popular-book · learning`. [link](https://archive.org/details/howtobakepiedibl0000chen) · ISBN [9780465051717](https://openlibrary.org/isbn/9780465051717)
+- **A History of Greek Mathematics**. Heath, Thomas L., 1921. _Clarendon Press, Oxford_. `undergrad · survey · survey`. [link](https://archive.org/details/in.ernet.dli.2015.212283)
 
 </details>
 

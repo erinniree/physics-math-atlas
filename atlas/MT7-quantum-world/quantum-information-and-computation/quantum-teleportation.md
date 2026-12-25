@@ -43,13 +43,13 @@ First shown experimentally in 1997, teleportation showed that entanglement is a 
 
 1. ✅ **Experimental Realization of Teleporting an Unknown Pure Quantum State via Dual Classical and Einstein-Podolsky-Rosen Channels**. Boschi, D.; Branca, S.; De Martini, F. et al., 1998. _Physical Review Letters 80(6), 1121-1125_. `research · paper · experiment`. [DOI 10.1103/physrevlett.80.1121](https://doi.org/10.1103/physrevlett.80.1121)
    Rome teleportation experiment, nearly simultaneous with Innsbruck's.
-2. ⚠️ **Ground-to-satellite quantum teleportation**. Ren, Ji-Gang; et al., 2017. _Nature 549, 70-73_. `research · paper · experiment`. [DOI 10.1038/nature23655](https://doi.org/10.1038/nature23655) · [arXiv:1707.00934](https://arxiv.org/abs/1707.00934)
+2. **Ground-to-satellite quantum teleportation**. Ren, Ji-Gang; et al., 2017. _Nature 549, 70-73_. `research · paper · experiment`. [DOI 10.1038/nature23655](https://doi.org/10.1038/nature23655) · [arXiv:1707.00934](https://arxiv.org/abs/1707.00934)
    Teleportation of photon states from Tibet to the Micius satellite, over distances up to about 1400 km.
 3. ✅ **Communication via one- and two-particle operators on Einstein-Podolsky-Rosen states**. Bennett, Charles H.; Wiesner, Stephen J., 1992. _Physical Review Letters 69(20), 2881-2884_. `research · paper · origin`. [DOI 10.1103/physrevlett.69.2881](https://doi.org/10.1103/physrevlett.69.2881)
    Superdense coding: with shared entanglement, sending one qubit can carry two classical bits, the mirror image of teleportation.
 4. **Quantum Computing for Everyone**. Bernhardt, Chris, 2019. _MIT Press_. `intro · popular-book · learning`
    Gentle introduction using only high-school mathematics: qubits, entanglement, Bell, teleportation, Shor and Grover.
-5. ⚠️ **Understanding Quantum Information and Computation (Basics of Quantum Information and following courses)**. Watrous, John, 2023. _IBM Quantum Learning / Qiskit YouTube_. `undergrad · course · learning`. [link](https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information)
+5. **Understanding Quantum Information and Computation (Basics of Quantum Information and following courses)**. Watrous, John, 2023. _IBM Quantum Learning / Qiskit YouTube_. `undergrad · course · learning`. [link](https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information)
    Free video course by a leading theorist: single and multiple systems, circuits, entanglement in action (teleportation, superdense coding, CHSH game), then algorithms and error correction.
 
 ---

@@ -34,7 +34,7 @@ Every cosmological measurement is interpreted through these equations; they turn
 
 1. ✅ **Über die Krümmung des Raumes**. Friedmann, Alexander, 1922. _Zeitschrift für Physik_. `grad · paper · origin`. [DOI 10.1007/bf01332580](https://doi.org/10.1007/bf01332580)
    Friedmann showed that Einstein's equations allow a universe whose size changes with time, giving the equations that every cosmology model still uses.
-2. ⚠️ **Introduction to Cosmology (2nd edition)**. Ryden, Barbara, 2017. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://www.cambridge.org/9781107154834) · ISBN [9781107154834](https://openlibrary.org/isbn/9781107154834)
+2. **Introduction to Cosmology (2nd edition)**. Ryden, Barbara, 2017. _Cambridge University Press_. `undergrad · textbook · textbook`. [link](https://www.cambridge.org/9781107154834) · ISBN [9781107154834](https://openlibrary.org/isbn/9781107154834)
    The friendliest undergraduate cosmology textbook: expansion, the Friedmann equations, dark matter, the microwave background and inflation with only first-year mathematics. Required text for MIT 8.286.
 
 ## SHOULD read/watch

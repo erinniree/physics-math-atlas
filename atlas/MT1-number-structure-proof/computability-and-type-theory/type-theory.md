@@ -54,9 +54,9 @@ Started by Russell to block paradoxes, refined by Church and Martin-Löf, type t
    A monumental attempt to derive all of mathematics from pure logic, using ramified type theory to avoid the paradoxes (1+1=2 appears after hundreds of pages). It was the system Gödel showed must be incomplete.
 5. ✅ **Homotopy Type Theory: Univalent Foundations of Mathematics**. The Univalent Foundations Program, 2013. _Institute for Advanced Study (free online)_. `grad · textbook · origin`. [link](https://homotopytypetheory.org/book/) · [arXiv:1308.0729](https://arxiv.org/abs/1308.0729)
    The collectively written "HoTT book" that launched homotopy type theory: a foundation where types are spaces, equalities are paths, and isomorphic structures can be treated as identical (univalence). Written to be readable without a logic background.
-6. ⚠️ **Software Foundations**. Pierce, Benjamin C., 2024. _University of Pennsylvania (free online)_. `undergrad · course · learning`. [link](https://softwarefoundations.cis.upenn.edu/)
+6. **Software Foundations**. Pierce, Benjamin C., 2024. _University of Pennsylvania (free online)_. `undergrad · course · learning`. [link](https://softwarefoundations.cis.upenn.edu/)
    A free series of interactive books, run inside the Coq/Rocq proof assistant, teaching logic, typed lambda calculus and machine-checked proof from scratch.
-7. ⚠️ **Will Computers Redefine the Roots of Math?**. Kevin Hartnett, 2015. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/will-computers-redefine-the-roots-of-math-20150519/)
+7. **Will Computers Redefine the Roots of Math?**. Kevin Hartnett, 2015. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/will-computers-redefine-the-roots-of-math-20150519/)
    A popular account of Voevodsky's univalent foundations and the hope that proof assistants can check all of mathematics.
 8. **Type Theory and Formal Proof: An Introduction**. Nederpelt, Rob; Geuvers, Herman, 2014. _Cambridge University Press_. `undergrad · textbook · textbook`
    A gentle textbook building up from the simply typed lambda calculus to the calculus of constructions behind modern proof assistants.

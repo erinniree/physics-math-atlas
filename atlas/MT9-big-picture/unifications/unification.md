@@ -41,7 +41,7 @@ Unification is the main plot line of physics and a major one in mathematics: eac
 
 ## MUST read/watch
 
-1. ⚠️ **To Explain the World: The Discovery of Modern Science**. Weinberg, Steven, 2015. _Harper_. `popular · survey · survey`. [link](https://archive.org/details/toexplainworlddi0000wein) · ISBN [9780141980874](https://openlibrary.org/isbn/9780141980874)
+1. **To Explain the World: The Discovery of Modern Science**. Weinberg, Steven, 2015. _Harper_. `popular · survey · survey`. [link](https://archive.org/details/toexplainworlddi0000wein) · ISBN [9780141980874](https://openlibrary.org/isbn/9780141980874)
    A Nobel physicist's history of science from the Greeks to Newton, arguing that modern science was the discovery of how to learn about the world through mathematical laws tested by experiment.
 2. ✅ **Dreams of a Final Theory**. Weinberg, Steven, 1992. _Pantheon_. `popular · popular-book · learning`. [link](https://archive.org/details/dreamsoffinalthe0000wein_k3d8) · ISBN [9780679419235](https://openlibrary.org/isbn/9780679419235)
    Weinberg's reflection on reductionism, beauty and the search for a final unified theory, written as the Superconducting Super Collider was being cancelled.
@@ -72,7 +72,7 @@ Unification is the main plot line of physics and a major one in mathematics: eac
    Feynman's seven lectures on what physical laws have in common: gravitation as the model law, the role of mathematics, conservation, symmetry, the arrow of time and quantum behaviour.
 11. 🔒 **The Character of Physical Law: Messenger Lectures at Cornell (7 filmed lectures, BBC)**. Feynman, Richard P., 1964. _Feynman Lectures website (Caltech) / CornellCast_. `popular · video · learning`. [link](https://www.feynmanlectures.caltech.edu/messenger.html)
    The filmed lectures behind the book: Feynman on gravitation, the relation of mathematics to physics, conservation, symmetry, time's arrow and quantum mechanics, free online.
-12. ⚠️ **A 1940 Letter of Andre Weil on Analogy in Mathematics (translated by Martin H. Krieger)**. Weil, Andre; Krieger, Martin H., 2005. _Notices of the American Mathematical Society 52(3)_. `grad · historical-text · origin`. [link](https://www.ams.org/notices/200503/fea-weil.pdf)
+12. **A 1940 Letter of Andre Weil on Analogy in Mathematics (translated by Martin H. Krieger)**. Weil, Andre; Krieger, Martin H., 2005. _Notices of the American Mathematical Society 52(3)_. `grad · historical-text · origin`. [link](https://www.ams.org/notices/200503/fea-weil.pdf)
    Weil's letter from prison to his sister Simone describing a "Rosetta stone" between number theory, function fields and Riemann surfaces, a founding vision of unity in mathematics.
 13. ✅ **Physics in 100 Years**. Wilczek, Frank, 2015. _arXiv (Physics Today 2016)_. `intro · paper · survey`. [link](https://arxiv.org/abs/1503.07735) · [arXiv:1503.07735](https://arxiv.org/abs/1503.07735)
    A Nobel laureate's forecast of the open problems and likely breakthroughs of the next century: unification, quantum engineering, the brain and the cosmos.

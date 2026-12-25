@@ -69,13 +69,13 @@ Einstein's theory of it, confirmed by Perrin, proved atoms are real. Mathematica
    English translation of Langevin's 1908 note, which writes Newton's law with friction plus a random force: the first stochastic differential equation in physics.
 8. **Stochastic Processes in Physics and Chemistry**. van Kampen, N. G., 1981. _North-Holland_. `grad · textbook · textbook`
    Classic text on random processes in physics: master equations, Fokker-Planck and Langevin equations.
-9. ⚠️ **The Feynman Lectures on Physics, Vol. I, ch. 39-46 (kinetic theory, statistical mechanics, Brownian motion, laws of thermodynamics, ratchet and pawl)**. Feynman, Richard P.; Leighton, Robert B.; Sands, Matthew, 1963. _Addison-Wesley; free online at Caltech_. `intro · lecture-notes · learning`. [link](https://www.feynmanlectures.caltech.edu/I_44.html)
+9. **The Feynman Lectures on Physics, Vol. I, ch. 39-46 (kinetic theory, statistical mechanics, Brownian motion, laws of thermodynamics, ratchet and pawl)**. Feynman, Richard P.; Leighton, Robert B.; Sands, Matthew, 1963. _Addison-Wesley; free online at Caltech_. `intro · lecture-notes · learning`. [link](https://www.feynmanlectures.caltech.edu/I_44.html)
    Feynman's free lectures on heat: kinetic theory, the Boltzmann law, Brownian motion, the laws of thermodynamics, and the famous ratchet-and-pawl chapter on why you cannot extract work from equilibrium noise.
-10. ⚠️ **Fields Medal 2006 citation: Wendelin Werner**. International Mathematical Union, 2006. _IMU_. `intro · encyclopedia · survey`. [link](https://www.maths.tcd.ie/EMIS/mirror/IMU/medals/2006/WernerENG.pdf)
+10. **Fields Medal 2006 citation: Wendelin Werner**. International Mathematical Union, 2006. _IMU_. `intro · encyclopedia · survey`. [link](https://www.maths.tcd.ie/EMIS/mirror/IMU/medals/2006/WernerENG.pdf)
    Prize citation: 'for his contributions to the development of stochastic Loewner evolution, the geometry of two-dimensional Brownian motion, and conformal field theory'. The first Fields Medal for probability.
 11. **Probability and Measure (3rd edition)**. Billingsley, Patrick, 1995. _Wiley_. `grad · textbook · textbook`
    The standard bridge from measure theory to probability: builds Kolmogorov's framework carefully and proves the main limit theorems, with a famous chapter on Brownian motion (first ed. 1979).
-12. ⚠️ **Values of Brownian intersection exponents, I: Half-plane exponents**. Lawler, Gregory F.; Schramm, Oded; Werner, Wendelin, 2001. _Acta Mathematica_. `research · paper · origin`. [DOI 10.1007/bf02392618](https://doi.org/10.1007/bf02392618) · [arXiv:math/9911084](https://arxiv.org/abs/math/9911084)
+12. **Values of Brownian intersection exponents, I: Half-plane exponents**. Lawler, Gregory F.; Schramm, Oded; Werner, Wendelin, 2001. _Acta Mathematica_. `research · paper · origin`. [DOI 10.1007/bf02392618](https://doi.org/10.1007/bf02392618) · [arXiv:math/9911084](https://arxiv.org/abs/math/9911084)
    SLE computes exact exponents for Brownian paths, confirming physicists' conjectures (Fields 2006 for Werner).
 
 ---

@@ -50,7 +50,7 @@ Conjectured by Erdős and Turán in 1936 and proved by Szemerédi in 1975, it ha
    Expository essays from Tao's blog on the dichotomy between structure and randomness behind Szemerédi's theorem, the Green-Tao theorem, ergodic methods and compressed sensing.
 5. **The Green-Tao theorem and a relative Szemeredi theorem - Yufei Zhao**. Zhao, Yufei, 2015. _YouTube (Graduate Mathematics channel)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=KgcDTcAwLJA)
    A talk by one of the people who simplified the proof, explaining how Szemerédi's theorem is transferred to the sparse set of primes to give arbitrarily long arithmetic progressions of primes.
-6. ⚠️ **18.217 Graph Theory and Additive Combinatorics (Fall 2019)**. Zhao, Yufei, 2019. _MIT OpenCourseWare_. `grad · course · learning`
+6. **18.217 Graph Theory and Additive Combinatorics (Fall 2019)**. Zhao, Yufei, 2019. _MIT OpenCourseWare_. `grad · course · learning`
    A complete free course with video lectures and notes: the regularity lemma, Roth's and Szemerédi's theorems, the Green-Tao theorem, Freiman's theorem, the polynomial-method solution of the cap set problem, and links to ergodic proofs.
 7. **6. Szemerédi's graph regularity lemma I: statement and proof**. Zhao, Yufei, 2020. _MIT OpenCourseWare (YouTube)_. `undergrad · video · learning`. [link](https://www.youtube.com/watch?v=vcsxCFSLyP8)
    The lecture that states and proves Szemerédi's regularity lemma, the tool that splits any large graph into a bounded number of random-looking pieces.

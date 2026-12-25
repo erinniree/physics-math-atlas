@@ -62,17 +62,17 @@ Started by Frobenius (1896) for finite groups and extended by Schur, Weyl and Ca
 
 ## SHOULD read/watch
 
-1. ⚠️ **Representations and Characters of Groups**. James, Gordon; Liebeck, Martin, 1993. _Cambridge University Press (2nd ed. 2001)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL29345970W)
+1. **Representations and Characters of Groups**. James, Gordon; Liebeck, Martin, 1993. _Cambridge University Press (2nd ed. 2001)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL29345970W)
    The gentlest undergraduate route to representations and character tables of finite groups, with many worked examples.
 2. **Lie Groups, Lie Algebras, and Representations: An Elementary Introduction**. Hall, Brian C., 2003. _Springer (Graduate Texts in Mathematics 222; 2nd ed. 2015)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL20671601W) · ISBN [9783319134673](https://openlibrary.org/isbn/9783319134673)
    Approaches Lie theory through matrix groups, so only linear algebra and calculus are needed; good first book on continuous symmetry.
-3. ⚠️ **The Classical Groups: Their Invariants and Representations**. Weyl, Hermann, 1939. _Princeton University Press_. `research · textbook · milestone`. [link](https://openlibrary.org/works/OL15058312W)
+3. **The Classical Groups: Their Invariants and Representations**. Weyl, Hermann, 1939. _Princeton University Press_. `research · textbook · milestone`. [link](https://openlibrary.org/works/OL15058312W)
    Weyl's synthesis of invariant theory and the representation theory of the general linear, orthogonal and symplectic groups; dense but a landmark.
-4. ⚠️ **Gruppentheorie und Quantenmechanik (English: The Theory of Groups and Quantum Mechanics, 1931)**. Weyl, Hermann, 1928. _S. Hirzel (Dover reprint of English ed.)_. `grad · textbook · milestone`. [link](https://openlibrary.org/works/OL1136793W) · ISBN [9780486602691](https://openlibrary.org/isbn/9780486602691)
+4. **Gruppentheorie und Quantenmechanik (English: The Theory of Groups and Quantum Mechanics, 1931)**. Weyl, Hermann, 1928. _S. Hirzel (Dover reprint of English ed.)_. `grad · textbook · milestone`. [link](https://openlibrary.org/works/OL1136793W) · ISBN [9780486602691](https://openlibrary.org/isbn/9780486602691)
    Brings group theory and symmetry into quantum mechanics, showing how spectra and conservation laws follow from symmetry groups; a founding text of the symmetry-based view of modern physics.
-5. ⚠️ **Group Theory and Its Application to the Quantum Mechanics of Atomic Spectra**. Wigner, Eugene P., 1959. _Academic Press (German original 1931)_. `grad · textbook · milestone`. [link](https://openlibrary.org/works/OL12598714W)
+5. **Group Theory and Its Application to the Quantum Mechanics of Atomic Spectra**. Wigner, Eugene P., 1959. _Academic Press (German original 1931)_. `grad · textbook · milestone`. [link](https://openlibrary.org/works/OL12598714W)
    Wigner's book explained atomic spectra, angular momentum and selection rules through group representations, a key reason Wigner received the 1963 Nobel Prize.
-6. ⚠️ **Group Theory in a Nutshell for Physicists**. Zee, A., 2016. _Princeton University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL17929814W) · ISBN [9780691162690](https://openlibrary.org/isbn/9780691162690)
+6. **Group Theory in a Nutshell for Physicists**. Zee, A., 2016. _Princeton University Press_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL17929814W) · ISBN [9780691162690](https://openlibrary.org/isbn/9780691162690)
    A lively, intuitive physics-first tour of finite and Lie groups and their representations, ending with the Standard Model and grand unification.
 7. ✅ **Representations of Coxeter groups and Hecke algebras**. Kazhdan, David; Lusztig, George, 1979. _Inventiones Mathematicae 53_. `research · paper · milestone`. [DOI 10.1007/bf01390031](https://doi.org/10.1007/bf01390031)
    Introduced the Kazhdan-Lusztig polynomials and conjectures, which became a hub connecting representation theory, geometry of flag varieties and combinatorics; Lusztig won the 2014 Shaw Prize partly for this programme.
@@ -84,9 +84,9 @@ Started by Frobenius (1896) for finite groups and extended by Schur, Weyl and Ca
    Recorded lectures by Benedict Gross following Artin's Algebra; widely recommended for self-study of a full year of algebra.
 11. **Über Gruppencharaktere**. Frobenius, Georg, 1896. _Sitzungsberichte der Königlich Preußischen Akademie der Wissenschaften zu Berlin_. `research · paper · origin`
    Frobenius defined group characters, answering Dedekind's question about factoring the 'group determinant'; with his follow-ups it created the representation theory of finite groups.
-12. ⚠️ **The Character Table for E8**. Vogan, David, 2007. _Notices of the American Mathematical Society 54_. `undergrad · survey · milestone`. [link](https://klein.mit.edu/~dav/notices07.pdf)
+12. **The Character Table for E8**. Vogan, David, 2007. _Notices of the American Mathematical Society 54_. `undergrad · survey · milestone`. [link](https://klein.mit.edu/~dav/notices07.pdf)
    Explains how the Atlas of Lie Groups team computed the Kazhdan-Lusztig data for the exceptional group E8, a 453,060 by 453,060 matrix, and why it matters for understanding all representations of Lie groups.
-13. ⚠️ **Emergence of the Theory of Lie Groups: An Essay in the History of Mathematics 1869-1926**. Hawkins, Thomas, 2000. _Springer (Sources and Studies in the History of Mathematics and Physical Sciences)_. `research · survey · survey`. [link](https://link.springer.com/book/9780387989631) · ISBN [9780387989631](https://openlibrary.org/isbn/9780387989631)
+13. **Emergence of the Theory of Lie Groups: An Essay in the History of Mathematics 1869-1926**. Hawkins, Thomas, 2000. _Springer (Sources and Studies in the History of Mathematics and Physical Sciences)_. `research · survey · survey`. [link](https://link.springer.com/book/9780387989631) · ISBN [9780387989631](https://openlibrary.org/isbn/9780387989631)
    The definitive history of how Lie, Killing, Cartan and Weyl created Lie theory and its representations.
 14. ✅ **The Princeton Companion to Mathematics**. Gowers, Timothy; Barrow-Green, June; Leader, Imre, 2008. _Princeton University Press_. `undergrad · encyclopedia · survey`. [link](https://zbmath.org/5356592) · [DOI 10.1515/9781400830398](https://doi.org/10.1515/9781400830398) · ISBN [9780691118802](https://openlibrary.org/isbn/9780691118802)
    A one-volume encyclopedia of modern mathematics by leading mathematicians, with clear articles on geometry, topology, manifolds, knots, Ricci flow and their history. The best single map of the whole subject for a serious amateur.
@@ -100,12 +100,12 @@ Started by Frobenius (1896) for finite groups and extended by Schur, Weyl and Ca
    Wigner showed that elementary particles correspond to irreducible representations of the symmetry group of special relativity, labelled by mass and spin. Since then 'a particle is a representation' has been a guiding slogan of physics.
 19. ✅ **On crystal bases of the q-analogue of universal enveloping algebras**. Kashiwara, Masaki, 1991. _Duke Mathematical Journal_. `research · paper · origin`. [DOI 10.1215/s0012-7094-91-06321-0](https://doi.org/10.1215/s0012-7094-91-06321-0)
    Crystal bases: combinatorial skeletons of quantum-group representations.
-20. ⚠️ **Connection of the dual space of a group with the structure of its closed subgroups**. Kazhdan, D. A., 1967. _Functional Analysis and Its Applications_. `research · paper · origin`. [DOI 10.1007/bf01075866](https://doi.org/10.1007/bf01075866)
+20. **Connection of the dual space of a group with the structure of its closed subgroups**. Kazhdan, D. A., 1967. _Functional Analysis and Its Applications_. `research · paper · origin`. [DOI 10.1007/bf01075866](https://doi.org/10.1007/bf01075866)
    Kazhdan's property (T), a rigidity property of groups used from expander graphs to ergodic theory (Shaw 2020).
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- ⚠️ **Group Theory and Physics**. Sternberg, Shlomo, 1994. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL3572146W) · ISBN [9780521558853](https://openlibrary.org/isbn/9780521558853)
+- **Group Theory and Physics**. Sternberg, Shlomo, 1994. _Cambridge University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL3572146W) · ISBN [9780521558853](https://openlibrary.org/isbn/9780521558853)
 
 </details>
 

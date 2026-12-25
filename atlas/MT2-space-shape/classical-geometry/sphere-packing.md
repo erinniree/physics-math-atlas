@@ -42,7 +42,7 @@ A simple-to-state problem that connects geometry with number theory, error-corre
    A week after Viazovska's dimension-8 result, her method was extended to prove the Leech lattice is the densest packing in 24 dimensions. Dimensions 8 and 24 are now, with 1, 2 and 3, the only ones where the answer is known.
 2. ✅ **A formal proof of the Kepler conjecture**. Hales, Thomas; Adams, Mark; Bauer, Gertrud, 2017. _Forum of Mathematics, Pi 5_. `research · paper · milestone`. [link](https://arxiv.org/abs/1501.02155) · [DOI 10.1017/fmp.2017.1](https://doi.org/10.1017/fmp.2017.1) · [arXiv:1501.02155](https://arxiv.org/abs/1501.02155)
    The Flyspeck project: the whole Kepler conjecture proof re-checked line by line by computer proof assistants (HOL Light, Isabelle). A milestone for machine-verified mathematics, answering referees who could not fully check the 1998 proof.
-3. ⚠️ **In Computers We Trust?**. Natalie Wolchover, 2013. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/in-computers-we-trust-20130222/)
+3. **In Computers We Trust?**. Natalie Wolchover, 2013. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/in-computers-we-trust-20130222/)
    A popular essay on proofs that rely on computers, from the four colour theorem to Hales' proof of the Kepler conjecture, and on how mathematicians come to trust them.
 
 ---

@@ -34,7 +34,7 @@ Fermi and Dirac found it in 1926. It explains why metals conduct and have small 
 
 1. ✅ **Zur Quantelung des idealen einatomigen Gases**. Fermi, Enrico, 1926. _Zeitschrift fur Physik 36, 902_. `research · paper · origin`. [DOI 10.1007/bf01400221](https://doi.org/10.1007/bf01400221)
    Applies Pauli's exclusion principle to a gas: at most one particle per state. The resulting statistics explain metals, white dwarfs and the periodic table's electrons.
-2. ⚠️ **Thermal Physics**. Kittel, Charles; Kroemer, Herbert, 1980. _W. H. Freeman (2nd ed.)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL2922153W) · ISBN [9780716710882](https://openlibrary.org/isbn/9780716710882)
+2. **Thermal Physics**. Kittel, Charles; Kroemer, Herbert, 1980. _W. H. Freeman (2nd ed.)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL2922153W) · ISBN [9780716710882](https://openlibrary.org/isbn/9780716710882)
    Friendly undergraduate text that starts from quantum states and counting, reaching Fermi and Bose gases and applications quickly.
 
 ## SHOULD read/watch

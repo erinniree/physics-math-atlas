@@ -49,7 +49,7 @@ Sieves are the main tool for attacking famous problems such as twin primes and G
    The encyclopedic modern graduate reference for analytic number theory: L-functions, sieves, exponential sums, automorphic forms.
 5. ✅ **Primes with restricted digits**. Maynard, James, 2019. _Inventiones mathematicae_. `research · paper · milestone`. [link](https://arxiv.org/abs/1604.01041) · [DOI 10.1007/s00222-019-00865-6](https://doi.org/10.1007/s00222-019-00865-6) · [arXiv:1604.01041](https://arxiv.org/abs/1604.01041)
    Shows there are infinitely many primes with no digit 7 (in base 10): primes are hard to avoid even in very thin sets.
-6. ⚠️ **Unheralded Mathematician Bridges the Prime Gap**. Erica Klarreich, 2013. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/yitang-zhang-proves-landmark-theorem-in-distribution-of-prime-numbers-20130519/)
+6. **Unheralded Mathematician Bridges the Prime Gap**. Erica Klarreich, 2013. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/yitang-zhang-proves-landmark-theorem-in-distribution-of-prime-numbers-20130519/)
    The popular account of Yitang Zhang's proof that prime gaps stay below 70 million infinitely often, built on refined sieve methods.
 7. **The Little Book of Bigger Primes**. Ribenboim, Paulo, 2004. _Springer (2nd ed.)_. `undergrad · textbook · textbook`
    A compact, readable catalogue of what is known about primes: how many there are, their gaps, twin primes, Goldbach's conjecture, primes of the form n squared plus 1 and the sieve results behind partial answers.

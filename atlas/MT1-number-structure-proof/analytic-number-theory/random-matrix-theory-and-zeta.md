@@ -46,7 +46,7 @@ It suggests the Riemann zeros might be the energy levels of an unknown quantum s
    Develops consequences of Montgomery's pair-correlation conjecture for gaps between primes.
 3. ✅ **Prime Obsession: Bernhard Riemann and the Greatest Unsolved Problem in Mathematics**. Derbyshire, John, 2003. _Joseph Henry Press_. `popular · popular-book · learning`. [link](https://archive.org/details/primeobsessionbe00derb_0) · ISBN [9780309085496](https://openlibrary.org/isbn/9780309085496)
    Alternates chapters of gentle mathematics with history to take a general reader all the way to what the Riemann hypothesis says and why random matrices appear.
-4. ⚠️ **The Music of the Primes**. du Sautoy, Marcus, 2003. _Fourth Estate / HarperCollins_. `popular · popular-book · learning`. [link](https://archive.org/details/musicofprimes00marc) · ISBN [9780060935580](https://openlibrary.org/isbn/9780060935580)
+4. **The Music of the Primes**. du Sautoy, Marcus, 2003. _Fourth Estate / HarperCollins_. `popular · popular-book · learning`. [link](https://archive.org/details/musicofprimes00marc) · ISBN [9780060935580](https://openlibrary.org/isbn/9780060935580)
    Narrative history of the Riemann hypothesis and the people who chased it, from Gauss to quantum chaos and cryptography.
 5. 🔒 **The Riemann Hypothesis**. Conrey, J. Brian, 2003. _Notices of the American Mathematical Society_. `undergrad · survey · survey`. [link](https://www.ams.org/notices/200303/fea-conrey-web.pdf)
    Widely read survey of the evidence for RH, its generalisations and the random-matrix connection, by the then director of the American Institute of Mathematics.

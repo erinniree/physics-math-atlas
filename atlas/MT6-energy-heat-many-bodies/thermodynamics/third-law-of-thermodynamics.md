@@ -32,7 +32,7 @@ Nernst found it in 1906 from chemistry data; quantum mechanics later explained i
 
 1. **Ueber die Berechnung chemischer Gleichgewichte aus thermischen Messungen**. Nernst, Walther, 1906. _Nachrichten von der Gesellschaft der Wissenschaften zu Gottingen 1906, 1_. `research · paper · origin`
    Nernst's heat theorem: entropy changes vanish as temperature approaches absolute zero, which became the third law; Nobel Prize in Chemistry 1920.
-2. ⚠️ **The Laws of Thermodynamics: A Very Short Introduction**. Atkins, Peter, 2010. _Oxford University Press_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL15588367W) · ISBN [9780199572199](https://openlibrary.org/isbn/9780199572199)
+2. **The Laws of Thermodynamics: A Very Short Introduction**. Atkins, Peter, 2010. _Oxford University Press_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL15588367W) · ISBN [9780199572199](https://openlibrary.org/isbn/9780199572199)
    Short, elegant tour of the zeroth to third laws for a lay reader: temperature, energy, entropy, free energy and absolute zero.
 
 ## SHOULD read/watch

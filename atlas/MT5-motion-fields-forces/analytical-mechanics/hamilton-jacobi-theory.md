@@ -40,13 +40,13 @@ It is the most powerful classical technique for integrating hard problems such a
 
 1. **On a General Method in Dynamics**. Hamilton, William Rowan, 1834. _Philosophical Transactions of the Royal Society, part II for 1834, 247-308_. `grad · paper · origin`. [link](https://www.maths.tcd.ie/pub/HistMath/People/Hamilton/Dynamics/)
    Hamilton carried his optics of light rays over to moving bodies: all motion follows from one 'characteristic function' (the action), leading to the Hamiltonian form of mechanics, in which position and momentum play equal roles; this later became the doorway to quantum mechanics.
-2. ⚠️ **The Variational Principles of Mechanics**. Lanczos, Cornelius, 1949. _University of Toronto Press; Dover reprint_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL2020255W) · ISBN [9780486650678](https://openlibrary.org/isbn/9780486650678)
+2. **The Variational Principles of Mechanics**. Lanczos, Cornelius, 1949. _University of Toronto Press; Dover reprint_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL2020255W) · ISBN [9780486650678](https://openlibrary.org/isbn/9780486650678)
    A beautifully written, philosophical account of why mechanics can be built from variational (least action) principles, tracing the ideas from d'Alembert to Hamilton and Jacobi; cheap in Dover.
 3. 🔗 **The Early History of Hamilton-Jacobi Dynamics 1834-1837**. Nakane, Michiyo; Fraser, Craig G., 2002. _Centaurus 44, 161-227_. `research · paper · survey`. [link](https://cfraser.artsci.utoronto.ca/HJ.pdf)
    A historian's account of how Jacobi reworked Hamilton's dynamics into the Hamilton-Jacobi equation, a key tool of celestial mechanics and the forerunner of the Schrödinger equation.
 4. ✅ **8.09 Classical Mechanics III (Fall 2014)**. Stewart, Iain, 2014. _MIT OpenCourseWare_. `undergrad · course · learning`. [link](https://ocw.mit.edu/courses/8-09-classical-mechanics-iii-fall-2014)
    MIT's advanced undergraduate mechanics course with recorded lectures and notes: Lagrangian and Hamiltonian mechanics, symmetries and conservation laws, perturbation theory and an introduction to fluids and chaos, using Goldstein.
-5. ⚠️ **Second Essay on a General Method in Dynamics**. Hamilton, William Rowan, 1835. _Philosophical Transactions of the Royal Society, part I for 1835, 95-144_. `grad · paper · origin`. [link](https://emis.univie.ac.at/classics/Hamilton/SecEssay.pdf)
+5. **Second Essay on a General Method in Dynamics**. Hamilton, William Rowan, 1835. _Philosophical Transactions of the Royal Society, part I for 1835, 95-144_. `grad · paper · origin`. [link](https://emis.univie.ac.at/classics/Hamilton/SecEssay.pdf)
    Introduces Hamilton's canonical equations, the pair of first-order equations for position and momentum used in every Hamiltonian mechanics course today.
 
 ---

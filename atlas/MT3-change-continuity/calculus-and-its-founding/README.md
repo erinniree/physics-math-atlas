@@ -75,16 +75,16 @@ Ordered from the most accessible (popular, intro) to the most advanced (grad, re
 
 | # | Work | Year | Level | Type | For |
 |---|---|---|---|---|---|
-| 1 | ⚠️ [Essence of Calculus (video series)](https://3blue1brown.com/topics/calculus) — Sanderson | 2017 | popular | video | [Calculus (differential and integral)](calculus.md), [Fundamental theorem of calculus](fundamental-theorem-of-calculus.md) |
+| 1 | [Essence of Calculus (video series)](https://3blue1brown.com/topics/calculus) — Sanderson | 2017 | popular | video | [Calculus (differential and integral)](calculus.md), [Fundamental theorem of calculus](fundamental-theorem-of-calculus.md) |
 | 2 | [Mathematical Thought from Ancient to Modern Times](https://openlibrary.org/works/OL1947921W) — Kline | 1972 | intro | book | [The concept of a function](concept-of-function.md) |
-| 3 | ⚠️ [The Calculus Gallery: Masterpieces from Newton to Lebesgue](https://openlibrary.org/works/OL2040047W) — Dunham | 2005 | intro | popular-book | [Infinite series and power series](infinite-series.md) |
+| 3 | [The Calculus Gallery: Masterpieces from Newton to Lebesgue](https://openlibrary.org/works/OL2040047W) — Dunham | 2005 | intro | popular-book | [Infinite series and power series](infinite-series.md) |
 | 4 | ✅ [The Thirteen Books of Euclid's Elements (tr. T. L. Heath)](https://archive.org/details/bub_gb_UhgPAAAAIAAJ) — Euclid and Heath | 300 BCE | undergrad | historical-text | [Method of exhaustion](method-of-exhaustion.md) |
 | 5 | ✅ [Nova methodus pro maximis et minimis, itemque tangentibus, quae nec fractas nec irrationales quantitates moratur, et singulare pro illis calculi genus](https://en.wikipedia.org/wiki/Nova_Methodus_pro_Maximis_et_Minimis) — Leibniz | 1684 | undergrad | paper | [Calculus (differential and integral)](calculus.md) |
 | 6 | The Method of Fluxions and Infinite Series (Methodus fluxionum et serierum infinitarum) — Newton | 1736 | undergrad | historical-text | [Calculus (differential and integral)](calculus.md) |
 | 7 | [Introductio in analysin infinitorum](https://openlibrary.org/works/OL8059251W) — Euler | 1748 | undergrad | historical-text | [Infinite series and power series](infinite-series.md), [The concept of a function](concept-of-function.md) |
 | 8 | [The Works of Archimedes](https://openlibrary.org/works/OL5681640W) — Archimedes and Heath | 1897 | undergrad | historical-text | [Method of exhaustion](method-of-exhaustion.md) |
 | 9 | The Method of Archimedes, Recently Discovered by Heiberg (supplement to The Works of Archimedes) — Archimedes and Heath | 1912 | undergrad | historical-text | [Method of exhaustion](method-of-exhaustion.md) |
-| 10 | ⚠️ [The History of the Calculus and Its Conceptual Development](https://openlibrary.org/works/OL33724247W) — Boyer | 1949 | undergrad | book | [Method of exhaustion](method-of-exhaustion.md) |
+| 10 | [The History of the Calculus and Its Conceptual Development](https://openlibrary.org/works/OL33724247W) — Boyer | 1949 | undergrad | book | [Method of exhaustion](method-of-exhaustion.md) |
 | 11 | 🔒 [Calculus](https://zbmath.org/?q=an%3A0159.34302) — Spivak | 1967 | undergrad | textbook | [Calculus (differential and integral)](calculus.md), [Fundamental theorem of calculus](fundamental-theorem-of-calculus.md) |
 | 12 | [Vector Calculus, Linear Algebra, and Differential Forms: A Unified Approach](https://openlibrary.org/works/OL1704500W) — Hubbard and Hubbard | 1999 | undergrad | textbook | [Vector calculus and the integral theorems (Green, Gauss, Stokes)](vector-calculus-integral-theorems.md) |
 | 13 | An Essay on the Application of Mathematical Analysis to the Theories of Electricity and Magnetism — Green | 1828 | grad | historical-text | [Vector calculus and the integral theorems (Green, Gauss, Stokes)](vector-calculus-integral-theorems.md) |

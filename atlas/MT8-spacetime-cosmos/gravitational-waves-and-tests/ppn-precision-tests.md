@@ -8,7 +8,7 @@ _Also known as:_ PPN formalism, tests of GR, alternative theories of gravity
 |---|---|---|---|---|
 | framework | active-research | ★★★★☆ | 1968 | Will, Clifford M.; Nordtvedt, Kenneth; Eddington, Arthur S. |
 
-**Origin work:** ⚠️ [Equivalence Principle for Massive Bodies. II. Theory](https://doi.org/10.1103/PhysRev.169.1017) (Nordtvedt, 1968)
+**Origin work:** [Equivalence Principle for Massive Bodies. II. Theory](https://doi.org/10.1103/PhysRev.169.1017) (Nordtvedt, 1968)
 
 ## What it is
 
@@ -40,15 +40,15 @@ Developed from the 1960s to 1970s (Nordtvedt, Will and others), it turned 'testi
 
 ## SHOULD read/watch
 
-1. ⚠️ **Equivalence Principle for Massive Bodies. II. Theory**. Nordtvedt, Kenneth, 1968. _Physical Review 169, 1017-1025_. `research · paper · origin`. [DOI 10.1103/physrev.169.1017](https://doi.org/10.1103/physrev.169.1017)
+1. **Equivalence Principle for Massive Bodies. II. Theory**. Nordtvedt, Kenneth, 1968. _Physical Review 169, 1017-1025_. `research · paper · origin`. [DOI 10.1103/physrev.169.1017](https://doi.org/10.1103/physrev.169.1017)
    Asks whether a body's own gravitational energy falls like ordinary mass (the Nordtvedt effect); in GR it does, which lunar laser ranging confirms. A founding paper of systematic tests of gravity theories.
-2. ⚠️ **A test of general relativity using radio links with the Cassini spacecraft**. Bertotti, B.; Iess, L.; Tortora, P., 2003. _Nature 425, 374-376_. `research · experiment · milestone`. [DOI 10.1038/nature01997](https://doi.org/10.1038/nature01997)
+2. **A test of general relativity using radio links with the Cassini spacecraft**. Bertotti, B.; Iess, L.; Tortora, P., 2003. _Nature 425, 374-376_. `research · experiment · milestone`. [DOI 10.1038/nature01997](https://doi.org/10.1038/nature01997)
    Radio signals to the Cassini spacecraft passing near the Sun measured the Shapiro delay, pinning GR's light-bending parameter to about 1 part in 100,000.
-3. ⚠️ **Progress in Lunar Laser Ranging Tests of Relativistic Gravity**. Williams, James G.; Turyshev, Slava G.; Boggs, Dale H., 2004. _Physical Review Letters 93, 261101_. `research · experiment · milestone`. [DOI 10.1103/physrevlett.93.261101](https://doi.org/10.1103/physrevlett.93.261101)
+3. **Progress in Lunar Laser Ranging Tests of Relativistic Gravity**. Williams, James G.; Turyshev, Slava G.; Boggs, Dale H., 2004. _Physical Review Letters 93, 261101_. `research · experiment · milestone`. [DOI 10.1103/physrevlett.93.261101](https://doi.org/10.1103/physrevlett.93.261101)
    Bouncing lasers off mirrors left on the Moon by Apollo tests the equivalence principle for whole planets and constrains changes in gravity's strength.
-4. ⚠️ **Tests of General Relativity with GW150914**. Abbott, B. P.; LIGO Scientific Collaboration and Virgo Collaboration, 2016. _Physical Review Letters 116, 221101_. `research · paper · milestone`. [DOI 10.1103/physrevlett.116.221101](https://doi.org/10.1103/physrevlett.116.221101)
+4. **Tests of General Relativity with GW150914**. Abbott, B. P.; LIGO Scientific Collaboration and Virgo Collaboration, 2016. _Physical Review Letters 116, 221101_. `research · paper · milestone`. [DOI 10.1103/physrevlett.116.221101](https://doi.org/10.1103/physrevlett.116.221101)
    The first test of GR in the strong, fast-changing gravity of a black-hole merger: the signal matches GR's prediction at every stage.
-5. ⚠️ **Gravitational Waves and Gamma-Rays from a Binary Neutron Star Merger: GW170817 and GRB 170817A**. Abbott, B. P.; LIGO, Virgo, Fermi GBM and INTEGRAL, 2017. _Astrophysical Journal Letters 848, L13_. `research · paper · milestone`. [DOI 10.3847/2041-8213/aa920c](https://doi.org/10.3847/2041-8213/aa920c)
+5. **Gravitational Waves and Gamma-Rays from a Binary Neutron Star Merger: GW170817 and GRB 170817A**. Abbott, B. P.; LIGO, Virgo, Fermi GBM and INTEGRAL, 2017. _Astrophysical Journal Letters 848, L13_. `research · paper · milestone`. [DOI 10.3847/2041-8213/aa920c](https://doi.org/10.3847/2041-8213/aa920c)
    Gamma rays arrived 1.7 seconds after gravitational waves that had travelled 130 million light-years, showing gravity and light move at the same speed to about one part in a million billion and ruling out many alternative theories.
 6. **Was Einstein Right? Putting General Relativity to the Test**. Will, Clifford M., 1986. _Basic Books_. `popular · popular-book · learning`
    Popular account of how GR was tested from 1919 to the 1980s, by the leading expert on such tests.

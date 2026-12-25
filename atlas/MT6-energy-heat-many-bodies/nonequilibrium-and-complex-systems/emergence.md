@@ -53,7 +53,7 @@ Emergence is the counterweight to the search for a final theory: it says each le
 
 1. ✅ **More is the Same; Phase Transitions and Mean Field Theories**. Kadanoff, Leo P., 2009. _Journal of Statistical Physics 137, 777_. `grad · survey · survey`. [DOI 10.1007/s10955-009-9814-1](https://doi.org/10.1007/s10955-009-9814-1)
    Kadanoff's historical tour of mean-field theories from van der Waals to Landau and why phase transitions need infinitely many parts.
-2. ⚠️ **Sync: The Emerging Science of Spontaneous Order**. Strogatz, Steven H., 2003. _Hyperion_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL3907582W) · ISBN [9780141007632](https://openlibrary.org/isbn/9780141007632)
+2. **Sync: The Emerging Science of Spontaneous Order**. Strogatz, Steven H., 2003. _Hyperion_. `popular · popular-book · learning`. [link](https://openlibrary.org/works/OL3907582W) · ISBN [9780141007632](https://openlibrary.org/isbn/9780141007632)
    A popular book on how fireflies, neurons, pendulum clocks and power grids fall into step, and the mathematics behind it.
 3. ✅ **Statistical Mechanics: Entropy, Order Parameters, and Complexity**. Sethna, James P., 2006. _Oxford University Press (2nd ed. 2021); free PDF from author_. `undergrad · textbook · textbook`. [link](https://sethna.lassp.cornell.edu/statistical_mechanics_entropy_order_parameters_and_complexity) · ISBN [9780198566762](https://openlibrary.org/isbn/9780198566762)
    Modern, broad and free: entropy as information, order parameters, critical phenomena and applications from biology to computer science.

@@ -44,7 +44,7 @@ Spin explained doubled spectral lines, the anomalous Zeeman effect and, with the
 
 1. ✅ **The quantum theory of the electron**. Dirac, Paul A. M., 1928. _Proceedings of the Royal Society A_. `research · paper · origin`. [DOI 10.1098/rspa.1928.0023](https://doi.org/10.1098/rspa.1928.0023)
    Dirac found a wave equation for the electron that obeys special relativity; electron spin and its magnetic moment fall out automatically. Its puzzling negative-energy solutions forced physicists toward antimatter and, eventually, field theory.
-2. ⚠️ **Inward Bound: Of Matter and Forces in the Physical World**. Pais, Abraham, 1986. _Oxford University Press_. `undergrad · survey · survey`. [link](https://archive.org/details/inwardboundofmat0000pais) · ISBN [9780198519713](https://openlibrary.org/isbn/9780198519713)
+2. **Inward Bound: Of Matter and Forces in the Physical World**. Pais, Abraham, 1986. _Oxford University Press_. `undergrad · survey · survey`. [link](https://archive.org/details/inwardboundofmat0000pais) · ISBN [9780198519713](https://openlibrary.org/isbn/9780198519713)
    A physicist-historian's detailed history of subatomic physics from radioactivity to the gauge theories of the 1980s.
 
 ---

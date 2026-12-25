@@ -43,7 +43,7 @@ K41 is the central idea of turbulence theory, confirmed in oceans, wind tunnels 
 
 1. ✅ **Dissipation of energy in the locally isotropic turbulence**. Kolmogorov, Andrey N., 1941. _C. R. (Doklady) Acad. Sci. URSS 32, 16-18; English transl. Proc. R. Soc. Lond. A 434 (1991) 15-17_. `research · paper · origin`. [DOI 10.1098/rspa.1991.0076](https://doi.org/10.1098/rspa.1991.0076)
    Companion note deriving the 'four-fifths law', the one exact result of turbulence theory, linking the rate of energy dissipation to velocity differences across small distances.
-2. ⚠️ **Fluid Mechanics (Course of Theoretical Physics, Vol. 6)**. Landau, Lev; Lifshitz, Evgeny, 1959. _Pergamon (2nd ed. 1987, Butterworth-Heinemann)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL15017291W) · ISBN [9780750627672](https://openlibrary.org/isbn/9780750627672)
+2. **Fluid Mechanics (Course of Theoretical Physics, Vol. 6)**. Landau, Lev; Lifshitz, Evgeny, 1959. _Pergamon (2nd ed. 1987, Butterworth-Heinemann)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL15017291W) · ISBN [9780750627672](https://openlibrary.org/isbn/9780750627672)
    A physicist's compact tour of fluids: ideal and viscous flow, turbulence with Kolmogorov's scaling ideas, shock waves and sound; dense but deep.
 3. ✅ **Lectures on Fluid Mechanics**. Tong, David, 2024. _University of Cambridge, DAMTP_. `undergrad · lecture-notes · learning`. [link](https://www.damtp.cam.ac.uk/user/tong/fluids.html)
    Tong's free notes on fluid mechanics for physicists: ideal flow, vortices, Navier-Stokes, waves, instabilities and turbulence, with historical papers such as Reynolds 1883 hosted alongside.

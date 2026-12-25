@@ -61,9 +61,9 @@ These notions, named by Dedekind, Hilbert and Steinitz and made axiomatic by Noe
    Dedekind introduced ideals, fields and modules to restore unique factorisation in number systems where it fails, creating the vocabulary of ring theory. Boundary with algebraic number theory.
 2. ✅ **Algebra (revised third edition)**. Lang, Serge, 2002. _Springer (Graduate Texts in Mathematics 211)_. `grad · textbook · textbook`. [DOI 10.1007/978-1-4613-0041-0](https://doi.org/10.1007/978-1-4613-0041-0)
    The encyclopedic graduate reference for algebra (first edition 1965): groups, rings, modules, fields, Galois theory, representations and homological algebra, written in the Bourbaki-era abstract style.
-3. ⚠️ **Topics in Algebra**. Herstein, I. N., 1964. _Blaisdell / Wiley (2nd ed. 1975)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL2929167W) · ISBN [9780471010906](https://openlibrary.org/isbn/9780471010906)
+3. **Topics in Algebra**. Herstein, I. N., 1964. _Blaisdell / Wiley (2nd ed. 1975)_. `undergrad · textbook · textbook`. [link](https://openlibrary.org/works/OL2929167W) · ISBN [9780471010906](https://openlibrary.org/isbn/9780471010906)
    A classic, elegant undergraduate algebra text that trained generations of mathematicians.
-4. ⚠️ **A Book of Abstract Algebra**. Pinter, Charles C., 1982. _McGraw-Hill (Dover 2nd ed. 2010)_. `intro · textbook · learning`. [link](https://openlibrary.org/works/OL283950W) · ISBN [9780486474175](https://openlibrary.org/isbn/9780486474175)
+4. **A Book of Abstract Algebra**. Pinter, Charles C., 1982. _McGraw-Hill (Dover 2nd ed. 2010)_. `intro · textbook · learning`. [link](https://openlibrary.org/works/OL283950W) · ISBN [9780486474175](https://openlibrary.org/isbn/9780486474175)
    A cheap, conversational first course in abstract algebra, popular for self-study.
 5. **A History of Abstract Algebra**. Kleiner, Israel, 2007. _Birkhäuser_. `undergrad · survey · survey`. [link](https://openlibrary.org/works/OL19505518W) · ISBN [9780817646851](https://openlibrary.org/isbn/9780817646851)
    A short, readable history of how equations, number theory and geometry turned into groups, rings, fields and linear algebra; the best single map of this sub-domain's story.
@@ -85,8 +85,8 @@ These notions, named by Dedekind, Hilbert and Steinitz and made axiomatic by Noe
 <details><summary>Also worth a look (COULD)</summary>
 
 - ⚠️ **Abstract Algebra (video series)**. Socratica, 2017. _Socratica (YouTube)_. `intro · video · learning`
-- ⚠️ **Algebra**. Lang, Serge, 1965. _Addison-Wesley; later Springer GTM 211_. `grad · textbook · textbook`. [link](https://archive.org/details/algebrarevptgadd00serg) · ISBN [9780201041774](https://openlibrary.org/isbn/9780201041774)
-- ⚠️ **Basic Algebra I and II**. Jacobson, Nathan, 1974. _W. H. Freeman (Dover reprint)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL3290144W) · ISBN [9780716714804](https://openlibrary.org/isbn/9780716714804)
+- **Algebra**. Lang, Serge, 1965. _Addison-Wesley; later Springer GTM 211_. `grad · textbook · textbook`. [link](https://archive.org/details/algebrarevptgadd00serg) · ISBN [9780201041774](https://openlibrary.org/isbn/9780201041774)
+- **Basic Algebra I and II**. Jacobson, Nathan, 1974. _W. H. Freeman (Dover reprint)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL3290144W) · ISBN [9780716714804](https://openlibrary.org/isbn/9780716714804)
 
 </details>
 

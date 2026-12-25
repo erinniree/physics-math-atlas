@@ -37,12 +37,12 @@ Serre's FAC (1955) brought this tool into algebraic geometry and Grothendieck's 
    'FAC' brought sheaves and their cohomology from complex analysis into abstract algebraic geometry, giving a uniform algebraic tool for counting and comparing functions on varieties. It is the direct ancestor of Grothendieck's schemes.
 2. ✅ **Sur quelques points d'algèbre homologique**. Grothendieck, Alexander, 1957. _Tôhoku Mathematical Journal (2) 9, 119-221_. `research · paper · origin`. [link](https://www.jstage.jst.go.jp/article/tmj1949/9/2/9_2_119/_article) · [DOI 10.2748/tmj/1178244839](https://doi.org/10.2748/tmj/1178244839)
    The 'Tôhoku paper' recasts cohomology as derived functors on abelian categories, so that sheaf cohomology becomes a special case of a general machine. This categorical style became the language of modern algebraic geometry.
-3. ⚠️ **Algebraic Geometry (Graduate Texts in Mathematics 52)**. Hartshorne, Robin, 1977. _Springer-Verlag_. `grad · textbook · textbook`. [link](https://link.springer.com/978-0-387-90244-9) · ISBN [9780387902449](https://openlibrary.org/isbn/9780387902449)
+3. **Algebraic Geometry (Graduate Texts in Mathematics 52)**. Hartshorne, Robin, 1977. _Springer-Verlag_. `grad · textbook · textbook`. [link](https://link.springer.com/978-0-387-90244-9) · ISBN [9780387902449](https://openlibrary.org/isbn/9780387902449)
    The classic graduate text that made Grothendieck's schemes and sheaf cohomology learnable, followed by curves and surfaces; its appendix outlines the Weil conjectures. Nearly every algebraic geometer of the last 45 years learned from it.
 
 ## SHOULD read/watch
 
-1. ⚠️ **The Rising Sea: Foundations of Algebraic Geometry**. Vakil, Ravi, 2025. _Princeton University Press (free drafts online since 2010)_. `grad · textbook · textbook`. [link](https://press.princeton.edu/books/hardcover/9780691268668/the-rising-sea) · ISBN [9780691268668](https://openlibrary.org/isbn/9780691268668)
+1. **The Rising Sea: Foundations of Algebraic Geometry**. Vakil, Ravi, 2025. _Princeton University Press (free drafts online since 2010)_. `grad · textbook · textbook`. [link](https://press.princeton.edu/books/hardcover/9780691268668/the-rising-sea) · ISBN [9780691268668](https://openlibrary.org/isbn/9780691268668)
    The modern standard path into schemes, starting from category theory and sheaves and reaching cohomology, with many exercises and pictures. Its title quotes Grothendieck's image of a rising sea that dissolves hard problems.
 2. **Schemes 1: Introduction**. Borcherds, Richard E., 2020. _Richard E Borcherds (YouTube)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=BX3jiLdehA4)
    First lecture of a free course on schemes, covering sheaves, coherent sheaves and their cohomology, and the comparison between algebraic and analytic geometry.

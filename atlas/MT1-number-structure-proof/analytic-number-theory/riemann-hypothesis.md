@@ -53,7 +53,7 @@ It is widely considered the most important open problem in mathematics: a Hilber
    Physicists' view of the Hilbert-Polya idea that the zeta zeros may be the energy levels of some quantum chaotic system, with a candidate Hamiltonian xp; a key bridge between number theory and physics.
 6. ✅ **But what is the Riemann hypothesis? Visualizing the zeta function**. Sanderson, Grant, 2016. _3Blue1Brown (YouTube)_. `popular · video · learning`. [link](https://www.youtube.com/watch?v=sD0NjbwqlYw)
    Animated explanation of how the zeta function is extended to complex numbers (analytic continuation) and what the Riemann hypothesis says, with no prerequisites beyond high-school maths.
-7. ⚠️ **The Music of the Primes**. du Sautoy, Marcus, 2003. _Fourth Estate / HarperCollins_. `popular · popular-book · learning`. [link](https://archive.org/details/musicofprimes00marc) · ISBN [9780060935580](https://openlibrary.org/isbn/9780060935580)
+7. **The Music of the Primes**. du Sautoy, Marcus, 2003. _Fourth Estate / HarperCollins_. `popular · popular-book · learning`. [link](https://archive.org/details/musicofprimes00marc) · ISBN [9780060935580](https://openlibrary.org/isbn/9780060935580)
    Narrative history of the Riemann hypothesis and the people who chased it, from Gauss to quantum chaos and cryptography.
 8. **The Theory of the Riemann Zeta-Function**. Titchmarsh, E. C., 1986. _Oxford University Press (2nd ed., revised by D. R. Heath-Brown; 1st ed. 1951)_. `research · textbook · textbook`
    The classic research monograph on the zeta function: zeros, growth, mean values, and results equivalent to RH.

@@ -50,7 +50,7 @@ These simulations produce the predicted wave shapes ('templates') that LIGO comp
    Graduate textbook on the 3+1 methods behind numerical relativity.
 6. ✅ **Effective one-body approach to general relativistic two-body dynamics**. Buonanno, A.; Damour, T., 1999. _Physical Review D 59, 084006_. `research · paper · origin`. [DOI 10.1103/physrevd.59.084006](https://doi.org/10.1103/physrevd.59.084006) · [arXiv:gr-qc/9811091](https://arxiv.org/abs/gr-qc/9811091)
    A clever approximation that maps two orbiting black holes onto one effective body, giving accurate waveform templates used to find LIGO signals.
-7. ⚠️ **The Nobel Prize in Physics 2017 - Popular Science Background: Cosmic chirps**. Royal Swedish Academy of Sciences, 2017. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2017/popular-information/)
+7. **The Nobel Prize in Physics 2017 - Popular Science Background: Cosmic chirps**. Royal Swedish Academy of Sciences, 2017. _NobelPrize.org_. `popular · survey · learning`. [link](https://www.nobelprize.org/prizes/physics/2017/popular-information/)
    Explains LIGO's first detection of merging black holes, the decades of work behind it, and the computed waveforms used to recognise signals.
 8. **Computational Methods for Numerical Relativity, Part 2 - Frans Pretorius**. Pretorius, Frans, 2017. _YouTube (Institute for Advanced Study)_. `grad · video · learning`. [link](https://www.youtube.com/watch?v=wOXXUJfHHpg)
    Lecture by the first person to simulate a full binary black-hole merger (2005) on splitting spacetime into space plus time and evolving it on computers.

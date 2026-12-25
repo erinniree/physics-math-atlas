@@ -58,8 +58,8 @@ It is the oldest open question of mechanics and the reason for many of its metho
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- ⚠️ **From Le Verrier's first works to the discovery of Neptune**. Laskar, Jacques, 2017. _Comptes Rendus Physique 18_. `undergrad · paper · survey`. [link](https://comptes-rendus.academie-sciences.fr/physique/item/10.1016/j.crhy.2017.10.011.pdf) · [DOI 10.1016/j.crhy.2017.10.011](https://doi.org/10.1016/j.crhy.2017.10.011)
-- ⚠️ **Structure and Interpretation of Classical Mechanics**. Sussman, Gerald Jay; Wisdom, Jack, 2001. _MIT Press (free online)_. `grad · textbook · learning`. [link](https://openlibrary.org/works/OL16797774W) · ISBN [9780262194556](https://openlibrary.org/isbn/9780262194556)
+- **From Le Verrier's first works to the discovery of Neptune**. Laskar, Jacques, 2017. _Comptes Rendus Physique 18_. `undergrad · paper · survey`. [link](https://comptes-rendus.academie-sciences.fr/physique/item/10.1016/j.crhy.2017.10.011.pdf) · [DOI 10.1016/j.crhy.2017.10.011](https://doi.org/10.1016/j.crhy.2017.10.011)
+- **Structure and Interpretation of Classical Mechanics**. Sussman, Gerald Jay; Wisdom, Jack, 2001. _MIT Press (free online)_. `grad · textbook · learning`. [link](https://openlibrary.org/works/OL16797774W) · ISBN [9780262194556](https://openlibrary.org/isbn/9780262194556)
 
 </details>
 

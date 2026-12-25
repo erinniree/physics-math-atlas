@@ -32,7 +32,7 @@ _Also linked, but not yet in the atlas:_ `complex-numbers`
 
 ## MUST read/watch
 
-1. ⚠️ **Dynamics in One Complex Variable**. Milnor, John, 2006. _Princeton University Press (Annals of Mathematics Studies 160, 3rd ed)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL8328207W) · ISBN [9781283001489](https://openlibrary.org/isbn/9781283001489)
+1. **Dynamics in One Complex Variable**. Milnor, John, 2006. _Princeton University Press (Annals of Mathematics Studies 160, 3rd ed)_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL8328207W) · ISBN [9781283001489](https://openlibrary.org/isbn/9781283001489)
    The standard graduate text on Julia sets, the Mandelbrot set and iteration of complex maps, written by a Fields and Abel medallist with exceptional clarity.
 2. ✅ **Fractal aspects of the iteration of z → λz(1-z) for complex λ and z**. Mandelbrot, Benoit, 1980. _Annals of the New York Academy of Sciences 357_. `research · paper · origin`. [DOI 10.1111/j.1749-6632.1980.tb29690.x](https://doi.org/10.1111/j.1749-6632.1980.tb29690.x)
    Mandelbrot's computer pictures of the set of parameters for which quadratic iteration stays bounded, the object soon called the Mandelbrot set, reviving Julia and Fatou's 1918 theory of complex iteration.
@@ -52,7 +52,7 @@ _Also linked, but not yet in the atlas:_ `complex-numbers`
 
 <details><summary>Also worth a look (COULD)</summary>
 
-- ⚠️ **Complex Dynamics and Renormalization**. McMullen, Curtis T., 1994. _Princeton University Press (Annals of Mathematics Studies 135)_. `research · book · milestone`. [link](https://www.semanticscholar.org/paper/7b94807686405beaddcbbd3ec58af053dafbfe52)
+- **Complex Dynamics and Renormalization**. McMullen, Curtis T., 1994. _Princeton University Press (Annals of Mathematics Studies 135)_. `research · book · milestone`. [link](https://www.semanticscholar.org/paper/7b94807686405beaddcbbd3ec58af053dafbfe52)
 
 </details>
 

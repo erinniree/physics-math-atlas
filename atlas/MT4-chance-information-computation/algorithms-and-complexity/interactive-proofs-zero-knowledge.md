@@ -48,7 +48,7 @@ Introduced by Goldwasser, Micali and Rackoff (1985) and by Babai, interaction pl
    The definitive theoretical treatment of pseudorandomness, zero knowledge and secure protocols.
 4. **Trading group theory for randomness**. Babai, László, 1985. _Proceedings of the 17th ACM STOC_. `research · paper · origin`
    Introduces Arthur-Merlin games, an independent version of interactive proofs; shared the first Gödel Prize (1993) with Goldwasser-Micali-Rackoff.
-5. ⚠️ **Mathematics and Computation: A Theory Revolutionizing Technology and Science**. Wigderson, Avi, 2019. _Princeton University Press (free draft at author's IAS page)_. `undergrad · textbook · learning`. [link](https://www.math.ias.edu/avi/book)
+5. **Mathematics and Computation: A Theory Revolutionizing Technology and Science**. Wigderson, Avi, 2019. _Princeton University Press (free draft at author's IAS page)_. `undergrad · textbook · learning`. [link](https://www.math.ias.edu/avi/book)
    An Abel and Turing laureate's broad, mostly non-technical tour of complexity theory: P vs NP, randomness and pseudorandomness, expanders, interactive and zero-knowledge proofs, and the PCP theorem.
 6. **How Do You Prove a Secret?**. Sheon Han, 2022. _Quanta Magazine_. `popular · survey · learning`. [link](https://www.quantamagazine.org/how-to-prove-you-know-a-secret-without-giving-it-away-20221011/)
    A popular explainer of zero-knowledge proofs, convincing someone a statement is true while revealing nothing else, using graph colouring as the example.

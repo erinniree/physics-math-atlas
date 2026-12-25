@@ -34,7 +34,7 @@ This is why gravity cannot simply be quantized like electromagnetism and why new
 
 1. ✅ **One-loop divergencies in the theory of gravitation**. 't Hooft, Gerard; Veltman, Martinus, 1974. _Annales de l'Institut Henri Poincaré A_. `research · paper · origin`. [link](http://www.numdam.org/item/AIHPA_1974__20_1_69_0/)
    First shows that gravity coupled to matter gives uncontrollable infinities at one loop, the start of the quantum gravity problem in modern form.
-2. ⚠️ **Quantum Gravity**. Kiefer, Claus, 2004. _Oxford University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL13630043W) · ISBN [9780199212521](https://openlibrary.org/isbn/9780199212521)
+2. **Quantum Gravity**. Kiefer, Claus, 2004. _Oxford University Press_. `grad · textbook · textbook`. [link](https://openlibrary.org/works/OL13630043W) · ISBN [9780199212521](https://openlibrary.org/isbn/9780199212521)
    A balanced survey textbook of all approaches to quantum gravity, strong on quantum cosmology and the problem of time.
 
 ## SHOULD read/watch

@@ -31,7 +31,7 @@ Induction became a basic proof method of all mathematics and computer science an
 
 1. ✅ **Traité du triangle arithmétique**. Pascal, Blaise, 1665. _Guillaume Desprez, Paris (written 1654)_. `intro · historical-text · origin`. [link](https://archive.org/details/bub_gb_UqgUAAAAQAAJ)
    Pascal's systematic study of the arithmetic triangle, its use in counting combinations and in dividing stakes of an interrupted game. It joined combinatorics with the new theory of probability (the triangle itself was known earlier in India, Persia and China).
-2. ⚠️ **The Development of Arabic Mathematics: Between Arithmetic and Algebra**. Rashed, Roshdi, 1994. _Kluwer (Boston Studies in the Philosophy of Science 156)_. `research · book · survey`. [link](https://openlibrary.org/works/OL8664916W) · ISBN [9780792325659](https://openlibrary.org/isbn/9780792325659)
+2. **The Development of Arabic Mathematics: Between Arithmetic and Algebra**. Rashed, Roshdi, 1994. _Kluwer (Boston Studies in the Philosophy of Science 156)_. `research · book · survey`. [link](https://openlibrary.org/works/OL8664916W) · ISBN [9780792325659](https://openlibrary.org/isbn/9780792325659)
    Rashed's essays showing how algebra grew in the Islamic world from al-Khwarizmi through al-Karaji and al-Samawal to the geometric theory of cubics, including early decimal fractions and induction-like arguments.
 
 ## SHOULD read/watch
